@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T15:48:08.408160+00:00",
+ "actualizado": "2026-12-15T17:37:51.890137+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,262 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/santa-cruz-no-puede-ser-presa-de-mafias-paz-remarca-lucha-contra-el-crimen-organizado-EB25537627",
+   "titulo": "“Santa Cruz no puede ser presa de mafias”: Paz remarca lucha contra el crimen organizado",
+   "resumen": "“Si quieres inversiones, si quieres seriedad, empleo, industrias que se instale en Bolivia, no solo la nacional, tenemos que garantizar que este un país libr...",
+   "fecha": "2026-12-15T17:37:51.890137+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/no-tenemos-ningun-dato-gobierno-investiga-los-moviles-del-atentado-a-empresario-cruceno-en-el-urubo-GB25537405",
+   "titulo": "“No tenemos ningún dato”: Gobierno investiga los móviles del atentado a empresario cruceño en el Urubó",
+   "resumen": "El ministro de Gobierno señaló que el caso está en investigación y confirmó una reunión con la institucionalidad cruceña para analizar el escenario de violen...",
+   "fecha": "2026-12-15T17:37:51.890137+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/gobierno-reporta-ataque-armado-contra-policias-tras-incautacion-de-42-toneladas-de-marihuana-en-challapata-JB25538320",
+   "titulo": "Gobierno reporta ataque armado contra policías tras incautación de 4,2 toneladas de marihuana en Challapata",
+   "resumen": "Según el ministro Oviedo, los sujetos atacaron a los efectivos en represalia a la intervención que se hizo a un vehículo que transportaba droga con destino a...",
+   "fecha": "2026-12-15T17:37:51.890137+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/el-consejo-de-la-magistratura-define-este-martes-el-futuro-de-spencer-detenido-en-palmasola-AB25535467",
+   "titulo": "El Consejo de la Magistratura define este martes el futuro de Spencer, detenido en Palmasola",
+   "resumen": "El decano de la Magistratura, Manuel Baptista, indicó que la figura legal es distinta al caso de Romer Saucedo, aunque dijo que la instancia pidió informació...",
+   "fecha": "2026-12-15T17:37:51.890137+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/branko-anuncia-proyecto-de-ley-corta-para-eliminar-el-impuesto-a-las-grandes-fortunas-y-lo-presentara-al-senado-HB25538384",
+   "titulo": "Branko anuncia proyecto de ley corta para eliminar el Impuesto a las Grandes Fortunas y lo presentará al Senado",
+   "resumen": "“Si vos querés que inviertan, ¿cómo le vas a poner un impuesto a los que invierten?”, sostuvo el senador cruceño al señalar que se buscará que el tratamiento...",
+   "fecha": "2026-12-15T17:37:51.890137+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-entrega-en-warnes-un-modulo-educativo-y-88-viviendas-mejoradas-OB25536697",
+   "titulo": "Rodrigo Paz entrega en Warnes un módulo educativo y 88 viviendas mejoradas",
+   "resumen": "“Entregamos 88 viviendas cualitativas en el municipio de Warnes, Santa Cruz, con una inversión de Bs 5,8 millones, mejorando y ampliando los hogares de las f...",
+   "fecha": "2026-12-15T17:37:51.890137+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/donald-trump-rechazo-en-el-g20-un-regimen-global-para-regular-la-inteligencia-artificial/",
+   "titulo": "Donald Trump rechazó en el G20 un régimen global para regular la inteligencia artificial",
+   "resumen": "Durante la sesión de tecnología y energía en Miami, el mandatario estadounidense se opuso a una coordinación internacional de controles sobre sistemas avanzados, mientras los asistentes debatían los riesgos de su desarrollo",
+   "fecha": "2026-12-15T17:34:30+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/grok-enfrentara-un-juicio-conjunto-en-estados-unidos-por-imagenes-sexuales-de-menores-generadas-con-inteligencia-artificial/",
+   "titulo": "Grok enfrentará un juicio conjunto en Estados Unidos por imágenes sexuales de menores generadas con inteligencia artificial",
+   "resumen": "La orden del 14 de diciembre afecta a SpaceX, que absorbió a xAI, y deja fuera las demandas de los estados de Virginia y Oregón",
+   "fecha": "2026-12-15T17:33:22+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-afirma-que-est%C3%A1n-haciendo-%E2%80%9Cmagia%E2%80%9D-para-multiplicar-lo-poquito-que-les-dejaron",
+   "titulo": "Paz afirma que están haciendo “magia” para multiplicar lo poquito que les dejaron",
+   "resumen": "El presidente Rodrigo Paz afirmó que su Gobierno está haciendo “magia” para multiplicar los recursos que recibió y ejecutar obras en el país. Durante un acto en Warnes, Santa Cruz, destacó las inversiones destinadas al municipio y sostuvo que, pese a las limitaciones económicas, se están impulsando proyectos. “Estamos haciendo de lo poquito que nos han dejado, lo estamos multiplicando, como los panes. Dios multiplicó panes, multiplicó los peces;…",
+   "fecha": "2026-12-15T17:32:51+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/gobierno-denuncia-sobrecompra-de-cartillas-para-el-censo-del-2024-y-presenta-denuncia-contra-4-exfuncionarios-del-ine/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-denuncia-sobrecompra-de-cartillas-para-el-censo-del-2024-y-presenta-denuncia-contra-4-exfuncionarios-del-ine",
+   "titulo": "Gobierno denuncia sobrecompra de cartillas para el censo del 2024 y presenta denuncia contra 4 exfuncionarios del INE",
+   "resumen": "El viceministro de Transparencia, Yamil García, informó este martes que se identificó que el Instituto Nacional de Estadística (INE) realizó una sobrecompra de cartillas para el censo del 2024 y,… The post Gobierno denuncia sobrecompra de cartillas para el censo del 2024 y presenta denuncia contra 4 exfuncionarios del INE first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T17:27:42+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/denuncian-otros-10-proyectos-fallidos-del-fondo-ind%C3%ADgena-desembolsos-particulares-obras",
+   "titulo": "Denuncian otros 10 proyectos \"fallidos\" del Fondo Indígena; desembolsos a particulares, obras incumplidas y ganado observado",
+   "resumen": "El viceministro de Transparencia, Yamil García, informó que se ha presentado una ampliación de denuncia penal por presuntas irregularidades en 10 proyectos financiados por el ex Fondo Indígena, en los que estarían involucradas 35 personas, entre ellas 30 exdirigentes y representantes de comunidades beneficiarias y cinco exfuncionarios de la entidad.",
+   "fecha": "2026-12-15T17:19:17+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/riquer-avis-murio-heridas-arma-blanca-pareja-amigo-estan-aprehendidos/202612151312321000545.html",
+   "titulo": "Riquer Avis murió por heridas de arma blanca; su pareja y un amigo están aprehendidos",
+   "resumen": "El hombre, de 41 años, murió por heridas de arma blanca en un domicilio de la zona norte. El fiscal departamental, Eddy Ordóñez, informó que los dos sospechosos serán puestos ante la autoridad judicial y se solicitará su detención preventiva.",
+   "fecha": "2026-12-15T17:12:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/gobierno-anuncia-operativo-conjunto-de-fuerzas-armadas-y-policia-tras-ataques-en-challapata-y-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-anuncia-operativo-conjunto-de-fuerzas-armadas-y-policia-tras-ataques-en-challapata-y-santa-cruz",
+   "titulo": "Gobierno anuncia operativo conjunto de Fuerzas Armadas y Policía tras ataques en Challapata y Santa Cruz",
+   "resumen": "Tras dos ataques con armas de fuego perpetrados en menos de 24 horas, uno en Santa Cruz y el otro en Challapata, el ministro de Gobierno, Marco Antonio Oviedo, informó… The post Gobierno anuncia operativo conjunto de Fuerzas Armadas y Policía tras ataques en Challapata y Santa Cruz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T17:11:50+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/cinco-presuntos-pandilleros-son-acusados-de-siete-asesinatos-y-podrian-enfrentar-la-pena-de-muerte-en-eeuu/",
+   "titulo": "Cinco presuntos pandilleros son acusados de siete asesinatos y podrían enfrentar la pena de muerte en EEUU",
+   "resumen": "Entre las víctimas hay dos estudiantes universitarios confundidos con rivales y un adolescente; un sexto acusado del caso se declaró culpable la semana pasada",
+   "fecha": "2026-12-15T17:09:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-hombre-que-lucha-contra-el-cancer-canto-la-bamba-en-el-metro-de-nueva-york-y-emociono-a-millones/",
+   "titulo": "Un hombre que lucha contra el cáncer cantó \"La bamba\" en el metro de Nueva York y emocionó a millones",
+   "resumen": "Thomas Mercado, de 64 años y diagnóstico de cáncer de próstata avanzado, viajó desde Escocia para cumplir un sueño familiar durante el Día de Acción de Gracias. El video, publicado por su hijo Luciano en Instagram, superó los 120 millones de reproducciones.",
+   "fecha": "2026-12-15T17:06:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/condecoran-7-policias-frustraron-rescate-lider-criminal-junior-almeida_1797353212",
+   "titulo": "Condecoran a 7 policías que frustraron rescate de líder criminal Junior de Almeida",
+   "resumen": "Los agentes de dos unidades policiales que custodiaban a Junior de Almeida en una clínica frenaron el avance del grupo armado que irrumpió el centro privado y tras un cruce de fuego, evitaron el rescate del líder de la facción 'Amigos do Estado'",
+   "fecha": "2026-12-15T16:46:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/arrestaron-a-una-exmaestra-de-guarderia-acusada-de-maltratar-a-ninos-de-2-y-3-anos-en-florida/",
+   "titulo": "Arrestaron a una exmaestra de guardería acusada de maltratar a niños de 2 y 3 años en Florida",
+   "resumen": "El informe policial atribuye a la entonces docente unos seis episodios ocurridos el 16 y 17 de abril de 2024, entre ellos torsiones, empujones y el uso de un objeto contra un menor",
+   "fecha": "2026-12-15T16:45:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-refugiado-sin-green-card-tras-un-ano-en-eeuu-podra-ser-expulsado-como-si-no-hubiera-sido-admitido/",
+   "titulo": "Un refugiado sin green card tras un año en EEUU podrá ser expulsado como si no hubiera sido admitido",
+   "resumen": "El fiscal general anuló un precedente de 2012 que exigía demostrar deportabilidad y dispuso aplicar el criterio de inadmisibilidad en futuras revisiones migratorias",
+   "fecha": "2026-12-15T16:42:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/the-new-york-times-amplia-su-acuerdo-con-google-para-licenciar-contenidos-en-productos-de-inteligencia-artificial/",
+   "titulo": "The New York Times amplía su acuerdo con Google para licenciar contenidos en productos de inteligencia artificial",
+   "resumen": "El diario neoyorquino se suma al programa News AI de la empresa tecnológica y refuerza su postura ante el uso de periodismo en herramientas digitales",
+   "fecha": "2026-12-15T16:39:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/tras-atentado-contra-empresario-cruceno-oviedo-afirma-que-vamos-a-ganar-la-guerra-contra-el-narcoterrorismo/?utm_source=rss&utm_medium=rss&utm_campaign=tras-atentado-contra-empresario-cruceno-oviedo-afirma-que-vamos-a-ganar-la-guerra-contra-el-narcoterrorismo",
+   "titulo": "Tras atentado contra empresario cruceño, Oviedo afirma que “vamos a ganar la guerra contra el narcoterrorismo”",
+   "resumen": "Tras el frustrado secuestro del empresario cruceño Rafael Paz Aguilera, el ministro de Gobierno, Marco Antonio Oviedo, aseveró este martes que el Gobierno ganará “la guerra contra el narcoterrorismo” y… The post Tras atentado contra empresario cruceño, Oviedo afirma que “vamos a ganar la guerra contra el narcoterrorismo” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T16:21:28+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/valverde-admite-reaccion-pone-duda-continuidad-futbol_1797351640",
+   "titulo": "Valverde admite su reacción y pone en duda su continuidad en el fútbol",
+   "resumen": "El defensor de Blooming habló con DIEZ, pidió disculpas a Ángel Flores y negó haberlo amenazado de muerte. Además, cuestionó el arbitraje y espera la determinación de la Federación sobre su caso.",
+   "fecha": "2026-12-15T16:20:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/nueva-york-invertira-usd-350-millones-en-nuevos-molinetes-de-seguridad-para-el-metro-tras-el-asesinato-de-jacky-liang/",
+   "titulo": "Nueva York invertirá USD 350 millones en nuevos molinetes de seguridad para el metro tras el asesinato de Jacky Liang",
+   "resumen": "La gobernadora Kathy Hochul amplió el plan de modernización del sistema de cobro de tarifas a 50 estaciones adicionales, con el objetivo de cubrir 200 estaciones antes de fines de 2029 y fortalecer la prevención del delito en el transporte subterráneo",
+   "fecha": "2026-12-15T16:19:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/advierten-pge-2027-elimina-incentivo-tributario-creado-hace-cuatro-meses_1797351548",
+   "titulo": "Advierten que el PGE 2027 elimina un incentivo tributario creado hace cuatro meses",
+   "resumen": "La Cámara Nacional de Industrias pide a la Asamblea Legislativa excluir la derogación de una exención del IVA y del Gravamen Arancelario para importar maquinaria, equipos e insumos. El beneficio fue establecido en julio de 2026 por un plazo de cinco años.",
+   "fecha": "2026-12-15T16:19:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/una-empresa-de-jets-privados-de-colorado-cerro-y-debe-unos-usd-300-millones-en-vuelos-pagados/",
+   "titulo": "Una empresa de jets privados de Colorado cerró y debe unos USD 300 millones en vuelos pagados",
+   "resumen": "La intermediaria enfrenta 19 demandas por depósitos sin devolución; dos incluyen denuncias civiles de crimen organizado contra sus directivos",
+   "fecha": "2026-12-15T16:15:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/dua-lipa-se-consolida-como-una-referente-cool-durante-la-era-de-saturacion-de-influencers-en-redes-sociales/",
+   "titulo": "Dua Lipa se consolida como una referente cool durante la era de saturación de influencers en redes sociales",
+   "resumen": "La cantante pop llevó sus recomendaciones de libros, viajes y moda a una plataforma propia, mientras el mercado digital cuestiona cuánto vale la presencia constante de las celebridades en línea",
+   "fecha": "2026-12-15T16:15:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-convoca-reunion-institucionalidad-crucena-atentado-armado-empresario_1797351190",
+   "titulo": "El Gobierno convoca a reunión a la institucionalidad cruceña tras atentado armado en contra de un empresario",
+   "resumen": "La autoridad del Gobierno adelantó que se convocó a los políticos y representantes de la Institucionalidad cruceña para trabajar en conjunto en la lucha contra el crimen organizado, el narcoterrorismo y otros delitos",
+   "fecha": "2026-12-15T16:13:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/harina-totai-catalogo-innovacion-gastronomica-impulsar-emprendimiento-chiquitania/202612151212031000543.html",
+   "titulo": "Harina de totaí: un catálogo de innovación gastronómica para impulsar el emprendimiento en la Chiquitania",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} La publicación integra el trabajo de docentes y estudiantes de Bioquímica y Farmacia, Gastronomía y Artes Culinarias, y Auditoría Financiera y Control de Gestión. Su aporte va más allá de un recetario, ofrece herramientas para elaborar productos y evaluar su comercialización.",
+   "fecha": "2026-12-15T16:12:03+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/confirman-infanticidio-nina-dos-anos-que-desaparecio-hospital-shinahota/202612151211481000542.html",
+   "titulo": "Confirman infanticidio de la niña de dos años que desapareció en un hospital de Shinahota",
+   "resumen": "La niña estaba junto a sus padres en el hospital de Ibuelo, donde habían acudido para que su padre recibiera atención médica. Mientras se encontraban en el lugar, desapareció y fue encontrada sin vida a la mañana siguiente, entre unos matorrales ubicados a unos 300 metros del centro médico. La autopsia confirmó que murió a consecuencia de múltiples golpes.",
+   "fecha": "2026-12-15T16:11:48+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/gobierno-afirma-que-bolivia-est%C3%A1-en-guerra-contra-el-narcoterrorismo-y-anuncia-acciones",
+   "titulo": "Gobierno afirma que Bolivia está en guerra contra el narcoterrorismo y anuncia acciones contundentes",
+   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, afirmó que Bolivia está en guerra contra el narcoterrorismo y anunció acciones policiales y militares para enfrentar a las organizaciones criminales, tras los recientes hechos de violencia registrados en Challapata y Santa Cruz. “Bolivia está librando la guerra contra el narcoterrorismo que hace veinte años ha tomado el país. (...) Las respuestas ante las agresiones del narcoterrorismo van a ser…",
+   "fecha": "2026-12-15T16:07:41+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/censo-2024-denuncian-humberto-arandia-compra-excedentaria-2-5-millones-cartillas_1797350782",
+   "titulo": "Censo 2024: denuncian a Humberto Arandia por compra excedentaria de 2,5 millones de cartillas",
+   "resumen": "Transparencia calcula un daño económico de más de 4 millones de bolivianos por la adquisición de material que no se necesitaba para el Censo 2024. La denuncia también alcanza a otros tres e xfuncionarios del INE por presuntos delitos contra el Estado.",
+   "fecha": "2026-12-15T16:06:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/eeuu-aplicara-nuevos-requisitos-y-tarifas-para-registrar-vehiculos-desde-enero-de-2027-a-quienes-afectara/",
+   "titulo": "EEUU aplicará nuevos requisitos y tarifas para registrar vehículos desde enero de 2027: a quiénes afectará",
+   "resumen": "Las medidas alcanzarán a propietarios de distintas jurisdicciones y contemplan desde la presentación de documentos migratorios hasta contribuciones calculadas según el peso o el kilometraje",
+   "fecha": "2026-12-15T16:04:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/educacion-superior-bolivia-calidad-academica-transformacion-digital-nueva-agenda-desafios-2027/202612151159041000539.html",
+   "titulo": "Educación superior en Bolivia: calidad académica, transformación digital y una nueva agenda de desafíos para 2027",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Uno de los principales desafíos consiste en consolidar mecanismos nacionales que permitan evaluar y demostrar la calidad de la educación superior.",
+   "fecha": "2026-12-15T15:59:04+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/torno-vive-jesus-boca-ano-tragedia-dejo-39-victimas_1797350334",
+   "titulo": "El Torno vive “con el Jesús en la boca” a un año de la tragedia que dejó 39 víctimas",
+   "resumen": "Nueve cuerpos aún no fueron encontrados. La Alcaldía advierte que no se construyó ningún defensivo y que la población no está preparada para enfrentar una riada de la magnitud de la registrada en diciembre de 2025.",
+   "fecha": "2026-12-15T15:58:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/oviedo-senala-sujetos-armados-intentaron-victimar-empresario-cruceno-aun-no-identifican-atacantes_1797350286",
+   "titulo": "Oviedo señala que sujetos armados intentaron \"victimar\" al empresario cruceño y que aún no identifican a los atacantes",
+   "resumen": "El ministro de Gobierno aseguró que, la Policía Militar y grupos especiales se encuentran movilizados en busca de los sujetos que atentaron en contra de un empresario en el Urubó",
+   "fecha": "2026-12-15T15:58:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/borja-tras-la-derrota-de-bolivar-vi-un-equipo-que-no-supo-ganar-o-no-quiso-sin-espiritu-demasiado-displicente/?utm_source=rss&utm_medium=rss&utm_campaign=borja-tras-la-derrota-de-bolivar-vi-un-equipo-que-no-supo-ganar-o-no-quiso-sin-espiritu-demasiado-displicente",
+   "titulo": "Borja tras la derrota de Bolívar: “Vi un equipo que no supo ganar, o no quiso… sin espíritu, demasiado displicente”",
+   "resumen": "A través de su cuenta en el Facebook, Carlos Fernando Borja, histórico capitán de la Selección boliviana y del Bolívar, se refirió al empate de la Academia ante San Antonio… The post Borja tras la derrota de Bolívar: “Vi un equipo que no supo ganar, o no quiso… sin espíritu, demasiado displicente” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T15:56:14+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/fondo-indigena-amplian-denuncia-35-personas-10-proyectos-fallidos_1797349717",
+   "titulo": "Fondo Indígena: amplían denuncia contra 35 personas por 10 proyectos fallidos",
+   "resumen": "La acción penal alcanza a 30 exdirigentes y representantes de comunidades, además de cinco ex funcionarios de esa institución. Transparencia identificó un daño económico superior a 10 millones de bolivianos por obras inconclusas, ganado distinto al contratado y recursos transferidos a cuentas particulares.",
+   "fecha": "2026-12-15T15:48:37+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/senamhi-activa-alertas-naranja-y-amarilla-por-fuertes-vientos-lluvias-y-riesgo-de-desbordes-en-seis-departamentos-EB25535919",
    "titulo": "Senamhi activa alertas naranja y amarilla por fuertes vientos, lluvias y riesgo de desbordes en seis departamentos",
@@ -85,6 +337,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/economia/anapo-pide-biotecnologia-cubrir-deficit-maiz-bolivia_1797349556",
+   "titulo": "Anapo pide biotecnología para cubrir el déficit de maíz en Bolivia",
+   "resumen": "El país obtuvo alrededor de 579.000 toneladas de maíz en 2026, según el balance de Anapo, mientras que la demanda nacional supera los 1,2 millones de toneladas, de acuerdo con las estimaciones del sector. Su presidente, Abraham Nogales, advierte que la brecha productiva obliga a depender del abastecimiento externo.",
+   "fecha": "2026-12-15T15:45:56+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/la-corte-suprema-de-california-deja-a-newsom-a-un-voto-de-conmutar-548-condenas-a-muerte/",
    "titulo": "La Corte Suprema de California deja a Newsom a un voto de conmutar 548 condenas a muerte",
    "resumen": "La iniciativa reemplazaría las sentencias capitales por reclusión perpetua sin libertad condicional antes de que el mandatario deje el cargo en enero, aunque no impediría que los fiscales pidan esa sanción en futuros procesos",
@@ -93,7 +352,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-mapache-mato-a-una-bebe-en-una-guarderia-de-florida-y-detuvieron-a-una-pareja/",
-   "titulo": "Un mapache mató a una bebé en una guardería de Florida y detuvieron a una pareja",
+   "titulo": "Un mapache mató a una bebé en una guardería de Florida y una pareja quedó detenida",
    "resumen": "La niña tenía cuatro meses y se encontraba en un hogar de cuidado infantil en Avon Park cuando el animal salvaje la atacó. La cuidadora y su esposo, agente del sheriff del condado de Highlands, enfrentan cargos de homicidio culposo",
    "fecha": "2026-12-15T15:42:26+00:00",
    "medio": "Infobae"
@@ -111,6 +370,13 @@
    "resumen": "Los acantilados de Long Island sufren un deterioro constante que deja al borde del abismo a varias familias locales. Ante esto, las autoridades aceleran el vertido de toneladas de sedimentos para evitar su derrumbe definitivo",
    "fecha": "2026-12-15T15:38:31+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/oruro/gobierno-denuncia-ataque-armado-challapata-represalia-incautacion-4-2-tn-marihuana_1797349081",
+   "titulo": "El Gobierno denuncia que ataque armado en Challapata es en represalia de la incautación de 4,2 toneladas de marihuana",
+   "resumen": "Ministro de Gobierno señala que las acciones en represalia por los grupos criminales son gestados por narcotraficantes y advirtió que la lucha contra el crimen, continuará",
+   "fecha": "2026-12-15T15:38:01+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/dinero-hallado-fundamax-pregunta-vuelve-poner-jhonny-fernandez-justicia_1797348514",
@@ -153,6 +419,13 @@
    "resumen": "La emergencia se produjo a bordo de un buque de carga, donde las autoridades detectaron bromuro de metilo dentro de un contenedor y establecieron perímetros de seguridad en tierra y agua. No se informaron heridos ni daños al ambiente marino",
    "fecha": "2026-12-15T15:14:37+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/falta-recursos-frena-traslado-palmasola-exfuncionaria-implicada-secuestro_1797347462",
+   "titulo": "Falta de recursos frena el traslado a Palmasola de exfuncionaria implicada en secuestro",
+   "resumen": "Según la Fiscalía, Régimen Penitenciario carece de recursos económicos para efectuar el traslado de detenidos hasta Palmasola.",
+   "fecha": "2026-12-15T15:11:02+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/eeuu-cambia-las-reglas-para-los-productos-de-canamo-con-thc-que-establece-el-nuevo-limite-federal/",
@@ -1930,13 +2203,6 @@
    "titulo": "Paz reconoce que hay bolivianos \"decepcionados\", pero pide a sus afines \"dar la cara\"",
    "resumen": "El presidente Rodrigo Paz reconoció este sábado que hay bolivianos decepcionados con el Gobierno, en el marco de la evaluación del primer año de gestión realizado en el \"Encuentro Por Bolivia\" donde reunió a ministros, viceministros, parlamentarios, autoridades departamentales, municipales y sectores sociales. No obstante, ante esta situación, el primer mandatario llamó a los funcionarios afines a dar la cara. \"Hay que reconocer, no siempre…",
    "fecha": "2026-12-13T01:10:05+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/sargento-se-encuentra-estable-luego-de-sufrir-quemaduras-al-salvar-dos-ni%C3%B1os-de-la",
-   "titulo": "Sargento se encuentra estable luego de sufrir quemaduras al salvar a dos niños de la violencia familiar",
-   "resumen": "El sargento de la Policía, José Trujillo, se encuentra estable tras sufrir quemaduras en un tercio del cuerpo cuando arriesgó su vida para salvar a dos niños que eran agredidos por su padre. El hecho ocurrió el viernes aproximadamente a las 10 de la mañana en el barrio 10 de Noviembre, Ivirgarzama Cochabamba. \"Dentro de la valoración médica que se ha realizado, él presenta quemaduras en los brazos, así mismo en las piernas, pero la salud del…",
-   "fecha": "2026-12-12T17:01:28+00:00",
    "medio": "Erbol"
   }
  ]
