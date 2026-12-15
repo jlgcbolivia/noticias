@@ -17,6 +17,7 @@ MEDIOS = {  # Para agregar un medio, añade una línea
     "Erbol": "https://erbol.com.bo",
     "Oxígeno": "https://oxigeno.bo",
     "Otro Kanal": "https://otrokanal.com",
+    "Infobae": "https://www.infobae.com",
 }
 AGENTE = "LectorNoticiasPersonal/1.0"
 BOLIVIA = timezone(timedelta(hours=-4))
@@ -94,7 +95,7 @@ def leer_rss(url):
 
 def recoger(inicio, anteriores):
     portada, final = analizar(inicio)
-    for feed in portada.feeds[:3] + ["/feed", "/rss"]:
+    for feed in portada.feeds[:3] + ["/feed", "/rss", "/arc/outboundfeeds/rss/"]:
         url = urljoin(final, feed)
         try:
             if permitido(url):
