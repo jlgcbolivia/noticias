@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T13:50:06.560572+00:00",
+ "actualizado": "2026-12-15T15:48:08.408160+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,304 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/senamhi-activa-alertas-naranja-y-amarilla-por-fuertes-vientos-lluvias-y-riesgo-de-desbordes-en-seis-departamentos-EB25535919",
+   "titulo": "Senamhi activa alertas naranja y amarilla por fuertes vientos, lluvias y riesgo de desbordes en seis departamentos",
+   "resumen": "Las alertas estarán vigentes entre el 14 y el 17 de diciembre, con afectación en diferentes regiones del país",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-realiza-inspeccion-ocular-en-el-fondo-indigena-con-presencia-de-luis-arce-y-lidia-patty-EB25536507",
+   "titulo": "Fiscalía realiza inspección ocular en el Fondo Indígena con presencia de Luis Arce y Lidia Patty",
+   "resumen": "Arce es investigado por presuntas irregularidades y actos de corrupción en el Fondioc, ocurridos cuando se desempeñaba como ministro de Economía",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/aprehenden-a-dos-sujetos-que-iban-a-bordo-de-un-vehiculo-robado-y-que-abrieron-fuego-contra-la-policia-AB25536611",
+   "titulo": "Aprehenden a dos sujetos que iban a bordo de un vehículo robado y que abrieron fuego contra la Policía",
+   "resumen": "El hecho se registró durante un operativo de control. Eran cuatro las personas que iban en el motorizado, dos lograron huir",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/doria-medina-urge-una-estrategia-nacional-contra-el-crimen-nuestra-sociedad-ha-sido-penetrada-por-el-narcotrafico-JB25535936",
+   "titulo": "Doria Medina urge una “estrategia nacional” contra el crimen: “Nuestra sociedad ha sido penetrada por el narcotráfico”",
+   "resumen": "En criterio de Samuel Doria Medina, “tendrá que ser la sociedad civil, gobernaciones y municipios los que entren en acción (...) contra el crimen cotidiano”....",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/asi-es-el-proyecto-alternativo-de-ley-de-inversiones-que-libre-llevara-al-senado-y-que-plantea-eliminar-el-igf-HB25534571",
+   "titulo": "Así es el proyecto alternativo de Ley de Inversiones que Libre llevará al Senado y que plantea eliminar el IGF",
+   "resumen": "La Cámara Alta del Legislativo pondrá en análisis el proyecto de ley este martes y el senador José Manuel Ormachea adelantó que la propuesta también incluye ...",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/civicos-alistan-reunion-interinstitucional-con-los-tres-niveles-del-estado-la-inseguridad-ya-es-insostenible-CB25535430",
+   "titulo": "Cívicos alistan reunión interinstitucional con los tres niveles del Estado: “La inseguridad ya es insostenible”",
+   "resumen": "El encuentro se realizará en Santa Cruz, según anunció el presidente cívico cruceño, que acotó se tuvo un contacto con el ministro de Gobierno, Marco Oviedo,...",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/hasta-cuando-se-queda-la-lluvia-en-santa-cruz-conozca-el-pronostico-y-tome-sus-previsiones-MB25536219",
+   "titulo": "¿Hasta cuándo se queda la lluvia en Santa Cruz? Conozca el pronóstico y tome sus previsiones",
+   "resumen": "La madrugada de este martes se registró el ingreso de un frente del sur leve con lluvias al territorio cruceño a través de la provincia Cordillera y el espec...",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/nina-hallada-sin-vida-tenia-lesiones-internas-y-externas-no-se-descarta-investigar-al-entorno-familiar-DB25535413",
+   "titulo": "Niña hallada sin vida tenía lesiones internas y externas, no se descarta investigar al entorno familiar",
+   "resumen": "La pequeña de dos años estaba en un hospital con sus padres y después desapareció. Fue hallada un día después en un lote baldío con lesiones de extrema viole...",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/alerta-por-seis-apps-vpn-falsas-que-pueden-vaciar-tu-cuenta-bancaria-BB25534588",
+   "titulo": "Alerta por seis apps VPN falsas que pueden vaciar tu cuenta bancaria",
+   "resumen": "La Felcc advierte sobre nuevas modalidades de estafa digital que circulan durante las fiestas de fin de año, una época en la que aumentan considerablemente l...",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/espectacular-asi-fue-el-estreno-mundial-de-avengers-doomsday-FB25534724",
+   "titulo": "¡Espectacular! Así fue el estreno mundial de Avengers: Doomsday",
+   "resumen": "Robert Downey Jr., Chris Evans, Anthony Mackie y otras figuras se dieron cita para celebrar el lanzamiento mundial de una de las películas más esperadas",
+   "fecha": "2026-12-15T15:48:08.408160+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/la-corte-suprema-de-california-deja-a-newsom-a-un-voto-de-conmutar-548-condenas-a-muerte/",
+   "titulo": "La Corte Suprema de California deja a Newsom a un voto de conmutar 548 condenas a muerte",
+   "resumen": "La iniciativa reemplazaría las sentencias capitales por reclusión perpetua sin libertad condicional antes de que el mandatario deje el cargo en enero, aunque no impediría que los fiscales pidan esa sanción en futuros procesos",
+   "fecha": "2026-12-15T15:45:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-mapache-mato-a-una-bebe-en-una-guarderia-de-florida-y-detuvieron-a-una-pareja/",
+   "titulo": "Un mapache mató a una bebé en una guardería de Florida y detuvieron a una pareja",
+   "resumen": "La niña tenía cuatro meses y se encontraba en un hogar de cuidado infantil en Avon Park cuando el animal salvaje la atacó. La cuidadora y su esposo, agente del sheriff del condado de Highlands, enfrentan cargos de homicidio culposo",
+   "fecha": "2026-12-15T15:42:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/bolivia-busca-capital-impulsar-inversiones-energia-biodiversidad_1797349166",
+   "titulo": "Bolivia busca capital para impulsar inversiones en energía y biodiversidad",
+   "resumen": "El VI Foro Internacional de Finanzas Sostenibles reunió a autoridades, empresas y organismos multilaterales para analizar mecanismos que permitan financiar proyectos sostenibles y fortalecer la competitividad del país",
+   "fecha": "2026-12-15T15:39:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/una-playa-de-nueva-york-esta-desapareciendo-debido-a-la-erosion-decenas-de-viviendas-podrian-estar-en-peligro/",
+   "titulo": "Una playa de Nueva York está desapareciendo debido a la erosión: decenas de viviendas podrían estar en peligro",
+   "resumen": "Los acantilados de Long Island sufren un deterioro constante que deja al borde del abismo a varias familias locales. Ante esto, las autoridades aceleran el vertido de toneladas de sedimentos para evitar su derrumbe definitivo",
+   "fecha": "2026-12-15T15:38:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/dinero-hallado-fundamax-pregunta-vuelve-poner-jhonny-fernandez-justicia_1797348514",
+   "titulo": "¿Y el dinero hallado en FundaMax?: La pregunta que vuelve a poner a Jhonny Fernández ante la Justicia",
+   "resumen": "La defensa del exalcalde busca acumular en una sola causa la investigación por legitimación de ganancias ilícitas, vinculada al caso de malversación de Bs 191 millones y otra abierta por el dinero encontrado en su domicilio durante el allanamiento a FundaMax.",
+   "fecha": "2026-12-15T15:28:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-defensor-afirma-que-el-estado-de-excepcion-no-puede-convertirse-en-algo-regular-y-pide-al-gobierno-gestionar-los-conflictos/?utm_source=rss&utm_medium=rss&utm_campaign=el-defensor-afirma-que-el-estado-de-excepcion-no-puede-convertirse-en-algo-regular-y-pide-al-gobierno-gestionar-los-conflictos",
+   "titulo": "El Defensor afirma que el estado de excepción no puede convertirse en “algo regular” y pide al Gobierno gestionar los conflictos",
+   "resumen": "El defensor del Pueblo, Pedro Callisaya, se refirió a la pronta conclusión del estado de excepción en el país y aseveró que ese tipo de medidas excepcionales no puede convertirse… The post El Defensor afirma que el estado de excepción no puede convertirse en “algo regular” y pide al Gobierno gestionar los conflictos first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T15:25:57+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/restrepo-desmiente-su-renuncia-y-sigue-al-mando-de-bol%C3%ADvar",
+   "titulo": "Restrepo desmiente su renuncia y sigue al mando de Bolívar",
+   "resumen": "Tras quedarse a las puertas del título nacional con el Club Bolívar, el director técnico Alejandro Restrepo salió al paso de los rumores sobre una supuesta dimisión y dejó en claro que continuará al mando del plantel celeste. El entrenador afirmó que su vínculo contractual sigue vigente por medio año más y ya proyecta la competencia de la academia en la Copa Libertadores 2027. El desenlace del campeonato había generado diversas especulaciones en…",
+   "fecha": "2026-12-15T15:20:49+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://otrokanal.com/videos/hablemos-del-pais-15/",
+   "titulo": "HABLEMOS DEL PAÍS",
+   "resumen": "🔴 HABLEMOS DEL PAÍS | MARTES 15 DE DICIEMBRE ¿Qué está pasando en Bolivia? Hoy analizamos dos temas que preocupan a la ciudadanía. BLOQUE 1 | ¡ALERTA POR EL HACKEO DE CUENTAS BANCARIAS! ¿Cómo operan los ciberdelincuentes? ¿Qué mecanismos utilizan para vulnerar cuentas bancarias y cómo proteger nuestro dinero? Conoceremos más sobre esta modalidad de fraude. BLOQUE 2 | TRANSPORTISTAS ANUNCIAN QUE NO PAGARÁN PEAJES Transportistas…",
+   "fecha": "2026-12-15T15:15:59+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/graduado-invitados-suspenden-festejo-apagar-incendio_1797347709",
+   "titulo": "Un graduado y sus invitados suspenden el festejo para apagar un incendio",
+   "resumen": "Quedaron a medio festejo, pero la emergencia los llevó a sumarse al trabajo para evitar que el incendio en un depósito de carbones, se extienda. Ocurrió en Yapacaní",
+   "fecha": "2026-12-15T15:15:09+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/la-guardia-costera-contuvo-la-fuga-de-material-peligroso-en-el-puerto-de-los-angeles/",
+   "titulo": "La Guardia Costera contuvo la fuga de material peligroso en el puerto de Los Ángeles",
+   "resumen": "La emergencia se produjo a bordo de un buque de carga, donde las autoridades detectaron bromuro de metilo dentro de un contenedor y establecieron perímetros de seguridad en tierra y agua. No se informaron heridos ni daños al ambiente marino",
+   "fecha": "2026-12-15T15:14:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/eeuu-cambia-las-reglas-para-los-productos-de-canamo-con-thc-que-establece-el-nuevo-limite-federal/",
+   "titulo": "EEUU cambia las reglas para los productos de cáñamo con THC: qué establece el nuevo límite federal",
+   "resumen": "La modificación redefine qué derivados pueden comercializarse bajo esa categoría y fija criterios más estrictos para los compuestos con efectos psicoactivos",
+   "fecha": "2026-12-15T15:04:43+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/nueva-york-se-convierte-en-la-segunda-ciudad-estadounidense-en-prohibir-la-personalizacion-de-precios-con-ia/",
+   "titulo": "Nueva York se convierte en la segunda ciudad estadounidense en prohibir la personalización de precios con IA",
+   "resumen": "La norma Intro 891, aprobada por el Concejo, impedirá que los comercios ajusten los cobros según navegación, ingresos, ubicación o dispositivos y entrará en vigencia tras no ser vetada",
+   "fecha": "2026-12-15T15:00:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/clima-retrasa-siembra-verano-obliga-agro-modificar-planificacion_1797346742",
+   "titulo": "El clima retrasa siembra de verano y obliga al agro a modificar su planificación",
+   "resumen": "Anapo estima que la campaña tiene cerca del 50% de avance, aunque a mediados de diciembre debería estar más adelantada. La falta de lluvias ha demorado las labores en el este cruceño y el sector advierte que ‘El Súper Niño’ puede complicar el desarrollo agrícola del próximo año.",
+   "fecha": "2026-12-15T14:59:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/mato-descuartizo-y-se-comio-a-su-novia-en-michigan-en-1993-pero-podria-quedar-libre-antes-de-navidad/",
+   "titulo": "Mató, descuartizó y se comió a su novia en Míchigan en 1993, pero podría quedar libre antes de Navidad",
+   "resumen": "Tras tres décadas encarcelado, un tribunal de Battle Creek revisará la condena impuesta a John Ortiz-Kehoe por una resolución sobre jóvenes infractores, pese a la férrea oposición fiscal y de los familiares de Rose Larner",
+   "fecha": "2026-12-15T14:55:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/arce-sale-enmanillado-san-pedro-inspeccion-fondo-indigena_1797346522",
+   "titulo": "Arce y Patty salen enmanillados de la cárcel para una inspección al Fondo Indígena",
+   "resumen": "El expresidente cumplió un año de detención preventiva. Es procesado por presuntas irregularidades cometidas durante su gestión como ministro de Economía de Evo Morales.",
+   "fecha": "2026-12-15T14:55:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/vaca-guzman-siles-consolida-proyeccion-internacional-the-legal-500_1797346140",
+   "titulo": "Vaca Guzmán Siles consolida su proyección internacional en The Legal 500",
+   "resumen": "La firma boliviana integra por segundo año consecutivo el prestigioso ranking internacional, que destaca su experiencia en derecho corporativo y en la resolución de controversias vinculadas con la libre competencia.",
+   "fecha": "2026-12-15T14:49:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/choferes-denuncian-que-el-gobierno-no-cumplio-sus-compromisos-y-advierten-con-reactivar-sus-medidas-de-presion/?utm_source=rss&utm_medium=rss&utm_campaign=choferes-denuncian-que-el-gobierno-no-cumplio-sus-compromisos-y-advierten-con-reactivar-sus-medidas-de-presion",
+   "titulo": "Choferes denuncian que el Gobierno no cumplió sus compromisos y advierten con reactivar sus medidas de presión",
+   "resumen": "Limbert Tancara, dirigente del transporte libre en Bolivia, denunció que el Gobierno sigue sin cumplir su compromiso de modificar el Decreto 5716 – que fija la fórmula para calcular el… The post Choferes denuncian que el Gobierno no cumplió sus compromisos y advierten con reactivar sus medidas de presión first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T14:44:25+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/frio-calor-santa-cruz-lluvias-sensacion-termica-sera-35-c-este-miercoles_1797345574",
+   "titulo": "Del frío al calor en Santa Cruz: tras las lluvias, la sensación térmica será de 35 °C este miércoles",
+   "resumen": "Las precipitaciones persistirán hasta la madrugada del miércoles, cuando comenzarán a retornar los vientos del norte y volverá el calor. En Andrés Ibáñez, se anticipa un calor de 30 °C y una sensación térmica adicional de hasta 5 °C.",
+   "fecha": "2026-12-15T14:39:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/12/donald-trump-anuncio-la-llegada-de-la-familia-del-chef-asesinado-en-nueva-york-a-estados-unidos-para-el-funeral/",
+   "titulo": "Donald Trump anunció la llegada de la familia del chef asesinado en Nueva York a Estados Unidos para el funeral",
+   "resumen": "El mandatario agradeció la colaboración de Xi Jinping para permitir el traslado desde China de los allegados de Jie Cai Liang y exigió reformas en el régimen penal aplicable a menores",
+   "fecha": "2026-12-15T14:35:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-ex-misionero-de-ohio-que-admitio-haber-abusado-de-30-ninos-en-haiti-se-enfrenta-a-la-sentencia-en-un-tribunal-federal/",
+   "titulo": "Un ex misionero de Ohio que admitió haber abusado de 30 niños en Haití se enfrenta a la sentencia en un tribunal federal",
+   "resumen": "Autoridades de Cleveland definirán la condena del acusado, con quien la fiscalía acordó un rango de entre 25 y 33 años de prisión por crímenes cometidos a lo largo de 15 años",
+   "fecha": "2026-12-15T14:33:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/transporte-pesado-exige-gobierno-transparentar-calculo-precio-diesel_1797345085",
+   "titulo": "Volvió a bajar el diésel y el transporte pesado exige al Gobierno transparentar el cálculo del precio",
+   "resumen": "El dirigente Juan Yujra considera insuficiente la reducción de 16 centavos por litro y pide explicar cómo se trasladan las variaciones del mercado internacional al precio final. La ANH sostiene que la tarifa responde a un mecanismo de actualización ordinario",
+   "fecha": "2026-12-15T14:31:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/anez-veo-mucha-soberbia-en-el-gobierno-hay-un-enfrentamiento-con-todos-los-sectores/?utm_source=rss&utm_medium=rss&utm_campaign=anez-veo-mucha-soberbia-en-el-gobierno-hay-un-enfrentamiento-con-todos-los-sectores",
+   "titulo": "Añez: Veo mucha soberbia en el Gobierno, hay un enfrentamiento con todos los sectores",
+   "resumen": "La expresidenta Jeanine Añez afirmó en las últimas horas que ve “mucha soberbia” en el Gobierno de Rodrigo Paz, debido a que “hay un enfrentamiento con todos los sectores”. “Veo… The post Añez: Veo mucha soberbia en el Gobierno, hay un enfrentamiento con todos los sectores first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T14:30:18+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-recluso-asesino-a-una-enfermera-en-una-prision-de-tennessee-y-los-fiscales-pediran-la-pena-de-muerte/",
+   "titulo": "Un recluso asesinó a una enfermera en una prisión de Tennessee y los fiscales pedirán la pena de muerte",
+   "resumen": "Elizabeth Robinson, madre de dos hijos, murió tras el ataque de Sheridan Armstrong, de 47 años, ocurrido el 9 de diciembre en el centro penitenciario South Central, en Clifton",
+   "fecha": "2026-12-15T14:29:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/potos%C3%AD-entre-la-bonanza-minera-y-el-desaf%C3%ADo-de-proteger-sus-espacios-verdes",
+   "titulo": "Potosí, entre la bonanza minera y el desafío de proteger sus espacios verdes",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES En un año de ingresos extraordinarios por regalías mineras, la plataforma ciudadana «Potosí, más que minería» presentó una propuesta de ley para proteger el arbolado urbano y recuperar áreas verdes de Potosí. Sus integrantes denuncian la ocupación de terrenos destinados a esos espacios y cuestionan las dificultades para aplicar las normas municipales vigentes. “En el distrito 8, en la zona Nueva Villa Imperial,…",
+   "fecha": "2026-12-15T14:18:30+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/educacion-dice-que-marco-legal-permite-aplicar-evaluacion-universidades-publicas/202612151017501000537.html",
+   "titulo": "Educación dice que el marco legal no le permite aplicar una evaluación a las universidades públicas",
+   "resumen": "El ministro de Educación Erick Sanjinés afirmó que la normativa vigente no permite a su despacho implementar su sistema de evaluación en las universidades públicas debido al principio de autonomía universitaria. La autoridad planteó, además,...",
+   "fecha": "2026-12-15T14:17:50+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/abb-cambia-postura-confirma-jugara-indirecto_1797344100",
+   "titulo": "ABB deja atrás la amenaza y confirma que jugará el indirecto",
+   "resumen": "El club alteño había condicionado su participación a la salida del presidente de la Comisión de Árbitros de la FBF, tras la polémica en el triunfo de Real Tomayapo. El partido de ida ante Mineros de Potosí se disputará este miércoles, a las 19:00, en el estadio Víctor Agustín Ugarte.",
+   "fecha": "2026-12-15T14:16:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-gobierno-espera-dialogar-con-las-federaciones-del-chapare-para-iniciar-trabajos-de-erradicacion-de-coca/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-espera-dialogar-con-las-federaciones-del-chapare-para-iniciar-trabajos-de-erradicacion-de-coca",
+   "titulo": "El Gobierno espera “dialogar” con las Federaciones del Chapare para iniciar trabajos de erradicación de coca",
+   "resumen": "El Gobierno espera poder dialogar con las federaciones del Chapare cochabambino, región en la que el expresidente Evo Morales está atrincherado para evitar su aprehensión, para definir cuando iniciarán los… The post El Gobierno espera “dialogar” con las Federaciones del Chapare para iniciar trabajos de erradicación de coca first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T14:12:38+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/california-abre-el-mayor-paso-de-fauna-del-mundo-sobre-una-autopista-de-los-angeles/",
+   "titulo": "California abre el mayor paso de fauna del mundo sobre una autopista de Los Ángeles",
+   "resumen": "La estructura conecta hábitats separados por diez carriles y ofrece una ruta segura para pumas, coyotes, linces y otras especies en Agoura Hills",
+   "fecha": "2026-12-15T14:12:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/samuel-pide-estrategia-contra-el-crimen-nuestra-sociedad-ha-sido-penetrada-por-el",
+   "titulo": "Samuel pide estrategia contra el crimen: \"nuestra sociedad ha sido penetrada por el narcotráfico\"",
+   "resumen": "El empresario y político Samuel Doria Medina advirtió sobre el avance del narcotráfico y el crimen organizado en Bolivia y pidió impulsar una estrategia nacional para enfrentar la inseguridad, al considerar que la sociedad boliviana ha sido penetrada por estas actividades ilícitas. A través de una publicación en redes sociales, Doria Medina manifestó su preocupación por la frecuencia con la que los ciudadanos, particularmente en Santa Cruz,…",
+   "fecha": "2026-12-15T14:09:00+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/policia-investiga-ataque-armado-empresario-hija-urubo/202612151004461000535.html",
+   "titulo": "Policía investiga ataque armado contra el empresario y su hija en el Urubó",
+   "resumen": "La Policía Boliviana en Santa Cruz investiga un ataque armado contra el presidente del club Guabirá, Rafael Paz, y su hija, ocurrido la noche del lunes en la zona del Urubó. Según imágenes difundidas, cinco sujetos armados descienden de un...",
+   "fecha": "2026-12-15T14:04:46+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/chuquisaca-intensa-granizada-alcala-afecta-cultivos-viviendas-animales/202612151002201000533.html",
+   "titulo": "Chuquisaca: Una intensa granizada en Alcalá afecta cultivos, viviendas y animales",
+   "resumen": "Una intensa granizada se suscitó este lunes en el municipio de Alcalá, ubicado en el departamento de Chuquisaca, que afectó los cultivos y animales; además, causó daños a las viviendas y vehículos. “El municipio de Alcalá atraviesa momentos...",
+   "fecha": "2026-12-15T14:02:20+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/santa-cruz-beni-cochabamba-tendran-lluvias-intensas-senamhi_1797343311",
+   "titulo": "Santa Cruz, Beni y Cochabamba tendrán las lluvias más intensas, según el Senamhi",
+   "resumen": "El aviso meteorológico estará vigente hasta el miércoles 16 de diciembre y contempla a seis departamentos del país, con precipitaciones acumuladas de hasta 90 milímetros en algunas zonas.",
+   "fecha": "2026-12-15T14:01:51+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/el-igf-ingresa-en-el-debate-del-senado-este-martes-cuando-se-analice-la-ley-de-inversiones-DB25532331",
    "titulo": "El IGF ingresa en el debate del Senado este martes, cuando se analice la Ley de Inversiones",
@@ -481,6 +775,13 @@
    "titulo": "El empresario Rafael Paz Aguilera fue víctima de un intento de secuestro frustrado, confirma su familia",
    "resumen": "El comunicado fue difundido después del ataque armado registrado en la zona del Urubó, en Porongo. Su familia pidió prudencia mientras avanzan las investigaciones.",
    "fecha": "2026-12-15T10:55:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/indignacion-pueblo-oklahoma-uso-pistola-taser-mujer-70-anos-control-trafico_1797332146",
+   "titulo": "La indignación en un pueblo de Oklahoma por el uso de una pistola táser contra una mujer de 70 años durante un control de tráfico",
+   "resumen": "Las imágenes grabadas por la cámara corporal del agente se han vuelto virales.",
+   "fecha": "2026-12-15T10:55:46+00:00",
    "medio": "El Deber"
   },
   {
@@ -1636,13 +1937,6 @@
    "titulo": "Sargento se encuentra estable luego de sufrir quemaduras al salvar a dos niños de la violencia familiar",
    "resumen": "El sargento de la Policía, José Trujillo, se encuentra estable tras sufrir quemaduras en un tercio del cuerpo cuando arriesgó su vida para salvar a dos niños que eran agredidos por su padre. El hecho ocurrió el viernes aproximadamente a las 10 de la mañana en el barrio 10 de Noviembre, Ivirgarzama Cochabamba. \"Dentro de la valoración médica que se ha realizado, él presenta quemaduras en los brazos, así mismo en las piernas, pero la salud del…",
    "fecha": "2026-12-12T17:01:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/samuel-reconoce-que-un-cometi%C3%B3-errores-por-%E2%80%9Cmalas-alianzas%E2%80%9D-y-apoyar-%E2%80%9Cgobernantes-que-luego",
-   "titulo": "Samuel reconoce que UN cometió errores por “malas alianzas” y apoyar a “gobernantes que luego decepcionaron”",
-   "resumen": "A tiempo de conmemorar el 23 aniversario de Unidad Nacional (UN), Samuel Doria Medina reconoció este sábado que cometieron algunos errores sobre todo por hacer \"malas alianzas\" y \"dar apoyos a gobernantes que luego decepcionaron\". El líder de UN hace poco decidió dejar el apoyo al Gobierno de Rodrigo Paz debido a la demora en los cambios estructurales que necesitaba el país, sobre todo en lo económico. Samuel alertó que más rápido avanzaba la…",
-   "fecha": "2026-12-12T14:29:59+00:00",
    "medio": "Erbol"
   }
  ]
