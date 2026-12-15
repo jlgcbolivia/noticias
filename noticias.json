@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T10:08:42.569092+00:00",
+ "actualizado": "2026-12-15T11:48:38.880144+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,132 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/el-impuesto-a-las-grandes-fortunas-ingresa-en-el-debate-del-senado-este-martes-cuando-se-analice-la-ley-de-inversiones-DB25532331",
+   "titulo": "El Impuesto a las Grandes Fortunas ingresa en el debate del Senado este martes, cuando se analice la Ley de Inversiones",
+   "resumen": "Se prevé que en la sesión de este martes se considere la Ley de Inversiones, que se aprobó la semana pasada en la Cámara de Diputados y se incluya un acápite...",
+   "fecha": "2026-12-15T11:48:38.880144+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/policia-despliega-operativo-en-busca-de-los-pistoleros-que-atacaron-a-rafael-paz-y-su-hija-CB25531506",
+   "titulo": "Policía despliega operativo en busca de los pistoleros que atacaron a Rafael Paz y su hija",
+   "resumen": "Efectivos del grupo Delta rastrillaron toda la madrugada la zona del Urubó, interceptando personas, verificando identidades y revisando si portaban armas, tr...",
+   "fecha": "2026-12-15T11:48:38.880144+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-paz-dockweiler-denuncia-un-puente-a-la-nada-y-anuncia-imputacion-contra-arias-por-la-obra-en-mallasa-FB25532061",
+   "titulo": "La Paz: Dockweiler denuncia un “puente a la nada” y anuncia imputación contra Arias por la obra en Mallasa",
+   "resumen": "Según el alcalde de La Paz, César Dockweiler, la Fiscalía también solicitó la aplicación de medidas cautelares, incluida la detención preventiva de los imput...",
+   "fecha": "2026-12-15T11:48:38.880144+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/avengers-doomsday-y-dune-3-superan-los-100-millones-de-dolares-en-preventa-mundial-DB25531626",
+   "titulo": "‘Avengers: Doomsday’ y ‘Dune 3’ superan los 100 millones de dólares en preventa mundial",
+   "resumen": "‘Avengers: Doomsday’ y ‘Dune 3’ superan los 100 millones de dólares en preventa global en AMC Theaters, consolidándose como los estrenos más exitosos de la t...",
+   "fecha": "2026-12-15T11:48:38.880144+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/corea-del-norte-anuncia-refuerzo-de-su-capacidad-nuclear-debido-a-amenazas-BB25531132",
+   "titulo": "Corea del Norte anuncia refuerzo de su capacidad nuclear debido a amenazas",
+   "resumen": "El anuncio se produce luego que el país acusara a Tokio de buscar ampliar su capacidad de ataque preventivo y dijera que designaría instalaciones japonesas c...",
+   "fecha": "2026-12-15T11:48:38.880144+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/organizaciones-alertan-que-anteproyecto-de-ley-073-puede-amedrentar-v%C3%ADctimas-y-afectar-al",
+   "titulo": "Organizaciones alertan que anteproyecto de ley 073 puede amedrentar víctimas y afectar al periodismo",
+   "resumen": "Iván Ramos - Periodismo que Cuenta Representantes del Centro Juana Azurduy, Gregoria Apaza y Católicas por el Derecho a Decidir cuestionan el anteproyecto de ley 073, que plantea sanciones por denuncias falsas de violencia. Advierten que puede desalentar a las víctimas, dificultar la demostración de agresiones psicológicas y afectar el trabajo de periodistas y medios de comunicación. Martha Noya, directora del Centro Juana Azurduy de Sucre,…",
+   "fecha": "2026-12-15T11:45:13+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/asesinatos-encargo-reavivan-violencia-fronteriza-san-matias_1797334885",
+   "titulo": "Asesinatos por encargo reavivan la violencia en fronteriza San Matías",
+   "resumen": "La Policía investiga la posible participación de integrantes de organizaciones criminales brasileñas. Una de las víctimas era un hombre de 80 años. Los ataques tuvieron lugar la noche del 13 de diciembre",
+   "fecha": "2026-12-15T11:41:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-puede-captar-us-600-millones-ano-conservar-naturaleza_1797334527",
+   "titulo": "Bolivia puede captar hasta $us 600 millones al año por conservar la naturaleza",
+   "resumen": "Dos proyectos de ley ingresan al debate en el Senado. La Cámara Forestal destaca el potencial económico de los bosques, mientras las iniciativas contemplan garantías territoriales y mecanismos de distribución de beneficio a los pueblos indígenas",
+   "fecha": "2026-12-15T11:35:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/agro-cruceno-crece-23-genera-divisas-advierte-riesgos-2027-super-nino_1797334221",
+   "titulo": "El agro cruceño crece un 23%, genera divisas y advierte riesgos en 2027 por el Súper Niño",
+   "resumen": "Anapo destacó la producción alcanzada en la campaña de verano y de invierno, además de exportar divisas en 1.141 millones de dólares hasta octubre. Demandaron exportar",
+   "fecha": "2026-12-15T11:30:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/conductores-generan-alto-riesgo-accidentes-giros-indebidos-avenidas_1797333783",
+   "titulo": "Conductores generan alto riesgo de accidentes por giros indebidos en avenidas",
+   "resumen": "Pese a la señalización y la presencia de cámaras de vigilancia, varios motorizados realizan maniobras prohibidas. La Alcaldía cruceña anunció que iniciará campañas de concientización en tres intersecciones. Un experto plantea aplicar fotomultas",
+   "fecha": "2026-12-15T11:23:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/condenaron-a-20-anos-a-un-agresor-sexual-capturado-cuando-navegaba-hacia-cuba-tras-escapar-de-florida/",
+   "titulo": "Condenaron a 20 años a un agresor sexual capturado cuando navegaba hacia Cuba tras escapar de Florida",
+   "resumen": "Worden Leland Bourn, de 63 años, fue sentenciado por cuatro incumplimientos del registro de delincuentes sexuales luego de ser localizado en aguas extranjeras y repatriado a Estados Unidos para enfrentar la justicia",
+   "fecha": "2026-12-15T11:22:35+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/arrestan-a-tres-hombres-en-los-angeles-por-intentar-silenciar-a-tiros-al-cabecilla-de-un-megafraude-de-usd-93-millones-con-creditos-fiscales-del-covid-19/",
+   "titulo": "Arrestan a tres hombres en Los Ángeles por intentar silenciar a tiros al cabecilla de un megafraude de USD 93 millones con créditos fiscales del COVID-19",
+   "resumen": "La Fiscalía Federal de California imputó a cinco sospechosos por conspirar para atacar a Kristerpher Turner y frenar su cooperación con el IRS. La víctima sobrevivió a la emboscada ocurrida en un estacionamiento de Gardena en 2023, pero sufrió una parálisis",
+   "fecha": "2026-12-15T11:16:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/adva-lavie-la-exmodelo-acusada-de-robar-a-hombres-ricos-con-apps-de-citas-fue-condenada-a-cuatro-anos-de-prision/",
+   "titulo": "Adva Lavie, la exmodelo acusada de robar a hombres ricos con apps de citas, fue condenada a cuatro años de prisión",
+   "resumen": "La mujer de 29 años aceptó un acuerdo judicial en Los Ángeles por cuatro cargos graves; además, mantiene una causa pendiente en el condado de Riverside",
+   "fecha": "2026-12-15T11:03:09+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/empresario-rafael-paz-aguilera-fue-victima-intento-secuestro-frustrado-confirma-familia_1797332155",
+   "titulo": "El empresario Rafael Paz Aguilera fue víctima de un intento de secuestro frustrado, confirma su familia",
+   "resumen": "El comunicado fue difundido después del ataque armado registrado en la zona del Urubó, en Porongo. Su familia pidió prudencia mientras avanzan las investigaciones.",
+   "fecha": "2026-12-15T10:55:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/dos-aviones-chocaron-en-tierra-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-heridos/",
+   "titulo": "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heridos",
+   "resumen": "Las colas del vuelo LY008 de El Al y el vuelo 5264 de Endeavor Air hicieron contacto en una zona de operaciones terrestres del aeropuerto John F. Kennedy pasada la medianoche del martes",
+   "fecha": "2026-12-15T10:48:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/una-medica-de-los-angeles-fue-declarada-culpable-por-fraude-millonario-a-medicare-se-fugo-a-espana-y-la-extraditaron/",
+   "titulo": "Una médica de Los Ángeles fue declarada culpable por fraude millonario a Medicare, se fugó a España y la extraditaron para cumplir condena",
+   "resumen": "Lilit Gagikovna Baltaian, una doctora de 61 años, había sido sentenciada en su ausencia a 54 meses por extorsión al programa de salud y quedó detenida tras comparecer ante un tribunal federal",
+   "fecha": "2026-12-15T10:31:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/seis-dias-despues-ultima-actualizacion-diesel-vuelve-bajar-fija-bs-17-67-litro_1797330605",
+   "titulo": "Seis días después de la última actualización, el diésel vuelve a bajar y se fija en Bs 17,67 por litro",
+   "resumen": "La ANH anunció una reducción de Bs 0,16 respecto a la anterior actualización. El nuevo precio entra en vigencia desde las 00:00 de este martes 15 de diciembre.",
+   "fecha": "2026-12-15T10:30:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/anh-baja-precio-diesel-bs-1767-litro/202612150616211000527.html",
+   "titulo": "La ANH baja el precio del diésel a Bs 17,67 por litro",
+   "resumen": "La nueva tarifa rige desde este martes 15 de diciembre y representa una reducción de 16 centavos respecto al precio establecido el 10 de diciembre.",
+   "fecha": "2026-12-15T10:16:21+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/familia-de-rafael-paz-aguilera-denuncia-que-atentado-fue-un-intento-de-secuestro-PA25528632",
    "titulo": "Familia de Rafael Paz Aguilera denuncia que atentado fue un “intento de secuestro”",
