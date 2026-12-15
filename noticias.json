@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T19:34:34.003055+00:00",
+ "actualizado": "2026-12-15T21:21:11.217652+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,227 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-posesiona-a-pablo-camacho-como-nuevo-ministro-de-trabajo-MG25543953",
+   "titulo": "Rodrigo Paz posesiona a Pablo Camacho como nuevo ministro de Trabajo",
+   "resumen": "Se trata de la tercera autoridad a la cabeza de esta cartera en la era de Rodrigo Paz, quien asumirá el cargo que dejó vacante Williams Bascopé tras una sali...",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/gobierno-envio-al-legislativo-un-proyecto-de-ley-para-eliminar-el-impuesto-a-las-fortunas-dice-el-presidente-del-senado-LG25542669",
+   "titulo": "Gobierno envió al legislativo un proyecto de ley para eliminar el Impuesto a las Fortunas, dice el presidente del Senado",
+   "resumen": "El presidente del Senado, Diego Ávila, informó que el Ejecutivo remitió un proyecto de ley para abrogar el IGF. El documento está en la Comisión de Planifica...",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/estas-son-10-recomendaciones-de-la-banca-para-evitar-estafas-digitales-HG25543567",
+   "titulo": "Estas son 10 recomendaciones de la banca para evitar estafas digitales",
+   "resumen": "El secretario ejecutivo de Asoban pidió a los consumidores financieros extremar los cuidados al utilizar sus dispositivos móviles, proteger sus credenciales ...",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/el-grupo-armado-que-ataco-la-clinica-es-el-mismo-que-atento-contra-el-empresario-esto-dice-la-fiscalia-KG25542338",
+   "titulo": "¿El grupo armado que atacó la clínica es el mismo que atentó contra el empresario? Esto dice la Fiscalía",
+   "resumen": "La Fiscalía investiga como tentativa de asesinato el ataque al empresario ocurrido la noche de este lunes",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/asoban-advierte-que-los-usuarios-son-el-eslabon-mas-vulnerable-frente-a-las-estafas-digitales-KG25543229",
+   "titulo": "Asoban advierte que los usuarios son el eslabón más vulnerable frente a las estafas digitales",
+   "resumen": "Desde la institución señalaron que los ciberdelincuentes buscan acceder a cuentas bancarias mediante engaños y enlaces fraudulentos, por lo que piden a los u...",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senadora-de-sumate-las-cinco-fuerzas-politicas-estamos-dispuestas-a-apoyar-la-eliminacion-del-igf-MG25541793",
+   "titulo": "Senadora de Súmate: “Las cinco fuerzas políticas estamos dispuestas a apoyar la eliminación del IGF”",
+   "resumen": "La senadora Claudia Mallón señaló que, si la norma es observada, deberá ser devuelta a la Cámara de Diputados para su revisión y corrección antes de retornar...",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/el-tigre-se-medira-con-grandes-equipos-del-futbol-sudamericano-en-uruguay-KG25543119",
+   "titulo": "El Tigre se medirá con grandes equipos del fútbol sudamericano en Uruguay",
+   "resumen": "The Strongest disputará un torneo amistoso de pretemporada en Uruguay, del 7 al 17 de enero de 2027. La denominada ‘Serie Río de La Plata’ contará con la participación de grandes clubes sudamericanos y será una buena oportunidad para que los equipos continúen con su preparación de cara a la próxima ...",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/bolivar-termina-la-temporada-en-el-puesto-21-del-ranking-de-la-conmebol-JG25542920",
+   "titulo": "Bolívar termina la temporada en el puesto 21 del ranking de la Conmebol",
+   "resumen": "La Confederación Sudamericana de Fútbol (Conmebol) dio a conocer su ranking de clubes para iniciar la temporada 2027 con la presencia de Bolívar en el top-30, siendo la academia paceña el único equipo boliviano en la clasificación. El cuadro celeste, que hizo una aceptable temporada en el plano inte...",
+   "fecha": "2026-12-15T21:21:11.217652+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/el-concejo-de-la-paz-modifica-la-ley-de-alivio-tributario-y-ahora-el-beneficio-tendra-un-tope-de-bs-125-000/?utm_source=rss&utm_medium=rss&utm_campaign=el-concejo-de-la-paz-modifica-la-ley-de-alivio-tributario-y-ahora-el-beneficio-tendra-un-tope-de-bs-125-000",
+   "titulo": "El Concejo de La Paz modifica la Ley de Alivio Tributario y ahora el beneficio tendrá un tope de Bs 125.000",
+   "resumen": "El Concejo Municipal de La Paz aprobó este martes 15 de diciembre el informe de la Comisión de Desarrollo Económico tras incorporar parte de las observaciones presentadas por el alcalde… The post El Concejo de La Paz modifica la Ley de Alivio Tributario y ahora el beneficio tendrá un tope de Bs 125.000 first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T21:20:13+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/caso-riquer-avis-pareja-va-prision-seis-meses-amigo-recibe-detencion-domiciliaria/202612151714121000551.html",
+   "titulo": "Caso Riquer Avis: su pareja va a prisión por seis meses y su amigo recibe detención domiciliaria",
+   "resumen": "La Fiscalía investiga el hecho como asesinato. La víctima, de 41 años, murió por heridas provocadas con un arma blanca. Los dos investigados compartían con él antes de que se produjera una riña.",
+   "fecha": "2026-12-15T21:14:12+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/caso-aisem-quiroga-pidio-postergar-su-declaracion-el-tata-quispe-le-ofrece-garantias-para-asistir-como-testigo/?utm_source=rss&utm_medium=rss&utm_campaign=caso-aisem-quiroga-pidio-postergar-su-declaracion-el-tata-quispe-le-ofrece-garantias-para-asistir-como-testigo",
+   "titulo": "Caso Aisem: Quiroga pidió postergar su declaración; el ‘Tata’ Quispe le ofrece garantías para asistir como testigo",
+   "resumen": "La exdirectora de la Agencia de Infraestructura en Salud y Equipamiento Médico (AISEM), Daniela Quiroga, no asistió a declarar, en calidad de testigo, por el caso de presuntas presiones legislativas… The post Caso Aisem: Quiroga pidió postergar su declaración; el ‘Tata’ Quispe le ofrece garantías para asistir como testigo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T21:06:38+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/consejo-magistratura-instala-sala-plena-definir-situacion-carlos-spencer_1797368528",
+   "titulo": "El Consejo de la Magistratura instala Sala Plena para definir la situación de Carlos Spencer",
+   "resumen": "La sesión fue convocada por el decano de la institución, Manuel Baptista, y comenzó a las 10:00 con la participación de la consejera Gabriela Araoz",
+   "fecha": "2026-12-15T21:02:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/1-de-cada-3-compradores-deja-que-la-ia-elija-o-complete-sus-compras-navidenas/",
+   "titulo": "1 de cada 3 compradores deja que la IA elija o complete sus compras navideñas",
+   "resumen": "Una encuesta realizada entre casi 2.000 adultos de Estados Unidos reveló que estas herramientas dejaron de limitarse a sugerir regalos y hoy avanzan hasta la instancia de pago, con autorización del usuario",
+   "fecha": "2026-12-15T21:00:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/bid-aprueba-credito-us-400-millones-proteger-consumo-gas-bolivia_1797368141",
+   "titulo": "BID aprueba crédito de $us 400 millones para proteger el consumo de gas en Bolivia",
+   "resumen": "El financiamiento busca garantizar el acceso al GLP mediante un bono por familia al momento de la compra. El programa prevé beneficiar a cerca de 2,1 millones de hogares",
+   "fecha": "2026-12-15T20:55:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/dos-abogados-y-un-bufete-de-texas-fueron-acusados-de-fraude-por-reclamos-del-huracan-ida-en-luisiana/",
+   "titulo": "Dos abogados y un bufete de Texas fueron acusados de fraude por reclamos del huracán Ida en Luisiana",
+   "resumen": "Según los fiscales, enviaron al menos 856 cartas a aseguradoras en nombre de dueños de casas que nunca los contrataron. El cargo más grave prevé hasta 30 años de cárcel",
+   "fecha": "2026-12-15T20:48:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/anapo-pide-ajustar-proyecto-de-ley-para-que-inversiones-productivas-se-reconozcan-como",
+   "titulo": "Anapo pide ajustar proyecto de ley para que inversiones productivas se reconozcan como cumplimiento de la FES",
+   "resumen": "La Asociación de Productores de Oleaginosas y Trigo (Anapo) pidió a la Cámara de Senadores modificar el proyecto de Ley de Inversiones para incorporar un artículo que vaya en beneficio del sector productivo respecto a la Función Económica Social (FES). La propuesta contempla el reconocimiento de las inversiones productivas agropecuarias como parte del cumplimiento de la FES, que es requisito que condiciona la conservación del derecho propietario…",
+   "fecha": "2026-12-15T20:47:12+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/nueve-dias-despues-de-la-renuncia-de-bascope-paz-posesiona-a-pablo-camacho-como-ministro-de-trabajo/?utm_source=rss&utm_medium=rss&utm_campaign=nueve-dias-despues-de-la-renuncia-de-bascope-paz-posesiona-a-pablo-camacho-como-ministro-de-trabajo",
+   "titulo": "Nueve días después de la renuncia de Bascopé, Paz posesiona a Pablo Camacho como Ministro de Trabajo",
+   "resumen": "Bolivia estuvo 9 días sin un Ministro de Trabajo, tras la renuncia de William Bascopé. Finalmente, este martes, el presidente del Estado, Rodrigo Paz, posesionó a Pablo Camacho para ocupar… The post Nueve días después de la renuncia de Bascopé, Paz posesiona a Pablo Camacho como Ministro de Trabajo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T20:44:35+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/asoban-vulnero-seguridad-bancos-hechos-delictivos-son-casos-aislados/202612151641381000549.html",
+   "titulo": "Asoban: No se vulneró la seguridad de los bancos y hechos delictivos son casos aislados",
+   "resumen": "En medio de denuncias, el secretario ejecutivo de la Asociación de Bancos Privados de Bolivia (ASOBAN), Nelson Villalobos, aseguró este martes que no se ha vulnerado el sistema de los bancos y calificó de hechos aislados las denuncias sobre robos...",
+   "fecha": "2026-12-15T20:41:38+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-tiene-24-horas-pagar-henry-vaca-evitar-sancion-deportiva_1797367108",
+   "titulo": "Oriente Petrolero tiene 24 horas para pagar a Henry Vaca y evitar una sanción deportiva",
+   "resumen": "El Tribunal de Disciplina Deportiva de la FBF rechazó el incidente presentado por el club refinero, que buscaba postergar la aplicación de las medidas disciplinarias. La institución deberá cancelar USD 15.000 y Bs 210.000 en un plazo excepcional de 24 horas. Si no cumple, se expone a una prohibición de inscribir jugadores y a la quita de tres puntos.",
+   "fecha": "2026-12-15T20:38:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/pablo-camacho-exdirigente-industriales-asume-ministerio-trabajo-plantea-reducir-costo-formalidad_1797367040",
+   "titulo": "Pablo Camacho, exdirigente de los industriales, asume el Ministerio de Trabajo y plantea reducir el costo de la formalidad",
+   "resumen": "El nuevo ministro fue presidente de la Cámara Nacional de Industrias y director de la OFEP. Anunció una gestión orientada a digitalizar los trámites laborales, simplificar las normas y promover el empleo formal. Rodrigo Paz sostuvo que Bolivia necesita abaratar los costos para formalizar empresas y contratar trabajadores",
+   "fecha": "2026-12-15T20:37:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/pablo-camacho-es-posesionado-como-nuevo-ministro-trabajo/202612151632251000547.html",
+   "titulo": "Pablo Camacho es posesionado como ministro de Trabajo",
+   "resumen": "El presidente Rodrigo Paz posesionó este martes a Pablo Camacho García como nuevo ministro de Trabajo, luego de más de una semana de permanecer vacante el cargo tras la renuncia de Williams Bascopé, quien dejó el puesto en medio de la polémica desatada por sus declaraciones sobre las mujeres.",
+   "fecha": "2026-12-15T20:32:25+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/exrepresentante-empresarial-pablo-camacho-es-posesionado-como-nuevo-ministro-de-trabajo",
+   "titulo": "Exrepresentante empresarial Pablo Camacho es posesionado como nuevo ministro de Trabajo",
+   "resumen": "El presidente Rodrigo Paz posesionó este martes a Pablo Camacho García como nuevo ministro de Trabajo, más de una semana después de la renuncia de Williams Bascopé, quien dejó el cargo tras la polémica generada por sus declaraciones sobre las mujeres. Durante su primer discurso, Camacho planteó modernizar esa cartera de Estado mediante plataformas digitales, trámites sencillos y transparentes, además de establecer reglas claras para trabajadores…",
+   "fecha": "2026-12-15T20:24:03+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/richet-gomez-deja-always-ready-suma-proyecto-bolivar-2027_1797366179",
+   "titulo": "Richet Gómez deja Always Ready y se suma al proyecto de Bolívar para 2027",
+   "resumen": "El defensor nacional llegó a un acuerdo con la Academia paceña para reforzar su plantel de cara a la próxima temporada.",
+   "fecha": "2026-12-15T20:22:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/arrestaron-en-nueva-york-a-un-financista-acusado-de-estafar-mas-de-usd-400-millones-con-edificios-de-manhattan/",
+   "titulo": "Arrestaron en Nueva York a un financista acusado de estafar más de USD 400 millones con edificios de Manhattan",
+   "resumen": "La acusación federal describe sobornos a empleados de los inversores, firmas falsificadas y un rascacielos de la Quinta Avenida que atrajo USD 245 millones",
+   "fecha": "2026-12-15T20:22:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-martes-15-de-diciembre-de-2026%f0%9f%94%b4/",
+   "titulo": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴",
+   "resumen": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
+   "fecha": "2026-12-15T20:14:31+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-despliega-militares-policias-oruro-santa-cruz-dos-ataques-armados_1797365609",
+   "titulo": "Gobierno despliega a militares y policías en Oruro y Santa Cruz tras dos ataques armados",
+   "resumen": "El ministro Marco Antonio Oviedo anunció operativos conjuntos, controles en carreteras y movilización de fuerzas especiales en Challapata y Porongo",
+   "fecha": "2026-12-15T20:13:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-soldado-que-aposto-en-polymarket-a-la-captura-de-maduro-dijo-ante-el-jurado-que-no-sabia-que-era-ilegal/",
+   "titulo": "El soldado que apostó en Polymarket a la captura de Maduro dijo ante el jurado que no sabía que era ilegal",
+   "resumen": "Gannon Van Dyke declaró que sus operaciones no incumplieron acuerdos de confidencialidad, mientras la fiscalía sostiene que usó datos militares reservados para ganar más de USD 400.000",
+   "fecha": "2026-12-15T19:58:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/banca-afirma-que-su-servicio-es-seguro-y-la-gente-veces-peca-de-inocencia-ante-enga%C3%B1os",
+   "titulo": "Banca afirma que su servicio es seguro y \"la gente a veces peca de inocencia\" ante engaños digitales",
+   "resumen": "La Asociación de Bancos Privados de Bolivia (Asoban) afirmó que los servicios financieros digitales bancarios funcionan en entornos altamente seguros y atribuyó los recientes fraudes digitales a descuidos e inocencia de los usuarios, quienes entregan información confidencial o acceden a enlaces fraudulentos que permiten a los delincuentes tomar control de sus cuentas.",
+   "fecha": "2026-12-15T19:56:36+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/industriales-piden-al-legislativo-no-derogar-la-exencion-de-aranceles-e-iva-a-bienes-de-capital-aprobada-en-julio/?utm_source=rss&utm_medium=rss&utm_campaign=industriales-piden-al-legislativo-no-derogar-la-exencion-de-aranceles-e-iva-a-bienes-de-capital-aprobada-en-julio",
+   "titulo": "Industriales piden al Legislativo no derogar la exención de aranceles e IVA a bienes de capital aprobada en julio",
+   "resumen": "La Cámara Nacional de Industrias (CNI) expresó su preocupación por uno de los incisos de la Disposición Derogatoria y Abrogatoria Única del proyecto de Ley del Presupuesto General del Estado… The post Industriales piden al Legislativo no derogar la exención de aranceles e IVA a bienes de capital aprobada en julio first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T19:53:35+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/cochabamba-reportan-deceso-nina-dos-anos-multiples-golpes_1797364320",
+   "titulo": "Cochabamba: reportan el deceso de una niña de dos años por múltiples golpes",
+   "resumen": "El reporte señala que la menor desapareció del pasillo del establecimiento de salud, donde se encontraba internada, por lo que se activaron las investigaciones correspondientes para dar con su paradero",
+   "fecha": "2026-12-15T19:52:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-bid-aprueba-nuevo-credito-de-us-400-millones-para-proteger-el-consumo-energetico-de-hogares-vulnerables-en-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=el-bid-aprueba-nuevo-credito-de-us-400-millones-para-proteger-el-consumo-energetico-de-hogares-vulnerables-en-bolivia",
+   "titulo": "El BID aprueba nuevo crédito de $us 400 millones para “proteger el consumo energético de hogares vulnerables en Bolivia”",
+   "resumen": "El Directorio Ejecutivo del Banco Interamericano de Desarrollo (BID) aprobó un préstamo de inversión específica (ESP) de $us 400 millones para preservar el consumo energético de los hogares vulnerables en… The post El BID aprueba nuevo crédito de $us 400 millones para “proteger el consumo energético de hogares vulnerables en Bolivia” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T19:36:28+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/senado-instala-sesion-a-la-espera-de-un-informe-de-comision-sobre-la-ley-de-inversiones-BG25541642",
    "titulo": "Senado instala sesión a la espera de un informe de comisión sobre la Ley de inversiones",
@@ -79,10 +296,17 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/trump-admitio-en-el-g20-que-no-tiene-buena-relacion-con-algunos-lideres-no-los-respeto-ni-lo-mas-minimo/",
-   "titulo": "Trump admitió en el G20 que no tiene buena relación con algunos líderes: “No los respeto ni lo más mínimo”",
+   "titulo": "Trump admitió en el G20 que no tiene buena relación con algunos líderes: “No los respeto ni en lo más mínimo”",
    "resumen": "Durante una cena en su residencia de Mar-a-Lago, el mandatario estadounidense elogió a la mayoría de los asistentes y destacó especialmente al canciller alemán Friedrich Merz por sus críticas a Vladimir Putin",
    "fecha": "2026-12-15T19:31:27+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/canciller-uruguayo-destaca-ventaja-pais-canalizar-exportaciones-bolivia-paraguay_1797362987",
+   "titulo": "Canciller uruguayo destaca ventaja de su país para canalizar exportaciones de Bolivia y Paraguay",
+   "resumen": "Así lo indicó a la prensa un día después de que el presidente de Bolivia, Rodrigo Paz; su homólogo uruguayo, Yamandú Orsi, y el vicepresidente de Paraguay, Antonio Barrios, acordaran avanzar en acciones \"concretas\" para el desarrollo de la hidrovía Paraguay-Paraná mediante el aumento de carga, en el marco de una reunión de la plataforma Urupabol, que asocia a estos tres países",
+   "fecha": "2026-12-15T19:29:47+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-departamento-de-trabajo-suspendio-las-solicitudes-de-green-card-de-kroger-por-una-investigacion-laboral/",
@@ -97,6 +321,13 @@
    "resumen": "El proyecto ya superó al Senado, pero su avance en la Cámara depende del tratamiento del paquete de defensa al que fue incorporado",
    "fecha": "2026-12-15T19:27:02+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/oruro/oruro-joven-recupera-bebe-fue-vendida-tiktok_1797361808",
+   "titulo": "Oruro: una joven recupera a su bebé que fue vendida por TikTok",
+   "resumen": "La compradora ofreció a la madre hacerse cargo de su último mes de gestación y ayudarla a dar a luz, luego se quedó con la bebé, pero la madre intentó recuperar a su hija y se lo negaron. El caso fue denunciado en la Policía y se logró su rescate",
+   "fecha": "2026-12-15T19:10:08+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/te-puede-interesar/farmacorp-amarket-farmacias-dr-osvaldo-llevan-domingos-ahorro-clientes-junto-yape_1797361470",
@@ -125,6 +356,13 @@
    "resumen": "Autoridades regulatorias ordenaron poner bajo cuarentena sus productos estériles; además, remitieron el expediente al fiscal general para revisar posibles irregularidades sanitarias y administrativas",
    "fecha": "2026-12-15T18:51:19+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/exdirectora-aisem-pide-suspender-declaracion-cuestiona-citacion-fiscal-receso-judicial_1797360576",
+   "titulo": "Ex directora de la Aisem pide suspender su declaración y cuestiona citación fiscal durante el receso judicial",
+   "resumen": "La exdirectora alegó un impedimento físico por motivos de salud para no comparecer este martes ante la Fiscalía. En un memorial también observó la legalidad de las actuaciones investigativas y advirtió que la citación bajo amenaza de aprehensión vulnera sus garantías constitucionales.",
+   "fecha": "2026-12-15T18:49:36+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/roca-quiere-avion-exclusivo-futbol-boliviano-proyecta-nueva-copa-cruzair_1797360217",
@@ -188,6 +426,13 @@
    "resumen": "El frustrado intento de secuestro del empresario Rafael Paz Aguilera generó una serie de pronunciamientos de autoridades departamentales y dirigentes cívicos de Santa Cruz, quienes demandaron acciones concretas contra la creciente criminalidad.",
    "fecha": "2026-12-15T17:56:54+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261215/arce-patty-son-trasladados-instalaciones-del-fondo-indigena-inspeccion",
+   "titulo": "Arce y Patty son trasladados a instalaciones del Fondo Indígena para una inspección ocular",
+   "resumen": "El expresidente Luis Arce y la exdiputada Lidia Patty paticiparon este martes de una inspección técnica ocular, ordenada por la Fiscalía, en el marco de las investigaciones por el caso Fondo Indígena. El pasado 8 de diciembre, el viceministro de Transparencia, Yamil García, reveló que la exministra de Desarrollo Rural y Tierras, Nemesia Achacollo, ofertó propiedades por casi cuatro millones de dólares en la ciudad de Santa Cruz.",
+   "fecha": "2026-12-15T17:43:28+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/economia/anuncian-construccion-132-viviendas-sociales-bs-40-millones-pavimentacion_1797356322",
@@ -258,6 +503,13 @@
    "resumen": "El presidente Rodrigo Paz afirmó que su Gobierno está haciendo “magia” para multiplicar los recursos que recibió y ejecutar obras en el país. Durante un acto en Warnes, Santa Cruz, destacó las inversiones destinadas al municipio y sostuvo que, pese a las limitaciones económicas, se están impulsando proyectos. “Estamos haciendo de lo poquito que nos han dejado, lo estamos multiplicando, como los panes. Dios multiplicó panes, multiplicó los peces;…",
    "fecha": "2026-12-15T17:32:51+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261215/gobierno-reporta-ataque-armado-contra-policias-challapata-historica",
+   "titulo": "Gobierno reporta ataque armado contra policías en Challapata tras histórica incautación de marihuana",
+   "resumen": "Un grupo armado atacó a policías del municipio de Challapata, Oruro, la madrugada de este martes. Según el Gobierno, el hecho se registró como respuesta a la intervención policial que se realizó días antes donde se incautó más de 4 toneladas de marihuana. La noticia fue confirmada por el ministro de Gobierno, Marco Oviedo, quien señaló que los atacantes portaban armas de grueso calibre. “Esta madrugada, un grupo de narcotraficantes atacó con…",
+   "fecha": "2026-12-15T17:29:42+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/te-puede-interesar/familia-ford-ranger-crece-bolivia-christian-automotors-presento-camionetas-ranger-xl-ranger-xlt-automaticas_1797355682",
@@ -349,6 +601,13 @@
    "resumen": "El fiscal general anuló un precedente de 2012 que exigía demostrar deportabilidad y dispuso aplicar el criterio de inadmisibilidad en futuras revisiones migratorias",
    "fecha": "2026-12-15T16:42:49+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261215/senamhi-emite-alerta-meteorologica-lluvias-intensas-tormentas-seis",
+   "titulo": "Senamhi emite alerta meteorológica por lluvias intensas y tormentas en seis departamentos",
+   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió este martes un aviso meteorológico, que rige hasta este miércoles, por lluvias acompañadas de tormentas eléctricas para Tarija, Chuquisaca, Cochabamba, Santa Cruz, La Paz y Beni. \"En el meteorológico estamos anunciando lluvias moderadas temporalmente fuertes con tormentas eléctricas y en el hidrológico estamos hablando sobre las cuencas que podrían ser afectadas debido a las…",
+   "fecha": "2026-12-15T16:42:25+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/the-new-york-times-amplia-su-acuerdo-con-google-para-licenciar-contenidos-en-productos-de-inteligencia-artificial/",
@@ -673,11 +932,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261215/choferes-acordaron-colchon-financiero-precio-del-diesel-afirman-que-tope-es",
+   "titulo": "Choferes acordaron \"colchón financiero\" sobre el precio del diésel, afirman que el tope es de Bs 17.90",
+   "resumen": "El dirigente de la Federación Departamental del Transporte de La Paz, Edson Valdez, informó que el Gobierno se comprometió a crear un colchón financiero para estabilizar el precio del diésel y evitar que sus variaciones afecten al transporte y a los usuarios. Asimismo, afirmó que el sector planteó inicialmente que el precio del litro no supere los Bs 17,90.",
+   "fecha": "2026-12-15T14:54:27+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/vaca-guzman-siles-consolida-proyeccion-internacional-the-legal-500_1797346140",
    "titulo": "Vaca Guzmán Siles consolida su proyección internacional en The Legal 500",
    "resumen": "La firma boliviana integra por segundo año consecutivo el prestigioso ranking internacional, que destaca su experiencia en derecho corporativo y en la resolución de controversias vinculadas con la libre competencia.",
    "fecha": "2026-12-15T14:49:00+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261215/doria-medina-nuestra-sociedad-ha-sido-penetrada-narcotrafico",
+   "titulo": "Doria Medina: “Nuestra sociedad ha sido penetrada por narcotráfico”",
+   "resumen": "El empresario y político Samuel Doria Medina advirtió hoy que Bolivia ha sido penetrada por el narcotráfico y el crimen organizado, y alertó que la violencia podría agravarse si no se toman medidas para frenar la llegada de integrantes de bandas criminales y la formación de redes de sicarios. Doria Mediana, quien en el pasado fue víctima de un secuestro, sostuvo que el Gobierno no ha elaborado una estrategia nacional contra esta problemática y…",
+   "fecha": "2026-12-15T14:45:58+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://oxigeno.bo/choferes-denuncian-que-el-gobierno-no-cumplio-sus-compromisos-y-advierten-con-reactivar-sus-medidas-de-presion/?utm_source=rss&utm_medium=rss&utm_campaign=choferes-denuncian-que-el-gobierno-no-cumplio-sus-compromisos-y-advierten-con-reactivar-sus-medidas-de-presion",
