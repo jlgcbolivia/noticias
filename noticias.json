@@ -1,0 +1,815 @@
+{
+ "actualizado": "2026-12-15T03:28:20.088906+00:00",
+ "estado": {
+  "Los Tiempos": 20,
+  "Opinión": 20,
+  "El Deber": 25,
+  "La Razón": 0,
+  "Unitel": 20,
+  "ABI": 0,
+  "eju.tv": 4,
+  "Erbol": 20,
+  "Oxígeno": 10,
+  "Otro Kanal": 1
+ },
+ "noticias": [
+  {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/reportan-un-ataque-armado-contra-el-empresario-rafael-paz-y-su-hija-en-el-urubo-NA25527587",
+   "titulo": "Reportan un ataque armado contra el empresario Rafael Paz y su hija en el Urubó",
+   "resumen": "El ataque se produjo la noche de este lunes. La Policía llegó al lugar para iniciar las investigaciones y encontró más de 10 casquillos de bala en el lugar",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/no-podemos-salir-de-casa-sin-saber-si-vamos-a-volver-civico-exige-al-gobierno-que-actue-ante-asesinatos-IA25528257",
+   "titulo": "“No podemos salir de casa sin saber si vamos a volver”: Cívico exige al Gobierno que actúe ante asesinatos",
+   "resumen": "“Gobierno de una vez por todas, prevengan y actúen antes del próximo muerto, no después”, escribió Agustín Zambrana, vicepresidente del Comité pro Santa Cruz",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/bolas-de-granizo-arrasan-con-cultivos-animales-techos-y-hasta-vehiculos-en-chuquisaca-KA25525825",
+   "titulo": "Bolas de granizo arrasan con cultivos, animales, techos y hasta vehículos en Chuquisaca",
+   "resumen": "“Alcalá necesita de la solidaridad, la unidad y el compromiso de todas las instituciones. Nuestros productores y comunidades necesitan respaldo para afrontar...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-analizara-este-martes-si-la-ley-de-inversiones-sera-tratada-en-la-comision-de-planificacion-o-en-el-pleno-EA25525616",
+   "titulo": "Senado analizará este martes si la Ley de Inversiones será tratada en la comisión de planificación o en el pleno",
+   "resumen": "La sesión se reanudará este martes a las 10:00, tras el cuarto intermedio declarado el pasado viernes.",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/dos-obreros-mueren-y-uno-sobrevive-tras-electrocutarse-cuando-se-disponian-a-trabajar-DA25523891",
+   "titulo": "Dos obreros mueren y uno sobrevive tras electrocutarse cuando se disponían a trabajar",
+   "resumen": "Un reporte preliminar señala que las tres personas se aprestaban a realizar trabajos de mantenimiento en inmediaciones del canal Isuto y cuarto anillo.",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/dockweiler-dice-que-la-fiscalia-imputo-a-arias-por-presuntas-irregularidades-en-la-construccion-de-un-puente-KA25526815",
+   "titulo": "Dockweiler dice que la Fiscalía imputó a Arias por presuntas irregularidades en la construcción de un puente",
+   "resumen": "El alcalde César Dockweiler denunció presuntas irregularidades en la construcción de un puente que “no lleva a ningún lado”, ya que solo tiene un acceso desd...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/tuto-dice-que-el-impuesto-a-las-fortunas-era-el-discursito-de-arce-y-debe-ser-eliminado-si-bolivia-quiere-inversiones-BA25520472",
+   "titulo": "Tuto dice que el impuesto a las fortunas era el “discursito de Arce” y debe ser eliminado si Bolivia quiere inversiones",
+   "resumen": "“Si queremos un país abierto a la inversión, no podemos grabar con impuestos al capital”, manifestó Tuto Quiroga",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/aprueban-la-ley-de-la-guardia-departamental-crucena-y-la-remiten-al-gobernador-para-su-promulgacion-CA25522909",
+   "titulo": "Aprueban la Ley de la Guardia Departamental cruceña y la remiten al gobernador para su promulgación",
+   "resumen": "El proyecto fue aprobado en sus dos estaciones y ahora queda en manos del gobernador Juan Pablo Velasco la promulgación de esta norma",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/librecambista-se-salva-de-ser-atracado-cerca-de-la-exterminal-de-santa-cruz-KA25527085",
+   "titulo": "Librecambista se salva de ser atracado cerca de la exterminal de Santa Cruz",
+   "resumen": "“Tuvo miedo y escapó, porque si lo agarraban (al atracador), chao, no era más”, relató otro librecambista de la zona",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/searpi-denuncia-que-amenazaron-con-armas-a-sus-trabajadores-en-el-municipio-puente-AA25527373",
+   "titulo": "Searpi denuncia que amenazaron con armas a sus trabajadores en el municipio Puente",
+   "resumen": "El hecho ocurrió el pasado jueves en la mañana en el sector de Las Londras, en el municipio Puente de Guarayos, según la denuncia",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/vicepresidente-civico-sobre-la-guardia-crucena-no-va-a-portar-armas-no-va-a-reemplazar-a-la-policia-BA25526236",
+   "titulo": "Vicepresidente cívico sobre la Guardia Cruceña: “No va a portar armas, no va a reemplazar a la Policía”",
+   "resumen": "Este lunes, la Asamblea Legislativa de Santa Cruz sancionó el proyecto de Ley de la Guardia Departamental Cruceña y fue remitida al gobernador para su promul...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/uruguay-bolivia-y-paraguay-firman-la-declaracion-de-tarija-para-potenciar-la-hidrovia-y-la-integracion-en-la-region-ED25516075",
+   "titulo": "Uruguay, Bolivia y Paraguay firman la Declaración de Tarija para potenciar la hidrovía y la integración en la región",
+   "resumen": "Los presidentes de Bolivia y Paraguay, Rodrigo Paz y Yamandú Orsi, y el vicepresidente de Paraguay, Antonio Barrios, destacaron el encuentro e hicieron un ll...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-anuncia-una-reunion-con-milei-en-2027-y-un-encuentro-empresarial-de-urupabol-en-santa-cruz-AD25518019",
+   "titulo": "Paz anuncia una reunión con Milei en 2027 y un encuentro empresarial de Urupabol en Santa Cruz",
+   "resumen": "El bloqueo Urupabol busca hacer parte a Argentina y Brasil de iniciativas de cooperación para potenciar la hidrovía. El encuentro empresarial será en Santa C...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/colombia-rompe-formalmente-relaciones-diplomaticas-con-cuba-y-nicaragua-AA25527676",
+   "titulo": "Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua",
+   "resumen": "“He tomado la decisión de romper formalmente las relaciones diplomáticas de nuestro país con los Gobiernos de Cuba y Nicaragua”, afirmó el mandatario colombi...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/cumbre-g20-eeuu-y-argentina-firman-acuerdo-de-prosperidad-tecnologica-y-cooperacion-espacial-energia-e-ia-AA25523452",
+   "titulo": "Cumbre G20: EEUU y Argentina firman acuerdo de “prosperidad tecnológica” y cooperación espacial, energía e IA",
+   "resumen": "“Argentina es un gran amigo y socio, y juntos fortaleceremos nuestra cooperación en el espacio, la energía, la superinteligencia”, señaló Michael Kratsios, d...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/dockweiler-pide-al-gobierno-compartir-con-municipios-y-gobernaciones-los-recursos-de-los-creditos-PA25525138",
+   "titulo": "Dockweiler pide al Gobierno compartir con municipios y gobernaciones los recursos de los créditos",
+   "resumen": "El alcalde de La Paz, César Dockweiler, pidió al Gobierno nacional distribuir entre municipios y gobernaciones parte de los recursos de los cuatro créditos a...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senador-del-pdc-dice-que-la-ley-de-inversiones-y-otras-normas-seran-aprobadas-esta-semana-EA25521014",
+   "titulo": "Senador del PDC dice que la Ley de Inversiones y otras normas serán aprobadas esta semana",
+   "resumen": "El proyecto de Ley de Inversiones fue aprobado en la Cámara de Diputados y remitido al Senado, donde deberá continuar su tratamiento legislativo antes de su ...",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/el-impuesto-que-cobra-por-quedarse-FK25496762",
+   "titulo": "El impuesto que cobra por quedarse",
+   "resumen": "No pregunta qué produce una persona, sino dónde duerme. El Senado tiene la ley en la mesa.",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-ajuste-a-medias-poca-estabilidad-y-nada-de-crecimiento-GL25488349",
+   "titulo": "Bolivia 2026: Ajuste a medias, poca estabilidad y nada de crecimiento",
+   "resumen": "",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/senadores-empleo-en-bolivia-o-fuera-de-bolivia-ustedes-deciden-KF25461920",
+   "titulo": "Senadores, empleo en Bolivia o fuera de Bolivia: ustedes deciden",
+   "resumen": "",
+   "fecha": "2026-12-15T03:28:20.088906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eju.tv/2026/12/caso-roma-trasladan-a-la-carcel-de-san-pedro-al-exabogado-de-sebastian-marset/",
+   "titulo": "Caso Roma: trasladan a la cárcel de San Pedro al exabogado de Sebastián Marset",
+   "resumen": "",
+   "fecha": "2026-12-15T03:15:43+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://oxigeno.bo/choferes-piden-que-recursos-de-creditos-internacionales-se-destinen-a-rehabilitar-y-mantener-las-carreteras/?utm_source=rss&utm_medium=rss&utm_campaign=choferes-piden-que-recursos-de-creditos-internacionales-se-destinen-a-rehabilitar-y-mantener-las-carreteras",
+   "titulo": "Choferes piden que recursos de créditos internacionales se destinen a rehabilitar y mantener las carreteras",
+   "resumen": "El secretario ejecutivo de la Confederación de Choferes de Bolivia, Lucio Gómez, pidió este lunes que los recursos provenientes de los créditos internacionales sean invertidos en rehabilitar y hacer mantenimiento… The post Choferes piden que recursos de créditos internacionales se destinen a rehabilitar y mantener las carreteras first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T03:07:32+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eju.tv/2026/12/librecambista-se-salva-de-ser-atracado-cerca-de-la-exterminal-de-santa-cruz/",
+   "titulo": "Librecambista se salva de ser atracado cerca de la exterminal de Santa Cruz",
+   "resumen": "",
+   "fecha": "2026-12-15T03:04:09+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/tormenta-de-granizo-arrasa-cosechas-mata-animales-y-destroza-casas-en-chuquisaca",
+   "titulo": "Tormenta de granizo arrasa cosechas, mata animales y destroza casas en Chuquisaca",
+   "resumen": "Iván Ramos - Periodismo Que Cuenta Una intensa tormenta de granizo golpeó la tarde de este lunes a comunidades rurales de Alcalá, Padilla y Azurduy, provocando la pérdida de cosechas, la muerte de animales y severos destrozos, lo que llevó a las autoridades a solicitar ayuda urgente. La caída de granizo de gran tamaño desbordó ríos y quebradas, además de perforar techos y destruir vehículos en distintas zonas productivas del departamento de…",
+   "fecha": "2026-12-15T02:50:35+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eju.tv/2026/12/empresario-rafael-paz-era-el-objetivo-de-5-del1ncuentes-que-abrieron-fuego-con-armas-9-mm-y-5-56-en-urubo/",
+   "titulo": "Empresario Rafael Paz era el objetivo de 5 delincuentes que abrieron fuego con armas 9 mm y 5.56 en Urubó",
+   "resumen": "",
+   "fecha": "2026-12-15T02:49:48+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/educaci%C3%B3n-dice-que-el-marco-legal%C2%A0no-le-permite-aplicar-una-evaluaci%C3%B3n-las-universidades",
+   "titulo": "Educación dice que el marco legal no le permite aplicar una evaluación a las universidades públicas",
+   "resumen": "El ministro de Educación Erick Sanjinés afirmó que la normativa vigente no permite a su despacho implementar su sistema de evaluación en las universidades públicas debido al principio de autonomía universitaria. La autoridad planteó, además, impulsar dos leyes para regular por separado la educación escolar y la superior. “El tema de las universidades públicas es un tema específico, hay que trabajarlo mucho. Ellas tienen básicamente el principio…",
+   "fecha": "2026-12-15T02:33:10+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eju.tv/2026/12/reportan-un-ataque-armado-contra-dos-personas-en-el-urubo/",
+   "titulo": "Reportan un ataque armado contra dos personas en el Urubó",
+   "resumen": "",
+   "fecha": "2026-12-15T02:32:55+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/laura-rojas-acusa-corrupcion-judicial-no-poder-asistir-graduacion-hija_1797301767",
+   "titulo": "Laura Rojas acusa corrupción judicial tras no poder asistir a la graduación de su hija",
+   "resumen": "La exdiputada comparó su caso con el permiso otorgado al exministro Javier Zavaleta y anunció que denunciará con pruebas a jueces por presuntos cobros a su familia",
+   "fecha": "2026-12-15T02:29:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senamhi-emite-alerta-naranja-lluvias-tormentas-electricas-seis-departamentos/202612142226521000524.html",
+   "titulo": "Senamhi emite alerta naranja por lluvias y tormentas eléctricas en seis departamentos",
+   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió una alerta naranja por lluvias moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas, que afectarán a seis departamentos del país desde la tarde de este...",
+   "fecha": "2026-12-15T02:26:52+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/industria-farmaceutica-declara-terapia-intensiva-advierte-riesgo-importaciones/202612142216061000522.html",
+   "titulo": "Industria farmacéutica se declara en terapia intensiva y advierte riesgo por las importaciones",
+   "resumen": "La Cámara de la Industria Farmacéutica Boliviana (Cifabol) se declaró en \"terapia intensiva\" por las dificultades económicas, administrativas y logísticas que enfrentó durante esta gestión. Su presidente, Javier Lupo, advirtió que las...",
+   "fecha": "2026-12-15T02:16:06+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/romeria-cotoca-cientos-fieles-llegan-santuario-fe-puesta-mamita_1797300150",
+   "titulo": "Romería a Cotoca: cientos de fieles llegan al santuario con la fe puesta en la 'Mamita'",
+   "resumen": "Las celebraciones religiosas iniciaron a las 19:00 horas de este lunes, y desde la media noche del martes habrá misa cada dos horas de manera ininterrumpida hasta las 10:00 de la mañana.",
+   "fecha": "2026-12-15T02:02:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/colombia-rompe-formalmente-relaciones-diplomaticas-cuba-nicaragua_1797300018",
+   "titulo": "Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua",
+   "resumen": "\"He tomado la decisión de romper formalmente las relaciones diplomáticas de nuestro país con los Gobiernos de Cuba y Nicaragua\", afirmó el mandatario durante una alocución presidencial en televisión.",
+   "fecha": "2026-12-15T02:00:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/unicef-tasa-homicidios-menores-latinoamerica-supera-tres-veces-media-mundial_1797299694",
+   "titulo": "Unicef: Tasa de homicidios de menores en Latinoamérica supera tres veces la media mundial",
+   "resumen": "En el informe 'La Infancia en Peligro', con estimaciones sanitarias de la Organización Mundial de la Salud (OMS) y cifras y datos nacionales, Unicef da cuenta de la crisis en la región, con rasgos que varían de un país a otro",
+   "fecha": "2026-12-15T01:54:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/lima-marca-segunda-vez-3-dias-record-noche-calida-26-1-grados-minima_1797299176",
+   "titulo": "Lima marca por segunda vez en 3 días récord de noche más cálida, con 26,1 grados de mínima",
+   "resumen": "Las calurosas noches que atraviesa la capital peruana son a raíz del fenómeno climático de El Niño, que este año presenta una magnitud extraordinaria y cuyo pronóstico es que se extienda hasta el primer trimestre de 2027",
+   "fecha": "2026-12-15T01:46:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/policia-moviliza-urubo-reporte-balacera_1797299132",
+   "titulo": "Policía busca a cinco sujetos armados que protagonizaron una balacera en el Urubó",
+   "resumen": "De manera preliminar, se conoce que sicarios intentaron atentar contra la vida de una persona. Hasta el momento no se reportaron heridos ni fallecidos",
+   "fecha": "2026-12-15T01:45:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/baja-profundidad-hora-terremoto-62-muertos-china-agravaron-efectos_1797299048",
+   "titulo": "La baja profundidad y la hora del terremoto con 62 muertos en China agravaron sus efectos",
+   "resumen": "La Oficina de Terremotos de Gansu, citada por medios oficiales, identificó tres factores que contribuyeron a la gravedad del siniestro: la poca profundidad del seísmo, un mecanismo de falla inversa que concentró la liberación de energía y la hora a la que se produjo, cuando buena parte de la población se encontraba durmiendo y tuvo dificultades para ponerse a salvo",
+   "fecha": "2026-12-15T01:44:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/cual-siguiente-paso-despues-aprobacion-guardia-crucena-autonomica-ald_1797298413",
+   "titulo": "¿Cuál es el siguiente paso después de la aprobación de la Guardia Cruceña Autonómica en la ALD?",
+   "resumen": "La norma que contempla 15 artículos, detalla aspectos esenciales como su implementación, dependencia, obligaciones y limitaciones en sus actuaciones",
+   "fecha": "2026-12-15T01:33:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/denuncian-construccion-irregular-puerto-laguna-caceres_1797297972",
+   "titulo": "Denuncian construcción irregular de un puerto en laguna Cáceres",
+   "resumen": "De acuerdo a los datos reportados por un lugareño, a las orillas de la laguna se observa movimiento de tierra y presencia de maquinaria. Piden la intervención del Sernap.",
+   "fecha": "2026-12-15T01:26:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/delcy-rodriguez-anuncia-indulto-1-000-personas-venezuela-vinculadas-conflicto-politico-ultimas-dos-decadas_1797297476",
+   "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+   "resumen": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció este lunes que firmó un decreto de indulto para más de 1.000 personas procesadas o condenadas por lo que calificó como \"hechos de violencia y desestabilización política\"",
+   "fecha": "2026-12-15T01:17:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/comienzan-primeras-liberaciones-anuncio-1-000-indultos-venezuela_1797297331",
+   "titulo": "Comienzan las primeras liberaciones tras el anuncio de más de 1.000 indultos en Venezuela",
+   "resumen": "\"En efecto se están produciendo en este momento algunas liberaciones que estamos verificando. El proceso es complejo, y deben evitarse errores y falsas noticias\", reportó Gonzalo Himiob, vicepresidente de la ONG Foro Penal, líder en la defensa legal de los presos políticos, que contabiliza en el país 319 de estos detenidos",
+   "fecha": "2026-12-15T01:15:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/cidob-ve-oportunidades-bonos-carbono-pide-garantias-territoriales_1797296667",
+   "titulo": "La Cidob ve oportunidades en los bonos de carbono y pide garantías territoriales",
+   "resumen": "El proyecto de ley se socializó con indígenas en distintos encuentros celebrados en La Paz y otras 15 regiones. La dirigencia pide una campaña intensiva para llegar a las comunidades más lejanas.",
+   "fecha": "2026-12-15T01:04:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/alcalde-reyes-villa-inaugura-primera-electrolinera-preve-que-hayan-40-ciudad/202612142056191000520.html",
+   "titulo": "Alcalde Reyes Villa inaugura primera electrolinera y prevé que hayan 40 en la ciudad",
+   "resumen": "Se trata de una Alianza Público Privada (APP). La autoridad propone renovar el transporte público; informó que tiene un proyecto para incorporar 500 unidades.",
+   "fecha": "2026-12-15T00:56:19+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/legisladores-cuestionan-los-regalos-ostentosos-y-observan-inequidad-en-los-controles",
+   "titulo": "Legisladores cuestionan los regalos ostentosos y observan inequidad en los controles tributarios",
+   "resumen": "El regalo de un vehículo Porsche a un bachiller de 17 años en Potosí abrió un debate entre legisladores sobre los obsequios de alto valor, la capacidad económica de algunos sectores y la desigualdad en los controles tributarios, en un contexto marcado por la discusión del impuesto a las grandes fortunas. “Hay sectores que no declaran, que eluden su cumplimiento con el Estado y que pueden darse este tipo de lujos.",
+   "fecha": "2026-12-15T00:53:04+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senador-libredice-que-pais-puede-vivir-solo-prestamos/202612142047321000518.html",
+   "titulo": "Senador de Libredice que el país no puede vivir solo de préstamos",
+   "resumen": "El jefe de la bancada de Libre el Senado, José Sánchez, señaló este lunes que Bolivia no puede vivir solo de préstamos, luego que la Asamblea aprobó créditos por más de $us 6 mil millones al Gobierno de Rodrigo Paz en poco más de un año. En ese...",
+   "fecha": "2026-12-15T00:47:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/dockweiler-acusa-a-plata-de-organizar-a-gente-para-quejarse-de-la-alcaldia-en-la-radio-y-se-suma-a-denuncia-penal/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-acusa-a-plata-de-organizar-a-gente-para-quejarse-de-la-alcaldia-en-la-radio-y-se-suma-a-denuncia-penal",
+   "titulo": "Dockweiler acusa a Plata de organizar a gente para quejarse de la Alcaldía en la radio y se suma a denuncia penal",
+   "resumen": "Documentos que forman parte de una denuncia presentada ante el Ministerio Público revelarían el funcionamiento de un grupo de WhatsApp denominado “Llamadas, proteste ya”, desde el cual presuntamente se instruía… The post Dockweiler acusa a Plata de organizar a gente para quejarse de la Alcaldía en la radio y se suma a denuncia penal first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T00:44:04+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/cancilleria-israel-espera-fortalecer-amistad-cooperacion-bolivia/202612142043351000516.html",
+   "titulo": "Cancillería de Israel espera fortalecer amistad y cooperación con Bolivia",
+   "resumen": "El nuevo Gobierno de Israel, mediante su Ministerio de Relaciones Exteriores, expresó su intención de fortalecer los vínculos de amistad y cooperación con Bolivia en beneficio de ambos pueblos. El pronunciamiento fue realizado mediante la...",
+   "fecha": "2026-12-15T00:43:35+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/fraudes-digitales-afectan-usuarios-diferentes-entidades-financieras-policia/202612142040321000514.html",
+   "titulo": "Fraudes digitales afectan a usuarios de diferentes entidades financieras, según la Policía",
+   "resumen": "Los fraudes digitales afectan a usuarios de diferentes entidades financieras del país. La Policía de Riberalta informó que, en lo que va del mes de diciembre, se registraron 20 casos de manipulación informática en esa región, en los que están...",
+   "fecha": "2026-12-15T00:40:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/chuquisaca-alcala-reporta-intensa-granizada-este-lunes_1797294331",
+   "titulo": "Chuquisaca: Alcalá, Azurduy y Padilla reportan intensa granizada este lunes",
+   "resumen": "De acuerdo con el informe preliminar de la comuna en Alcalá, este fenómeno natural afectó severamente los cultivos de nuestros productores, ocasionando la pérdida de gran parte de su producción, además de provocar daños en viviendas, infraestructura, movilidades y afectar a los animales, dejando a numerosas familias en una situación de preocupación e incertidumbre",
+   "fecha": "2026-12-15T00:25:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/policia-afirma-que-hizo-la-mayor-incautacion-de-marihuana-de-2026-con-un-golpe-de-us-55-millones-al-narcotrafico/?utm_source=rss&utm_medium=rss&utm_campaign=policia-afirma-que-hizo-la-mayor-incautacion-de-marihuana-de-2026-con-un-golpe-de-us-55-millones-al-narcotrafico",
+   "titulo": "Policía afirma que hizo la mayor incautación de marihuana de 2026 con un golpe de $us 5,5 millones al narcotráfico",
+   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, destacó este lunes los resultados de la lucha contra el narcotráfico, tras lograr la mayor incautación, durante esta gestión, de más de 4,2… The post Policía afirma que hizo la mayor incautación de marihuana de 2026 con un golpe de $us 5,5 millones al narcotráfico first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T00:17:00+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/testamento-warren-buffett-revela-distribuira-fortuna-fallecido-multimillonario_1797293171",
+   "titulo": "El testamento de Warren Buffett revela cómo se distribuirá la fortuna del fallecido multimillonario",
+   "resumen": "El inversor multimillonario y filántropo Warren Buffett dejó millones de dólares a algunos de sus empleados más veteranos en su testamento, incluidos US$3 millones para su asistente personal.",
+   "fecha": "2026-12-15T00:06:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/guabira-sigue-sumando-refuerzos-julio-herrera-retorna-conjunto-azucarero_1797292916",
+   "titulo": "Guabirá sigue sumando refuerzos: Julio Herrera retorna al conjunto azucarero",
+   "resumen": "La dirigencia montereña oficializó este lunes la contratación del mediocampista nacional, pensando en los desafíos nacionales e internacionales de 2027.",
+   "fecha": "2026-12-15T00:01:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/dos-personas-mueren-electrocutadas-queda-herida-empresa_1797292612",
+   "titulo": "Reportan dos personas fallecidas y un herido por descarga eléctrica",
+   "resumen": "Un paramédico informó que las tres personas sufrieron quemaduras por descargas eléctricas. Equipos de rescate y ambulancias trabajaron para evacuar al sobreviviente",
+   "fecha": "2026-12-14T23:56:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/justiniano-responde-a-evo-a-quien-se-esconde-de-la-justicia-deberia-darle-verguenza-apuntar-y-calumniar/?utm_source=rss&utm_medium=rss&utm_campaign=justiniano-responde-a-evo-a-quien-se-esconde-de-la-justicia-deberia-darle-verguenza-apuntar-y-calumniar",
+   "titulo": "Justiniano responde a Evo: “A quien se esconde de la justicia debería darle vergüenza apuntar y calumniar”",
+   "resumen": "A través de su cuenta en la red social Facebook, el ministro de Producción Sostenible, Medio Ambiente y Agua, Oscar Mario Justiniano, respondió a las acusaciones del expresidente Evo Morales… The post Justiniano responde a Evo: “A quien se esconde de la justicia debería darle vergüenza apuntar y calumniar” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-14T23:55:04+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261214/critican-putin-guerra-ucrania-arranque-del-g20",
+   "titulo": "Critican a Putin por guerra en Ucrania en arranque del G20",
+   "resumen": "Varios líderes mundiales, como el canciller de Alemania, los primeros ministros de Canadá, Italia y Reino Unido y los presidentes de Francia y la Comisión Europea, criticaron este lunes a Rusia, y en especial a su líder, Vladímir Putin, por la agresión contra Ucrania, en el marco de la cumbre del G20, que comenzó esta jornada en el club de golf del presidente estadounidense Donald Trump en Miami.",
+   "fecha": "2026-12-14T23:45:29+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/cochabamba/aprehenden-tropico-cochabamba-acusado-feminicidio-pamela_1797291734",
+   "titulo": "Aprehenden en el trópico de Cochabamba al acusado del feminicidio de Pamela",
+   "resumen": "El sospechosos de 30 años fue localizado en Shinahota después de permanecer prófugo desde noviembre. La víctima fue encontrada sin vida y semienterrada en la comunidad Turobito de Warnes",
+   "fecha": "2026-12-14T23:42:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/este-martes-preve-definir-situacion-carlos-spencer-consejo-magistratura_1797291155",
+   "titulo": "Este martes se prevé definir la situación de Carlos Spencer en el Consejo de la Magistratura",
+   "resumen": "El sábado pasado, la justicia determinó enviar a Palmasola a Carlos Spencer, presidente del Consejo de la Magistratura",
+   "fecha": "2026-12-14T23:32:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/orgullo-boliviano-maria-jose-morales-sube-podio-sudamericano-esgrima_1797290887",
+   "titulo": "¡Orgullo boliviano! María José Morales sube al podio sudamericano de esgrima",
+   "resumen": "La joven deportista de 12 años consiguió la medalla de bronce en el Campeonato Sudamericano Infantil de Esgrima, celebrado en territorio paraguayo.",
+   "fecha": "2026-12-14T23:28:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/industria-farmac%C3%A9utica-se-declara-en-terapia-intensiva-y-advierte-riesgo-por-las",
+   "titulo": "Industria farmacéutica se declara en terapia intensiva y advierte riesgo por las importaciones",
+   "resumen": "La Cámara de la Industria Farmacéutica Boliviana (Cifabol) se declaró en \"terapia intensiva\" por las dificultades económicas, administrativas y logísticas que enfrentó durante esta gestión. Su presidente, Javier Lupo, advirtió que las importaciones directas de medicamentos planteadas por el Gobierno para enfrentar el desabastecimiento ponen en riesgo a la industria nacional.",
+   "fecha": "2026-12-14T23:25:04+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/conflicto-48-kilometros-tierras-mantiene-paralizado-proyecto-puerto-busch_1797289868",
+   "titulo": "Un conflicto por 48 kilómetros de tierras mantiene paralizado el proyecto de Puerto Busch",
+   "resumen": "El ingeniero José Padilla afirma que una resolución del INRA impide ejecutar proyectos que cuentan con diseños de ingeniería, licencias ambientales y alternativas de financiamiento. Sostiene que resolver el conflicto jurídico es indispensable para aprovechar la Hidrovía Paraguay-Paraná",
+   "fecha": "2026-12-14T23:11:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/canciller%C3%ADa-de-israel-espera-fortalecer-amistad-y-cooperaci%C3%B3n-con-bolivia",
+   "titulo": "Cancillería de Israel espera fortalecer amistad y cooperación con Bolivia",
+   "resumen": "El nuevo Gobierno de Israel, mediante su Ministerio de Relaciones Exteriores, expresó su intención de fortalecer los vínculos de amistad y cooperación con Bolivia en beneficio de ambos pueblos. El pronunciamiento fue realizado mediante la cuenta oficial del Ministerio israelí, en respuesta a la felicitación de la Cancillería boliviana por la asunción del nuevo primer ministro Gadi Eisenkot y el canciller Yair Lapid. Las relaciones entre Bolivia…",
+   "fecha": "2026-12-14T23:10:16+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261214/urupabol-se-compromete-lograr-integracion-efectiva",
+   "titulo": "Urupabol se compromete a lograr una integración efectiva",
+   "resumen": "Los presidentes de Bolivia, Rodrigo Paz Pereira, y de Uruguay, Yamandú Orsi Martínez, junto con el vicepresidente de Paraguay, Antonio Carlos Barrios Fernández, sellaron el renacer de Urupabol con la firma de la Declaratoria Conjunta de Tarija, un documento que establece compromisos para fortalecer la integración física, logística, energética y comercial de los tres países.",
+   "fecha": "2026-12-14T23:03:54+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-imputan-exalcalde-arias-dos-delitos-caso-construccion-puente_1797288310",
+   "titulo": "La Paz: imputan al exalcalde Arias por dos delitos en caso de construcción de un puente",
+   "resumen": "El municipio informó que la investigación se sigue por los presuntos delitos de incumplimiento de deberes y contratos lesivos al Estado; y la Fiscalía solicitó la aplicación de medidas cautelares, incluida la detención preventiva de los involucrados.",
+   "fecha": "2026-12-14T22:45:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-gobierno-asegura-que-siempre-hace-operativos-en-el-chapare-y-anticipa-la-presencia-de-la-dea/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-asegura-que-siempre-hace-operativos-en-el-chapare-y-anticipa-la-presencia-de-la-dea",
+   "titulo": "El Gobierno asegura que “siempre hace operativos” en el Chapare y anticipa la presencia de la DEA",
+   "resumen": "El Gobierno, a través del viceministro de Sustancias Controladas, Dorian Badani, aseguró que “siempre hacemos operativos” en la zona del Chapare, donde el expresidente Evo Morales está atrincherado para evitar… The post El Gobierno asegura que “siempre hace operativos” en el Chapare y anticipa la presencia de la DEA first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-14T22:35:41+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ruta-valles-crucenos-refuerzan-calzada-angostura-bermejo_1797287637",
+   "titulo": "Ruta a los Valles cruceños: refuerzan la calzada entre La Angostura - Bermejo",
+   "resumen": "Ante los pronósticos de precipitaciones pluviales en el departamento, la ABC ha intensificado estas intervenciones preventivas para estabilizar la calzada",
+   "fecha": "2026-12-14T22:33:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/choferes-cuestionan-que-gobierno-aun-modifico-ds-5716-seguimos-emergencia/202612141833081000512.html",
+   "titulo": "Choferes cuestionan que el Gobierno aún no modificó el DS 5716: “Seguimos en emergencia”",
+   "resumen": "El ejecutivo de la Confederación Sindical de Choferes de Bolivia, Lucio Gómez, cuestionó este lunes que el Gobierno no haya presentado al sector la modificación del Decreto Supremo 5716 y afirmó que continúan en estado de emergencia. “Se han...",
+   "fecha": "2026-12-14T22:33:08+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/pablo-arenas-natalia-baya-conquistan-escenario-musical_1797287259",
+   "titulo": "Pablo Arenas y Natalia Bayá conquistan el escenario musical",
+   "resumen": "Se incorporaron como parte del apoyo coral de Grease, el musical, su talento, compromiso y dedicación les permitieron ganarse un lugar en la producción de Angola Producciones y CODA",
+   "fecha": "2026-12-14T22:27:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/putin-asegura-guerra-ucrania-no-invasion-ilegal-desafiante-intervencion-cumbre-g-20_1797286548",
+   "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+   "resumen": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida",
+   "fecha": "2026-12-14T22:15:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/imputan-al-exalcalde-iv%C3%A1n-arias-por-el-caso-del-puente-v%C3%ADctor-paz-estenssoro",
+   "titulo": "Imputan al exalcalde Iván Arias por el caso del puente Víctor Paz Estenssoro",
+   "resumen": "El Ministerio Público imputó al exalcalde Iván Arias y otros exfuncionarios municipales, dentro de la investigación por presuntas irregularidades en la contratación y construcción del puente Víctor Paz Estenssoro. La información fue proporcionada por el alcalde César Dockweiler, quien ya había denunciado que el puente tenía destino a \"la nada\", porque la obra quedó inconclusa por contrato.",
+   "fecha": "2026-12-14T22:15:38+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/estado-de-excepcion-manfred-apoya-que-se-amplie-para-que-haya-paz-tuto-dice-que-no-ha-funcionado-para-nada/?utm_source=rss&utm_medium=rss&utm_campaign=estado-de-excepcion-manfred-apoya-que-se-amplie-para-que-haya-paz-tuto-dice-que-no-ha-funcionado-para-nada",
+   "titulo": "Estado de excepción: Manfred apoya que se amplie “para que haya paz”; Tuto dice que “no ha funcionado para nada”",
+   "resumen": "A días de que acabe el estado de excepción, el alcalde de Cochabamba, Manfred Reyes Villa, expresó su apoyo a que la medida vuelva a extenderse; entretanto, el expresidente Jorge… The post Estado de excepción: Manfred apoya que se amplie “para que haya paz”; Tuto dice que “no ha funcionado para nada” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-14T22:10:58+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/muere-94-anos-cacique-raoni-metuktire-lider-indigena-hizo-mundo-le-importara-amazonia_1797286134",
+   "titulo": "Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía",
+   "resumen": "Raoni Metuktire, cacique del pueblo kayapó de la Amazonía brasileña y uno de los líderes más reconocidos de la lucha de las comunidades indígenas por su territorio y su cultura, falleció este lunes a los 94 años",
+   "fecha": "2026-12-14T22:08:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261214/denuncias-delitos-informaticos-casi-se-duplican-este-mes",
+   "titulo": "Denuncias por delitos informáticos casi se duplican este mes",
+   "resumen": "Las denuncias por delitos informáticos registraron un incremento aproximado del 70% en las primeras dos semanas de diciembre en comparación con el mes anterior, informó la Fuerza Especial de Lucha Contra el Crimen (Felcc) en La Paz. Ante esta situación, recomendó a la población extremar las medidas de seguridad para proteger sus cuentas virtuales y evitar estafas mediante redes sociales y aplicaciones digitales. El dato se conoce cuando en redes…",
+   "fecha": "2026-12-14T21:44:38+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://oxigeno.bo/urupabol-bolivia-uruguay-y-paraguay-suscriben-acuerdos-para-fortalecer-la-integracion-regional/?utm_source=rss&utm_medium=rss&utm_campaign=urupabol-bolivia-uruguay-y-paraguay-suscriben-acuerdos-para-fortalecer-la-integracion-regional",
+   "titulo": "Urupabol: Bolivia, Uruguay y Paraguay suscriben acuerdos para fortalecer la integración regional",
+   "resumen": "Bolivia, Paraguay y Uruguay suscribieron este lunes la Declaración Conjunta de Tarija, que establece una hoja de ruta para fortalecer la integración física, logística, energética y comercial de los tres… The post Urupabol: Bolivia, Uruguay y Paraguay suscriben acuerdos para fortalecer la integración regional first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-14T21:37:36+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/ley-de-inversiones-tuto-pide-suprimir-impuesto-al-capital-sacar-el-corralito-cambiario-y",
+   "titulo": "Ley de Inversiones: Tuto pide suprimir impuesto al capital, sacar el \"corralito\" cambiario y garantizar arbitraje internacional",
+   "resumen": "El expresidente Jorge Tuto Quiroga manifestó que el proyecto de Ley de Inversiones es \"mejor que no tener nada\", pero planteó una serie de modificaciones como la eliminación del impuesto al capital, el levantamiento total de las restricciones al ingreso y salida de dólares y la incorporación de garantías para acceder al arbitraje internacional, con el objetivo de generar confianza y atraer inversiones nacionales y extranjeras.",
+   "fecha": "2026-12-14T21:30:09+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261214/paz-anuncia-exportacion-hierro-del-mutun-hidrovia",
+   "titulo": "Paz anuncia exportación de hierro del Mutún por la Hidrovía",
+   "resumen": "El presidente Rodrigo Paz anunció que Bolivia prevé comenzar en 2027 a exportar hierro del Mutún a través de la hidrovía Paraguay-Paraná y planteó ampliar significativamente el volumen de carga nacional que circula por esta ruta fluvial. El anuncio fue realizado durante la reunión plenaria de Urupabol, que reúne a autoridades gubernamentales de Bolivia, Uruguay y Paraguay en Tarija, con el propósito de definir nuevas perspectivas de integración…",
+   "fecha": "2026-12-14T20:56:21+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/entregan-tres-cachorros-policia-alcaldia-busca-mejor-espacio-unidad-canina/202612141647001000510.html",
+   "titulo": "Entregan tres cachorros a la Policía; Alcaldía busca mejor espacio para unidad canina",
+   "resumen": "El Comandante departamental de la Policía destacó que los canes recibirán adiestramiento para incorporarse a las actividades de la institución policial y contribuir al servicio de la población.",
+   "fecha": "2026-12-14T20:47:00+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/dockweiler-informa-que-arias-fue-imputado-inconcluso-puente-aranjuez/202612141644261000508.html",
+   "titulo": "Dockweiler informa que Arias fue imputado por el inconcluso puente de Aranjuez",
+   "resumen": "El Gobierno Autónomo Municipal de La Paz (GAMLP) informó sobre la imputación formal presentada por el Ministerio Público contra el exalcalde Iván Arias y otros exfuncionarios municipales por las presuntas irregularidades en la contratación y...",
+   "fecha": "2026-12-14T20:44:26+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/santa-cruz-sera-sede-encuentro-empresarial-urupabol-marzo-2027/202612141642101000506.html",
+   "titulo": "Santa Cruz será sede del encuentro empresarial de Urupabol en marzo de 2027",
+   "resumen": "En marzo de 2027, el departamento de Santa Cruz acogerá el encuentro empresarial del Grupo Urupabol (Uruguay, Paraguay y Bolivia), informó este lunes el presidente Rodrigo Paz. “En marzo, dentro de pocos meses, se generará el encuentro...",
+   "fecha": "2026-12-14T20:42:10+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/gobierno-pondera-incautacion-gigante-cuatro-toneladas-marihuana-challapata/202612141640251000504.html",
+   "titulo": "Gobierno pondera \"incautación gigante\" de cuatro toneladas de marihuana en Challapata",
+   "resumen": "La Policía Boliviana incautó 4,2 toneladas de marihuana en un operativo realizado en la localidad de Challapata, en el departamento de Oruro, informó el ministro de Gobierno, Marco Antonio Oviedo, durante una conferencia de prensa en la que...",
+   "fecha": "2026-12-14T20:40:25+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261214/zamora-urupabol-tenemos-que-lograr-que-hidrovia-sea-navegable-365-dias",
+   "titulo": "Zamora en Urupabol: “Tenemos que lograr que la hidrovía sea navegable los 365 días del año”",
+   "resumen": "Para ampliar las oportunidades de comercio exterior y consolidar una conexión soberana de Bolivia con el océano Atlántico, el ministro de Obras Públicas, Mauricio Zamora afirmó que la Hidrovía Paraguay-Paraná debe ser navegable los 365 días del año. Objetivo que se trabaja en el encuentro de Urupabol, según el Ministerio de Obras Públicas. Este lunes, por gestión del presidente Rodrigo Paz, en Tarija se reúnen mandatarios, ministros y técnicos…",
+   "fecha": "2026-12-14T20:38:21+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://oxigeno.bo/la-fiscalia-imputa-y-pide-la-detencion-de-ivan-arias-por-caso-del-puente-victor-paz-estenssoro-segun-la-alcaldia-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=la-fiscalia-imputa-y-pide-la-detencion-de-ivan-arias-por-caso-del-puente-victor-paz-estenssoro-segun-la-alcaldia-de-la-paz",
+   "titulo": "La Fiscalía imputa y pide la detención de Iván Arias por caso del puente Víctor Paz Estenssoro, según la Alcaldía de La Paz",
+   "resumen": "El Gobierno Autónomo Municipal de La Paz (GAMLP) informó que el Ministerio Público emitió la imputación formal en contra del exalcalde Iván Arias y otros exfuncionarios municipales, dentro de la… The post La Fiscalía imputa y pide la detención de Iván Arias por caso del puente Víctor Paz Estenssoro, según la Alcaldía de La Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-14T20:30:19+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/hallan-vida-nina-dos-anos-que-habia-sido-reportada-como-desaparecida-shinahota/202612141621521000497.html",
+   "titulo": "Hallan sin vida a niña de dos años que había sido reportada como desaparecida en Shinahota",
+   "resumen": "La niña había sido reportada como desaparecida el 12 de diciembre en la localidad de Ibuelo. Fue encontrada sin vida entre pastizales.",
+   "fecha": "2026-12-14T20:21:52+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261214/gobierno-anuncia-programa-3-anos-mejorar-educacion",
+   "titulo": "Gobierno anuncia programa de 3 años para mejorar la educación",
+   "resumen": "A partir de 2027 y durante tres años se ejecutarán programas de nivelación de aprendizajes para estudiantes y de actualización y capacitación para maestros, como parte de las medidas para atender las deficiencias del sistema educativo boliviano, informó el ministro de Educación, Érick Sanjinés. \"Tenemos que mejorar sus capacidades de lectura, escritura y razonamiento lógico matemático\", afirmó Sanjinés al explicar que el programa de nivelación…",
+   "fecha": "2026-12-14T20:19:41+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/sudamerica-llamada-ser-potencia-bolivia-urupabol-perfila-desarrollo-atlantico-hidrovia/202612141613331000496.html",
+   "titulo": "\"Sudamérica está llamada a ser potencia\": Urupabol mira al Atlántico desde Bolivia",
+   "resumen": "Con la mirada puesta en el Atlántico y en las oportunidades económicas de la integración regional, Bolivia, Paraguay y Uruguay reactivaron el mecanismo Urupabol durante una cumbre de mandatarios y representantes gubernamentales celebrada en...",
+   "fecha": "2026-12-14T20:13:33+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/caso-aisem-la-fiscalia-cita-a-declarar-a-daniela-quiroga-en-calidad-de-testigo/?utm_source=rss&utm_medium=rss&utm_campaign=caso-aisem-la-fiscalia-cita-a-declarar-a-daniela-quiroga-en-calidad-de-testigo",
+   "titulo": "Caso AISEM: La Fiscalía cita a declarar a Daniela Quiroga en calidad de testigo",
+   "resumen": "La exdirectora de la Agencia de Infraestructura en Salud y Equipamiento Médico (AISEM), Daniela Quiroga, fue citada por la Fiscalía a declarar en calidad de testigo por las denuncias de… The post Caso AISEM: La Fiscalía cita a declarar a Daniela Quiroga en calidad de testigo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-14T20:01:55+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/sudam%C3%A9rica-est%C3%A1-llamada-ser-potencia-desde-bolivia-urupabol-perfila-su-desarrollo-hacia-el",
+   "titulo": "\"Sudamérica está llamada a ser potencia\": Desde Bolivia, Urupabol perfila su desarrollo hacia el Atlántico por la hidrovía",
+   "resumen": "Con la mirada puesta en el Atlántico y en las oportunidades económicas de la integración regional, Bolivia, Paraguay y Uruguay reactivaron el mecanismo Urupabol durante una cumbre de mandatarios y representantes gubernamentales celebrada en Tarija, donde se suscribieron acuerdos para impulsar una agenda común de cooperación, conectividad y desarrollo productivo. \"Sudamérica está llamada a ser potencia\", expresó el mandatario boliviano Rodrigo…",
+   "fecha": "2026-12-14T20:01:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/urupabol-paz-plantea-potenciar-la-hidrovia-paraguay-parana-y-proyecta-exportar-el-hierro-del-mutun/?utm_source=rss&utm_medium=rss&utm_campaign=urupabol-paz-plantea-potenciar-la-hidrovia-paraguay-parana-y-proyecta-exportar-el-hierro-del-mutun",
+   "titulo": "Urupabol: Paz plantea potenciar la Hidrovía Paraguay – Paraná y proyecta exportar el hierro del Mutún",
+   "resumen": "Durante la sesión plenaria del Grupo Urupabol este lunes en Tarija, el presidente Rodrigo Paz destacó que en 2025 Bolivia movilizó 840.000 toneladas de carga por la Hidrovía Paraguay –… The post Urupabol: Paz plantea potenciar la Hidrovía Paraguay – Paraná y proyecta exportar el hierro del Mutún first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-14T19:32:22+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/educacion-anuncia-programa-nivelacion-estudiantes-capacitacion-maestros-2027/202612141524291000494.html",
+   "titulo": "Educación anuncia programa de nivelación para estudiantes y capacitación para maestros desde 2027",
+   "resumen": "El Ministerio de Educación prevé ejecutar entre 2027 y 2029 un programa de nivelación para reforzar la lectura, escritura y razonamiento matemático de los estudiantes, además de implementar planes de actualización y capacitación docente para atender las deficiencias identificadas en el sistema educativo.",
+   "fecha": "2026-12-14T19:24:29+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/aumenta-50-fraudes-digitales-paz-policia-dice-que-banco-es-responsable/202612141511021000493.html",
+   "titulo": "Aumenta en 50% los fraudes digitales en La Paz; la Policía dice que el banco no es responsable",
+   "resumen": "La jefe de la Unidad de Cibercrimen de la Fuerza Especial de Lucha Contra el Crimen (FELCC) de La Paz, Paola Singuri, informó que los fraudes digitales en el departamento se incrementaron aproximadamente en un 50% respecto al mes pasado. Sin...",
+   "fecha": "2026-12-14T19:11:02+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/tramitan-exhorto-suplicatorio-extradicion-achacollo-brasil/202612141509281000491.html",
+   "titulo": "Tramitan exhorto suplicatorio para la extradición de Achacollo desde Brasil",
+   "resumen": "El Tribunal Departamental de Justicia (TDJ) de La Paz informó que está en trámite el exhorto suplicatorio para que, mediante la vía diplomática, sea enviado a Brasil con la finalidad de proceder con la extradición de la exministra Nemesia...",
+   "fecha": "2026-12-14T19:09:28+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/coach-academico-ia-inicio-implementacion-integra-progresivamente-ux-experiencia-digital-integral-unifranz/202612141502461000490.html",
+   "titulo": "El Coach Académico IA ya inició su implementación y se integra progresivamente a UX+, la experiencia digital integral de Unifranz",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} En Unifranz, la apuesta se expresa en un ecosistema digital integral que articula herramientas y servicios para estudiantes, docentes y equipos administrativos. Dentro de este entorno se integra el Coach Académico IA, que amplía las posibilidades de acompañamiento académico mediante inteligencia artificial (IA).",
+   "fecha": "2026-12-14T19:02:46+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261214/cumbre-tarija-esta-marcha-bolivia-busca-ser-puente-pacifico-atlantico",
+   "titulo": "La Cumbre de Tarija está en marcha: Bolivia busca ser el puente entre el Pacífico y el Atlántico",
+   "resumen": "Los gobiernos de Bolivia, Paraguay, Uruguay y Brasil instalaron la cumbre de Urupabol en la ciudad de Tarija con el fin de lograr un acuerdo para la integración regional, en especial desde la hidrovía Paraguay-Parana. El presidente Rodrigo Paz Pereira propuso al país como el nexo entre el Pacífico y el Atlántico. El presidente Paz encabeza las reuniones junto a representantes de los países participantes.",
+   "fecha": "2026-12-14T18:27:44+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261214/challapata-policia-incauta-42-toneladas-marihuana-que-eran-trasladadas",
+   "titulo": "Challapata: Policía incauta 4,2 toneladas de marihuana que eran trasladadas a Chile",
+   "resumen": "El comandante general de la Policía Boliviana, Adrián Alvares, informó este lunes sobre la incautación de 4.2 toneladas de marihuana que eran trasladadas desde la localidad de Challapata hacia Huari el pasado 11 de diciembre. “Se ha intervenido 42 toneladas de marihuana, es la incautación más grande del 2026 (…) se encontró en flagrancia este cargamento que estaba siendo transportado hacia el vecino país de Chile”, dijo la autoridad policial.…",
+   "fecha": "2026-12-14T18:14:41+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/gobierno-pondera-incautaci%C3%B3n-gigante-de-cuatro-toneladas-de-marihuana-en-challapata",
+   "titulo": "Gobierno pondera \"incautación gigante\" de cuatro toneladas de marihuana en Challapata",
+   "resumen": "La Policía Boliviana incautó 4,2 toneladas de marihuana en un operativo realizado en la localidad de Challapata, en el departamento de Oruro, informó el ministro de Gobierno, Marco Antonio Oviedo, durante una conferencia de prensa en la que calificó el procedimiento como una \"incautación gigante\". Según la explicación del comandante general de la Policía Boliviana, general Adrián Álvarez, el cargamento que se encontraba en un vehículo estaba…",
+   "fecha": "2026-12-14T17:30:56+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/educaci%C3%B3n-anuncia-programa-de-nivelaci%C3%B3n-para-estudiantes-y-capacitaci%C3%B3n-para-maestros",
+   "titulo": "Educación anuncia programa de nivelación para estudiantes y capacitación para maestros desde 2027",
+   "resumen": "El ministro de Educación, Érick Sanjinés, anunció que desde 2027 se implementarán programas de nivelación de aprendizajes para estudiantes y de actualización y capacitación para maestros, como parte de las medidas para atender las deficiencias del sistema educativo boliviano. \"Tenemos que mejorar sus capacidades de lectura, escritura y razonamiento lógico matemático\", afirmó Sanjinés al explicar que el programa de nivelación buscará que los…",
+   "fecha": "2026-12-14T17:02:17+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/cae-hombre-arana-delincuente-que-usaba-pelucas-barbas-postizas-disfraces-robar/202612141248551000488.html",
+   "titulo": "Cae “El Hombre Araña”, el delincuente que usaba pelucas, barbas postizas y disfraces para robar",
+   "resumen": "Franklin Gutiérrez fue detenido en Vinto, Cochabamba, cuando asistía al acto de egreso de su hija. Es señalado por su presunta participación en robos a departamentos en distintas regiones del país. Para evitar ser identificado, utilizaba disfraces.",
+   "fecha": "2026-12-14T16:48:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/estiman-aumento-70-delitos-informaticos-felcc-emite-recomendaciones-cuidar-cuentas-virtuales/202612141245561000487.html",
+   "titulo": "Estiman aumento de 70% en delitos informáticos; FELCC emite recomendaciones para cuidar las cuentas virtuales",
+   "resumen": "Las denuncias por delitos informáticos registraron un incremento aproximado del 70% durante el presente mes, en comparación con el anterior, reportó la Fuerza Especial de Lucha Contra el Crimen (FELCC) en La Paz. Ante esta situación, recomendó a...",
+   "fecha": "2026-12-14T16:45:56+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261214/cancilleria-destaca-cuatro-beneficios-cumbre-urupabol-bolivia-produccion",
+   "titulo": "Cancillería destaca cuatro beneficios de la cumbre de Urupabol para Bolivia en producción, energía y conectividad",
+   "resumen": "El Ministerio de Relaciones Exteriores destacó que el encuentro presidencial del Grupo Urupabol traerá cuatro beneficios para Bolivia en torno a la producción, cooperación energética y conexiones. Como una de las primeras ventajas de esta reunión, está la reactivación de la Hidrovía Paraguay-Paraná, que permitirá un acceso a los mercados para la exportación del hierro del Mutún y otros productos. Un segundo punto que destacó esta cartera de…",
+   "fecha": "2026-12-14T16:13:54+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261214/trump-llega-miami-cumbre-del-g20-promete-2-dias-muy-interesantes",
+   "titulo": "Trump llega a Miami para la cumbre del G20 y promete 2 días \"muy interesantes\"",
+   "resumen": "El presidente de EE.UU., Donald Trump, afirmó este domingo, en vísperas de la cumbre del G20 en Miami, Florida, que la mayoría de los participantes ya han llegado y anticipó que serán dos días \"muy interesantes\". Según el mandatario estadounidense, durante el encuentro se abordarán diversos temas. \"Nos vamos a centrar en la paz en lugar de la guerra, si podemos hacerlo\", declaró.",
+   "fecha": "2026-12-14T15:47:38+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/urupabol-bermejo-puerto-busch-pueden-ser-salida-mar-bolivia-plantea-alcalde-tarija/202612141106241000484.html",
+   "titulo": "Urupabol: Alcalde de Tarija plantea a Bermejo y Puerto Busch como alternativas para la salida de Bolivia al mar",
+   "resumen": "El alcalde de Tarija, Jhonny Torres, planteó impulsar los proyectos de Bermejo y Puerto Busch como alternativas de conexión de Bolivia con el océano Atlántico a través de la Hidrovía Paraguay-Paraná. Ambas iniciativas serán abordadas en la cumbre de URUPABOL y, según la autoridad, podrían transformar el desarrollo económico del país.",
+   "fecha": "2026-12-14T15:06:24+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/ue-aclara-que-no-particip%C3%B3-en-la-elaboraci%C3%B3n-del-proyecto-de-ley-sobre-mercados-de-carbono",
+   "titulo": "UE aclara que no participó en la elaboración del proyecto de ley sobre mercados de carbono y plantea garantías para los derechos indígenas",
+   "resumen": "SUMANDO VOCES Mediante una columna publicada en un diario nacional, la Unión Europea (UE) aclaró que no participó en la elaboración de los proyectos de ley para la regulación de los mercados de carbono en Bolivia, uno de los cuales fue aprobado en primera instancia por la Cámara Baja pese a los cuestionamientos de organizaciones indígenas que alertan de riesgos para sus territorios y sus derechos colectivos.",
+   "fecha": "2026-12-14T14:20:10+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261214/always-ready-se-consagra-campeon-boliviano-vencer-real-potosi",
+   "titulo": "Always Ready se consagra campeón boliviano tras vencer a Real Potosí",
+   "resumen": "Always Ready se consagró campeón de la División Profesional del fútbol boliviano tras ganar ayer a Real Potosí por 3-1 en la Villa Imperial, merced al empate de Bolívar con San Antonio 1-1 en Cochabamba. Con ese triunfo el equipo de la banda roja sumó 70 puntos, mientras que Bolívar acumuló 68 unidades y es subcampeón. El conjunto dirigido por el director técnico Pablo Godoy debía estar concentrado en lograr la victoria sobre su rival y esperar…",
+   "fecha": "2026-12-14T13:33:49+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261214/amilcar-toledo-del-interyungueno-futbol-mundial-talla-baja",
+   "titulo": "Amílcar Toledo, del Interyungueño de fútbol hasta el Mundial de Talla Baja",
+   "resumen": "La pasión, el talento y el esfuerzo brindan recompensas y experiencias, que en algunos casos son inesperadas. Esa es la historia del coroiqueño Amílcar Toledo, un joven de 22 años, quien después de participar en el Campeonato Interyungueño de fútbol, un torneo tradicional regional en el departamento de La Paz, pasó a disputar el Mundial de futsal en Marruecos, África. Se trató del Mundial de Talla Baja, que este año tuvo su segunda edición del…",
+   "fecha": "2026-12-14T13:31:49+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261214/hora-antes-del-alba-isabel-allende",
+   "titulo": "La hora antes del alba, de Isabel Allende",
+   "resumen": "Mey Zamora La hora antes del alba es una novela grata y evocadora donde política y amor se alternan como motores de una trama habitada por personajes y situaciones puro estilo Isabel Allende. En esta ocasión, recupera la vida de Alba Satigny Trueba, nieta de Esteban Trueba y Clara del Valle, en el punto en que la dejó al final de La casa de los espíritus. Isabel Allende (1942), nacida en Lima y criada en Chile, obtuvo el pasado 15 de octubre el…",
+   "fecha": "2026-12-14T13:29:35+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261214/investigador-boliviano-es-elegido-coordinador-glaciares-unesco",
+   "titulo": "Investigador boliviano es elegido coordinador de glaciares de la Unesco",
+   "resumen": "El boliviano, Edson Ramírez Rodríguez, investigador de la Universidad Mayor de San Andrés (UMSA), fue elegido por la comunidad científica latinoamericana especializada en el estudio de glaciares como nuevo coordinador regional del Grupo de Trabajo sobre Nieves y Hielos del Programa Hidrológico Intergubernamental de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (Unesco).",
+   "fecha": "2026-12-14T13:26:59+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261214/semana-51-lanavidad-se-apodera-cartelera-cultural-cochabambina",
+   "titulo": "Semana 51: LaNavidad se apodera de la cartelera cultural cochabambina",
+   "resumen": "La agenda cultural de Cochabamba en la semana 51 se caracteriza por el espíritu navideño que ya se percibe en la ciudad. LUNES 14 La Alianza Francesa de Cochabamba proyecta el filme Un méter sérieux, del director Thomas Lilti. La función comienza a las 19:30 en la sala Christian Valbert y el ingreso es gratuito. MARTES 15 La Coral Infantil Cochabamba interpretará villancicos en el Mega Center a partir de las 18:00. JUEVES 17 En medio de gran…",
+   "fecha": "2026-12-14T13:25:12+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261214/anzaldo-sus-dos-joyas-musicales-tabla-charango-palta-charango",
+   "titulo": "Anzaldo y sus dos joyas musicales: el tabla charango y el p’alta charango",
+   "resumen": "Asesenta kilómetros al sudeste de la ciudad de Cochabamba, entre serranías áridas y quebradas donde el viento peina los molles y los algarrobos, se asienta Anzaldo. Quien llega hoy por sus caminos polvorientos apenas imagina que este municipio de la provincia Esteban Arce fue, durante siglos, el corazón artesanal que abasteció de música a buena parte del mundo andino. Aquí el charango no llegó como una curiosidad de salón ni como un adorno…",
+   "fecha": "2026-12-14T13:23:12+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261214/informe-unicef-alerta-que-bolivia-seis-cada-10-ninos-viven-pobreza",
+   "titulo": "Informe de Unicef alerta que en Bolivia, seis de cada 10 niños viven en la pobreza",
+   "resumen": "Casi el 60 por ciento de niñas, niños y adolescentes viven en pobreza en Bolivia, lo que equivale a seis de cada 10 personas menores de edad en esa condición, advirtió la representante de Unicef en el país, Katya Marino, durante el homenaje a los 80 años del Fondo de las Naciones Unidas para la Infancia (Unicef) en el mundo y 76 en el país. “La pobreza en la niñez en Bolivia, lamentablemente, en los últimos años, en las últimas décadas, ha…",
+   "fecha": "2026-12-14T13:16:57+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261214/ordenan-prision-preventiva-14-personas-bloquear-yapacani",
+   "titulo": "Ordenan prisión preventiva para 14 personas por bloquear en Yapacaní",
+   "resumen": "La Justicia determinó la detención preventiva por 180 días para 14 de las 16 personas imputadas por los bloqueos en el municipio de Yapacaní, Santa Cruz. Las otras dos recibieron medidas sustitutivas, después de una audiencia cautelar realizada ayer, según reporte de Brújula Digital. Los sindicados fueron aprehendidos el sábado 12 de diciembre durante el operativo policial que despejó la carretera Santa Cruz-Cochabamba, bloqueada durante casi…",
+   "fecha": "2026-12-14T13:13:24+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/un-exfiscal-y-tres-polic%C3%ADas-son-denunciados-de-armar-un-caso-con-informaci%C3%B3n-%E2%80%9Can%C3%B3nima%E2%80%9D",
+   "titulo": "Un exfiscal y tres policías son denunciados de armar un caso con información “anónima”",
+   "resumen": "Una supuesta denuncia “anónima” que no habría ingresado por los canales oficiales, informes policiales con datos cuestionados y actuaciones fiscales sin una asignación formal son algunos de los indicios presentados contra un exfiscal y tres funcionarios policiales, una teniente coronel y dos oficiales, sindicados de presuntamente armar un proceso por legitimación de ganancias ilícitas para extorsionar a sus víctimas, en este caso, a la familia…",
+   "fecha": "2026-12-14T11:45:10+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-anuncia-nuevos-allanamientos-nivel-nacional-por-el-caso-mariaca-esposa-del",
+   "titulo": "Fiscalía anuncia nuevos allanamientos a nivel nacional por el caso Mariaca; esposa del exfiscal debe declarar",
+   "resumen": "El Ministerio Público anunció que realizará nuevos allanamientos y otros actos investigativos a nivel nacional por el denominado caso Mariaca. El fiscal departamental de La Paz, Gabriel Quiroga, informó el viernes que varias personas serán convocadas a declarar, entre ellas la esposa del exfiscal general del Estado, Róger Mariaca, cuya comparecencia fue suspendida anteriormente por cuestiones procesales.",
+   "fecha": "2026-12-13T13:15:59+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-reconoce-que-hay-bolivianos-decepcionados-pero-pide-sus-afines-dar-la-cara",
+   "titulo": "Paz reconoce que hay bolivianos \"decepcionados\", pero pide a sus afines \"dar la cara\"",
+   "resumen": "El presidente Rodrigo Paz reconoció este sábado que hay bolivianos decepcionados con el Gobierno, en el marco de la evaluación del primer año de gestión realizado en el \"Encuentro Por Bolivia\" donde reunió a ministros, viceministros, parlamentarios, autoridades departamentales, municipales y sectores sociales. No obstante, ante esta situación, el primer mandatario llamó a los funcionarios afines a dar la cara. \"Hay que reconocer, no siempre…",
+   "fecha": "2026-12-13T01:10:05+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/sargento-se-encuentra-estable-luego-de-sufrir-quemaduras-al-salvar-dos-ni%C3%B1os-de-la",
+   "titulo": "Sargento se encuentra estable luego de sufrir quemaduras al salvar a dos niños de la violencia familiar",
+   "resumen": "El sargento de la Policía, José Trujillo, se encuentra estable tras sufrir quemaduras en un tercio del cuerpo cuando arriesgó su vida para salvar a dos niños que eran agredidos por su padre. El hecho ocurrió el viernes aproximadamente a las 10 de la mañana en el barrio 10 de Noviembre, Ivirgarzama Cochabamba. \"Dentro de la valoración médica que se ha realizado, él presenta quemaduras en los brazos, así mismo en las piernas, pero la salud del…",
+   "fecha": "2026-12-12T17:01:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/samuel-reconoce-que-un-cometi%C3%B3-errores-por-%E2%80%9Cmalas-alianzas%E2%80%9D-y-apoyar-%E2%80%9Cgobernantes-que-luego",
+   "titulo": "Samuel reconoce que UN cometió errores por “malas alianzas” y apoyar a “gobernantes que luego decepcionaron”",
+   "resumen": "A tiempo de conmemorar el 23 aniversario de Unidad Nacional (UN), Samuel Doria Medina reconoció este sábado que cometieron algunos errores sobre todo por hacer \"malas alianzas\" y \"dar apoyos a gobernantes que luego decepcionaron\". El líder de UN hace poco decidió dejar el apoyo al Gobierno de Rodrigo Paz debido a la demora en los cambios estructurales que necesitaba el país, sobre todo en lo económico. Samuel alertó que más rápido avanzaba la…",
+   "fecha": "2026-12-12T14:29:59+00:00",
+   "medio": "Erbol"
+  }
+ ]
+}
