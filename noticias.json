@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T03:56:04.830202+00:00",
+ "actualizado": "2026-12-15T05:53:17.222736+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,34 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/familia-de-rafael-paz-aguilera-denuncia-que-atentado-fue-un-intento-de-secuestro-PA25528632",
+   "titulo": "Familia de Rafael Paz Aguilera denuncia que atentado fue un “intento de secuestro”",
+   "resumen": "La familia dice que el atentado fue puesto a conocimiento de las autoridades y confían que su trabajo esclarezca plenamente lo sucedido.",
+   "fecha": "2026-12-15T05:53:17.222736+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/el-diesel-vuelve-a-bajar-el-litro-costara-bs-1767-desde-este-martes-NA25528858",
+   "titulo": "El diésel vuelve a bajar: el litro costará Bs 17,67 desde este martes",
+   "resumen": "Con este ajuste el diésel registra una rebaja de Bs 2,90 por litro en menos de un mes",
+   "fecha": "2026-12-15T05:53:17.222736+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/el-precio-del-diesel-baja-a-bs-1767-desde-este-martes/?utm_source=rss&utm_medium=rss&utm_campaign=el-precio-del-diesel-baja-a-bs-1767-desde-este-martes",
+   "titulo": "El precio del diésel baja a Bs 17,67 desde este martes",
+   "resumen": "La Agencia Boliviana de Hidrocarburos (ANH) informó que el precio del diésel bajó a Bs 17,67 el litro a partir de este martes 15 de diciembre. «El precio de este… The post El precio del diésel baja a Bs 17,67 desde este martes first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T05:34:29+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/loteria-powerball-resultados-ganadores-del-14-de-diciembre-de-2026/",
+   "titulo": "Lotería Powerball: resultados ganadores del 14 de diciembre de 2026",
+   "resumen": "Como cada lunes, esta lotería estadounidense dio a conocer los números ganadores del su más reciente sorteo millonario",
+   "fecha": "2026-12-15T04:16:13+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/reportan-un-ataque-armado-contra-el-empresario-rafael-paz-aguilera-y-su-hija-en-el-urubo-NA25527587",
    "titulo": "Reportan un ataque armado contra el empresario Rafael Paz Aguilera y su hija en el Urubó",
@@ -874,6 +902,13 @@
    "resumen": "La brecha en un programa de Microsoft permitió intrusiones deliberadas en múltiples dependencias de Estados Unidos, incluyendo centros nucleares y oficinas estatales",
    "fecha": "2026-12-14T16:45:38+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/tramitan-exhorto-suplicatorio-para-la-extradici%C3%B3n-de-achacollo-desde-brasil",
+   "titulo": "Tramitan exhorto suplicatorio para la extradición de Achacollo desde Brasil",
+   "resumen": "El Tribunal Departamental de Justicia (TDJ) de La Paz informó que está en trámite el exhorto suplicatorio para que, mediante la vía diplomática, sea enviado a Brasil con la finalidad de proceder con la extradición de la exministra Nemesia Achacollo, quien está procesada por el caso Fondo Indígena. El presidente del TDJ, Isaías Vargas, indicó que la solicitud fue presentada al juez de la causa. “Una vez que el juzgado de instrucción elabora los…",
+   "fecha": "2026-12-14T16:42:13+00:00",
+   "medio": "Erbol"
   },
   {
    "url": "https://www.lostiempos.com/actualidad/pais/20261214/cancilleria-destaca-cuatro-beneficios-cumbre-urupabol-bolivia-produccion",
