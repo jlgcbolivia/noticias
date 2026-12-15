@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:21:11.217652+00:00",
+ "actualizado": "2026-12-15T23:27:17.490669+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -9,11 +9,256 @@
   "ABI": 0,
   "eju.tv": 4,
   "Erbol": 20,
-  "Oxígeno": 10,
+  "Oxígeno": 0,
   "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/sale-a-la-luz-video-de-la-camara-trasera-de-la-cybertruck-del-empresario-rafael-paz-aguilera-HG25545741",
+   "titulo": "Sale a la luz video de la cámara trasera de la Cybertruck del empresario Rafael Paz Aguilera",
+   "resumen": "En el video se observa el momento cuando cinco hombres armados descienden del vehículo en el que se transportaba Rafael Paz Aguilera",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/magistratura-rechaza-licencia-de-180-dias-de-spencer-baptista-asume-como-presidente-temporal-AG25547711",
+   "titulo": "Magistratura rechaza licencia de 180 días de Spencer; Baptista asume como presidente temporal",
+   "resumen": "El magistrado Manuel Baptista señaló que Carlos Spencer, detenido por violencia doméstica, solicitó 180 días de licencia",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-con-la-aprobacion-de-creditos-tendremos-cerca-de-us-4500-millones-en-reservas-en-el-banco-central-AG25544895",
+   "titulo": "Paz: “Con la aprobación de créditos tendremos cerca de $us 4.500 millones en reservas en el Banco Central”",
+   "resumen": "El mandatario afirmó que se debe buscar reducir los costos de la formalidad en Bolivia para atraer inversiones, facilitar la actividad empresarial",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/eeuu-velasco-y-el-presidente-del-bid-hablan-de-la-asamblea-de-gobernadores-2028-que-se-hara-en-santa-cruz-GG25546257",
+   "titulo": "EEUU: Velasco y el presidente del BID hablan de la Asamblea de Gobernadores 2028 que se hará en Santa Cruz",
+   "resumen": "Juan Pablo Velasco, gobernador cruceño, señala que la Asamblea de Gobernadores del BID será una oportunidad para mostrarle al mundo el potencial de Santa Cru...",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/cuales-son-las-similitudes-entre-el-ataque-a-la-clinica-y-el-atentado-al-empresario-HG25544517",
+   "titulo": "¿Cuáles son las similitudes entre el ataque a la clínica y el atentado al empresario?",
+   "resumen": "En una semana, se registraron dos casos en Santa Cruz en los que hombres armados, con los rostros cubiertos y chalecos antibalas, atacaron violentamente",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-fiscalia-investiga-como-tentativa-de-asesinato-el-ataque-contra-el-empresario-EG25546112",
+   "titulo": "Santa Cruz: Fiscalía investiga como tentativa de asesinato el ataque contra el empresario",
+   "resumen": "El lunes por la noche, la familia denunció que se trató de un intento de secuestro. En tanto, Fiscalía no descarta ampliar el tipo penal por otros delitos",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/vivimos-con-miedo-familia-despide-al-hombre-acribillado-por-error-en-san-matias-NG25543592",
+   "titulo": "“Vivimos con miedo”: Familia despide al hombre acribillado por error en San Matías",
+   "resumen": "La noche del domingo, un grupo armado ingresó a la vivienda de un hombre de 88 años, presuntamente en busca de armas de fuego de grueso calibre",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/unitel-lleva-las-noticias-de-bolivia-y-el-mundo-directamente-a-tu-whatsapp-OG25546019",
+   "titulo": "UNITEL lleva las noticias de Bolivia y el mundo directamente a tu WhatsApp",
+   "resumen": "A través de su canal oficial, UNITEL.BO ofrece información de último momento, videos, transmisiones y coberturas especiales al alcance de todos, de manera rá...",
+   "fecha": "2026-12-15T23:27:17.490669+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/inteligencia-artificial-china-rusia-y-acuerdos-comerciales-las-claves-de-la-conferencia-de-prensa-de-trump-tras-la-cumbre-del-g20/",
+   "titulo": "Inteligencia artificial, China, Rusia y acuerdos comerciales: las claves de la conferencia de prensa de Trump tras la cumbre del G20",
+   "resumen": "Durante la conferencia final del G20, el mandatario sostuvo que busca un entendimiento entre Moscú y Kiev, respondió a los cuestionamientos sobre su postura y aseguró que trabaja para lograr la paz",
+   "fecha": "2026-12-15T23:19:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/chuquisaca-reportan-600-familias-afectadas-granizada-alcala_1797376360",
+   "titulo": "Chuquisaca: reportan más de 600 familias afectadas por la granizada en Alcalá",
+   "resumen": "El alcalde de Alcalá mencionó que la granizada que cayó el lunes fue de gran magnitud, una situación que ocurrió por primera vez en el municipio",
+   "fecha": "2026-12-15T23:12:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-modifican-ley-alivio-tributario-fijan-tope-bs-125-000-acceder-beneficio_1797376221",
+   "titulo": "La Paz: Modifican Ley de Alivio Tributario y fijan tope de Bs 125.000 para acceder al beneficio",
+   "resumen": "El concejal Fernando Ruiz Saldias informó que las modificaciones fueron incorporadas al proyecto tras la revisión de las nueve observaciones presentadas por el alcalde César Dockweiler. Dos fueron aceptadas totalmente y siete de manera parcial, lo que derivó en 36 cambios al texto original",
+   "fecha": "2026-12-15T23:10:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/senadora-revela-que-la-estafaron-con-un-qr-desde-la-c%C3%A1rcel-de-palmasola",
+   "titulo": "Senadora revela que la estafaron con un QR desde la cárcel de Palmasola",
+   "resumen": "La senadora Claudia Mallón, representante de Cochabamba, reveló que fue víctima de una estafa de 3.500 bolivianos mediante un código QR que, según sus averiguaciones, habría sido generado desde la cárcel de Palmasola, en Santa Cruz. La legisladora relató que encontró en Facebook un anuncio de venta de celulares y decidió realizar un pago anticipado de 3.500 bolivianos, equivalente al 50% del precio del equipo que pretendía comprar. Mallón…",
+   "fecha": "2026-12-15T23:06:42+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/hablaron-gobernador-cruceno-presidente-bid_1797374939",
+   "titulo": "¿De qué hablaron el gobernador cruceño y el presidente del BID?",
+   "resumen": "El encuentro se suscitó en Miami, como parte de la agenda de Velasco, que participa en la Cumbre del G-20",
+   "fecha": "2026-12-15T22:48:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/fifa-vendio-millon-entradas-mundial-femenino-brasil-2027_1797374934",
+   "titulo": "La FIFA ya vendió un millón de entradas para el Mundial femenino Brasil 2027",
+   "resumen": "La FIFA alcanzó este lunes la venta de un millón de entradas para el Mundial de fútbol femenino Brasil 2027 tras dos ofertas, la última lanzada hoy, luego de que el sorteo del viernes definiera los grupos de la competición, así como las fechas y ciudades en que jugará cada selección.",
+   "fecha": "2026-12-15T22:48:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/manchester-city-aplasta-bradford-avanza-semifinales-copa-liga_1797374786",
+   "titulo": "Manchester City aplasta al Bradford y avanza a semifinales de la Copa de la Liga",
+   "resumen": "El conjunto dirigido por Enzo Maresca se impuso por 5-0 y continúa en carrera por revalidar el título.",
+   "fecha": "2026-12-15T22:46:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/barcelona-golea-zaragoza-avanza-octavos-final-copa-rey_1797374536",
+   "titulo": "Barcelona golea al Zaragoza y avanza a octavos de final de la Copa del Rey",
+   "resumen": "Con un doblete de Gabriel Jesús y un tanto de Karim Adeyemi, el conjunto azulgrana se impuso por 3-0 en una noche en la que João Cancelo fue protagonista.",
+   "fecha": "2026-12-15T22:42:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/manuel-baptista-asume-presidencia-consejo-magistratura_1797374293",
+   "titulo": "Baptista asume la presidencia del Consejo de la Magistratura y rechaza licencia de 180 días para Spencer",
+   "resumen": "Baptista asumió la presidencia del Consejo de la Magistratura ante la ausencia de Carlos Spencer, quien cumple detención preventiva en la cárcel de Palmasola",
+   "fecha": "2026-12-15T22:38:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/florida-investigara-el-contrato-sin-licitacion-para-una-nueva-terminal-de-jets-privados-en-el-aeropuerto-de-miami/",
+   "titulo": "Florida investigará el contrato sin licitación para una nueva terminal de jets privados en el aeropuerto de Miami",
+   "resumen": "James Uthmeier anunció citaciones tras aprobarse un arrendamiento exclusivo por medio siglo, mientras la alcaldesa analiza vetar dicho acuerdo y exige revisar sus términos económicos",
+   "fecha": "2026-12-15T22:37:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/banco-central-devuelve-us-30-1-millones-banca-restituir-ahorros_1797374133",
+   "titulo": "El Banco Central devuelve $us 30,1 millones a la banca para restituir ahorros",
+   "resumen": "Los recursos permitirán a las entidades financieras atender depósitos de entre $us 20.001 y $us 50.000. La devolución forma parte del cronograma establecido para restituir los dólares que quedaron retenidos en el sistema financiero durante la crisis de divisas.",
+   "fecha": "2026-12-15T22:35:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/sandra-straube-vuelve-subir-bolivia-podio-mundial-proyecta-nuevo-desafio-aguas-abiertas_1797373848",
+   "titulo": "Sandra Straube vuelve a subir a Bolivia al podio mundial y proyecta un nuevo desafío en aguas abiertas",
+   "resumen": "La nadadora boliviana obtuvo el tercer lugar en el Mundial OCEANMAN 2026, sumando su quinto podio internacional y consolidando una trayectoria deportiva que lleva el nombre del país a competencias de aguas abiertas en distintos continentes.",
+   "fecha": "2026-12-15T22:30:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/dos-leyes-cuestion-asesor-gobernacion-rechaza-acusaciones-gobernador-interino/202612151829081000560.html",
+   "titulo": "Hay dos leyes en cuestión: Asesor de la Gobernación rechaza acusaciones de gobernador interino",
+   "resumen": "Santos Mamani aclaró que la publicación de leyes no es de su competencia. Ratificó que las leyes 733 y 829 tienen observaciones jurídicas y constitucionales que impiden su publicación.",
+   "fecha": "2026-12-15T22:29:08+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/destacan-construccion-nuevo-puerto-santa-cruz_1797373645",
+   "titulo": "Destacan la construcción de un nuevo puerto en Santa Cruz",
+   "resumen": "Se tratará del primer puerto internacional de efectivo uso mixto en el país; es decir, podrá sacar carga del sector público tanto como del privado en forma abierta",
+   "fecha": "2026-12-15T22:27:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/colcapujllay-tendra-tirolesa-bicicletas-aereas-mas-10-habitaciones/202612151822581000558.html",
+   "titulo": "Colcapujllay alista una segunda fase con tirolesa, bicicletas aéreas y hospedaje",
+   "resumen": "La segunda fase del parque ecoturístico de Colcapirhua contempla una inversión cercana a los 3 millones de bolivianos y nuevas atracciones para recibir a visitantes. El municipio prevé estrenar las mejoras el 15 de abril, en su aniversario.",
+   "fecha": "2026-12-15T22:22:58+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/5-datos-revela-devastador-informe-unicef-violencia-sufren-ninos-adolescentes-america-latina_1797373342",
+   "titulo": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
+   "resumen": "A sus 12 años, Bento soñaba con llegar a ser jugador de fútbol, pertenecer a un gran club y conocer a sus ídolos",
+   "fecha": "2026-12-15T22:22:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/beni/aprehenden-juez-liberar-tres-hombres-detenidos-armas-droga_1797373085",
+   "titulo": "Aprehenden a un juez por liberar a tres hombres detenidos con armas y droga",
+   "resumen": "El administrador de justicia fue aprehendido este martes tras un allanamiento en su domicilio. La Fiscalía también desvinculó al fiscal asignado al caso que investiga el secuestro de armas y marihuana",
+   "fecha": "2026-12-15T22:18:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-inicia-renovacion-ciclovia-preve-ampliacion-sacaba/202612151812081000556.html",
+   "titulo": "Alcaldía inicia renovación de Ciclovía y prevé su ampliación hasta Sacaba",
+   "resumen": "Manfred Reyes Villa expresó que el objetivo es incorporar la ciclovía a través del Túnel de la Integración.",
+   "fecha": "2026-12-15T22:12:08+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/urupabol-solidariza-pueblo-paraguay-fuerte-temporal_1797372377",
+   "titulo": "Urupabol se solidariza con el pueblo de Paraguay tras el fuerte temporal",
+   "resumen": "A consecuencia del fenómeno meteorológico en Paraguay, el presidente Pedro Alliana, no asistió al encuentro y delegó esa misión al vicepresidente Antonio Carlos Barrios.",
+   "fecha": "2026-12-15T22:06:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/brasil-podria-financiar-compra-micros-electricos-transporte_1797371804",
+   "titulo": "Brasil podría financiar la compra de micros eléctricos para el transporte",
+   "resumen": "La gestión fue realizada por el presidente de la FAM y alcalde de Tarija, para sustituir la matriz energética del servicio público de transporte",
+   "fecha": "2026-12-15T21:56:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/parlamentarios-presentan-ley-corta-diputados-eliminar-impuesto-grandes-fortunas_1797371505",
+   "titulo": "Parlamentarios presentan ley corta ante Diputados para eliminar el Impuesto a las Grandes Fortunas",
+   "resumen": "La iniciativa busca que la propuesta ingrese con dispensación de trámite y sea tratada de manera independiente en el Senado",
+   "fecha": "2026-12-15T21:51:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/fbf-inspeccionara-estadio-warnes-miras-temporada-2027_1797371298",
+   "titulo": "La FBF inspeccionará el estadio de Warnes con miras a la temporada 2027",
+   "resumen": "El escenario deportivo será evaluado este miércoles para determinar si reúne las condiciones necesarias para albergar los partidos de San Juan en la División Profesional.",
+   "fecha": "2026-12-15T21:48:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/rafael-paz-declara-ataque-armado-fiscalia-revela-vehiculo-recibio-13-disparos_1797371171",
+   "titulo": "Rafael Paz declara por ataque armado y Fiscalía revela que su vehículo recibió 13 disparos",
+   "resumen": "La fiscal departamental de Santa Cruz, Rose María Barrientos, informó que el empresario brindó datos \"precisos\" que orientarán las investigaciones",
+   "fecha": "2026-12-15T21:46:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-sp-500-acumula-una-caida-superior-al-9-y-se-encamina-su-cuarta-baja-mensual-consecutiva/",
+   "titulo": "El S&P 500 acumula una caída superior al 9% y se encamina su cuarta baja mensual consecutiva",
+   "resumen": "La racha de retrocesos sería la más prolongada para los últimos cuatro meses de un año desde 1941, mientras el sector inmobiliario fue el único de los once que avanzó",
+   "fecha": "2026-12-15T21:42:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/agro-pide-senado-ajuste-ley-inversiones-que-invertir-campo-cuente-conservar-tierra/202612151741131000554.html",
+   "titulo": "Agro pide al Senado ajuste a la Ley de Inversiones y que invertir en el campo cuente para conservar la tierra",
+   "resumen": "El reglamento agrario vigente establece que esas mejoras no cuentan para acreditar el trabajo de la tierra, una regla que el sector considera contraria al propósito mismo de la ley.",
+   "fecha": "2026-12-15T21:41:13+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/gabriel-villamil-espacio-liga-quito-futuro-incierto_1797370291",
+   "titulo": "Gabriel Villamil, sin espacio en Liga de Quito y con un futuro incierto",
+   "resumen": "El mediocampista nacional perdió protagonismo durante la última temporada y figura entre los jugadores que no continuarían en el conjunto albo.",
+   "fecha": "2026-12-15T21:31:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/trump-declarara-bajo-juramento-el-19-y-20-de-enero-en-su-demanda-por-difamacion-contra-la-bbc/",
+   "titulo": "Trump declarará bajo juramento el 19 y 20 de enero en su demanda por difamación contra la BBC",
+   "resumen": "El juez fijó siete horas de interrogatorio grabado en video, después de que el presidente cancelara una primera cita en octubre. La causa quedaría lista para juicio en mayo, reducida a la mitad de los 10.000 millones de dólares que reclamaba",
+   "fecha": "2026-12-15T21:25:09+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/rodrigo-paz-posesiona-a-pablo-camacho-como-nuevo-ministro-de-trabajo-MG25543953",
    "titulo": "Rodrigo Paz posesiona a Pablo Camacho como nuevo ministro de Trabajo",
@@ -78,11 +323,25 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://erbol.com.bo/econom%C3%ADa/alcalde-de-tarija-gestiona-autos-el%C3%A9ctricos-con-brasil-lo-que-en-gasolina-era-bs-250-ser%C3%ADa",
+   "titulo": "Alcalde de Tarija gestiona autos eléctricos con Brasil: lo que en gasolina era Bs 250, sería a Bs 40 con electricidad",
+   "resumen": "El alcalde de Tarija, Johnny Torres, anunció que impulsa gestiones con Brasil para facilitar la incorporación de automóviles y microbuses eléctricos al transporte boliviano, con el objetivo de reducir los costos de operación y ofrecer alternativas frente al encarecimiento de los combustibles.",
+   "fecha": "2026-12-15T21:19:51+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://www.opinion.com.bo/policial/caso-riquer-avis-pareja-va-prision-seis-meses-amigo-recibe-detencion-domiciliaria/202612151714121000551.html",
    "titulo": "Caso Riquer Avis: su pareja va a prisión por seis meses y su amigo recibe detención domiciliaria",
    "resumen": "La Fiscalía investiga el hecho como asesinato. La víctima, de 41 años, murió por heridas provocadas con un arma blanca. Los dos investigados compartían con él antes de que se produjera una riña.",
    "fecha": "2026-12-15T21:14:12+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/asoban-atribuye-descuido-usuarios-vulnerabilidad-estafas-digitales_1797368842",
+   "titulo": "Asoban atribuye al descuido de usuarios la vulnerabilidad ante las estafas digitales",
+   "resumen": "El secretario ejecutivo de la entidad, Nelson Villalobos, aseguró que los bancos operan en entornos de alta seguridad y que los ciberdelincuentes buscan obtener las credenciales de los clientes mediante engaños, enlaces y aplicaciones fraudulentas.",
+   "fecha": "2026-12-15T21:07:22+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/caso-aisem-quiroga-pidio-postergar-su-declaracion-el-tata-quispe-le-ofrece-garantias-para-asistir-como-testigo/?utm_source=rss&utm_medium=rss&utm_campaign=caso-aisem-quiroga-pidio-postergar-su-declaracion-el-tata-quispe-le-ofrece-garantias-para-asistir-como-testigo",
@@ -104,6 +363,13 @@
    "resumen": "Una encuesta realizada entre casi 2.000 adultos de Estados Unidos reveló que estas herramientas dejaron de limitarse a sugerir regalos y hoy avanzan hasta la instancia de pago, con autorización del usuario",
    "fecha": "2026-12-15T21:00:19+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/lideres-civicos-coinciden-lucha-continua-consolidacion-autonomia-departamental_1797368176",
+   "titulo": "Líderes cívicos coinciden que la lucha continúa por la consolidación de la autonomía departamental",
+   "resumen": "En conmemoración a los 20 años de la autonomía departamental en Tarija, cívicos organizan un cabildo en el centro político de la chapaca",
+   "fecha": "2026-12-15T20:56:16+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/economia/bid-aprueba-credito-us-400-millones-proteger-consumo-gas-bolivia_1797368141",
@@ -181,6 +447,13 @@
    "resumen": "La acusación federal describe sobornos a empleados de los inversores, firmas falsificadas y un rascacielos de la Quinta Avenida que atrajo USD 245 millones",
    "fecha": "2026-12-15T20:22:15+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/concepcion-artesanos-intercambian-saberes-realzar-patrimonio-cultural_1797365718",
+   "titulo": "Concepción: artesanos intercambian saberes para realzar el patrimonio cultural",
+   "resumen": "Del encuentro participaron representantes de ocho territorios chiquitanos donde intercambiaron técnicas tradicionales y prácticas vinculadas al tallado, la cerámica y el tejido.",
+   "fecha": "2026-12-15T20:15:18+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-martes-15-de-diciembre-de-2026%f0%9f%94%b4/",
