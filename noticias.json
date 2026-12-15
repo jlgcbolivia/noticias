@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T03:28:20.088906+00:00",
+ "actualizado": "2026-12-15T03:56:04.830202+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,9 +10,38 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1
+  "Otro Kanal": 1,
+  "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/reportan-un-ataque-armado-contra-el-empresario-rafael-paz-aguilera-y-su-hija-en-el-urubo-NA25527587",
+   "titulo": "Reportan un ataque armado contra el empresario Rafael Paz Aguilera y su hija en el Urubó",
+   "resumen": "El ataque se produjo la noche de este lunes. La Policía llegó al lugar para iniciar las investigaciones y encontró más de 10 casquillos de bala en el lugar",
+   "fecha": "2026-12-15T03:56:04.830202+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/familia-de-rafael-paz-aguilera-denuncia-que-atentado-armado-fue-un-intento-de-secuestro-PA25528632",
+   "titulo": "Familia de Rafael Paz Aguilera denuncia que atentado armado fue un “intento de secuestro”",
+   "resumen": "La familia dice que el atentado fue puesto a conocimiento de las autoridades y confían que su trabajo esclarezca plenamente lo sucedido.",
+   "fecha": "2026-12-15T03:56:04.830202+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/",
+   "titulo": "EN VIVO | Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cumbre del G20",
+   "resumen": "Tras la tradicional fotografía de familia entre los mandatarios que participan de la cumbre, el líder republicano ofrece una cena en su residencia de Mar-a-Lago, con un menú que combina platos de inspiración francesa y productos estadounidenses",
+   "fecha": "2026-12-15T03:43:50+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/bachilleres-cometa-ernesto-nombre-cambiado-recibio-bs-1000-pase-libre-universidad/202612142340411000526.html",
+   "titulo": "Bachilleres de Cometa: Ernesto (nombre cambiado) recibió Bs 1.000 y pase libre a la universidad",
+   "resumen": "Él es uno de los 22 bachilleres en Humanidades de Cometa. También se graduaron seis técnicos medios en Gastronomía.",
+   "fecha": "2026-12-15T03:40:41+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -357,11 +386,32 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/trump-anuncio-la-venta-de-cazas-f-35-a-turquia-despues-de-que-ankara-aceptara-deshacerse-de-los-misiles-rusos-s-400/",
+   "titulo": "Trump anunció la venta de cazas F-35 a Turquía después de que Ankara aceptara deshacerse de los misiles rusos S-400",
+   "resumen": "El acuerdo, cerrado durante la cumbre del G20 en Florida, abre una salida a la disputa que apartó a Turquía del programa del caza estadounidense hace siete años; Bloomberg asegura que las baterías rusas viajan ya hacia Indonesia, cuyo Ministerio de Defensa niega tener planes de compra",
+   "fecha": "2026-12-15T00:21:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/skydive-de-chatgpt-ya-maneja-la-computadora-con-la-voz-hasta-cinco-horas-semanales-por-usd-100/",
+   "titulo": "Skydive de ChatGPT ya maneja la computadora con la voz: hasta cinco horas semanales por USD 100",
+   "resumen": "La IA mira la pantalla en vivo y hace clic por vos. Cada minuto que escucha se descuenta del cupo, aunque nadie hable",
+   "fecha": "2026-12-15T00:19:59+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://oxigeno.bo/policia-afirma-que-hizo-la-mayor-incautacion-de-marihuana-de-2026-con-un-golpe-de-us-55-millones-al-narcotrafico/?utm_source=rss&utm_medium=rss&utm_campaign=policia-afirma-que-hizo-la-mayor-incautacion-de-marihuana-de-2026-con-un-golpe-de-us-55-millones-al-narcotrafico",
    "titulo": "Policía afirma que hizo la mayor incautación de marihuana de 2026 con un golpe de $us 5,5 millones al narcotráfico",
    "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, destacó este lunes los resultados de la lucha contra el narcotráfico, tras lograr la mayor incautación, durante esta gestión, de más de 4,2… The post Policía afirma que hizo la mayor incautación de marihuana de 2026 con un golpe de $us 5,5 millones al narcotráfico first appeared on Oxígeno Digital .",
    "fecha": "2026-12-15T00:17:00+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/15/karen-read-llego-a-un-acuerdo-con-canton-para-cerrar-su-demanda-por-la-investigacion-de-la-muerte-de-okeefe/",
+   "titulo": "Karen Read llegó a un acuerdo con Canton para cerrar su demanda por la investigación de la muerte de O'Keefe",
+   "resumen": "Los términos no se hicieron públicos y la policía estatal de Massachusetts ya se había comprometido a pagarle USD 100.000 por sus reclamos",
+   "fecha": "2026-12-15T00:12:43+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/bbc/testamento-warren-buffett-revela-distribuira-fortuna-fallecido-multimillonario_1797293171",
@@ -448,6 +498,20 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/procesaran-como-adulto-al-adolescente-acusado-de-matar-a-golpes-a-un-chef-inmigrante-en-el-metro-de-nueva-york/",
+   "titulo": "Procesarán como adulto al adolescente acusado de matar a golpes a un chef inmigrante en el metro de Nueva York",
+   "resumen": "Naizaya Gaddist, de 17 años, seguirá detenido mientras enfrenta un cargo de asesinato por la muerte de Liang Jiecai, ocurrida tras una agresión en Brooklyn",
+   "fecha": "2026-12-14T23:01:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/estados-unidos-e-india-firmaron-un-acuerdo-comercial-por-usd-500000-millones-que-incluye-la-compra-de-aviones-boeing/",
+   "titulo": "Estados Unidos e India firmaron un acuerdo comercial por USD 500.000 millones que incluye la compra de aviones Boeing",
+   "resumen": "El presidente estadounidense, Donald Trump, confirmó el entendimiento durante la cumbre del G20 en Miami, donde también anticipó un pacto con Vietnam",
+   "fecha": "2026-12-14T22:50:39+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/paz-imputan-exalcalde-arias-dos-delitos-caso-construccion-puente_1797288310",
    "titulo": "La Paz: imputan al exalcalde Arias por dos delitos en caso de construcción de un puente",
    "resumen": "El municipio informó que la investigación se sigue por los presuntos delitos de incumplimiento de deberes y contratos lesivos al Estado; y la Fiscalía solicitó la aplicación de medidas cautelares, incluida la detención preventiva de los involucrados.",
@@ -476,11 +540,25 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/hackers-utilizaron-inteligencia-artificial-para-vulnerar-los-sistemas-de-la-nasa-y-de-otras-80-agencias-de-estados-unidos/",
+   "titulo": "Hackers utilizaron inteligencia artificial para vulnerar los sistemas de la NASA y de otras 80 agencias de Estados Unidos",
+   "resumen": "Dos piratas informáticos comprometieron entidades públicas de Estados Unidos en pocos días. Firmas especializadas estimaron que las víctimas vinculadas con ambos superarían las 300",
+   "fecha": "2026-12-14T22:28:15+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/sociales/pablo-arenas-natalia-baya-conquistan-escenario-musical_1797287259",
    "titulo": "Pablo Arenas y Natalia Bayá conquistan el escenario musical",
    "resumen": "Se incorporaron como parte del apoyo coral de Grease, el musical, su talento, compromiso y dedicación les permitieron ganarse un lugar en la producción de Angola Producciones y CODA",
    "fecha": "2026-12-14T22:27:39+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/uscis-explica-que-pasara-con-las-citas-migratorias-tras-el-cierre-federal-del-24-de-diciembre/",
+   "titulo": "USCIS explica qué pasará con las citas migratorias tras el cierre federal del 24 de diciembre",
+   "resumen": "La orden presidencial suspenderá la atención ordinaria el jueves previo a Navidad y prevé nuevas fechas para entrevistas y toma de huellas, con excepciones operativas",
+   "fecha": "2026-12-14T22:19:44+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/bbc/putin-asegura-guerra-ucrania-no-invasion-ilegal-desafiante-intervencion-cumbre-g-20_1797286548",
@@ -502,6 +580,13 @@
    "resumen": "A días de que acabe el estado de excepción, el alcalde de Cochabamba, Manfred Reyes Villa, expresó su apoyo a que la medida vuelva a extenderse; entretanto, el expresidente Jorge… The post Estado de excepción: Manfred apoya que se amplie “para que haya paz”; Tuto dice que “no ha funcionado para nada” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-14T22:10:58+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/trump-firmo-con-vietnam-un-acuerdo-comercial-que-elimina-casi-todos-los-aranceles-a-los-productos-estadounidenses/",
+   "titulo": "Trump firmó con Vietnam un acuerdo comercial que elimina casi todos los aranceles a los productos estadounidenses",
+   "resumen": "El pacto, sellado en la cumbre del G20 en Miami, llega tres días después de que Hanói aprobara por vía rápida una Trump Tower de 920 millones de dólares. Washington no ha dicho cuánto pagarán las exportaciones vietnamitas, amenazadas con un gravamen de hasta el 35%",
+   "fecha": "2026-12-14T22:10:05+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/bbc/muere-94-anos-cacique-raoni-metuktire-lider-indigena-hizo-mundo-le-importara-amazonia_1797286134",
@@ -530,6 +615,13 @@
    "resumen": "El expresidente Jorge Tuto Quiroga manifestó que el proyecto de Ley de Inversiones es \"mejor que no tener nada\", pero planteó una serie de modificaciones como la eliminación del impuesto al capital, el levantamiento total de las restricciones al ingreso y salida de dólares y la incorporación de garantías para acceder al arbitraje internacional, con el objetivo de generar confianza y atraer inversiones nacionales y extranjeras.",
    "fecha": "2026-12-14T21:30:09+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/costa-rica/2026/12/14/costa-rica-envia-a-estados-unidos-40-toneladas-de-cocaina-valoradas-en-usd-1000-millones-para-su-destruccion/",
+   "titulo": "Costa Rica envía a Estados Unidos 40 toneladas de cocaína valoradas en USD 1,000 millones para su destrucción",
+   "resumen": "El cargamento fue trasladado a bordo de una aeronave militar estadounidense como parte de una operación coordinada entre autoridades de ambos países. Costa Rica superó las 80 toneladas de drogas decomisadas durante 2026.",
+   "fecha": "2026-12-14T21:01:30+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.lostiempos.com/actualidad/economia/20261214/paz-anuncia-exportacion-hierro-del-mutun-hidrovia",
@@ -602,6 +694,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/el-tramite-acelerado-para-algunas-green-cards-podria-tardar-el-doble-que-propone-cambiar-el-dhs/",
+   "titulo": "El trámite acelerado para algunas green cards podría tardar el doble: qué propone cambiar el DHS",
+   "resumen": "La iniciativa extendería de 15 a 30 jornadas laborales la respuesta prioritaria en solicitudes EB-1A y EB-1B, aunque todavía requiere comentarios públicos federales",
+   "fecha": "2026-12-14T20:12:30+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://oxigeno.bo/caso-aisem-la-fiscalia-cita-a-declarar-a-daniela-quiroga-en-calidad-de-testigo/?utm_source=rss&utm_medium=rss&utm_campaign=caso-aisem-la-fiscalia-cita-a-declarar-a-daniela-quiroga-en-calidad-de-testigo",
    "titulo": "Caso AISEM: La Fiscalía cita a declarar a Daniela Quiroga en calidad de testigo",
    "resumen": "La exdirectora de la Agencia de Infraestructura en Salud y Equipamiento Médico (AISEM), Daniela Quiroga, fue citada por la Fiscalía a declarar en calidad de testigo por las denuncias de… The post Caso AISEM: La Fiscalía cita a declarar a Daniela Quiroga en calidad de testigo first appeared on Oxígeno Digital .",
@@ -616,6 +715,20 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/el-testamento-de-warren-buffett-deja-millones-a-su-asistente-y-al-menos-usd-100000-a-cada-empleado-de-su-sede/",
+   "titulo": "El testamento de Warren Buffett deja millones a su asistente y al menos USD 100.000 a cada empleado de su sede",
+   "resumen": "La disposición sucesoria también asigna una suma extraordinaria para Debbie Bosanek, mientras Marc Hamburg recibe otra compensación; ambos trabajaron durante décadas desde Berkshire Hathaway, en Omaha, Nebraska",
+   "fecha": "2026-12-14T19:52:59+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/un-avion-de-american-airlines-tuvo-que-abortar-el-despegue-en-chicago-al-detectar-vehiculos-en-la-pista/",
+   "titulo": "Un avión de American Airlines tuvo que abortar el despegue en Chicago al detectar vehículos en la pista",
+   "resumen": "El controlador dio la orden de parar unos 80 segundos después de autorizar la salida; la FAA aún no dijo si investiga ni quién operaba los camiones",
+   "fecha": "2026-12-14T19:33:32+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://oxigeno.bo/urupabol-paz-plantea-potenciar-la-hidrovia-paraguay-parana-y-proyecta-exportar-el-hierro-del-mutun/?utm_source=rss&utm_medium=rss&utm_campaign=urupabol-paz-plantea-potenciar-la-hidrovia-paraguay-parana-y-proyecta-exportar-el-hierro-del-mutun",
    "titulo": "Urupabol: Paz plantea potenciar la Hidrovía Paraguay – Paraná y proyecta exportar el hierro del Mutún",
    "resumen": "Durante la sesión plenaria del Grupo Urupabol este lunes en Tarija, el presidente Rodrigo Paz destacó que en 2025 Bolivia movilizó 840.000 toneladas de carga por la Hidrovía Paraguay –… The post Urupabol: Paz plantea potenciar la Hidrovía Paraguay – Paraná y proyecta exportar el hierro del Mutún first appeared on Oxígeno Digital .",
@@ -628,6 +741,13 @@
    "resumen": "El Ministerio de Educación prevé ejecutar entre 2027 y 2029 un programa de nivelación para reforzar la lectura, escritura y razonamiento matemático de los estudiantes, además de implementar planes de actualización y capacitación docente para atender las deficiencias identificadas en el sistema educativo.",
    "fecha": "2026-12-14T19:24:29+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/melania-trump-y-el-oiea-lanzaron-en-el-g20-un-programa-para-ensenar-ciencia-nuclear-a-estudiantes-de-60-paises/",
+   "titulo": "Melania Trump y Rafael Grossi lanzaron en el G20 un programa para enseñar ciencia nuclear a estudiantes de 60 países",
+   "resumen": "El plan, de tres años, pondrá los materiales educativos del organismo de la ONU al alcance de escolares y universitarios a través de la coalición de la primera dama. Rafael Grossi, que lo presentó junto a ella, fija la meta en un millón de jóvenes para 2030",
+   "fecha": "2026-12-14T19:13:37+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/pais/aumenta-50-fraudes-digitales-paz-policia-dice-que-banco-es-responsable/202612141511021000493.html",
@@ -651,11 +771,39 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/el-tps-para-ciudadanos-de-libano-terminara-en-febrero-que-deben-hacer-los-727-beneficiarios-en-estados-unidos/",
+   "titulo": "El TPS para ciudadanos de Líbano terminará en febrero: qué deben hacer los 727 beneficiarios en Estados Unidos",
+   "resumen": "La protección migratoria seguirá vigente durante los próximos meses, mientras las autoridades recomiendan revisar alternativas legales y permisos laborales disponibles para cada caso individual ahora",
+   "fecha": "2026-12-14T18:57:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/nueva-york-anunciara-en-2027-su-primer-distrito-con-prioridad-peatonal/",
+   "titulo": "Nueva York anunciará en 2027 su primer distrito con prioridad peatonal",
+   "resumen": "El futuro diseño tendrá que compatibilizar la prioridad para quienes caminan con ambulancias, bomberos, transporte adaptado, proveedores, mudanzas y abastecimiento de restaurantes",
+   "fecha": "2026-12-14T18:53:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/fiu-albergo-en-miami-el-evento-tecnologico-transatlantico-mas-importante-de-la-antesala-del-g20/",
+   "titulo": "FIU albergó en Miami el evento tecnológico transatlántico más importante de la antesala del G20",
+   "resumen": "Organizado por La French Tech y el Centro Adam Smith de la universidad, el encuentro reunió a referentes de Europa y las Américas. El presidente de Francia, Emmanuel Macron, envió un video y Moishe Mana fue el entrevistado de la noche",
+   "fecha": "2026-12-14T18:51:19+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.lostiempos.com/actualidad/pais/20261214/cumbre-tarija-esta-marcha-bolivia-busca-ser-puente-pacifico-atlantico",
    "titulo": "La Cumbre de Tarija está en marcha: Bolivia busca ser el puente entre el Pacífico y el Atlántico",
    "resumen": "Los gobiernos de Bolivia, Paraguay, Uruguay y Brasil instalaron la cumbre de Urupabol en la ciudad de Tarija con el fin de lograr un acuerdo para la integración regional, en especial desde la hidrovía Paraguay-Parana. El presidente Rodrigo Paz Pereira propuso al país como el nexo entre el Pacífico y el Atlántico. El presidente Paz encabeza las reuniones junto a representantes de los países participantes.",
    "fecha": "2026-12-14T18:27:44+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/miami-ofrece-a-los-compradores-un-poder-de-negociacion-record-pero-las-tasas-hipotecarias-todavia-complican-la-compra/",
+   "titulo": "Miami ofrece a los compradores un poder de negociación récord, pero las tasas hipotecarias todavía complican la compra",
+   "resumen": "El mercado residencial del sur de Florida atraviesa noviembre con una brecha inusual entre propietarios dispuestos a vender y familias capaces de avanzar con una operación",
+   "fecha": "2026-12-14T18:16:43+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.lostiempos.com/actualidad/seguridad/20261214/challapata-policia-incauta-42-toneladas-marihuana-que-eran-trasladadas",
@@ -665,11 +813,39 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/cumbre-del-g20-xi-jinping-pidio-eliminar-las-trabas-al-comercio-internacional-y-cuestiono-las-politicas-proteccionistas/",
+   "titulo": "Cumbre del G20: Xi Jinping pidió eliminar las trabas al comercio internacional y cuestionó las políticas proteccionistas",
+   "resumen": "Durante su intervención en Miami, el mandatario chino defendió la cooperación entre las principales economías y reclamó estabilidad para las cadenas industriales y de suministro globales, en medio de las tensiones por los aranceles",
+   "fecha": "2026-12-14T17:58:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/cuanto-hay-que-ganar-para-vivir-comodamente-en-nueva-york-la-cifra-supera-los-usd-158000-al-ano/",
+   "titulo": "Cuánto hay que ganar para vivir cómodamente en Nueva York: la cifra supera los USD 158.000 al año",
+   "resumen": "El cálculo contempla vivienda, alimentación, transporte, actividades personales, ahorro y obligaciones financieras, aunque el desembolso real depende del barrio, el hogar y la situación tributaria",
+   "fecha": "2026-12-14T17:41:44+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://erbol.com.bo/seguridad/gobierno-pondera-incautaci%C3%B3n-gigante-de-cuatro-toneladas-de-marihuana-en-challapata",
    "titulo": "Gobierno pondera \"incautación gigante\" de cuatro toneladas de marihuana en Challapata",
    "resumen": "La Policía Boliviana incautó 4,2 toneladas de marihuana en un operativo realizado en la localidad de Challapata, en el departamento de Oruro, informó el ministro de Gobierno, Marco Antonio Oviedo, durante una conferencia de prensa en la que calificó el procedimiento como una \"incautación gigante\". Según la explicación del comandante general de la Policía Boliviana, general Adrián Álvarez, el cargamento que se encontraba en un vehículo estaba…",
    "fecha": "2026-12-14T17:30:56+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/por-que-algunos-contribuyentes-se-mudan-de-nueva-york-y-california-a-florida-la-diferencia-entre-los-impuestos-estatales/",
+   "titulo": "Por qué algunos contribuyentes se mudan de Nueva York y California a Florida: la diferencia entre los impuestos estatales",
+   "resumen": "Los registros del IRS correspondientes al ciclo 2023-2024 muestran que el estado sureño recibió ingresos declarados equivalentes a USD 15.820 millones, mientras dos grandes jurisdicciones perdieron hogares, rentas y base fiscal",
+   "fecha": "2026-12-14T17:10:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/donald-trump-abrio-la-cumbre-del-g20-arreglaremos-el-mundo-entero-lo-convertiremos-en-un-lugar-seguro/",
+   "titulo": "Donald Trump abrió la cumbre del G20: “Arreglaremos el mundo entero, lo convertiremos en un lugar seguro”",
+   "resumen": "Durante la apertura del encuentro internacional en Miami, el anfitrión anunció acuerdos navideños de cese del fuego con Moscú para facilitar rescates de prisioneros y buscar un pronto fin a las hostilidades",
+   "fecha": "2026-12-14T17:02:43+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://erbol.com.bo/nacional/educaci%C3%B3n-anuncia-programa-de-nivelaci%C3%B3n-para-estudiantes-y-capacitaci%C3%B3n-para-maestros",
@@ -693,11 +869,32 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/ciberataques-impulsados-con-ia-afectaron-a-la-nasa-el-departamento-de-energia-y-casi-80-organismos-del-gobierno-estadounidense/",
+   "titulo": "Ciberataques impulsados con IA afectaron a la NASA, el Departamento de Energía y casi 80 organismos del gobierno estadounidense",
+   "resumen": "La brecha en un programa de Microsoft permitió intrusiones deliberadas en múltiples dependencias de Estados Unidos, incluyendo centros nucleares y oficinas estatales",
+   "fecha": "2026-12-14T16:45:38+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.lostiempos.com/actualidad/pais/20261214/cancilleria-destaca-cuatro-beneficios-cumbre-urupabol-bolivia-produccion",
    "titulo": "Cancillería destaca cuatro beneficios de la cumbre de Urupabol para Bolivia en producción, energía y conectividad",
    "resumen": "El Ministerio de Relaciones Exteriores destacó que el encuentro presidencial del Grupo Urupabol traerá cuatro beneficios para Bolivia en torno a la producción, cooperación energética y conexiones. Como una de las primeras ventajas de esta reunión, está la reactivación de la Hidrovía Paraguay-Paraná, que permitirá un acceso a los mercados para la exportación del hierro del Mutún y otros productos. Un segundo punto que destacó esta cartera de…",
    "fecha": "2026-12-14T16:13:54+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/ordenaron-repetir-el-juicio-de-un-caso-historico-sobre-abusos-sexuales-en-un-centro-de-detencion-juvenil-de-nueva-hampshire/",
+   "titulo": "Ordenaron repetir el juicio de un caso histórico sobre abusos sexuales en un centro de detención juvenil de Nueva Hampshire",
+   "resumen": "El Tribunal Supremo estatal anuló el veredicto de USD 38 millones otorgado a David Meehan y la reducción posterior a USD 475.000, al considerar incorrectas las instrucciones dadas al jurado en 2024",
+   "fecha": "2026-12-14T16:00:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/14/nueva-york-afronta-unas-navidades-mas-calidas-y-humedas-por-el-fenomeno-de-el-nino/",
+   "titulo": "Nueva York afronta unas Navidades más cálidas y húmedas por el fenómeno de El Niño",
+   "resumen": "El Centro de Predicción Climática estima valores térmicos superiores a los habituales en el noreste estadounidense, junto con un aumento de las precipitaciones sobre la costa atlántica durante la temporada",
+   "fecha": "2026-12-14T15:58:39+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.lostiempos.com/actualidad/mundo/20261214/trump-llega-miami-cumbre-del-g20-promete-2-dias-muy-interesantes",
