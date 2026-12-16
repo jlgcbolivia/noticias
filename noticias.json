@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T09:02:23.947856+00:00",
+ "actualizado": "2026-12-16T09:58:14.608673+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -351,6 +351,20 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/bolivia-ataque-crimen-organizado_1797378864",
+   "titulo": "Bolivia, bajo el ataque del crimen organizado",
+   "resumen": "",
+   "fecha": "2026-12-15T23:54:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cuarto-hora-cenicienta-suene-grande_1797378580",
+   "titulo": "El cuarto de hora para que la Cenicienta sueñe en grande",
+   "resumen": "Santa Cruz necesita un centro de artes escénicas",
+   "fecha": "2026-12-15T23:49:40+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/victimas-fraudes-digitales-podran-recuperar-dinero-dice-asoban/202612151946361000564.html",
    "titulo": "¿Víctimas de fraudes digitales podrán recuperar su dinero?, esto dice Asoban",
    "resumen": "Desde Asoban se informó que las víctimas de fraudes digitales que cuenten con un seguro bancario podrán realizar los trámites correspondientes para encontrar las vías y recuperar el dinero perdido.",
@@ -659,6 +673,13 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1797371313",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-15T21:48:33+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/fbf-inspeccionara-estadio-warnes-miras-temporada-2027_1797371298",
    "titulo": "La FBF inspeccionará el estadio de Warnes con miras a la temporada 2027",
    "resumen": "El escenario deportivo será evaluado este miércoles para determinar si reúne las condiciones necesarias para albergar los partidos de San Juan en la División Profesional.",
@@ -670,6 +691,13 @@
    "titulo": "Rafael Paz declara por ataque armado y Fiscalía revela que su vehículo recibió 13 disparos",
    "resumen": "La fiscal departamental de Santa Cruz, Rose María Barrientos, informó que el empresario brindó datos \"precisos\" que orientarán las investigaciones",
    "fecha": "2026-12-15T21:46:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/sabe-usted-realmente-esta-comprando_1797371110",
+   "titulo": "¿Sabe usted lo que realmente está comprando?",
+   "resumen": "",
+   "fecha": "2026-12-15T21:45:10+00:00",
    "medio": "El Deber"
   },
   {
@@ -687,9 +715,30 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/derecho-imaginar-manana_1797370750",
+   "titulo": "El derecho a imaginar el mañana",
+   "resumen": "",
+   "fecha": "2026-12-15T21:39:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/no-necesitamos-ser-iguales-tener-identidad-comun_1797370545",
+   "titulo": "No necesitamos ser iguales para tener una identidad común",
+   "resumen": "",
+   "fecha": "2026-12-15T21:35:45+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/gabriel-villamil-espacio-liga-quito-futuro-incierto_1797370291",
    "titulo": "Gabriel Villamil, sin espacio en Liga de Quito y con un futuro incierto",
    "resumen": "El mediocampista nacional perdió protagonismo durante la última temporada y figura entre los jugadores que no continuarían en el conjunto albo.",
+   "fecha": "2026-12-15T21:31:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/relacion-existe-educacion-democracia_1797370291",
+   "titulo": "¿Qué relación existe entre la educación y la democracia?",
+   "resumen": "",
    "fecha": "2026-12-15T21:31:31+00:00",
    "medio": "El Deber"
   },
