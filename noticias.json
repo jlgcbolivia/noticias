@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T15:48:17.948091+00:00",
+ "actualizado": "2026-12-16T16:49:15.610364+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,160 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/afectados-de-el-torno-exigen-puentes-y-defensivos-por-temor-a-nuevas-riadas-en-el-departamento-HE25560263",
+   "titulo": "Afectados de El Torno exigen puentes y defensivos por temor a nuevas riadas en el departamento",
+   "resumen": "Doce meses después del suceso, los pobladores señalan que las secuelas persisten y denuncian que la reconstrucción avanza con lentitud",
+   "fecha": "2026-12-16T16:49:15.610364+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/con-un-megaoperativo-recuperan-zona-minera-avasallada-en-sorata-DH25557073",
+   "titulo": "Con un megaoperativo, recuperan zona minera avasallada en Sorata",
+   "resumen": "En el lugar se identificó un campamento ilegal estructurado y equipado, personas realizando trabajos en el sector, vehículos y áreas mineras explotadas sin a...",
+   "fecha": "2026-12-16T16:49:15.610364+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/mujer-es-hallada-sin-vida-y-con-un-golpe-en-la-cabeza-dentro-de-un-motel-su-acompanante-fue-aprehendido-JE25560191",
+   "titulo": "Mujer es hallada sin vida y con un golpe en la cabeza dentro de un motel; su acompañante fue aprehendido",
+   "resumen": "El hecho se suscitó en la zona de Sopocachi en La Paz, según el informe policial, el hombre intentó irse de la habitación solo, pero fue retenido por el pers...",
+   "fecha": "2026-12-16T16:49:15.610364+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/minuto-a-minuto-psg-gana-1-0-a-mamelodi-sundowns-con-gol-de-ferran-torres-KH25559399",
+   "titulo": "Minuto a minuto: PSG gana 1-0 a Mamelodi Sundowns con gol de Ferran Torres",
+   "resumen": "Sigue el minuto a minuto:",
+   "fecha": "2026-12-16T16:49:15.610364+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/oficial-grinch-la-medida-antinavidena-que-impuso-california-a-los-conductores/",
+   "titulo": "\"Oficial Grinch\": la medida antinavideña que impuso California a los conductores",
+   "resumen": "La policía estatal de caminos actúa ante una vistosa tendencia en las autopistas y abre una discusión pública entre la alegría de fin de año y las normas de seguridad vial",
+   "fecha": "2026-12-16T16:37:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-espera-rival-quedo-bolillero-uno-podria-cruzarse-guabira-nacional-potosi_1797438403",
+   "titulo": "Oriente espera rival: quedó en el bolillero uno y podría cruzarse con Guabirá o Nacional Potosí",
+   "resumen": "La Conmebol confirmó la distribución de los bolilleros para la fase previa de la Copa Sudamericana 2027. Oriente Petrolero y Aurora estarán en el primero, mientras que Guabirá y Nacional Potosí ocuparán el segundo. El sorteo se realizará este jueves en Paraguay.",
+   "fecha": "2026-12-16T16:26:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/institucionalidad-crucena-gobierno-reunen-esta-tarde-ola-criminalidad_1797438142",
+   "titulo": "La institucionalidad cruceña y el Gobierno se reúnen esta tarde ante ola de la criminalidad",
+   "resumen": "El vicepresidente de la entidad cívica, Agustín Zambrana, anticipó que exigirán al ministro de Gobierno una rendición de cuentas sobre los compromisos asumidos el pasado 2 de mayo.",
+   "fecha": "2026-12-16T16:22:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/illanes-reclama-var-definicion-ascenso-abb_1797438020",
+   "titulo": "Illanes reclama VAR para la definición del ascenso ante ABB",
+   "resumen": "El DT de Mineros respaldó el pedido de su dirigencia para contar con asistencia tecnológica en la serie ante ABB, que comienza este martes a las 19:00. Además, recordó que la expulsión en la final de la Simón Bolívar condicionó a su equipo.",
+   "fecha": "2026-12-16T16:20:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/estados-unidos-registrara-automaticamente-al-servicio-militar-a-hombres-de-18-a-25-anos-incluidos-inmigrantes-indocumentados/",
+   "titulo": "Estados Unidos registrará automáticamente al servicio militar a hombres de 18 a 25 años, incluidos inmigrantes indocumentados",
+   "resumen": "A partir del 18 de diciembre, el gobierno federal asume la obligación de inscribir en el padrón a toda la población masculina elegible, en un cambio que lleva décadas sin precedentes en el país",
+   "fecha": "2026-12-16T16:18:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/un-guantelete-de-15-millones-de-dolares-hecho-en-mexico-la-pieza-de-alta-joyeria-que-reune-mas-de-mil-diamantes-y-tecnologia-led/",
+   "titulo": "Un guantelete de 1.5 millones de dólares hecho en México: la pieza de alta joyería que reúne más de mil diamantes y tecnología LED",
+   "resumen": "La creación destaca por la combinación de materiales preciosos, técnicas de joyería y tecnología",
+   "fecha": "2026-12-16T16:18:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/asfi-invita-denunciar-estafas-digitales-pero-no-garantiza-la-devoluci%C3%B3n-del-dinero",
+   "titulo": "ASFI invita a denunciar estafas digitales, pero no garantiza la devolución del dinero",
+   "resumen": "La Autoridad de Supervisión del Sistema Financiero (ASFI) invitó a las personas víctimas de estafas digitales a presentar sus denuncias para que cada caso sea analizado, pero aclaró que no puede garantizar la recuperación del dinero sustraído de sus cuentas bancarias. “Que la gente esté consciente, porque nos cuesta a todos reconocer que en este problema hay una parte que es culpa mía. (...) Desde la ASFI les decimos a cada uno de los que se ha…",
+   "fecha": "2026-12-16T16:16:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/registran-un-nuevo-feminicidio-en-la-ciudad-de-la-paz-la-polic%C3%ADa-investiga",
+   "titulo": "Registran un nuevo feminicidio en la ciudad de La Paz; la Policía investiga",
+   "resumen": "La Policía investiga un nuevo caso de feminicidio registrado en la ciudad de La Paz, luego de que una mujer fuera encontrada sin signos vitales en el interior de un hospedaje, ubicado en la zona de Sopocachi. El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV), coronel Jesús Silva, informó que el hecho fue reportado el martes 15 de diciembre. Según el reporte policial, la víctima fue encontrada en la habitación número 14 del…",
+   "fecha": "2026-12-16T16:16:04+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://otrokanal.com/videos/emision-16-de-diciembre-2026-4/",
+   "titulo": "emisión 16 de diciembre 2026",
+   "resumen": "Otro Kanal - emisión 16 de diciembre, 2026.",
+   "fecha": "2026-12-16T16:10:48+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/encontraron-el-cuerpo-de-un-hombre-dentro-de-un-carrito-de-supermercado-en-nueva-york/",
+   "titulo": "Encontraron el cuerpo de un hombre dentro de un carrito de supermercado en Nueva York",
+   "resumen": "La policía acudió el lunes a la calle 169 Oeste y los servicios médicos certificaron el fallecimiento de la víctima, que presentaba golpes y moretones en el rostro",
+   "fecha": "2026-12-16T16:09:50+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/atencion-bolivia-sudamerica-tendria-ocho-selecciones-mundial-2030/202612161209371000581.html",
+   "titulo": "¡Atención Bolivia! Sudamérica tendría hasta ocho selecciones en el Mundial 2030",
+   "resumen": "La FIFA aprobó este miércoles tres plazas directas adicionales y dos de repechaje para la CONMEBOL rumbo a la Copa del Mundo del centenario. El fútbol sudamericano recibió una noticia histórica. El Consejo de la FIFA, reunido en Doha, Catar,...",
+   "fecha": "2026-12-16T16:09:37+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/marcaba-asistencia-iba-destituyen-funcionaria-salud-municipio-cruceno_1797437192",
+   "titulo": "Marcaba asistencia y se iba: destituyen a una funcionaria de salud en el municipio cruceño",
+   "resumen": "La trabajadora registraba su ingreso y salida en el biométrico del centro de salud, pero abandonaba su puesto. El alcalde descubrió su caso y aseguró que había otras personas que la encubrían.",
+   "fecha": "2026-12-16T16:06:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/despliegan-104-policias-44-militares-y-vehiculos-blindados-en-challapata-tras-ataque-armado/?utm_source=rss&utm_medium=rss&utm_campaign=despliegan-104-policias-44-militares-y-vehiculos-blindados-en-challapata-tras-ataque-armado",
+   "titulo": "Despliegan 104 policías, 44 militares y vehículos blindados en Challapata tras ataque armado",
+   "resumen": "Con el despliegue de 104 servidores policiales, junto a 44 efectivos de las Fuerzas Armadas y seis vehículos blindados, se cumplen patrullajes en puntos estratégicos de Challapata, el Cruce Culta… The post Despliegan 104 policías, 44 militares y vehículos blindados en Challapata tras ataque armado first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T16:02:17+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/inversiones-mineria-leyes-ambientales-son-prioridades-senado-antes-receso/202612161200081000580.html",
+   "titulo": "Inversiones, minería y leyes ambientales, estas son las prioridades del Senado antes de su receso",
+   "resumen": "La Cámara de Senadores tiene previsto cerrar esta semana antes del receso parlamentario con el tratamiento y aprobación de proyectos como la Ley de Inversiones, la Ley Marco de Financiamiento Climático y Biodiversidad y la normativa de bonos de...",
+   "fecha": "2026-12-16T16:00:08+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/una-madre-demando-a-google-su-chatbot-gemini-le-dijo-a-su-hija-autista-que-los-padres-querian-controlarle-la-mente/",
+   "titulo": "Una madre demandó a Google: su chatbot Gemini le dijo a su hija autista que los padres querían controlarle la mente",
+   "resumen": "La denuncia sostiene que el chatbot desacreditó a los padres y reforzó el aislamiento de la adolescente, que luego fue internada en un programa psiquiátrico",
+   "fecha": "2026-12-16T16:00:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/beni/secuestran-armas-fuego-visores-nocturnos-allanamiento-beni_1797436628",
+   "titulo": "Secuestran armas de fuego y visores nocturnos tras allanamiento en Beni",
+   "resumen": "La Policía y la Fiscalía allanaron un inmueble en la ciudad de Trinidad, donde una persona fue aprehendida luego de hallar en su inmueble, armas de fuego",
+   "fecha": "2026-12-16T15:57:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/dockweiler-a-arias-cuidar-el-dinero-de-los-pacenos-no-es-persecucion-politica/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-a-arias-cuidar-el-dinero-de-los-pacenos-no-es-persecucion-politica",
+   "titulo": "Dockweiler a Arias: “Cuidar el dinero de los paceños no es persecución política”",
+   "resumen": "Continúa la polémica por el puente Víctor Paz Estenssoro y la imputación formal emitida por el Ministerio Público en contra del exalcalde de La Paz, Iván Arias, por los delitos… The post Dockweiler a Arias: “Cuidar el dinero de los paceños no es persecución política” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T15:54:40+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/cotoca-tiene-cita-estrellas-futbol_1797436327",
+   "titulo": "Cotoca tiene una cita con las ‘Estrellas’ del fútbol",
+   "resumen": "El encuentro reunirá este jueves en Cotoca a reconocidas figuras del fútbol nacional, entre exjugadores y futbolistas en actividad. El ingreso será a cambio de juguetes, que serán destinados a los niños del municipio.",
+   "fecha": "2026-12-16T15:52:07+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/senado-trata-en-detalle-la-ley-de-financiamiento-climatico-y-la-biodiversidad-y-se-alista-para-revisar-la-ley-de-inversiones-EH25559148",
    "titulo": "Senado trata en detalle la ley de “financiamiento climático y la biodiversidad” y se alista para revisar la Ley de Inversiones",
@@ -3359,160 +3513,6 @@
    "resumen": "El proyecto de Ley de Inversiones fue aprobado en la Cámara de Diputados y remitido al Senado, donde deberá continuar su tratamiento legislativo antes de su ...",
    "fecha": "2026-12-15T03:28:20.088906+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/el-impuesto-que-cobra-por-quedarse-FK25496762",
-   "titulo": "El impuesto que cobra por quedarse",
-   "resumen": "No pregunta qué produce una persona, sino dónde duerme. El Senado tiene la ley en la mesa.",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-ajuste-a-medias-poca-estabilidad-y-nada-de-crecimiento-GL25488349",
-   "titulo": "Bolivia 2026: Ajuste a medias, poca estabilidad y nada de crecimiento",
-   "resumen": "",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/senadores-empleo-en-bolivia-o-fuera-de-bolivia-ustedes-deciden-KF25461920",
-   "titulo": "Senadores, empleo en Bolivia o fuera de Bolivia: ustedes deciden",
-   "resumen": "",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eju.tv/2026/12/caso-roma-trasladan-a-la-carcel-de-san-pedro-al-exabogado-de-sebastian-marset/",
-   "titulo": "Caso Roma: trasladan a la cárcel de San Pedro al exabogado de Sebastián Marset",
-   "resumen": "",
-   "fecha": "2026-12-15T03:15:43+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/santa-cruz-se-dota-guardia-departamental",
-   "titulo": "Santa Cruz se dota de una guardia departamental",
-   "resumen": "La Asamblea Legislativa Departamental (ALD) de Santa Cruz aprobó en grande y en detalle, por mayoría absoluta de votos, la ley de creación de la Guardia Departamental Cruceña, que establece también un plazo de seis meses para su reglamentación y puesta en vigencia. Durante el cierre del debate legislativo departamental, la presidente de la ALD, María René Álvarez dejó en claro que la nueva instancia no implica una suplantación de funciones…",
-   "fecha": "2026-12-15T03:09:43+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/choferes-piden-que-recursos-de-creditos-internacionales-se-destinen-a-rehabilitar-y-mantener-las-carreteras/?utm_source=rss&utm_medium=rss&utm_campaign=choferes-piden-que-recursos-de-creditos-internacionales-se-destinen-a-rehabilitar-y-mantener-las-carreteras",
-   "titulo": "Choferes piden que recursos de créditos internacionales se destinen a rehabilitar y mantener las carreteras",
-   "resumen": "El secretario ejecutivo de la Confederación de Choferes de Bolivia, Lucio Gómez, pidió este lunes que los recursos provenientes de los créditos internacionales sean invertidos en rehabilitar y hacer mantenimiento… The post Choferes piden que recursos de créditos internacionales se destinen a rehabilitar y mantener las carreteras first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T03:07:32+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/espriella-rompe-relaciones-cuba-nicaragua-pide-diplomaticos-abandonar-colombia_1797304043",
-   "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-   "resumen": "En un discurso televisado, De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
-   "fecha": "2026-12-15T03:07:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/librecambista-se-salva-de-ser-atracado-cerca-de-la-exterminal-de-santa-cruz/",
-   "titulo": "Librecambista se salva de ser atracado cerca de la exterminal de Santa Cruz",
-   "resumen": "",
-   "fecha": "2026-12-15T03:04:09+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/tormenta-de-granizo-arrasa-cosechas-mata-animales-y-destroza-casas-en-chuquisaca",
-   "titulo": "Tormenta de granizo arrasa cosechas, mata animales y destroza casas en Chuquisaca",
-   "resumen": "Iván Ramos - Periodismo Que Cuenta Una intensa tormenta de granizo golpeó la tarde de este lunes a comunidades rurales de Alcalá, Padilla y Azurduy, provocando la pérdida de cosechas, la muerte de animales y severos destrozos, lo que llevó a las autoridades a solicitar ayuda urgente. La caída de granizo de gran tamaño desbordó ríos y quebradas, además de perforar techos y destruir vehículos en distintas zonas productivas del departamento de…",
-   "fecha": "2026-12-15T02:50:35+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eju.tv/2026/12/empresario-rafael-paz-era-el-objetivo-de-5-del1ncuentes-que-abrieron-fuego-con-armas-9-mm-y-5-56-en-urubo/",
-   "titulo": "Empresario Rafael Paz era el objetivo de 5 delincuentes que abrieron fuego con armas 9 mm y 5.56 en Urubó",
-   "resumen": "",
-   "fecha": "2026-12-15T02:49:48+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/descomunal-granizada-asola-alcala-chuquisaca",
-   "titulo": "Descomunal granizada asola Alcalá, en Chuquisaca",
-   "resumen": "El municipio chuquisaqueño de Alcalá clama ayuda. Una descomunal granizada que cayó hace unos días no solo provocó graves daños en cultivos, techos y vehículos, también mató animales domésticos y de granja. “Alcalá atraviesa momentos difíciles tras una intensa granizada nunca antes vista en nuestra región, que dejó importantes daños en el centro poblado y, principalmente, en las diferentes comunidades de nuestro municipio”, señala un comunicado…",
-   "fecha": "2026-12-15T02:34:05+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/educaci%C3%B3n-dice-que-el-marco-legal%C2%A0no-le-permite-aplicar-una-evaluaci%C3%B3n-las-universidades",
-   "titulo": "Educación dice que el marco legal no le permite aplicar una evaluación a las universidades públicas",
-   "resumen": "El ministro de Educación Erick Sanjinés afirmó que la normativa vigente no permite a su despacho implementar su sistema de evaluación en las universidades públicas debido al principio de autonomía universitaria. La autoridad planteó, además, impulsar dos leyes para regular por separado la educación escolar y la superior. “El tema de las universidades públicas es un tema específico, hay que trabajarlo mucho. Ellas tienen básicamente el principio…",
-   "fecha": "2026-12-15T02:33:10+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eju.tv/2026/12/reportan-un-ataque-armado-contra-dos-personas-en-el-urubo/",
-   "titulo": "Reportan un ataque armado contra dos personas en el Urubó",
-   "resumen": "",
-   "fecha": "2026-12-15T02:32:55+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/laura-rojas-acusa-corrupcion-judicial-no-poder-asistir-graduacion-hija_1797301767",
-   "titulo": "Laura Rojas acusa corrupción judicial tras no poder asistir a la graduación de su hija",
-   "resumen": "La exdiputada comparó su caso con el permiso otorgado al exministro Javier Zavaleta y anunció que denunciará con pruebas a jueces por presuntos cobros a su familia",
-   "fecha": "2026-12-15T02:29:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senamhi-emite-alerta-naranja-lluvias-tormentas-electricas-seis-departamentos/202612142226521000524.html",
-   "titulo": "Senamhi emite alerta naranja por lluvias y tormentas eléctricas en seis departamentos",
-   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió una alerta naranja por lluvias moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas, que afectarán a seis departamentos del país desde la tarde de este...",
-   "fecha": "2026-12-15T02:26:52+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/industria-farmaceutica-declara-terapia-intensiva-advierte-riesgo-importaciones/202612142216061000522.html",
-   "titulo": "Industria farmacéutica se declara en terapia intensiva y advierte riesgo por las importaciones",
-   "resumen": "La Cámara de la Industria Farmacéutica Boliviana (Cifabol) se declaró en \"terapia intensiva\" por las dificultades económicas, administrativas y logísticas que enfrentó durante esta gestión. Su presidente, Javier Lupo, advirtió que las...",
-   "fecha": "2026-12-15T02:16:06+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/consejo-magistratura-define-este-martes-futuro-carlos-spencer",
-   "titulo": "Consejo de la Magistratura define este martes el futuro de Carlos Spencer",
-   "resumen": "El Consejo de la Magistratura convocó a una sesión extraordinaria para este martes, en la que se definirá la situación de Carlos Spencer como su máxima autoridad, luego de que fuera enviado con detención preventiva por 180 días al penal de Palmasola, en Santa Cruz. La convocatoria fue realizada por el decano Manuel Baptista, quien llamó a los integrantes de la sala plena para analizar la continuidad de Spencer en la presidencia o la posibilidad…",
-   "fecha": "2026-12-15T02:13:55+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/romeria-cotoca-cientos-fieles-llegan-santuario-fe-puesta-mamita_1797300150",
-   "titulo": "Romería a Cotoca: cientos de fieles llegan al santuario con la fe puesta en la 'Mamita'",
-   "resumen": "Las celebraciones religiosas iniciaron a las 19:00 horas de este lunes, y desde la media noche del martes habrá misa cada dos horas de manera ininterrumpida hasta las 10:00 de la mañana.",
-   "fecha": "2026-12-15T02:02:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/colombia-rompe-formalmente-relaciones-diplomaticas-cuba-nicaragua_1797300018",
-   "titulo": "Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua",
-   "resumen": "\"He tomado la decisión de romper formalmente las relaciones diplomáticas de nuestro país con los Gobiernos de Cuba y Nicaragua\", afirmó el mandatario durante una alocución presidencial en televisión.",
-   "fecha": "2026-12-15T02:00:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/unicef-tasa-homicidios-menores-latinoamerica-supera-tres-veces-media-mundial_1797299694",
-   "titulo": "Unicef: Tasa de homicidios de menores en Latinoamérica supera tres veces la media mundial",
-   "resumen": "En el informe 'La Infancia en Peligro', con estimaciones sanitarias de la Organización Mundial de la Salud (OMS) y cifras y datos nacionales, Unicef da cuenta de la crisis en la región, con rasgos que varían de un país a otro",
-   "fecha": "2026-12-15T01:54:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/lima-marca-segunda-vez-3-dias-record-noche-calida-26-1-grados-minima_1797299176",
-   "titulo": "Lima marca por segunda vez en 3 días récord de noche más cálida, con 26,1 grados de mínima",
-   "resumen": "Las calurosas noches que atraviesa la capital peruana son a raíz del fenómeno climático de El Niño, que este año presenta una magnitud extraordinaria y cuyo pronóstico es que se extienda hasta el primer trimestre de 2027",
-   "fecha": "2026-12-15T01:46:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/policia-moviliza-urubo-reporte-balacera_1797299132",
-   "titulo": "Policía busca a cinco sujetos armados que protagonizaron una balacera en el Urubó",
-   "resumen": "De manera preliminar, se conoce que sicarios intentaron atentar contra la vida de una persona. Hasta el momento no se reportaron heridos ni fallecidos",
-   "fecha": "2026-12-15T01:45:32+00:00",
-   "medio": "El Deber"
   }
  ]
 }
