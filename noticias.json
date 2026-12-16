@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:00:13.389535+00:00",
+ "actualizado": "2026-12-16T14:01:59.207348+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,185 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/senadora-mallon-si-hay-voluntad-politica-el-impuesto-a-las-fortunas-se-anulara-hasta-el-viernes-con-otra-ley-KH25555690",
+   "titulo": "Senadora Mallón: Si hay voluntad política, el impuesto a las fortunas se anulará “hasta el viernes” con otra ley",
+   "resumen": "“La Ley de Inversiones va a ser eficaz en cuanto tenga realmente seguridad jurídica y en cuanto abroguemos el Impuesto a las Grandes Fortunas”, señaló la sen...",
+   "fecha": "2026-12-16T14:01:59.207348+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-ley-del-silencio-y-grafitis-atribuidos-a-grupos-criminales-tensionan-san-matias-JH25556609",
+   "titulo": "La “ley del silencio” y grafitis atribuidos a grupos criminales tensionan San Matías",
+   "resumen": "Pobladores y autoridades del municipio cruceño evitan pronunciarse sobre los hechos de violencia por temor a represalias ante la ola de sicariatos",
+   "fecha": "2026-12-16T14:01:59.207348+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/inundaciones-en-puerto-villarroel-lluvias-continuaran-hasta-el-fin-de-semana-y-hay-riesgo-de-nuevos-desbordes-NH25557219",
+   "titulo": "Inundaciones en Puerto Villarroel: Lluvias continuarán hasta el fin de semana y hay riesgo de nuevos desbordes",
+   "resumen": "Las constantes precipitaciones han provocado el rebalse de ríos por lo que el agua ingresó a zonas pobladas y dejó anegados varios sectores",
+   "fecha": "2026-12-16T14:01:59.207348+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/conductor-impacta-contra-una-pasarela-peatonal-y-agrede-a-vecinos-que-le-reclamaron-por-los-danos-IH25555836",
+   "titulo": "Conductor impacta contra una pasarela peatonal y agrede a vecinos que le reclamaron por los daños",
+   "resumen": "El hecho se registró en la avenida Blanco Galindo, Cochabamba, donde el responsable del hecho se dio a la fuga, pero fue capturado por la Policía",
+   "fecha": "2026-12-16T14:01:59.207348+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/mineros-y-abb-abren-la-serie-por-el-indirecto-con-la-mira-puesta-en-el-arbitraje-DH25557334",
+   "titulo": "Mineros y ABB abren la serie por el indirecto con la mira puesta en el arbitraje",
+   "resumen": "Mineros y ABB afrontarán este miércoles el partido de ida del ascenso-descenso indirecto, a las 19:00, en el estadio Víctor Agustín Ugarte. Lo llamativo es que ambos equipos ‘cruzan los dedos’ para que el arbitraje no influya en el resultado. Mineros es subcampeón de la Copa Simón Bolívar y sueña co...",
+   "fecha": "2026-12-16T14:01:59.207348+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/ocho-boletos-para-sudamerica-alcanza-para-que-bolivia-vuelva-a-un-mundial-GH25556716",
+   "titulo": "Ocho boletos para Sudamérica: ¿alcanza para que Bolivia vuelva a un Mundial?",
+   "resumen": "La Federación Boliviana de Fútbol (FBF) recibió una buena noticia: tiene la opción de luchar por uno de los tres cupos directos o por uno de los dos lugares del repechaje internacional para soñar con llegar al Mundial 2030. “¡Seguimos haciendo historia para Sudamérica!”, señaló el titular de la Conm...",
+   "fecha": "2026-12-16T14:01:59.207348+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/samuel-sobre-su-alejamiento-del-gobierno-nos-dimos-cuenta-que-su-principal-objetivo-era-enriquecerse/?utm_source=rss&utm_medium=rss&utm_campaign=samuel-sobre-su-alejamiento-del-gobierno-nos-dimos-cuenta-que-su-principal-objetivo-era-enriquecerse",
+   "titulo": "Samuel sobre su alejamiento del Gobierno: “Nos dimos cuenta que su principal objetivo era enriquecerse”",
+   "resumen": "El líder de Unidad Nacional (UN), Samuel Doria Medina, se refirió a su alejamiento del Gobierno de Rodrigo Paz y señaló que tomó la decisión al percatarse que las actualidades… The post Samuel sobre su alejamiento del Gobierno: “Nos dimos cuenta que su principal objetivo era enriquecerse” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T14:01:59.207348+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/ser-imputado-arias-defiende-puente-victor-paz-estenssoro-es-obra-estrategica/202612160947451000575.html",
+   "titulo": "Tras ser imputado, Arias defiende el puente Víctor Paz Estenssoro: \"Es una obra estratégica\"",
+   "resumen": "Iván Arias defendió la construcción del puente Víctor Paz Estenssoro y aseguró que cuenta con respaldo técnico, tras la imputación fiscal por presuntas irregularidades en la obra.",
+   "fecha": "2026-12-16T13:47:45+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/la-fifa-otorga-dos-repescas-a-sudamerica-y-podria-haber-ocho-selecciones-de-conmebol-en-el-mundial-2030/?utm_source=rss&utm_medium=rss&utm_campaign=la-fifa-otorga-dos-repescas-a-sudamerica-y-podria-haber-ocho-selecciones-de-conmebol-en-el-mundial-2030",
+   "titulo": "La FIFA otorga dos repescas a Sudamérica y podría haber ocho selecciones de Conmebol en el Mundial 2030",
+   "resumen": "El Mundial 2030 que marcará el centenario de la competencia más popular a nivel selecciones será especial. Sudamérica tendrá una parte de la organización del certamen que también se llevará… The post La FIFA otorga dos repescas a Sudamérica y podría haber ocho selecciones de Conmebol en el Mundial 2030 first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T13:42:47+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/marset-conocera-formalmente-este-miercoles-cargos-enfrenta-justicia-estados-unidos_1797428397",
+   "titulo": "Marset conocerá formalmente este miércoles los cargos que enfrenta en la Justicia de Estados Unidos",
+   "resumen": "El narcotraficante uruguayo Sebastián Marset comparecerá ante el tribunal americano para la lectura formal de los cargos incluidos en la tercera acusación sustitutiva presentada por la Fiscalía",
+   "fecha": "2026-12-16T13:39:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/eeuu-imputa-a-cinco-personas-por-un-presunto-fraude-de-usd-139-millones-con-inversiones-en-bonos-internacionales/",
+   "titulo": "EEUU imputa a cinco personas por un presunto fraude de USD 139 millones con inversiones en bonos internacionales",
+   "resumen": "La Fiscalía Federal sostiene que los responsables ofrecían rendimientos garantizados y utilizaban aportes de nuevos participantes para pagar a quienes habían ingresado antes",
+   "fecha": "2026-12-16T13:32:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/exploracion-y-trabajos-en-mayaya-estan-paralizados-y-revilla-anuncia-gestiones-ante-el-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=exploracion-y-trabajos-en-mayaya-estan-paralizados-y-revilla-anuncia-gestiones-ante-el-gobierno",
+   "titulo": "Exploración y trabajos en Mayaya están paralizados y Revilla anuncia gestiones ante el Gobierno",
+   "resumen": "El gobernador de La Paz, Luis Revilla, anunció que gestionará ante el Gobierno nacional la continuidad de las actividades de exploración hidrocarburífera en la localidad de Mayaya, con el propósito… The post Exploración y trabajos en Mayaya están paralizados y Revilla anuncia gestiones ante el Gobierno first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T13:32:00+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/guardia-departamental-santa-cruz-sustituira-policia-estas-seran-atribuciones_1797427679",
+   "titulo": "¿La Guardia Departamental de Santa Cruz sustituirá a la Policía? Estas serán sus atribuciones",
+   "resumen": "La nueva institución tendrá funciones de vigilancia, monitoreo y prevención en las 15 provincias y 56 municipios.",
+   "fecha": "2026-12-16T13:27:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/nuevo-mexico-vuelve-a-presentar-cargos-contra-el-actor-timothy-busfield-lo-acusan-de-delito-sexual-contra-un-menor/",
+   "titulo": "El actor Timothy Busfield vuelve a recibir cargos en Nuevo México: lo acusan de delito sexual contra un menor",
+   "resumen": "El nuevo expediente reúne cuatro imputaciones de contacto criminal en tercer grado y una de maltrato infantil, por hechos presuntamente ocurridos durante el rodaje de \"The Cleaning Lady\" entre 2022 y 2024",
+   "fecha": "2026-12-16T13:27:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-quiere-renovar-matias-abisab-2027_1797427584",
+   "titulo": "Blooming quiere renovar con Matías Abisab para el 2027",
+   "resumen": "La dirigencia busca mantener al mediocampista uruguayo en el plantel, aunque todavía debe resolver las deudas pendientes. Además, José María Carrasco compartió una autocrítica sobre el rendimiento del equipo durante la temporada.",
+   "fecha": "2026-12-16T13:26:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-acelera-trabajos-ordenar-casa-encarar-2027_1797427395",
+   "titulo": "Blooming acelera los trabajos para ordenar la casa y encarar el 2027",
+   "resumen": "La dirigencia celeste tiene varios asuntos pendientes para encarar la próxima temporada. Levantar la sanción de la FIFA, definir al nuevo entrenador y reestructurar el plantel son algunas de las prioridades de una academia que no tendrá competencia internacional.",
+   "fecha": "2026-12-16T13:23:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/refuerzan-operativos-policiales-santa-cruz-oruro-apoyo-ffaa-hechos-violencia/202612160919161000573.html",
+   "titulo": "Refuerzan operativos policiales en Santa Cruz y Oruro con apoyo de las FFAA ante hechos de violencia",
+   "resumen": "Santa Cruz activó el 100% de su capacidad operativa policial, con apoyo aéreo y drones, para reforzar la seguridad y enfrentar al narcotráfico y el narcoterrorismo.",
+   "fecha": "2026-12-16T13:19:16+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-empieza-blindar-jugadores_1797426993",
+   "titulo": "Oriente empieza a blindar a sus jugadores",
+   "resumen": "El refinero asegura a Flores, Vaca y Berdecio, además negocia con Torres, el regreso de Dani Rojas y la llegada de Adalid Terrazas",
+   "fecha": "2026-12-16T13:16:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/amazon-implementa-su-opcion-de-entrega-mas-rapida-en-miami-y-cientos-de-ciudades-estadounidenses/",
+   "titulo": "Amazon implementa su opción de entrega más rápida en Miami y cientos de ciudades estadounidenses",
+   "resumen": "El gigante del comercio electrónico convirtió su programa piloto en una red nacional justo antes de las fiestas. Desde cinta de enmascarar hasta vinos, el servicio promete resolver cualquier olvido navideño en minutos",
+   "fecha": "2026-12-16T13:13:50+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/emision-16-de-diciembre-2026/",
+   "titulo": "emisión 16 de diciembre 2026",
+   "resumen": "Sin Maquillaje de 08:00 a 09:00 Brújula Streaming de 09:00 a 10:00 Verdades Convencionales de 10:00 a 11:00 HDP Hablemos Del País de 11:00 a 12:00 Todo Por Partes de 12:00 a 13:00 #bolivia #noticias #información #analisis #OtroKanal",
+   "fecha": "2026-12-16T13:13:24+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol-int/20261216/conmebol-podria-tener-ocho-selecciones-mundial-2030",
+   "titulo": "Conmebol podría tener hasta ocho selecciones en el Mundial 2030",
+   "resumen": "El fútbol sudamericano alcanzó una marca sin precedentes tras la reunión celebrada el pasado miércoles 16 de diciembre en Doha, Catar, donde el Consejo de la FIFA aprobó ampliar la cuota clasificatoria de la región para la Copa del Mundo del Centenario. Con esta resolución, hasta ocho de las diez asociaciones que integran la confederación podrían disputar el torneo. La distribución de los boletos quedó definida bajo un esquema que combina las…",
+   "fecha": "2026-12-16T13:13:10+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/fiscal-quiroga-plantea-incorporar-delitos-digitales-codigo-penal-crear-unidades-especializadas/202612160912261000571.html",
+   "titulo": "Fiscal Quiroga plantea incorporar delitos digitales al Código Penal y crear unidades especializadas",
+   "resumen": "Ante el incremento de fraudes digitales y casos de manipulación informática en el país, el fiscal departamental de La Paz, Gabriel Quiroga, planteó actualizar el Código Penal e incorporar delitos específicos para combatir estos hechos, además de crear unidades especializadas y modernizar las herramientas tecnológicas de la Fiscalía.",
+   "fecha": "2026-12-16T13:12:26+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-exesposa-de-jeff-bezos-dono-usd-1075-millones-a-feeding-america-la-red-de-bancos-de-alimentos-de-estados-unidos/",
+   "titulo": "La exesposa de Jeff Bezos donó USD 1.075 millones a Feeding America, la red de bancos de alimentos de Estados Unidos",
+   "resumen": "La filántropa MacKenzie Scott realizó el mayor aporte de la historia de la organización en un momento en que casi 48 millones de personas enfrentan inseguridad alimentaria",
+   "fecha": "2026-12-16T13:08:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/michigan-demando-a-meta-por-ganar-usd-16000-millones-con-anuncios-de-estafas/",
+   "titulo": "Michigan demandó a Meta por ganar USD 16.000 millones con anuncios de estafas",
+   "resumen": "La fiscal general Dana Nessel acusó a la empresa de permitir anuncios engañosos y de productos prohibidos en Facebook e Instagram, pese a que sus sistemas podían detectar actividades sospechosas",
+   "fecha": "2026-12-16T13:08:35+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/mineros-abb-primer-asalto-indirecto_1797426094",
+   "titulo": "Mineros y ABB, el primer asalto por el indirecto",
+   "resumen": "El subcampeón de la Copa Simón Bolívar recibirá este miércoles al conjunto paceño en el estadio Víctor Agustín Ugarte, desde las 19:00, por el partido de ida del ascenso-descenso indirecto. La revancha se disputará el domingo en Villa Ingenio.",
+   "fecha": "2026-12-16T13:01:34+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/la-anulacion-del-impuesto-a-las-fortunas-esta-en-manos-de-diputados-esto-dice-la-constitucion-LH25555295",
    "titulo": "La anulación del impuesto a las fortunas está en manos de Diputados: Esto dice la Constitución",
@@ -64,11 +239,32 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/nino-queda-terapia-intensiva-recibir-disparo-balacera-san-matias",
+   "titulo": "Niño queda en terapia intensiva tras recibir un disparo durante una balacera en San Matías",
+   "resumen": "Un niño de dos años resultó gravemente herido en la cabeza durante una balacera registrada el domingo en San Matías, Santa Cruz. El menor de edad fue sometido a una cirugía por una fractura de cráneo y permanece en terapia intensiva. En el mismo ataque murió Ángel S., quien conducía la motocicleta en la que se trasladaba la familia. Según el relato de la tía Tamasa Suárez, la familia regresaba de la promoción de otra sobrina y se encontraba a…",
+   "fecha": "2026-12-16T12:56:17+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cine/20261216/bola-negra-iguala-record-historico-nominaciones-premios-goya",
+   "titulo": "La bola negra iguala el récord histórico de nominaciones a los Premios Goya",
+   "resumen": "La Academia de Cine española confirmó ayer que La bola negra, de Javier Ambrossi y Javier Calvo, ha logrado 20 nominaciones en la 41ª edición de los Premios Goya, de las 21 categorías a las que optaba, una cifra que iguala el récord histórico que ostentaba El buen patrón, de Fernando León de Aranoa, desde 2021, y que a su vez había superado en su momento las 19 candidaturas de Días contados, de Imanol Uribe (1995). Por detrás de La bola negra se…",
+   "fecha": "2026-12-16T12:47:59+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/expulsan-mujer-condenada-16-anos-prision-brasil-lavado-activos-vinculos-pcc_1797425182",
    "titulo": "Expulsan a una mujer condenada a 16 años de prisión en Brasil por lavado de activos y vínculos con el PCC",
    "resumen": "La brasileña es pareja de un integrante de la facción criminal del PCC. Fue capturada en Santa Cruz y expulsada tras verificarse su notificación roja en Interpol",
    "fecha": "2026-12-16T12:46:22+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261216/mineros-abb-se-enfrentan-hoy-ascenso-descenso-indirecto-villa-imperial",
+   "titulo": "Mineros y ABB se enfrentan hoy por el ascenso-descenso indirecto en la Villa Imperial",
+   "resumen": "Después de cumplir una mala campaña en el campeonato de la División Profesional, ABB visitará hoy al subcampeón de la Copa Nacional Simón Bolívar, FC Mineros Potosí, en el partido de ida de la ronda del ascenso/descenso indirecto. El encuentro se jugará desde las 19:00 en el estadio Víctor Agustín Ugarte, de la Villa Imperial, donde el dueño de casa tratará de obtener ventaja de su localía ante su público y esperar con menos presión el encuentro…",
+   "fecha": "2026-12-16T12:45:21+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/eeuu-condena-a-empresario-a-ocho-anos-de-prision-por-defraudar-a-medicare-y-medi-cal-debera-restituir-usd-615-millones/",
@@ -78,6 +274,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261216/gobierno-envia-propuesta-abrogar-impuesto-fortunas-ley-inversion",
+   "titulo": "El Gobierno envía una propuesta para abrogar el impuesto a las fortunas en la Ley de Inversión",
+   "resumen": "El presidente de la Cámara de Senadores, Diego Ávila, informó ayer que el Gobierno envió a la Asamblea Legislativa Plurinacional (ALP) un proyecto de ley que busca abrogar el Impuesto a las Grandes Fortunas (IGF), una norma cuestionada desde diferentes sectores porque ahuyentará la inversión en el país. Aunque ayer estaba previsto el tratamiento de la ley, el Senado postergó su consideración y rechazó la dispensación de trámite. “El Ministerio…",
+   "fecha": "2026-12-16T12:43:11+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/detienen-a-exasesor-del-departamento-de-estado-de-estados-unidos-acusado-de-robar-datos-de-visas-y-pasaportes/",
    "titulo": "Detienen a exasesor del Departamento de Estado de Estados Unidos acusado de robar datos de visas y pasaportes",
    "resumen": "Joseph Rittenhouse, asesor sénior de la Oficina de Asuntos Consulares, quedó arrestado el 9 de diciembre y enfrenta un cargo por sustracción de registros de la Base de Datos Consular Consolidada",
@@ -85,11 +288,53 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261216/manfred-plantea-apostar-autos-electricos-abre-electrolinera",
+   "titulo": "Manfred plantea apostar por los autos eléctricos y abre una electrolinera",
+   "resumen": "El alcalde de Cochabamba, Manfred Reyes Villa, propone renovar el transporte público con 500 buses eléctricos y anunció que esta semana presentará un plan al Gobierno nacional. El munícipe indicó que mantiene conversaciones con el Gobierno nacional para presentar un proyecto que contempla la incorporación de 500 buses eléctricos al transporte público, con una distribución prevista en diferentes ciudades del país.",
+   "fecha": "2026-12-16T12:41:30+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/bolivia-tendra-oportunidades-llegar-mundial-2030-sudamerica-contara-seis-cupos-directos-dos-repechaje_1797424825",
    "titulo": "Bolivia tendrá más oportunidades de llegar al Mundial 2030: Sudamérica contará con seis cupos directos y dos de repechaje",
    "resumen": "La FIFA aprobó seis plazas directas para Sudamérica, tres de ellas destinadas a los países anfitriones, además de dos posibles boletos mediante el repechaje intercontinental. El nuevo escenario alimenta la ilusión de Bolivia, que buscará poner fin a 36 años de ausencia en una Copa del Mundo y volver a la máxima cita del fútbol en 2030.",
    "fecha": "2026-12-16T12:40:25+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261216/granizada-impacta-aiquile-mizque-lluvias-ivirgarzama",
+   "titulo": "La granizada impacta a Aiquile y Mizque; las lluvias a Ivirgarzama",
+   "resumen": "Las granizadas registradas en Aiquile y Mizque dañaron cultivos agrícolas, mientras que las intensas lluvias provocaron inundaciones en Ivirgarzama, municipio de Puerto Villarroel, donde varias viviendas, negocios y áreas productivas quedaron anegados. Las autoridades aguardan la evaluación de los daños para cuantificar las pérdidas. El secretario de Medio Ambiente y Recursos Hídricos de la Gobernación, Óscar Céspedes, informó que la granizada…",
+   "fecha": "2026-12-16T12:39:48+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/contrataque-narcotraficantes-challapata-deja-tres-policias-heridos",
+   "titulo": "Contrataque de narcotraficantes en Challapata deja tres policías heridos",
+   "resumen": "Tres efectivos policiales resultaron heridos luego de que un grupo de sujetos armados los atacó con armas de fuego, luego de un operativo antidroga realizado y que terminó con la incautación de más de 4,2 toneladas de marihuana, cuyo destino era la frontera con Chile, según reporte de Urgente.bo. “Ayer a la madrugada un grupo de narcotraficantes atacó con armas de fuego de alto calibre a efectivos policiales en Challapata. Este ataque artero y…",
+   "fecha": "2026-12-16T12:37:21+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/oviedo-dice-que-sicarios-querian-matar-empresario-aun-indagan-motivos",
+   "titulo": "Oviedo dice que sicarios querían matar a empresario y aún indagan los motivos",
+   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, dijo ayer que aún no identificaron a los responsables del intento de asesinato a empresario cruceño y su hija y que aún investigan las razones del atentado De lo que sí hay certeza es que los atacantes intentaron victimar al hombre. “No, todavía no los hemos identificado (a los responsables) este es un proceso que está en investigación por parte de la policía, están viendo organismos de…",
+   "fecha": "2026-12-16T12:35:32+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261216/diesel-choferes-ven-que-gobierno-no-cumplio-acuerdo-llaman-ampliado",
+   "titulo": "Diésel: choferes ven que Gobierno no cumplió acuerdo y llaman a ampliado",
+   "resumen": "La Confederación Sindical de Choferes de Bolivia convocará a un ampliado nacional de dirigentes para analizar lo que considera un incumplimiento de acuerdo de parte del Gobierno con relación al precio del diésel. Limbert Tancara, dirigente del transporte libre nacional dijo que “lamentablemente el viernes ha pasado, estamos ya en martes. ¿Cuántos días han pasado?",
+   "fecha": "2026-12-16T12:33:39+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261216/sigue-escalada-terrorista-colombia-al-menos-69-heridos-ataque-drones-cauca",
+   "titulo": "Sigue la escalada terrorista en Colombia: al menos 69 heridos tras ataque con drones en Cauca",
+   "resumen": "A 69 aumentó el número de heridos en Inzá, Cauca, luego del ataque con drones cargados con explosivos en la madrugada de ayer. Los hechos ocurrieron en medio de un concierto de las jornadas festivas del municipio, en el marco del cierre de la Feria Agrocultural y Deportiva. Puntualmente, 63 personas fueron llevadas al hospital de Inzá y seis más fueron trasladadas hasta el hospital de La Plata. Según las autoridades, detrás del ataque estarían…",
+   "fecha": "2026-12-16T12:31:56+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/dos-jovenes-menonitas-marcan-hito-convertirse-primeras-bachilleres-colonia_1797423630",
@@ -843,7 +1088,7 @@
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/florida-investigara-el-contrato-sin-licitacion-para-una-nueva-terminal-de-jets-privados-en-el-aeropuerto-de-miami/",
    "titulo": "Florida investigará el contrato sin licitación para una nueva terminal de jets privados en el aeropuerto de Miami",
-   "resumen": "James Uthmeier anunció citaciones tras aprobarse un arrendamiento exclusivo por medio siglo, mientras la alcaldesa analiza vetar dicho acuerdo y exige revisar sus términos económicos",
+   "resumen": "James Uthmeier anunció citaciones tras autorizarse la negociación directa de un arrendamiento por 50 años, mientras la alcaldesa analiza vetar dicho acuerdo y exige revisar sus términos económicos",
    "fecha": "2026-12-15T22:37:28+00:00",
    "medio": "Infobae"
   },
@@ -3268,251 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-14T22:17:50+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/putin-asegura-guerra-ucrania-no-invasion-ilegal-desafiante-intervencion-cumbre-g-20_1797286548",
-   "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
-   "resumen": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida",
-   "fecha": "2026-12-14T22:15:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/imputan-al-exalcalde-iv%C3%A1n-arias-por-el-caso-del-puente-v%C3%ADctor-paz-estenssoro",
-   "titulo": "Imputan al exalcalde Iván Arias por el caso del puente Víctor Paz Estenssoro",
-   "resumen": "El Ministerio Público imputó al exalcalde Iván Arias y otros exfuncionarios municipales, dentro de la investigación por presuntas irregularidades en la contratación y construcción del puente Víctor Paz Estenssoro. La información fue proporcionada por el alcalde César Dockweiler, quien ya había denunciado que el puente tenía destino a \"la nada\", porque la obra quedó inconclusa por contrato.",
-   "fecha": "2026-12-14T22:15:38+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/somos-realmente-sociedades-capitalistas_1797286463",
-   "titulo": "¿Somos realmente sociedades capitalistas?",
-   "resumen": "",
-   "fecha": "2026-12-14T22:14:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/warren-buffett-apostol-capitalista_1797286304",
-   "titulo": "Warren Buffett, el apóstol capitalista",
-   "resumen": "",
-   "fecha": "2026-12-14T22:11:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/estado-de-excepcion-manfred-apoya-que-se-amplie-para-que-haya-paz-tuto-dice-que-no-ha-funcionado-para-nada/?utm_source=rss&utm_medium=rss&utm_campaign=estado-de-excepcion-manfred-apoya-que-se-amplie-para-que-haya-paz-tuto-dice-que-no-ha-funcionado-para-nada",
-   "titulo": "Estado de excepción: Manfred apoya que se amplie “para que haya paz”; Tuto dice que “no ha funcionado para nada”",
-   "resumen": "A días de que acabe el estado de excepción, el alcalde de Cochabamba, Manfred Reyes Villa, expresó su apoyo a que la medida vuelva a extenderse; entretanto, el expresidente Jorge… The post Estado de excepción: Manfred apoya que se amplie “para que haya paz”; Tuto dice que “no ha funcionado para nada” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-14T22:10:58+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/trump-firmo-con-vietnam-un-acuerdo-comercial-que-elimina-casi-todos-los-aranceles-a-los-productos-estadounidenses/",
-   "titulo": "Trump firmó con Vietnam un acuerdo comercial que elimina casi todos los aranceles a los productos estadounidenses",
-   "resumen": "El pacto, sellado en la cumbre del G20 en Miami, llega tres días después de que Hanói aprobara por vía rápida una Trump Tower de 920 millones de dólares. Washington no ha dicho cuánto pagarán las exportaciones vietnamitas, amenazadas con un gravamen de hasta el 35%",
-   "fecha": "2026-12-14T22:10:05+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/muere-94-anos-cacique-raoni-metuktire-lider-indigena-hizo-mundo-le-importara-amazonia_1797286134",
-   "titulo": "Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía",
-   "resumen": "Raoni Metuktire, cacique del pueblo kayapó de la Amazonía brasileña y uno de los líderes más reconocidos de la lucha de las comunidades indígenas por su territorio y su cultura, falleció este lunes a los 94 años",
-   "fecha": "2026-12-14T22:08:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/bolivia-nuevo-ciclo_1797286081",
-   "titulo": "Bolivia en un nuevo ciclo",
-   "resumen": "",
-   "fecha": "2026-12-14T22:08:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/soledad-no-deseada-nueva-crisis-generacional_1797285830",
-   "titulo": "La soledad no deseada, la nueva crisis generacional",
-   "resumen": "",
-   "fecha": "2026-12-14T22:03:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/construyendo-narrativa-compromisos-compartidos_1797285633",
-   "titulo": "Construyendo una narrativa de compromisos compartidos",
-   "resumen": "",
-   "fecha": "2026-12-14T22:00:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261214/denuncias-delitos-informaticos-casi-se-duplican-este-mes",
-   "titulo": "Denuncias por delitos informáticos casi se duplican este mes",
-   "resumen": "Las denuncias por delitos informáticos registraron un incremento aproximado del 70% en las primeras dos semanas de diciembre en comparación con el mes anterior, informó la Fuerza Especial de Lucha Contra el Crimen (Felcc) en La Paz. Ante esta situación, recomendó a la población extremar las medidas de seguridad para proteger sus cuentas virtuales y evitar estafas mediante redes sociales y aplicaciones digitales. El dato se conoce cuando en redes…",
-   "fecha": "2026-12-14T21:44:38+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/urupabol-bolivia-uruguay-y-paraguay-suscriben-acuerdos-para-fortalecer-la-integracion-regional/?utm_source=rss&utm_medium=rss&utm_campaign=urupabol-bolivia-uruguay-y-paraguay-suscriben-acuerdos-para-fortalecer-la-integracion-regional",
-   "titulo": "Urupabol: Bolivia, Uruguay y Paraguay suscriben acuerdos para fortalecer la integración regional",
-   "resumen": "Bolivia, Paraguay y Uruguay suscribieron este lunes la Declaración Conjunta de Tarija, que establece una hoja de ruta para fortalecer la integración física, logística, energética y comercial de los tres… The post Urupabol: Bolivia, Uruguay y Paraguay suscriben acuerdos para fortalecer la integración regional first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-14T21:37:36+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/ley-de-inversiones-tuto-pide-suprimir-impuesto-al-capital-sacar-el-corralito-cambiario-y",
-   "titulo": "Ley de Inversiones: Tuto pide suprimir impuesto al capital, sacar el \"corralito\" cambiario y garantizar arbitraje internacional",
-   "resumen": "El expresidente Jorge Tuto Quiroga manifestó que el proyecto de Ley de Inversiones es \"mejor que no tener nada\", pero planteó una serie de modificaciones como la eliminación del impuesto al capital, el levantamiento total de las restricciones al ingreso y salida de dólares y la incorporación de garantías para acceder al arbitraje internacional, con el objetivo de generar confianza y atraer inversiones nacionales y extranjeras.",
-   "fecha": "2026-12-14T21:30:09+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/costa-rica/2026/12/14/costa-rica-envia-a-estados-unidos-40-toneladas-de-cocaina-valoradas-en-usd-1000-millones-para-su-destruccion/",
-   "titulo": "Costa Rica envía a Estados Unidos 40 toneladas de cocaína valoradas en USD 1,000 millones para su destrucción",
-   "resumen": "El cargamento fue trasladado a bordo de una aeronave militar estadounidense como parte de una operación coordinada entre autoridades de ambos países. Costa Rica superó las 80 toneladas de drogas decomisadas durante 2026.",
-   "fecha": "2026-12-14T21:01:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261214/paz-anuncia-exportacion-hierro-del-mutun-hidrovia",
-   "titulo": "Paz anuncia exportación de hierro del Mutún por la Hidrovía",
-   "resumen": "El presidente Rodrigo Paz anunció que Bolivia prevé comenzar en 2027 a exportar hierro del Mutún a través de la hidrovía Paraguay-Paraná y planteó ampliar significativamente el volumen de carga nacional que circula por esta ruta fluvial. El anuncio fue realizado durante la reunión plenaria de Urupabol, que reúne a autoridades gubernamentales de Bolivia, Uruguay y Paraguay en Tarija, con el propósito de definir nuevas perspectivas de integración…",
-   "fecha": "2026-12-14T20:56:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/entregan-tres-cachorros-policia-alcaldia-busca-mejor-espacio-unidad-canina/202612141647001000510.html",
-   "titulo": "Entregan tres cachorros a la Policía; Alcaldía busca mejor espacio para unidad canina",
-   "resumen": "El Comandante departamental de la Policía destacó que los canes recibirán adiestramiento para incorporarse a las actividades de la institución policial y contribuir al servicio de la población.",
-   "fecha": "2026-12-14T20:47:00+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/dockweiler-informa-que-arias-fue-imputado-inconcluso-puente-aranjuez/202612141644261000508.html",
-   "titulo": "Dockweiler informa que Arias fue imputado por el inconcluso puente de Aranjuez",
-   "resumen": "El Gobierno Autónomo Municipal de La Paz (GAMLP) informó sobre la imputación formal presentada por el Ministerio Público contra el exalcalde Iván Arias y otros exfuncionarios municipales por las presuntas irregularidades en la contratación y...",
-   "fecha": "2026-12-14T20:44:26+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/santa-cruz-sera-sede-encuentro-empresarial-urupabol-marzo-2027/202612141642101000506.html",
-   "titulo": "Santa Cruz será sede del encuentro empresarial de Urupabol en marzo de 2027",
-   "resumen": "En marzo de 2027, el departamento de Santa Cruz acogerá el encuentro empresarial del Grupo Urupabol (Uruguay, Paraguay y Bolivia), informó este lunes el presidente Rodrigo Paz. “En marzo, dentro de pocos meses, se generará el encuentro...",
-   "fecha": "2026-12-14T20:42:10+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/gobierno-pondera-incautacion-gigante-cuatro-toneladas-marihuana-challapata/202612141640251000504.html",
-   "titulo": "Gobierno pondera \"incautación gigante\" de cuatro toneladas de marihuana en Challapata",
-   "resumen": "La Policía Boliviana incautó 4,2 toneladas de marihuana en un operativo realizado en la localidad de Challapata, en el departamento de Oruro, informó el ministro de Gobierno, Marco Antonio Oviedo, durante una conferencia de prensa en la que...",
-   "fecha": "2026-12-14T20:40:25+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261214/zamora-urupabol-tenemos-que-lograr-que-hidrovia-sea-navegable-365-dias",
-   "titulo": "Zamora en Urupabol: “Tenemos que lograr que la hidrovía sea navegable los 365 días del año”",
-   "resumen": "Para ampliar las oportunidades de comercio exterior y consolidar una conexión soberana de Bolivia con el océano Atlántico, el ministro de Obras Públicas, Mauricio Zamora afirmó que la Hidrovía Paraguay-Paraná debe ser navegable los 365 días del año. Objetivo que se trabaja en el encuentro de Urupabol, según el Ministerio de Obras Públicas. Este lunes, por gestión del presidente Rodrigo Paz, en Tarija se reúnen mandatarios, ministros y técnicos…",
-   "fecha": "2026-12-14T20:38:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/la-fiscalia-imputa-y-pide-la-detencion-de-ivan-arias-por-caso-del-puente-victor-paz-estenssoro-segun-la-alcaldia-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=la-fiscalia-imputa-y-pide-la-detencion-de-ivan-arias-por-caso-del-puente-victor-paz-estenssoro-segun-la-alcaldia-de-la-paz",
-   "titulo": "La Fiscalía imputa y pide la detención de Iván Arias por caso del puente Víctor Paz Estenssoro, según la Alcaldía de La Paz",
-   "resumen": "El Gobierno Autónomo Municipal de La Paz (GAMLP) informó que el Ministerio Público emitió la imputación formal en contra del exalcalde Iván Arias y otros exfuncionarios municipales, dentro de la… The post La Fiscalía imputa y pide la detención de Iván Arias por caso del puente Víctor Paz Estenssoro, según la Alcaldía de La Paz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-14T20:30:19+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/hallan-vida-nina-dos-anos-que-habia-sido-reportada-como-desaparecida-shinahota/202612141621521000497.html",
-   "titulo": "Hallan sin vida a niña de dos años que había sido reportada como desaparecida en Shinahota",
-   "resumen": "La niña había sido reportada como desaparecida el 12 de diciembre en la localidad de Ibuelo. Fue encontrada sin vida entre pastizales.",
-   "fecha": "2026-12-14T20:21:52+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/gobierno-anuncia-programa-3-anos-mejorar-educacion",
-   "titulo": "Gobierno anuncia programa de 3 años para mejorar la educación",
-   "resumen": "A partir de 2027 y durante tres años se ejecutarán programas de nivelación de aprendizajes para estudiantes y de actualización y capacitación para maestros, como parte de las medidas para atender las deficiencias del sistema educativo boliviano, informó el ministro de Educación, Érick Sanjinés. \"Tenemos que mejorar sus capacidades de lectura, escritura y razonamiento lógico matemático\", afirmó Sanjinés al explicar que el programa de nivelación…",
-   "fecha": "2026-12-14T20:19:41+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/sudamerica-llamada-ser-potencia-bolivia-urupabol-perfila-desarrollo-atlantico-hidrovia/202612141613331000496.html",
-   "titulo": "\"Sudamérica está llamada a ser potencia\": Urupabol mira al Atlántico desde Bolivia",
-   "resumen": "Con la mirada puesta en el Atlántico y en las oportunidades económicas de la integración regional, Bolivia, Paraguay y Uruguay reactivaron el mecanismo Urupabol durante una cumbre de mandatarios y representantes gubernamentales celebrada en...",
-   "fecha": "2026-12-14T20:13:33+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/el-tramite-acelerado-para-algunas-green-cards-podria-tardar-el-doble-que-propone-cambiar-el-dhs/",
-   "titulo": "El trámite acelerado para algunas green cards podría tardar el doble: qué propone cambiar el DHS",
-   "resumen": "La iniciativa extendería de 15 a 30 jornadas laborales la respuesta prioritaria en solicitudes EB-1A y EB-1B, aunque todavía requiere comentarios públicos federales",
-   "fecha": "2026-12-14T20:12:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/caso-aisem-la-fiscalia-cita-a-declarar-a-daniela-quiroga-en-calidad-de-testigo/?utm_source=rss&utm_medium=rss&utm_campaign=caso-aisem-la-fiscalia-cita-a-declarar-a-daniela-quiroga-en-calidad-de-testigo",
-   "titulo": "Caso AISEM: La Fiscalía cita a declarar a Daniela Quiroga en calidad de testigo",
-   "resumen": "La exdirectora de la Agencia de Infraestructura en Salud y Equipamiento Médico (AISEM), Daniela Quiroga, fue citada por la Fiscalía a declarar en calidad de testigo por las denuncias de… The post Caso AISEM: La Fiscalía cita a declarar a Daniela Quiroga en calidad de testigo first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-14T20:01:55+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/sudam%C3%A9rica-est%C3%A1-llamada-ser-potencia-desde-bolivia-urupabol-perfila-su-desarrollo-hacia-el",
-   "titulo": "\"Sudamérica está llamada a ser potencia\": Desde Bolivia, Urupabol perfila su desarrollo hacia el Atlántico por la hidrovía",
-   "resumen": "Con la mirada puesta en el Atlántico y en las oportunidades económicas de la integración regional, Bolivia, Paraguay y Uruguay reactivaron el mecanismo Urupabol durante una cumbre de mandatarios y representantes gubernamentales celebrada en Tarija, donde se suscribieron acuerdos para impulsar una agenda común de cooperación, conectividad y desarrollo productivo. \"Sudamérica está llamada a ser potencia\", expresó el mandatario boliviano Rodrigo…",
-   "fecha": "2026-12-14T20:01:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/el-testamento-de-warren-buffett-deja-millones-a-su-asistente-y-al-menos-usd-100000-a-cada-empleado-de-su-sede/",
-   "titulo": "El testamento de Warren Buffett deja millones a su asistente y al menos USD 100.000 a cada empleado de su sede",
-   "resumen": "La disposición sucesoria también asigna una suma extraordinaria para Debbie Bosanek, mientras Marc Hamburg recibe otra compensación; ambos trabajaron durante décadas desde Berkshire Hathaway, en Omaha, Nebraska",
-   "fecha": "2026-12-14T19:52:59+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/un-avion-de-american-airlines-tuvo-que-abortar-el-despegue-en-chicago-al-detectar-vehiculos-en-la-pista/",
-   "titulo": "Un avión de American Airlines tuvo que abortar el despegue en Chicago al detectar vehículos en la pista",
-   "resumen": "El controlador dio la orden de parar unos 80 segundos después de autorizar la salida; la FAA aún no dijo si investiga ni quién operaba los camiones",
-   "fecha": "2026-12-14T19:33:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/urupabol-paz-plantea-potenciar-la-hidrovia-paraguay-parana-y-proyecta-exportar-el-hierro-del-mutun/?utm_source=rss&utm_medium=rss&utm_campaign=urupabol-paz-plantea-potenciar-la-hidrovia-paraguay-parana-y-proyecta-exportar-el-hierro-del-mutun",
-   "titulo": "Urupabol: Paz plantea potenciar la Hidrovía Paraguay – Paraná y proyecta exportar el hierro del Mutún",
-   "resumen": "Durante la sesión plenaria del Grupo Urupabol este lunes en Tarija, el presidente Rodrigo Paz destacó que en 2025 Bolivia movilizó 840.000 toneladas de carga por la Hidrovía Paraguay –… The post Urupabol: Paz plantea potenciar la Hidrovía Paraguay – Paraná y proyecta exportar el hierro del Mutún first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-14T19:32:22+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/educacion-anuncia-programa-nivelacion-estudiantes-capacitacion-maestros-2027/202612141524291000494.html",
-   "titulo": "Educación anuncia programa de nivelación para estudiantes y capacitación para maestros desde 2027",
-   "resumen": "El Ministerio de Educación prevé ejecutar entre 2027 y 2029 un programa de nivelación para reforzar la lectura, escritura y razonamiento matemático de los estudiantes, además de implementar planes de actualización y capacitación docente para atender las deficiencias identificadas en el sistema educativo.",
-   "fecha": "2026-12-14T19:24:29+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/melania-trump-y-el-oiea-lanzaron-en-el-g20-un-programa-para-ensenar-ciencia-nuclear-a-estudiantes-de-60-paises/",
-   "titulo": "Melania Trump y Rafael Grossi lanzaron en el G20 un programa para enseñar ciencia nuclear a estudiantes de 60 países",
-   "resumen": "El plan, de tres años, pondrá los materiales educativos del organismo de la ONU al alcance de escolares y universitarios a través de la coalición de la primera dama. Rafael Grossi, que lo presentó junto a ella, fija la meta en un millón de jóvenes para 2030",
-   "fecha": "2026-12-14T19:13:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/aumenta-50-fraudes-digitales-paz-policia-dice-que-banco-es-responsable/202612141511021000493.html",
-   "titulo": "Aumenta en 50% los fraudes digitales en La Paz; la Policía dice que el banco no es responsable",
-   "resumen": "La jefe de la Unidad de Cibercrimen de la Fuerza Especial de Lucha Contra el Crimen (FELCC) de La Paz, Paola Singuri, informó que los fraudes digitales en el departamento se incrementaron aproximadamente en un 50% respecto al mes pasado. Sin...",
-   "fecha": "2026-12-14T19:11:02+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/tramitan-exhorto-suplicatorio-extradicion-achacollo-brasil/202612141509281000491.html",
-   "titulo": "Tramitan exhorto suplicatorio para la extradición de Achacollo desde Brasil",
-   "resumen": "El Tribunal Departamental de Justicia (TDJ) de La Paz informó que está en trámite el exhorto suplicatorio para que, mediante la vía diplomática, sea enviado a Brasil con la finalidad de proceder con la extradición de la exministra Nemesia...",
-   "fecha": "2026-12-14T19:09:28+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/coach-academico-ia-inicio-implementacion-integra-progresivamente-ux-experiencia-digital-integral-unifranz/202612141502461000490.html",
-   "titulo": "El Coach Académico IA ya inició su implementación y se integra progresivamente a UX+, la experiencia digital integral de Unifranz",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} En Unifranz, la apuesta se expresa en un ecosistema digital integral que articula herramientas y servicios para estudiantes, docentes y equipos administrativos. Dentro de este entorno se integra el Coach Académico IA, que amplía las posibilidades de acompañamiento académico mediante inteligencia artificial (IA).",
-   "fecha": "2026-12-14T19:02:46+00:00",
-   "medio": "Opinión"
   }
  ]
 }
