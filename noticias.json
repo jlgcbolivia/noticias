@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T16:49:15.610364+00:00",
+ "actualizado": "2026-12-16T17:42:59.677229+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,115 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/loza-sobre-la-guardia-crucena-si-el-gobierno-nos-abandona-los-departamentos-tomaremos-nuestras-propias-decisiones-NE25561297",
+   "titulo": "Loza sobre la Guardia Cruceña: “Si el Gobierno nos abandona, los departamentos tomaremos nuestras propias decisiones”",
+   "resumen": "Señaló que cualquier iniciativa de esta naturaleza debe analizarse previamente dentro de los límites de la Constitución y del marco normativo nacional y depa...",
+   "fecha": "2026-12-16T17:42:59.677229+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/bolivia-y-chile-sellan-la-agenda-de-integracion-energetica-que-incluye-la-reversion-de-ossa-ii-y-el-suministro-de-combustibles-KH25559672",
+   "titulo": "Bolivia y Chile sellan la Agenda de Integración Energética, que incluye la reversión de OSSA II y el suministro de combustibles",
+   "resumen": "La agenda contempla varios temas, entre ellos la reversión del oleoducto Arica-Charaña, un plan que Bolivia con el objetivo de importar combustibles para aba...",
+   "fecha": "2026-12-16T17:42:59.677229+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/salud/trabajadores-de-salud-de-cochabamba-vuelven-a-parar-y-acatan-una-medida-de-72-horas-por-el-bono-de-vacunacion-IE25561548",
+   "titulo": "Trabajadores de salud de Cochabamba vuelven a parar y acatan una medida de 72 horas por el bono de vacunación",
+   "resumen": "El sector se movilizó este miércoles por las diferentes calles de la ciudad exigiendo atención de las autoridades del Gobierno. La medida se extenderá hasta ...",
+   "fecha": "2026-12-16T17:42:59.677229+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/el-impuesto-que-cobra-por-quedarse-FK25496762",
+   "titulo": "El impuesto que cobra por quedarse",
+   "resumen": "No pregunta qué produce una persona, sino dónde duerme. El Senado tiene la ley en la mesa.",
+   "fecha": "2026-12-16T17:42:59.677229+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-ajuste-a-medias-poca-estabilidad-y-nada-de-crecimiento-GL25488349",
+   "titulo": "Bolivia 2026: Ajuste a medias, poca estabilidad y nada de crecimiento",
+   "resumen": "",
+   "fecha": "2026-12-16T17:42:59.677229+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/the-strongest-anuncia-como-nuevo-refuerzo-al-brasileno-klaidher-macedo-OE25561528",
+   "titulo": "The Strongest anuncia como nuevo refuerzo al brasileño Klaidher Macedo",
+   "resumen": "The Strongest anunció este miércoles la llegada del defensor brasileño Klaidher Macedo como refuerzo para la próxima temporada. Con 27 años, tendrá su primera experiencia en el fútbol boliviano. Macedo se formó en las divisiones inferiores del Palmeiras de Brasil y desarrolló gran parte de su carrer...",
+   "fecha": "2026-12-16T17:42:59.677229+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/dircabi-anuncia-subasta-cuatro-avionetas-diciembre/202612161331511000584.html",
+   "titulo": "Dircabi anuncia la subasta de cuatro avionetas este diciembre",
+   "resumen": "Dircabi subastará por primera vez cuatro avionetas incautadas al narcotráfico, en procesos previstos para diciembre en Trinidad y Santa Cruz, con el fin de generar recursos para el Estado.",
+   "fecha": "2026-12-16T17:31:51+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/registran-nuevo-feminicidio-ciudad-paz-policia-investiga/202612161328411000583.html",
+   "titulo": "Registran un nuevo feminicidio en la ciudad de La Paz; la Policía investiga",
+   "resumen": "La Policía investiga un nuevo caso de feminicidio registrado en la ciudad de La Paz, luego de que una mujer fuera encontrada sin signos vitales en el interior de un hospedaje, ubicado en la zona de Sopocachi. El director de la Fuerza Especial...",
+   "fecha": "2026-12-16T17:28:41+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/conoce-siete-modalidades-engano-robos-fraudes-digitales/202612161324481000582.html",
+   "titulo": "Conoce las siete modalidades de engaño para robos y fraudes digitales",
+   "resumen": "Ante el incremento de robos y fraudes digitales, la ASFI advirtió sobre siete modalidades de engaño, desde enlaces y aplicaciones falsas hasta ofertas de inversión y préstamos fraudulentos.",
+   "fecha": "2026-12-16T17:24:48+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/tres-personas-presentaran-declarar-calidad-testigos-ataque-armado-empresario_1797441722",
+   "titulo": "Tres personas se presentarán a declarar en calidad de testigos por el ataque armado en contra de un empresario",
+   "resumen": "Brindarán declaración en la fiscalía del municipio de Porongo. Mientras tanto, siguen los operativos y la estricta vigilancia en los dos puentes del Urubó",
+   "fecha": "2026-12-16T17:22:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/dircabi-anuncia-la-subasta-de-cuatro-avionetas-este-diciembre",
+   "titulo": "Dircabi anuncia la subasta de cuatro avionetas este diciembre",
+   "resumen": "La Dirección General de Registro, Control y Administración de Bienes Incautados (Dircabi) anunció la subasta de cuatro avionetas durante diciembre, en lo que representa su primera monetización de aeronaves incautadas por delitos vinculados al narcotráfico, según informó su director, Héctor Montes. El proceso comenzará este viernes 18 de diciembre en Trinidad, donde se subastarán tres avionetas, y continuará el 28 de diciembre en Santa Cruz, con…",
+   "fecha": "2026-12-16T17:14:02+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/futbol/the-strongest-incorpora-defensor-brasileno-klaidher-macedo_1797441040",
+   "titulo": "The Strongest incorpora al defensor brasileño Klaidher Macedo",
+   "resumen": "Tiene perfil zurdo y en la segunda mitad del año estuvo en el fútbol e Kazajistán. El Tigre anunció oficialmente las partidas de Rodrigo Banegas, Víctor Cuéllar y Carlos Roca.",
+   "fecha": "2026-12-16T17:10:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/el-seguro-social-cambia-su-calendario-de-pagos-para-enero-de-2027-quienes-recibiran-antes-su-dinero/",
+   "titulo": "El Seguro Social cambia su calendario de pagos para enero de 2027: quiénes recibirán antes su dinero",
+   "resumen": "La modificación responde a la coincidencia de las fechas habituales de depósito con días festivos y el fin de semana, por lo que algunos beneficiarios tendrán que organizar sus gastos con anticipación",
+   "fecha": "2026-12-16T17:09:09+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-descalifica-la-creacion-de-la-guardia-crucena-velasco-defiende-la-medida-y-dice-fue-el-mandato-de-un-cabildo/?utm_source=rss&utm_medium=rss&utm_campaign=paz-descalifica-la-creacion-de-la-guardia-crucena-velasco-defiende-la-medida-y-dice-fue-el-mandato-de-un-cabildo",
+   "titulo": "Paz descalifica la creación de la ‘Guardia Cruceña’; Velasco defiende la medida y dice fue el mandato de un cabildo",
+   "resumen": "Después de que la Asamblea Legislativa Departamental de Santa Cruz aprobara la creación de una ‘Guardia Cruceña’, el presidente del Estado, Rodrigo Paz, descalificó la medida y hasta ironizó que… The post Paz descalifica la creación de la ‘Guardia Cruceña’; Velasco defiende la medida y dice fue el mandato de un cabildo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T16:58:20+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/nueva-york-investiga-que-sabia-la-junta-de-nvidia-sobre-las-relaciones-de-jensen-huang/",
+   "titulo": "Nueva York investiga qué sabía la junta de Nvidia sobre las relaciones de Jensen Huang",
+   "resumen": "Letitia James envió una citación judicial al fabricante de chips para rastrear sus comunicaciones con la Casa Blanca y esclarecer presuntos desvíos de tecnología de inteligencia artificial hacia China",
+   "fecha": "2026-12-16T16:53:55+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/afectados-de-el-torno-exigen-puentes-y-defensivos-por-temor-a-nuevas-riadas-en-el-departamento-HE25560263",
    "titulo": "Afectados de El Torno exigen puentes y defensivos por temor a nuevas riadas en el departamento",
@@ -43,11 +148,32 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/el-condado-de-broward-aprobo-el-cierre-de-nueve-escuelas-para-el-ciclo-lectivo-2027-28-por-faltante-de-alumnos/",
+   "titulo": "El condado de Broward aprobó el cierre de nueve escuelas para el ciclo lectivo 2027-28 por faltante de alumnos",
+   "resumen": "La medida, avalada por 5 votos contra 4 constituye la mayor ronda de clausuras del distrito de Florida en su historia y entrará en vigor durante el próximo año académico",
+   "fecha": "2026-12-16T16:48:26+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/oficial-grinch-la-medida-antinavidena-que-impuso-california-a-los-conductores/",
    "titulo": "\"Oficial Grinch\": la medida antinavideña que impuso California a los conductores",
    "resumen": "La policía estatal de caminos actúa ante una vistosa tendencia en las autopistas y abre una discusión pública entre la alegría de fin de año y las normas de seguridad vial",
    "fecha": "2026-12-16T16:37:19+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/militares-realizan-operativos-calles-san-matias-asesinato-dos-hombres_1797438897",
+   "titulo": "Militares realizan operativos en las calles de San Matías tras el asesinato de dos hombres",
+   "resumen": "Los dos hechos violentos donde dos hombres fueron asesinados y un niño de dos años resultó herido de bala, llevó a las Fuerzas Armadas a sumarse a los patrullajes de forma conjunta con la Policía",
+   "fecha": "2026-12-16T16:34:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/le-robaron-dinero-cuenta-esta-ruta-reclamar_1797438657",
+   "titulo": "¿Le robaron dinero de su cuenta? Esta es la ruta para reclamar",
+   "resumen": "La ASFI recibió 2.229 reclamos por transferencias no reconocidas entre enero y noviembre. La prevención comienza por no compartir claves, verificar los destinatarios y desconfiar de mensajes urgentes.",
+   "fecha": "2026-12-16T16:30:57+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/oriente-espera-rival-quedo-bolillero-uno-podria-cruzarse-guabira-nacional-potosi_1797438403",
@@ -799,6 +925,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/avengers-doomsday-pelicula-perezosa-ofrece-fans-justo-quieren-critica-bbc-nueva-entrega-marvel_1797422085",
+   "titulo": "\"Avengers Doomsday es una película perezosa, pero ofrece a los fans justo lo que quieren\": la crítica de la BBC sobre la nueva entrega de Marvel",
+   "resumen": "Quienes esperen ver a Robert Downey Jr. en su papel de nuevo villano en Avengers: Doomsday tal vez deban replantearse el significado de la palabra \"ver\".",
+   "fecha": "2026-12-16T11:54:45+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/policia-despliega-el-100-de-su-personal-drones-y-apoyo-aereo-para-frenar-la-delincuencia-en-santa-cruz-DH25554676",
    "titulo": "Policía despliega el 100% de su personal, drones y apoyo aéreo para frenar la delincuencia en Santa Cruz",
    "resumen": "El operativo busca dar una respuesta inmediata ante hechos delictivos mediante el uso de unidades investigativas y vigilancia desde el aire en toda la capita...",
@@ -1318,7 +1451,7 @@
   },
   {
    "url": "https://eldeber.com.bo/para-ellas/francisco-arce-vestido-lujo_1797378097",
-   "titulo": "Francisco Arce: Vestido de lujo",
+   "titulo": "Francisco Arce: puro lujo",
    "resumen": "“Que el diseño no solamente acompañe al cuerpo, sino que cobre vida con él”",
    "fecha": "2026-12-15T23:41:37+00:00",
    "medio": "El Deber"
@@ -1353,8 +1486,8 @@
   },
   {
    "url": "https://eldeber.com.bo/para-ellas/artecampo-95-mujeres-artesanas-oriente-boliviano_1797377714",
-   "titulo": "Artecampo: El 95% son mujeres artesanas del Oriente boliviano",
-   "resumen": "Elaboran hamacas tejidas a mano, cerámica, tallados en madera y textiles que fusiona las técnicas tradicionales con el diseño contemporáneo",
+   "titulo": "Artecampo: el 95% son mujeres artesanas del Oriente boliviano",
+   "resumen": "Elaboran hamacas tejidas a mano, cerámica, tallados en madera y textiles que fusionan las técnicas tradicionales con el diseño contemporáneo",
    "fecha": "2026-12-15T23:35:14+00:00",
    "medio": "El Deber"
   },
@@ -3380,139 +3513,6 @@
    "resumen": "Él es uno de los 22 bachilleres en Humanidades de Cometa. También se graduaron seis técnicos medios en Gastronomía.",
    "fecha": "2026-12-15T03:40:41+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261214/colombia-rompe-relaciones-diplomaticas-cuba-nicaragua",
-   "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua",
-   "resumen": "El presidente de Colombia, Abelardo de la Espriella, anunció este lunes la ruptura de relaciones con Cuba y Nicaragua, y dio a los diplomáticos de ambos países un plazo de 24 horas para abandonar territorio colombiano. En un discurso televisado a las 20:00 hora de Bogotá (21:00 en Bolivia), De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales. \"Colombia no tendrá ningún tipo de relaciones…",
-   "fecha": "2026-12-15T03:29:51+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
-   "titulo": "Economía creativa Evolución en Cochabamba",
-   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/reportan-un-ataque-armado-contra-el-empresario-rafael-paz-y-su-hija-en-el-urubo-NA25527587",
-   "titulo": "Reportan un ataque armado contra el empresario Rafael Paz y su hija en el Urubó",
-   "resumen": "El ataque se produjo la noche de este lunes. La Policía llegó al lugar para iniciar las investigaciones y encontró más de 10 casquillos de bala en el lugar",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/no-podemos-salir-de-casa-sin-saber-si-vamos-a-volver-civico-exige-al-gobierno-que-actue-ante-asesinatos-IA25528257",
-   "titulo": "“No podemos salir de casa sin saber si vamos a volver”: Cívico exige al Gobierno que actúe ante asesinatos",
-   "resumen": "“Gobierno de una vez por todas, prevengan y actúen antes del próximo muerto, no después”, escribió Agustín Zambrana, vicepresidente del Comité pro Santa Cruz",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/bolas-de-granizo-arrasan-con-cultivos-animales-techos-y-hasta-vehiculos-en-chuquisaca-KA25525825",
-   "titulo": "Bolas de granizo arrasan con cultivos, animales, techos y hasta vehículos en Chuquisaca",
-   "resumen": "“Alcalá necesita de la solidaridad, la unidad y el compromiso de todas las instituciones. Nuestros productores y comunidades necesitan respaldo para afrontar...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-analizara-este-martes-si-la-ley-de-inversiones-sera-tratada-en-la-comision-de-planificacion-o-en-el-pleno-EA25525616",
-   "titulo": "Senado analizará este martes si la Ley de Inversiones será tratada en la comisión de planificación o en el pleno",
-   "resumen": "La sesión se reanudará este martes a las 10:00, tras el cuarto intermedio declarado el pasado viernes.",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/dos-obreros-mueren-y-uno-sobrevive-tras-electrocutarse-cuando-se-disponian-a-trabajar-DA25523891",
-   "titulo": "Dos obreros mueren y uno sobrevive tras electrocutarse cuando se disponían a trabajar",
-   "resumen": "Un reporte preliminar señala que las tres personas se aprestaban a realizar trabajos de mantenimiento en inmediaciones del canal Isuto y cuarto anillo.",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/dockweiler-dice-que-la-fiscalia-imputo-a-arias-por-presuntas-irregularidades-en-la-construccion-de-un-puente-KA25526815",
-   "titulo": "Dockweiler dice que la Fiscalía imputó a Arias por presuntas irregularidades en la construcción de un puente",
-   "resumen": "El alcalde César Dockweiler denunció presuntas irregularidades en la construcción de un puente que “no lleva a ningún lado”, ya que solo tiene un acceso desd...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/tuto-dice-que-el-impuesto-a-las-fortunas-era-el-discursito-de-arce-y-debe-ser-eliminado-si-bolivia-quiere-inversiones-BA25520472",
-   "titulo": "Tuto dice que el impuesto a las fortunas era el “discursito de Arce” y debe ser eliminado si Bolivia quiere inversiones",
-   "resumen": "“Si queremos un país abierto a la inversión, no podemos grabar con impuestos al capital”, manifestó Tuto Quiroga",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/aprueban-la-ley-de-la-guardia-departamental-crucena-y-la-remiten-al-gobernador-para-su-promulgacion-CA25522909",
-   "titulo": "Aprueban la Ley de la Guardia Departamental cruceña y la remiten al gobernador para su promulgación",
-   "resumen": "El proyecto fue aprobado en sus dos estaciones y ahora queda en manos del gobernador Juan Pablo Velasco la promulgación de esta norma",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/librecambista-se-salva-de-ser-atracado-cerca-de-la-exterminal-de-santa-cruz-KA25527085",
-   "titulo": "Librecambista se salva de ser atracado cerca de la exterminal de Santa Cruz",
-   "resumen": "“Tuvo miedo y escapó, porque si lo agarraban (al atracador), chao, no era más”, relató otro librecambista de la zona",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/searpi-denuncia-que-amenazaron-con-armas-a-sus-trabajadores-en-el-municipio-puente-AA25527373",
-   "titulo": "Searpi denuncia que amenazaron con armas a sus trabajadores en el municipio Puente",
-   "resumen": "El hecho ocurrió el pasado jueves en la mañana en el sector de Las Londras, en el municipio Puente de Guarayos, según la denuncia",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/vicepresidente-civico-sobre-la-guardia-crucena-no-va-a-portar-armas-no-va-a-reemplazar-a-la-policia-BA25526236",
-   "titulo": "Vicepresidente cívico sobre la Guardia Cruceña: “No va a portar armas, no va a reemplazar a la Policía”",
-   "resumen": "Este lunes, la Asamblea Legislativa de Santa Cruz sancionó el proyecto de Ley de la Guardia Departamental Cruceña y fue remitida al gobernador para su promul...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/uruguay-bolivia-y-paraguay-firman-la-declaracion-de-tarija-para-potenciar-la-hidrovia-y-la-integracion-en-la-region-ED25516075",
-   "titulo": "Uruguay, Bolivia y Paraguay firman la Declaración de Tarija para potenciar la hidrovía y la integración en la región",
-   "resumen": "Los presidentes de Bolivia y Paraguay, Rodrigo Paz y Yamandú Orsi, y el vicepresidente de Paraguay, Antonio Barrios, destacaron el encuentro e hicieron un ll...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-anuncia-una-reunion-con-milei-en-2027-y-un-encuentro-empresarial-de-urupabol-en-santa-cruz-AD25518019",
-   "titulo": "Paz anuncia una reunión con Milei en 2027 y un encuentro empresarial de Urupabol en Santa Cruz",
-   "resumen": "El bloqueo Urupabol busca hacer parte a Argentina y Brasil de iniciativas de cooperación para potenciar la hidrovía. El encuentro empresarial será en Santa C...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/colombia-rompe-formalmente-relaciones-diplomaticas-con-cuba-y-nicaragua-AA25527676",
-   "titulo": "Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua",
-   "resumen": "“He tomado la decisión de romper formalmente las relaciones diplomáticas de nuestro país con los Gobiernos de Cuba y Nicaragua”, afirmó el mandatario colombi...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/cumbre-g20-eeuu-y-argentina-firman-acuerdo-de-prosperidad-tecnologica-y-cooperacion-espacial-energia-e-ia-AA25523452",
-   "titulo": "Cumbre G20: EEUU y Argentina firman acuerdo de “prosperidad tecnológica” y cooperación espacial, energía e IA",
-   "resumen": "“Argentina es un gran amigo y socio, y juntos fortaleceremos nuestra cooperación en el espacio, la energía, la superinteligencia”, señaló Michael Kratsios, d...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/dockweiler-pide-al-gobierno-compartir-con-municipios-y-gobernaciones-los-recursos-de-los-creditos-PA25525138",
-   "titulo": "Dockweiler pide al Gobierno compartir con municipios y gobernaciones los recursos de los créditos",
-   "resumen": "El alcalde de La Paz, César Dockweiler, pidió al Gobierno nacional distribuir entre municipios y gobernaciones parte de los recursos de los cuatro créditos a...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senador-del-pdc-dice-que-la-ley-de-inversiones-y-otras-normas-seran-aprobadas-esta-semana-EA25521014",
-   "titulo": "Senador del PDC dice que la Ley de Inversiones y otras normas serán aprobadas esta semana",
-   "resumen": "El proyecto de Ley de Inversiones fue aprobado en la Cámara de Diputados y remitido al Senado, donde deberá continuar su tratamiento legislativo antes de su ...",
-   "fecha": "2026-12-15T03:28:20.088906+00:00",
-   "medio": "Unitel"
   }
  ]
 }
