@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T02:50:09.831066+00:00",
+ "actualizado": "2026-12-16T03:50:20.847497+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,24 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eju.tv/2026/12/el-dolar-mantiene-su-tendencia-a-la-baja-y-se-cotiza-en-bs-1183/",
+   "titulo": "El dólar mantiene su tendencia a la baja y se cotiza en Bs 11,83",
+   "resumen": "",
+   "fecha": "2026-12-16T03:34:26+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/ministro-de-trabajo-plantea-actualizar-la-ley-laboral-de-1939-a-las-nuevas-modalidades/",
+   "titulo": "Ministro de Trabajo plantea actualizar la ley laboral de 1939 a las nuevas modalidades",
+   "resumen": "",
+   "fecha": "2026-12-16T03:02:10+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/ley-de-inversiones-llega-este-miercoles-al-pleno-del-senado-sin-cambios-y-sin-eliminar-el-impuesto-a-las-fortunas-GH25550622",
    "titulo": "Ley de inversiones llega este miércoles al pleno del Senado “sin cambios” y sin eliminar el Impuesto a las Fortunas",
@@ -55,6 +69,20 @@
    "resumen": "Un experto alertó sobre el aumento de fraudes mediante enlaces falsos, suplantación de identidad y videos creados con inteligencia artificial. Recomendó evitar compartir códigos, activar la autenticación biométrica y establecer límites de transferencias para proteger las cuentas bancarias",
    "fecha": "2026-12-16T02:35:03+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/diputado-de-libre-pide-la-aprehension-del-exdirigente-cocalero-arnold-alanez/",
+   "titulo": "Diputado de Libre pide la aprehensión del exdirigente cocalero Arnold Alanez",
+   "resumen": "",
+   "fecha": "2026-12-16T02:31:52+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/ejecutivo-envia-al-legislativo-ley-especifica-para-eliminar-el-impuesto-a-las-grandes-fortunas/",
+   "titulo": "Ejecutivo envía al Legislativo ley específica para eliminar el Impuesto a las Grandes Fortunas",
+   "resumen": "",
+   "fecha": "2026-12-16T02:27:39+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/digitalizacion-hospitales-telemedicina-inteligencia-sanitaria_1797387908",
@@ -226,8 +254,8 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/tras-la-cumbre-del-g20-donald-trump-recibe-a-xi-jinping-con-la-agenda-centrada-en-salvaguardas-para-la-inteligencia-artificial-y-la-tregua-comercial/",
-   "titulo": "Tras la cumbre del G20: Donald Trump recibe a Xi Jinping con la agenda centrada en salvaguardas para la inteligencia artificial y la tregua comercial",
-   "resumen": "Los presidentes de Estados Unidos y China también dialogarán sobre el futuro de la tregua comercial tras dos jornadas de divisiones entre socios estadounidenses",
+   "titulo": "Tras el G20, Trump y Xi mantuvieron una cena privada para abordar la tregua comercial y el futuro de la inteligencia artificial",
+   "resumen": "El encuentro se produjo tras dos jornadas marcadas por la presión de los líderes occidentales sobre Rusia por la guerra en Ucrania y por un giro de varios socios comerciales de Washington, que optaron por estrechar lazos entre sí al margen de Estados Unidos.",
    "fecha": "2026-12-16T00:25:51+00:00",
    "medio": "Infobae"
   },
