@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:22:04.190421+00:00",
+ "actualizado": "2026-12-16T02:50:09.831066+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,108 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/ley-de-inversiones-llega-este-miercoles-al-pleno-del-senado-sin-cambios-y-sin-eliminar-el-impuesto-a-las-fortunas-GH25550622",
+   "titulo": "Ley de inversiones llega este miércoles al pleno del Senado “sin cambios” y sin eliminar el Impuesto a las Fortunas",
+   "resumen": "Rosalva Romero, presidenta de la Comisión de Planificación del Senado, señala que “no hubo unanimidad” en la Comisión de Planificación para aprobar el proyec...",
+   "fecha": "2026-12-16T02:50:09.831066+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/canal-rural/arroceros-reportan-una-reduccion-del-50-en-la-siembra-por-el-alza-del-diesel-KH25550802",
+   "titulo": "Arroceros reportan una reducción del 50% en la siembra por el alza del diésel",
+   "resumen": "Según la expresidenta de Fenca, esto se debe a que no hay los recursos suficientes, debido al alza del diésel, la cual provocó que los costos se incrementen ...",
+   "fecha": "2026-12-16T02:50:09.831066+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/gobierno-asegura-que-la-policia-boliviana-no-ha-sido-rebasada-por-narcotraficantes-AH25550437",
+   "titulo": "Gobierno asegura que la Policía Boliviana no ha sido rebasada por narcotraficantes",
+   "resumen": "“Las fuerzas del orden, en general, podrían estar mejor equipadas y hay que hacer los esfuerzos que se requieran para que eso sea así”, manifestó el vocero p...",
+   "fecha": "2026-12-16T02:50:09.831066+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-comision-aprueba-sin-modificaciones-el-proyecto-de-ley-de-inversiones-KH25550208",
+   "titulo": "Senado: Comisión aprueba sin modificaciones el proyecto de Ley de Inversiones",
+   "resumen": "Pese a las solicitudes de varios legisladores para incluir en el tratamiento el Impuesto a las Grandes Fortunas, la Comisión de Planificación aprobó el proye...",
+   "fecha": "2026-12-16T02:50:09.831066+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/eleccion-del-fiscal-general-legisladores-aprueban-proyecto-de-ley-e-instalan-primera-sesion-de-comision-mixta/?utm_source=rss&utm_medium=rss&utm_campaign=eleccion-del-fiscal-general-legisladores-aprueban-proyecto-de-ley-e-instalan-primera-sesion-de-comision-mixta",
+   "titulo": "Elección del Fiscal General: legisladores aprueban proyecto de ley e instalan primera sesión de Comisión Mixta",
+   "resumen": "Este martes, la Comisión de Justicia Plural de la Cámara de Diputados aprobó, con modificaciones, el proyecto de ley de convocatoria para la selección y designación del Fiscal General del… The post Elección del Fiscal General: legisladores aprueban proyecto de ley e instalan primera sesión de Comisión Mixta first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T02:35:42+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/sugieren-siete-medidas-evitar-estafadores-digitales-accedan-cuenta-bancaria_1797388503",
+   "titulo": "Sugieren siete medidas para evitar que los estafadores digitales accedan a tu cuenta bancaria",
+   "resumen": "Un experto alertó sobre el aumento de fraudes mediante enlaces falsos, suplantación de identidad y videos creados con inteligencia artificial. Recomendó evitar compartir códigos, activar la autenticación biométrica y establecer límites de transferencias para proteger las cuentas bancarias",
+   "fecha": "2026-12-16T02:35:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/digitalizacion-hospitales-telemedicina-inteligencia-sanitaria_1797387908",
+   "titulo": "Ahora la Gobernación apunta a la Inteligencia Sanitaria, afirma Antelo",
+   "resumen": "El sistema innovador aplica tecnología que ya se usa en otros espacios empresariales",
+   "fecha": "2026-12-16T02:25:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-cre-inaugura-plaza-luz_1797387095",
+   "titulo": "Santa Cruz: CRE inaugura la 'plaza de la luz'",
+   "resumen": "Como un regalo navideño para Santa Cruz, la Cooperativa Rural de Electrificación R.L. (CRE) inauguró la noche de este martes, 15 de diciembre, la 'plaza de la luz'",
+   "fecha": "2026-12-16T02:11:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/legisladores-trabajan-contrarreloj-proyectos-leyes-inversiones-eleccion-nuevo-fiscal-general_1797386402",
+   "titulo": "Legisladores trabajan contrarreloj en los proyectos de ley: de inversiones y de elección del nuevo Fiscal General",
+   "resumen": "La Comisión de Justicia Plural de la Cámara de Diputados aprobó, este martes, con modificaciones, el proyecto de ley de convocatoria para la selección y designación del Fiscal General del Estado",
+   "fecha": "2026-12-16T02:00:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/beni/dictan-20-anos-carcel-autor-homicidio-hombre-hallado-tanque-agua_1797386282",
+   "titulo": "Dictan 20 años de cárcel para autor del homicidio de un hombre hallado en un tanque de agua",
+   "resumen": "El sospechoso trabajaba como cuidador de una granja en Santa Ana de Yacuma. Tras el crimen, escapó a Trinidad y luego viajó en bus hasta Santa Cruz, donde fue localizado por la Policía",
+   "fecha": "2026-12-16T01:58:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/chuquisaca-cancelan-receso-fin-ano-ald-emergencia-climatica_1797385727",
+   "titulo": "Chuquisaca: cancelan el receso de fin de año en la ALD ante la emergencia climática",
+   "resumen": "La medida se aprobó en la sesión plenaria del Legislativo Departamental, instalada la mañana de este martes",
+   "fecha": "2026-12-16T01:48:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/presentan-nueva-propuesta-ley-muerte-digna-eutanasia-homenaje-aldrin-ichuta/202612152128061000568.html",
+   "titulo": "Presentan nueva propuesta de ley de muerte digna y eutanasia en homenaje a Aldrin Ichuta",
+   "resumen": "El diputado Diego Brañez dijo que el proyecto fue ampliado de aproximadamente 20 a 40 artículos, con el propósito de contar con una normativa más completa y específica sobre cuidados paliativos, muerte digna y eutanasia.",
+   "fecha": "2026-12-16T01:28:06+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/nuevo-fiscal-general-comision-diputados-aprueba-modificaciones-proyecto-remitido-senado_1797384414",
+   "titulo": "Nuevo Fiscal General: la comisión de diputados aprueba modificaciones al proyecto remitido del Senado",
+   "resumen": "Una vez aprobada la normativa en grande y en detalle en la Cámara de Senadores, el documento fue remitido a la comisión en Diputados",
+   "fecha": "2026-12-16T01:26:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/telemedicina-van-105-pacientes-atendidos-primeras-24-horas-aplicacion_1797384372",
+   "titulo": "Telemedicina: van 105 pacientes atendidos en sus primeras 24 horas de aplicación",
+   "resumen": "Velasco señaló que la implementación de esta herramienta tecnológica busca contribuir a la descongestión hospitalaria, optimizar los recursos públicos y ampliar el acceso a los servicios de salud",
+   "fecha": "2026-12-16T01:26:12+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/cuando-sera-tratada-la-ley-de-inversiones-en-el-senado-el-proyecto-esta-en-comision-HH25550135",
    "titulo": "¿Cuándo será tratada la Ley de Inversiones en el Senado? El proyecto está en comisión",
@@ -204,6 +302,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261215/decano-del-consejo-magistratura-asume-presidencia-esa-instancia-judicial",
+   "titulo": "El decano del Consejo de la Magistratura asume la presidencia de esa instancia judicial",
+   "resumen": "El decano del Consejo de la Magistratura (CM), Manuel Baptista Espinoza, asumió la suplencia legal temporal de la presidencia e de esa instancia judicial, como resultado del impedimento del presidente titular, Carlos Spencer Arancibia, quien cumple detención preventiva por 180 días en el penal de Palmasola, en el marco de una investigación penal por la presunta comisión del delito de violencia familiar o doméstica, informaron en conferencia de…",
+   "fecha": "2026-12-15T23:46:02+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://oxigeno.bo/tras-ser-imputado-arias-pide-a-dockweiler-dejar-el-odio-y-afirma-que-se-defendera-sin-irse-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=tras-ser-imputado-arias-pide-a-dockweiler-dejar-el-odio-y-afirma-que-se-defendera-sin-irse-de-la-paz",
    "titulo": "Tras ser imputado, Arias pide a Dockweiler “dejar el odio” y afirma que se defenderá sin irse de La Paz",
    "resumen": "Tras conocerse que fue imputado por los delitos de incumplimiento de deberes y contratos lesivos al Estado, el exalcalde de La Paz, Iván Arias, negó que durante su gestión se… The post Tras ser imputado, Arias pide a Dockweiler “dejar el odio” y afirma que se defenderá sin irse de La Paz first appeared on Oxígeno Digital .",
@@ -223,6 +328,13 @@
    "resumen": "La legisladora relató que encontró en Facebook un anuncio de venta de celulares y decidió realizar un pago anticipado de 3.500 bolivianos, equivalente al 50% del precio del equipo que pretendía comprar.",
    "fecha": "2026-12-15T23:39:40+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261215/lara-firma-acuerdo-camacol-promover-inversiones-bolivia",
+   "titulo": "Lara firma acuerdo Camacol para promover inversiones en Bolivia",
+   "resumen": "El vicepresidente Edmand Lara suscribió en Miami un acuerdo con la Cámara de Comercio Latina de Estados Unidos (Camacol) para promover oportunidades de inversión y fortalecer los vínculos comerciales con Bolivia. El documento fue firmado junto al presidente de esa organización, José Luis Chi, después de un encuentro con representantes empresariales interesados en explorar proyectos en el país. Las conversaciones identificaron posibles…",
+   "fecha": "2026-12-15T23:39:28+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://erbol.com.bo/seguridad/paz-sobre-la-guardia-cruce%C3%B1a-%E2%80%9C%C2%BFser%C3%A1n-guardabosques-%C2%BF-qu%C3%A9-se-van-dedicar-desconozco%E2%80%9D",
@@ -344,6 +456,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261215/asoban-descarta-vulneraciones-banca-digital",
+   "titulo": "Asoban descarta vulneraciones en banca digital",
+   "resumen": "El secretario ejecutivo de la Asociación de Bancos Privados de Bolivia (Asoban), Nelson Villalobos, descartó este martes que las plataformas financieras del país hayan sufrido intrusiones o vulneraciones de seguridad ante las denuncias de fraudes digitales, y afirmó que los delincuentes se aprovechan de los descuidos de los usuarios para sustraer dinero. “En Bolivia no conocemos (…) entidades que hayan sido vulneradas y que se haya ocasionado…",
+   "fecha": "2026-12-15T23:03:03+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/hablaron-gobernador-cruceno-presidente-bid_1797374939",
    "titulo": "¿De qué hablaron el gobernador cruceño y el presidente del BID?",
    "resumen": "El encuentro se suscitó en Miami, como parte de la agenda de Velasco, que participa en la Cumbre del G-20",
@@ -456,6 +575,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261215/paz-santa-cruz-no-puede-ser-presa-mafias",
+   "titulo": "Paz: “Santa Cruz no puede ser presa de mafias”",
+   "resumen": "El presidente lamentó el incidente en el que se vio involucrado un empresario en la zona del Urubó, en el municipio de Porongo (Santa Cruz), la noche del lunes, cuando un grupo armado lo interceptó al llegar a su condominio y disparó contra su vehículo blindado. “Santa Cruz no puede ser presa de las mafias”, subrayó el jefe de Estado, mientras la Policía Boliviana busca a los sujetos armados que protagonizaron la emboscada. Casos Entre los…",
+   "fecha": "2026-12-15T21:52:30+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://oxigeno.bo/estafas-digitales-asoban-afirma-que-son-casos-aislados-y-pide-prevencion-y-responsabilidad-a-los-usuarios/?utm_source=rss&utm_medium=rss&utm_campaign=estafas-digitales-asoban-afirma-que-son-casos-aislados-y-pide-prevencion-y-responsabilidad-a-los-usuarios",
    "titulo": "Estafas digitales: Asoban afirma que son casos “aislados” y pide prevención y responsabilidad a los usuarios",
    "resumen": "La Asociación de Bancos Privados de Bolivia (Asoban) se refirió este martes a los casos de estafas digitales que se presentan en el país y afirmó que se trata de… The post Estafas digitales: Asoban afirma que son casos “aislados” y pide prevención y responsabilidad a los usuarios first appeared on Oxígeno Digital .",
@@ -468,6 +594,13 @@
    "resumen": "La iniciativa busca que la propuesta ingrese con dispensación de trámite y sea tratada de manera independiente en el Senado",
    "fecha": "2026-12-15T21:51:45+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261215/lider-industrial-es-ministro-trabajo",
+   "titulo": "Un líder industrial es Ministro de Trabajo",
+   "resumen": "Pablo Óscar Camacho García es el nuevo ministro de Trabajo, Empleo y Previsión Social. Lo posesionó este martes el presidente Rodrigo Paz, durante un acto oficial realizado en la Casa Grande del Pueblo. La nueva autoridad gubernamental anunció que impulsará la modernización de la normativa laboral, la digitalización de los servicios de esa cartera de Estado y medidas para ampliar el empleo formal en el país.",
+   "fecha": "2026-12-15T21:49:25+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/fbf-inspeccionara-estadio-warnes-miras-temporada-2027_1797371298",
@@ -643,6 +776,13 @@
    "resumen": "La Asociación de Productores de Oleaginosas y Trigo (Anapo) pidió a la Cámara de Senadores modificar el proyecto de Ley de Inversiones para incorporar un artículo que vaya en beneficio del sector productivo respecto a la Función Económica Social (FES). La propuesta contempla el reconocimiento de las inversiones productivas agropecuarias como parte del cumplimiento de la FES, que es requisito que condiciona la conservación del derecho propietario…",
    "fecha": "2026-12-15T20:47:12+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261215/aprehenden-juez-riberalta-que-libero-brasilenos-capturados-300-kg",
+   "titulo": "Aprehenden a juez de Riberalta que liberó a brasileños capturados con 300 kg de marihuana",
+   "resumen": "El juez de Riberalta, Javier Antelo, fue aprehendido este martes, en el marco de una investigación por las medidas sustitutivas que otorgó a ciudadanos brasileños detenidos con más de 300 kilos de marihuana en el departamento del Beni. La detención se produjo luego de que una comisión de fiscales procedente de Trinidad ejecutara un allanamiento en el domicilio del administrador de justicia, ubicado en Riberalta, como parte de las actuaciones…",
+   "fecha": "2026-12-15T20:46:32+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://oxigeno.bo/nueve-dias-despues-de-la-renuncia-de-bascope-paz-posesiona-a-pablo-camacho-como-ministro-de-trabajo/?utm_source=rss&utm_medium=rss&utm_campaign=nueve-dias-despues-de-la-renuncia-de-bascope-paz-posesiona-a-pablo-camacho-como-ministro-de-trabajo",
