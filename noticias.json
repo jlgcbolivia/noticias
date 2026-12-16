@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T14:01:59.207348+00:00",
+ "actualizado": "2026-12-16T14:56:44.179281+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-policia-mantiene-controles-en-la-zona-del-urubo-tras-ataque-contra-empresario-MH25558051",
+   "titulo": "La Policía mantiene controles en la zona del Urubó tras ataque contra empresario",
+   "resumen": "Los efectivos continúan en alerta luego de que Rafael Paz y su hija fueran interceptados por sujetos armados cuando llegaban a su domicilio",
+   "fecha": "2026-12-16T14:56:44.179281+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/velasco-defiende-la-guardia-crucena-y-dice-que-cumple-el-mandato-del-cabildo-PH25557800",
+   "titulo": "Velasco defiende la Guardia Cruceña y dice que cumple el mandato del Cabildo",
+   "resumen": "Juan Pablo Velasco recordó que la historia de Santa Cruz está ligada a las decisiones tomadas en cabildos y que pese a las críticas recientes, seguirá impuls...",
+   "fecha": "2026-12-16T14:56:44.179281+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/consejo-magistratura-desvincula-menos-ocho-funcionarios-cercanos-spencer/202612161044491000576.html",
+   "titulo": "El Consejo de la Magistratura desvincula al menos a ocho funcionarios cercanos a Spencer",
+   "resumen": "El Consejo de la Magistratura destituyó a ocho funcionarios vinculados al expresidente Carlos Spencer, quien cumple detención preventiva por una denuncia de violencia familiar.",
+   "fecha": "2026-12-16T14:44:49+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/psg-mamelodi-sundowns-duelo-gloria-intercontinental_1797432230",
+   "titulo": "PSG y Mamelodi Sundowns, un duelo por la gloria intercontinental",
+   "resumen": "Por tercera vez en la historia un club africano alcanza la final de la Copa Intercontinental, la primera en el actual formato. El Mamelodi Sundowns sudafricano tendrá el honor de medirse al campeón de Europa, el PSG, un duelo que enfrenta a dos clubes que acumulan las similitudes.",
+   "fecha": "2026-12-16T14:43:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/los-policias-de-oklahoma-que-renunciaron-tras-el-arresto-con-taser-y-gas-pimienta-a-una-mujer-de-70-anos-enfrentan-problemas-para-conseguir-trabajo/",
+   "titulo": "Los policías de Oklahoma que renunciaron tras el arresto con Taser y gas pimienta a una mujer de 70 años enfrentan problemas para conseguir trabajo",
+   "resumen": "El sheriff de LeFlore aseguró que descartó incorporar a los cuatro exintegrantes de Howe; mientras tanto, el FBI analiza la actuación de Logan Ester",
+   "fecha": "2026-12-16T14:43:24+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/revelaron-cual-es-la-empresa-contratista-detras-del-derrumbe-que-mato-a-un-obrero-ecuatoriano-en-nueva-york/",
+   "titulo": "Revelaron cuál es la empresa contratista detrás del derrumbe que mató a un obrero ecuatoriano en Nueva York",
+   "resumen": "Los registros revisados por The New York Times identificaron a la subcontratista de Queens en dos siniestros, ocurridos con nueve meses de diferencia y con nueve fallecidos confirmados en total",
+   "fecha": "2026-12-16T14:36:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/el-senado-trataria-la-ley-de-inversiones-este-miercoles-y-el-gobierno-apunta-a-eliminar-el-impuesto-a-las-grandes-fortunas/?utm_source=rss&utm_medium=rss&utm_campaign=el-senado-trataria-la-ley-de-inversiones-este-miercoles-y-el-gobierno-apunta-a-eliminar-el-impuesto-a-las-grandes-fortunas",
+   "titulo": "El Senado trataría la Ley de Inversiones este miércoles y el Gobierno apunta a eliminar el Impuesto a las Grandes Fortunas",
+   "resumen": "Ley de Inversiones ingresaría este miércoles a consideración del pleno de la Cámara de Senadores, luego de que la Comisión de Planificación aprobara el proyecto sin modificaciones y en las… The post El Senado trataría la Ley de Inversiones este miércoles y el Gobierno apunta a eliminar el Impuesto a las Grandes Fortunas first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T14:36:37+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/springer-nature-publica-el-hallazgo-de-un-perezoso-gigante-descubierto-hace-26-a%C3%B1os",
+   "titulo": "Springer Nature publica el hallazgo de un perezoso gigante descubierto hace 26 años en Sucre",
+   "resumen": "Iván Ramos - Periodismo Que Cuenta La editorial científica Springer Nature publicó una investigación sobre un perezoso terrestre gigante (Glossotherium robustum), cuyos restos fueron descubiertos en la avenida del Maestro de Sucre hace 26 años. El paleontólogo Omar Medina informó que es el ejemplar más completo encontrado en esta región y que amplía la distribución conocida de la especie en Sudamérica. El estudio contó con apoyo de proyectos…",
+   "fecha": "2026-12-16T14:35:55+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/valor-lamine-yamal-alcanza-250-millones-bate-record-transfermarkt_1797431443",
+   "titulo": "El valor de Lamine Yamal alcanza los 250 millones y bate el récord de Transfermarkt",
+   "resumen": "El valor de mercado del delantero del Barcelona Lamine Yamal ha alcanzado los 250 millones de euros, según Transfermarkt, una cifra récord para un futbolista en este portal especializado en el mercado futbolístico.",
+   "fecha": "2026-12-16T14:30:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/jp-velasco-defiende-la-guardia-cruce%C3%B1a-y-afirma-que-cumple-un-mandato-de-los-cabildos",
+   "titulo": "JP Velasco defiende la Guardia Cruceña y afirma que cumple un mandato de los cabildos",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, defendió la creación de la Guardia Autonómica Cruceña y afirmó que su implementación responde a mandatos expresados en los cabildos, por lo que aseguró que continuará con el proceso pese a las críticas de sectores políticos. “Lo que no logro entender es esa fijación con muchas de las iniciativas que impulsamos desde la Gobernación, esa necesidad permanente de descalificar, esa maldad y esa…",
+   "fecha": "2026-12-16T14:27:09+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/vizcacha-ludica-ofrece-mas-de-200-juegos-de-mesa-y-expansiones-para-regalar-esta-navidad/?utm_source=rss&utm_medium=rss&utm_campaign=vizcacha-ludica-ofrece-mas-de-200-juegos-de-mesa-y-expansiones-para-regalar-esta-navidad",
+   "titulo": "Vizcacha Lúdica ofrece más de 200 juegos de mesa y expansiones para regalar esta Navidad",
+   "resumen": "La tienda física de Vizcacha Lúdica está en la calle 10 de Calacoto, en La Paz. Todos los juegos son originales y se venden con factura. La tienda también realiza… The post Vizcacha Lúdica ofrece más de 200 juegos de mesa y expansiones para regalar esta Navidad first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T14:17:51+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-acelera-integracion-brasil-carretera-san-ignacio-marfil_1797430665",
+   "titulo": "Santa Cruz acelera su integración con Brasil con la carretera San Ignacio–Marfil",
+   "resumen": "El proyecto ya está concluido y se gestiona su concesión. La conexión permitirá fortalecer el intercambio comercial y turístico con el estado brasileño de Mato Grosso.",
+   "fecha": "2026-12-16T14:17:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/emision-16-de-diciembre-2026-2/",
+   "titulo": "emisión 16 de diciembre 2026",
+   "resumen": "Sin Maquillaje de 08:00 a 09:00 Brújula Streaming de 09:00 a 10:00 Verdades Convencionales de 10:00 a 11:00 HDP Hablemos Del País de 11:00 a 12:00 Todo Por Partes de 12:00 a 13:00 #bolivia #noticias #información #analisis #OtroKanal",
+   "fecha": "2026-12-16T14:12:49+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-defensa-de-lindsay-clancy-pidio-el-telefono-de-su-exmarido-para-el-nuevo-juicio-por-la-muerte-de-sus-tres-hijos/",
+   "titulo": "La defensa de Lindsay Clancy pidió el teléfono de su exmarido para el nuevo juicio por la muerte de sus tres hijos",
+   "resumen": "Los abogados también solicitaron imágenes de cámaras vecinales, documentación policial y acceso a otro dispositivo hallado durante la investigación en Duxbury, Massachusetts",
+   "fecha": "2026-12-16T14:02:53+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/senadora-mallon-si-hay-voluntad-politica-el-impuesto-a-las-fortunas-se-anulara-hasta-el-viernes-con-otra-ley-KH25555690",
    "titulo": "Senadora Mallón: Si hay voluntad política, el impuesto a las fortunas se anulará “hasta el viernes” con otra ley",
@@ -876,6 +974,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/para-ellas/coleccion-navidena-pollo-cerdo-lomito-res_1797378574",
+   "titulo": "Colección navideña, pollo, cerdo y lomito de res",
+   "resumen": "Tres carnes versátiles y rendidoras si buscas algo festivo y jugoso para compartir en la cena de Nochebuena",
+   "fecha": "2026-12-15T23:49:34+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/victimas-fraudes-digitales-podran-recuperar-dinero-dice-asoban/202612151946361000564.html",
    "titulo": "¿Víctimas de fraudes digitales podrán recuperar su dinero?, esto dice Asoban",
    "resumen": "Desde Asoban se informó que las víctimas de fraudes digitales que cuenten con un seguro bancario podrán realizar los trámites correspondientes para encontrar las vías y recuperar el dinero perdido.",
@@ -895,6 +1000,13 @@
    "resumen": "Tras conocerse que fue imputado por los delitos de incumplimiento de deberes y contratos lesivos al Estado, el exalcalde de La Paz, Iván Arias, negó que durante su gestión se… The post Tras ser imputado, Arias pide a Dockweiler “dejar el odio” y afirma que se defenderá sin irse de La Paz first appeared on Oxígeno Digital .",
    "fecha": "2026-12-15T23:45:47+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/francisco-arce-vestido-lujo_1797378097",
+   "titulo": "Francisco Arce: Vestido de lujo",
+   "resumen": "“Que el diseño no solamente acompañe al cuerpo, sino que cobre vida con él”",
+   "fecha": "2026-12-15T23:41:37+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/beni/beni-asesinan-brasileno-dos-disparos-cabeza-san-joaquin_1797378043",
@@ -922,6 +1034,13 @@
    "titulo": "La Asamblea debate un PGE 2027 financiado en un 39,8% con deuda y con un déficit del 6,67%",
    "resumen": "El proyecto presupuestario contempla Bs 133.453 millones en fuentes financieras de los recursos consolidados. De ese monto, Bs 80.106 millones corresponden a financiamiento externo y Bs 53.347 millones a otras fuentes internas.",
    "fecha": "2026-12-15T23:36:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/artecampo-95-mujeres-artesanas-oriente-boliviano_1797377714",
+   "titulo": "Artecampo: El 95% son mujeres artesanas del Oriente boliviano",
+   "resumen": "Elaboran hamacas tejidas a mano, cerámica, tallados en madera y textiles que fusiona las técnicas tradicionales con el diseño contemporáneo",
+   "fecha": "2026-12-15T23:35:14+00:00",
    "medio": "El Deber"
   },
   {
@@ -993,6 +1112,13 @@
    "resumen": "A través de su canal oficial, UNITEL.BO ofrece información de último momento, videos, transmisiones y coberturas especiales al alcance de todos, de manera rá...",
    "fecha": "2026-12-15T23:27:17.490669+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/121-anos-historia-ayuda-humanitaria-rotary-club_1797377168",
+   "titulo": "121 años de historia y ayuda humanitaria del Rotary Club",
+   "resumen": "Cerca de 400 niños de la comunidad Normandía recibirán el esperado regalo de Navidad. A las familias se les entregará comida, ropa y colchones.",
+   "fecha": "2026-12-15T23:26:08+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/manuel-baptista-asume-la-presidencia-temporal-del-consejo-de-la-magistratura-tras-la-detencion-de-carlos-spencer/?utm_source=rss&utm_medium=rss&utm_campaign=manuel-baptista-asume-la-presidencia-temporal-del-consejo-de-la-magistratura-tras-la-detencion-de-carlos-spencer",
@@ -3387,132 +3513,6 @@
    "resumen": "Varios líderes mundiales, como el canciller de Alemania, los primeros ministros de Canadá, Italia y Reino Unido y los presidentes de Francia y la Comisión Europea, criticaron este lunes a Rusia, y en especial a su líder, Vladímir Putin, por la agresión contra Ucrania, en el marco de la cumbre del G20, que comenzó esta jornada en el club de golf del presidente estadounidense Donald Trump en Miami.",
    "fecha": "2026-12-14T23:45:29+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/cochabamba/aprehenden-tropico-cochabamba-acusado-feminicidio-pamela_1797291734",
-   "titulo": "Aprehenden en el trópico de Cochabamba al acusado del feminicidio de Pamela",
-   "resumen": "El sospechosos de 30 años fue localizado en Shinahota después de permanecer prófugo desde noviembre. La víctima fue encontrada sin vida y semienterrada en la comunidad Turobito de Warnes",
-   "fecha": "2026-12-14T23:42:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/este-martes-preve-definir-situacion-carlos-spencer-consejo-magistratura_1797291155",
-   "titulo": "Este martes se prevé definir la situación de Carlos Spencer en el Consejo de la Magistratura",
-   "resumen": "El sábado pasado, la justicia determinó enviar a Palmasola a Carlos Spencer, presidente del Consejo de la Magistratura",
-   "fecha": "2026-12-14T23:32:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/orgullo-boliviano-maria-jose-morales-sube-podio-sudamericano-esgrima_1797290887",
-   "titulo": "¡Orgullo boliviano! María José Morales sube al podio sudamericano de esgrima",
-   "resumen": "La joven deportista de 12 años consiguió la medalla de bronce en el Campeonato Sudamericano Infantil de Esgrima, celebrado en territorio paraguayo.",
-   "fecha": "2026-12-14T23:28:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/industria-farmac%C3%A9utica-se-declara-en-terapia-intensiva-y-advierte-riesgo-por-las",
-   "titulo": "Industria farmacéutica se declara en terapia intensiva y advierte riesgo por las importaciones",
-   "resumen": "La Cámara de la Industria Farmacéutica Boliviana (Cifabol) se declaró en \"terapia intensiva\" por las dificultades económicas, administrativas y logísticas que enfrentó durante esta gestión. Su presidente, Javier Lupo, advirtió que las importaciones directas de medicamentos planteadas por el Gobierno para enfrentar el desabastecimiento ponen en riesgo a la industria nacional.",
-   "fecha": "2026-12-14T23:25:04+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/conflicto-48-kilometros-tierras-mantiene-paralizado-proyecto-puerto-busch_1797289868",
-   "titulo": "Un conflicto por 48 kilómetros de tierras mantiene paralizado el proyecto de Puerto Busch",
-   "resumen": "El ingeniero José Padilla afirma que una resolución del INRA impide ejecutar proyectos que cuentan con diseños de ingeniería, licencias ambientales y alternativas de financiamiento. Sostiene que resolver el conflicto jurídico es indispensable para aprovechar la Hidrovía Paraguay-Paraná",
-   "fecha": "2026-12-14T23:11:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/canciller%C3%ADa-de-israel-espera-fortalecer-amistad-y-cooperaci%C3%B3n-con-bolivia",
-   "titulo": "Cancillería de Israel espera fortalecer amistad y cooperación con Bolivia",
-   "resumen": "El nuevo Gobierno de Israel, mediante su Ministerio de Relaciones Exteriores, expresó su intención de fortalecer los vínculos de amistad y cooperación con Bolivia en beneficio de ambos pueblos. El pronunciamiento fue realizado mediante la cuenta oficial del Ministerio israelí, en respuesta a la felicitación de la Cancillería boliviana por la asunción del nuevo primer ministro Gadi Eisenkot y el canciller Yair Lapid. Las relaciones entre Bolivia…",
-   "fecha": "2026-12-14T23:10:16+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261214/urupabol-se-compromete-lograr-integracion-efectiva",
-   "titulo": "Urupabol se compromete a lograr una integración efectiva",
-   "resumen": "Los presidentes de Bolivia, Rodrigo Paz Pereira, y de Uruguay, Yamandú Orsi Martínez, junto con el vicepresidente de Paraguay, Antonio Carlos Barrios Fernández, sellaron el renacer de Urupabol con la firma de la Declaratoria Conjunta de Tarija, un documento que establece compromisos para fortalecer la integración física, logística, energética y comercial de los tres países.",
-   "fecha": "2026-12-14T23:03:54+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/procesaran-como-adulto-al-adolescente-acusado-de-matar-a-golpes-a-un-chef-inmigrante-en-el-metro-de-nueva-york/",
-   "titulo": "Procesarán como adulto al adolescente acusado de matar a golpes a un chef inmigrante en el metro de Nueva York",
-   "resumen": "Naizaya Gaddist, de 17 años, seguirá detenido mientras enfrenta un cargo de asesinato por la muerte de Liang Jiecai, ocurrida tras una agresión en Brooklyn",
-   "fecha": "2026-12-14T23:01:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/estados-unidos-e-india-firmaron-un-acuerdo-comercial-por-usd-500000-millones-que-incluye-la-compra-de-aviones-boeing/",
-   "titulo": "Estados Unidos e India firmaron un acuerdo comercial por USD 500.000 millones que incluye la compra de aviones Boeing",
-   "resumen": "El presidente estadounidense, Donald Trump, confirmó el entendimiento durante la cumbre del G20 en Miami, donde también anticipó un pacto con Vietnam",
-   "fecha": "2026-12-14T22:50:39+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-imputan-exalcalde-arias-dos-delitos-caso-construccion-puente_1797288310",
-   "titulo": "La Paz: imputan al exalcalde Arias por dos delitos en caso de construcción de un puente",
-   "resumen": "El municipio informó que la investigación se sigue por los presuntos delitos de incumplimiento de deberes y contratos lesivos al Estado; y la Fiscalía solicitó la aplicación de medidas cautelares, incluida la detención preventiva de los involucrados.",
-   "fecha": "2026-12-14T22:45:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/el-gobierno-asegura-que-siempre-hace-operativos-en-el-chapare-y-anticipa-la-presencia-de-la-dea/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-asegura-que-siempre-hace-operativos-en-el-chapare-y-anticipa-la-presencia-de-la-dea",
-   "titulo": "El Gobierno asegura que “siempre hace operativos” en el Chapare y anticipa la presencia de la DEA",
-   "resumen": "El Gobierno, a través del viceministro de Sustancias Controladas, Dorian Badani, aseguró que “siempre hacemos operativos” en la zona del Chapare, donde el expresidente Evo Morales está atrincherado para evitar… The post El Gobierno asegura que “siempre hace operativos” en el Chapare y anticipa la presencia de la DEA first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-14T22:35:41+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/ruta-valles-crucenos-refuerzan-calzada-angostura-bermejo_1797287637",
-   "titulo": "Ruta a los Valles cruceños: refuerzan la calzada entre La Angostura - Bermejo",
-   "resumen": "Ante los pronósticos de precipitaciones pluviales en el departamento, la ABC ha intensificado estas intervenciones preventivas para estabilizar la calzada",
-   "fecha": "2026-12-14T22:33:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/choferes-cuestionan-que-gobierno-aun-modifico-ds-5716-seguimos-emergencia/202612141833081000512.html",
-   "titulo": "Choferes cuestionan que el Gobierno aún no modificó el DS 5716: “Seguimos en emergencia”",
-   "resumen": "El ejecutivo de la Confederación Sindical de Choferes de Bolivia, Lucio Gómez, cuestionó este lunes que el Gobierno no haya presentado al sector la modificación del Decreto Supremo 5716 y afirmó que continúan en estado de emergencia. “Se han...",
-   "fecha": "2026-12-14T22:33:08+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/hackers-utilizaron-inteligencia-artificial-para-vulnerar-los-sistemas-de-la-nasa-y-de-otras-80-agencias-de-estados-unidos/",
-   "titulo": "Hackers utilizaron inteligencia artificial para vulnerar los sistemas de la NASA y de otras 80 agencias de Estados Unidos",
-   "resumen": "Dos piratas informáticos comprometieron entidades públicas de Estados Unidos en pocos días. Firmas especializadas estimaron que las víctimas vinculadas con ambos superarían las 300",
-   "fecha": "2026-12-14T22:28:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/pablo-arenas-natalia-baya-conquistan-escenario-musical_1797287259",
-   "titulo": "Pablo Arenas y Natalia Bayá conquistan el escenario musical",
-   "resumen": "Se incorporaron como parte del apoyo coral de Grease, el musical, su talento, compromiso y dedicación les permitieron ganarse un lugar en la producción de Angola Producciones y CODA",
-   "fecha": "2026-12-14T22:27:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/futuro-kaa-iya-decide-territorio_1797286809",
-   "titulo": "El futuro del Kaa-Iya se decide en el territorio",
-   "resumen": "",
-   "fecha": "2026-12-14T22:20:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/uscis-explica-que-pasara-con-las-citas-migratorias-tras-el-cierre-federal-del-24-de-diciembre/",
-   "titulo": "USCIS explica qué pasará con las citas migratorias tras el cierre federal del 24 de diciembre",
-   "resumen": "La orden presidencial suspenderá la atención ordinaria el jueves previo a Navidad y prevé nuevas fechas para entrevistas y toma de huellas, con excepciones operativas",
-   "fecha": "2026-12-14T22:19:44+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797286670",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-14T22:17:50+00:00",
-   "medio": "El Deber"
   }
  ]
 }
