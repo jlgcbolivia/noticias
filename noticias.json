@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T03:50:20.847497+00:00",
+ "actualizado": "2026-12-16T04:52:01.624029+00:00",
  "estado": {
   "Los Tiempos": 20,
-  "Opinión": 20,
+  "Opinión": 0,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
@@ -10,10 +10,17 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/resultados-de-mega-millions-todos-los-numeros-ganadores-del-15-de-diciembre-de-2026/",
+   "titulo": "Resultados de Mega Millions: todos los números ganadores del 15 de diciembre de 2026",
+   "resumen": "Como cada martes, esta lotería estadounidense dio a conocer los números ganadores de su sorteo millonario",
+   "fecha": "2026-12-16T04:16:09+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://eju.tv/2026/12/el-dolar-mantiene-su-tendencia-a-la-baja-y-se-cotiza-en-bs-1183/",
    "titulo": "El dólar mantiene su tendencia a la baja y se cotiza en Bs 11,83",
