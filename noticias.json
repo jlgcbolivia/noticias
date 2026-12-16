@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:42:28.291880+00:00",
+ "actualizado": "2026-12-16T23:40:55.056030+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,80 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-pausa-el-debate-de-la-ley-de-inversiones-para-priorizar-el-tratamiento-de-dos-leyes-mineras-LE25569112",
+   "titulo": "Senado pausa el debate de la Ley de Inversiones para priorizar el tratamiento de dos leyes mineras",
+   "resumen": "Los senadores aprobaron por más de dos tercios cambiar el orden del día, tras la exposición del ministro de Economía, Christian Morales, quién explicó la Ley...",
+   "fecha": "2026-12-16T23:40:55.056030+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/real-madrid-pierde-al-defensor-dean-huijsen-por-una-lesion-en-la-rodilla-derecha-EE25569850",
+   "titulo": "Real Madrid pierde al defensor Dean Huijsen por una lesión en la rodilla derecha",
+   "resumen": "El defensa español del Real Madrid Dean Huijsen sufre un esguince del ligamento externo de la rodilla derecha, anunció este miércoles el club español, y será baja en lo que queda de 2026, según la prensa española. El joven internacional español de 21 años se perderá los dos últimos partidos del Real...",
+   "fecha": "2026-12-16T23:40:55.056030+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/combate-al-crimen-autoridades-comprometen-m%C3%A1s-polic%C3%ADas-para-santa-cruz-endurecer-leyes-y",
+   "titulo": "Combate al crimen: Autoridades comprometen más policías para Santa Cruz, endurecer leyes y control migratorio",
+   "resumen": "En reunión con representantes cruceños, el Gobierno comprometió incrementar de manera gradual e inmediata los efectivos policiales en Santa Cruz, impulsar modificaciones normativas para endurecer las sanciones contra el sicariato y el crimen organizado, además de reforzar los controles migratorios, de armas y fronterizos. La reunión se produjo este miércoles para abordar la crisis de seguridad que atraviesa el departamento.",
+   "fecha": "2026-12-16T23:33:50+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/chile-ofrece-bolivia-excedentes-energia-limpia-mantiene-gas-agenda_1797463611",
+   "titulo": "Chile ofrece a Bolivia excedentes de energía limpia y mantiene el gas en su agenda",
+   "resumen": "La ministra chilena de Energía, Ximena Rincón, reveló a EL DEBER que su país desaprovecha electricidad equivalente al consumo de tres millones de usuarios. Apuesta por la complementariedad energética entre ambos países.",
+   "fecha": "2026-12-16T23:26:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/exdirectora-asfi-critica-que-lucha-estafas-digitales-sea-solo-campana-informativa/202612161921371000598.html",
+   "titulo": "Exdirectora de ASFI critica que la lucha contra estafas digitales sean solo campañas informativas",
+   "resumen": "Para Lenny Valdivia, quien dirigió la Autoridad de Supervisión del Sistema Financiero (ASFI), las acciones oficiales frente a las estafas electrónicas se quedan cortas. Señaló que las autoridades ofrecen únicamente consejos y difusión, sin...",
+   "fecha": "2026-12-16T23:21:37+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/cochabamba-desbordes-rios-afectan-comunidades-tropico_1797463068",
+   "titulo": "Cochabamba: desbordes de ríos afectan a comunidades del Trópico",
+   "resumen": "De acuerdo con el reporte, el agua ingresó a viviendas, anegó sembradíos y cubrió calles y avenidas, dificultando la circulación vehicular y peatonal",
+   "fecha": "2026-12-16T23:17:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/dockweiler-asegura-que-la-ley-del-alivio-tributario-fue-archivado-el-concejo-le-desmiente-y-dice-fue-modificado/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-asegura-que-la-ley-del-alivio-tributario-fue-archivado-el-concejo-le-desmiente-y-dice-fue-modificado",
+   "titulo": "Dockweiler asegura que la Ley del Alivio Tributario fue archivado; el Concejo le desmiente y dice fue modificada",
+   "resumen": "Surgen contradicciones respecto a la Ley del Alivio Tributario. Mientras el alcalde de La Paz, César Dockweiler, aseguró que los concejales decidieron archivar la propuesta, desde el Concejo se desmintió… The post Dockweiler asegura que la Ley del Alivio Tributario fue archivado; el Concejo le desmiente y dice fue modificada first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T23:14:08+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-ve-retos-oea-2027-situaciones-cuba-venezuela-nicaragua-haiti_1797462807",
+   "titulo": "Bolivia ve como retos de OEA para 2027 situaciones en Cuba, Venezuela, Nicaragua y Haití",
+   "resumen": "Áñez se refirió a estos temas tras jurar el cargo ante el canciller boliviano, Héctor Huanca, en un acto en La Paz. Su designación como embajador fue aprobada previamente a principios de diciembre por el Senado nacional",
+   "fecha": "2026-12-16T23:13:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-ntsb-aun-no-determino-la-causa-del-choque-de-una-avioneta-de-instruccion-contra-una-casa-en-texas/",
+   "titulo": "La NTSB aún no determinó la causa del choque de una avioneta de instrucción contra una casa en Texas",
+   "resumen": "El informe preliminar sobre el accidente cerca de Scurry describe las maniobras previas al descenso, el impacto contra una vivienda y el estado de los restos",
+   "fecha": "2026-12-16T22:49:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/eeuu-convocara-testigos-bolivia-juicio-marset-inicia-enero-2027_1797461079",
+   "titulo": "EEUU convocará a testigos de Bolivia para juicio de Marset, que inicia en enero de 2027",
+   "resumen": "Durante la audiencia ante el Tribunal Federal de Virginia, la Fiscalía anunció que convocará a testigos de los países sudamericanos que tienen procesos contra Marset, entre ellos Bolivia, Colombia y Paraguay",
+   "fecha": "2026-12-16T22:44:39+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/bolivia-busca-instalar-un-centro-de-coordinacion-con-fuerzas-de-seguridad-de-brasil-y-chile-segun-ministro-JE25567428",
    "titulo": "Bolivia busca instalar un centro de coordinación con fuerzas de seguridad de Brasil y Chile, según ministro",
@@ -215,6 +285,13 @@
    "titulo": "YPFB pondrá en operación una estación de regasificación para abastecer de gas en Tarija",
    "resumen": "Según informe de YPFB, se inyectará un volumen adicional de 0.33 millones de pies cúbicos por día (MMpcd) de gas natural a la red local para garantizar el abastecimiento a los usuarios domésticos, comerciales e industriales",
    "fecha": "2026-12-16T21:22:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/dinero/tenemos-plan-inversion-alrededor-bs-10-millones-afirma-raul-strauss-gerente-fexpocruz_1797455428",
+   "titulo": "“Tenemos un plan de inversión de alrededor de Bs 10 millones”, afirma Raúl Strauss, gerente de Fexpocruz",
+   "resumen": "El gerente general de Fexpocruz destaca la importancia de conectar empresas, compradores y proveedores. Para la próxima gestión, la institución prepara 30 ferias especializadas y más de 500 eventos",
+   "fecha": "2026-12-16T21:10:28+00:00",
    "medio": "El Deber"
   },
   {
@@ -3436,83 +3513,6 @@
    "resumen": "La emergencia se produjo a bordo de un buque de carga, donde las autoridades detectaron bromuro de metilo dentro de un contenedor y establecieron perímetros de seguridad en tierra y agua. No se informaron heridos ni daños al ambiente marino",
    "fecha": "2026-12-15T15:14:37+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/falta-recursos-frena-traslado-palmasola-exfuncionaria-implicada-secuestro_1797347462",
-   "titulo": "Falta de recursos frena el traslado a Palmasola de exfuncionaria implicada en secuestro",
-   "resumen": "Según la Fiscalía, Régimen Penitenciario carece de recursos económicos para efectuar el traslado de detenidos hasta Palmasola.",
-   "fecha": "2026-12-15T15:11:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/eeuu-cambia-las-reglas-para-los-productos-de-canamo-con-thc-que-establece-el-nuevo-limite-federal/",
-   "titulo": "EEUU cambia las reglas para los productos de cáñamo con THC: qué establece el nuevo límite federal",
-   "resumen": "La modificación redefine qué derivados pueden comercializarse bajo esa categoría y fija criterios más estrictos para los compuestos con efectos psicoactivos",
-   "fecha": "2026-12-15T15:04:43+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/nueva-york-se-convierte-en-la-segunda-ciudad-estadounidense-en-prohibir-la-personalizacion-de-precios-con-ia/",
-   "titulo": "Nueva York se convierte en la segunda ciudad estadounidense en prohibir la personalización de precios con IA",
-   "resumen": "La norma Intro 891, aprobada por el Concejo, impedirá que los comercios ajusten los cobros según navegación, ingresos, ubicación o dispositivos y entrará en vigencia tras no ser vetada",
-   "fecha": "2026-12-15T15:00:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/clima-retrasa-siembra-verano-obliga-agro-modificar-planificacion_1797346742",
-   "titulo": "El clima retrasa siembra de verano y obliga al agro a modificar su planificación",
-   "resumen": "Anapo estima que la campaña tiene cerca del 50% de avance, aunque a mediados de diciembre debería estar más adelantada. La falta de lluvias ha demorado las labores en el este cruceño y el sector advierte que ‘El Súper Niño’ puede complicar el desarrollo agrícola del próximo año.",
-   "fecha": "2026-12-15T14:59:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/mato-descuartizo-y-se-comio-a-su-novia-en-michigan-en-1993-pero-podria-quedar-libre-antes-de-navidad/",
-   "titulo": "Mató, descuartizó y se comió a su novia en Míchigan en 1993, pero podría quedar libre antes de Navidad",
-   "resumen": "Tras tres décadas encarcelado, un tribunal de Battle Creek revisará la condena impuesta a John Ortiz-Kehoe por una resolución sobre jóvenes infractores, pese a la férrea oposición fiscal y de los familiares de Rose Larner",
-   "fecha": "2026-12-15T14:55:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/arce-sale-enmanillado-san-pedro-inspeccion-fondo-indigena_1797346522",
-   "titulo": "Arce y Patty salen enmanillados de la cárcel para una inspección al Fondo Indígena",
-   "resumen": "El expresidente cumplió un año de detención preventiva. Es procesado por presuntas irregularidades cometidas durante su gestión como ministro de Economía de Evo Morales.",
-   "fecha": "2026-12-15T14:55:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261215/choferes-acordaron-colchon-financiero-precio-del-diesel-afirman-que-tope-es",
-   "titulo": "Choferes acordaron \"colchón financiero\" sobre el precio del diésel, afirman que el tope es de Bs 17.90",
-   "resumen": "El dirigente de la Federación Departamental del Transporte de La Paz, Edson Valdez, informó que el Gobierno se comprometió a crear un colchón financiero para estabilizar el precio del diésel y evitar que sus variaciones afecten al transporte y a los usuarios. Asimismo, afirmó que el sector planteó inicialmente que el precio del litro no supere los Bs 17,90.",
-   "fecha": "2026-12-15T14:54:27+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/vaca-guzman-siles-consolida-proyeccion-internacional-the-legal-500_1797346140",
-   "titulo": "Vaca Guzmán Siles consolida su proyección internacional en The Legal 500",
-   "resumen": "La firma boliviana integra por segundo año consecutivo el prestigioso ranking internacional, que destaca su experiencia en derecho corporativo y en la resolución de controversias vinculadas con la libre competencia.",
-   "fecha": "2026-12-15T14:49:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261215/doria-medina-nuestra-sociedad-ha-sido-penetrada-narcotrafico",
-   "titulo": "Doria Medina: “Nuestra sociedad ha sido penetrada por narcotráfico”",
-   "resumen": "El empresario y político Samuel Doria Medina advirtió hoy que Bolivia ha sido penetrada por el narcotráfico y el crimen organizado, y alertó que la violencia podría agravarse si no se toman medidas para frenar la llegada de integrantes de bandas criminales y la formación de redes de sicarios. Doria Mediana, quien en el pasado fue víctima de un secuestro, sostuvo que el Gobierno no ha elaborado una estrategia nacional contra esta problemática y…",
-   "fecha": "2026-12-15T14:45:58+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/choferes-denuncian-que-el-gobierno-no-cumplio-sus-compromisos-y-advierten-con-reactivar-sus-medidas-de-presion/?utm_source=rss&utm_medium=rss&utm_campaign=choferes-denuncian-que-el-gobierno-no-cumplio-sus-compromisos-y-advierten-con-reactivar-sus-medidas-de-presion",
-   "titulo": "Choferes denuncian que el Gobierno no cumplió sus compromisos y advierten con reactivar sus medidas de presión",
-   "resumen": "Limbert Tancara, dirigente del transporte libre en Bolivia, denunció que el Gobierno sigue sin cumplir su compromiso de modificar el Decreto 5716 – que fija la fórmula para calcular el… The post Choferes denuncian que el Gobierno no cumplió sus compromisos y advierten con reactivar sus medidas de presión first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T14:44:25+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/frio-calor-santa-cruz-lluvias-sensacion-termica-sera-35-c-este-miercoles_1797345574",
-   "titulo": "Del frío al calor en Santa Cruz: tras las lluvias, la sensación térmica será de 35 °C este miércoles",
-   "resumen": "Las precipitaciones persistirán hasta la madrugada del miércoles, cuando comenzarán a retornar los vientos del norte y volverá el calor. En Andrés Ibáñez, se anticipa un calor de 30 °C y una sensación térmica adicional de hasta 5 °C.",
-   "fecha": "2026-12-15T14:39:34+00:00",
-   "medio": "El Deber"
   }
  ]
 }
