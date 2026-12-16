@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T09:58:14.608673+00:00",
+ "actualizado": "2026-12-16T10:56:46.278189+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/velasco-y-lara-buscan-inversion-en-eeuu-y-coinciden-en-un-evento-de-cierre-del-g20-HH25554344",
+   "titulo": "Velasco y Lara buscan inversión en EEUU y coinciden en un evento de cierre del G20",
+   "resumen": "El vicepresidente firmó un convenio con Camacol para promover inversión y turismo, mientras el gobernador cruceño impulsa Puerto Busch, biodiésel y energías ...",
+   "fecha": "2026-12-16T10:56:46.278189+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/estafas-digitales-desatan-ola-denuncias-robos-bancarios_1797418479",
+   "titulo": "Estafas digitales desatan ola de denuncias por robos bancarios",
+   "resumen": "Asoban sostiene que los bancos cuentan con sistemas de seguridad estrictos y atribuye los ataques al engaño a usuarios. También recomienda activar límites de transferencia y revisar los seguros bancarios.",
+   "fecha": "2026-12-16T10:54:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/cabildo-millon-cumple-20-anos-destacan-legado_1797417987",
+   "titulo": "‘Cabildo del Millón’ cumple 20 años y destacan su legado",
+   "resumen": "La movilización marcó un punto de inflexión en la demanda autonómica desde la región cruceña",
+   "fecha": "2026-12-16T10:46:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/lluvias-causan-estragos-valles-crucenos-provocan-crecidas-rios_1797417763",
+   "titulo": "Lluvias causan estragos en los Valles cruceños y provocan crecidas en ríos",
+   "resumen": "Las últimas precipitaciones inundaron viviendas y causaron pérdidas en una comunidad de Pampagrande. El Searpi advierte de crecidas en 11 ríos y mantiene el monitoreo en las cuencas",
+   "fecha": "2026-12-16T10:43:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/influenza-covid-copan-consultas-escasean-vacunas-centros-salud_1797417488",
+   "titulo": "Influenza y covid copan las consultas y escasean las vacunas en centros de salud",
+   "resumen": "Médicos y autoridades aconsejan buscar atención oportuna, retomar las medidas de bioseguridad y evitar la automedicación. En la última semana se confirmaron 15 casos de covid y hasta el 3 diciembre se registraron casi 2.000 casos de gripe",
+   "fecha": "2026-12-16T10:38:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/imputaron-por-asesinato-a-un-agente-de-la-patrulla-fronteriza-por-matar-a-tiros-al-enfermero-alex-pretti-en-minneapolis/",
+   "titulo": "Imputaron por asesinato al agente de la Patrulla Fronteriza que mató a tiros al enfermero Alex Pretti en Minneapolis",
+   "resumen": "Un juez de Minesota emitió una orden de arresto nacional contra Jesús Ochoa, acusado de efectuar ocho de los diez disparos contra la víctima ya desarmada durante un operativo migratorio federal",
+   "fecha": "2026-12-16T10:37:31+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/resultados-de-mega-millions-todos-los-numeros-ganadores-del-15-de-diciembre-de-2026/",
    "titulo": "Resultados de Mega Millions: todos los números ganadores del 15 de diciembre de 2026",
