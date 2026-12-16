@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:02:29.113585+00:00",
+ "actualizado": "2026-12-16T08:03:20.887684+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -27,6 +27,13 @@
    "resumen": "",
    "fecha": "2026-12-16T03:34:26+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261215/bid-aprueba-us-400-millones-asegurar-acceso-hogares-vulnerables-al-glp",
+   "titulo": "BID aprueba $us 400 millones para asegurar acceso de hogares vulnerables al GLP",
+   "resumen": "El directorio ejecutivo del Banco Interamericano de Desarrollo (BID) aprobó un préstamo de inversión específica (ESP) de $us 400 millones para preservar el consumo energético de los hogares vulnerables en Bolivia, informa una nota de prensa publicada este martes en la web de la entidad financiera. El programa financiará los recursos necesarios para asegurar que las familias puedan acceder al consumo básico de gas licuado de petróleo (GLP), el…",
+   "fecha": "2026-12-16T03:09:12+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eju.tv/2026/12/ministro-de-trabajo-plantea-actualizar-la-ley-laboral-de-1939-a-las-nuevas-modalidades/",
@@ -99,6 +106,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261215/denuncian-otros-10-proyectos-fallidos-del-fondo-indigena",
+   "titulo": "Denuncian otros 10 proyectos \"fallidos\" del Fondo Indígena",
+   "resumen": "El viceministro de Transparencia, Yamil García, informó este martes que se ha presentado una ampliación de denuncia penal por presuntas irregularidades en 10 proyectos financiados por el ex Fondo Indígena, en las que estarían involucradas 35 personas, entre ellas 30 exdirigentes y representantes de comunidades beneficiarias y cinco exfuncionarios de la entidad.",
+   "fecha": "2026-12-16T02:16:55+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-cre-inaugura-plaza-luz_1797387095",
    "titulo": "Santa Cruz: CRE inaugura la 'plaza de la luz'",
    "resumen": "Como un regalo navideño para Santa Cruz, la Cooperativa Rural de Electrificación R.L. (CRE) inauguró la noche de este martes, 15 de diciembre, la 'plaza de la luz'",
@@ -118,6 +132,13 @@
    "resumen": "El sospechoso trabajaba como cuidador de una granja en Santa Ana de Yacuma. Tras el crimen, escapó a Trinidad y luego viajó en bus hasta Santa Cruz, donde fue localizado por la Policía",
    "fecha": "2026-12-16T01:58:02+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261215/declaracion-final-del-g20-evita-menciones-guerra-ucrania",
+   "titulo": "Declaración final del G20 evita menciones a la guerra en Ucrania",
+   "resumen": "Los líderes del G20 aprobaron este martes en Doral (Florida, EEUU) una declaración conjunta sin la firma de Brasil, único miembro permanente de los 19 que asistieron a la cita –ante la ausencia de Sudáfrica, no invitada por Estados Unidos– que se desmarcó del texto, y sin menciones explícitas a las guerras en Ucrania e Irán ni a la crisis climática.",
+   "fecha": "2026-12-16T01:57:23+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/chuquisaca-cancelan-receso-fin-ano-ald-emergencia-climatica_1797385727",
