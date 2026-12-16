@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:51:58.221108+00:00",
+ "actualizado": "2026-12-16T19:45:56.019626+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,87 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/gobierno-llega-al-comite-civico-en-busca-de-abrir-agenda-con-sectores-crucenos-para-enfrentar-la-inseguridad-y-el-crimen-KE25563867",
+   "titulo": "Gobierno llega al Comité cívico en busca de abrir agenda con sectores cruceños para enfrentar la inseguridad y el crimen",
+   "resumen": "“Venimos con la máxima voluntad de lograr que la sociedad civil cruceña pueda ser parte de la ayuda contra esta ola de violencia que se está desatando en el ...",
+   "fecha": "2026-12-16T19:45:56.019626+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-agenda-el-tratamiento-de-la-ley-de-inversiones-para-este-miercoles-dice-avila-CE25564161",
+   "titulo": "Senado agenda el tratamiento de la Ley de Inversiones para este miércoles, dice Ávila",
+   "resumen": "La norma fue aprobada sin modificaciones por la Comisión de Planificación y será considerada por el pleno del Senado, junto con dos contratos mineros",
+   "fecha": "2026-12-16T19:45:56.019626+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-paola-aguirre-plantea-reasignar-policias-que-remolcan-vehiculos-a-tareas-de-patrullaje-GE25564516",
+   "titulo": "Santa Cruz: Paola Aguirre plantea reasignar policías que remolcan vehículos a tareas de patrullaje",
+   "resumen": "La gobernadora en suplencia cuestionó que policías de la Unidad Operativa de Tránsito destinen parte de su tiempo a remolcar vehículos por infracciones que p...",
+   "fecha": "2026-12-16T19:45:56.019626+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/diputado-de-libre-dice-que-la-fiscalia-observo-y-rechazo-la-denuncia-contra-akly-por-importacion-de-crudo-PE25564694",
+   "titulo": "Diputado de Libre dice que la Fiscalía “observó y rechazó” la denuncia contra Akly por importación de crudo",
+   "resumen": "El legislador señaló que los procesos fueron observados y rechazados por el Ministerio Público y cuestionó que las carteras de Hidrocarburos y de Transparenc...",
+   "fecha": "2026-12-16T19:45:56.019626+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-corte-suprema-de-eeuu-revisara-si-los-estados-pueden-limitar-los-cargadores-de-municion-de-alta-capacidad/",
+   "titulo": "La Corte Suprema de EEUU revisará si los estados pueden limitar los cargadores de munición de alta capacidad",
+   "resumen": "La causa pone bajo examen una norma de Nueva Jersey, aprobada en 2018, que fija un tope de 10 proyectiles por arma",
+   "fecha": "2026-12-16T19:18:22+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/estudiantes-unifranz-innovan-bi-cervecina-curcuma-cebada-dirigida-personas-diabetes/202612161516571000597.html",
+   "titulo": "Estudiantes de Unifranz innovan con una bi-cervecina de cúrcuma y cebada dirigida a personas con diabetes",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} En los laboratorios de Bioquímica y Farmacia de la Universidad Privada Franz Tamayo (Unifranz) El Alto, seis estudiantes trabajaron en un prototipo de esta bebida alternativa. Esta bi-cervecina está dirigida a personas con diabetes mellitus tipo 2.",
+   "fecha": "2026-12-16T19:16:57+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/exdirigente-cocaleros-arnold-alanes-jura-como-presidente-de-evo-pueblo-de-la-paz",
+   "titulo": "Exdirigente cocaleros Arnold Alanes jura como presidente de Evo Pueblo de La Paz",
+   "resumen": "El exdirigente cocalero de los Yungas y que estuvo involucrado en casos judiciales, Arnold Alanes, juró este miércoles como presidente del Instrumento Político Evo Pueblo del departamento de La Paz. La elección se realizó en un congreso partidario realizado en Caranavi. Alanes se hizo conocido por asumir como presidente de una Adepcoca afín al MAS y promover la instalación de un mercado paralelo de la coca, cuya legalidad fue cuestionada.…",
+   "fecha": "2026-12-16T19:15:03+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/incendio-en-una-planta-quimica-cerca-de-houston-cerraron-una-calle-y-activaron-medidas-de-emergencia-en-channelview/",
+   "titulo": "Incendio en una planta química cerca de Houston: cerraron una calle y activaron medidas de emergencia en Channelview",
+   "resumen": "El fuego en el complejo de LyondellBasell obligó a restringir Sheldon Road y a ordenar resguardos preventivos en escuelas y zonas próximas",
+   "fecha": "2026-12-16T19:11:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/46-anos-ariel-valencia-vuelve-estudiar-fortalecer-emprendimientos-edad-es-impedimento/202612161505511000595.html",
+   "titulo": "A los 46 años, Ariel Valencia vuelve a estudiar para fortalecer sus emprendimientos: “La edad no es un impedimento”",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'; min-height: 16.0px} Antes de comenzar la carrera, Ariel tuvo que enfrentar dos obstáculos: la disponibilidad de tiempo y la idea de que existía una edad adecuada para estudiar. Con 46 años, consideraba que quizá había pasado el momento de iniciar una nueva formación…",
+   "fecha": "2026-12-16T19:05:51+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/investigan-feminicidio-muerte-mujer-hallada-motel-hombre-fue-aprehendido_1797447935",
+   "titulo": "Investigan como feminicidio la muerte de una mujer hallada en un motel; un hombre fue aprehendido",
+   "resumen": "Las pericias permitieron descubrir que la mujer fue victimada producto de golpes. La autopsia determinó como causa de muerte hemorragia, fractura y traumatismo craneoencefálico cerrado",
+   "fecha": "2026-12-16T19:05:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/retiran-36-productos-de-pan-por-posible-contaminacion-con-fragmentos-de-aluminio/",
+   "titulo": "Retiran 36 productos de pan por posible contaminación con fragmentos de aluminio",
+   "resumen": "La alerta alcanza a ocho marcas comercializadas en 12 estados del noreste y el Atlántico medio de Estados Unidos, donde los consumidores deberán revisar los datos de sus envases",
+   "fecha": "2026-12-16T18:59:31+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -3436,83 +3513,6 @@
    "resumen": "Chocolatería artesanal y marcas importadas formarán parte de un encuentro que busca impulsar los negocios locales y abrir nuevas oportunidades comerciales",
    "fecha": "2026-12-15T12:06:05+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-menu-de-la-cena-privada-que-donald-trump-organizo-en-mar-a-lago-para-los-lideres-mundiales-del-g20/",
-   "titulo": "El menú de la cena privada que Donald Trump organizó en Mar-a-Lago para los líderes mundiales del G20",
-   "resumen": "La velada reunió a los mandatarios y sus parejas en Palm Beach, con una carta de tres pasos que degustaron mientras apreciaban también la presentación musical del tenor italiano Andrea Bocelli",
-   "fecha": "2026-12-15T12:03:14+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%8e%99%ef%b8%8f-encontrados-con-gonzalo-rivera-i-lunes-14-de-diciembre-de-2026/",
-   "titulo": "🎙️ Encontrados con Gonzalo Rivera I Lunes 14 de Diciembre de 2026",
-   "resumen": "🔴 EN VIVO: Lunes 14 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-15T12:02:40+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/comite-pro-santa-cruz-anuncia-reunion-tres-niveles-estado-frenar-inseguridad_1797335940",
-   "titulo": "El Comité pro Santa Cruz anuncia una reunión entre los tres niveles del Estado para frenar la inseguridad",
-   "resumen": "El presidente cívico cruceño informó que se comunicó con el ministro de Gobierno y acordó una reunión interinstitucional que involucre a los tres niveles del Estado y a la sociedad civil para coordinar acciones contra la delincuencia e inseguridad.",
-   "fecha": "2026-12-15T11:59:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-exdirector-de-fresno-admitio-cobrar-al-va-cuidados-de-veteranos-muertos-en-un-fraude-de-usd-7-millones/",
-   "titulo": "Un exdirector de Fresno admitió cobrar al VA cuidados de veteranos muertos en un fraude de USD 7 millones",
-   "resumen": "Cashmir Chinedu Luke también reconoció haber evadido cerca de USD 2,5 millones en impuestos federales; la sentencia fue fijada para marzo de 2027",
-   "fecha": "2026-12-15T11:54:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/el-impuesto-a-las-grandes-fortunas-ingresa-en-el-debate-del-senado-este-martes-cuando-se-analice-la-ley-de-inversiones-DB25532331",
-   "titulo": "El Impuesto a las Grandes Fortunas ingresa en el debate del Senado este martes, cuando se analice la Ley de Inversiones",
-   "resumen": "Se prevé que en la sesión de este martes se considere la Ley de Inversiones, que se aprobó la semana pasada en la Cámara de Diputados y se incluya un acápite...",
-   "fecha": "2026-12-15T11:48:38.880144+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/policia-despliega-operativo-en-busca-de-los-pistoleros-que-atacaron-a-rafael-paz-y-su-hija-CB25531506",
-   "titulo": "Policía despliega operativo en busca de los pistoleros que atacaron a Rafael Paz y su hija",
-   "resumen": "Efectivos del grupo Delta rastrillaron toda la madrugada la zona del Urubó, interceptando personas, verificando identidades y revisando si portaban armas, tr...",
-   "fecha": "2026-12-15T11:48:38.880144+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-paz-dockweiler-denuncia-un-puente-a-la-nada-y-anuncia-imputacion-contra-arias-por-la-obra-en-mallasa-FB25532061",
-   "titulo": "La Paz: Dockweiler denuncia un “puente a la nada” y anuncia imputación contra Arias por la obra en Mallasa",
-   "resumen": "Según el alcalde de La Paz, César Dockweiler, la Fiscalía también solicitó la aplicación de medidas cautelares, incluida la detención preventiva de los imput...",
-   "fecha": "2026-12-15T11:48:38.880144+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/avengers-doomsday-y-dune-3-superan-los-100-millones-de-dolares-en-preventa-mundial-DB25531626",
-   "titulo": "‘Avengers: Doomsday’ y ‘Dune 3’ superan los 100 millones de dólares en preventa mundial",
-   "resumen": "‘Avengers: Doomsday’ y ‘Dune 3’ superan los 100 millones de dólares en preventa global en AMC Theaters, consolidándose como los estrenos más exitosos de la t...",
-   "fecha": "2026-12-15T11:48:38.880144+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/corea-del-norte-anuncia-refuerzo-de-su-capacidad-nuclear-debido-a-amenazas-BB25531132",
-   "titulo": "Corea del Norte anuncia refuerzo de su capacidad nuclear debido a amenazas",
-   "resumen": "El anuncio se produce luego que el país acusara a Tokio de buscar ampliar su capacidad de ataque preventivo y dijera que designaría instalaciones japonesas c...",
-   "fecha": "2026-12-15T11:48:38.880144+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/policias-refuerzan-seguridad-condominio-donde-empresario-sufrio-atentado-armado_1797335269",
-   "titulo": "Policías refuerzan la seguridad en el condominio donde un empresario sufrió un atentado armado",
-   "resumen": "Al menos cinco sujetos armados dispararon en contra del vehículo donde se encontraba el empresario, hecho registrado la noche del lunes, en el ingreso de un condominio en la zona del Urubó. La Policía custodia el predio y busca al grupo armado",
-   "fecha": "2026-12-15T11:47:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/organizaciones-alertan-que-anteproyecto-de-ley-073-puede-amedrentar-v%C3%ADctimas-y-afectar-al",
-   "titulo": "Organizaciones alertan que anteproyecto de ley 073 puede amedrentar víctimas y afectar al periodismo",
-   "resumen": "Iván Ramos - Periodismo que Cuenta Representantes del Centro Juana Azurduy, Gregoria Apaza y Católicas por el Derecho a Decidir cuestionan el anteproyecto de ley 073, que plantea sanciones por denuncias falsas de violencia. Advierten que puede desalentar a las víctimas, dificultar la demostración de agresiones psicológicas y afectar el trabajo de periodistas y medios de comunicación. Martha Noya, directora del Centro Juana Azurduy de Sucre,…",
-   "fecha": "2026-12-15T11:45:13+00:00",
-   "medio": "Erbol"
   }
  ]
 }
