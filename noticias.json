@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:46:29.568136+00:00",
+ "actualizado": "2026-12-16T22:42:28.291880+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,146 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/bolivia-busca-instalar-un-centro-de-coordinacion-con-fuerzas-de-seguridad-de-brasil-y-chile-segun-ministro-JE25567428",
+   "titulo": "Bolivia busca instalar un centro de coordinación con fuerzas de seguridad de Brasil y Chile, según ministro",
+   "resumen": "El ministro de la Presidencia señaló que en los próximos días se tendrá la visita de autoridades del área de seguridad de ambos países con miras a fortalecer...",
+   "fecha": "2026-12-16T22:42:28.291880+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/ley-de-inversiones-plantea-crear-una-agencia-con-un-directorio-conformado-por-representantes-del-ejecutivo-y-empresarios-BE25567314",
+   "titulo": "Ley de Inversiones plantea crear una agencia con un directorio conformado por representantes del Ejecutivo y empresarios",
+   "resumen": "La propuesta contempla la creación de la Agencia Boliviana de Inversiones y una ventanilla única para facilitar y agilizar los trámites de inversión en el pa...",
+   "fecha": "2026-12-16T22:42:28.291880+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/morales-defiende-la-ley-de-inversiones-ante-consultas-de-los-senadores-en-el-pleno-CE25567959",
+   "titulo": "Morales defiende la Ley de Inversiones ante consultas de los senadores en el pleno",
+   "resumen": "Legisladores de las fuerzas políticas expresaron sus cuestionamientos a varios aspectos del proyecto y plantearon observaciones al ministro de Economía duran...",
+   "fecha": "2026-12-16T22:42:28.291880+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/construyendo-una-narrativa-de-compromisos-compartidos-BB25534306",
+   "titulo": "Construyendo una narrativa de compromisos compartidos",
+   "resumen": "",
+   "fecha": "2026-12-16T22:42:28.291880+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-descarta-traslado-gerencia-nacional-redes-gas-ductos-sucre-santa-cruz_1797460493",
+   "titulo": "YPFB descarta el traslado de la Gerencia Nacional de Redes de Gas y Ductos de Sucre a Santa Cruz",
+   "resumen": "YPFB reafirma que la sede oficial de la Gerencia Nacional de Redes de Gas y Ductos se mantiene en la ciudad de Sucre, en estricto cumplimiento de Ley N° 3058 que establece a la capital del país",
+   "fecha": "2026-12-16T22:34:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/guido-anez-asume-como-embajador-de-bolivia-ante-la-oea-y-se-apunta-a-recuperar-la-confianza-internacional/?utm_source=rss&utm_medium=rss&utm_campaign=guido-anez-asume-como-embajador-de-bolivia-ante-la-oea-y-se-apunta-a-recuperar-la-confianza-internacional",
+   "titulo": "Guido Añez asume como Embajador de Bolivia ante la OEA y se apunta a recuperar la confianza internacional",
+   "resumen": "En un acto desarrollado la tarde de este miércoles, Guido Añez Moscoso fue posesionado como el nuevo Embajador de Bolivia ante la Organización de Estados Americanos (OEA) por el canciller… The post Guido Añez asume como Embajador de Bolivia ante la OEA y se apunta a recuperar la confianza internacional first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T22:31:24+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/atletico-madrid-golea-arosa-sella-clasificacion-octavos-final-copa-rey_1797460161",
+   "titulo": "Atlético de Madrid golea al Arosa y sella su clasificación a octavos de final de la Copa del Rey",
+   "resumen": "",
+   "fecha": "2026-12-16T22:29:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/proyecto-ley-plantea-bancos-devuelvan-100-dinero-robado-fraudes-digitales_1797459910",
+   "titulo": "Proyecto de ley plantea que bancos devuelvan el 100% del dinero robado en fraudes digitales",
+   "resumen": "La iniciativa propone que, ante una denuncia de fraude, se congelen preventivamente los fondos en el banco receptor durante un periodo de hasta 24 horas",
+   "fecha": "2026-12-16T22:25:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/liverpool-vence-bournemouth-instala-semifinales-copa-liga_1797459813",
+   "titulo": "Liverpool vence al Bournemouth y se instala en semifinales de la Copa de la Liga",
+   "resumen": "Víctor Muñoz, por partida doble, James McConnell y Trey Nyoni marcaron los goles del triunfo por 4-2 ante el Bournemouth.",
+   "fecha": "2026-12-16T22:23:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fiscalia-anticorrupcion-ordena-aprehender-jueza-libero-cuatro-brasilenos-vinculados-pcc_1797459494",
+   "titulo": "La Fiscalía Anticorrupción ordena aprehender a jueza que liberó a cuatro brasileños vinculados al PCC",
+   "resumen": "Uno de los extranjeros tenía en su celular un presunto pacto de sangre con la organización criminal, del que “solo se sale muerto” del PCC. La jueza no fue encontrada en su despacho y la Fiscalía gestiona una alerta migratoria para impedir su salida del país",
+   "fecha": "2026-12-16T22:18:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/terminado-estado-excepcion-gobierno-analizara-enero-nueva-ampliacion_1797459418",
+   "titulo": "Terminado el estado de excepción, el Gobierno analizará en enero una nueva ampliación",
+   "resumen": "El ministro de Defensa recordó que la medida concluye este jueves, luego de una primera ampliación de 90 días. Sin embargo, anunció que el Ejecutivo y el Legislativo podrían evaluar su continuidad en 2027.",
+   "fecha": "2026-12-16T22:16:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/anuncian-minga-este-sabado-distrito-municipal-10-capital-crucena_1797459369",
+   "titulo": "Anuncian minga para este sábado, en el distrito municipal 10 de la capital cruceña",
+   "resumen": "El secretario municipal de Desarrollo Humano y Salud, José Carlos Gutiérrez Klinsky, informó que el operativo contará con el trabajo coordinado de las secretarías de Salud y Obras Públicas, junto a la Empresa Municipal de Aseo Urbano (Emacruz)",
+   "fecha": "2026-12-16T22:16:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/exdirectora-de-la-asfi-cuestiona-que-la-respuesta-ante-fraudes-digitales-se-limite-una",
+   "titulo": "Exdirectora de la ASFI cuestiona que la respuesta ante fraudes digitales se limite a una campaña de sensibilización",
+   "resumen": "La exdirectora de la Autoridad de Supervisión del Sistema Financiero (ASFI), Lenny Valdivia, consideró que las medidas presentadas por las autoridades para prevenir los fraudes digitales se limitan a una campaña de concientización y recomendaciones para los usuarios, y cuestionó que no se haya expuesto un plan estructurado con acciones y mecanismos de seguimiento.",
+   "fecha": "2026-12-16T22:12:02+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/premian-contribuyentes-puntuales-alcaldia-santa-cruz-sierra_1797458958",
+   "titulo": "Alcaldía de Santa Cruz de la Sierra: ya rige el 20% de descuento para los contribuyentes puntuales",
+   "resumen": "El Gobierno Autónomo Municipal de Santa Cruz de la Sierra recordó a los contribuyentes que el Perdonazo Tributario se encuentra vigente hasta el próximo miércoles 30 de diciembre",
+   "fecha": "2026-12-16T22:10:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/costa-rica/2026/12/16/tribunal-de-estados-unidos-frena-la-organizacion-de-miss-universo-2027-en-costa-rica-y-pone-en-duda-su-designacion-como-pais-anfitrion/",
+   "titulo": "Tribunal de Estados Unidos frena la organización de Miss Universo 2027 en Costa Rica y pone en duda su designación como país anfitrión",
+   "resumen": "Una orden de restricción temporal impide avanzar con los preparativos del certamen de belleza en territorio costarricense. La disputa enfrenta a dos grupos empresariales que reclaman los derechos de organización del evento, mientras Vietnam se mantiene como la sede defendida por una de las partes.",
+   "fecha": "2026-12-16T22:10:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/cbf-oficializa-apoyo-reeleccion-infantino-presidente-fifa_1797458885",
+   "titulo": "La CBF oficializa su apoyo a la reelección de Infantino como presidente de la FIFA",
+   "resumen": "La Confederación Brasileña de Fútbol (CBF) anunció este miércoles su apoyo oficial a la reelección del suizo Gianni Infantino como presidente de la FIFA para el periodo 2027-2031, en una carta en la que destacó el fortalecimiento de las relaciones institucionales entre ambas entidades.",
+   "fecha": "2026-12-16T22:08:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/dos-hombres-de-nueva-york-van-a-prision-por-un-fraude-de-usd-21-millones-contra-seguros-de-accidentes-de-auto/",
+   "titulo": "Dos hombres de Nueva York van a prisión por un fraude de USD 21 millones contra seguros de accidentes de auto",
+   "resumen": "Un juez federal condenó a Kenan Tariverdi y Dilshod Islamov a 27 y 30 meses de cárcel por facturar evaluaciones psicológicas inexistentes y lavar las ganancias con cheques firmados en blanco",
+   "fecha": "2026-12-16T22:04:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/operativos-contrabando-dejan-afectacion-bs-5-5-millones-menos-semana_1797458388",
+   "titulo": "Operativos contra el contrabando dejan una afectación de Bs 5,5 millones en menos de una semana",
+   "resumen": "Los operativos en distintos puntos del país permitieron el secuestro de motocicletas, camiones, vehículos pequeños, además de alimentos",
+   "fecha": "2026-12-16T21:59:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/estamos-cayendo-a-20000-pies-por-minuto-el-informe-de-la-ntsb-sobre-el-learjet-que-dejo-nueve-muertos-en-florida/",
+   "titulo": "‘Estamos cayendo a 20.000 pies por minuto’: el informe de la NTSB sobre el Learjet que dejó nueve muertos en Florida",
+   "resumen": "Un documento preliminar reconstruyó los instantes finales durante vuelo ejecutivo tras atravesar hielo y turbulencia sobre territorio estadounidense antes del impacto fatal, según autoridades federales",
+   "fecha": "2026-12-16T21:51:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/marset-rechaza-acuerdos-fiscalia-eeuu-juez-le-advierte-posibles-consecuencias-economicas_1797457718",
+   "titulo": "Marset rechaza negociar con la Fiscalía de EEUU y se encamina a un juicio en enero",
+   "resumen": "La negativa de Marset implica que la Fiscalía deberá presentar ante el jurado los argumentos que sustenten cada uno de los cargos, entre ellos las pruebas obtenidas en Bolivia",
+   "fecha": "2026-12-16T21:49:32+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/gobierno-e-institucionalidad-crucena-llegan-a-seis-puntos-de-consensos-ante-ola-de-violencia-HE25566133",
    "titulo": "Gobierno e institucionalidad cruceña llegan a seis puntos de consensos ante ola de violencia",
@@ -41,6 +181,13 @@
    "resumen": "",
    "fecha": "2026-12-16T21:46:29.568136+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/45-tecnicos-16-clubes-asi-movieron-banquillos-futbol-boliviano-2026_1797457370",
+   "titulo": "45 técnicos en 16 clubes: así se movieron los banquillos del fútbol boliviano en 2026",
+   "resumen": "Ningún club de la División Profesional mantuvo al mismo entrenador durante toda la temporada 2026. GV San José fue el equipo que más técnicos utilizó, con seis. Conocé cuántos y cuáles fueron los DT que pasaron por cada club del fútbol boliviano.",
+   "fecha": "2026-12-16T21:42:51+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/las-acciones-tecnologicas-impulsan-a-wall-street-a-su-mejor-jornada-en-casi-un-mes/",
@@ -269,6 +416,13 @@
   {
    "url": "https://erbol.com.bo/nacional/exdirigente-cocaleros-arnold-alanes-jura-como-presidente-de-evo-pueblo-de-la-paz",
    "titulo": "Exdirigente cocaleros Arnold Alanes jura como presidente de Evo Pueblo de La Paz",
+   "resumen": "El exdirigente cocalero de los Yungas y que estuvo involucrado en casos judiciales, Arnold Alanes, juró este miércoles como presidente del Instrumento Político Evo Pueblo del departamento de La Paz. La elección se realizó en un congreso partidario realizado en Caranavi. Alanes se hizo conocido por asumir como presidente de una Adepcoca afín al MAS y promover la instalación de un mercado paralelo de la coca, cuya legalidad fue cuestionada.…",
+   "fecha": "2026-12-16T19:15:03+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/exdirigente-cocalero-arnold-alanes-jura-como-presidente-de-evo-pueblo-de-la-paz",
+   "titulo": "Exdirigente cocalero Arnold Alanes jura como presidente de Evo Pueblo de La Paz",
    "resumen": "El exdirigente cocalero de los Yungas y que estuvo involucrado en casos judiciales, Arnold Alanes, juró este miércoles como presidente del Instrumento Político Evo Pueblo del departamento de La Paz. La elección se realizó en un congreso partidario realizado en Caranavi. Alanes se hizo conocido por asumir como presidente de una Adepcoca afín al MAS y promover la instalación de un mercado paralelo de la coca, cuya legalidad fue cuestionada.…",
    "fecha": "2026-12-16T19:15:03+00:00",
    "medio": "Erbol"
@@ -3359,160 +3513,6 @@
    "resumen": "Las precipitaciones persistirán hasta la madrugada del miércoles, cuando comenzarán a retornar los vientos del norte y volverá el calor. En Andrés Ibáñez, se anticipa un calor de 30 °C y una sensación térmica adicional de hasta 5 °C.",
    "fecha": "2026-12-15T14:39:34+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/12/donald-trump-anuncio-la-llegada-de-la-familia-del-chef-asesinado-en-nueva-york-a-estados-unidos-para-el-funeral/",
-   "titulo": "Donald Trump anunció la llegada de la familia del chef asesinado en Nueva York a Estados Unidos para el funeral",
-   "resumen": "El mandatario agradeció la colaboración de Xi Jinping para permitir el traslado desde China de los allegados de Jie Cai Liang y exigió reformas en el régimen penal aplicable a menores",
-   "fecha": "2026-12-15T14:35:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-ex-misionero-de-ohio-que-admitio-haber-abusado-de-30-ninos-en-haiti-se-enfrenta-a-la-sentencia-en-un-tribunal-federal/",
-   "titulo": "Un ex misionero de Ohio que admitió haber abusado de 30 niños en Haití se enfrenta a la sentencia en un tribunal federal",
-   "resumen": "Autoridades de Cleveland definirán la condena del acusado, con quien la fiscalía acordó un rango de entre 25 y 33 años de prisión por crímenes cometidos a lo largo de 15 años",
-   "fecha": "2026-12-15T14:33:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/transporte-pesado-exige-gobierno-transparentar-calculo-precio-diesel_1797345085",
-   "titulo": "Volvió a bajar el diésel y el transporte pesado exige al Gobierno transparentar el cálculo del precio",
-   "resumen": "El dirigente Juan Yujra considera insuficiente la reducción de 16 centavos por litro y pide explicar cómo se trasladan las variaciones del mercado internacional al precio final. La ANH sostiene que la tarifa responde a un mecanismo de actualización ordinario",
-   "fecha": "2026-12-15T14:31:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/anez-veo-mucha-soberbia-en-el-gobierno-hay-un-enfrentamiento-con-todos-los-sectores/?utm_source=rss&utm_medium=rss&utm_campaign=anez-veo-mucha-soberbia-en-el-gobierno-hay-un-enfrentamiento-con-todos-los-sectores",
-   "titulo": "Añez: Veo mucha soberbia en el Gobierno, hay un enfrentamiento con todos los sectores",
-   "resumen": "La expresidenta Jeanine Añez afirmó en las últimas horas que ve “mucha soberbia” en el Gobierno de Rodrigo Paz, debido a que “hay un enfrentamiento con todos los sectores”. “Veo… The post Añez: Veo mucha soberbia en el Gobierno, hay un enfrentamiento con todos los sectores first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T14:30:18+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/un-recluso-asesino-a-una-enfermera-en-una-prision-de-tennessee-y-los-fiscales-pediran-la-pena-de-muerte/",
-   "titulo": "Un recluso asesinó a una enfermera en una prisión de Tennessee y los fiscales pedirán la pena de muerte",
-   "resumen": "Elizabeth Robinson, madre de dos hijos, murió tras el ataque de Sheridan Armstrong, de 47 años, ocurrido el 9 de diciembre en el centro penitenciario South Central, en Clifton",
-   "fecha": "2026-12-15T14:29:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/deuda-mexico-alcanzo-record-compara-otros-paises-america-latina_1797344888",
-   "titulo": "Por qué la deuda de México alcanzó un récord y cómo se compara con otros países de América Latina",
-   "resumen": "Ese récord de deuda pública bruta, que escaló a un 57,4% del PIB (alrededor de US$1 billón), según los últimos datos entregados por la Secretaría de Hacienda, supone un desafío para el gobierno de Claudia Sheinbaum, que se ha propuesto reducir la pobreza y estimular el crecimiento económico sin descuidar la estabilidad de las finanzas.",
-   "fecha": "2026-12-15T14:28:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/potos%C3%AD-entre-la-bonanza-minera-y-el-desaf%C3%ADo-de-proteger-sus-espacios-verdes",
-   "titulo": "Potosí, entre la bonanza minera y el desafío de proteger sus espacios verdes",
-   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES En un año de ingresos extraordinarios por regalías mineras, la plataforma ciudadana «Potosí, más que minería» presentó una propuesta de ley para proteger el arbolado urbano y recuperar áreas verdes de Potosí. Sus integrantes denuncian la ocupación de terrenos destinados a esos espacios y cuestionan las dificultades para aplicar las normas municipales vigentes. “En el distrito 8, en la zona Nueva Villa Imperial,…",
-   "fecha": "2026-12-15T14:18:30+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/educacion-dice-que-marco-legal-permite-aplicar-evaluacion-universidades-publicas/202612151017501000537.html",
-   "titulo": "Educación dice que el marco legal no le permite aplicar una evaluación a las universidades públicas",
-   "resumen": "El ministro de Educación Erick Sanjinés afirmó que la normativa vigente no permite a su despacho implementar su sistema de evaluación en las universidades públicas debido al principio de autonomía universitaria. La autoridad planteó, además,...",
-   "fecha": "2026-12-15T14:17:50+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/abb-cambia-postura-confirma-jugara-indirecto_1797344100",
-   "titulo": "ABB deja atrás la amenaza y confirma que jugará el indirecto",
-   "resumen": "El club alteño había condicionado su participación a la salida del presidente de la Comisión de Árbitros de la FBF, tras la polémica en el triunfo de Real Tomayapo. El partido de ida ante Mineros de Potosí se disputará este miércoles, a las 19:00, en el estadio Víctor Agustín Ugarte.",
-   "fecha": "2026-12-15T14:16:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/el-gobierno-espera-dialogar-con-las-federaciones-del-chapare-para-iniciar-trabajos-de-erradicacion-de-coca/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-espera-dialogar-con-las-federaciones-del-chapare-para-iniciar-trabajos-de-erradicacion-de-coca",
-   "titulo": "El Gobierno espera “dialogar” con las Federaciones del Chapare para iniciar trabajos de erradicación de coca",
-   "resumen": "El Gobierno espera poder dialogar con las federaciones del Chapare cochabambino, región en la que el expresidente Evo Morales está atrincherado para evitar su aprehensión, para definir cuando iniciarán los… The post El Gobierno espera “dialogar” con las Federaciones del Chapare para iniciar trabajos de erradicación de coca first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T14:12:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/california-abre-el-mayor-paso-de-fauna-del-mundo-sobre-una-autopista-de-los-angeles/",
-   "titulo": "California abre el mayor paso de fauna del mundo sobre una autopista de Los Ángeles",
-   "resumen": "La estructura conecta hábitats separados por diez carriles y ofrece una ruta segura para pumas, coyotes, linces y otras especies en Agoura Hills",
-   "fecha": "2026-12-15T14:12:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/samuel-pide-estrategia-contra-el-crimen-nuestra-sociedad-ha-sido-penetrada-por-el",
-   "titulo": "Samuel pide estrategia contra el crimen: \"nuestra sociedad ha sido penetrada por el narcotráfico\"",
-   "resumen": "El empresario y político Samuel Doria Medina advirtió sobre el avance del narcotráfico y el crimen organizado en Bolivia y pidió impulsar una estrategia nacional para enfrentar la inseguridad, al considerar que la sociedad boliviana ha sido penetrada por estas actividades ilícitas. A través de una publicación en redes sociales, Doria Medina manifestó su preocupación por la frecuencia con la que los ciudadanos, particularmente en Santa Cruz,…",
-   "fecha": "2026-12-15T14:09:00+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/policia-investiga-ataque-armado-empresario-hija-urubo/202612151004461000535.html",
-   "titulo": "Policía investiga ataque armado contra el empresario y su hija en el Urubó",
-   "resumen": "La Policía Boliviana en Santa Cruz investiga un ataque armado contra el presidente del club Guabirá, Rafael Paz, y su hija, ocurrido la noche del lunes en la zona del Urubó. Según imágenes difundidas, cinco sujetos armados descienden de un...",
-   "fecha": "2026-12-15T14:04:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/chuquisaca-intensa-granizada-alcala-afecta-cultivos-viviendas-animales/202612151002201000533.html",
-   "titulo": "Chuquisaca: Una intensa granizada en Alcalá afecta cultivos, viviendas y animales",
-   "resumen": "Una intensa granizada se suscitó este lunes en el municipio de Alcalá, ubicado en el departamento de Chuquisaca, que afectó los cultivos y animales; además, causó daños a las viviendas y vehículos. “El municipio de Alcalá atraviesa momentos...",
-   "fecha": "2026-12-15T14:02:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/santa-cruz-beni-cochabamba-tendran-lluvias-intensas-senamhi_1797343311",
-   "titulo": "Santa Cruz, Beni y Cochabamba tendrán las lluvias más intensas, según el Senamhi",
-   "resumen": "El aviso meteorológico estará vigente hasta el miércoles 16 de diciembre y contempla a seis departamentos del país, con precipitaciones acumuladas de hasta 90 milímetros en algunas zonas.",
-   "fecha": "2026-12-15T14:01:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/el-igf-ingresa-en-el-debate-del-senado-este-martes-cuando-se-analice-la-ley-de-inversiones-DB25532331",
-   "titulo": "El IGF ingresa en el debate del Senado este martes, cuando se analice la Ley de Inversiones",
-   "resumen": "Se prevé que en la sesión de este martes se considere la Ley de Inversiones, que se aprobó la semana pasada en la Cámara de Diputados y se incluya un acápite...",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/tuto-urge-anular-el-igf-y-plantea-otra-ley-de-inversiones-sin-parches-para-anular-el-estatismo-del-mas-EB25532688",
-   "titulo": "Tuto urge anular el IGF y plantea otra Ley de Inversiones sin “parches” para anular el estatismo del MAS”",
-   "resumen": "El expresidente Jorge Tuto Quiroga explicó que esta propuesta tiene cuatro pilares, el primero es garantizar la “libre circulación, ingreso y salida de dólar...",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/nina-que-desaparecio-de-un-hospital-de-shinahota-es-hallada-sin-vida-entre-matorrales-y-con-signos-de-violencia-BB25533075",
-   "titulo": "Niña que desapareció de un hospital de Shinahota es hallada sin vida entre matorrales y con signos de violencia",
-   "resumen": "La pequeña de tan solo dos años de edad estaba en este centro médico junto a sus padres y de un momento a otro desapareció. Fue localizada un día después con...",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/guardia-crucena-primero-se-capacitara-no-reemplazara-a-la-policia-y-se-apostara-por-la-inteligencia-KB25533797",
-   "titulo": "Guardia Cruceña: primero se capacitará, no reemplazará a la Policía y se apostará por la inteligencia",
-   "resumen": "Se explicó que la prioridad en la estructuración que ahora empieza es la capacidad de procesamiento de información",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/tuto-el-crimen-organizado-se-instalo-en-bolivia-por-la-cocaina-del-chapare-y-santa-cruz-se-convirtio-en-su-santuario-PB25532836",
-   "titulo": "Tuto: El crimen organizado se instaló en Bolivia por la cocaína del Chapare y Santa Cruz se convirtió en su “santuario”",
-   "resumen": "El expresidente atribuyó la ola de sicariato al incremento del narcotráfico y advirtió que la inseguridad ahuyenta la inversión extranjera y el turismo",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/salud/15-casos-positivos-de-covid-en-santa-cruz-tienen-sintomas-leves-confirma-el-sedes-GB25533959",
-   "titulo": "15 casos positivos de Covid en Santa Cruz, tienen síntomas leves, confirma el Sedes",
-   "resumen": "Desde el sector salud han indicado que la mayoría de los casos sospechosos han sido descartados",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/a-10-dias-de-navidad-sube-la-demanda-de-productos-en-los-mercados-del-eje-central-HB25532603",
-   "titulo": "A 10 días de Navidad, sube la demanda de productos en los mercados del eje central",
-   "resumen": "La venta de carne, artículos navideños y hasta ropa, ha subido considerablemente en estos días, reportan comerciantes en época de fiestas de fin de año",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
   }
  ]
 }
