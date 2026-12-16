@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T20:49:50.888593+00:00",
+ "actualizado": "2026-12-16T21:46:29.568136+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/gobierno-e-institucionalidad-crucena-llegan-a-seis-puntos-de-consensos-ante-ola-de-violencia-HE25566133",
+   "titulo": "Gobierno e institucionalidad cruceña llegan a seis puntos de consensos ante ola de violencia",
+   "resumen": "Se prevé tener una próxima reunión el 28 de diciembre. “Bolivia no va a ser nunca más santuario ni del crimen organizado ni del narcoterrorismo”, sostuvo el ...",
+   "fecha": "2026-12-16T21:46:29.568136+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/diputado-de-unidad-considera-que-el-proyecto-para-abrogar-el-impuesto-a-las-fortunas-sera-tratado-en-enero-OE25565920",
+   "titulo": "Diputado de Unidad considera que el proyecto para abrogar el Impuesto a las Fortunas “será tratado en enero”",
+   "resumen": "Gabriel Corvera explicó que la norma requiere un análisis profundo y señaló que ambas cámaras legislativas tienen otros proyectos pendientes que deben ser tr...",
+   "fecha": "2026-12-16T21:46:29.568136+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/elon-musk-repostea-publicacion-sobre-el-cybertruck-que-resistio-el-ataque-a-empresario-cruceno-HE25567220",
+   "titulo": "Elon Musk repostea publicación sobre el Cybertruck que resistió el ataque a empresario cruceño",
+   "resumen": "Según el informe de la Fiscalía, el Cybertruck recibió 13 impactos de bala, cuatro de ellos impactaron directamente contra el vehículo, mientras que los demá...",
+   "fecha": "2026-12-16T21:46:29.568136+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/no-necesitamos-ser-iguales-para-tener-una-identidad-comun-BE25566546",
+   "titulo": "No necesitamos ser iguales para tener una identidad común",
+   "resumen": "",
+   "fecha": "2026-12-16T21:46:29.568136+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/las-acciones-tecnologicas-impulsan-a-wall-street-a-su-mejor-jornada-en-casi-un-mes/",
+   "titulo": "Las tecnológicas impulsan a Wall Street a su mejor jornada en un mes: el S&P 500 cortó una racha de tres caídas seguidas",
+   "resumen": "El índice amplio de las grandes compañías estadounidenses avanzó 80,62 puntos, apoyado por el sector tecnológico, aunque los inversores todavía vigilan las tasas, la inflación y el gasto corporativo global",
+   "fecha": "2026-12-16T21:30:45+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/samuel-advierte-que-los-proximos-tres-meses-podrian-marcar-el-fin-del-gobierno-paz-pide-pensar-en-positivo/?utm_source=rss&utm_medium=rss&utm_campaign=samuel-advierte-que-los-proximos-tres-meses-podrian-marcar-el-fin-del-gobierno-paz-pide-pensar-en-positivo",
+   "titulo": "Samuel advierte que los próximos tres meses podrían marcar el fin del Gobierno; Paz pide “pensar en positivo”",
+   "resumen": "El empresario y exaliado del Gobierno, Samuel Doria Medina, alertó que los próximos tres meses podrían marcar el fin del Gobierno de Rodrigo Paz, debido a la inconformidad popular. En… The post Samuel advierte que los próximos tres meses podrían marcar el fin del Gobierno; Paz pide “pensar en positivo” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T21:24:14+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobierno-anuncia-policias-controles-fronterizos-penas-sicariato_1797456190",
+   "titulo": "Gobierno anuncia más policías, controles fronterizos y penas por sicariato",
+   "resumen": "El Ejecutivo acordó con la institucionalidad cruceña un paquete de medidas contra el crimen organizado. Las autoridades evaluarán su cumplimiento el 28 de diciembre",
+   "fecha": "2026-12-16T21:23:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-pondra-operacion-estacion-regasificacion-abastecer-gas-tarija_1797456119",
+   "titulo": "YPFB pondrá en operación una estación de regasificación para abastecer de gas en Tarija",
+   "resumen": "Según informe de YPFB, se inyectará un volumen adicional de 0.33 millones de pies cúbicos por día (MMpcd) de gas natural a la red local para garantizar el abastecimiento a los usuarios domésticos, comerciales e industriales",
+   "fecha": "2026-12-16T21:22:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/guido-anez-jura-embajador-oea-tarea-recuperar-protagonismo-bolivia_1797455167",
+   "titulo": "Guido Áñez jura como embajador ante la OEA con la tarea de recuperar el protagonismo de Bolivia",
+   "resumen": "El canciller Héctor Huanca afirmó que la misión del nuevo representante permanente será contribuir a recuperar la confianza internacional y fortalecer la presencia del país en los espacios multilaterales.",
+   "fecha": "2026-12-16T21:06:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/elon-musk-destaca-resistencia-cybertruck-ataque-armado-rafael-paz_1797455134",
+   "titulo": "Elon Musk destaca la resistencia de una Cybertruck tras ataque armado contra Rafael Paz",
+   "resumen": "El magnate destacó que una Cybertruck habría contribuido a salvar la vida del empresario y de su hija, quienes se encontraban dentro del vehículo cuando fueron atacados en el Urubó",
+   "fecha": "2026-12-16T21:05:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/guido-a%C3%B1ez-asume-como-embajador-ante-oea-y-plantea-proyectar-bolivia-como-pa%C3%ADs-serio-e",
+   "titulo": "Guido Añez asume como embajador ante OEA y plantea proyectar a Bolivia como país serio e integrado al mundo desarrollado",
+   "resumen": "Guido Añez asumió este miércoles como representante permanente de Bolivia ante la Organización de los Estados Americanos (OEA) y anunció que uno de los principales desafíos de su gestión será recuperar la presencia internacional del país y proyectarlo como un Estado serio, respetado y con una política exterior clara, capaz de integrarse al mundo desarrollado y abrir nuevos mercados. Durante su discurso de posesión, Añez agradeció al presidente…",
+   "fecha": "2026-12-16T21:03:15+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/agropecuarios-cierran-2026-crecimiento-11-5-produccion_1797454973",
+   "titulo": "Agropecuarios cierran 2026 con un crecimiento del 11,5% en la producción",
+   "resumen": "El presidente de la CAO afirmó que este crecimiento se dio a pesar del incremento de costos de producción. A su vez, destacó que este año cerrarán con un crecimiento del 22% en el volumen de toneladas exportadas y con ingresos por $us 1.619 millones en divisas.",
+   "fecha": "2026-12-16T21:02:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/bolivia-y-chile-impulsan-una-nueva-ruta-de-integracion-energetica-y-proyectos-en-materia-de-combustibles-y-gas/?utm_source=rss&utm_medium=rss&utm_campaign=bolivia-y-chile-impulsan-una-nueva-ruta-de-integracion-energetica-y-proyectos-en-materia-de-combustibles-y-gas",
+   "titulo": "Bolivia y Chile impulsan una nueva ruta de integración energética y proyectos en materia de combustibles y gas",
+   "resumen": "Este miércoles, 16 de diciembre, se desarrolló en Santa Cruz de la Sierra el Diálogo Público-Privado de Alto Nivel entre el ministro de Hidrocarburos y Energías de Bolivia, Marcelo Blanco… The post Bolivia y Chile impulsan una nueva ruta de integración energética y proyectos en materia de combustibles y gas first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T21:00:34+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/afiliados-la-aplp-podr%C3%A1n-acceder-consultas-m%C3%A9dicas-gratuitas-y-descuentos-de-hasta-el-70",
+   "titulo": "Afiliados a la APLP podrán acceder a consultas médicas gratuitas y descuentos de hasta el 70%",
+   "resumen": "Los afiliados a la Asociación de Periodistas de La Paz (APLP) podrán acceder a consultas gratuitas en medicina general, telemedicina las 24 horas y descuentos de hasta el 70% en distintos servicios de salud, mediante un programa médico habilitado a través de un convenio con INESSA. El programa de Asistencia Médica PASISMED+ contempla atención gratuita en medicina general en sus consultorios de La Paz y descuentos en consultas con especialistas,…",
+   "fecha": "2026-12-16T20:51:42+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/estrategia-pais-acuerdo-entre-bolivia-y-el-bid-fija-tres-areas-prioritarias-de-cara-al-2030-FE25565707",
    "titulo": "Estrategia País: Acuerdo entre Bolivia y el BID fija tres áreas prioritarias de cara al 2030",
@@ -3415,104 +3513,6 @@
    "resumen": "La venta de carne, artículos navideños y hasta ropa, ha subido considerablemente en estos días, reportan comerciantes en época de fiestas de fin de año",
    "fecha": "2026-12-15T13:50:06.560572+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/construyendo-una-narrativa-de-compromisos-compartidos-BB25534306",
-   "titulo": "Construyendo una narrativa de compromisos compartidos",
-   "resumen": "",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/bolivia-sub-20-calendario-rivales-y-el-gran-objetivo-en-el-sudamericano-DB25533707",
-   "titulo": "Bolivia Sub-20: calendario, rivales y el gran objetivo en el Sudamericano",
-   "resumen": "El primer objetivo de la Federación Boliviana de Fútbol (FBF) para 2027 será competir en el Sudamericano Sub-20, que se jugará del 22 de enero al 7 de febrero en Medellín y Envigado, Colombia. Bolivia quedó ubicada en el grupo B, donde se enfrentará al vigente campeón, Brasil; a la complicada Argent...",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/juventus-decepciona-de-local-tras-perder-con-remontada-ante-monza-DA25525633",
-   "titulo": "Juventus decepciona de local tras perder con remontada ante Monza",
-   "resumen": "LA Juventus, en medio de los silbidos del público del Allianz Stadium de Turín, perdió ante el recién ascendido Monza por 1-2 este lunes en el partido que cerró el telón de la fecha 15 de la Serie A. La Juve, aún privada de Randal Kolo Muani, que purgaba su último partido de suspensión, se adelantó ...",
-   "fecha": "2026-12-15T13:50:06.560572+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/entretenimiento/2026/12/15/los-videos-del-asalto-a-la-casa-del-guitarrista-de-the-killers-su-esposa-salto-por-la-ventana-con-su-bebe-y-se-fracturo-los-dos-pies/",
-   "titulo": "Los videos del asalto a la casa del guitarrista de The Killers: su esposa saltó por la ventana con su bebé y se fracturó los dos pies",
-   "resumen": "Dave Keuning compartió en Instagram las imágenes captadas por las cámaras de seguridad de su vivienda en Brentwood y pidió al LAPD que identifique a los cuatro hombres armados que irrumpieron en la propiedad",
-   "fecha": "2026-12-15T13:46:10+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/los-abogados-de-christa-pike-reclaman-una-prueba-independiente-de-los-farmacos-utilizados-en-su-ejecucion-fallida/",
-   "titulo": "Los abogados de Christa Pike reclaman una prueba independiente de los fármacos utilizados en su ejecución fallida",
-   "resumen": "El juez del condado de Davidson escuchará este martes el reclamo para preservar los viales de pentobarbital administrados el 30 de septiembre y revisar su etiquetado",
-   "fecha": "2026-12-15T13:41:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/gustavo-diaz-cristian-diaz-roman-cuello-fueron-ofrecidos-blooming_1797341980",
-   "titulo": "Gustavo Díaz, Cristian Díaz y Román Cuello fueron ofrecidos a Blooming",
-   "resumen": "La dirigencia de la academia analiza distintas carpetas para elegir al entrenador que estará al frente del equipo en la temporada 2027. Los tres técnicos extranjeros aparecen entre las opciones que fueron acercadas al club, aunque todavía no existe una decisión. Mientras tanto, continúa pendiente la negociación para resolver la salida de Cristian Paulucci.",
-   "fecha": "2026-12-15T13:40:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/hugo-rojas-fue-futbolista-partidos-disputados-division-profesional_1797341686",
-   "titulo": "Hugo Rojas fue el futbolista con más partidos disputados en la División Profesional",
-   "resumen": "El delantero lidera el registro con 40 encuentros oficiales, según los datos del estadista Víctor Quispe Perca. Detrás aparecen cuatro futbolistas con 39 partidos, todos pertenecientes a distintos clubes, aunque tres de ellos jugaron para Always Ready.",
-   "fecha": "2026-12-15T13:35:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/multideportivo/20261215/dominio-boliviano-raquetbol-mundial-32-medallas-oro",
-   "titulo": "Dominio boliviano en el ráquetbol mundial con 32 medallas de oro",
-   "resumen": "La Selección Nacional hace historia en casa y ratifica su consagración como una potencia del ráquetbol, al concluir el XXXVII Campeonato Mundial Juvenil en Cochabamba con una cosecha de 32 medallas de oro, 25 de plata y 29 de bronce. En la cita ecuménica compitieron más de 300 deportistas de 15 naciones durante toda la semana en el Complejo de Sarco. “Este es un resultado que no solo confirma el dominio boliviano en este deporte, sino que…",
-   "fecha": "2026-12-15T13:34:09+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261215/urupabol-renace-se-compromete-lograr-integracion-efectiva",
-   "titulo": "Urupabol renace y se compromete a lograr una integración efectiva",
-   "resumen": "Los presidentes de Bolivia, Rodrigo Paz Pereira, y de Uruguay, Yamandú Orsi Martínez, junto con el vicepresidente de Paraguay, Antonio Carlos Barrios Fernández, sellaronayer el renacer de Urupabol con la firma de la Declaratoria Conjunta de Tarija, un documento que establece compromisos para fortalecer la integración física, logística, energética y comercial de los tres países.",
-   "fecha": "2026-12-15T13:32:29+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261215/senamhi-emite-alertas-lluvias-pero-jueves-volvera-intenso-calor",
-   "titulo": "El Senamhi emite alertas por lluvias, pero el jueves volverá el intenso calor",
-   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) activó dos alertas hidrológicas en Cochabamba ante el riesgo de ascensos repentinos y posibles desbordes de ríos por las lluvias previstas hasta el miércoles. Los avisos, de prioridad naranja y amarilla, están vigentes desde ayer hasta el jueves 17 de diciembre y comprenden distintas cuencas del departamento. Ayer, además se registró un cambió brusco de temperaturas y un ventarrón en la…",
-   "fecha": "2026-12-15T13:30:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/montero-persecucion-policial-capturan-dos-ladrones-huian-camioneta-robada_1797341335",
-   "titulo": "Montero: tras persecución policial capturan a dos ladrones que huían en una camioneta robada",
-   "resumen": "Los antisociales se enfrentaron a tiros con los policías en busca de frustrar su captura. Los agentes aprehendieron a los sujetos e iniciaron las investigaciones",
-   "fecha": "2026-12-15T13:28:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261215/policia-adiestrara-3-crias-golden-retriever-rescatadas-terminal",
-   "titulo": "La Policía adiestrará a 3 crías de golden retriever rescatadas en la terminal",
-   "resumen": "Tres de los seis cachorros golden retriever que fueron rescatados la pasada semana en la terminal de buses de Cochabamba cuando iban a ser enviados en condiciones de hacinamiento y deplorables a Tupiza, Potosí, en canastillas por más de ocho horas de viaje fueron entregados ayer a la Unidad de Canes de Policía para que puedan ser adiestrados y apoyen en los trabajos, que requieren de su apoyo.",
-   "fecha": "2026-12-15T13:28:47+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/salvadoreno-ivan-barton-dirigira-final-intercontinental-psg-mamelodi_1797341265",
-   "titulo": "El salvadoreño Iván Barton dirigirá la final de la Intercontinental entre PSG y Mamelodi",
-   "resumen": "Con experiencia en dos Mundiales, el colegiado salvadoreño estará al frente del partido que definirá al campeón intercontinental entre el conjunto francés y el sudafricano.",
-   "fecha": "2026-12-15T13:27:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/santa-cruz-maquinaria-pesada-refuerza-calzada-en-el-tramo-la-angostura-bermejo/",
-   "titulo": "Santa Cruz: Maquinaria pesada refuerza calzada en el tramo La Angostura – Bermejo",
-   "resumen": "",
-   "fecha": "2026-12-15T13:27:29+00:00",
-   "medio": "eju.tv"
   }
  ]
 }
