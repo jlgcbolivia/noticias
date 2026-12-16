@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T17:42:59.677229+00:00",
+ "actualizado": "2026-12-16T18:51:58.221108+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,160 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-16T18:51:58.221108+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-sobre-la-ampliacion-del-estado-de-excepcion-espero-que-no-sea-necesario-AE25562727",
+   "titulo": "Paz sobre la ampliación del Estado de excepción: “Espero que no sea necesario”",
+   "resumen": "Tras los 53 días de bloqueos que culminaron en junio, en septiembre, el Gobierno amplió la medida de restricción por otros 90 días, una medida que fue avalad...",
+   "fecha": "2026-12-16T18:51:58.221108+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/instituciones-crucenas-se-reunen-con-el-gobierno-para-abordar-temas-de-seguridad-EE25562633",
+   "titulo": "Instituciones cruceñas se reúnen con el Gobierno para abordar temas de seguridad",
+   "resumen": "El cívico cruceño Agustín Zambrana recordó que el 2 de mayo el Gobierno asumió cinco compromisos en ese mismo espacio y cuestionó que haya puntos pendientes ...",
+   "fecha": "2026-12-16T18:51:58.221108+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/sancionan-la-ley-de-financiamiento-climatico-y-la-biodiversidad-en-medio-de-denuncias-de-irregularidades-KE25562239",
+   "titulo": "Sancionan la ley de “financiamiento climático y la biodiversidad” en medio de denuncias de irregularidades",
+   "resumen": "La senadora de Libre, Tomasa Yarhui, dijo que este antecedente es “nefasto” porque el acápite supuestamente fue rechazado y ya no podía incorporarse en el cu...",
+   "fecha": "2026-12-16T18:51:58.221108+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/despliegan-policias-y-militares-con-vehiculos-blindados-en-challapata-tras-ataque-de-narcos-ME25562835",
+   "titulo": "Despliegan policías y militares con vehículos blindados en Challapata tras ataque de ‘narcos’",
+   "resumen": "La determinación se da luego de que la pasada jornada, el ministro de Gobierno denunciara que un grupo armado atacó a policías que incautaron marihuana en un...",
+   "fecha": "2026-12-16T18:51:58.221108+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/kevin-villegas-nuevo-defensor-de-bolivar-tras-su-paso-por-real-potosi-HE25562342",
+   "titulo": "Kevin Villegas, nuevo defensor de Bolívar tras su paso por Real Potosí",
+   "resumen": "El defensor colombiano Kevin Villegas es el nuevo refuerzo de Bolívar para la próxima temporada. El exjugador de Real Potosí confirmó que recibió llamados de los tres clubes grandes de La Paz, pero prefirió irse al club celeste. “Me llegaron ofertas del Tigre y de Always Ready, pero escogí Bolívar p...",
+   "fecha": "2026-12-16T18:51:58.221108+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/sphere-llegara-a-orlando-junto-a-epic-universe-con-capacidad-para-18000-personas/",
+   "titulo": "Sphere llegará a Orlando junto a Epic Universe con capacidad para 18.000 personas",
+   "resumen": "NBCUniversal y Sphere Entertainment anunciaron el miércoles el proyecto, financiado por VICI Properties, que generaría 3.000 empleos permanentes y un impacto económico de más de USD 3.600 millones anuales",
+   "fecha": "2026-12-16T18:45:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/cancilleria-lanza-plataforma-digital-tramites-bolivianos-exterior_1797446628",
+   "titulo": "La Cancillería lanza una plataforma digital para trámites de bolivianos en el exterior",
+   "resumen": "La herramienta, denominada Apolo, permitirá gestionar solicitudes de asistencia consular, emergencias y repatriaciones. Cancillería también amplía los servicios notariales digitales y coordina acciones con el Tribunal Supremo Electoral.",
+   "fecha": "2026-12-16T18:43:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/operativos-afectan-contrabando-bs-5-5-millones-menos-semana_1797446501",
+   "titulo": "Operativos afectan al contrabando en más de Bs 5,5 millones en menos de una semana",
+   "resumen": "Se decomisaron motocicletas, camiones, vehículos y productos alimenticios en operativos realizados en cinco departamentos del país",
+   "fecha": "2026-12-16T18:41:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/refuerzan-controles-evitar-viajes-irregulares-menores-edad-tropico/202612161440141000593.html",
+   "titulo": "Refuerzan controles para evitar viajes irregulares de menores de edad al Trópico",
+   "resumen": "La Defensoría de la Niñez y Adolescencia realiza operativos sorpresa; anuncian que se intensificarán durante el receso escolar y se aplicarán sanciones ante irregularidades.",
+   "fecha": "2026-12-16T18:40:14+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/estragos-temporal-lluvias-asociadas-nino-dejan-20-fallecidos-paraguay_1797446275",
+   "titulo": "Estragos por temporal y lluvias asociadas a El Niño dejan ya 20 fallecidos en Paraguay",
+   "resumen": "Paraguay sufre los efectos de El Niño, que ha traído lluvias intensas y se agravó por el temporal de hace una semana, el cual ocasionó la caída de más de 1.500 árboles en Asunción y dejó sin luz y agua a miles de usuarios capitalinos y de ciudades vecinas.",
+   "fecha": "2026-12-16T18:37:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-asegura-que-las-decisiones-mas-duras-ya-han-pasado-y-espera-que-no-sea-necesario-un-nuevo-estado-de-excepcion/?utm_source=rss&utm_medium=rss&utm_campaign=paz-asegura-que-las-decisiones-mas-duras-ya-han-pasado-y-espera-que-no-sea-necesario-un-nuevo-estado-de-excepcion",
+   "titulo": "Paz asegura que las decisiones más duras “ya han pasado” y espera que no sea necesario un nuevo estado de excepción",
+   "resumen": "El presidente del Estado, Rodrigo Paz, se refirió a la pronta finalización del Estado de Excepción y expresó su confianza en que no sea necesario volver a declarar la medida… The post Paz asegura que las decisiones más duras “ya han pasado” y espera que no sea necesario un nuevo estado de excepción first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T18:31:46+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/gobernacion-alista-leyes-proteger-menores-edad-violencia-sexual-comercial/202612161425151000591.html",
+   "titulo": "Gobernación alista leyes para proteger a menores de edad de la violencia sexual comercial",
+   "resumen": "El director del Sedepos remarcó que se espera la aprobación de ambas normativas para su posterior promulgación e implementación de manera inmediata.",
+   "fecha": "2026-12-16T18:25:15+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/psg-derrota-mamelodi-revalida-copa-intercontinental_1797445337",
+   "titulo": "PSG derrota al Mamelodi y revalida la Copa Intercontinental",
+   "resumen": "El equipo dirigido por Luis Enrique venció por 2-0 al Mamelodi Sundowns de Sudáfrica, con goles de Ferran Torres y Quentin Ndjantou. Los franceses sumaron su segundo título consecutivo y se unieron al Real Madrid y al Milan como los únicos clubes que revalidaron el trofeo.",
+   "fecha": "2026-12-16T18:22:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/golpe-contrabando-operativos-generan-afectacion-bs-55-millones-menos-semana/202612161415191000589.html",
+   "titulo": "Golpe al contrabando: operativos generan una afectación de Bs 5,5 millones en menos de una semana",
+   "resumen": "Los operativos militares contra el contrabando en distintos puntos del país dejaron una afectación económica de Bs 5,5 millones en menos de una semana, con el decomiso de vehículos y productos ilegales.",
+   "fecha": "2026-12-16T18:15:19+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/el-metro-de-nueva-york-tendra-200-policias-adicionales-tras-el-aumento-de-las-agresiones-graves/",
+   "titulo": "El metro de Nueva York tendrá 200 policías adicionales tras el aumento de las agresiones graves",
+   "resumen": "El Departamento de Policía busca reforzar la vigilancia en las estaciones y los trenes, mientras las autoridades enfrentan cuestionamientos por la evolución de los delitos en el sistema de transporte",
+   "fecha": "2026-12-16T18:06:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/rodrigo-paz-este-ano-hemos-tenido-ajustar-cosas-empiezan-obras_1797444367",
+   "titulo": "Rodrigo Paz: \"Este año hemos tenido que ajustar cosas, pero ya empiezan las obras\"",
+   "resumen": "El mandatario anunció que en enero comenzarán obras en Charaña. Adelantó proyecctos de electrificación y comprometió un tinglado, una posta de salud, losetas y puentes para el municipio fronterizo.",
+   "fecha": "2026-12-16T18:06:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/un-agente-de-cbp-mato-a-una-mujer-durante-una-discusion-de-transito-en-san-francisco-la-fiscalia-decidira-si-presenta-cargos/",
+   "titulo": "Un agente de CBP mató a una mujer durante una discusión de tránsito en San Francisco: la fiscalía decidirá si presenta cargos",
+   "resumen": "Las imágenes difundidas por policía registran el altercado previo al tiroteo; autoridades examinan la alegación defensiva, mientras funcionarios locales reclaman pesquisas externas y posibles futuros pasos judiciales",
+   "fecha": "2026-12-16T18:03:32+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/chico-14-anos-mato-hija-fue-absuelto-problemas-salud-mental-ahora-lucho-conseguir-justicia_1797443840",
+   "titulo": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
+   "resumen": "El gobierno de Malasia ha declarado que permitirá que el \"debido proceso\" siga su curso.",
+   "fecha": "2026-12-16T17:57:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/futbol/libertadores-real-potosi-comenzara-local-the-strongest-visitante_1797443716",
+   "titulo": "Libertadores: Real Potosí comenzará de local; The Strongest, de visitante",
+   "resumen": "El Lila puede enfrentar en fase uno a Nacional de Uruguay, Melgar de Perú o Universidad Católica de Ecuador. El Tigre, por su parte, se libró en la segunda etapa de los brasileños Athletico Paranaense y Santos.",
+   "fecha": "2026-12-16T17:55:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/asfi-garantiza-la-seguridad-del-sistema-financiero-y-recomienda-cinco-reglas-para-evitar-estafas-digitales/?utm_source=rss&utm_medium=rss&utm_campaign=asfi-garantiza-la-seguridad-del-sistema-financiero-y-recomienda-cinco-reglas-para-evitar-estafas-digitales",
+   "titulo": "ASFI garantiza la seguridad del sistema financiero y recomienda cinco reglas para evitar estafas digitales",
+   "resumen": "El director general ejecutivo de la Autoridad de Supervisión del Sistema Financiero (ASFI), Mario Requena, garantizó la seguridad del sistema financiero del país y recomendó cinco “reglas de oro” para… The post ASFI garantiza la seguridad del sistema financiero y recomienda cinco reglas para evitar estafas digitales first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T17:53:38+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/aprehenden-juez-abogado-presunto-consorcio-caso-narcotrafico-riberalta/202612161347531000587.html",
+   "titulo": "Aprehenden a un juez y un abogado por presunto consorcio en caso de narcotráfico en Riberalta",
+   "resumen": "El Ministerio Público investiga posibles hechos de corrupción y la presunta entrega de dinero a servidores públicos para favorecer a personas investigadas por tráfico de drogas. Un fiscal también tiene una orden de aprehensión.",
+   "fecha": "2026-12-16T17:47:53+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/loza-sobre-la-guardia-crucena-si-el-gobierno-nos-abandona-los-departamentos-tomaremos-nuestras-propias-decisiones-NE25561297",
    "titulo": "Loza sobre la Guardia Cruceña: “Si el Gobierno nos abandona, los departamentos tomaremos nuestras propias decisiones”",
@@ -55,6 +209,13 @@
    "resumen": "The Strongest anunció este miércoles la llegada del defensor brasileño Klaidher Macedo como refuerzo para la próxima temporada. Con 27 años, tendrá su primera experiencia en el fútbol boliviano. Macedo se formó en las divisiones inferiores del Palmeiras de Brasil y desarrolló gran parte de su carrer...",
    "fecha": "2026-12-16T17:42:59.677229+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/senado-aprueba-grande-detalle-proyecto-ley-financiamiento-climatico_1797442503",
+   "titulo": "Senado sanciona la Ley del financiamiento climático",
+   "resumen": "La iniciativa fue sancionada por el presidente del Senado, Diego Ávila, tras recibir el respaldo por la mayoría de los legisladores. La propuesta pasa al Ejecutivo para su promulgación",
+   "fecha": "2026-12-16T17:35:03+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/dircabi-anuncia-subasta-cuatro-avionetas-diciembre/202612161331511000584.html",
@@ -342,6 +503,13 @@
    "resumen": "Varios clubes de la Premier League han expresado su “frustración” y rechazo a que el Manchester City, declarado culpable de 114 irregularidades financieras, pueda hacer fichajes en el próximo mercado invernal. Los ‘Sky Blues’ ya se gastaron 420 millones de libras (536 millones de dólares) en verano ...",
    "fecha": "2026-12-16T15:48:17.948091+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/debe-contener-mochila-emergencia-riesgos-nino_1797435746",
+   "titulo": "Lo que debe contener la “mochila de emergencia” ante los riesgos de El Niño",
+   "resumen": "Además de las medidas de prevención individual para evitar la proliferación de mosquitos, la Organización Panamericana de la Salud (OPS) recordó que existe una vacuna contra el dengue que previene los casos graves, pero cuya producción “es muy limitada”",
+   "fecha": "2026-12-16T15:42:26+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/el-costo-de-vida-cambia-los-planes-de-navidad-en-eeuu-menos-viajes-y-mas-dificultades-para-comprar-regalos/",
@@ -3345,174 +3513,6 @@
    "resumen": "Iván Ramos - Periodismo que Cuenta Representantes del Centro Juana Azurduy, Gregoria Apaza y Católicas por el Derecho a Decidir cuestionan el anteproyecto de ley 073, que plantea sanciones por denuncias falsas de violencia. Advierten que puede desalentar a las víctimas, dificultar la demostración de agresiones psicológicas y afectar el trabajo de periodistas y medios de comunicación. Martha Noya, directora del Centro Juana Azurduy de Sucre,…",
    "fecha": "2026-12-15T11:45:13+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/asesinatos-encargo-reavivan-violencia-fronteriza-san-matias_1797334885",
-   "titulo": "Asesinatos por encargo reavivan la violencia en fronteriza San Matías",
-   "resumen": "La Policía investiga la posible participación de integrantes de organizaciones criminales brasileñas. Una de las víctimas era un hombre de 80 años. Los ataques tuvieron lugar la noche del 13 de diciembre",
-   "fecha": "2026-12-15T11:41:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261215/diesel-vuelve-bajar-bs-1767-16-centavos-menos-anh",
-   "titulo": "El diésel vuelve a bajar a Bs 17,67, 16 centavos menos, según la ANH",
-   "resumen": "El precio del diésel en Bolivia registra este martes 15 de diciembre una nueva rebaja y se fija en Bs 17,67 por litro desde las 00:00 de este martes 15 de diciembre, según informó la Agencia Nacional de Hidrocarburos (ANH). La nueva tarifa del carburante representa una reducción de 16 centavos por litro (0,90%) respecto al precio vigente de Bs 17,83, establecido desde el pasado 10 de diciembre.",
-   "fecha": "2026-12-15T11:41:01+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/ex-abogado-marset-pasa-noche-san-pedro-caso-roma_1797334847",
-   "titulo": "Ex abogado de Marset pasa la noche en San Pedro por el 'caso ROMA'",
-   "resumen": "Roberto Arana es acusado por una presunta vinculación con una red que habría filtrado información reservada a la organización del narcotraficante uruguayo.",
-   "fecha": "2026-12-15T11:40:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-puede-captar-us-600-millones-ano-conservar-naturaleza_1797334527",
-   "titulo": "Bolivia puede captar hasta $us 600 millones al año por conservar la naturaleza",
-   "resumen": "Dos proyectos de ley ingresan al debate en el Senado. La Cámara Forestal destaca el potencial económico de los bosques, mientras las iniciativas contemplan garantías territoriales y mecanismos de distribución de beneficio a los pueblos indígenas",
-   "fecha": "2026-12-15T11:35:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/agro-cruceno-crece-23-genera-divisas-advierte-riesgos-2027-super-nino_1797334221",
-   "titulo": "El agro cruceño crece un 23%, genera divisas y advierte riesgos en 2027 por el Súper Niño",
-   "resumen": "Anapo destacó la producción alcanzada en la campaña de verano y de invierno, además de exportar divisas en 1.141 millones de dólares hasta octubre. Demandaron exportar",
-   "fecha": "2026-12-15T11:30:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/conductores-generan-alto-riesgo-accidentes-giros-indebidos-avenidas_1797333783",
-   "titulo": "Conductores generan alto riesgo de accidentes por giros indebidos en avenidas",
-   "resumen": "Pese a la señalización y la presencia de cámaras de vigilancia, varios motorizados realizan maniobras prohibidas. La Alcaldía cruceña anunció que iniciará campañas de concientización en tres intersecciones. Un experto plantea aplicar fotomultas",
-   "fecha": "2026-12-15T11:23:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/condenaron-a-20-anos-a-un-agresor-sexual-capturado-cuando-navegaba-hacia-cuba-tras-escapar-de-florida/",
-   "titulo": "Condenaron a 20 años a un agresor sexual capturado cuando navegaba hacia Cuba tras escapar de Florida",
-   "resumen": "Worden Leland Bourn, de 63 años, fue sentenciado por cuatro incumplimientos del registro de delincuentes sexuales luego de ser localizado en aguas extranjeras y repatriado a Estados Unidos para enfrentar la justicia",
-   "fecha": "2026-12-15T11:22:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/arrestan-a-tres-hombres-en-los-angeles-por-intentar-silenciar-a-tiros-al-cabecilla-de-un-megafraude-de-usd-93-millones-con-creditos-fiscales-del-covid-19/",
-   "titulo": "Arrestan a tres hombres en Los Ángeles por intentar silenciar a tiros al cabecilla de un megafraude de USD 93 millones con créditos fiscales del COVID-19",
-   "resumen": "La Fiscalía Federal de California imputó a cinco sospechosos por conspirar para atacar a Kristerpher Turner y frenar su cooperación con el IRS. La víctima sobrevivió a la emboscada ocurrida en un estacionamiento de Gardena en 2023, pero sufrió una parálisis",
-   "fecha": "2026-12-15T11:16:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/adva-lavie-la-exmodelo-acusada-de-robar-a-hombres-ricos-con-apps-de-citas-fue-condenada-a-cuatro-anos-de-prision/",
-   "titulo": "Adva Lavie, la exmodelo acusada de robar a hombres ricos con apps de citas, fue condenada a cuatro años de prisión",
-   "resumen": "La mujer de 29 años aceptó un acuerdo judicial en Los Ángeles por cuatro cargos graves; además, mantiene una causa pendiente en el condado de Riverside",
-   "fecha": "2026-12-15T11:03:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/empresario-rafael-paz-aguilera-fue-victima-intento-secuestro-frustrado-confirma-familia_1797332155",
-   "titulo": "El empresario Rafael Paz Aguilera fue víctima de un intento de secuestro frustrado, confirma su familia",
-   "resumen": "El comunicado fue difundido después del ataque armado registrado en la zona del Urubó, en Porongo. Su familia pidió prudencia mientras avanzan las investigaciones.",
-   "fecha": "2026-12-15T10:55:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/indignacion-pueblo-oklahoma-uso-pistola-taser-mujer-70-anos-control-trafico_1797332146",
-   "titulo": "La indignación en un pueblo de Oklahoma por el uso de una pistola táser contra una mujer de 70 años durante un control de tráfico",
-   "resumen": "Las imágenes grabadas por la cámara corporal del agente se han vuelto virales.",
-   "fecha": "2026-12-15T10:55:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/dos-aviones-chocaron-en-tierra-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-heridos/",
-   "titulo": "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heridos",
-   "resumen": "Las colas del vuelo LY008 de El Al y el vuelo 5264 de Endeavor Air hicieron contacto en una zona de operaciones terrestres del aeropuerto John F. Kennedy pasada la medianoche del martes",
-   "fecha": "2026-12-15T10:48:11+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/una-medica-de-los-angeles-fue-declarada-culpable-por-fraude-millonario-a-medicare-se-fugo-a-espana-y-la-extraditaron/",
-   "titulo": "Una médica de Los Ángeles fue declarada culpable por fraude millonario a Medicare, se fugó a España y la extraditaron para cumplir condena",
-   "resumen": "Lilit Gagikovna Baltaian, una doctora de 61 años, había sido sentenciada en su ausencia a 54 meses por extorsión al programa de salud y quedó detenida tras comparecer ante un tribunal federal",
-   "fecha": "2026-12-15T10:31:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/seis-dias-despues-ultima-actualizacion-diesel-vuelve-bajar-fija-bs-17-67-litro_1797330605",
-   "titulo": "Seis días después de la última actualización, el diésel vuelve a bajar y se fija en Bs 17,67 por litro",
-   "resumen": "La ANH anunció una reducción de Bs 0,16 respecto a la anterior actualización. El nuevo precio entra en vigencia desde las 00:00 de este martes 15 de diciembre.",
-   "fecha": "2026-12-15T10:30:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/anh-baja-precio-diesel-bs-1767-litro/202612150616211000527.html",
-   "titulo": "La ANH baja el precio del diésel a Bs 17,67 por litro",
-   "resumen": "La nueva tarifa rige desde este martes 15 de diciembre y representa una reducción de 16 centavos respecto al precio establecido el 10 de diciembre.",
-   "fecha": "2026-12-15T10:16:21+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/familia-de-rafael-paz-aguilera-denuncia-que-atentado-fue-un-intento-de-secuestro-PA25528632",
-   "titulo": "Familia de Rafael Paz Aguilera denuncia que atentado fue un “intento de secuestro”",
-   "resumen": "La familia dice que el atentado fue puesto a conocimiento de las autoridades y confían que su trabajo esclarezca plenamente lo sucedido.",
-   "fecha": "2026-12-15T05:53:17.222736+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-diesel-vuelve-a-bajar-el-litro-costara-bs-1767-desde-este-martes-NA25528858",
-   "titulo": "El diésel vuelve a bajar: el litro costará Bs 17,67 desde este martes",
-   "resumen": "Con este ajuste el diésel registra una rebaja de Bs 2,90 por litro en menos de un mes",
-   "fecha": "2026-12-15T05:53:17.222736+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/el-precio-del-diesel-baja-a-bs-1767-desde-este-martes/?utm_source=rss&utm_medium=rss&utm_campaign=el-precio-del-diesel-baja-a-bs-1767-desde-este-martes",
-   "titulo": "El precio del diésel baja a Bs 17,67 desde este martes",
-   "resumen": "La Agencia Boliviana de Hidrocarburos (ANH) informó que el precio del diésel bajó a Bs 17,67 el litro a partir de este martes 15 de diciembre. «El precio de este… The post El precio del diésel baja a Bs 17,67 desde este martes first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T05:34:29+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/loteria-powerball-resultados-ganadores-del-14-de-diciembre-de-2026/",
-   "titulo": "Lotería Powerball: resultados ganadores del 14 de diciembre de 2026",
-   "resumen": "Como cada lunes, esta lotería estadounidense dio a conocer los números ganadores del su más reciente sorteo millonario",
-   "fecha": "2026-12-15T04:16:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261214/delincuentes-atacan-al-empresario-rafael-paz-su-familia-denuncia",
-   "titulo": "Delincuentes atacan al empresario Rafael Paz y su familia denuncia un intento de secuestro",
-   "resumen": "Al menos cinco sujetos fuertemente armados atacaron la noche del lunes un vehículo tipo Cybertruck blindado en el que se desplazaba el reconocido empresario cruceño, Rafael Paz, y su hija a la altura del puente del Urubó realizaron varios disparos con diferentes tipos de proyectiles que impactaron contra el motorizado, pero no que lo lograron herir a sus ocupantes, según confirmaron fuentes policiales a medios de Santa Cruz de la cierra.",
-   "fecha": "2026-12-15T04:05:50+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/reportan-un-ataque-armado-contra-el-empresario-rafael-paz-aguilera-y-su-hija-en-el-urubo-NA25527587",
-   "titulo": "Reportan un ataque armado contra el empresario Rafael Paz Aguilera y su hija en el Urubó",
-   "resumen": "El ataque se produjo la noche de este lunes. La Policía llegó al lugar para iniciar las investigaciones y encontró más de 10 casquillos de bala en el lugar",
-   "fecha": "2026-12-15T03:56:04.830202+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/familia-de-rafael-paz-aguilera-denuncia-que-atentado-armado-fue-un-intento-de-secuestro-PA25528632",
-   "titulo": "Familia de Rafael Paz Aguilera denuncia que atentado armado fue un “intento de secuestro”",
-   "resumen": "La familia dice que el atentado fue puesto a conocimiento de las autoridades y confían que su trabajo esclarezca plenamente lo sucedido.",
-   "fecha": "2026-12-15T03:56:04.830202+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/",
-   "titulo": "EN VIVO | Trump recibe a los líderes de las potencias mundiales para la cena de gala de la cumbre del G20",
-   "resumen": "Tras la tradicional fotografía de familia entre los mandatarios que participan de la cumbre, el líder republicano ofrece una cena en su residencia de Mar-a-Lago, con un menú que combina platos de inspiración francesa y productos estadounidenses",
-   "fecha": "2026-12-15T03:43:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/bachilleres-cometa-ernesto-nombre-cambiado-recibio-bs-1000-pase-libre-universidad/202612142340411000526.html",
-   "titulo": "Bachilleres de Cometa: Ernesto (nombre cambiado) recibió Bs 1.000 y pase libre a la universidad",
-   "resumen": "Él es uno de los 22 bachilleres en Humanidades de Cometa. También se graduaron seis técnicos medios en Gastronomía.",
-   "fecha": "2026-12-15T03:40:41+00:00",
-   "medio": "Opinión"
   }
  ]
 }
