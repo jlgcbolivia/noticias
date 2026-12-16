@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T10:56:46.278189+00:00",
+ "actualizado": "2026-12-16T11:52:48.773184+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,102 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/policia-despliega-el-100-de-su-personal-drones-y-apoyo-aereo-para-frenar-la-delincuencia-en-santa-cruz-DH25554676",
+   "titulo": "Policía despliega el 100% de su personal, drones y apoyo aéreo para frenar la delincuencia en Santa Cruz",
+   "resumen": "El operativo busca dar una respuesta inmediata ante hechos delictivos mediante el uso de unidades investigativas y vigilancia desde el aire en toda la capita...",
+   "fecha": "2026-12-16T11:52:48.773184+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/madre-es-enviada-a-la-carcel-acusada-de-matar-a-su-bebe-tras-mezclarle-antidepresivos-con-la-leche-JH25554836",
+   "titulo": "Madre es enviada a la cárcel acusada de matar a su bebé tras mezclarle antidepresivos con la leche",
+   "resumen": "La mujer reveló que tenía problemas con su pareja, se presume que eso fue el detonante para que decida matar a su hijo. Fue enviada a la cárcel",
+   "fecha": "2026-12-16T11:52:48.773184+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/arce-cumple-ano-prision-sombra-fondo-indigena-26-j_1797421706",
+   "titulo": "Arce cumple un año en prisión bajo la sombra del Fondo Indígena y el 26-J",
+   "resumen": "La última causa abierta contra Arce es por la asonada militar del 26 de junio de 2024, caso que según la Ley 044, el exmandatario debería ser sometico a un juicio de responsabilidades y no a un proceso ordinario.",
+   "fecha": "2026-12-16T11:49:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/en-un-operativo-con-200-polic%C3%ADas-la-ajam-detecta-miner%C3%ADa-ilegal-en-sorata-y-restituye",
+   "titulo": "En un operativo con 200 policías, la AJAM detecta minería ilegal en Sorata y restituye derechos a la Cooperativa Yani",
+   "resumen": "Sumando Voces En un megaoperativo que movilizó a cerca de 200 efectivos de la Policía, la Autoridad Jurisdiccional Administrativa Minera (AJAM) intervino un área minera que había sido avasallada en Tacacoma, municipio de Sorata, provincia Larecaja del departamento de La Paz. Durante la intervención se identificó actividad minera ilegal y evidencias de extracción no autorizada de minerales dentro del área perteneciente a la Cooperativa Minera…",
+   "fecha": "2026-12-16T11:43:53+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/oruro/mexico-chico-reaparece-mapa-gobierno-prepara-respuesta-militar_1797421374",
+   "titulo": "‘México Chico’ reaparece en el mapa y el Gobierno prepara respuesta militar",
+   "resumen": "En menos de 20 días, la Policía se incautó de más de cinco toneladas de marihuana entre Oruro y Potosí. En dos operativos destruyó 35 invernaderos donde se cultivaba esa droga. Tres policías resultaron heridos en una operación del 11 de diciembre",
+   "fecha": "2026-12-16T11:42:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/administracion-tributaria-municipal-gobierno-autonomo-municipal-cochabamba-realiza-notificacion-masiva-liquidacion-determinacion-mixta/202612160728061000570.html",
+   "titulo": "La Administración Tributaria Municipal del Gobierno Autónomo Municipal de Cochabamba realiza Notificación Masiva de Liquidación por Determinación Mixta",
+   "resumen": "La Administración Tributaria Municipal del Gobierno Autónomo Municipal de Cochabamba, en cumplimiento a lo previsto por los artículos 89, 93, parágrafo I, numeral 3, y 97, parágrafo III, de la Ley N° 2492, Código Tributario Boliviano, realiza la...",
+   "fecha": "2026-12-16T11:28:06+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/dos-chilenos-se-declararon-culpables-en-estados-unidos-por-los-robos-millonarios-a-las-casas-de-joe-burrow-y-ja-morant/",
+   "titulo": "Dos chilenos se declararon culpables en Estados Unidos por los robos millonarios a las casas de Joe Burrow y Ja Morant",
+   "resumen": "Bastian Morales y Sergio Cabello se declararon culpables ante un tribunal federal de Cincinnati, Ohio, por sustraer cerca de USD 900.000 en joyas y artículos de lujo de las residencias de los deportistas en diciembre de 2024",
+   "fecha": "2026-12-16T11:26:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/asamble%C3%ADsta-v%C3%ADctima-de-robo-digital-se%C3%B1ala-que-intentar-recuperar-su-dinero-le-costar%C3%A1-m%C3%A1s",
+   "titulo": "Asambleísta víctima de robo digital señala que intentar recuperar su dinero le costará más que lo sustraído",
+   "resumen": "Asambleísta víctima de robo digital prevé que intentar recuperar su dinero le costará más que lo sustraído El asambleísta departamental de Tarija, Edwin Sánchez, quien denunció el robo de aproximadamente 5.000 bolivianos de su cuenta bancaria mediante un fraude digital, afirmó que los gastos de abogado, traslado y seguimiento judicial podrían superar el monto sustraído, por lo que cuestionó la burocracia del sistema de justicia y la respuesta de…",
+   "fecha": "2026-12-16T11:20:39+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jp-gestiona-apoyo-eeuu-crimen-organizado_1797419502",
+   "titulo": "‘JP’ gestiona apoyo de EEUU contra el crimen organizado",
+   "resumen": "Velasco anunció que realiza gestiones de cooperación internacional para fortalecer la lucha contra el delito",
+   "fecha": "2026-12-16T11:11:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/militares-volveran-calles-gobierno-busca-frente-comun-criminales_1797419213",
+   "titulo": "Militares volverán a las calles y el Gobierno busca un frente común contra los criminales",
+   "resumen": "Tras el atentado contra el empresario Rafael Paz Aguilera y las muertes en San Matías, el Poder Ejecutivo anuncia operativos conjuntos con la Policía. Los cívicos promueven una reunión de emergencia ante la escalada de la violencia criminal",
+   "fecha": "2026-12-16T11:06:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/detienen-a-tiffany-henyard-por-presunto-uso-de-fondos-publicos-para-gastos-personales/",
+   "titulo": "Detienen a Tiffany Henyard por presunto uso de fondos públicos para gastos personales",
+   "resumen": "La exalcaldesa de Dolton y su pareja, Kamal Woods, enfrentan cargos federales por conspiración y robo, tras una investigación sobre viajes, estilistas y una fundación",
+   "fecha": "2026-12-16T11:03:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/pablo-oscar-camacho-queremos-bolivia-formal_1797418650",
+   "titulo": "Pablo Óscar Camacho: “Queremos una Bolivia más formal”",
+   "resumen": "El economista y empresario sostuvo que el país debe superar la informalidad y modernizar la institución.",
+   "fecha": "2026-12-16T10:57:30+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/politica/velasco-y-lara-buscan-inversion-en-eeuu-y-coinciden-en-un-evento-de-cierre-del-g20-HH25554344",
    "titulo": "Velasco y Lara buscan inversión en EEUU y coinciden en un evento de cierre del G20",
    "resumen": "El vicepresidente firmó un convenio con Camacol para promover inversión y turismo, mientras el gobernador cruceño impulsa Puerto Busch, biodiésel y energías ...",
    "fecha": "2026-12-16T10:56:46.278189+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/despiden-a-seis-empleados-federales-dos-de-ellos-controladores-de-laguardia-por-fraude-horario-tras-el-choque-mortal-de-air-canada-en-nueva-york/",
+   "titulo": "Despiden a seis empleados federales, dos de ellos controladores de LaGuardia, por fraude horario tras el choque mortal de Air Canada en Nueva York",
+   "resumen": "Dos operadores de tránsito aéreo abandonaron la torre una hora antes de que el jet regional chocara contra un vehículo de emergencia; el Departamento de Transporte también echó a otros cuatro trabajadores de la FAA por falsificar sus registros de asistencia",
+   "fecha": "2026-12-16T10:56:28+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/economia/estafas-digitales-desatan-ola-denuncias-robos-bancarios_1797418479",
@@ -1658,6 +1749,13 @@
    "resumen": "Ministro de Gobierno señala que las acciones en represalia por los grupos criminales son gestados por narcotraficantes y advirtió que la lucha contra el crimen, continuará",
    "fecha": "2026-12-15T15:38:01+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/opinion/entre-el-estado-de-excepci%C3%B3n-o-reformar-la-constituci%C3%B3n",
+   "titulo": "Entre el estado de excepción o reformar la Constitución",
+   "resumen": "Juan Carlos Ferreyra - Comunicador social El estado de excepción ampliado llega a su fin en este año que también ya concluye. El gobierno de Rodrigo Paz ya no debe seguir gobernando bajo esta figura política constitucional que se da en casos muy extremos. Hemos vivido en un estado aparente de paz desde mediados de gestión. Ahora el gobierno central debe decidir para el 2027 entre seguir con lo aparente o dar paso cuanto antes a reformar por lo…",
+   "fecha": "2026-12-15T15:32:24+00:00",
+   "medio": "Erbol"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/dinero-hallado-fundamax-pregunta-vuelve-poner-jhonny-fernandez-justicia_1797348514",
@@ -3415,90 +3513,6 @@
    "resumen": "El alcalde de Tarija, Jhonny Torres, planteó impulsar los proyectos de Bermejo y Puerto Busch como alternativas de conexión de Bolivia con el océano Atlántico a través de la Hidrovía Paraguay-Paraná. Ambas iniciativas serán abordadas en la cumbre de URUPABOL y, según la autoridad, podrían transformar el desarrollo económico del país.",
    "fecha": "2026-12-14T15:06:24+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/estiman-aumento-de-70-en-delitos-inform%C3%A1ticos-felcc-emite-recomendaciones-para-cuidar-las",
-   "titulo": "Estiman aumento de 70% en delitos informáticos; FELCC emite recomendaciones para cuidar las cuentas virtuales",
-   "resumen": "Las denuncias por delitos informáticos registraron un incremento aproximado del 70% durante el presente mes, en comparación con el anterior, reportó la Fuerza Especial de Lucha Contra el Crimen (FELCC) en La Paz. Ante esta situación, recomendó a la población extremar las medidas de seguridad para proteger sus cuentas virtuales y evitar estafas mediante redes sociales y aplicaciones digitales. El pronunciamiento surge cuando en redes sociales han…",
-   "fecha": "2026-12-14T14:53:51+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/ue-aclara-que-no-particip%C3%B3-en-la-elaboraci%C3%B3n-del-proyecto-de-ley-sobre-mercados-de-carbono",
-   "titulo": "UE aclara que no participó en la elaboración del proyecto de ley sobre mercados de carbono y plantea garantías para los derechos indígenas",
-   "resumen": "SUMANDO VOCES Mediante una columna publicada en un diario nacional, la Unión Europea (UE) aclaró que no participó en la elaboración de los proyectos de ley para la regulación de los mercados de carbono en Bolivia, uno de los cuales fue aprobado en primera instancia por la Cámara Baja pese a los cuestionamientos de organizaciones indígenas que alertan de riesgos para sus territorios y sus derechos colectivos.",
-   "fecha": "2026-12-14T14:20:10+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261214/always-ready-se-consagra-campeon-boliviano-vencer-real-potosi",
-   "titulo": "Always Ready se consagra campeón boliviano tras vencer a Real Potosí",
-   "resumen": "Always Ready se consagró campeón de la División Profesional del fútbol boliviano tras ganar ayer a Real Potosí por 3-1 en la Villa Imperial, merced al empate de Bolívar con San Antonio 1-1 en Cochabamba. Con ese triunfo el equipo de la banda roja sumó 70 puntos, mientras que Bolívar acumuló 68 unidades y es subcampeón. El conjunto dirigido por el director técnico Pablo Godoy debía estar concentrado en lograr la victoria sobre su rival y esperar…",
-   "fecha": "2026-12-14T13:33:49+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261214/amilcar-toledo-del-interyungueno-futbol-mundial-talla-baja",
-   "titulo": "Amílcar Toledo, del Interyungueño de fútbol hasta el Mundial de Talla Baja",
-   "resumen": "La pasión, el talento y el esfuerzo brindan recompensas y experiencias, que en algunos casos son inesperadas. Esa es la historia del coroiqueño Amílcar Toledo, un joven de 22 años, quien después de participar en el Campeonato Interyungueño de fútbol, un torneo tradicional regional en el departamento de La Paz, pasó a disputar el Mundial de futsal en Marruecos, África. Se trató del Mundial de Talla Baja, que este año tuvo su segunda edición del…",
-   "fecha": "2026-12-14T13:31:49+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261214/hora-antes-del-alba-isabel-allende",
-   "titulo": "La hora antes del alba, de Isabel Allende",
-   "resumen": "Mey Zamora La hora antes del alba es una novela grata y evocadora donde política y amor se alternan como motores de una trama habitada por personajes y situaciones puro estilo Isabel Allende. En esta ocasión, recupera la vida de Alba Satigny Trueba, nieta de Esteban Trueba y Clara del Valle, en el punto en que la dejó al final de La casa de los espíritus. Isabel Allende (1942), nacida en Lima y criada en Chile, obtuvo el pasado 15 de octubre el…",
-   "fecha": "2026-12-14T13:29:35+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261214/investigador-boliviano-es-elegido-coordinador-glaciares-unesco",
-   "titulo": "Investigador boliviano es elegido coordinador de glaciares de la Unesco",
-   "resumen": "El boliviano, Edson Ramírez Rodríguez, investigador de la Universidad Mayor de San Andrés (UMSA), fue elegido por la comunidad científica latinoamericana especializada en el estudio de glaciares como nuevo coordinador regional del Grupo de Trabajo sobre Nieves y Hielos del Programa Hidrológico Intergubernamental de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (Unesco).",
-   "fecha": "2026-12-14T13:26:59+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261214/semana-51-lanavidad-se-apodera-cartelera-cultural-cochabambina",
-   "titulo": "Semana 51: LaNavidad se apodera de la cartelera cultural cochabambina",
-   "resumen": "La agenda cultural de Cochabamba en la semana 51 se caracteriza por el espíritu navideño que ya se percibe en la ciudad. LUNES 14 La Alianza Francesa de Cochabamba proyecta el filme Un méter sérieux, del director Thomas Lilti. La función comienza a las 19:30 en la sala Christian Valbert y el ingreso es gratuito. MARTES 15 La Coral Infantil Cochabamba interpretará villancicos en el Mega Center a partir de las 18:00. JUEVES 17 En medio de gran…",
-   "fecha": "2026-12-14T13:25:12+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261214/anzaldo-sus-dos-joyas-musicales-tabla-charango-palta-charango",
-   "titulo": "Anzaldo y sus dos joyas musicales: el tabla charango y el p’alta charango",
-   "resumen": "Asesenta kilómetros al sudeste de la ciudad de Cochabamba, entre serranías áridas y quebradas donde el viento peina los molles y los algarrobos, se asienta Anzaldo. Quien llega hoy por sus caminos polvorientos apenas imagina que este municipio de la provincia Esteban Arce fue, durante siglos, el corazón artesanal que abasteció de música a buena parte del mundo andino. Aquí el charango no llegó como una curiosidad de salón ni como un adorno…",
-   "fecha": "2026-12-14T13:23:12+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/informe-unicef-alerta-que-bolivia-seis-cada-10-ninos-viven-pobreza",
-   "titulo": "Informe de Unicef alerta que en Bolivia, seis de cada 10 niños viven en la pobreza",
-   "resumen": "Casi el 60 por ciento de niñas, niños y adolescentes viven en pobreza en Bolivia, lo que equivale a seis de cada 10 personas menores de edad en esa condición, advirtió la representante de Unicef en el país, Katya Marino, durante el homenaje a los 80 años del Fondo de las Naciones Unidas para la Infancia (Unicef) en el mundo y 76 en el país. “La pobreza en la niñez en Bolivia, lamentablemente, en los últimos años, en las últimas décadas, ha…",
-   "fecha": "2026-12-14T13:16:57+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/ordenan-prision-preventiva-14-personas-bloquear-yapacani",
-   "titulo": "Ordenan prisión preventiva para 14 personas por bloquear en Yapacaní",
-   "resumen": "La Justicia determinó la detención preventiva por 180 días para 14 de las 16 personas imputadas por los bloqueos en el municipio de Yapacaní, Santa Cruz. Las otras dos recibieron medidas sustitutivas, después de una audiencia cautelar realizada ayer, según reporte de Brújula Digital. Los sindicados fueron aprehendidos el sábado 12 de diciembre durante el operativo policial que despejó la carretera Santa Cruz-Cochabamba, bloqueada durante casi…",
-   "fecha": "2026-12-14T13:13:24+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/un-exfiscal-y-tres-polic%C3%ADas-son-denunciados-de-armar-un-caso-con-informaci%C3%B3n-%E2%80%9Can%C3%B3nima%E2%80%9D",
-   "titulo": "Un exfiscal y tres policías son denunciados de armar un caso con información “anónima”",
-   "resumen": "Una supuesta denuncia “anónima” que no habría ingresado por los canales oficiales, informes policiales con datos cuestionados y actuaciones fiscales sin una asignación formal son algunos de los indicios presentados contra un exfiscal y tres funcionarios policiales, una teniente coronel y dos oficiales, sindicados de presuntamente armar un proceso por legitimación de ganancias ilícitas para extorsionar a sus víctimas, en este caso, a la familia…",
-   "fecha": "2026-12-14T11:45:10+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-anuncia-nuevos-allanamientos-nivel-nacional-por-el-caso-mariaca-esposa-del",
-   "titulo": "Fiscalía anuncia nuevos allanamientos a nivel nacional por el caso Mariaca; esposa del exfiscal debe declarar",
-   "resumen": "El Ministerio Público anunció que realizará nuevos allanamientos y otros actos investigativos a nivel nacional por el denominado caso Mariaca. El fiscal departamental de La Paz, Gabriel Quiroga, informó el viernes que varias personas serán convocadas a declarar, entre ellas la esposa del exfiscal general del Estado, Róger Mariaca, cuya comparecencia fue suspendida anteriormente por cuestiones procesales.",
-   "fecha": "2026-12-13T13:15:59+00:00",
-   "medio": "Erbol"
   }
  ]
 }
