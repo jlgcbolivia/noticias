@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T23:27:17.490669+00:00",
+ "actualizado": "2026-12-16T01:22:04.190421+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -9,11 +9,235 @@
   "ABI": 0,
   "eju.tv": 4,
   "Erbol": 20,
-  "Oxígeno": 0,
-  "Otro Kanal": 2,
+  "Oxígeno": 10,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/cuando-sera-tratada-la-ley-de-inversiones-en-el-senado-el-proyecto-esta-en-comision-HH25550135",
+   "titulo": "¿Cuándo será tratada la Ley de Inversiones en el Senado? El proyecto está en comisión",
+   "resumen": "En caso que se incluya eliminar el Impuesto a las Grandes Fortunas, el proyecto de Ley de Inversiones tendrá que retornar a Diputados, señaló la Rosalva Rome...",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/diputados-comision-aprueba-con-modificaciones-el-proyecto-de-ley-para-elegir-al-fiscal-general-IG25548110",
+   "titulo": "Diputados: Comisión aprueba con modificaciones el proyecto de ley para elegir al Fiscal General",
+   "resumen": "El presidente de la Comisión de Justicia Plural, Manolo Rojas, informó que el proyecto fue aprobado con cuatro modificaciones y establece que solo 10 postula...",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-aprueba-en-grande-proyecto-de-ley-para-impulsar-el-financiamiento-climatico-y-la-biodiversidad-EG25549591",
+   "titulo": "Senado aprueba en grande proyecto de ley para impulsar el “financiamiento climático y la biodiversidad”",
+   "resumen": "La iniciativa busca facilitar el acceso a recursos internacionales, promover inversiones extranjeras y permitir la participación de Bolivia en mercados de ca...",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/ante-viaje-de-lara-a-eeuu-avila-anuncia-que-convocara-a-la-alp-para-definir-la-comision-del-receso-legislativo-LG25549424",
+   "titulo": "Ante viaje de Lara a EEUU, Ávila anuncia que convocará a la ALP para definir la comisión del receso legislativo",
+   "resumen": "“Hay un receso que es obligatorio a fin de año”, señaló Diego Ávila, presidente de la Cámara de Senadores, que anunció que convocará a la Asamblea Legislativ...",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/doria-medina-sobre-ley-de-inversiones-si-no-hay-un-acuerdo-esa-ley-no-va-a-ayudar-va-a-perjudicar-LG25548434",
+   "titulo": "Doria Medina sobre Ley de Inversiones: “Si no hay un acuerdo, esa ley no va a ayudar, va a perjudicar”",
+   "resumen": "Doria Medina cuestionó que se cierre una nueva gestión sin designar embajadores en los principales países del mundo, sin leyes estructurales, sin reordenar l...",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/que-es-lo-que-dijo-rodrigo-paz-sobre-la-guardia-departamental-crucena-BG25547677",
+   "titulo": "¿Qué es lo que dijo Rodrigo Paz sobre la Guardia Departamental Cruceña?",
+   "resumen": "La Ley de la creación de la Guardia Departamental fue aprobada este lunes por la Asamblea Legislativa Departamental de Santa Cruz y pasó al gobernador para s...",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-dice-al-g20-que-eeuu-rechaza-totalmente-la-regulacion-mundial-de-la-ia-BG25548944",
+   "titulo": "Trump dice al G20 que EEUU “rechaza totalmente” la regulación mundial de la IA",
+   "resumen": "El mandatario estadounidense favorece un enfoque poco intervencionista en la regulación de la IA, a la que denomina “súper inteligencia”",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/imane-khelif-gana-por-nocaut-tecnico-en-su-primer-combate-de-boxeo-profesional-PG25548979",
+   "titulo": "Imane Khelif gana por nocaut técnico en su primer combate de boxeo profesional",
+   "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat, en su primer combate como profesional. Durante una velada “Ella está de regreso” en la Maison de la Mutualité, recint...",
+   "fecha": "2026-12-16T01:22:04.190421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/caso-fondioc-reactivan-investigacion-10-proyectos-productivos_1797383719",
+   "titulo": "Caso Fondioc: reactivan investigación de 10 proyectos productivos",
+   "resumen": "El fiscal Miguel Cardozo informó que se secuestró documentación relacionada con 10 proyectos que forman parte de la investigación actual, debido a que la anterior comisión de fiscales “no ha entrado al fondo de la investigación”",
+   "fecha": "2026-12-16T01:15:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/manuel-baptista-asume-presidencia-consejo-mientras-spencer-carcel/202612152114351000566.html",
+   "titulo": "Manuel Baptista asume la presidencia del Consejo mientras Spencer está en la cárcel",
+   "resumen": "El cambio se produce a pocas semanas de que Gabriela Paula Araoz López, actual consejera suplente, deba asumir la titularidad en enero, como parte de la transición institucional ya definida.",
+   "fecha": "2026-12-16T01:14:35+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/caso-fondo-indigena-arce-participa-de-la-inspeccion-ocular-y-reitera-que-el-no-formo-parte-del-directorio/?utm_source=rss&utm_medium=rss&utm_campaign=caso-fondo-indigena-arce-participa-de-la-inspeccion-ocular-y-reitera-que-el-no-formo-parte-del-directorio",
+   "titulo": "Caso Fondo Indígena: Arce participa de la inspección ocular y reitera que él no formó parte del Directorio",
+   "resumen": "El expresidente del Estado, Luis Arce, salió de la clínica en la que recibe atención médica para participar de la inspección ocular del caso Fondo Indígena. También formó parte la… The post Caso Fondo Indígena: Arce participa de la inspección ocular y reitera que él no formó parte del Directorio first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T01:01:56+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/presentan-nueva-propuesta-de-ley-de-muerte-digna-y-eutanasia-en-homenaje-aldrin-ichuta",
+   "titulo": "Presentan nueva propuesta de ley de muerte digna y eutanasia en homenaje a Aldrin Ichuta",
+   "resumen": "El diputado Diego Brañez informó que representantes de distintas fuerzas políticas presentaron una nueva propuesta de Ley de Cuidados Paliativos, Muerte Digna y Eutanasia, que llevará el nombre de Aldrin Ichuta, el joven que impulsó esta iniciativa mientras padecía cáncer y falleció el pasado 16 de noviembre.",
+   "fecha": "2026-12-16T01:00:49+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/200-liberados-indulto-delcy-rodriguez-venezuela-confirma-ong-foro-penal_1797382234",
+   "titulo": "Más de 200 liberados tras indulto de Delcy Rodríguez en Venezuela, confirma ONG Foro Penal",
+   "resumen": "En una lista, publicada por el director vicepresidente de la ONG, Gonzalo Himiob, actualizada hasta las 18:25 hora local (22:25 GMT), figuran nombres como Jorge Alayeto Bigott, un comerciante venezolano con nacionalidad española que fue detenido en agosto de 2017, acusado de participar en el asalto al fuerte militar Paramacay",
+   "fecha": "2026-12-16T00:50:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/trump-indultos-venezuela-nadie-pensaba-fuese-posible_1797382060",
+   "titulo": "Trump, sobre los indultos en Venezuela: \"Nadie pensaba que fuese posible\"",
+   "resumen": "Delcy Rodríguez anunció el lunes \"el indulto más grande de la historia\" de Venezuela, que alcanzará a un millar de personas procesadas por el \"conflicto político\" en el país, incluidos 300 presos",
+   "fecha": "2026-12-16T00:47:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/robor%C3%A9-denuncian-desmonte-de-dos-mil-hect%C3%A1reas-m%C3%A1s-de-la-mitad-%E2%80%9Csin-autorizaci%C3%B3n",
+   "titulo": "Roboré: denuncian desmonte de dos mil hectáreas, más de la mitad “sin autorización conocida”",
+   "resumen": "La Región Alrededor de dos mil hectáreas de bosque se desmontaron en 2026 en la zona de uso forestal del municipio de Roboré, al sureste de Santa Cruz, y el 55 por ciento de esa cifra no tiene ninguna autorización de desmonte conocida, según la “Denuncia pública: Deforestación 2026 en la zona de uso forestal del municipio de Roboré”, presentada por el Movimiento en Defensa del Valle de Tucabaca y Defensores de los Recursos Naturales de Roboré.",
+   "fecha": "2026-12-16T00:45:12+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/lluvias-no-dan-tregua-paraguay-suben-18-fallecidos-fenomeno-nino_1797381778",
+   "titulo": "Las lluvias no dan tregua a Paraguay y suben a 18 los fallecidos por el fenómeno El Niño",
+   "resumen": "El gobernador del departamento de Amambay (norte), Juan Acosta, confirmó al medio ABC TV la muerte de una mujer de la comunidad indígena Itá Jeguaka, que fue arrastrada por un alud de tierra provocado por las lluvias que caen desde anoche en la región",
+   "fecha": "2026-12-16T00:42:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/tras-la-cumbre-del-g20-donald-trump-recibe-a-xi-jinping-con-la-agenda-centrada-en-salvaguardas-para-la-inteligencia-artificial-y-la-tregua-comercial/",
+   "titulo": "Tras la cumbre del G20: Donald Trump recibe a Xi Jinping con la agenda centrada en salvaguardas para la inteligencia artificial y la tregua comercial",
+   "resumen": "Los presidentes de Estados Unidos y China también dialogarán sobre el futuro de la tregua comercial tras dos jornadas de divisiones entre socios estadounidenses",
+   "fecha": "2026-12-16T00:25:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/no-hay-movimiento-adicional-la-fbf-libera-los-audios-del-var-y-dice-fue-correcto-no-cobrar-penal-para-bolivar/?utm_source=rss&utm_medium=rss&utm_campaign=no-hay-movimiento-adicional-la-fbf-libera-los-audios-del-var-y-dice-fue-correcto-no-cobrar-penal-para-bolivar",
+   "titulo": "“No hay movimiento adicional”: LA FBF libera los audios del VAR y dice fue correcto no cobrar penal para Bolívar",
+   "resumen": "La Federación Boliviana de Fútbol (FBF) liberó los audios del VAR de la última fecha y calificó de “decisión correcta” las tres decisiones arbitrales más importantes tomadas por Ivo Méndez… The post “No hay movimiento adicional”: LA FBF libera los audios del VAR y dice fue correcto no cobrar penal para Bolívar first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-16T00:24:42+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/seran-guardabosques-paz-pregunta-alcance-guardia-autonomica-santa-cruz_1797380588",
+   "titulo": "¿Serán guardabosques?: Paz pregunta por el alcance de la guardia autonómica de Santa Cruz",
+   "resumen": "El mandatario dijo desconocer las atribuciones de la iniciativa cruceña, pidió dejar de lado los intereses políticos y admitió que existen regiones del país donde el Estado no ejerce plenamente su soberanía.",
+   "fecha": "2026-12-16T00:23:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/trump-revelo-que-respaldo-el-regreso-de-huang-a-nvidia-para-evitar-una-crisis-bursatil-como-la-de-2008/",
+   "titulo": "Trump reveló que respaldó el regreso de Huang a Nvidia para evitar una crisis bursátil como la de 2008",
+   "resumen": "El presidente, que declaró millones de dólares en acciones del fabricante de chips, defiende al ejecutivo el día en que la pérdida de la compañía desde octubre llegó al 50%. El secretario de Comercio declara el jueves en el Senado por las exportaciones a China",
+   "fecha": "2026-12-16T00:18:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-defensa-de-dos-acusados-en-florida-pidio-bloquear-la-pena-de-muerte-automatica-por-inconstitucional/",
+   "titulo": "La defensa de dos acusados en Florida pidió bloquear la pena de muerte automática por inconstitucional",
+   "resumen": "Abogados sostienen que esta norma impide valorar circunstancias individuales y contradice precedentes constitucionales; juez R. Anthony Salem deberá analizar argumentos, respuesta estatal llegará 4 enero",
+   "fecha": "2026-12-16T00:14:42+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/manuel-baptista-asume-la-presidencia-del-consejo-mientras-spencer-est%C3%A1-en-la-c%C3%A1rcel",
+   "titulo": "Manuel Baptista asume la presidencia del Consejo mientras Spencer está en la cárcel",
+   "resumen": "Iván Ramos - Periodismo Que Cuenta Manuel Baptista asumió temporalmente la Presidencia del Consejo de la Magistratura tras la detención preventiva de Carlos Spencer por 180 días. El cambio se produce a pocas semanas de que Gabriela Paula Araoz López, actual consejera suplente, deba asumir la titularidad en enero, como parte de la transición institucional ya definida. El decano Manuel Baptista Espinoza quedó al frente del Consejo de la…",
+   "fecha": "2026-12-16T00:04:06+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/alertan-posibles-desbordes-rios-ichilo-yapacani-piden-comunarios-precaucion_1797379394",
+   "titulo": "Alertan posibles desbordes en ríos Ichilo y Yapacaní, piden a comunarios precaución",
+   "resumen": "Ambos ríos superaron su nivel normal ante las persistentes lluvias. Piden a los comunarios suspender toda actividad cerca a estos afluentes para evitar tragedias",
+   "fecha": "2026-12-16T00:03:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/nino-sobrevivio-ataque-armado-san-matias-sale-terapia-intensiva_1797379226",
+   "titulo": "Niño que sobrevivió a un ataque armado en San Matías sale de terapia intensiva",
+   "resumen": "Su padre fue asesinado en un ataque atribuido a sicarios. En otro hecho violento murió un hombre de 80 años. La Policía y la Fiscalía investigan ambos crímenes.",
+   "fecha": "2026-12-16T00:00:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/caso-motacucito-danilo-confirma-ira-ministerio-publico-este-jueves_1797379225",
+   "titulo": "Caso Motacucito: Danilo Drakic confirma que irá ante el Ministerio Público este jueves",
+   "resumen": "Danilo Drakic y José Luis Ortiz, los dos investigadores responsables del hallazgo de fósiles con casi 600 millones de años enfrentan un proceso abierto por la Alcaldía de Puerto Suárez",
+   "fecha": "2026-12-16T00:00:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/chuquisaca/magistratura-despide-funcionarios-confianza-carlos-spencer_1797379097",
+   "titulo": "Magistratura despide a funcionarios de confianza de Carlos Spencer",
+   "resumen": "El presidente temporal, Julio Baptista, confirmó la desvinculación y reasignación de funcionarios nombrados durante la gestión de Carlos Spencer, con el argumento de garantizar la continuidad institucional",
+   "fecha": "2026-12-15T23:58:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/victimas-fraudes-digitales-podran-recuperar-dinero-dice-asoban/202612151946361000564.html",
+   "titulo": "¿Víctimas de fraudes digitales podrán recuperar su dinero?, esto dice Asoban",
+   "resumen": "Desde Asoban se informó que las víctimas de fraudes digitales que cuenten con un seguro bancario podrán realizar los trámites correspondientes para encontrar las vías y recuperar el dinero perdido.",
+   "fecha": "2026-12-15T23:46:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/tras-ser-imputado-arias-pide-a-dockweiler-dejar-el-odio-y-afirma-que-se-defendera-sin-irse-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=tras-ser-imputado-arias-pide-a-dockweiler-dejar-el-odio-y-afirma-que-se-defendera-sin-irse-de-la-paz",
+   "titulo": "Tras ser imputado, Arias pide a Dockweiler “dejar el odio” y afirma que se defenderá sin irse de La Paz",
+   "resumen": "Tras conocerse que fue imputado por los delitos de incumplimiento de deberes y contratos lesivos al Estado, el exalcalde de La Paz, Iván Arias, negó que durante su gestión se… The post Tras ser imputado, Arias pide a Dockweiler “dejar el odio” y afirma que se defenderá sin irse de La Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T23:45:47+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/beni/beni-asesinan-brasileno-dos-disparos-cabeza-san-joaquin_1797378043",
+   "titulo": "Beni: asesinan a un brasileño con dos disparos en la cabeza en San Joaquín",
+   "resumen": "La Fiscalía del Beni inició una investigación para esclarecer el crimen del brasileño de 35 años, cuyo cuerpo fue encontrado en inmediaciones de la avenida Circunvalación",
+   "fecha": "2026-12-15T23:40:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senadora-revela-que-estafaron-qr-carcel-palmasola/202612151939401000562.html",
+   "titulo": "Senadora revela que la estafaron con un QR desde la cárcel de Palmasola",
+   "resumen": "La legisladora relató que encontró en Facebook un anuncio de venta de celulares y decidió realizar un pago anticipado de 3.500 bolivianos, equivalente al 50% del precio del equipo que pretendía comprar.",
+   "fecha": "2026-12-15T23:39:40+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/paz-sobre-la-guardia-cruce%C3%B1a-%E2%80%9C%C2%BFser%C3%A1n-guardabosques-%C2%BF-qu%C3%A9-se-van-dedicar-desconozco%E2%80%9D",
+   "titulo": "Paz sobre la Guardia Cruceña: “¿Serán guardabosques? ¿A qué se van a dedicar? Desconozco”",
+   "resumen": "El presidente Rodrigo Paz afirmó que desconoce las funciones que cumplirá la Guardia Cruceña, cuya ley de creación fue aprobada el lunes por la Asamblea Legislativa Departamental de Santa Cruz, y expresó dudas sobre las tareas que tendrá esta entidad. “Desconozco el formato. La Constitución solo manda a la Policía Nacional para armamento y a las Fuerzas Armadas. No sé, ¿serán guardabosques?, ¿a qué se van a dedicar? No lo sé, desconozco”,…",
+   "fecha": "2026-12-15T23:31:37+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/senado-anuncia-sesion-legislativa-jueves-tratara-receso-parlamentario_1797377434",
+   "titulo": "Senado anuncia sesión legislativa para el jueves en la que se tratará el receso parlamentario",
+   "resumen": "El presidente del Senado, Diego Ávila, anunció la convocatoria para tratar el receso parlamentario, en cumplimiento de los artículos 153 y 154 de la Constitución Política del Estado",
+   "fecha": "2026-12-15T23:30:34+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/sale-a-la-luz-video-de-la-camara-trasera-de-la-cybertruck-del-empresario-rafael-paz-aguilera-HG25545741",
    "titulo": "Sale a la luz video de la cámara trasera de la Cybertruck del empresario Rafael Paz Aguilera",
@@ -71,11 +295,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://oxigeno.bo/manuel-baptista-asume-la-presidencia-temporal-del-consejo-de-la-magistratura-tras-la-detencion-de-carlos-spencer/?utm_source=rss&utm_medium=rss&utm_campaign=manuel-baptista-asume-la-presidencia-temporal-del-consejo-de-la-magistratura-tras-la-detencion-de-carlos-spencer",
+   "titulo": "Manuel Baptista asume la presidencia temporal del Consejo de la Magistratura tras la detención de Carlos Spencer",
+   "resumen": "La tarde de este martes, el pleno del Consejo de la Magistratura eligió a Manuel Baptista como su nuevo Presidente temporal. Baptista asume la presidencia en reemplazo de Carlos Spencer,… The post Manuel Baptista asume la presidencia temporal del Consejo de la Magistratura tras la detención de Carlos Spencer first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T23:23:04+00:00",
+   "medio": "Oxígeno"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/15/inteligencia-artificial-china-rusia-y-acuerdos-comerciales-las-claves-de-la-conferencia-de-prensa-de-trump-tras-la-cumbre-del-g20/",
    "titulo": "Inteligencia artificial, China, Rusia y acuerdos comerciales: las claves de la conferencia de prensa de Trump tras la cumbre del G20",
    "resumen": "Durante la conferencia final del G20, el mandatario sostuvo que busca un entendimiento entre Moscú y Kiev, respondió a los cuestionamientos sobre su postura y aseguró que trabaja para lograr la paz",
    "fecha": "2026-12-15T23:19:41+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/cofundador-anthropic-asegura-comenzo-singularidad-etapa-seres-humanos-no-pueden-seguir-ritmo-ia_1797376554",
+   "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+   "resumen": "La singularidad —un momento hipotético en el que la tecnología se vuelve más inteligente que los seres humanos— ha llegado, según Jack Clark, cofundador británico del gigante de la inteligencia artificial Anthropic.",
+   "fecha": "2026-12-15T23:15:54+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/chuquisaca-reportan-600-familias-afectadas-granizada-alcala_1797376360",
@@ -97,6 +335,13 @@
    "resumen": "La senadora Claudia Mallón, representante de Cochabamba, reveló que fue víctima de una estafa de 3.500 bolivianos mediante un código QR que, según sus averiguaciones, habría sido generado desde la cárcel de Palmasola, en Santa Cruz. La legisladora relató que encontró en Facebook un anuncio de venta de celulares y decidió realizar un pago anticipado de 3.500 bolivianos, equivalente al 50% del precio del equipo que pretendía comprar. Mallón…",
    "fecha": "2026-12-15T23:06:42+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/presidente-de-diputados-asegura-que-esta-semana-se-tratara-el-pge-y-la-ley-para-la-eleccion-del-fiscal-general/?utm_source=rss&utm_medium=rss&utm_campaign=presidente-de-diputados-asegura-que-esta-semana-se-tratara-el-pge-y-la-ley-para-la-eleccion-del-fiscal-general",
+   "titulo": "Presidente de Diputados asegura que esta semana se tratará el PGE y la Ley para la elección del Fiscal General",
+   "resumen": "El presidente de la Cámara de Diputados, Roberto Julio Castro Salazar, informó que el tratamiento del Proyecto de Ley del Presupuesto General del Estado (PGE) y la normativa que establece… The post Presidente de Diputados asegura que esta semana se tratará el PGE y la Ley para la elección del Fiscal General first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T23:03:41+00:00",
+   "medio": "Oxígeno"
   },
   {
    "url": "https://eldeber.com.bo/pais/hablaron-gobernador-cruceno-presidente-bid_1797374939",
@@ -209,6 +454,13 @@
    "resumen": "La gestión fue realizada por el presidente de la FAM y alcalde de Tarija, para sustituir la matriz energética del servicio público de transporte",
    "fecha": "2026-12-15T21:56:44+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/estafas-digitales-asoban-afirma-que-son-casos-aislados-y-pide-prevencion-y-responsabilidad-a-los-usuarios/?utm_source=rss&utm_medium=rss&utm_campaign=estafas-digitales-asoban-afirma-que-son-casos-aislados-y-pide-prevencion-y-responsabilidad-a-los-usuarios",
+   "titulo": "Estafas digitales: Asoban afirma que son casos “aislados” y pide prevención y responsabilidad a los usuarios",
+   "resumen": "La Asociación de Bancos Privados de Bolivia (Asoban) se refirió este martes a los casos de estafas digitales que se presentan en el país y afirmó que se trata de… The post Estafas digitales: Asoban afirma que son casos “aislados” y pide prevención y responsabilidad a los usuarios first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-15T21:52:26+00:00",
+   "medio": "Oxígeno"
   },
   {
    "url": "https://eldeber.com.bo/economia/parlamentarios-presentan-ley-corta-diputados-eliminar-impuesto-grandes-fortunas_1797371505",
@@ -2959,13 +3211,6 @@
    "titulo": "Fiscalía anuncia nuevos allanamientos a nivel nacional por el caso Mariaca; esposa del exfiscal debe declarar",
    "resumen": "El Ministerio Público anunció que realizará nuevos allanamientos y otros actos investigativos a nivel nacional por el denominado caso Mariaca. El fiscal departamental de La Paz, Gabriel Quiroga, informó el viernes que varias personas serán convocadas a declarar, entre ellas la esposa del exfiscal general del Estado, Róger Mariaca, cuya comparecencia fue suspendida anteriormente por cuestiones procesales.",
    "fecha": "2026-12-13T13:15:59+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/paz-reconoce-que-hay-bolivianos-decepcionados-pero-pide-sus-afines-dar-la-cara",
-   "titulo": "Paz reconoce que hay bolivianos \"decepcionados\", pero pide a sus afines \"dar la cara\"",
-   "resumen": "El presidente Rodrigo Paz reconoció este sábado que hay bolivianos decepcionados con el Gobierno, en el marco de la evaluación del primer año de gestión realizado en el \"Encuentro Por Bolivia\" donde reunió a ministros, viceministros, parlamentarios, autoridades departamentales, municipales y sectores sociales. No obstante, ante esta situación, el primer mandatario llamó a los funcionarios afines a dar la cara. \"Hay que reconocer, no siempre…",
-   "fecha": "2026-12-13T01:10:05+00:00",
    "medio": "Erbol"
   }
  ]
