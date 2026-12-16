@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T11:52:48.773184+00:00",
+ "actualizado": "2026-12-16T13:00:13.389535+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,136 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/la-anulacion-del-impuesto-a-las-fortunas-esta-en-manos-de-diputados-esto-dice-la-constitucion-LH25555295",
+   "titulo": "La anulación del impuesto a las fortunas está en manos de Diputados: Esto dice la Constitución",
+   "resumen": "El presidente de la Cámara de Senadores, Diego Ávila, informó el martes que el Gobierno envió a la Asamblea Legislativa Plurinacional un proyecto de ley que ...",
+   "fecha": "2026-12-16T13:00:13.389535+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/exdirector-de-la-felcc-ataque-contra-rafael-paz-fue-un-intento-de-secuestro-de-su-hija-y-no-un-atentado-contra-el-MH25555458",
+   "titulo": "Exdirector de la Felcc: Ataque contra Rafael Paz fue un intento de secuestro de su hija y no un atentado contra él",
+   "resumen": "Juan Carlos Ramos afirmó que el grupo falló en su planificación, no consideró el blindaje del vehículo y que, de haberse concretado, habría sido el noveno se...",
+   "fecha": "2026-12-16T13:00:13.389535+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/un-departamento-suspende-su-receso-legislativo-por-emergencia-aqui-te-decimos-cual-y-por-que-FH25556452",
+   "titulo": "¿Un departamento suspende su receso legislativo por emergencia? Aquí te decimos cuál y por qué",
+   "resumen": "El receso estaba programado originalmente del 28 de diciembre al 11 de enero. Aguardan el desembolso de recursos destinados al Sedcam y fondos para atender d...",
+   "fecha": "2026-12-16T13:00:13.389535+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/arrestan-a-21-personas-en-operativo-conjunto-en-el-mercado-los-pozos-y-el-parque-el-arenal-BH25555433",
+   "titulo": "Arrestan a 21 personas en operativo conjunto en el mercado Los Pozos y el Parque El Arenal",
+   "resumen": "Los infractores cumplirán ocho horas de arresto tras ser sorprendidos portando sustancias controladas; las autoridades anunciaron que los controles serán con...",
+   "fecha": "2026-12-16T13:00:13.389535+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/listo-para-avengers-doomsday-esto-es-lo-que-debes-saber-antes-de-ver-la-nueva-entrega-MH25555933",
+   "titulo": "¿Listo para Avengers: Doomsday?: Esto es lo que debes saber antes de ver la nueva entrega",
+   "resumen": "La nueva apuesta de Marvel Studios llegará a los cines este 17 de diciembre y los fanáticos deben saber algunos conceptos para entender el conflicto",
+   "fecha": "2026-12-16T13:00:13.389535+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/oficial-fifa-aumenta-cupos-de-repechaje-y-sudamerica-puede-tener-hasta-ocho-selecciones-en-el-mundial-2030-OH25555913",
+   "titulo": "Oficial: FIFA aumenta cupos de repechaje y Sudamérica puede tener hasta ocho selecciones en el Mundial 2030",
+   "resumen": "“¡Histórico para el fútbol sudamericano! Sudamérica podría tener hasta ocho selecciones en la Copa Mundial de la FIFA 2030”, informó el presidente de la Conmebol, Alejandro Domínguez. En la última eliminatoria al Mundial 2026, Bolivia se clasificó al repechaje en Sudamérica, un antecedente que ilusi...",
+   "fecha": "2026-12-16T13:00:13.389535+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/refuerzan-operativos-policiales-en-santa-cruz-y-oruro-con-apoyo-de-las-ffaa-ante-hechos-de",
+   "titulo": "Refuerzan operativos policiales en Santa Cruz y Oruro con apoyo de las FFAA ante hechos de violencia",
+   "resumen": "La Policía y las Fuerzas Armadas reforzaron sus operativos en Santa Cruz y Oruro ante los recientes hechos de violencia. En Challapata se activó un plan conjunto con aproximadamente 115 efectivos policiales, mientras que en Santa Cruz se desplegó el 100% de la capacidad operativa del Comando Departamental. “Como Estado no dejaremos un solo centímetro al narcoterrorismo y al narcotráfico para que traigan dolor y luto a nuestro país”, afirmó el…",
+   "fecha": "2026-12-16T12:56:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/expulsan-mujer-condenada-16-anos-prision-brasil-lavado-activos-vinculos-pcc_1797425182",
+   "titulo": "Expulsan a una mujer condenada a 16 años de prisión en Brasil por lavado de activos y vínculos con el PCC",
+   "resumen": "La brasileña es pareja de un integrante de la facción criminal del PCC. Fue capturada en Santa Cruz y expulsada tras verificarse su notificación roja en Interpol",
+   "fecha": "2026-12-16T12:46:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/eeuu-condena-a-empresario-a-ocho-anos-de-prision-por-defraudar-a-medicare-y-medi-cal-debera-restituir-usd-615-millones/",
+   "titulo": "EEUU condena a empresario a ocho años de prisión por defraudar a Medicare y Medi-Cal: deberá restituir USD 61,5 millones",
+   "resumen": "Dueño de un laboratorio de Los Ángeles, pagó a intermediarios por muestras de pruebas de COVID obtenidas con identidades robadas y presentó una declaración de impuestos falsa",
+   "fecha": "2026-12-16T12:44:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/detienen-a-exasesor-del-departamento-de-estado-de-estados-unidos-acusado-de-robar-datos-de-visas-y-pasaportes/",
+   "titulo": "Detienen a exasesor del Departamento de Estado de Estados Unidos acusado de robar datos de visas y pasaportes",
+   "resumen": "Joseph Rittenhouse, asesor sénior de la Oficina de Asuntos Consulares, quedó arrestado el 9 de diciembre y enfrenta un cargo por sustracción de registros de la Base de Datos Consular Consolidada",
+   "fecha": "2026-12-16T12:43:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/bolivia-tendra-oportunidades-llegar-mundial-2030-sudamerica-contara-seis-cupos-directos-dos-repechaje_1797424825",
+   "titulo": "Bolivia tendrá más oportunidades de llegar al Mundial 2030: Sudamérica contará con seis cupos directos y dos de repechaje",
+   "resumen": "La FIFA aprobó seis plazas directas para Sudamérica, tres de ellas destinadas a los países anfitriones, además de dos posibles boletos mediante el repechaje intercontinental. El nuevo escenario alimenta la ilusión de Bolivia, que buscará poner fin a 36 años de ausencia en una Copa del Mundo y volver a la máxima cita del fútbol en 2030.",
+   "fecha": "2026-12-16T12:40:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/dos-jovenes-menonitas-marcan-hito-convertirse-primeras-bachilleres-colonia_1797423630",
+   "titulo": "Dos jóvenes menonitas marcan un hito al convertirse en las primeras bachilleres de su colonia",
+   "resumen": "Ambas estudiantes se convirtieron en las primeras bachilleres de la Unidad Educativa Esperanza Viva Campo 7, en el municipio de Pailón.",
+   "fecha": "2026-12-16T12:20:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/hallan-restos-de-28-personas-dentro-de-un-camion-de-mudanzas-robado-en-california/",
+   "titulo": "Hallan restos de 28 personas dentro de un camión de mudanzas robado en California",
+   "resumen": "La policía de Torrance encontró 15 cuerpos y 13 urnas con cenizas en un vehículo U-Haul abandonado. La Oficina del Médico Forense de Los Ángeles investiga el origen del cargamento para identificar a los fallecidos y notificar a sus familiares",
+   "fecha": "2026-12-16T12:19:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/un-avion-de-delta-con-199-pasajeros-descendio-de-emergencia-en-florida-tras-caer-las-mascaras-de-oxigeno/",
+   "titulo": "Un avión de Delta con 199 pasajeros descendió de emergencia en Florida tras caer las máscaras de oxígeno",
+   "resumen": "La aeronave cubría la ruta entre Fort Lauderdale y Atlanta cuando descendió hacia Jacksonville; la FAA investigará el incidente y no se informaron heridos por el momento",
+   "fecha": "2026-12-16T12:11:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/16/condenaron-a-prision-perpetua-a-un-miembro-de-la-pandilla-ms-13-por-dos-asesinatos-en-un-bosque-de-los-angeles/",
+   "titulo": "Condenaron a prisión perpetua a un miembro de la pandilla MS-13 por dos asesinatos en un bosque de Los Ángeles",
+   "resumen": "El fallo del juez Stanley Blumenfeld Jr. siguió a un proceso de 17 días, en el que el acusado fue hallado responsable de conspiración criminal organizada y homicidios vinculados al grupo callejero",
+   "fecha": "2026-12-16T12:05:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-martes-15-de-diciembre-de-2026%f0%9f%94%b4-2/",
+   "titulo": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴",
+   "resumen": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
+   "fecha": "2026-12-16T12:05:01+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/funcionarios-confianza-spencer-fueron-destituidos-consejo-magistratura_1797422520",
+   "titulo": "Los funcionarios de confianza de Spencer fueron destituidos en el Consejo de la Magistratura",
+   "resumen": "La determinación fue asumida en sesión de Sala Plena con el quórum mínimo de dos consejeros, conformado por el decano en ejercicio de la presidencia Manuel Baptista y su colega consejera Gabriela Paula Araoz.",
+   "fecha": "2026-12-16T12:02:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/dolar-flexible-sigue-baja-asi-cotiza-este-miercoles-bolivia_1797422434",
+   "titulo": "El dólar flexible sigue a la baja: así se cotiza este miércoles en Bolivia",
+   "resumen": "La cotización flexible retrocedió cuatro centavos respecto al martes y acumula una caída de 27 centavos desde el 8 de diciembre.",
+   "fecha": "2026-12-16T12:00:34+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/policia-despliega-el-100-de-su-personal-drones-y-apoyo-aereo-para-frenar-la-delincuencia-en-santa-cruz-DH25554676",
    "titulo": "Policía despliega el 100% de su personal, drones y apoyo aéreo para frenar la delincuencia en Santa Cruz",
@@ -31,7 +157,7 @@
   {
    "url": "https://eldeber.com.bo/la-paz/arce-cumple-ano-prision-sombra-fondo-indigena-26-j_1797421706",
    "titulo": "Arce cumple un año en prisión bajo la sombra del Fondo Indígena y el 26-J",
-   "resumen": "La última causa abierta contra Arce es por la asonada militar del 26 de junio de 2024, caso que según la Ley 044, el exmandatario debería ser sometico a un juicio de responsabilidades y no a un proceso ordinario.",
+   "resumen": "La última causa abierta contra Arce es por la asonada militar del 26 de junio de 2024, caso que según la Ley 044, el exmandatario debería ser sometido a un juicio de responsabilidades y no a un proceso ordinario.",
    "fecha": "2026-12-16T11:49:00+00:00",
    "medio": "El Deber"
   },
@@ -257,6 +383,13 @@
    "titulo": "Legisladores trabajan contrarreloj en los proyectos de ley: de inversiones y de elección del nuevo Fiscal General",
    "resumen": "La Comisión de Justicia Plural de la Cámara de Diputados aprobó, este martes, con modificaciones, el proyecto de ley de convocatoria para la selección y designación del Fiscal General del Estado",
    "fecha": "2026-12-16T02:00:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/cuba-anuncia-indulto-709-presos-navidad-plena-tension-ee-uu_1797386364",
+   "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EEUU",
+   "resumen": "El gobierno del presidente Miguel Díaz-Canel comunicó la decisión al papa León XIV como parte de las \"relaciones respetuosas y fluidas\" que mantiene con la Santa Sede, según un comunicado difundido por Granma, órgano oficial del Partido Comunista de Cuba.",
+   "fecha": "2026-12-16T01:59:24+00:00",
    "medio": "El Deber"
   },
   {
@@ -538,6 +671,13 @@
    "resumen": "El vicepresidente Edmand Lara suscribió en Miami un acuerdo con la Cámara de Comercio Latina de Estados Unidos (Camacol) para promover oportunidades de inversión y fortalecer los vínculos comerciales con Bolivia. El documento fue firmado junto al presidente de esa organización, José Luis Chi, después de un encuentro con representantes empresariales interesados en explorar proyectos en el país. Las conversaciones identificaron posibles…",
    "fecha": "2026-12-15T23:39:28+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/asamblea-debate-pge-2027-financiado-39-8-deuda-deficit-6-67_1797377812",
+   "titulo": "La Asamblea debate un PGE 2027 financiado en un 39,8% con deuda y con un déficit del 6,67%",
+   "resumen": "El proyecto presupuestario contempla Bs 133.453 millones en fuentes financieras de los recursos consolidados. De ese monto, Bs 80.106 millones corresponden a financiamiento externo y Bs 53.347 millones a otras fuentes internas.",
+   "fecha": "2026-12-15T23:36:52+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/seguridad/paz-sobre-la-guardia-cruce%C3%B1a-%E2%80%9C%C2%BFser%C3%A1n-guardabosques-%C2%BF-qu%C3%A9-se-van-dedicar-desconozco%E2%80%9D",
@@ -992,6 +1132,13 @@
    "titulo": "Líderes cívicos coinciden que la lucha continúa por la consolidación de la autonomía departamental",
    "resumen": "En conmemoración a los 20 años de la autonomía departamental en Tarija, cívicos organizan un cabildo en el centro político de la chapaca",
    "fecha": "2026-12-15T20:56:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/alla-gimnasio-dice-ciencia-creatina-rendimiento-fisico-funcion-cognitiva_1797368172",
+   "titulo": "Más allá del gimnasio: qué dice la ciencia sobre la creatina, desde el rendimiento físico hasta la función cognitiva",
+   "resumen": "Su aporte al rendimiento físico, la salud muscular y la recuperación despierta interés entre deportistas y personas que buscan mantenerse activas en distintas etapas de la vida",
+   "fecha": "2026-12-15T20:56:12+00:00",
    "medio": "El Deber"
   },
   {
@@ -3365,153 +3512,6 @@
    "titulo": "El Coach Académico IA ya inició su implementación y se integra progresivamente a UX+, la experiencia digital integral de Unifranz",
    "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} En Unifranz, la apuesta se expresa en un ecosistema digital integral que articula herramientas y servicios para estudiantes, docentes y equipos administrativos. Dentro de este entorno se integra el Coach Académico IA, que amplía las posibilidades de acompañamiento académico mediante inteligencia artificial (IA).",
    "fecha": "2026-12-14T19:02:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/el-tps-para-ciudadanos-de-libano-terminara-en-febrero-que-deben-hacer-los-727-beneficiarios-en-estados-unidos/",
-   "titulo": "El TPS para ciudadanos de Líbano terminará en febrero: qué deben hacer los 727 beneficiarios en Estados Unidos",
-   "resumen": "La protección migratoria seguirá vigente durante los próximos meses, mientras las autoridades recomiendan revisar alternativas legales y permisos laborales disponibles para cada caso individual ahora",
-   "fecha": "2026-12-14T18:57:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/nueva-york-anunciara-en-2027-su-primer-distrito-con-prioridad-peatonal/",
-   "titulo": "Nueva York anunciará en 2027 su primer distrito con prioridad peatonal",
-   "resumen": "El futuro diseño tendrá que compatibilizar la prioridad para quienes caminan con ambulancias, bomberos, transporte adaptado, proveedores, mudanzas y abastecimiento de restaurantes",
-   "fecha": "2026-12-14T18:53:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/fiu-albergo-en-miami-el-evento-tecnologico-transatlantico-mas-importante-de-la-antesala-del-g20/",
-   "titulo": "FIU albergó en Miami el evento tecnológico transatlántico más importante de la antesala del G20",
-   "resumen": "Organizado por La French Tech y el Centro Adam Smith de la universidad, el encuentro reunió a referentes de Europa y las Américas. El presidente de Francia, Emmanuel Macron, envió un video y Moishe Mana fue el entrevistado de la noche",
-   "fecha": "2026-12-14T18:51:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/cumbre-tarija-esta-marcha-bolivia-busca-ser-puente-pacifico-atlantico",
-   "titulo": "La Cumbre de Tarija está en marcha: Bolivia busca ser el puente entre el Pacífico y el Atlántico",
-   "resumen": "Los gobiernos de Bolivia, Paraguay, Uruguay y Brasil instalaron la cumbre de Urupabol en la ciudad de Tarija con el fin de lograr un acuerdo para la integración regional, en especial desde la hidrovía Paraguay-Parana. El presidente Rodrigo Paz Pereira propuso al país como el nexo entre el Pacífico y el Atlántico. El presidente Paz encabeza las reuniones junto a representantes de los países participantes.",
-   "fecha": "2026-12-14T18:27:44+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/miami-ofrece-a-los-compradores-un-poder-de-negociacion-record-pero-las-tasas-hipotecarias-todavia-complican-la-compra/",
-   "titulo": "Miami ofrece a los compradores un poder de negociación récord, pero las tasas hipotecarias todavía complican la compra",
-   "resumen": "El mercado residencial del sur de Florida atraviesa noviembre con una brecha inusual entre propietarios dispuestos a vender y familias capaces de avanzar con una operación",
-   "fecha": "2026-12-14T18:16:43+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261214/challapata-policia-incauta-42-toneladas-marihuana-que-eran-trasladadas",
-   "titulo": "Challapata: Policía incauta 4,2 toneladas de marihuana que eran trasladadas a Chile",
-   "resumen": "El comandante general de la Policía Boliviana, Adrián Alvares, informó este lunes sobre la incautación de 4.2 toneladas de marihuana que eran trasladadas desde la localidad de Challapata hacia Huari el pasado 11 de diciembre. “Se ha intervenido 42 toneladas de marihuana, es la incautación más grande del 2026 (…) se encontró en flagrancia este cargamento que estaba siendo transportado hacia el vecino país de Chile”, dijo la autoridad policial.…",
-   "fecha": "2026-12-14T18:14:41+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/cumbre-del-g20-xi-jinping-pidio-eliminar-las-trabas-al-comercio-internacional-y-cuestiono-las-politicas-proteccionistas/",
-   "titulo": "Cumbre del G20: Xi Jinping pidió eliminar las trabas al comercio internacional y cuestionó las políticas proteccionistas",
-   "resumen": "Durante su intervención en Miami, el mandatario chino defendió la cooperación entre las principales economías y reclamó estabilidad para las cadenas industriales y de suministro globales, en medio de las tensiones por los aranceles",
-   "fecha": "2026-12-14T17:58:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/cuanto-hay-que-ganar-para-vivir-comodamente-en-nueva-york-la-cifra-supera-los-usd-158000-al-ano/",
-   "titulo": "Cuánto hay que ganar para vivir cómodamente en Nueva York: la cifra supera los USD 158.000 al año",
-   "resumen": "El cálculo contempla vivienda, alimentación, transporte, actividades personales, ahorro y obligaciones financieras, aunque el desembolso real depende del barrio, el hogar y la situación tributaria",
-   "fecha": "2026-12-14T17:41:44+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/gobierno-pondera-incautaci%C3%B3n-gigante-de-cuatro-toneladas-de-marihuana-en-challapata",
-   "titulo": "Gobierno pondera \"incautación gigante\" de cuatro toneladas de marihuana en Challapata",
-   "resumen": "La Policía Boliviana incautó 4,2 toneladas de marihuana en un operativo realizado en la localidad de Challapata, en el departamento de Oruro, informó el ministro de Gobierno, Marco Antonio Oviedo, durante una conferencia de prensa en la que calificó el procedimiento como una \"incautación gigante\". Según la explicación del comandante general de la Policía Boliviana, general Adrián Álvarez, el cargamento que se encontraba en un vehículo estaba…",
-   "fecha": "2026-12-14T17:30:56+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/por-que-algunos-contribuyentes-se-mudan-de-nueva-york-y-california-a-florida-la-diferencia-entre-los-impuestos-estatales/",
-   "titulo": "Por qué algunos contribuyentes se mudan de Nueva York y California a Florida: la diferencia entre los impuestos estatales",
-   "resumen": "Los registros del IRS correspondientes al ciclo 2023-2024 muestran que el estado sureño recibió ingresos declarados equivalentes a USD 15.820 millones, mientras dos grandes jurisdicciones perdieron hogares, rentas y base fiscal",
-   "fecha": "2026-12-14T17:10:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/donald-trump-abrio-la-cumbre-del-g20-arreglaremos-el-mundo-entero-lo-convertiremos-en-un-lugar-seguro/",
-   "titulo": "Donald Trump abrió la cumbre del G20: “Arreglaremos el mundo entero, lo convertiremos en un lugar seguro”",
-   "resumen": "Durante la apertura del encuentro internacional en Miami, el anfitrión anunció acuerdos navideños de cese del fuego con Moscú para facilitar rescates de prisioneros y buscar un pronto fin a las hostilidades",
-   "fecha": "2026-12-14T17:02:43+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/educaci%C3%B3n-anuncia-programa-de-nivelaci%C3%B3n-para-estudiantes-y-capacitaci%C3%B3n-para-maestros",
-   "titulo": "Educación anuncia programa de nivelación para estudiantes y capacitación para maestros desde 2027",
-   "resumen": "El ministro de Educación, Érick Sanjinés, anunció que desde 2027 se implementarán programas de nivelación de aprendizajes para estudiantes y de actualización y capacitación para maestros, como parte de las medidas para atender las deficiencias del sistema educativo boliviano. \"Tenemos que mejorar sus capacidades de lectura, escritura y razonamiento lógico matemático\", afirmó Sanjinés al explicar que el programa de nivelación buscará que los…",
-   "fecha": "2026-12-14T17:02:17+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/cae-hombre-arana-delincuente-que-usaba-pelucas-barbas-postizas-disfraces-robar/202612141248551000488.html",
-   "titulo": "Cae “El Hombre Araña”, el delincuente que usaba pelucas, barbas postizas y disfraces para robar",
-   "resumen": "Franklin Gutiérrez fue detenido en Vinto, Cochabamba, cuando asistía al acto de egreso de su hija. Es señalado por su presunta participación en robos a departamentos en distintas regiones del país. Para evitar ser identificado, utilizaba disfraces.",
-   "fecha": "2026-12-14T16:48:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/estiman-aumento-70-delitos-informaticos-felcc-emite-recomendaciones-cuidar-cuentas-virtuales/202612141245561000487.html",
-   "titulo": "Estiman aumento de 70% en delitos informáticos; FELCC emite recomendaciones para cuidar las cuentas virtuales",
-   "resumen": "Las denuncias por delitos informáticos registraron un incremento aproximado del 70% durante el presente mes, en comparación con el anterior, reportó la Fuerza Especial de Lucha Contra el Crimen (FELCC) en La Paz. Ante esta situación, recomendó a...",
-   "fecha": "2026-12-14T16:45:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/ciberataques-impulsados-con-ia-afectaron-a-la-nasa-el-departamento-de-energia-y-casi-80-organismos-del-gobierno-estadounidense/",
-   "titulo": "Ciberataques impulsados con IA afectaron a la NASA, el Departamento de Energía y casi 80 organismos del gobierno estadounidense",
-   "resumen": "La brecha en un programa de Microsoft permitió intrusiones deliberadas en múltiples dependencias de Estados Unidos, incluyendo centros nucleares y oficinas estatales",
-   "fecha": "2026-12-14T16:45:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/tramitan-exhorto-suplicatorio-para-la-extradici%C3%B3n-de-achacollo-desde-brasil",
-   "titulo": "Tramitan exhorto suplicatorio para la extradición de Achacollo desde Brasil",
-   "resumen": "El Tribunal Departamental de Justicia (TDJ) de La Paz informó que está en trámite el exhorto suplicatorio para que, mediante la vía diplomática, sea enviado a Brasil con la finalidad de proceder con la extradición de la exministra Nemesia Achacollo, quien está procesada por el caso Fondo Indígena. El presidente del TDJ, Isaías Vargas, indicó que la solicitud fue presentada al juez de la causa. “Una vez que el juzgado de instrucción elabora los…",
-   "fecha": "2026-12-14T16:42:13+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261214/cancilleria-destaca-cuatro-beneficios-cumbre-urupabol-bolivia-produccion",
-   "titulo": "Cancillería destaca cuatro beneficios de la cumbre de Urupabol para Bolivia en producción, energía y conectividad",
-   "resumen": "El Ministerio de Relaciones Exteriores destacó que el encuentro presidencial del Grupo Urupabol traerá cuatro beneficios para Bolivia en torno a la producción, cooperación energética y conexiones. Como una de las primeras ventajas de esta reunión, está la reactivación de la Hidrovía Paraguay-Paraná, que permitirá un acceso a los mercados para la exportación del hierro del Mutún y otros productos. Un segundo punto que destacó esta cartera de…",
-   "fecha": "2026-12-14T16:13:54+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/ordenaron-repetir-el-juicio-de-un-caso-historico-sobre-abusos-sexuales-en-un-centro-de-detencion-juvenil-de-nueva-hampshire/",
-   "titulo": "Ordenaron repetir el juicio de un caso histórico sobre abusos sexuales en un centro de detención juvenil de Nueva Hampshire",
-   "resumen": "El Tribunal Supremo estatal anuló el veredicto de USD 38 millones otorgado a David Meehan y la reducción posterior a USD 475.000, al considerar incorrectas las instrucciones dadas al jurado en 2024",
-   "fecha": "2026-12-14T16:00:58+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/14/nueva-york-afronta-unas-navidades-mas-calidas-y-humedas-por-el-fenomeno-de-el-nino/",
-   "titulo": "Nueva York afronta unas Navidades más cálidas y húmedas por el fenómeno de El Niño",
-   "resumen": "El Centro de Predicción Climática estima valores térmicos superiores a los habituales en el noreste estadounidense, junto con un aumento de las precipitaciones sobre la costa atlántica durante la temporada",
-   "fecha": "2026-12-14T15:58:39+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261214/trump-llega-miami-cumbre-del-g20-promete-2-dias-muy-interesantes",
-   "titulo": "Trump llega a Miami para la cumbre del G20 y promete 2 días \"muy interesantes\"",
-   "resumen": "El presidente de EE.UU., Donald Trump, afirmó este domingo, en vísperas de la cumbre del G20 en Miami, Florida, que la mayoría de los participantes ya han llegado y anticipó que serán dos días \"muy interesantes\". Según el mandatario estadounidense, durante el encuentro se abordarán diversos temas. \"Nos vamos a centrar en la paz en lugar de la guerra, si podemos hacerlo\", declaró.",
-   "fecha": "2026-12-14T15:47:38+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/urupabol-bermejo-puerto-busch-pueden-ser-salida-mar-bolivia-plantea-alcalde-tarija/202612141106241000484.html",
-   "titulo": "Urupabol: Alcalde de Tarija plantea a Bermejo y Puerto Busch como alternativas para la salida de Bolivia al mar",
-   "resumen": "El alcalde de Tarija, Jhonny Torres, planteó impulsar los proyectos de Bermejo y Puerto Busch como alternativas de conexión de Bolivia con el océano Atlántico a través de la Hidrovía Paraguay-Paraná. Ambas iniciativas serán abordadas en la cumbre de URUPABOL y, según la autoridad, podrían transformar el desarrollo económico del país.",
-   "fecha": "2026-12-14T15:06:24+00:00",
    "medio": "Opinión"
   }
  ]
