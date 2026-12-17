@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T10:50:38.490800+00:00",
+ "actualizado": "2026-12-17T11:47:03.249230+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,116 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/este-17-de-diciembre-termina-la-prorroga-del-estado-de-excepcion-el-gobierno-anuncia-que-evaluara-la-medida-en-enero-GF25576642",
+   "titulo": "Este 17 de diciembre termina la prórroga del Estado de excepción; el Gobierno anuncia que evaluará la medida en enero",
+   "resumen": "Tras 90 días de prórroga y cerca de seis meses desde su declaratoria inicial por los bloqueos, el Estado de excepción termina este jueves en el país",
+   "fecha": "2026-12-17T11:47:03.249230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/salud/paro-de-salud-en-cochabamba-es-un-gran-perjuicio-para-la-poblacion-reclaman-pacientes-GF25576536",
+   "titulo": "Paro de salud en Cochabamba: “Es un gran perjuicio para la población”, reclaman pacientes",
+   "resumen": "Los trabajadores de Cochabamba cumplen un nuevo paro de 72 horas exigiendo el pago del bono de vacunación, lo que ha provocado un perjuicio en la atención de...",
+   "fecha": "2026-12-17T11:47:03.249230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/sin-rastros-de-los-sicarios-en-san-matias-el-temor-frena-declaraciones-y-preocupa-la-inseguridad-en-en-municipio-BF25575958",
+   "titulo": "Sin rastros de los sicarios en San Matías: el temor frena declaraciones y preocupa la inseguridad en en municipio",
+   "resumen": "El pasado domingo, dos hombres fueron asesinados y un menor de edad quedó herido de bala. No hay detenidos ni rastros de los atacantes, mientras testigos y f...",
+   "fecha": "2026-12-17T11:47:03.249230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senado-aprueba-ley-inversiones-cambios-remite-ejecutivo/202612170716271000614.html",
+   "titulo": "Senado aprueba la Ley de Inversiones sin cambios y la remite al Ejecutivo",
+   "resumen": "El Senado sancionó sin modificaciones la Ley de Inversiones, que ahora pasa al Ejecutivo para su promulgación, tras una sesión que se extendió por varias horas y en la que surgieron cuestionamientos sobre la permanencia del IGF y los incentivos tributarios.",
+   "fecha": "2026-12-17T11:16:27+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/lanzan-ley-proteccion-ninez-adolescencia-situacion-calle/202612170709441000613.html",
+   "titulo": "Lanzan la ley de protección de la niñez y adolescencia en situación de calle",
+   "resumen": "El Gobierno lanzó oficialmente la Ley 1798 de Prevención y Atención Intersectorial a Niñas, Niños y Adolescentes en Situación de Calle y en Riesgo a la Situación de Calle, que establece mecanismos de prevención, atención especializada y...",
+   "fecha": "2026-12-17T11:09:44+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-camara-de-representantes-aprueba-extender-la-ley-de-vigilancia-mas-cuestionada-de-estados-unidos/",
+   "titulo": "La Cámara de Representantes aprueba extender la ley de vigilancia más cuestionada de Estados Unidos",
+   "resumen": "Con 333 votos a favor y 88 en contra, la Sección 702 de FISA logra una prórroga de seis meses con el Senado dividido y el debate sobre privacidad aún abierto",
+   "fecha": "2026-12-17T11:06:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-piloto-con-condena-federal-desaparecio-con-una-avioneta-en-new-hampshire-y-la-policia-cree-que-huyo-de-estados-unidos/",
+   "titulo": "Un piloto con condena federal desapareció con una avioneta en New Hampshire y la policía cree que huyó de Estados Unidos",
+   "resumen": "Andrew Mahn, de 31 años, cumplía libertad supervisada por fraude de pasaporte y ciberataque; la aeronave alquilada sigue sin aparecer y el FBI participa de la investigación",
+   "fecha": "2026-12-17T11:02:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-chile-sellan-hoja-ruta-intercambio-energia-electrica_1797505204",
+   "titulo": "Bolivia y Chile sellan una hoja de ruta para el intercambio de energía eléctrica",
+   "resumen": "Los dos países avanzan hacia la interconexión eléctrica con el respaldo del BID y CAF. La ministra chilena de Energía, Ximena Rincón, reveló a EL DEBER que su país desaprovecha energía renovable equivalente al consumo de tres millones de usuarios",
+   "fecha": "2026-12-17T11:00:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/piden-aprehender-jueza-libero-cuatro-pcc_1797504980",
+   "titulo": "Piden aprehender a jueza que liberó a cuatro brasileños vinculados al PCC",
+   "resumen": "La Fiscalía cuestionó la liberación de extranjeros acusados de tráfico de armas y asociación delictuosa.",
+   "fecha": "2026-12-17T10:57:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-hombre-de-las-vegas-fue-acusado-de-un-fraude-de-usd-56-millones-al-programa-de-medicare/",
+   "titulo": "Un hombre de Las Vegas fue acusado de un fraude de USD 56 millones al programa de Medicare",
+   "resumen": "La justicia federal acusó a Dell John Navata por tramitar cobros indebidos al seguro público de salud estadounidense mediante tratamientos cutáneos inexistentes, aprovechando una ventana previa al recorte de tarifas del organismo estatal",
+   "fecha": "2026-12-17T10:54:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/fiscalia-eeuu-convocara-testigos-bolivianos-juicio-sebastian-marset_1797504830",
+   "titulo": "Fiscalía de EEUU convocará a testigos bolivianos al juicio contra Sebastián Marset",
+   "resumen": "La defensa del uruguayo rechazó acuerdos previos. El juicio comenzará el 11 de enero y puede prolongarse debido a la participación de testigos internacionales. Enfrenta cuatro cargos con el riesgo de una condena de cadena perpetua",
+   "fecha": "2026-12-17T10:53:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-ratifica-que-ejecutara-captura-evo-morales-dice-que-hara-cuando-pueda/202612170653071000609.html",
+   "titulo": "Gobierno ratifica que ejecutará la captura de Evo Morales, pero dice que se hará “cuando se pueda”",
+   "resumen": "El ministro de Gobierno, Marco Oviedo, aclaró que la aprehensión del expresidente no dependía del estado de excepción y aseguró que la decisión del Ejecutivo sigue vigente.",
+   "fecha": "2026-12-17T10:53:07+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://unitel.bo/noticias/economia/la-ley-de-inversiones-abre-la-puerta-antelo-pide-una-reglamentacion-disenada-con-el-sector-privado-EF25575643",
    "titulo": "“La Ley de Inversiones abre la puerta”: Antelo pide una reglamentación diseñada con el sector privado",
    "resumen": "Jean Pierre Antelo pide que la reglamentación se trabaje con el sector privado, con Proinversión ágil y un marco fiscal que haga que invertir en Bolivia valg...",
    "fecha": "2026-12-17T10:50:38.490800+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobierno-anuncia-control-policias-santa-cruz-demanda-plazos_1797504544",
+   "titulo": "El Gobierno anuncia más control y policías, pero Santa Cruz demanda plazos",
+   "resumen": "Autoridades nacionales y representantes de la institucionalidad cruceña acordaron reforzar la lucha contra el crimen organizado, con cambios normativos, controles fronterizos y mayor presencia policial. La próxima evaluación será el 28 de diciembre",
+   "fecha": "2026-12-17T10:49:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/estado-excepcion-concluye-jueves-continuidad-sera-evaluada-enero/202612170647461000608.html",
+   "titulo": "Estado de excepción concluye este jueves y su continuidad será evaluada en enero",
+   "resumen": "El estado de excepción concluye este jueves y el Gobierno evaluará en enero, junto con los parlamentarios, la posibilidad de retomarlo para evitar nuevos bloqueos.",
+   "fecha": "2026-12-17T10:47:46+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/produccion-agro-crece-11-5-pesar-alza-costos_1797504264",
+   "titulo": "Producción del agro crece un 11,5% a pesar de alza de costos",
+   "resumen": "La Cámara Agropecuaria el Oriente presentó su balance de gestión y destacó que en exportaciones alcanzaron en divisas ingresos hasta $us 1.619 millones",
+   "fecha": "2026-12-17T10:44:33+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/economia/cuatro-entidades-activan-campana-2-229-reclamos-fraude-digital_1797504062",
@@ -69,6 +174,13 @@
    "resumen": "La justicia federal de Florida ordenó prisión preventiva para el sospechoso de 20 años expulsado del país asiático y acusado de fabricar un artefacto explosivo casero",
    "fecha": "2026-12-17T09:55:45+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/trump-veta-ley-exigia-divulgar-documentos-epstein-minutos-antes-venciera-plazo_1797499741",
+   "titulo": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
+   "resumen": "El veto se anunció 20 minutos antes de que el proyecto se convirtiera en ley. Trump afirmó que la legislación era \"inconstitucional\" y que castigaba a los testigos que habían colaborado con las fuerzas del orden.",
+   "fecha": "2026-12-17T09:29:01+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/america/mundo/2026/12/17/dazzle-la-leona-marina-que-perdio-la-vista-y-aprendio-a-nadar-gracias-al-carino-de-sus-cuidadores/",
@@ -3401,118 +3513,6 @@
    "resumen": "El financiamiento busca garantizar el acceso al GLP mediante un bono por familia al momento de la compra. El programa prevé beneficiar a cerca de 2,1 millones de hogares",
    "fecha": "2026-12-15T20:55:41+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/dos-abogados-y-un-bufete-de-texas-fueron-acusados-de-fraude-por-reclamos-del-huracan-ida-en-luisiana/",
-   "titulo": "Dos abogados y un bufete de Texas fueron acusados de fraude por reclamos del huracán Ida en Luisiana",
-   "resumen": "Según los fiscales, enviaron al menos 856 cartas a aseguradoras en nombre de dueños de casas que nunca los contrataron. El cargo más grave prevé hasta 30 años de cárcel",
-   "fecha": "2026-12-15T20:48:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/anapo-pide-ajustar-proyecto-de-ley-para-que-inversiones-productivas-se-reconozcan-como",
-   "titulo": "Anapo pide ajustar proyecto de ley para que inversiones productivas se reconozcan como cumplimiento de la FES",
-   "resumen": "La Asociación de Productores de Oleaginosas y Trigo (Anapo) pidió a la Cámara de Senadores modificar el proyecto de Ley de Inversiones para incorporar un artículo que vaya en beneficio del sector productivo respecto a la Función Económica Social (FES). La propuesta contempla el reconocimiento de las inversiones productivas agropecuarias como parte del cumplimiento de la FES, que es requisito que condiciona la conservación del derecho propietario…",
-   "fecha": "2026-12-15T20:47:12+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261215/aprehenden-juez-riberalta-que-libero-brasilenos-capturados-300-kg",
-   "titulo": "Aprehenden a juez de Riberalta que liberó a brasileños capturados con 300 kg de marihuana",
-   "resumen": "El juez de Riberalta, Javier Antelo, fue aprehendido este martes, en el marco de una investigación por las medidas sustitutivas que otorgó a ciudadanos brasileños detenidos con más de 300 kilos de marihuana en el departamento del Beni. La detención se produjo luego de que una comisión de fiscales procedente de Trinidad ejecutara un allanamiento en el domicilio del administrador de justicia, ubicado en Riberalta, como parte de las actuaciones…",
-   "fecha": "2026-12-15T20:46:32+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/nueve-dias-despues-de-la-renuncia-de-bascope-paz-posesiona-a-pablo-camacho-como-ministro-de-trabajo/?utm_source=rss&utm_medium=rss&utm_campaign=nueve-dias-despues-de-la-renuncia-de-bascope-paz-posesiona-a-pablo-camacho-como-ministro-de-trabajo",
-   "titulo": "Nueve días después de la renuncia de Bascopé, Paz posesiona a Pablo Camacho como Ministro de Trabajo",
-   "resumen": "Bolivia estuvo 9 días sin un Ministro de Trabajo, tras la renuncia de William Bascopé. Finalmente, este martes, el presidente del Estado, Rodrigo Paz, posesionó a Pablo Camacho para ocupar… The post Nueve días después de la renuncia de Bascopé, Paz posesiona a Pablo Camacho como Ministro de Trabajo first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T20:44:35+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/asoban-vulnero-seguridad-bancos-hechos-delictivos-son-casos-aislados/202612151641381000549.html",
-   "titulo": "Asoban: No se vulneró la seguridad de los bancos y hechos delictivos son casos aislados",
-   "resumen": "En medio de denuncias, el secretario ejecutivo de la Asociación de Bancos Privados de Bolivia (ASOBAN), Nelson Villalobos, aseguró este martes que no se ha vulnerado el sistema de los bancos y calificó de hechos aislados las denuncias sobre robos...",
-   "fecha": "2026-12-15T20:41:38+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-tiene-24-horas-pagar-henry-vaca-evitar-sancion-deportiva_1797367108",
-   "titulo": "Oriente Petrolero tiene 24 horas para pagar a Henry Vaca y evitar una sanción deportiva",
-   "resumen": "El Tribunal de Disciplina Deportiva de la FBF rechazó el incidente presentado por el club refinero, que buscaba postergar la aplicación de las medidas disciplinarias. La institución deberá cancelar USD 15.000 y Bs 210.000 en un plazo excepcional de 24 horas. Si no cumple, se expone a una prohibición de inscribir jugadores y a la quita de tres puntos.",
-   "fecha": "2026-12-15T20:38:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/pablo-camacho-exdirigente-industriales-asume-ministerio-trabajo-plantea-reducir-costo-formalidad_1797367040",
-   "titulo": "Pablo Camacho, exdirigente de los industriales, asume el Ministerio de Trabajo y plantea reducir el costo de la formalidad",
-   "resumen": "El nuevo ministro fue presidente de la Cámara Nacional de Industrias y director de la OFEP. Anunció una gestión orientada a digitalizar los trámites laborales, simplificar las normas y promover el empleo formal. Rodrigo Paz sostuvo que Bolivia necesita abaratar los costos para formalizar empresas y contratar trabajadores",
-   "fecha": "2026-12-15T20:37:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/pablo-camacho-es-posesionado-como-nuevo-ministro-trabajo/202612151632251000547.html",
-   "titulo": "Pablo Camacho es posesionado como ministro de Trabajo",
-   "resumen": "El presidente Rodrigo Paz posesionó este martes a Pablo Camacho García como nuevo ministro de Trabajo, luego de más de una semana de permanecer vacante el cargo tras la renuncia de Williams Bascopé, quien dejó el puesto en medio de la polémica desatada por sus declaraciones sobre las mujeres.",
-   "fecha": "2026-12-15T20:32:25+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/exrepresentante-empresarial-pablo-camacho-es-posesionado-como-nuevo-ministro-de-trabajo",
-   "titulo": "Exrepresentante empresarial Pablo Camacho es posesionado como nuevo ministro de Trabajo",
-   "resumen": "El presidente Rodrigo Paz posesionó este martes a Pablo Camacho García como nuevo ministro de Trabajo, más de una semana después de la renuncia de Williams Bascopé, quien dejó el cargo tras la polémica generada por sus declaraciones sobre las mujeres. Durante su primer discurso, Camacho planteó modernizar esa cartera de Estado mediante plataformas digitales, trámites sencillos y transparentes, además de establecer reglas claras para trabajadores…",
-   "fecha": "2026-12-15T20:24:03+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/richet-gomez-deja-always-ready-suma-proyecto-bolivar-2027_1797366179",
-   "titulo": "Richet Gómez deja Always Ready y se suma al proyecto de Bolívar para 2027",
-   "resumen": "El defensor nacional llegó a un acuerdo con la Academia paceña para reforzar su plantel de cara a la próxima temporada.",
-   "fecha": "2026-12-15T20:22:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/arrestaron-en-nueva-york-a-un-financista-acusado-de-estafar-mas-de-usd-400-millones-con-edificios-de-manhattan/",
-   "titulo": "Arrestaron en Nueva York a un financista acusado de estafar más de USD 400 millones con edificios de Manhattan",
-   "resumen": "La acusación federal describe sobornos a empleados de los inversores, firmas falsificadas y un rascacielos de la Quinta Avenida que atrajo USD 245 millones",
-   "fecha": "2026-12-15T20:22:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/concepcion-artesanos-intercambian-saberes-realzar-patrimonio-cultural_1797365718",
-   "titulo": "Concepción: artesanos intercambian saberes para realzar el patrimonio cultural",
-   "resumen": "Del encuentro participaron representantes de ocho territorios chiquitanos donde intercambiaron técnicas tradicionales y prácticas vinculadas al tallado, la cerámica y el tejido.",
-   "fecha": "2026-12-15T20:15:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-martes-15-de-diciembre-de-2026%f0%9f%94%b4/",
-   "titulo": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-15T20:14:31+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-despliega-militares-policias-oruro-santa-cruz-dos-ataques-armados_1797365609",
-   "titulo": "Gobierno despliega a militares y policías en Oruro y Santa Cruz tras dos ataques armados",
-   "resumen": "El ministro Marco Antonio Oviedo anunció operativos conjuntos, controles en carreteras y movilización de fuerzas especiales en Challapata y Porongo",
-   "fecha": "2026-12-15T20:13:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-soldado-que-aposto-en-polymarket-a-la-captura-de-maduro-dijo-ante-el-jurado-que-no-sabia-que-era-ilegal/",
-   "titulo": "El soldado que apostó en Polymarket a la captura de Maduro dijo ante el jurado que no sabía que era ilegal",
-   "resumen": "Gannon Van Dyke declaró que sus operaciones no incumplieron acuerdos de confidencialidad, mientras la fiscalía sostiene que usó datos militares reservados para ganar más de USD 400.000",
-   "fecha": "2026-12-15T19:58:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/banca-afirma-que-su-servicio-es-seguro-y-la-gente-veces-peca-de-inocencia-ante-enga%C3%B1os",
-   "titulo": "Banca afirma que su servicio es seguro y \"la gente a veces peca de inocencia\" ante engaños digitales",
-   "resumen": "La Asociación de Bancos Privados de Bolivia (Asoban) afirmó que los servicios financieros digitales bancarios funcionan en entornos altamente seguros y atribuyó los recientes fraudes digitales a descuidos e inocencia de los usuarios, quienes entregan información confidencial o acceden a enlaces fraudulentos que permiten a los delincuentes tomar control de sus cuentas.",
-   "fecha": "2026-12-15T19:56:36+00:00",
-   "medio": "Erbol"
   }
  ]
 }
