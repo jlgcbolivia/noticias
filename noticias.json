@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:41:57.919295+00:00",
+ "actualizado": "2026-12-17T23:39:24.143040+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,115 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/una-explosion-seguida-de-incendio-deja-heridos-y-danos-en-inmuebles-en-sopocachi-FL25592430",
+   "titulo": "Una explosión seguida de incendio deja heridos y daños en inmuebles en Sopocachi",
+   "resumen": "Los bomberos llegaron al lugar y trabajan para sofocar el fuego. Aún no se conocen las circunstancias en que se registró la explosión",
+   "fecha": "2026-12-17T23:39:24.143040+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-saavedra-advierte-sanciones-al-personal-de-salud-que-acate-el-paro-de-este-viernes-CL25591773",
+   "titulo": "Santa Cruz: Saavedra advierte sanciones al personal de salud que acate el paro de este viernes",
+   "resumen": "Saavedra indicó que la inasistencia a su fuente laboral será tomada en cuenta en el proceso de recontratación de personal para la próxima gestión.",
+   "fecha": "2026-12-17T23:39:24.143040+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/abogado-la-jueza-dice-que-es-acusada-por-un-error-de-interpretacion-de-la-fiscalia-BK25589932",
+   "titulo": "Abogado: La jueza dice que es acusada por un error de interpretación de la Fiscalía",
+   "resumen": "La jueza quedó aprehendida tras presentarse a declarar pasadas las 13:00 horas de ese jueves. Es investigada por supuestamente por ordenar la liberación de d...",
+   "fecha": "2026-12-17T23:39:24.143040+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/presidente-de-colombia-ofrece-recompensa-de-us-113-millones-por-historico-jefe-guerrillero-del-eln-HL25593444",
+   "titulo": "Presidente de Colombia ofrece recompensa de $us 1,13 millones por histórico jefe guerrillero del ELN",
+   "resumen": "Colombia reclama a Rodríguez Bautista por el atentado contra la Escuela de Cadetes de la Policía General Santander, en Bogotá, que dejó 22 cadetes muertos y ...",
+   "fecha": "2026-12-17T23:39:24.143040+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/presunto-feminicida-estrella-es-enviado-chonchocoro-detencion-preventiva/202612171937221000649.html",
+   "titulo": "Presunto feminicida de Estrella es enviado a Chonchocoro con detención preventiva",
+   "resumen": "La Justicia determinó este jueves enviar a Alejandro Aparicio a detención preventiva por seis meses en el penal de Chonchocoro. El hombre es investigado y señalado como supuesto feminicida de Estrella. El fiscal de materia Frank Vásquez...",
+   "fecha": "2026-12-17T23:37:22+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/los-paises-nordicos-unen-su-poder-aereo-para-disuadir-a-rusia-tras-decadas-de-diplomacia-de-paz/",
+   "titulo": "Los países nórdicos unen su poder aéreo para disuadir a Rusia tras décadas de diplomacia de paz",
+   "resumen": "Suecia, Noruega, Finlandia y Dinamarca quieren que unos 250 cazas operen sin barreras entre sus territorios; las dudas sobre el respaldo de Washington aceleran un plan que todavía necesita una base legal común",
+   "fecha": "2026-12-17T23:26:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/este-viernes-gobierno-nacional-promulgara-ley-inversiones_1797549686",
+   "titulo": "Este viernes, el gobierno nacional promulgará la Ley de Inversiones",
+   "resumen": "La norma recibió el visto bueno de ambas Cámaras del Legislativo y quedó pendiente de promulgación por parte del Ejecutivo",
+   "fecha": "2026-12-17T23:21:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-senado-prueba-reforma-a-la-ley-044-y-juicios-de-responsabilidades-tendran-doble-instancia-de-revision/?utm_source=rss&utm_medium=rss&utm_campaign=el-senado-prueba-reforma-a-la-ley-044-y-juicios-de-responsabilidades-tendran-doble-instancia-de-revision",
+   "titulo": "El Senado prueba reforma a la Ley 044 y juicios de responsabilidades tendrán doble instancia de revisión",
+   "resumen": "La Cámara de Senadores aprobó en grande y en detalle el Proyecto de Ley que modifica la Ley N.º 044, sobre el juzgamiento de altas autoridades del Estado, e introduce… The post El Senado prueba reforma a la Ley 044 y juicios de responsabilidades tendrán doble instancia de revisión first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T23:17:52+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ley-elegir-nuevo-fiscal-general-diputados-sancionan-normativa-observaciones-remiten-senado_1797548728",
+   "titulo": "Ley para elegir al nuevo Fiscal General: diputados observan la normativa y la retornan al Senado",
+   "resumen": "Al inicio de la tarde de este jueves y con más de dos tercios de los votos, la Cámara de Diputados aprobó en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fiscal General del Estado",
+   "fecha": "2026-12-17T23:05:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/siria-dijo-que-el-ataque-de-israel-que-mato-a-cuatro-cascos-azules-pone-en-riesgo-la-estabilidad-regional/",
+   "titulo": "Siria dijo que el ataque de Israel que mató a cuatro cascos azules pone en riesgo la estabilidad regional",
+   "resumen": "La misión de observación señaló que otros siete miembros permanecían bajo cuidado médico en Camp Faouar, mientras cuatro heridos recibían atención en hospitales del país vecino tras el disparo ocurrido",
+   "fecha": "2026-12-17T23:01:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/zeballos-arias-meten-semifinales-segunda-edicion-paz-open_1797548256",
+   "titulo": "Zeballos y Arias se meten en las semifinales de la segunda edición del La Paz Open",
+   "resumen": "Este jueves se impusieron en su partido de dobles de los cuartos de final y están cerca de acceder a su segunda final de forma consecutiva",
+   "fecha": "2026-12-17T22:57:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fiscalia-secuestra-dos-cajas-fuertes-casa-jueza-anez_1797548188",
+   "titulo": "Fiscalía secuestra dos cajas fuertes en la casa de la jueza Áñez",
+   "resumen": "La jueza Carla Lorena Áñez fue aprehendida este jueves, luego de presentarse en dependencias policiales, debido a que tenía una orden vigente emitida por una comisión de fiscales",
+   "fecha": "2026-12-17T22:56:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-reportan-explosion-seguida-incendio-zona-sopocachi_1797548130",
+   "titulo": "La Paz: explosión por fuga de gas deja cinco heridos en Sopocachi",
+   "resumen": "El hecho se registró cerca de la calle Guachalla esquina Sánchez Lima, la tarde de este jueves, en la ciudad de La Paz",
+   "fecha": "2026-12-17T22:55:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/fin-estado-excepcion-maestros-volveran-movilizarse-viernes-paz/202612171846351000648.html",
+   "titulo": "Tras el fin del estado de excepción, maestros volverán a movilizarse este viernes en La Paz",
+   "resumen": "Los maestros urbanos y rurales de La Paz marcharán este viernes en la ciudad para exigir la renuncia del ministro de Educación, Érick Sanjinés, y en “defensa de la Educación Fiscal y Gratuita”. La movilización se realizará tras la finalización...",
+   "fecha": "2026-12-17T22:46:35+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/aprueban-reforma-ley-044-juicios-responsabilidades-tendran-doble-instancia-revision_1797547593",
+   "titulo": "Aprueban reforma a la Ley 044: los juicios de responsabilidades tendrán doble instancia de revisión",
+   "resumen": "Los senadores indicaron que la propuesta, que debe pasar a Diputados, establece procedimientos para impugnar resoluciones y sentencias",
+   "fecha": "2026-12-17T22:46:33+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/extraen-dos-cajas-fuertes-de-la-casa-de-la-jueza-acusada-de-presuntamente-ordenar-la-libertad-de-gente-del-pcc-FL25591576",
    "titulo": "Extraen dos cajas fuertes de la casa de la jueza acusada de presuntamente ordenar la libertad de gente del PCC",
@@ -36,6 +141,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-onu-voto-una-resolucion-sobre-derechos-humanos-en-corea-del-norte-por-primera-vez-en-mas-de-una-decada/",
+   "titulo": "La ONU votó una resolución sobre derechos humanos en Corea del Norte por primera vez en más de una década",
+   "resumen": "Estados Unidos rompió el consenso con el que se aprobaba la condena desde 2016 y se abstuvo por las referencias a la Corte Penal Internacional. El texto obtuvo 95 apoyos, 24 menos que en el recuento anterior",
+   "fecha": "2026-12-17T22:36:27+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://oxigeno.bo/dockweiler-insiste-que-el-concejo-archivo-la-ley-de-alivio-tributario-concejal-dice-no-se-subordinaran/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-insiste-que-el-concejo-archivo-la-ley-de-alivio-tributario-concejal-dice-no-se-subordinaran",
    "titulo": "Dockweiler insiste que el Concejo archivó la Ley de Alivio Tributario; concejal dice no se subordinarán",
    "resumen": "El alcalde de La Paz, César Dockweiler, insistió este jueves que el Concejo Municipal archivó el Proyecto de Ley del Alivio Tributario. Dockweiler había convocado a los concejales a una… The post Dockweiler insiste que el Concejo archivó la Ley de Alivio Tributario; concejal dice no se subordinarán first appeared on Oxígeno Digital .",
@@ -44,10 +156,17 @@
   },
   {
    "url": "https://eldeber.com.bo/sociales/ke-personajes-llega-santa-cruz-mega-frater-tremendazos_1797546508",
-   "titulo": "Ke Personajes llega a Santa Cruz para el Mega Frater de los Tremendazos.",
+   "titulo": "Ke Personajes llega a Santa Cruz para el Mega Frater de los Tremendazos",
    "resumen": "La comparsa coronadora del Carnaval Cruceño 2027 anunció una fiesta abierta al público para el jueves, 21 de enero del 2027, en Sonilum Plaza",
    "fecha": "2026-12-17T22:28:28+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-reino-unido-quiere-abolir-la-camara-de-los-lores-tras-700-anos-esto-es-lo-que-implica/",
+   "titulo": "El Reino Unido quiere abolir la Cámara de los Lores tras 700 años: esto es lo que implica",
+   "resumen": "La propuesta de Andy Burnham prevé renovar antes de 2029 el órgano revisor del Parlamento con representantes elegidos por la ciudadanía",
+   "fecha": "2026-12-17T22:26:59+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-fiscalia-de-dallas-respalda-revisar-el-caso-de-darlie-routier-condenada-a-muerte-por-matar-a-su-hijo-de-5-anos-en-1996/",
@@ -71,6 +190,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/analisis-bbc-trump-enfrenta-nuevo-furia-republicanos-archivos-caso-epstein_1797545963",
+   "titulo": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso Epstein",
+   "resumen": "Puede que Donald Trump quiera dar por terminado el asunto de los archivos Epstein, pero los archivos Epstein no han terminado con él",
+   "fecha": "2026-12-17T22:19:23+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/arrestaron-en-connecticut-a-un-hombre-buscado-en-florida-por-la-muerte-de-un-bebe-de-cuatro-meses/",
    "titulo": "Arrestaron en Connecticut a un hombre buscado en Florida por la muerte de un bebé de cuatro meses",
    "resumen": "Los alguaciles federales localizaron al sospechoso, quien enfrenta acusaciones de homicidio y maltrato infantil mientras espera ser trasladado ante autoridades judiciales del condado",
@@ -83,6 +209,20 @@
    "resumen": "El cuadro potosino disputará por séptima vez la Copa Libertadores, certamen en el que no participa desde 2012. Conocé sus antecedentes internacionales y el camino que deberá recorrer en la edición 2027.",
    "fecha": "2026-12-17T22:13:04+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/bantrab-cierra-el-caso-dhk-un-capitulo-heredado-de-la-administracion-anterior/",
+   "titulo": "Bantrab cierra el caso DHK, un capítulo heredado de la administración anterior",
+   "resumen": "La resolución de la Corte de Constitucionalidad pone fin en Guatemala a un litigio que nació de una operación de 2013 y llega en el año en que el banco cumple 60 años",
+   "fecha": "2026-12-17T22:12:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261217/senado-sanciona-4-leyes-autorizando-prestamos-us-955-millones",
+   "titulo": "El Senado sanciona 4 leyes autorizando préstamos por $us 955 millones",
+   "resumen": "Cuatro créditos por cerca de 1.000 millones de dólares fueron sancionados este jueves por la Cámara de Senadores lo que significa que el Gobierno tiene luz verde para iniciar los trámites que le permitirán recibir ese financiamiento de organismos internacionales. Estos cuatro créditos lograron el visto bueno de la Cámara de Diputados días atrás por lo que la Cámara de Senadores actuaba como instancia revisora. Al haberles dado el visto bueno, el…",
+   "fecha": "2026-12-17T22:12:31+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-nuevo-cargo-agrava-la-situacion-del-joven-acusado-de-matar-a-un-conductor-de-uber-en-fort-lauderdale-el-dia-de-accion-de-gracias/",
@@ -125,6 +265,13 @@
    "resumen": "La jueza es investigada por haber ordenado la liberación de cuatro brasileños integrantes del PCC, que fueron detenidos en Santa Cruz el 3 de noviembre",
    "fecha": "2026-12-17T21:48:24+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/hallan-restos-oseos-ingreso-cementerio-esquilan-grande-colcapirhua",
+   "titulo": "Hallan restos óseos en el ingreso a cementerio de Esquilán Grande, en Colcapirhua",
+   "resumen": "Los policías de la Felcc de Colcapirhua se constituyeron hoy en la zona de Esquilán Grande, en la puerta del cementerio, donde evidenciaron la presencia de un cráneo humano incompleto (solo parte superior), que se encontraba colgado de un árbol de algarrobo sujetado por una fierro. El caso fue remitido al fiscal de turno de Coña Coña, quien dispuso que se realice el levantamiento del resto óseo. El médico forense de turno quien previo análisis…",
+   "fecha": "2026-12-17T21:46:57+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://erbol.com.bo/seguridad/funcionario-de-la-asamblea-es-enviado-chonchocoro-por-caso-de-feminicidio",
@@ -176,6 +323,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-gobierno-de-egipto-entrenara-a-una-nueva-policia-civil-palestina-para-operar-en-gaza/",
+   "titulo": "El gobierno de Egipto entrenará a una nueva policía civil palestina para operar en Gaza",
+   "resumen": "El convenio fue suscrito con la Junta para la Paz y el NCAG, organismos encargados de la gestión del enclave bajo el plan de posguerra respaldado por Estados Unidos en el territorio",
+   "fecha": "2026-12-17T21:36:04+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://abi.bo/jaime-quispe-da-vida-al-grinch-y-max-con-sus-manos-en-sucre/",
    "titulo": "Jaime Quispe da vida al Grinch y Max con sus manos en Sucre",
    "resumen": "Sucre, 17 de diciembre de 2026 (ABI).- El Grinch, el personaje verde que intenta robarse la Navidad, y Max, su fiel perro, saltaron de la pantalla a la realidad en Sucre, Chuquisaca, gracias al trabajo artesanal de Jaime Quispe. El escultor dio forma a ambos personajes con plastoformo, papel maché y pintura, en una apuesta […] La entrada Jaime Quispe da vida al Grinch y Max con sus manos en Sucre se publicó primero en ABI .",
@@ -204,11 +358,25 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/francia-elimina-definitivamente-deber-conyugal",
+   "titulo": "Francia elimina definitivamente el \"deber conyugal\"",
+   "resumen": "El Senado de Francia aprobó este jueves poner fin al \"deber conyugal\" y estableció en el Código Civil que el matrimonio no implica ninguna obligación de mantener relaciones sexuales. La decisión legislativa se produce dos años después de que el país fuera condenado por el Tribunal Europeo de Derechos Humanos (TEDH). La iniciativa ya había sido aprobada por unanimidad la semana pasada por la Asamblea Nacional (Cámara Baja).",
+   "fecha": "2026-12-17T21:15:46+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/mantienen-asistencia-seguimiento-monitoreo-riadas-sucre-granizada-tarvita_1797542138",
    "titulo": "Mantienen la asistencia, el seguimiento y el monitoreo tras riadas en Sucre y granizada en Tarvita",
    "resumen": "De acuerdo con un reporte institucional, en el Distrito 8 del municipio de Sucre, tras los eventos de riada y mazamorra que afectaron a Tumpeka, Caraviri, Sacopaya y Palcapampa, se desarrollaron acciones de evaluación y respuesta junto a la Unidad Militar de Emergencias y Ecología, la Dirección Municipal de Gestión de Riesgos y efectivos del Batallón de Ingeniería V “Ovando”",
    "fecha": "2026-12-17T21:15:38+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-canciller-de-israel-visito-emiratos-en-su-primer-viaje-internacional/",
+   "titulo": "El canciller de Israel visitó Emiratos en su primer viaje internacional",
+   "resumen": "Yair Lapid se reunió en Abu Dabi con Abdulá bin Zayed una semana después de asumir. El comunicado emiratí habló de Gaza y de la relación bilateral, sin mencionar los dos grupos que ambos países integran con Estados Unidos",
+   "fecha": "2026-12-17T21:12:34+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/camara-de-diputados-suscribe-convenio-para-fortalecer-la-proteccion-de-los-derechos-de-los-migrantes/",
@@ -337,6 +505,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/reino-unido-condeno-a-dos-espias-iranies-acusados-de-vigilar-y-amenazar-a-periodistas/",
+   "titulo": "Reino Unido condenó a dos espías iraníes acusados de vigilar y amenazar a periodistas",
+   "resumen": "Las autoridades británicas vincularon el caso con otros episodios recientes atribuidos a intermediarios de Teherán, en momentos en que crecen las tensiones entre Londres e Irán",
+   "fecha": "2026-12-17T20:36:21+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/cochabamba/rescatan-13-canes-presunto-criadero-clandestino-sacaba/202612171635511000646.html",
    "titulo": "Rescatan a 13 canes de presunto criadero clandestino en Sacaba",
    "resumen": "Se trata de 11 perros adultos y dos cachorros. Hubo una denuncia vecinal; Zoonosis y Seguridad Ciudadana intervinieron.",
@@ -358,6 +533,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261217/camara-baja-aprueba-grande-proyecto-ley-designar-fiscal-general",
+   "titulo": "La Cámara Baja aprueba en grande el proyecto de ley para designar Fiscal General",
+   "resumen": "Con más de dos tercios de los votos, la Cámara de Diputados aprobó este jueves, en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fiscal General del Estado. “Queda aprobado el proyecto de ley en su estación en grande”, señaló el presidente de Diputados, Roberto Castro. El diputado Manolo Rojas, miembro de la Comisión de Justicia Plural que analizó previamente la norma, explicó que la propuesta busca…",
+   "fecha": "2026-12-17T20:32:45+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/cochabamba/alerta-roja-cochabamba-11-rios-amenazan-desbordes-tropico-22-diciembre/202612171629181000644.html",
    "titulo": "Hay alerta roja en Cochabamba; 11 ríos amenazan con desbordes en el Trópico hasta el 22 de diciembre",
    "resumen": "La UGRyAD de la Gobernación informó que el municipio más golpeado con las recientes lluvias fue Puerto Villarroel, en la región del Trópico.",
@@ -377,6 +559,13 @@
    "resumen": "Chuquisaca, 17 de diciembre de 2026 (ABI). – El Viceministerio de Defensa Civil informó que mantiene acciones de respuesta, seguimiento y coordinación interinstitucional en Chuquisaca, atendiendo las afectaciones ocasionadas por eventos adversos y canalizando los requerimientos identificados en las comunidades. De acuerdo con un reporte institucional, en el Distrito 8 del municipio de Sucre, tras […] La entrada Defensa Civil mantiene asistencia,…",
    "fecha": "2026-12-17T20:28:51+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-kremlin-incluyo-el-mar-negro-en-la-tregua-navidena-pero-amenazo-con-responder-a-ataques-ucranianos/",
+   "titulo": "El Kremlin incluyó el mar Negro en la tregua navideña pero amenazó con responder a ataques ucranianos",
+   "resumen": "Dmitri Peskov aclaró que las tres pausas de 48 horas, previstas entre el 24 de diciembre y el 8 de enero, cubrirán la zona marítima si Kiev no inicia operaciones ofensivas",
+   "fecha": "2026-12-17T20:19:28+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/ejecutivo-edil-y-concejo-municipal-de-la-paz-buscan-limar-diferencias-con-reunion-programatica/",
@@ -428,6 +617,13 @@
    "medio": "Otro Kanal"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/deslizamiento-deja-13-muertos-huancavelica-peru",
+   "titulo": "Deslizamiento deja 13 muertos en Huancavelica, Perú",
+   "resumen": "Al menos 13 personas murieron, decenas de familias se vieron afectadas por un deslizamiento de lodo en la región de Huancavelica, en los Andes centrales de Perú, informaron este jueves las autoridades. Los primeros reportes señalan que el alud, que ocurrió la noche del miércoles tras varios días de fuertes lluvias, dejó además 12 heridos (siete de ellos de gravedad) y cuatro desaparecidos. El deslizamiento destruyó 23 viviendas y afectó a otras…",
+   "fecha": "2026-12-17T20:04:56+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/hallan-casi-270-paquetes-de-droga-ocultos-entre-botellas-para-reciclaje-en-santa-cruz/",
    "titulo": "Hallan casi 270 paquetes de droga ocultos entre botellas para reciclaje en Santa Cruz",
    "resumen": "Santa Cruz, 17 de diciembre de 2026 (ABI). – Efectivos de la Unidad Móvil de Patrullaje Rural (Umopar) descubrieron un cargamento de 269 paquetes de marihuana que estaban camuflados entre botellas destinadas al reciclaje, en un camión Nissan Cóndor que circulaba por Puerto Quijarro, Santa Cruz. El hallazgo fue posible durante un operativo de control […] La entrada Hallan casi 270 paquetes de droga ocultos entre botellas para reciclaje en Santa…",
@@ -456,6 +652,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/israel-dio-detalles-del-error-en-un-ataque-que-causo-la-muerte-de-cuatro-cascos-azules-en-siria/",
+   "titulo": "Israel dio detalles del error en un ataque que causó la muerte de cuatro cascos azules en Siria",
+   "resumen": "Oficiales militares explicaron que el disparo pasó por encima de la cresta a la que apuntaba y cayó sobre un puesto de la ONU marcado en sus sistemas. El ejército ya había reconocido ataques por error contra personal del organismo en Líbano y Gaza",
+   "fecha": "2026-12-17T19:51:51+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://abi.bo/diputados-aprueba-en-grande-el-proyecto-de-ley-para-la-eleccion-del-fiscal-general/",
    "titulo": "Diputados aprueba en grande el proyecto de ley para la elección del Fiscal General",
    "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– Con más de dos tercios de los votos, la Cámara de Diputados aprobó este jueves, en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fiscal General del Estado. “Queda aprobado el proyecto de ley en su estación en grande”, […] La entrada Diputados aprueba en grande el proyecto de ley para la elección del Fiscal General se publicó primero en ABI .",
@@ -468,6 +671,13 @@
    "resumen": "Las familias del Ayllu San Agustín de Puñaca, en Oruro, deben trasladarse a otras comunidades e incluso a la ciudad para conseguir agua destinada al consumo, debido al deterioro de sus fuentes hídricas. La situación también afecta sus actividades...",
    "fecha": "2026-12-17T19:49:46+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-union-europea-endurecio-las-sanciones-contra-rusia-y-apunto-a-sus-atletas-las-criptomonedas-y-el-petroleo/",
+   "titulo": "La Unión Europea endureció las sanciones contra Rusia y apuntó a sus atletas, las criptomonedas y el petróleo",
+   "resumen": "El bloque comunitario incorporó nuevas restricciones financieras y tecnológicas para cerrar los mecanismos que utiliza Moscú para eludir los controles internacionales y sostener su maquinaria de guerra",
+   "fecha": "2026-12-17T19:49:31+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/paz-anuncia-us-95-millones-para-construir-una-nueva-carretera-entre-santa-barbara-coroico-caranavi/",
@@ -631,6 +841,27 @@
    "medio": "Otro Kanal"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261217/eeuu-califica-victoria-historica-aprobacion-ley-inversiones-bolivia",
+   "titulo": "EEUU califica de “victoria histórica” la aprobación de la Ley de Inversiones en Bolivia",
+   "resumen": "El subsecretario de Estado de Estados Unidos para Asuntos del Hemisferio Occidental, Juan Pablo Segura, celebró este jueves la aprobación de la nueva Ley de Inversiones en la Asamblea Legislativa Plurinacional (ALP) de Bolivia, calificándola como una “victoria histórica” para el futuro económico del país. A través de su cuenta oficial en la red social X (@WHAAsstSecty), el alto funcionario estadounidense destacó que la norma impulsada por el…",
+   "fecha": "2026-12-17T18:59:56+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/nacio-en-pleno-vuelo-sobre-el-atlantico-y-recibio-un-regalo-inesperado-un-boleto-gratis-por-ano-hasta-los-18/",
+   "titulo": "Nació en pleno vuelo sobre el Atlántico y recibió un regalo inesperado: un boleto gratis por año hasta los 18",
+   "resumen": "El equipo de cabina coordinó la atención con un médico que viajaba como pasajero; los servicios de emergencia aguardaban a la madre y al recién nacido en Guadalupe tras el aterrizaje",
+   "fecha": "2026-12-17T18:56:42+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/italia-registro-mas-de-5000-ciberataques-en-10-meses-y-aprobo-525-millones-de-euros-para-reforzar-su-defensa/",
+   "titulo": "Italia registró más de 5.000 ciberataques en 10 meses y aprobó 525 millones de euros para reforzar su defensa",
+   "resumen": "El balance entre enero y octubre de 2026 incluye ofensivas contra escuelas, supermercados y transporte. En noviembre, el país sufrió un 25% por encima del promedio mundial en intrusiones registradas",
+   "fecha": "2026-12-17T18:56:09+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://unitel.bo/noticias/politica/gobierno-celebra-aprobacion-de-la-ley-de-inversiones-y-anuncia-que-sera-promulgada-en-las-proximas-horas-AK25585522",
    "titulo": "Gobierno celebra aprobación de la Ley de Inversiones y anuncia que será promulgada “en las próximas horas”",
    "resumen": "Según el Ejecutivo, la norma apunta a atraer proyectos que creen trabajo, incorporen tecnología, aumenten las exportaciones, industrialicen la producción y f...",
@@ -701,6 +932,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/groenlandia-inauguro-el-nuevo-aeropuerto-internacional-de-ilulissat-con-un-vuelo-directo-desde-copenhague/",
+   "titulo": "Groenlandia inauguró el nuevo aeropuerto internacional de Ilulissat con un vuelo directo desde Copenhague",
+   "resumen": "La infraestructura de 5.000 metros cuadrados permite recibir aeronaves de mayor tamaño y elimina las conexiones. En su primer servicio trasladó a 169 pasajeros en un trayecto de cuatro horas y media hasta la llamada \"Ciudad de los Icebergs\", con el primer ministro Jens-Frederik Nielsen entre los pasajeros",
+   "fecha": "2026-12-17T18:49:28+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://oxigeno.bo/ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones/?utm_source=rss&utm_medium=rss&utm_campaign=ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones",
    "titulo": "IBCE: Tras tres años de déficit, Bolivia reporta superávit comercial y supera los $us 2.300 millones",
    "resumen": "Tras tres años de déficit y pese a los bloqueos de caminos registrados durante esta gestión, Bolivia registra una balanza comercial positiva de más de $us 2.300 millones a octubre… The post IBCE: Tras tres años de déficit, Bolivia reporta superávit comercial y supera los $us 2.300 millones first appeared on Oxígeno Digital .",
@@ -713,6 +951,13 @@
    "resumen": "La Paz, 17 de diciembre de 2026 (ABI).- Los tallos que quedan después de la cosecha de quinua podrían tener una segunda utilidad: convertirse en materia prima para producir bioplásticos. Una investigación del científico boliviano Diego Alejandro Miranda aprovecha estos residuos agrícolas y bacterias nativas del Salar de Uyuni y la Laguna Colorada, ubicados en […] La entrada La quinua y las bacterias del altiplano abren camino a la producción de…",
    "fecha": "2026-12-17T18:46:48+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/chile-recupera-cuatro-vehiculos-robados-que-eran-trasladados-bolivia-hay",
+   "titulo": "Chile recupera cuatro vehículos robados que eran trasladados a Bolivia; hay dos aprehendidos",
+   "resumen": "Cuatro vehículos robados en Chile, que pretendían ser trasladados hacia Bolivia, fueron recuperados por Carabineros de la 2.ª Comisaría de San Pedro de Atacama. Por dos de estos casos, dos ciudadanos bolivianos fueron aprehendidos. Los primeros dos motorizados fueron detectados en las cercanías del paso no habilitado Polque, cuando se desplazaban en dirección al límite internacional con Bolivia.",
+   "fecha": "2026-12-17T18:46:37+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/bolivia-dona-78-viales-de-sueros-antiescorpionicos-a-ecuador-para-reforzar-atencion-en-zonas-amazonicas/",
@@ -764,6 +1009,20 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/vicepresidente-lara-impulsa-creacion-policias-departamentales-frenar",
+   "titulo": "Vicepresidente Lara impulsa la creación de policías departamentales para frenar la violencia en el país",
+   "resumen": "El vicepresidente Edmand Lara respaldó la iniciativa de la Gobernación y la Asamblea Legislativa Departamental de Santa Cruz para crear una Guardia Departamental. A través de un pronunciamiento, pidió respeto para las propuestas que buscan frenar el sicariato, los asaltos, los secuestros y la presencia de organizaciones criminales. La autoridad cuestionó las limitaciones del sistema policial, pues considera que en muchos casos actúa después de…",
+   "fecha": "2026-12-17T18:29:58+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/putin-ordeno-modernizar-las-fuerzas-armadas-con-misiles-nucleares-submarinos-y-sistemas-de-inteligencia-artificial/",
+   "titulo": "Putin ordenó modernizar las Fuerzas Armadas con misiles nucleares, submarinos y sistemas de inteligencia artificial",
+   "resumen": "La directiva, emitida ante la cúpula de Defensa, prioriza también bombarderos estratégicos, satélites y defensa aérea, mientras Moscú mantiene como tarea principal los objetivos de su ofensiva en Ucrania desde 2022",
+   "fecha": "2026-12-17T18:29:26+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/una-mujer-fue-arrestada-por-dejar-a-su-madre-de-100-anos-bajo-el-sol-en-miami-dade/",
    "titulo": "Una mujer fue arrestada por dejar a su madre de 100 años bajo el sol en Miami-Dade",
    "resumen": "Un agente localizó a la anciana sola, desorientada y con temblores junto a un vehículo del estacionamiento del centro comercial Dolphin Mall",
@@ -783,6 +1042,13 @@
    "resumen": "El Congreso de Estados Unidos está en una batalla con el presidente Donald Trump por un proyecto de ley para divulgar más archivos relacionados con el fallecido delincuente sexual convicto Jeffrey Epstein",
    "fecha": "2026-12-17T18:21:38+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/los-bombardeos-rusos-contra-kiev-provocan-una-nueva-oleada-de-desplazamientos-segun-la-oim/",
+   "titulo": "Los bombardeos rusos contra Kiev provocan una nueva oleada de desplazamientos, según la OIM",
+   "resumen": "La directora general del organismo, Amy Pope, advirtió que la ofensiva sobre la capital ucraniana alcanza su mayor intensidad desde marzo de 2022 y que el invierno podría agravar la crisis",
+   "fecha": "2026-12-17T18:20:18+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/pais/gobierno-destaca-aprobacion-ley-inversiones-anuncia-promulgacion-proximas-horas/202612171417001000630.html",
@@ -855,6 +1121,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/cochabamba-trabajadores-salud-suspenden-medidas-presion-garantizarse",
+   "titulo": "Cochabamba: Trabajadores de salud suspenden medidas de presión tras garantizarse el bono de vacunación",
+   "resumen": "Los trabajadores en salud de Cochabamba levantaron el paro de 72 horas que acataban desde el miércoles en demanda del pago del bono viático de vacunación. La medida de presión quedó sin efecto este jueves tras confirmarse el desembolso de los recursos para cubrir este beneficio. El dirigente del sector, Marco Rocabado, explicó que una comisión viajó a la ciudad de La Paz y se reunió con autoridades del Ministerio de Salud, quienes se…",
+   "fecha": "2026-12-17T17:50:21+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/florida-se-prepara-para-un-invierno-de-lluvias-record-que-zonas-enfrentan-mas-riesgo-de-inundaciones-y-tornados/",
    "titulo": "Florida se prepara para un invierno de lluvias récord: qué zonas enfrentan más riesgo de inundaciones y tornados",
    "resumen": "Un frente frío atravesará la península hasta el martes, con tormentas repetitivas, ráfagas dañinas y acumulaciones rápidas en sectores urbanos del centro y norte",
@@ -897,6 +1170,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/guerra-en-yemen-los-combates-se-intensifican-cerca-de-taiz-mientras-persiste-el-asedio-de-los-huties-sobre-la-ciudad/",
+   "titulo": "Guerra en Yemen: los combates se intensifican cerca de Taiz mientras persiste el asedio de los hutíes sobre la ciudad",
+   "resumen": "Las fuerzas gubernamentales, respaldadas por Riad, libraron enfrentamientos en Sabir, Kuhlan, Al Shaqab y An Nijadah, mientras Naciones Unidas alertó por el deterioro acelerado de la situación de los civiles cercados",
+   "fecha": "2026-12-17T17:40:33+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/innovacion-educativa/coach-academico-ia-nueva-forma-planificar-ensenar-evaluar-inteligencia-artificial-universidad/202612171339521000629.html",
    "titulo": "Coach Académico IA, una nueva forma de planificar, enseñar y evaluar con inteligencia artificial en la universidad",
    "resumen": "La inteligencia artificial puede resolver ejercicios y explicar conceptos en segundos, pero obtener una respuesta no garantiza que el estudiante haya comprendido el tema. Ese es uno de los retos que enfrenta la educación superior: incorporar...",
@@ -918,11 +1198,25 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-sangre-de-san-genaro-no-se-licuo-que-explico-un-vaticanista-sobre-la-tradicion-de-napoles/",
+   "titulo": "La sangre de San Genaro no se licuó: qué explicó un vaticanista sobre la tradición de Nápoles",
+   "resumen": "El fenómeno ocurrió durante la ceremonia del 16 de diciembre y reavivó una creencia centenaria entre los fieles",
+   "fecha": "2026-12-17T17:22:58+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/innovacion-educativa/estudiantes-publicidad-marketing-conquistan-oro-effie-college-2026-dale-power-semana/202612171315191000627.html",
    "titulo": "Estudiantes de Publicidad y Marketing conquistan el oro del Effie College 2026 con \"Dale Power a tu semana\"",
    "resumen": "¿Cómo convertir el cansancio cotidiano en una oportunidad para conectar una marca con sus consumidores? Cinco estudiantes de Publicidad y Marketing de la Universidad Privada Franz Tamayo (Unifranz), sede Cochabamba, respondieron a ese desafío con...",
    "fecha": "2026-12-17T17:15:19+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261217/diputados-devuelve-comision-pge-2027-samuel-anticipa-que-se-aprobara",
+   "titulo": "Diputados devuelve a Comisión el PGE 2027; Samuel anticipa que se aprobará por Decreto pero no tendrá \"legitimidad\"",
+   "resumen": "En las últimas horas, el pleno de la Cámara de Diputados determinó devolver a la Comisión de Planificación, Política Económica y Finanzas el Proyecto de Ley referido al Presupuesto General del Estado (PGE) para la Gestión Fiscal 2027, con el propósito de que se elabore un nuevo informe que atienda las observaciones planteadas. \"En consecuencia, se aplaza el tratamiento de este proyecto de ley, se devuelve a la Comisión para la elaboración de un…",
+   "fecha": "2026-12-17T17:09:53+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://otrokanal.com/videos/de-que-vamos-a-vivir-los-bolivianos/",
@@ -1009,6 +1303,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-papa-leon-xiv-expreso-a-isaac-herzog-su-preocupacion-por-gaza-y-la-violencia-en-cisjordania/",
+   "titulo": "El papa León XIV expresó a Isaac Herzog su preocupación por Gaza y la violencia en Cisjordania",
+   "resumen": "El Vaticano informó que el pontífice estadounidense pidió retomar las gestiones diplomáticas para alcanzar una paz justa y duradera y destacó la relevancia de las comunidades cristianas en la región",
+   "fecha": "2026-12-17T16:28:28+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-fbi-crea-una-operacion-federal-para-detener-a-agresores-reincidentes-en-el-metro-de-nueva-york/",
    "titulo": "El FBI crea una operación federal para detener a agresores reincidentes en el metro de Nueva York",
    "resumen": "Dos equipos con cerca de 50 investigadores revisarán delitos del sistema subterráneo para determinar qué expedientes pasan a la justicia nacional, tras imputar a Daniel Evans y Alvin Suber por ataques recientes",
@@ -1072,6 +1373,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/warren-buffett-incluyo-a-una-conductora-de-television-en-su-testamento-la-inesperada-razon-detras-de-su-decision/",
+   "titulo": "Warren Buffett incluyó a una conductora de televisión en su testamento: la inesperada razón detrás de su decisión",
+   "resumen": "La periodista de CNBC Becky Quick conoció su inclusión al hacerse público el documento y también declinó ser ejecutora suplente, un cargo que podía pagar USD 250.000 anuales tras la muerte del inversor",
+   "fecha": "2026-12-17T16:09:10+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/asamblea-aprueba-receso-parlamentario-del-21-de-diciembre-al-4-de-enero-y-conforma-comisi%C3%B3n",
    "titulo": "Asamblea aprueba receso parlamentario del 21 de diciembre al 4 de enero y conforma comisión",
    "resumen": "La Asamblea Legislativa Plurinacional (ALP) aprobó este jueves, por más de dos tercios, el receso parlamentario de fin de año, que se extenderá del 21 de diciembre de 2026 al 4 de enero de 2027. La resolución establece que durante ese periodo funcionará la Comisión de Asamblea, en cumplimiento de la Constitución Política del Estado. El artículo 154 señala que durante los recesos funcionará esta instancia con las atribuciones establecidas en el…",
@@ -1133,6 +1441,13 @@
    "resumen": "La Fiscalía de Anticorrupción investiga a la jueza por presunto prevaricato e incumplimiento de deberes luego de ser cuestionada por ordenar la libertad de cuatro brasileños vinculados al PCC",
    "fecha": "2026-12-17T15:54:17+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-secretario-de-comercio-de-eeuu-confirmo-ante-el-senado-que-chips-de-nvidia-llegaron-a-china-el-contrabando-existe/",
+   "titulo": "El secretario de Comercio de EEUU confirmó ante el Senado que chips de Nvidia llegaron a China: “El contrabando existe”",
+   "resumen": "Howard Lutnick compareció ante el Comité Bancario, donde legisladores de ambos partidos lo presionaron por la demora en sancionar a Megaspeed, la compañía de la amante de Jensen Huang. Dijo que espera que Alice Huang sea acusada formalmente “muy pronto”",
+   "fecha": "2026-12-17T15:52:16+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/nvidia-consigue-algo-de-oxigeno-en-wall-street-ante-una-posible-compra-de-chips-por-anthropic/",
@@ -1205,6 +1520,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/indonesia-una-nina-de-4-anos-tiene-un-vinculo-inesperado-con-una-piton/",
+   "titulo": "Indonesia: una niña de 4 años tiene un vínculo inesperado con una pitón",
+   "resumen": "La menor Neng Ambar comparte juegos, baños y descanso con Abo en la vivienda familiar de Cipeundeuy, donde el reptil reticulado fue criado desde su nacimiento. Las imágenes recorrieron el mundo y abrieron un debate entre expertos en bienestar animal",
+   "fecha": "2026-12-17T15:37:00+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/deportes/todo-definido-aurora-enfrentara-nacional-potosi-fase-previa-copa-sudamericana/202612171136041000618.html",
    "titulo": "Todo definido: Aurora enfrentará a Nacional Potosí en la fase previa de la Copa Sudamericana",
    "resumen": "¡El camino por la ´Gran Conquista´ arranca para el Celeste! Aurora ya conoce a su rival para la fase preliminar de la Copa Sudamericana: el cuadro cochabambino se medirá ante Nacional Potosí en busca de un boleto a la fase de grupos del certamen...",
@@ -1217,6 +1539,27 @@
    "resumen": "Más de dos tercios de senadores y diputados respaldaron la pausa parlamentaria, que se extenderá del 21 de diciembre al 4 de enero. La decisión se tomó pese a los cuestionamientos de legisladores que pedían suspender o reducir el receso por las leyes y proyectos pendientes de tratamiento.",
    "fecha": "2026-12-17T15:35:59+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/creo-vacuna-anticonceptiva-me-provoco-4-tumores-cerebrales_1797521728",
+   "titulo": "Creo que la vacuna anticonceptiva me provocó 4 tumores cerebrales",
+   "resumen": "Una mujer diagnosticada con cuatro tumores cerebrales cree que estos fueron causados por una inyección anticonceptiva que se aplicó durante más de 20 años.",
+   "fecha": "2026-12-17T15:35:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/netanyahu-condeno-la-violencia-durante-las-protestas-contra-el-gobierno-de-eisenkot-y-convoco-a-una-nueva-movilizacion/",
+   "titulo": "Netanyahu condenó la violencia durante las protestas contra el Gobierno de Eisenkot y convocó a una nueva movilización",
+   "resumen": "El dirigente del Likud pidió acudir el sábado a las 20:30 a la intersección de Kaplan y Begin, aunque reclamó respeto por la ley después de denuncias de agresiones contra árabes israelíes",
+   "fecha": "2026-12-17T15:34:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/israel-aprobo-mas-de-3000-viviendas-y-regularizo-tres-puestos-de-avanzada-de-colonos-en-cisjordania/",
+   "titulo": "Israel aprobó más de 3.000 viviendas y regularizó tres puestos de avanzada de colonos en Cisjordania",
+   "resumen": "La medida distribuirá los proyectos entre 14 localidades, con 1.065 unidades previstas en Talmon, y alcanzará a Noa, Geva Shomron y Emek Dotan, hasta ahora integrados por estructuras temporales sin autorización oficial",
+   "fecha": "2026-12-17T15:33:51+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-muerte-del-mono-punch-impulso-masivamente-las-ventas-del-orangutan-de-peluche-a-nivel-mundial/",
@@ -1520,6 +1863,13 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/desborde-rios-afecta-al-tropico-cochabamba-calor-llegara-34-grados",
+   "titulo": "Desborde de ríos afecta al trópico de Cochabamba y el calor llegará a los 34 grados",
+   "resumen": "Las intensas lluvias provocaron la crecida y el desborde de varios ríos en el trópico de Cochabamba, con afectaciones en zonas agrícolas, viviendas y caminos. Los ríos Chapare, Chimoré y Magareño registraron crecidas. A este panorama se suma el pronóstico de temperaturas máximas de hasta 34 grados Celsiud en Cochabamba hasta el viernes. En las riberas del río Chapare, la crecida afecta parte de la producción agrícola y caminos, según el reporte…",
+   "fecha": "2026-12-17T13:42:13+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.lostiempos.com/actualidad/economia/20261217/asfi-recomienda-usuarios-bancos-prevenir-estafas-digitales-denunciar",
    "titulo": "ASFI recomienda a usuarios de bancos prevenir estafas digitales y denunciar",
    "resumen": "Ante las últimas denuncias de ciberestafas o estadas digitales en Bolivia, la Asociación de Bancos Privados de Bolivia (Asoban) alertó que los usuarios del sistema financiero se han convertido en el principal blanco de los ciberdelincuentes, que buscan obtener información confidencial a través de engaños para acceder a sus cuentas bancarias.",
@@ -1569,6 +1919,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-senado-de-filipinas-destituyo-a-la-vicepresidenta-sara-duterte-por-no-poder-explicar-el-origen-de-su-fortuna/",
+   "titulo": "El Senado de Filipinas destituyó a la vicepresidenta Sara Duterte por no poder explicar el origen de su fortuna",
+   "resumen": "La decisión asesta un golpe a sus aspiraciones presidenciales para 2028, y culmina la caída para el clan familiar, cuyo patriarca y ex mandatario filipino Rodrigo Duterte",
+   "fecha": "2026-12-17T13:34:24+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/eeuu-eliminara-el-tps-para-los-ciudadanos-de-este-pais-en-febrero-de-2027-quienes-perderan-la-proteccion/",
    "titulo": "EEUU eliminará el TPS para los ciudadanos de este país en febrero de 2027: quiénes perderán la protección",
    "resumen": "La decisión alcanza a 2.018 beneficiarios que actualmente residen en territorio estadounidense y establece un período de transición para quienes dependen de este programa migratorio",
@@ -1581,6 +1938,13 @@
    "resumen": "Hay un detalle que se repite en los decomisos de droga en Río de Janeiro en los últimos años. Entre los paquetes de cocaína y marihuana que incauta la policía, aparece una y otra vez el mismo símbolo: la estrella de David.",
    "fecha": "2026-12-17T13:33:09+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/cubanos-celebran-liberacion-presos-pero-piden-amnistia-total",
+   "titulo": "Los cubanos celebran la liberación de presos, pero piden la amnistía total",
+   "resumen": "Uno tenía 19 años cuando escribió en un cartel la frase “Leche para los niños” y terminó condenado a diez años de prisión. La otra tenía 22 y usaba un avatar negro en Facebook cuando fue destinada a pasar el mismo tiempo de encierro por burlarse del presidente Miguel Díaz-Canel. Él es Marcos de la Luz Caballero Granados y ella Sulmira Martínez Pérez, dos jóvenes a los que el Gobierno cubano convirtió en presos políticos y que excarceló junto a…",
+   "fecha": "2026-12-17T13:32:41+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/manchester-city-podra-jugar-europa-incluso-si-descendido_1797514325",
@@ -3149,370 +3513,6 @@
    "resumen": "Dircabi destacó que por primera vez, desde 1977, se subastará avionetas. Además, próximamente se venderán los vehículos de Sebastián Marset y del exfiscal Róger Mariaca",
    "fecha": "2026-12-16T19:52:07+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/gobierno-llega-al-comite-civico-en-busca-de-abrir-agenda-con-sectores-crucenos-para-enfrentar-la-inseguridad-y-el-crimen-KE25563867",
-   "titulo": "Gobierno llega al Comité cívico en busca de abrir agenda con sectores cruceños para enfrentar la inseguridad y el crimen",
-   "resumen": "“Venimos con la máxima voluntad de lograr que la sociedad civil cruceña pueda ser parte de la ayuda contra esta ola de violencia que se está desatando en el ...",
-   "fecha": "2026-12-16T19:45:56.019626+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-agenda-el-tratamiento-de-la-ley-de-inversiones-para-este-miercoles-dice-avila-CE25564161",
-   "titulo": "Senado agenda el tratamiento de la Ley de Inversiones para este miércoles, dice Ávila",
-   "resumen": "La norma fue aprobada sin modificaciones por la Comisión de Planificación y será considerada por el pleno del Senado, junto con dos contratos mineros",
-   "fecha": "2026-12-16T19:45:56.019626+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-paola-aguirre-plantea-reasignar-policias-que-remolcan-vehiculos-a-tareas-de-patrullaje-GE25564516",
-   "titulo": "Santa Cruz: Paola Aguirre plantea reasignar policías que remolcan vehículos a tareas de patrullaje",
-   "resumen": "La gobernadora en suplencia cuestionó que policías de la Unidad Operativa de Tránsito destinen parte de su tiempo a remolcar vehículos por infracciones que p...",
-   "fecha": "2026-12-16T19:45:56.019626+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/diputado-de-libre-dice-que-la-fiscalia-observo-y-rechazo-la-denuncia-contra-akly-por-importacion-de-crudo-PE25564694",
-   "titulo": "Diputado de Libre dice que la Fiscalía “observó y rechazó” la denuncia contra Akly por importación de crudo",
-   "resumen": "El legislador señaló que los procesos fueron observados y rechazados por el Ministerio Público y cuestionó que las carteras de Hidrocarburos y de Transparenc...",
-   "fecha": "2026-12-16T19:45:56.019626+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-corte-suprema-de-eeuu-revisara-si-los-estados-pueden-limitar-los-cargadores-de-municion-de-alta-capacidad/",
-   "titulo": "La Corte Suprema de EEUU revisará si los estados pueden limitar los cargadores de munición de alta capacidad",
-   "resumen": "La causa pone bajo examen una norma de Nueva Jersey, aprobada en 2018, que fija un tope de 10 proyectiles por arma",
-   "fecha": "2026-12-16T19:18:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/estudiantes-unifranz-innovan-bi-cervecina-curcuma-cebada-dirigida-personas-diabetes/202612161516571000597.html",
-   "titulo": "Estudiantes de Unifranz innovan con una bi-cervecina de cúrcuma y cebada dirigida a personas con diabetes",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} En los laboratorios de Bioquímica y Farmacia de la Universidad Privada Franz Tamayo (Unifranz) El Alto, seis estudiantes trabajaron en un prototipo de esta bebida alternativa. Esta bi-cervecina está dirigida a personas con diabetes mellitus tipo 2.",
-   "fecha": "2026-12-16T19:16:57+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/exdirigente-cocaleros-arnold-alanes-jura-como-presidente-de-evo-pueblo-de-la-paz",
-   "titulo": "Exdirigente cocaleros Arnold Alanes jura como presidente de Evo Pueblo de La Paz",
-   "resumen": "El exdirigente cocalero de los Yungas y que estuvo involucrado en casos judiciales, Arnold Alanes, juró este miércoles como presidente del Instrumento Político Evo Pueblo del departamento de La Paz. La elección se realizó en un congreso partidario realizado en Caranavi. Alanes se hizo conocido por asumir como presidente de una Adepcoca afín al MAS y promover la instalación de un mercado paralelo de la coca, cuya legalidad fue cuestionada.…",
-   "fecha": "2026-12-16T19:15:03+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/exdirigente-cocalero-arnold-alanes-jura-como-presidente-de-evo-pueblo-de-la-paz",
-   "titulo": "Exdirigente cocalero Arnold Alanes jura como presidente de Evo Pueblo de La Paz",
-   "resumen": "El exdirigente cocalero de los Yungas y que estuvo involucrado en casos judiciales, Arnold Alanes, juró este miércoles como presidente del Instrumento Político Evo Pueblo del departamento de La Paz. La elección se realizó en un congreso partidario realizado en Caranavi. Alanes se hizo conocido por asumir como presidente de una Adepcoca afín al MAS y promover la instalación de un mercado paralelo de la coca, cuya legalidad fue cuestionada.…",
-   "fecha": "2026-12-16T19:15:03+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/incendio-en-una-planta-quimica-cerca-de-houston-cerraron-una-calle-y-activaron-medidas-de-emergencia-en-channelview/",
-   "titulo": "Incendio en una planta química cerca de Houston: cerraron una calle y activaron medidas de emergencia en Channelview",
-   "resumen": "El fuego en el complejo de LyondellBasell obligó a restringir Sheldon Road y a ordenar resguardos preventivos en escuelas y zonas próximas",
-   "fecha": "2026-12-16T19:11:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/46-anos-ariel-valencia-vuelve-estudiar-fortalecer-emprendimientos-edad-es-impedimento/202612161505511000595.html",
-   "titulo": "A los 46 años, Ariel Valencia vuelve a estudiar para fortalecer sus emprendimientos: “La edad no es un impedimento”",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'; min-height: 16.0px} Antes de comenzar la carrera, Ariel tuvo que enfrentar dos obstáculos: la disponibilidad de tiempo y la idea de que existía una edad adecuada para estudiar. Con 46 años, consideraba que quizá había pasado el momento de iniciar una nueva formación…",
-   "fecha": "2026-12-16T19:05:51+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/investigan-feminicidio-muerte-mujer-hallada-motel-hombre-fue-aprehendido_1797447935",
-   "titulo": "Investigan como feminicidio la muerte de una mujer hallada en un motel; un hombre fue aprehendido",
-   "resumen": "Las pericias permitieron descubrir que la mujer fue victimada producto de golpes. La autopsia determinó como causa de muerte hemorragia, fractura y traumatismo craneoencefálico cerrado",
-   "fecha": "2026-12-16T19:05:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/retiran-36-productos-de-pan-por-posible-contaminacion-con-fragmentos-de-aluminio/",
-   "titulo": "Retiran 36 productos de pan por posible contaminación con fragmentos de aluminio",
-   "resumen": "La alerta alcanza a ocho marcas comercializadas en 12 estados del noreste y el Atlántico medio de Estados Unidos, donde los consumidores deberán revisar los datos de sus envases",
-   "fecha": "2026-12-16T18:59:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
-   "titulo": "Economía creativa Evolución en Cochabamba",
-   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
-   "fecha": "2026-12-16T18:51:58.221108+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-sobre-la-ampliacion-del-estado-de-excepcion-espero-que-no-sea-necesario-AE25562727",
-   "titulo": "Paz sobre la ampliación del Estado de excepción: “Espero que no sea necesario”",
-   "resumen": "Tras los 53 días de bloqueos que culminaron en junio, en septiembre, el Gobierno amplió la medida de restricción por otros 90 días, una medida que fue avalad...",
-   "fecha": "2026-12-16T18:51:58.221108+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/instituciones-crucenas-se-reunen-con-el-gobierno-para-abordar-temas-de-seguridad-EE25562633",
-   "titulo": "Instituciones cruceñas se reúnen con el Gobierno para abordar temas de seguridad",
-   "resumen": "El cívico cruceño Agustín Zambrana recordó que el 2 de mayo el Gobierno asumió cinco compromisos en ese mismo espacio y cuestionó que haya puntos pendientes ...",
-   "fecha": "2026-12-16T18:51:58.221108+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/sancionan-la-ley-de-financiamiento-climatico-y-la-biodiversidad-en-medio-de-denuncias-de-irregularidades-KE25562239",
-   "titulo": "Sancionan la ley de “financiamiento climático y la biodiversidad” en medio de denuncias de irregularidades",
-   "resumen": "La senadora de Libre, Tomasa Yarhui, dijo que este antecedente es “nefasto” porque el acápite supuestamente fue rechazado y ya no podía incorporarse en el cu...",
-   "fecha": "2026-12-16T18:51:58.221108+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/despliegan-policias-y-militares-con-vehiculos-blindados-en-challapata-tras-ataque-de-narcos-ME25562835",
-   "titulo": "Despliegan policías y militares con vehículos blindados en Challapata tras ataque de ‘narcos’",
-   "resumen": "La determinación se da luego de que la pasada jornada, el ministro de Gobierno denunciara que un grupo armado atacó a policías que incautaron marihuana en un...",
-   "fecha": "2026-12-16T18:51:58.221108+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/kevin-villegas-nuevo-defensor-de-bolivar-tras-su-paso-por-real-potosi-HE25562342",
-   "titulo": "Kevin Villegas, nuevo defensor de Bolívar tras su paso por Real Potosí",
-   "resumen": "El defensor colombiano Kevin Villegas es el nuevo refuerzo de Bolívar para la próxima temporada. El exjugador de Real Potosí confirmó que recibió llamados de los tres clubes grandes de La Paz, pero prefirió irse al club celeste. “Me llegaron ofertas del Tigre y de Always Ready, pero escogí Bolívar p...",
-   "fecha": "2026-12-16T18:51:58.221108+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/sphere-llegara-a-orlando-junto-a-epic-universe-con-capacidad-para-18000-personas/",
-   "titulo": "Sphere llegará a Orlando junto a Epic Universe con capacidad para 18.000 personas",
-   "resumen": "NBCUniversal y Sphere Entertainment anunciaron el miércoles el proyecto, financiado por VICI Properties, que generaría 3.000 empleos permanentes y un impacto económico de más de USD 3.600 millones anuales",
-   "fecha": "2026-12-16T18:45:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cancilleria-lanza-plataforma-digital-tramites-bolivianos-exterior_1797446628",
-   "titulo": "La Cancillería lanza una plataforma digital para trámites de bolivianos en el exterior",
-   "resumen": "La herramienta, denominada Apolo, permitirá gestionar solicitudes de asistencia consular, emergencias y repatriaciones. Cancillería también amplía los servicios notariales digitales y coordina acciones con el Tribunal Supremo Electoral.",
-   "fecha": "2026-12-16T18:43:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/operativos-afectan-contrabando-bs-5-5-millones-menos-semana_1797446501",
-   "titulo": "Operativos afectan al contrabando en más de Bs 5,5 millones en menos de una semana",
-   "resumen": "Se decomisaron motocicletas, camiones, vehículos y productos alimenticios en operativos realizados en cinco departamentos del país",
-   "fecha": "2026-12-16T18:41:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/refuerzan-controles-evitar-viajes-irregulares-menores-edad-tropico/202612161440141000593.html",
-   "titulo": "Refuerzan controles para evitar viajes irregulares de menores de edad al Trópico",
-   "resumen": "La Defensoría de la Niñez y Adolescencia realiza operativos sorpresa; anuncian que se intensificarán durante el receso escolar y se aplicarán sanciones ante irregularidades.",
-   "fecha": "2026-12-16T18:40:14+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/gobierno-espriella-colombia-corta-ahora-relaciones-cuba-nicaragua_1797446305",
-   "titulo": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
-   "resumen": "En una de sus decisiones más significativas como presidente de Colombia, Abelardo de la Espriella anunció el lunes 14 de diciembre la ruptura de relaciones diplomáticas con Cuba y Nicaragua.",
-   "fecha": "2026-12-16T18:38:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/estragos-temporal-lluvias-asociadas-nino-dejan-20-fallecidos-paraguay_1797446275",
-   "titulo": "Estragos por temporal y lluvias asociadas a El Niño dejan ya 20 fallecidos en Paraguay",
-   "resumen": "Paraguay sufre los efectos de El Niño, que ha traído lluvias intensas y se agravó por el temporal de hace una semana, el cual ocasionó la caída de más de 1.500 árboles en Asunción y dejó sin luz y agua a miles de usuarios capitalinos y de ciudades vecinas.",
-   "fecha": "2026-12-16T18:37:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261216/camara-senadores-aprueba-norma-financiamiento-climatico-proteccion",
-   "titulo": "Cámara de Senadores aprueba norma sobre financiamiento climático y protección de la biodiversidad",
-   "resumen": "La Cámara de Senadores aprobó el proyecto de Ley Marco de Regulación y Articulación del Financiamiento Climático y de Biodiversidad en Bolivia, una normativa que busca establecer mecanismos para captar, administrar y fiscalizar recursos destinados a enfrentar el cambio climático y proteger los ecosistemas del país. La propuesta contempla la creación de mecanismos institucionales para gestionar financiamiento nacional e internacional, además de…",
-   "fecha": "2026-12-16T18:33:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-asegura-que-las-decisiones-mas-duras-ya-han-pasado-y-espera-que-no-sea-necesario-un-nuevo-estado-de-excepcion/?utm_source=rss&utm_medium=rss&utm_campaign=paz-asegura-que-las-decisiones-mas-duras-ya-han-pasado-y-espera-que-no-sea-necesario-un-nuevo-estado-de-excepcion",
-   "titulo": "Paz asegura que las decisiones más duras “ya han pasado” y espera que no sea necesario un nuevo estado de excepción",
-   "resumen": "El presidente del Estado, Rodrigo Paz, se refirió a la pronta finalización del Estado de Excepción y expresó su confianza en que no sea necesario volver a declarar la medida… The post Paz asegura que las decisiones más duras “ya han pasado” y espera que no sea necesario un nuevo estado de excepción first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T18:31:46+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/gobernacion-alista-leyes-proteger-menores-edad-violencia-sexual-comercial/202612161425151000591.html",
-   "titulo": "Gobernación alista leyes para proteger a menores de edad de la violencia sexual comercial",
-   "resumen": "El director del Sedepos remarcó que se espera la aprobación de ambas normativas para su posterior promulgación e implementación de manera inmediata.",
-   "fecha": "2026-12-16T18:25:15+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/psg-derrota-mamelodi-revalida-copa-intercontinental_1797445337",
-   "titulo": "PSG derrota al Mamelodi y revalida la Copa Intercontinental",
-   "resumen": "El equipo dirigido por Luis Enrique venció por 2-0 al Mamelodi Sundowns de Sudáfrica, con goles de Ferran Torres y Quentin Ndjantou. Los franceses sumaron su segundo título consecutivo y se unieron al Real Madrid y al Milan como los únicos clubes que revalidaron el trofeo.",
-   "fecha": "2026-12-16T18:22:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/golpe-contrabando-operativos-generan-afectacion-bs-55-millones-menos-semana/202612161415191000589.html",
-   "titulo": "Golpe al contrabando: operativos generan una afectación de Bs 5,5 millones en menos de una semana",
-   "resumen": "Los operativos militares contra el contrabando en distintos puntos del país dejaron una afectación económica de Bs 5,5 millones en menos de una semana, con el decomiso de vehículos y productos ilegales.",
-   "fecha": "2026-12-16T18:15:19+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/el-metro-de-nueva-york-tendra-200-policias-adicionales-tras-el-aumento-de-las-agresiones-graves/",
-   "titulo": "El metro de Nueva York tendrá 200 policías adicionales tras el aumento de las agresiones graves",
-   "resumen": "El Departamento de Policía busca reforzar la vigilancia en las estaciones y los trenes, mientras las autoridades enfrentan cuestionamientos por la evolución de los delitos en el sistema de transporte",
-   "fecha": "2026-12-16T18:06:33+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/rodrigo-paz-este-ano-hemos-tenido-ajustar-cosas-empiezan-obras_1797444367",
-   "titulo": "Rodrigo Paz: \"Este año hemos tenido que ajustar cosas, pero ya empiezan las obras\"",
-   "resumen": "El mandatario anunció que en enero comenzarán obras en Charaña. Adelantó proyecctos de electrificación y comprometió un tinglado, una posta de salud, losetas y puentes para el municipio fronterizo.",
-   "fecha": "2026-12-16T18:06:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/un-agente-de-cbp-mato-a-una-mujer-durante-una-discusion-de-transito-en-san-francisco-la-fiscalia-decidira-si-presenta-cargos/",
-   "titulo": "Un agente de CBP mató a una mujer durante una discusión de tránsito en San Francisco: la fiscalía decidirá si presenta cargos",
-   "resumen": "Las imágenes difundidas por policía registran el altercado previo al tiroteo; autoridades examinan la alegación defensiva, mientras funcionarios locales reclaman pesquisas externas y posibles futuros pasos judiciales",
-   "fecha": "2026-12-16T18:03:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/chico-14-anos-mato-hija-fue-absuelto-problemas-salud-mental-ahora-lucho-conseguir-justicia_1797443840",
-   "titulo": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
-   "resumen": "El gobierno de Malasia ha declarado que permitirá que el \"debido proceso\" siga su curso.",
-   "fecha": "2026-12-16T17:57:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/libertadores-real-potosi-comenzara-local-the-strongest-visitante_1797443716",
-   "titulo": "Libertadores: Real Potosí comenzará de local; The Strongest, de visitante",
-   "resumen": "El Lila puede enfrentar en fase uno a Nacional de Uruguay, Melgar de Perú o Universidad Católica de Ecuador. El Tigre, por su parte, se libró en la segunda etapa de los brasileños Athletico Paranaense y Santos.",
-   "fecha": "2026-12-16T17:55:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/asfi-garantiza-la-seguridad-del-sistema-financiero-y-recomienda-cinco-reglas-para-evitar-estafas-digitales/?utm_source=rss&utm_medium=rss&utm_campaign=asfi-garantiza-la-seguridad-del-sistema-financiero-y-recomienda-cinco-reglas-para-evitar-estafas-digitales",
-   "titulo": "ASFI garantiza la seguridad del sistema financiero y recomienda cinco reglas para evitar estafas digitales",
-   "resumen": "El director general ejecutivo de la Autoridad de Supervisión del Sistema Financiero (ASFI), Mario Requena, garantizó la seguridad del sistema financiero del país y recomendó cinco “reglas de oro” para… The post ASFI garantiza la seguridad del sistema financiero y recomienda cinco reglas para evitar estafas digitales first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T17:53:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/aprehenden-juez-abogado-presunto-consorcio-caso-narcotrafico-riberalta/202612161347531000587.html",
-   "titulo": "Aprehenden a un juez y un abogado por presunto consorcio en caso de narcotráfico en Riberalta",
-   "resumen": "El Ministerio Público investiga posibles hechos de corrupción y la presunta entrega de dinero a servidores públicos para favorecer a personas investigadas por tráfico de drogas. Un fiscal también tiene una orden de aprehensión.",
-   "fecha": "2026-12-16T17:47:53+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/loza-sobre-la-guardia-crucena-si-el-gobierno-nos-abandona-los-departamentos-tomaremos-nuestras-propias-decisiones-NE25561297",
-   "titulo": "Loza sobre la Guardia Cruceña: “Si el Gobierno nos abandona, los departamentos tomaremos nuestras propias decisiones”",
-   "resumen": "Señaló que cualquier iniciativa de esta naturaleza debe analizarse previamente dentro de los límites de la Constitución y del marco normativo nacional y depa...",
-   "fecha": "2026-12-16T17:42:59.677229+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/bolivia-y-chile-sellan-la-agenda-de-integracion-energetica-que-incluye-la-reversion-de-ossa-ii-y-el-suministro-de-combustibles-KH25559672",
-   "titulo": "Bolivia y Chile sellan la Agenda de Integración Energética, que incluye la reversión de OSSA II y el suministro de combustibles",
-   "resumen": "La agenda contempla varios temas, entre ellos la reversión del oleoducto Arica-Charaña, un plan que Bolivia con el objetivo de importar combustibles para aba...",
-   "fecha": "2026-12-16T17:42:59.677229+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/salud/trabajadores-de-salud-de-cochabamba-vuelven-a-parar-y-acatan-una-medida-de-72-horas-por-el-bono-de-vacunacion-IE25561548",
-   "titulo": "Trabajadores de salud de Cochabamba vuelven a parar y acatan una medida de 72 horas por el bono de vacunación",
-   "resumen": "El sector se movilizó este miércoles por las diferentes calles de la ciudad exigiendo atención de las autoridades del Gobierno. La medida se extenderá hasta ...",
-   "fecha": "2026-12-16T17:42:59.677229+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/el-impuesto-que-cobra-por-quedarse-FK25496762",
-   "titulo": "El impuesto que cobra por quedarse",
-   "resumen": "No pregunta qué produce una persona, sino dónde duerme. El Senado tiene la ley en la mesa.",
-   "fecha": "2026-12-16T17:42:59.677229+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-ajuste-a-medias-poca-estabilidad-y-nada-de-crecimiento-GL25488349",
-   "titulo": "Bolivia 2026: Ajuste a medias, poca estabilidad y nada de crecimiento",
-   "resumen": "",
-   "fecha": "2026-12-16T17:42:59.677229+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/the-strongest-anuncia-como-nuevo-refuerzo-al-brasileno-klaidher-macedo-OE25561528",
-   "titulo": "The Strongest anuncia como nuevo refuerzo al brasileño Klaidher Macedo",
-   "resumen": "The Strongest anunció este miércoles la llegada del defensor brasileño Klaidher Macedo como refuerzo para la próxima temporada. Con 27 años, tendrá su primera experiencia en el fútbol boliviano. Macedo se formó en las divisiones inferiores del Palmeiras de Brasil y desarrolló gran parte de su carrer...",
-   "fecha": "2026-12-16T17:42:59.677229+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261216/bolivia-chile-inician-dialogo-publico-privado-integracion-energetica",
-   "titulo": "Bolivia y Chile inician diálogo público - privado para la integración energética",
-   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, informó este miércoles que se está llevado a cabo en Santa Cruz el diálogo público – privado entre Bolivia y Chile para impulsar la integración energética, que contempla el intercambio de electricidad, explorar alternativas de suministro de combustibles y fortalecer la seguridad energética regional.",
-   "fecha": "2026-12-16T17:36:19+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/senado-aprueba-grande-detalle-proyecto-ley-financiamiento-climatico_1797442503",
-   "titulo": "Senado sanciona la Ley del financiamiento climático",
-   "resumen": "La iniciativa fue sancionada por el presidente del Senado, Diego Ávila, tras recibir el respaldo por la mayoría de los legisladores. La propuesta pasa al Ejecutivo para su promulgación",
-   "fecha": "2026-12-16T17:35:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/dircabi-anuncia-subasta-cuatro-avionetas-diciembre/202612161331511000584.html",
-   "titulo": "Dircabi anuncia la subasta de cuatro avionetas este diciembre",
-   "resumen": "Dircabi subastará por primera vez cuatro avionetas incautadas al narcotráfico, en procesos previstos para diciembre en Trinidad y Santa Cruz, con el fin de generar recursos para el Estado.",
-   "fecha": "2026-12-16T17:31:51+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/registran-nuevo-feminicidio-ciudad-paz-policia-investiga/202612161328411000583.html",
-   "titulo": "Registran un nuevo feminicidio en la ciudad de La Paz; la Policía investiga",
-   "resumen": "La Policía investiga un nuevo caso de feminicidio registrado en la ciudad de La Paz, luego de que una mujer fuera encontrada sin signos vitales en el interior de un hospedaje, ubicado en la zona de Sopocachi. El director de la Fuerza Especial...",
-   "fecha": "2026-12-16T17:28:41+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/conoce-siete-modalidades-engano-robos-fraudes-digitales/202612161324481000582.html",
-   "titulo": "Conoce las siete modalidades de engaño para robos y fraudes digitales",
-   "resumen": "Ante el incremento de robos y fraudes digitales, la ASFI advirtió sobre siete modalidades de engaño, desde enlaces y aplicaciones falsas hasta ofertas de inversión y préstamos fraudulentos.",
-   "fecha": "2026-12-16T17:24:48+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tres-personas-presentaran-declarar-calidad-testigos-ataque-armado-empresario_1797441722",
-   "titulo": "Tres personas se presentarán a declarar en calidad de testigos por el ataque armado en contra de un empresario",
-   "resumen": "Brindarán declaración en la fiscalía del municipio de Porongo. Mientras tanto, siguen los operativos y la estricta vigilancia en los dos puentes del Urubó",
-   "fecha": "2026-12-16T17:22:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/sebastian-marset-conocera-formalmente-este-miercoles-acusacion-eeuu-su",
-   "titulo": "Sebastián Marset conocerá formalmente este miércoles la acusación de EEUU en su contra",
-   "resumen": "Este miércoles, el narcotraficante uruguayo Sebastián Marset deberá comparecer ante la Justicia de Estados Unidos para la lectura formal de los cargos por los que se lo acusa y que enfrenta. Según se conoce, durante la audiencia, Marset será notificado oficialmente de los delitos que se le imputan donde deberá declararse culpable o inocente antes de la instalación del juicio que está previsto para el próximo 11 de enero de 2027. Entre los cargos…",
-   "fecha": "2026-12-16T17:18:13+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/dircabi-anuncia-la-subasta-de-cuatro-avionetas-este-diciembre",
-   "titulo": "Dircabi anuncia la subasta de cuatro avionetas este diciembre",
-   "resumen": "La Dirección General de Registro, Control y Administración de Bienes Incautados (Dircabi) anunció la subasta de cuatro avionetas durante diciembre, en lo que representa su primera monetización de aeronaves incautadas por delitos vinculados al narcotráfico, según informó su director, Héctor Montes. El proceso comenzará este viernes 18 de diciembre en Trinidad, donde se subastarán tres avionetas, y continuará el 28 de diciembre en Santa Cruz, con…",
-   "fecha": "2026-12-16T17:14:02+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/the-strongest-incorpora-defensor-brasileno-klaidher-macedo_1797441040",
-   "titulo": "The Strongest incorpora al defensor brasileño Klaidher Macedo",
-   "resumen": "Tiene perfil zurdo y en la segunda mitad del año estuvo en el fútbol e Kazajistán. El Tigre anunció oficialmente las partidas de Rodrigo Banegas, Víctor Cuéllar y Carlos Roca.",
-   "fecha": "2026-12-16T17:10:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/el-seguro-social-cambia-su-calendario-de-pagos-para-enero-de-2027-quienes-recibiran-antes-su-dinero/",
-   "titulo": "El Seguro Social cambia su calendario de pagos para enero de 2027: quiénes recibirán antes su dinero",
-   "resumen": "La modificación responde a la coincidencia de las fechas habituales de depósito con días festivos y el fin de semana, por lo que algunos beneficiarios tendrán que organizar sus gastos con anticipación",
-   "fecha": "2026-12-16T17:09:09+00:00",
-   "medio": "Infobae"
   }
  ]
 }
