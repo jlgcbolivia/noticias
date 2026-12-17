@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T11:47:03.249230+00:00",
+ "actualizado": "2026-12-17T12:58:11.009051+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,87 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/una-semana-despues-del-hecho-se-presento-a-declarar-el-director-policial-que-protagonizo-accidente-en-santa-cruz-DF25577613",
+   "titulo": "Una semana después del hecho, se presentó a declarar el director policial que protagonizó accidente en Santa Cruz",
+   "resumen": "El actual director de la Fatescipol estuvo involucrado en un hecho de tránsito que dejó una persona herida. Acudió a la EPI 8 a declarar y quedó en libertad",
+   "fecha": "2026-12-17T12:58:11.009051+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/debate-del-pge-2027-se-frena-en-puerta-del-receso-es-continuismo-del-mas-y-se-basa-en-creditos-advierte-claros-HF25577066",
+   "titulo": "Debate del PGE 2027 se frena en puerta del receso; “es continuismo del MAS y se basa en créditos”, advierte Claros",
+   "resumen": "La Cámara Baja informó que el propósito de devolver el documento a la comisión es elaborar un nuevo informe que contemple las observaciones planteadas en el ...",
+   "fecha": "2026-12-17T12:58:11.009051+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/la-viral-boda-de-maguiver-y-maria-cuatro-dias-de-fiesta-con-artistas-nacionales-e-internacionales-FF25576883",
+   "titulo": "La viral boda de Maguiver y María: cuatro días de fiesta con artistas nacionales e internacionales",
+   "resumen": "Potosí se prepara para la “Boda del Año 2026”, con una cartelera musical de lujo",
+   "fecha": "2026-12-17T12:58:11.009051+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-diaspora-politica-y-civil-boliviana-el-gran-tema-a-abordar-el-2027-IF25578202",
+   "titulo": "La diáspora política y civil boliviana, el gran tema a abordar el 2027",
+   "resumen": "",
+   "fecha": "2026-12-17T12:58:11.009051+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-revolucion-de-la-propiedad-y-conversaciones-de-salon-IF25572183",
+   "titulo": "La revolución de la propiedad y conversaciones de salón",
+   "resumen": "",
+   "fecha": "2026-12-17T12:58:11.009051+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-primer-ministro-britanico-andy-burnham-propuso-reemplazar-la-camara-de-los-lores-con-un-senado/",
+   "titulo": "El primer ministro británico Andy Burnham propuso reemplazar la Cámara de los Lores con un Senado",
+   "resumen": "La iniciativa, incluida en el plan Hope for Britain, prevé una segunda instancia representativa y conservaría la preeminencia de los Comunes. Cómo se elegirían los integrantes y qué resistencia podría tener el proyecto",
+   "fecha": "2026-12-17T12:53:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/zelensky-se-reune-con-los-lideres-de-la-ue-tras-lanzar-duras-criticas-a-donald-trump-por-su-postura-ante-la-invasion-rusa/",
+   "titulo": "Zelensky se reúne con los líderes de la UE tras lanzar duras críticas a Donald Trump por su postura ante la invasión rusa",
+   "resumen": "El mandatario ucraniano calificó de absurdas las declaraciones del jefe de la Casa Blanca en Miami, donde sugirió que Moscú buscaba detener las hostilidades mientras Kiev pretendía continuar con los enfrentamientos armados",
+   "fecha": "2026-12-17T12:31:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/subieron-395-murieron-219-el-relato-de-un-sobreviviente-de-una-de-las-travesias-migratorias-mas-mortiferas-de-senegal/",
+   "titulo": "Subieron 395, murieron 219: el relato de un sobreviviente de una de las travesías migratorias más mortíferas de Senegal",
+   "resumen": "Mamadou Moussa Diop relató a la AFP cómo abordó una embarcación endeble y sobrecargada, donde el agua potable pronto se agotó. Empezaron a beber del mar y la tragedia fue inevitable: “Nos vimos obligados a arrojar los cuerpos al agua”",
+   "fecha": "2026-12-17T12:22:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/este-jueves-concluye-estado-excepcion-bolivia-paz-espera-navidad-conflictos_1797509960",
+   "titulo": "Este jueves concluye el estado de excepción en Bolivia; Paz espera una Navidad sin conflictos",
+   "resumen": "La ampliación de 90 días concluye este jueves. Defensa anticipa que analizará con el Legislativo una nueva aplicación en enero de 2027. El estado de excepción en el país comenzó debido a los más de 50 días de bloqueos en carreteras.",
+   "fecha": "2026-12-17T12:19:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/4-controles-debe-realizar-antes-comprar-paneton-navideno-santa-cruz_1797509563",
+   "titulo": "4 controles que debe realizar antes de comprar un panetón navideño en Santa Cruz",
+   "resumen": "El municipio autorizó 21 marcas de panetones para su comercialización durante las fiestas de fin de año.",
+   "fecha": "2026-12-17T12:12:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/edicion-especial-en-otro-kanal/",
+   "titulo": "¡EDICIÓN ESPECIAL EN OTRO KANAL!",
+   "resumen": "🟣 ¡EDICIÓN ESPECIAL EN OTRO KANAL! EVALUACIÓN DEL 2026: EL CAMBIO QUE NO FUE Este jueves 17 de diciembre, reunimos al equipo de periodistas y analistas de Otro Kanal en un programa conjunto de cierre para hacer el balance definitivo de lo que marcó a Bolivia este 2026: las promesas, los giros pendientes y lo que realmente dejó el año. ✳️ NOS ACOMPAÑAN EN VIVO: ✅ Eduardo Pando Solares ✅ Andrés Gómez Vela ✅ Shirley Gutierrez ✅ Mery Vaca ✅ Raúl…",
+   "fecha": "2026-12-17T12:09:02+00:00",
+   "medio": "Otro Kanal"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/este-17-de-diciembre-termina-la-prorroga-del-estado-de-excepcion-el-gobierno-anuncia-que-evaluara-la-medida-en-enero-GF25576642",
    "titulo": "Este 17 de diciembre termina la prórroga del Estado de excepción; el Gobierno anuncia que evaluará la medida en enero",
@@ -34,6 +111,13 @@
    "resumen": "El pasado domingo, dos hombres fueron asesinados y un menor de edad quedó herido de bala. No hay detenidos ni rastros de los atacantes, mientras testigos y f...",
    "fecha": "2026-12-17T11:47:03.249230+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/gadi-eisenkot-viajara-a-florida-para-mantener-reuniones-de-presentacion-y-trabajo-con-donald-trump/",
+   "titulo": "Gadi Eisenkot viajará a Florida para mantener reuniones de presentación y trabajo con Donald Trump",
+   "resumen": "La cita en Mar-a-Lago está pautada para el martes 22 de diciembre y será la primera del mandatario estadounidense con el nuevo jefe de Gobierno de Israel, que reemplazó a Benjamin Netanyahu",
+   "fecha": "2026-12-17T11:37:28+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/pais/senado-aprueba-ley-inversiones-cambios-remite-ejecutivo/202612170716271000614.html",
@@ -113,6 +197,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/ayelet-shaked-fue-elegida-como-directora-general-del-ministerio-de-defensa-de-israel-sera-la-primera-mujer-en-el-cargo/",
+   "titulo": "Ayelet Shaked fue elegida como directora general del Ministerio de Defensa de Israel: será la primera mujer en el cargo",
+   "resumen": "El ministro Avigdor Liberman propuso a la ex titular de Justicia y del Interior, que se había retirado de la política en 2022. El nombramiento debe ser aprobado por el Gobierno de Gadi Eisenkot",
+   "fecha": "2026-12-17T10:48:51+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/estado-excepcion-concluye-jueves-continuidad-sera-evaluada-enero/202612170647461000608.html",
    "titulo": "Estado de excepción concluye este jueves y su continuidad será evaluada en enero",
    "resumen": "El estado de excepción concluye este jueves y el Gobierno evaluará en enero, junto con los parlamentarios, la posibilidad de retomarlo para evitar nuevos bloqueos.",
@@ -190,6 +281,69 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/casi-27-grados-los-365-dias-del-ano-asi-es-libreville-una-de-las-ciudades-con-clima-mas-estable-del-planeta/",
+   "titulo": "Casi 27 grados los 365 días del año: así es Libreville, una de las ciudades con clima más estable del planeta",
+   "resumen": "Los registros del aeropuerto internacional Léon M'ba muestran que, entre febrero y julio, las temperaturas de la capital apenas oscilan unos pocos grados, un fenómeno ligado directamente a su posición geográfica",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/entre-sillones-muebles-y-maniquies-decorativos-la-insolita-maraton-que-reunio-a-120-corredores-en-inglaterra/",
+   "titulo": "Entre sillones, muebles y maniquíes decorativos: la insólita maratón que reunió a 120 corredores en Inglaterra",
+   "resumen": "La prueba se disputó dentro de un comercio de decoración del hogar al sur de Londres, donde los atletas completaron 34 vueltas por pasillos, livings armados y cocinas de exhibición para cubrir los 42,195 kilómetros reglamentarios",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/historias/2026/12/17/24-metros-de-altura-150-toneladas-y-casi-70-anos-la-historia-del-obelisco-de-aksum-el-rehen-italiano-del-siglo-xx/",
+   "titulo": "24 metros de altura, 150 toneladas y casi 70 años: la historia del Obelisco de Aksum, el “rehén italiano” del siglo XX",
+   "resumen": "Dos tratados bilaterales firmados en 1947 y 1956 prometieron su devolución sin cumplirse, hasta que una comisión conjunta destrabó, recién en 1997, el camino técnico y diplomático hacia la restitución definitiva",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/peter-buffett-afirmo-que-el-legado-de-mas-de-usd-156000-millones-de-su-padre-es-un-regalo-prestado/",
+   "titulo": "Peter Buffett afirmó que el legado de más de USD 156.000 millones de su padre es un “regalo prestado”",
+   "resumen": "El músico y filántropo explicó que ninguno de los tres hermanos consideró ese patrimonio como un derecho heredado automáticamente por el apellido, sino como un compromiso que deben honrar con la comunidad",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/tras-una-alerta-de-seguridad-en-un-barrio-britanico-una-mujer-denuncia-que-quieren-eliminar-sus-adornos-de-navidad/",
+   "titulo": "Tras una alerta de seguridad en un barrio británico, una mujer denuncia que quieren eliminar sus adornos de Navidad",
+   "resumen": "Sheree Trett recibió la orden de retirar la decoración colocada junto a su vivienda en Fakenham, Norfolk. La empresa que administra el complejo calificó la instalación como un riesgo para los residentes",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/un-joven-de-19-anos-cayo-15-metros-por-una-montana-durante-una-caminata-y-sobrevivio-como-fue-el-rescate-de-siete-horas/",
+   "titulo": "Un joven de 19 años cayó 15 metros por una montaña durante una caminata y sobrevivió: cómo fue el rescate de siete horas",
+   "resumen": "Daniel Beadle resultó con lesiones en las piernas luego de que una roca cediera bajo sus pies en Sharp Edge, en el macizo de Blencathra. Fue evacuado por 27 voluntarios del Equipo de Rescate de Montaña de Keswick",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/una-familia-britanica-probo-el-budin-navideno-que-su-abuela-preparo-en-1974-tenia-sabor-a-52-anos/",
+   "titulo": "Una familia británica probó el budín navideño que su abuela preparó en 1974: “Tenía sabor a 52 años”",
+   "resumen": "Graham Wallington, de 69 años, heredó el postre en 2023 de su padre James y lo recuperó durante meses antes de la reunión familiar en Worcestershire",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-union-europea-cambia-las-reglas-del-juego-los-plasticos-reciclados-podran-venderse-como-productos/",
+   "titulo": "La Unión Europea cambia las reglas del juego: los plásticos reciclados podrán venderse como productos",
+   "resumen": "El ente regulador adoptó un nuevo reglamento que unifica los criterios para que los materiales dejen de ser residuos y circulen libremente en el mercado comunitario",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/tragedia-en-los-alpes-un-nino-de-11-anos-muere-tras-caer-70-metros-por-un-barranco-mientras-esquiaba/",
+   "titulo": "Tragedia en los Alpes: un niño de 11 años muere tras caer 70 metros por un barranco mientras esquiaba",
+   "resumen": "El menor iba con su padre y un allegado en la estación de Val Senales cuando se salió del recorrido delimitado, atravesó las redes y no sobrevivió pese a las maniobras de reanimación",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://unitel.bo/noticias/politica/pge-2027-vuelve-a-comision-por-el-voto-de-mas-de-dos-tercios-de-diputados-tras-observaciones-en-sesion-BF25571527",
    "titulo": "PGE 2027 vuelve a comisión por el voto de más de dos tercios de diputados tras observaciones en sesión",
    "resumen": "Tras más de cinco horas de debate, los diputados votaron para que el PGE 2027 vuelva a la Comisión de Planificación y subsane las observaciones realizadas du...",
@@ -211,6 +365,34 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-dictador-norcoreano-kim-jong-un-exigio-ampliar-la-capacidad-de-produccion-de-armas-tras-su-visita-a-una-planta-de-municiones/",
+   "titulo": "El dictador norcoreano Kim Jong-un exigió ampliar la capacidad de producción de armas tras su visita a una planta de municiones",
+   "resumen": "La visita del miércoles se produjo mientras Pyongyang disparaba proyectiles balísticos de corto alcance al Mar Amarillo y después de anunciar que revisará su postura atómica ante amenazas regionales externas",
+   "fecha": "2026-12-17T06:42:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/antonio-guterres-planteo-la-posibilidad-de-designar-un-titular-interino-en-la-onu-ante-la-falta-de-consenso-sobre-su-sucesor/",
+   "titulo": "Antonio Guterres planteó la posibilidad de designar un titular interino en la ONU ante la falta de consenso sobre su sucesor",
+   "resumen": "La idea se produjo después de que el Consejo de Seguridad fracasara el miércoles, por undécima vez, en la elección de un candidato para dirigir la organización",
+   "fecha": "2026-12-17T06:41:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/canada-eligio-lago-ontario-como-la-expresion-de-2026-tras-el-interes-de-donald-trump-por-renombrarlo/",
+   "titulo": "Canadá eligió “Lago Ontario” como la expresión de 2026 tras el interés de Donald Trump por renombrarlo",
+   "resumen": "La Sociedad del Inglés Canadiense informó que la consulta digital reunió a más de 1.400 participantes de todas las provincias y territorios tras conflicto por la denominación impulsada desde la Casa Blanca",
+   "fecha": "2026-12-17T06:39:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/un-tribunal-frances-rechazo-los-recursos-de-marine-le-pen-contra-su-condena-por-malversacion-de-fondos-del-parlamento-europeo/",
+   "titulo": "Un tribunal francés rechazó los recursos de Marine Le Pen contra su condena por malversación de fondos del Parlamento Europeo",
+   "resumen": "La líder de Agrupación Nacional enfrenta ahora la posibilidad de retirar el planteo, una decisión que volvería definitiva la sentencia pero que, según su cálculo, podría despejar el camino para su candidatura presidencial en 2027",
+   "fecha": "2026-12-17T04:44:41+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/loteria-powerball-ganadores-del-16-de-diciembre-de-2026/",
    "titulo": "Lotería Powerball: ganadores del 16 de diciembre de 2026",
    "resumen": "Esta lotería estadounidense lleva a cabo tres sorteos a la semana, los lunes, miércoles y sábados, en los que puedes ganar varios millones de dólares",
@@ -223,6 +405,20 @@
    "resumen": "Ante la conclusión del estado de excepción este 17 de diciembre, el Ministerio de Defensa informó que el próximo año, posiblemente en enero, se volverá a evaluar si se retoma esta medida adoptada por el Gobierno para evitar los bloqueos. “Vamos a evaluar probablemente en los primeros días de enero, en conjunto con los parlamentarios, la posibilidad de continuar con un Estado que ha sido positivo desde el punto de vista de la seguridad de los…",
    "fecha": "2026-12-17T04:15:38+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-regimen-de-iran-anuncio-la-creacion-de-un-consejo-de-guerra-economico-en-plena-crisis-por-las-reservas-de-gas-y-energia/",
+   "titulo": "El régimen de Irán anunció la creación de un Consejo de Guerra Económico en plena crisis por las reservas de gas y energía",
+   "resumen": "El presidente iraní anunció que el nuevo órgano acelerará decisiones para enfrentar el bloqueo estadounidense a los puertos de la república islámica, mediante atribuciones que permitirán eludir parte de los trámites administrativos con respaldo parlamentario en el país",
+   "fecha": "2026-12-17T03:49:46+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/gadi-eisenkot-converso-con-emmanuel-macron-sobre-el-regimen-irani-y-libano-en-nuevo-acercamiento-a-europa/",
+   "titulo": "Gadi Eisenkot conversó con Emmanuel Macron sobre el régimen iraní y Líbano en nuevo acercamiento a Europa",
+   "resumen": "El primer ministro israelí planteó al presidente de Francia la necesidad de desarmar al grupo terrorista Hezbollah y valoró la mediación de París en los conflictos que atraviesa Medio Oriente",
+   "fecha": "2026-12-17T03:48:54+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/emiten-orden-de-aprehension-contra-juez-acusada-de-liberar-a-presuntos-integrantes-del-pcc-LF25571749",
@@ -377,6 +573,13 @@
    "resumen": "Pese a los cuestionamientos sobre la permanencia del Impuesto a las Grandes Fortunas (IGF), creado durante el Gobierno de Luis Arce, el Senado aprobó la noche de este miércoles la Ley de Inversiones sin incorporar modificaciones para eliminar ese tributo. “Se ha aprobado la ley en su estación en grande y en detalle. Por lo tanto, la misma es sancionada en este momento”, sostuvo el presidente de la Cámara Alta, Diego Ávila. Con la decisión de la…",
    "fecha": "2026-12-17T02:09:57+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/trump-celebro-el-intercambio-de-prisioneros-entre-rusia-y-ucrania-seguiremos-trabajando-para-lograr-una-paz-duradera/",
+   "titulo": "Trump celebró el intercambio de prisioneros entre Rusia y Ucrania: “Seguiremos trabajando para lograr una paz duradera”",
+   "resumen": "“Hoy fue un día hermoso para miles de familias. No hay mayor regalo de Navidad que poder llevar a un ser querido de regreso a casa”, afirmó el presidente de Estados Unidos, quien destacó la labor de sus enviados en Bielorrusia para supervisar el canje de rehenes",
+   "fecha": "2026-12-17T02:01:23+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://erbol.com.bo/nacional/caso-cuoteos-encuesta-refleja-la-desconfianza-ciudadana-en-que-se-sancione-responsables",
@@ -589,11 +792,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-inteligencia-de-canada-senalo-a-iran-por-los-ataques-contra-sinagogas-y-el-consulado-de-estados-unidos-en-toronto/",
+   "titulo": "La inteligencia de Canadá señaló a Irán por los ataques contra sinagogas y el consulado de Estados Unidos en Toronto",
+   "resumen": "El jefe del servicio de inteligencia canadiense aseguró que los episodios presentan características propias de operaciones de Teherán. El primer ministro, Mark Carney, prometió tomar todas las medidas necesarias para proteger a la población",
+   "fecha": "2026-12-17T00:48:33+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/incautan-us-300-000-casi-bs-1-millon-casa-hermana-exjefe-felcn_1797468430",
    "titulo": "Incautan $us 300.000 y casi Bs 1 millón en casa de una hermana del exjefe de la Felcn",
    "resumen": "El general Ángel Morales permanece detenido en Palmasola por el caso Roma. Es investigado por presuntamente haber recibido un soborno de $us 500.000 a cambio de brindar protección a Sebastián Marset.",
    "fecha": "2026-12-17T00:47:10+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-sangre-de-san-genaro-se-mantuvo-solida-en-la-capilla-del-tesoro-en-napoles-durante-la-festividad-de-diciembre/",
+   "titulo": "La sangre de San Genaro se mantuvo sólida en la Capilla del Tesoro en Nápoles durante la festividad de diciembre",
+   "resumen": "La ampolla fue mostrada en la Capilla del Tesoro desde las 9 hasta las 12.30, sin que su contenido rojizo cambiara de consistencia ante los devotos reunidos para la liturgia dedicada al patrono local",
+   "fecha": "2026-12-17T00:44:36+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/cae-alias-cachupin-vinculado-fuga-masiva-palmasola-2005_1797467966",
@@ -629,6 +846,13 @@
    "resumen": "El titular de Economía y Finanzas Públicas, Christian Morales, confirmó este miércoles que el Ejecutivo anulará la Ley de Promoción de Inversiones vigente desde 2014, normativa impulsada en el mandato del expresidente Evo Morales. ...",
    "fecha": "2026-12-17T00:34:05+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/zelensky-se-mostro-dispuesto-a-reunirse-con-putin-para-negociar-una-salida-a-la-guerra-en-ucrania/",
+   "titulo": "Zelensky se mostró dispuesto a reunirse con Putin para negociar una salida a la guerra en Ucrania",
+   "resumen": "El presidente ucraniano planteó la posibilidad de un encuentro en un país neutral y pidió que la tregua durante las fiestas de Navidad y Año Nuevo sirva para iniciar un cese de hostilidades más prolongado. También respaldó la mediación de Donald Trump y reclamó mayor coordinación militar europea",
+   "fecha": "2026-12-17T00:32:35+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://erbol.com.bo/seguridad/oviedo-ratifica-que-capturar%C3%A1n-evo-pero-se-hace-cuando-se-puede-hacer",
@@ -3289,230 +3513,6 @@
    "resumen": "El presidente lamentó el incidente en el que se vio involucrado un empresario en la zona del Urubó, en el municipio de Porongo (Santa Cruz), la noche del lunes, cuando un grupo armado lo interceptó al llegar a su condominio y disparó contra su vehículo blindado. “Santa Cruz no puede ser presa de las mafias”, subrayó el jefe de Estado, mientras la Policía Boliviana busca a los sujetos armados que protagonizaron la emboscada. Casos Entre los…",
    "fecha": "2026-12-15T21:52:30+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/estafas-digitales-asoban-afirma-que-son-casos-aislados-y-pide-prevencion-y-responsabilidad-a-los-usuarios/?utm_source=rss&utm_medium=rss&utm_campaign=estafas-digitales-asoban-afirma-que-son-casos-aislados-y-pide-prevencion-y-responsabilidad-a-los-usuarios",
-   "titulo": "Estafas digitales: Asoban afirma que son casos “aislados” y pide prevención y responsabilidad a los usuarios",
-   "resumen": "La Asociación de Bancos Privados de Bolivia (Asoban) se refirió este martes a los casos de estafas digitales que se presentan en el país y afirmó que se trata de… The post Estafas digitales: Asoban afirma que son casos “aislados” y pide prevención y responsabilidad a los usuarios first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T21:52:26+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/parlamentarios-presentan-ley-corta-diputados-eliminar-impuesto-grandes-fortunas_1797371505",
-   "titulo": "Parlamentarios presentan ley corta ante Diputados para eliminar el Impuesto a las Grandes Fortunas",
-   "resumen": "La iniciativa busca que la propuesta ingrese con dispensación de trámite y sea tratada de manera independiente en el Senado",
-   "fecha": "2026-12-15T21:51:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261215/lider-industrial-es-ministro-trabajo",
-   "titulo": "Un líder industrial es Ministro de Trabajo",
-   "resumen": "Pablo Óscar Camacho García es el nuevo ministro de Trabajo, Empleo y Previsión Social. Lo posesionó este martes el presidente Rodrigo Paz, durante un acto oficial realizado en la Casa Grande del Pueblo. La nueva autoridad gubernamental anunció que impulsará la modernización de la normativa laboral, la digitalización de los servicios de esa cartera de Estado y medidas para ampliar el empleo formal en el país.",
-   "fecha": "2026-12-15T21:49:25+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797371313",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-15T21:48:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/fbf-inspeccionara-estadio-warnes-miras-temporada-2027_1797371298",
-   "titulo": "La FBF inspeccionará el estadio de Warnes con miras a la temporada 2027",
-   "resumen": "El escenario deportivo será evaluado este miércoles para determinar si reúne las condiciones necesarias para albergar los partidos de San Juan en la División Profesional.",
-   "fecha": "2026-12-15T21:48:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/rafael-paz-declara-ataque-armado-fiscalia-revela-vehiculo-recibio-13-disparos_1797371171",
-   "titulo": "Rafael Paz declara por ataque armado y Fiscalía revela que su vehículo recibió 13 disparos",
-   "resumen": "La fiscal departamental de Santa Cruz, Rose María Barrientos, informó que el empresario brindó datos \"precisos\" que orientarán las investigaciones",
-   "fecha": "2026-12-15T21:46:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/sabe-usted-realmente-esta-comprando_1797371110",
-   "titulo": "¿Sabe usted lo que realmente está comprando?",
-   "resumen": "",
-   "fecha": "2026-12-15T21:45:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-sp-500-acumula-una-caida-superior-al-9-y-se-encamina-su-cuarta-baja-mensual-consecutiva/",
-   "titulo": "El S&P 500 acumula una caída superior al 9% y se encamina su cuarta baja mensual consecutiva",
-   "resumen": "La racha de retrocesos sería la más prolongada para los últimos cuatro meses de un año desde 1941, mientras el sector inmobiliario fue el único de los once que avanzó",
-   "fecha": "2026-12-15T21:42:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/agro-pide-senado-ajuste-ley-inversiones-que-invertir-campo-cuente-conservar-tierra/202612151741131000554.html",
-   "titulo": "Agro pide al Senado ajuste a la Ley de Inversiones y que invertir en el campo cuente para conservar la tierra",
-   "resumen": "El reglamento agrario vigente establece que esas mejoras no cuentan para acreditar el trabajo de la tierra, una regla que el sector considera contraria al propósito mismo de la ley.",
-   "fecha": "2026-12-15T21:41:13+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/derecho-imaginar-manana_1797370750",
-   "titulo": "El derecho a imaginar el mañana",
-   "resumen": "",
-   "fecha": "2026-12-15T21:39:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/no-necesitamos-ser-iguales-tener-identidad-comun_1797370545",
-   "titulo": "No necesitamos ser iguales para tener una identidad común",
-   "resumen": "",
-   "fecha": "2026-12-15T21:35:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/gabriel-villamil-espacio-liga-quito-futuro-incierto_1797370291",
-   "titulo": "Gabriel Villamil, sin espacio en Liga de Quito y con un futuro incierto",
-   "resumen": "El mediocampista nacional perdió protagonismo durante la última temporada y figura entre los jugadores que no continuarían en el conjunto albo.",
-   "fecha": "2026-12-15T21:31:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/relacion-existe-educacion-democracia_1797370291",
-   "titulo": "¿Qué relación existe entre la educación y la democracia?",
-   "resumen": "",
-   "fecha": "2026-12-15T21:31:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/trump-declarara-bajo-juramento-el-19-y-20-de-enero-en-su-demanda-por-difamacion-contra-la-bbc/",
-   "titulo": "Trump declarará bajo juramento el 19 y 20 de enero en su demanda por difamación contra la BBC",
-   "resumen": "El juez fijó siete horas de interrogatorio grabado en video, después de que el presidente cancelara una primera cita en octubre. La causa quedaría lista para juicio en mayo, reducida a la mitad de los 10.000 millones de dólares que reclamaba",
-   "fecha": "2026-12-15T21:25:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-posesiona-a-pablo-camacho-como-nuevo-ministro-de-trabajo-MG25543953",
-   "titulo": "Rodrigo Paz posesiona a Pablo Camacho como nuevo ministro de Trabajo",
-   "resumen": "Se trata de la tercera autoridad a la cabeza de esta cartera en la era de Rodrigo Paz, quien asumirá el cargo que dejó vacante Williams Bascopé tras una sali...",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobierno-envio-al-legislativo-un-proyecto-de-ley-para-eliminar-el-impuesto-a-las-fortunas-dice-el-presidente-del-senado-LG25542669",
-   "titulo": "Gobierno envió al legislativo un proyecto de ley para eliminar el Impuesto a las Fortunas, dice el presidente del Senado",
-   "resumen": "El presidente del Senado, Diego Ávila, informó que el Ejecutivo remitió un proyecto de ley para abrogar el IGF. El documento está en la Comisión de Planifica...",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/estas-son-10-recomendaciones-de-la-banca-para-evitar-estafas-digitales-HG25543567",
-   "titulo": "Estas son 10 recomendaciones de la banca para evitar estafas digitales",
-   "resumen": "El secretario ejecutivo de Asoban pidió a los consumidores financieros extremar los cuidados al utilizar sus dispositivos móviles, proteger sus credenciales ...",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/el-grupo-armado-que-ataco-la-clinica-es-el-mismo-que-atento-contra-el-empresario-esto-dice-la-fiscalia-KG25542338",
-   "titulo": "¿El grupo armado que atacó la clínica es el mismo que atentó contra el empresario? Esto dice la Fiscalía",
-   "resumen": "La Fiscalía investiga como tentativa de asesinato el ataque al empresario ocurrido la noche de este lunes",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/asoban-advierte-que-los-usuarios-son-el-eslabon-mas-vulnerable-frente-a-las-estafas-digitales-KG25543229",
-   "titulo": "Asoban advierte que los usuarios son el eslabón más vulnerable frente a las estafas digitales",
-   "resumen": "Desde la institución señalaron que los ciberdelincuentes buscan acceder a cuentas bancarias mediante engaños y enlaces fraudulentos, por lo que piden a los u...",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senadora-de-sumate-las-cinco-fuerzas-politicas-estamos-dispuestas-a-apoyar-la-eliminacion-del-igf-MG25541793",
-   "titulo": "Senadora de Súmate: “Las cinco fuerzas políticas estamos dispuestas a apoyar la eliminación del IGF”",
-   "resumen": "La senadora Claudia Mallón señaló que, si la norma es observada, deberá ser devuelta a la Cámara de Diputados para su revisión y corrección antes de retornar...",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/el-tigre-se-medira-con-grandes-equipos-del-futbol-sudamericano-en-uruguay-KG25543119",
-   "titulo": "El Tigre se medirá con grandes equipos del fútbol sudamericano en Uruguay",
-   "resumen": "The Strongest disputará un torneo amistoso de pretemporada en Uruguay, del 7 al 17 de enero de 2027. La denominada ‘Serie Río de La Plata’ contará con la participación de grandes clubes sudamericanos y será una buena oportunidad para que los equipos continúen con su preparación de cara a la próxima ...",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/bolivar-termina-la-temporada-en-el-puesto-21-del-ranking-de-la-conmebol-JG25542920",
-   "titulo": "Bolívar termina la temporada en el puesto 21 del ranking de la Conmebol",
-   "resumen": "La Confederación Sudamericana de Fútbol (Conmebol) dio a conocer su ranking de clubes para iniciar la temporada 2027 con la presencia de Bolívar en el top-30, siendo la academia paceña el único equipo boliviano en la clasificación. El cuadro celeste, que hizo una aceptable temporada en el plano inte...",
-   "fecha": "2026-12-15T21:21:11.217652+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/el-concejo-de-la-paz-modifica-la-ley-de-alivio-tributario-y-ahora-el-beneficio-tendra-un-tope-de-bs-125-000/?utm_source=rss&utm_medium=rss&utm_campaign=el-concejo-de-la-paz-modifica-la-ley-de-alivio-tributario-y-ahora-el-beneficio-tendra-un-tope-de-bs-125-000",
-   "titulo": "El Concejo de La Paz modifica la Ley de Alivio Tributario y ahora el beneficio tendrá un tope de Bs 125.000",
-   "resumen": "El Concejo Municipal de La Paz aprobó este martes 15 de diciembre el informe de la Comisión de Desarrollo Económico tras incorporar parte de las observaciones presentadas por el alcalde… The post El Concejo de La Paz modifica la Ley de Alivio Tributario y ahora el beneficio tendrá un tope de Bs 125.000 first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T21:20:13+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/alcalde-de-tarija-gestiona-autos-el%C3%A9ctricos-con-brasil-lo-que-en-gasolina-era-bs-250-ser%C3%ADa",
-   "titulo": "Alcalde de Tarija gestiona autos eléctricos con Brasil: lo que en gasolina era Bs 250, sería a Bs 40 con electricidad",
-   "resumen": "El alcalde de Tarija, Johnny Torres, anunció que impulsa gestiones con Brasil para facilitar la incorporación de automóviles y microbuses eléctricos al transporte boliviano, con el objetivo de reducir los costos de operación y ofrecer alternativas frente al encarecimiento de los combustibles.",
-   "fecha": "2026-12-15T21:19:51+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/caso-riquer-avis-pareja-va-prision-seis-meses-amigo-recibe-detencion-domiciliaria/202612151714121000551.html",
-   "titulo": "Caso Riquer Avis: su pareja va a prisión por seis meses y su amigo recibe detención domiciliaria",
-   "resumen": "La Fiscalía investiga el hecho como asesinato. La víctima, de 41 años, murió por heridas provocadas con un arma blanca. Los dos investigados compartían con él antes de que se produjera una riña.",
-   "fecha": "2026-12-15T21:14:12+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/asoban-atribuye-descuido-usuarios-vulnerabilidad-estafas-digitales_1797368842",
-   "titulo": "Asoban atribuye al descuido de usuarios la vulnerabilidad ante las estafas digitales",
-   "resumen": "El secretario ejecutivo de la entidad, Nelson Villalobos, aseguró que los bancos operan en entornos de alta seguridad y que los ciberdelincuentes buscan obtener las credenciales de los clientes mediante engaños, enlaces y aplicaciones fraudulentas.",
-   "fecha": "2026-12-15T21:07:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/caso-aisem-quiroga-pidio-postergar-su-declaracion-el-tata-quispe-le-ofrece-garantias-para-asistir-como-testigo/?utm_source=rss&utm_medium=rss&utm_campaign=caso-aisem-quiroga-pidio-postergar-su-declaracion-el-tata-quispe-le-ofrece-garantias-para-asistir-como-testigo",
-   "titulo": "Caso Aisem: Quiroga pidió postergar su declaración; el ‘Tata’ Quispe le ofrece garantías para asistir como testigo",
-   "resumen": "La exdirectora de la Agencia de Infraestructura en Salud y Equipamiento Médico (AISEM), Daniela Quiroga, no asistió a declarar, en calidad de testigo, por el caso de presuntas presiones legislativas… The post Caso Aisem: Quiroga pidió postergar su declaración; el ‘Tata’ Quispe le ofrece garantías para asistir como testigo first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T21:06:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/consejo-magistratura-instala-sala-plena-definir-situacion-carlos-spencer_1797368528",
-   "titulo": "El Consejo de la Magistratura instala Sala Plena para definir la situación de Carlos Spencer",
-   "resumen": "La sesión fue convocada por el decano de la institución, Manuel Baptista, y comenzó a las 10:00 con la participación de la consejera Gabriela Araoz",
-   "fecha": "2026-12-15T21:02:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/1-de-cada-3-compradores-deja-que-la-ia-elija-o-complete-sus-compras-navidenas/",
-   "titulo": "1 de cada 3 compradores deja que la IA elija o complete sus compras navideñas",
-   "resumen": "Una encuesta realizada entre casi 2.000 adultos de Estados Unidos reveló que estas herramientas dejaron de limitarse a sugerir regalos y hoy avanzan hasta la instancia de pago, con autorización del usuario",
-   "fecha": "2026-12-15T21:00:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/lideres-civicos-coinciden-lucha-continua-consolidacion-autonomia-departamental_1797368176",
-   "titulo": "Líderes cívicos coinciden que la lucha continúa por la consolidación de la autonomía departamental",
-   "resumen": "En conmemoración a los 20 años de la autonomía departamental en Tarija, cívicos organizan un cabildo en el centro político de la chapaca",
-   "fecha": "2026-12-15T20:56:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/alla-gimnasio-dice-ciencia-creatina-rendimiento-fisico-funcion-cognitiva_1797368172",
-   "titulo": "Más allá del gimnasio: qué dice la ciencia sobre la creatina, desde el rendimiento físico hasta la función cognitiva",
-   "resumen": "Su aporte al rendimiento físico, la salud muscular y la recuperación despierta interés entre deportistas y personas que buscan mantenerse activas en distintas etapas de la vida",
-   "fecha": "2026-12-15T20:56:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/bid-aprueba-credito-us-400-millones-proteger-consumo-gas-bolivia_1797368141",
-   "titulo": "BID aprueba crédito de $us 400 millones para proteger el consumo de gas en Bolivia",
-   "resumen": "El financiamiento busca garantizar el acceso al GLP mediante un bono por familia al momento de la compra. El programa prevé beneficiar a cerca de 2,1 millones de hogares",
-   "fecha": "2026-12-15T20:55:41+00:00",
-   "medio": "El Deber"
   }
  ]
 }
