@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17T16:50:59.941958+00:00",
+ "actualizado": "2026-12-17T17:43:26.303412+00:00",
  "estado": {
-  "Los Tiempos": 0,
+  "Los Tiempos": 20,
   "Opinión": 20,
   "El Deber": 25,
   "La Razón": 0,
@@ -14,6 +14,90 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/una-victoria-historica-para-el-futuro-de-bolivia-subsecretario-de-eeuu-destaca-la-aprobacion-de-la-ley-de-inversiones-KK25584482",
+   "titulo": "“Una victoria histórica para el futuro de Bolivia”: Subsecretario de EEUU destaca la aprobación de la Ley de Inversiones",
+   "resumen": "El subsecretario de Estado para Asuntos del Hemisferio Occidental de los Estados Unidos, Juan Pablo Segura, visitó el país el 3 de diciembre y en ese entonce...",
+   "fecha": "2026-12-17T17:43:26.303412+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/salud/cochabamba-trabajadores-de-salud-levantan-el-paro-de-72-horas-tras-compromiso-de-pago-del-bono-de-vacunacion-JK25584580",
+   "titulo": "Cochabamba: Trabajadores de salud levantan el paro de 72 horas tras compromiso de pago del bono de vacunación",
+   "resumen": "El sector dejó sin efecto la medida de presión este jueves luego de recibir el compromiso del Ministerio de Salud de cancelar el beneficio en el transcurso d...",
+   "fecha": "2026-12-17T17:43:26.303412+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/el-alto-joven-muere-atropellado-cerca-del-puente-vela-el-conductor-fue-aprehendido-EK25583601",
+   "titulo": "El Alto: Joven muere atropellado cerca del puente Vela, el conductor fue aprehendido",
+   "resumen": "La víctima tiene aproximadamente 20 años y se presume que falleció instantáneamente tras ser impactado por un motorizado",
+   "fecha": "2026-12-17T17:43:26.303412+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/la-camara-de-senadores-sesiona-este-jueves-para-analizar-cuatro-creditos-internacionales-HK25583444",
+   "titulo": "La Cámara de Senadores sesiona este jueves para analizar cuatro créditos internacionales",
+   "resumen": "Entre los prestamos están el financiamiento de $us 110 millones del Banco de Desarrollo de América Latina y el Caribe (CAF), para la construcción de la plant...",
+   "fecha": "2026-12-17T17:43:26.303412+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/coach-academico-ia-nueva-forma-planificar-ensenar-evaluar-inteligencia-artificial-universidad/202612171339521000629.html",
+   "titulo": "Coach Académico IA, una nueva forma de planificar, enseñar y evaluar con inteligencia artificial en la universidad",
+   "resumen": "La inteligencia artificial puede resolver ejercicios y explicar conceptos en segundos, pero obtener una respuesta no garantiza que el estudiante haya comprendido el tema. Ese es uno de los retos que enfrenta la educación superior: incorporar...",
+   "fecha": "2026-12-17T17:39:52+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/snap-en-enero-de-2027-como-saber-cuando-depositan-los-beneficios-en-cada-estado-de-eeuu/",
+   "titulo": "SNAP en enero de 2027: cómo saber cuándo depositan los beneficios en cada estado de EEUU",
+   "resumen": "Los hogares inscritos en el programa de asistencia alimentaria pueden consultar los cronogramas habituales de emisión y conocer qué factores determinan la acreditación del dinero",
+   "fecha": "2026-12-17T17:38:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-responde-analistas-que-cuestionan-cr%C3%A9ditos-%E2%80%9Cvean-pues-para-esto-es-la-plata-para-obras%E2%80%9D",
+   "titulo": "Paz responde a analistas que cuestionan créditos: “Vean pues, para esto es la plata, para obras”",
+   "resumen": "El presidente Rodrigo Paz respondió a las críticas de algunos analistas por los préstamos que gestiona su Gobierno y afirmó que los recursos obtenidos mediante financiamiento se destinarán a obras en salud, educación, infraestructura y producción. “Hay algunos de esos analistas dicen: ‘qué bárbaro, el Rodrigo Paz se está prestando plata’. Vean pues, para esto es la plata, para obras que tienen necesidad nuestro pueblo, en áreas donde se…",
+   "fecha": "2026-12-17T17:31:42+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/estudiantes-publicidad-marketing-conquistan-oro-effie-college-2026-dale-power-semana/202612171315191000627.html",
+   "titulo": "Estudiantes de Publicidad y Marketing conquistan el oro del Effie College 2026 con \"Dale Power a tu semana\"",
+   "resumen": "¿Cómo convertir el cansancio cotidiano en una oportunidad para conectar una marca con sus consumidores? Cinco estudiantes de Publicidad y Marketing de la Universidad Privada Franz Tamayo (Unifranz), sede Cochabamba, respondieron a ese desafío con...",
+   "fecha": "2026-12-17T17:15:19+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://otrokanal.com/videos/de-que-vamos-a-vivir-los-bolivianos/",
+   "titulo": "¿DE QUÉ VAMOS A VIVIR LOS BOLIVIANOS?",
+   "resumen": "¿DE QUÉ VAMOS A VIVIR LOS BOLIVIANOS? Primero fue la plata, después el estaño, luego el gas y ahora ponemos nuestras esperanzas en el litio y el oro. ¿Cuántas bonanzas más necesitamos para transformar nuestra economía? ¿Estamos condenados a depender de la exportación de materias primas? ¿Qué hicimos con los recursos de la bonanza gasífera? ¿Cómo podemos aprovechar nuestras riquezas naturales para financiar una verdadera transformación…",
+   "fecha": "2026-12-17T17:07:04+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/representante-de-eeuu-pondera-la-ley-de-inversiones-y-se%C3%B1ala-que-bolivia-%E2%80%9Cest%C3%A1-abierta-los",
+   "titulo": "Representante de EEUU pondera la Ley de Inversiones y señala que Bolivia “está abierta a los negocios”",
+   "resumen": "El subsecretario de Estados Unidos para Latinoamérica, Juan Pablo Segura, destacó la aprobación de la Ley de Inversiones por parte de la Asamblea Legislativa de Bolivia. Segura, quien estuvo de visita recientemente en Bolivia, ponderó la nueva ley como un hito que atraerá inversión extranjera y que rompe con más de 20 años de normas regresivas. “Este hito atraerá inversión extranjera, pondrá en marcha una nueva agencia de promoción de…",
+   "fecha": "2026-12-17T17:05:14+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/duerman-en-navidad-el-consejo-del-cofundador-de-anthropic-detras-de-su-duro-pronostico-sobre-la-ia-en-2027/",
+   "titulo": "\"Duerman en Navidad\": el consejo del cofundador de Anthropic detrás de su duro pronóstico sobre la IA en 2027",
+   "resumen": "Jack Clark, uno de los cerebros detrás de Claude, anticipó un año bisagra para la ciencia, el empleo y la regulación tecnológica",
+   "fecha": "2026-12-17T17:01:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/eeuu-celebra-la-aprobacion-de-la-ley-de-inversiones-en-bolivia-y-dice-es-una-victoria-historica/?utm_source=rss&utm_medium=rss&utm_campaign=eeuu-celebra-la-aprobacion-de-la-ley-de-inversiones-en-bolivia-y-dice-es-una-victoria-historica",
+   "titulo": "EEUU celebra la aprobación de la Ley de Inversiones en Bolivia y dice es una “victoria histórica”",
+   "resumen": "Juan Pablo Segura, subsecretario de Estado de los Estados Unidos para Asuntos del Hemisferio Occidental, Juan Pablo Segura, celebró la aprobación de la Ley de Inversiones en Bolivia y aseguró… The post EEUU celebra la aprobación de la Ley de Inversiones en Bolivia y dice es una “victoria histórica” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T16:56:07+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/la-camara-de-diputados-trata-la-ley-para-seleccionar-al-fiscal-general-AK25582626",
    "titulo": "La Cámara de Diputados trata la ley para seleccionar al Fiscal General",
@@ -54,6 +138,13 @@
    "titulo": "El recuerdo de 2023: Oriente ya eliminó a Guabirá en la Sudamericana",
    "resumen": "Oriente Petrolero volverá a disputar la Copa Sudamericana en 2027 después de cuatro años y tendrá nuevamente a Guabirá como rival en la fase preliminar. En 2023, ambos equipos se enfrentaron por un boleto a la fase de grupos y el conjunto refinero se quedó con la clasificación tras imponerse por 1-0.",
    "fecha": "2026-12-17T16:48:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/realizan-peritaje-balistico-vehiculo-empresario-atacado-pistoleros-urubo_1797526010",
+   "titulo": "Realizan peritaje balístico al vehículo del empresario atacado por pistoleros en el Urubó",
+   "resumen": "La fiscal departamental, Rose María Barrientos, dirige la diligencia en el domicilio de Rafael Aguilera. La Policía y la Fiscalía investigan el caso por tentativa de asesinato.",
+   "fecha": "2026-12-17T16:46:50+00:00",
    "medio": "El Deber"
   },
   {
@@ -166,6 +257,13 @@
    "titulo": "Oriente y Guabirá, frente a frente por un lugar en la Sudamericana",
    "resumen": "El sorteo de la Conmebol definió los cruces de la primera fase, que también tendrá a Nacional Potosí frente a Aurora. Los partidos de ida se jugarán en la semana del 3 de marzo y las revanchas, en la del 10.",
    "fecha": "2026-12-17T15:54:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/operativos-llegan-casa-despacho-jueza-buscada-ordenar-libertad-4-miembros-pcc_1797522857",
+   "titulo": "Operativos llegan a la casa y al despacho de la jueza buscada por ordenar la libertad de 4 miembros del PCC",
+   "resumen": "La Fiscalía de Anticorrupción investiga a la jueza por presunto prevaricato e incumplimiento de deberes luego de ser cuestionada por ordenar la libertad de cuatro brasileños vinculados al PCC",
+   "fecha": "2026-12-17T15:54:17+00:00",
    "medio": "El Deber"
   },
   {
@@ -540,6 +638,41 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/sacaba-retiro-mas-122-toneladas-residuos-del-rio-maylanco-rocha",
+   "titulo": "Sacaba retiró más de 122 toneladas de residuos del río Maylanco-Rocha",
+   "resumen": "El Gobierno Autónomo Municipal de Sacaba desarrolló dos jornadas de limpieza y recuperación del río Maylanco-Rocha durante 2026, logrando retirar 122,36 toneladas de residuos e intervenir 21 sectores del cauce. La primera jornada, realizada el 9 de mayo, movilizó a aproximadamente 950 personas y permitió intervenir 10 áreas de los distritos 2, 4 y 6, alcanzando una superficie de 5,27 hectáreas y recolectando 96 toneladas de residuos.Entre los…",
+   "fecha": "2026-12-17T13:43:53+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/desborde-rios-afecta-al-tropico-calor-llegara-34-grados",
+   "titulo": "Desborde de ríos afecta al Trópico y el calor llegará a los 34 grados",
+   "resumen": "Las intensas lluvias provocaron la crecida y el desborde de varios ríos en el Trópico de Cochabamba, con afectaciones en zonas agrícolas, viviendas y caminos. Los ríos Chapare, Chimoré y Magareño registraron crecidas. A este panorama se suma el pronóstico de temperaturas máximas de hasta 34 grados Celsiud en Cochabamba hasta el viernes. En las riberas del río Chapare, la crecida afecta parte de la producción agrícola y caminos, según el reporte…",
+   "fecha": "2026-12-17T13:42:13+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261217/asfi-recomienda-usuarios-bancos-prevenir-estafas-digitales-denunciar",
+   "titulo": "ASFI recomienda a usuarios de bancos prevenir estafas digitales y denunciar",
+   "resumen": "Ante las últimas denuncias de ciberestafas o estadas digitales en Bolivia, la Asociación de Bancos Privados de Bolivia (Asoban) alertó que los usuarios del sistema financiero se han convertido en el principal blanco de los ciberdelincuentes, que buscan obtener información confidencial a través de engaños para acceder a sus cuentas bancarias.",
+   "fecha": "2026-12-17T13:40:28+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/gobierno-acuerda-crucenos-incrementar-accion-anticrimen",
+   "titulo": "Gobierno acuerda con cruceños incrementar acción anticrimen",
+   "resumen": "En una reunión con representantes cruceños, ayer el Gobierno comprometió incrementar de manera gradual e inmediata los efectivos policiales en Santa Cruz, impulsar modificaciones normativas para endurecer las sanciones contra el sicariato y el crimen organizado, además de reforzar los controles migratorios, de armas y fronterizos. La reunión se produjo ayer para abordar la crisis de seguridad que atraviesa el departamento.",
+   "fecha": "2026-12-17T13:38:55+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261217/paz-espera-que-no-sea-necesario-ampliar-estado-excepcion-pais",
+   "titulo": "Paz espera “que no sea necesario” ampliar estado de excepción en el país",
+   "resumen": "El presidente del Estado, Rodrigo Paz, se refirió a la finalización del Estado de Excepción y expresó su confianza en que no sea necesario volver a declarar la medida y, dijo, “la población quiere pasar una Navidad tranquila”. El estado de excepción en Bolivia rige desde el 20 de junio de 2026. Se amplió el 17 de septiembre y tiene prevista su conclusión hoy, 17 de diciembre . En contacto con la prensa, Paz aseveró que las decisiones “mayormente…",
+   "fecha": "2026-12-17T13:37:13+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://oxigeno.bo/paz-resalta-utilidades-de-bs-1-022-millones-de-entel-y-afirma-que-la-estatal-inicia-una-nueva-etapa/?utm_source=rss&utm_medium=rss&utm_campaign=paz-resalta-utilidades-de-bs-1-022-millones-de-entel-y-afirma-que-la-estatal-inicia-una-nueva-etapa",
    "titulo": "Paz resalta utilidades de Bs 1.022 millones de Entel y afirma que la estatal inicia una nueva etapa",
    "resumen": "El presidente Rodrigo Paz resaltó este miércoles las utilidades de Bs 1.022 millones que generó la Empresa Nacional de Telecomunicaciones (Entel) durante 2026 y afirmó que la estatal inicia una… The post Paz resalta utilidades de Bs 1.022 millones de Entel y afirma que la estatal inicia una nueva etapa first appeared on Oxígeno Digital .",
@@ -552,6 +685,13 @@
    "resumen": "Bajo el concepto “100 tiendas después, la historia continúa”, la compañía reafirma su apuesta de largo plazo por el mercado boliviano y proyecta nuevas aperturas para 2027",
    "fecha": "2026-12-17T13:35:49+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261217/diputados-quieren-aprobar-leyes-del-pge-eleccion-fiscal-antes-receso",
+   "titulo": "Diputados quieren aprobar leyes del PGE y elección de fiscal antes de receso",
+   "resumen": "La Cámara de Diputados tiene previsto cerrar la gestión legislativa 2026, antes del receso parlamentario que inicia la próxima semana, con el tratamiento y aprobación del Presupuesto General del Estado (PGE) 2027 y la aprobación de la ley marco para la elección del Fiscal General del Estado, según reporte de Urgente.bo. “Se está pisando acelerador.",
+   "fecha": "2026-12-17T13:35:37+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/oriente-cruza-dedos-guabira-sorteo-sudamericana_1797514490",
@@ -3373,146 +3513,6 @@
    "resumen": "La mujer reveló que tenía problemas con su pareja, se presume que eso fue el detonante para que decida matar a su hijo. Fue enviada a la cárcel",
    "fecha": "2026-12-16T11:52:48.773184+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/arce-cumple-ano-prision-sombra-fondo-indigena-26-j_1797421706",
-   "titulo": "Arce cumple un año en prisión bajo la sombra del Fondo Indígena y el 26-J",
-   "resumen": "La última causa abierta contra Arce es por la asonada militar del 26 de junio de 2024, caso que según la Ley 044, el exmandatario debería ser sometido a un juicio de responsabilidades y no a un proceso ordinario.",
-   "fecha": "2026-12-16T11:49:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/en-un-operativo-con-200-polic%C3%ADas-la-ajam-detecta-miner%C3%ADa-ilegal-en-sorata-y-restituye",
-   "titulo": "En un operativo con 200 policías, la AJAM detecta minería ilegal en Sorata y restituye derechos a la Cooperativa Yani",
-   "resumen": "Sumando Voces En un megaoperativo que movilizó a cerca de 200 efectivos de la Policía, la Autoridad Jurisdiccional Administrativa Minera (AJAM) intervino un área minera que había sido avasallada en Tacacoma, municipio de Sorata, provincia Larecaja del departamento de La Paz. Durante la intervención se identificó actividad minera ilegal y evidencias de extracción no autorizada de minerales dentro del área perteneciente a la Cooperativa Minera…",
-   "fecha": "2026-12-16T11:43:53+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/oruro/mexico-chico-reaparece-mapa-gobierno-prepara-respuesta-militar_1797421374",
-   "titulo": "‘México Chico’ reaparece en el mapa y el Gobierno prepara respuesta militar",
-   "resumen": "En menos de 20 días, la Policía se incautó de más de cinco toneladas de marihuana entre Oruro y Potosí. En dos operativos destruyó 35 invernaderos donde se cultivaba esa droga. Tres policías resultaron heridos en una operación del 11 de diciembre",
-   "fecha": "2026-12-16T11:42:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/administracion-tributaria-municipal-gobierno-autonomo-municipal-cochabamba-realiza-notificacion-masiva-liquidacion-determinacion-mixta/202612160728061000570.html",
-   "titulo": "La Administración Tributaria Municipal del Gobierno Autónomo Municipal de Cochabamba realiza Notificación Masiva de Liquidación por Determinación Mixta",
-   "resumen": "La Administración Tributaria Municipal del Gobierno Autónomo Municipal de Cochabamba, en cumplimiento a lo previsto por los artículos 89, 93, parágrafo I, numeral 3, y 97, parágrafo III, de la Ley N° 2492, Código Tributario Boliviano, realiza la...",
-   "fecha": "2026-12-16T11:28:06+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/dos-chilenos-se-declararon-culpables-en-estados-unidos-por-los-robos-millonarios-a-las-casas-de-joe-burrow-y-ja-morant/",
-   "titulo": "Dos chilenos se declararon culpables en Estados Unidos por los robos millonarios a las casas de Joe Burrow y Ja Morant",
-   "resumen": "Bastian Morales y Sergio Cabello se declararon culpables ante un tribunal federal de Cincinnati, Ohio, por sustraer cerca de USD 900.000 en joyas y artículos de lujo de las residencias de los deportistas en diciembre de 2024",
-   "fecha": "2026-12-16T11:26:06+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/asamble%C3%ADsta-v%C3%ADctima-de-robo-digital-se%C3%B1ala-que-intentar-recuperar-su-dinero-le-costar%C3%A1-m%C3%A1s",
-   "titulo": "Asambleísta víctima de robo digital señala que intentar recuperar su dinero le costará más que lo sustraído",
-   "resumen": "Asambleísta víctima de robo digital prevé que intentar recuperar su dinero le costará más que lo sustraído El asambleísta departamental de Tarija, Edwin Sánchez, quien denunció el robo de aproximadamente 5.000 bolivianos de su cuenta bancaria mediante un fraude digital, afirmó que los gastos de abogado, traslado y seguimiento judicial podrían superar el monto sustraído, por lo que cuestionó la burocracia del sistema de justicia y la respuesta de…",
-   "fecha": "2026-12-16T11:20:39+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jp-gestiona-apoyo-eeuu-crimen-organizado_1797419502",
-   "titulo": "‘JP’ gestiona apoyo de EEUU contra el crimen organizado",
-   "resumen": "Velasco anunció que realiza gestiones de cooperación internacional para fortalecer la lucha contra el delito",
-   "fecha": "2026-12-16T11:11:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/militares-volveran-calles-gobierno-busca-frente-comun-criminales_1797419213",
-   "titulo": "Militares volverán a las calles y el Gobierno busca un frente común contra los criminales",
-   "resumen": "Tras el atentado contra el empresario Rafael Paz Aguilera y las muertes en San Matías, el Poder Ejecutivo anuncia operativos conjuntos con la Policía. Los cívicos promueven una reunión de emergencia ante la escalada de la violencia criminal",
-   "fecha": "2026-12-16T11:06:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/detienen-a-tiffany-henyard-por-presunto-uso-de-fondos-publicos-para-gastos-personales/",
-   "titulo": "Detienen a Tiffany Henyard por presunto uso de fondos públicos para gastos personales",
-   "resumen": "La exalcaldesa de Dolton y su pareja, Kamal Woods, enfrentan cargos federales por conspiración y robo, tras una investigación sobre viajes, estilistas y una fundación",
-   "fecha": "2026-12-16T11:03:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/pablo-oscar-camacho-queremos-bolivia-formal_1797418650",
-   "titulo": "Pablo Óscar Camacho: “Queremos una Bolivia más formal”",
-   "resumen": "El economista y empresario sostuvo que el país debe superar la informalidad y modernizar la institución.",
-   "fecha": "2026-12-16T10:57:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/velasco-y-lara-buscan-inversion-en-eeuu-y-coinciden-en-un-evento-de-cierre-del-g20-HH25554344",
-   "titulo": "Velasco y Lara buscan inversión en EEUU y coinciden en un evento de cierre del G20",
-   "resumen": "El vicepresidente firmó un convenio con Camacol para promover inversión y turismo, mientras el gobernador cruceño impulsa Puerto Busch, biodiésel y energías ...",
-   "fecha": "2026-12-16T10:56:46.278189+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/despiden-a-seis-empleados-federales-dos-de-ellos-controladores-de-laguardia-por-fraude-horario-tras-el-choque-mortal-de-air-canada-en-nueva-york/",
-   "titulo": "Despiden a seis empleados federales, dos de ellos controladores de LaGuardia, por fraude horario tras el choque mortal de Air Canada en Nueva York",
-   "resumen": "Dos operadores de tránsito aéreo abandonaron la torre una hora antes de que el jet regional chocara contra un vehículo de emergencia; el Departamento de Transporte también echó a otros cuatro trabajadores de la FAA por falsificar sus registros de asistencia",
-   "fecha": "2026-12-16T10:56:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/estafas-digitales-desatan-ola-denuncias-robos-bancarios_1797418479",
-   "titulo": "Estafas digitales desatan ola de denuncias por robos bancarios",
-   "resumen": "Asoban sostiene que los bancos cuentan con sistemas de seguridad estrictos y atribuye los ataques al engaño a usuarios. También recomienda activar límites de transferencia y revisar los seguros bancarios.",
-   "fecha": "2026-12-16T10:54:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/cabildo-millon-cumple-20-anos-destacan-legado_1797417987",
-   "titulo": "‘Cabildo del Millón’ cumple 20 años y destacan su legado",
-   "resumen": "La movilización marcó un punto de inflexión en la demanda autonómica desde la región cruceña",
-   "fecha": "2026-12-16T10:46:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/lluvias-causan-estragos-valles-crucenos-provocan-crecidas-rios_1797417763",
-   "titulo": "Lluvias causan estragos en los Valles cruceños y provocan crecidas en ríos",
-   "resumen": "Las últimas precipitaciones inundaron viviendas y causaron pérdidas en una comunidad de Pampagrande. El Searpi advierte de crecidas en 11 ríos y mantiene el monitoreo en las cuencas",
-   "fecha": "2026-12-16T10:43:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/influenza-covid-copan-consultas-escasean-vacunas-centros-salud_1797417488",
-   "titulo": "Influenza y covid copan las consultas y escasean las vacunas en centros de salud",
-   "resumen": "Médicos y autoridades aconsejan buscar atención oportuna, retomar las medidas de bioseguridad y evitar la automedicación. En la última semana se confirmaron 15 casos de covid y hasta el 3 diciembre se registraron casi 2.000 casos de gripe",
-   "fecha": "2026-12-16T10:38:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/imputaron-por-asesinato-a-un-agente-de-la-patrulla-fronteriza-por-matar-a-tiros-al-enfermero-alex-pretti-en-minneapolis/",
-   "titulo": "Imputaron por asesinato al agente de la Patrulla Fronteriza que mató a tiros al enfermero Alex Pretti en Minneapolis",
-   "resumen": "Un juez de Minesota emitió una orden de arresto nacional contra Jesús Ochoa, acusado de efectuar ocho de los diez disparos contra la víctima ya desarmada durante un operativo migratorio federal",
-   "fecha": "2026-12-16T10:37:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/resultados-de-mega-millions-todos-los-numeros-ganadores-del-15-de-diciembre-de-2026/",
-   "titulo": "Resultados de Mega Millions: todos los números ganadores del 15 de diciembre de 2026",
-   "resumen": "Como cada martes, esta lotería estadounidense dio a conocer los números ganadores de su sorteo millonario",
-   "fecha": "2026-12-16T04:16:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-dolar-mantiene-su-tendencia-a-la-baja-y-se-cotiza-en-bs-1183/",
-   "titulo": "El dólar mantiene su tendencia a la baja y se cotiza en Bs 11,83",
-   "resumen": "",
-   "fecha": "2026-12-16T03:34:26+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261215/bid-aprueba-us-400-millones-asegurar-acceso-hogares-vulnerables-al-glp",
-   "titulo": "BID aprueba $us 400 millones para asegurar acceso de hogares vulnerables al GLP",
-   "resumen": "El directorio ejecutivo del Banco Interamericano de Desarrollo (BID) aprobó un préstamo de inversión específica (ESP) de $us 400 millones para preservar el consumo energético de los hogares vulnerables en Bolivia, informa una nota de prensa publicada este martes en la web de la entidad financiera. El programa financiará los recursos necesarios para asegurar que las familias puedan acceder al consumo básico de gas licuado de petróleo (GLP), el…",
-   "fecha": "2026-12-16T03:09:12+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
