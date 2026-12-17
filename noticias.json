@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:46:19.686025+00:00",
+ "actualizado": "2026-12-17T22:41:57.919295+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,125 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/extraen-dos-cajas-fuertes-de-la-casa-de-la-jueza-acusada-de-presuntamente-ordenar-la-libertad-de-gente-del-pcc-FL25591576",
+   "titulo": "Extraen dos cajas fuertes de la casa de la jueza acusada de presuntamente ordenar la libertad de gente del PCC",
+   "resumen": "La jueza Carla Lorena Añez fue aprehendida este jueves por orden de una comisión de fiscales",
+   "fecha": "2026-12-17T22:41:57.919295+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ibce-y-cisterneros-piden-ampliar-estado-de-excepcion-para-evitar-bloqueos-PK25588799",
+   "titulo": "IBCE y cisterneros piden ampliar Estado de excepción para evitar bloqueos",
+   "resumen": "Este jueves culmina el Estado de excepción, prorrogado en septiembre, mientras crecen los pedidos para extenderlo y agilizar la ley antibloqueos.",
+   "fecha": "2026-12-17T22:41:57.919295+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-investiga-la-muerte-de-tres-mineros-bala-en-conflicto-en-yani",
+   "titulo": "Fiscalía investiga la muerte de tres mineros a bala en conflicto en Yani",
+   "resumen": "El Ministerio Público investiga la muerte de tres hombres, integrantes de una misma familia y cooperativistas mineros, quienes fueron encontrados sin vida con impactos de arma de fuego en la comunidad de Yani, ubicada en la localidad de Sorata, departamento de La Paz. Las muertes se reportaron el martes, sin embargo, entonces no había mayores datos sobre los sucesos.",
+   "fecha": "2026-12-17T22:41:45+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/dockweiler-insiste-que-el-concejo-archivo-la-ley-de-alivio-tributario-concejal-dice-no-se-subordinaran/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-insiste-que-el-concejo-archivo-la-ley-de-alivio-tributario-concejal-dice-no-se-subordinaran",
+   "titulo": "Dockweiler insiste que el Concejo archivó la Ley de Alivio Tributario; concejal dice no se subordinarán",
+   "resumen": "El alcalde de La Paz, César Dockweiler, insistió este jueves que el Concejo Municipal archivó el Proyecto de Ley del Alivio Tributario. Dockweiler había convocado a los concejales a una… The post Dockweiler insiste que el Concejo archivó la Ley de Alivio Tributario; concejal dice no se subordinarán first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T22:35:55+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/ke-personajes-llega-santa-cruz-mega-frater-tremendazos_1797546508",
+   "titulo": "Ke Personajes llega a Santa Cruz para el Mega Frater de los Tremendazos.",
+   "resumen": "La comparsa coronadora del Carnaval Cruceño 2027 anunció una fiesta abierta al público para el jueves, 21 de enero del 2027, en Sonilum Plaza",
+   "fecha": "2026-12-17T22:28:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-fiscalia-de-dallas-respalda-revisar-el-caso-de-darlie-routier-condenada-a-muerte-por-matar-a-su-hijo-de-5-anos-en-1996/",
+   "titulo": "La fiscalía de Dallas respalda revisar el caso de Darlie Routier, condenada a muerte por matar a su hijo de 5 años en 1996",
+   "resumen": "La defensa sostiene que nueva evidencia genética respalda la hipótesis de que un intruso ingresó a la casa la noche del 5 de junio",
+   "fecha": "2026-12-17T22:26:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/autoridades-bolivia-chile-reunen-fortalecer-lucha-crimen-organizado_1797546242",
+   "titulo": "Autoridades de Bolivia y Chile se reúnen para fortalecer la lucha contra el crimen organizado",
+   "resumen": "La visita oficial del ministro chileno y de los altos mandos policiales se desarrolla entre el 16 y el 18 de diciembre, en el marco de los esfuerzos para consolidar la cooperación bilateral frente a las organizaciones criminales",
+   "fecha": "2026-12-17T22:24:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/real-madrid-vence-real-avila-avanza-octavos-final-copa-rey_1797546093",
+   "titulo": "Real Madrid vence al Real Ávila y avanza a octavos de final de la Copa del Rey",
+   "resumen": "El conjunto dirigido por José Mourinho se impuso por 3-1 con goles de Denzel Dumfries, Carlos Espí y Vinícius Júnior.",
+   "fecha": "2026-12-17T22:21:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/arrestaron-en-connecticut-a-un-hombre-buscado-en-florida-por-la-muerte-de-un-bebe-de-cuatro-meses/",
+   "titulo": "Arrestaron en Connecticut a un hombre buscado en Florida por la muerte de un bebé de cuatro meses",
+   "resumen": "Los alguaciles federales localizaron al sospechoso, quien enfrenta acusaciones de homicidio y maltrato infantil mientras espera ser trasladado ante autoridades judiciales del condado",
+   "fecha": "2026-12-17T22:17:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/real-potosi-vuelve-libertadores-14-anos-decada-competencia-internacional_1797545584",
+   "titulo": "Real Potosí vuelve a la Libertadores tras 14 años y una década sin competencia internacional",
+   "resumen": "El cuadro potosino disputará por séptima vez la Copa Libertadores, certamen en el que no participa desde 2012. Conocé sus antecedentes internacionales y el camino que deberá recorrer en la edición 2027.",
+   "fecha": "2026-12-17T22:13:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-nuevo-cargo-agrava-la-situacion-del-joven-acusado-de-matar-a-un-conductor-de-uber-en-fort-lauderdale-el-dia-de-accion-de-gracias/",
+   "titulo": "Un nuevo cargo agrava la situación del joven acusado de matar a un conductor de Uber en Fort Lauderdale el Día de Acción de Gracias",
+   "resumen": "La policía lo señala por robar una pistola horas antes del crimen; la víctima, padre de dos hijos en Cuba, había empezado su turno a las 3 de la madrugada",
+   "fecha": "2026-12-17T22:05:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/despliegan-ocho-brigadas-de-salud-ante-incremento-de-dengue-chikungunya-y-malaria-en-el-norte-paceno/",
+   "titulo": "Despliegan ocho brigadas de salud ante incremento de dengue, chikungunya y malaria en el norte paceño",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– La Gobernación de La Paz desplegó ocho brigadas de salud en el norte paceño para contener el incremento de casos de dengue, chikungunya y malaria, que superan los 2.000 en los municipios de Apolo, Ixiamas, San Buenaventura, Guanay, Teoponte y Mapiri, informó el director del Servicio Departamental […] La entrada Despliegan ocho brigadas de salud ante incremento de dengue, chikungunya y malaria en el norte…",
+   "fecha": "2026-12-17T22:05:11+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/tammy-bruce-dejo-su-cargo-como-embajadora-adjunta-de-estados-unidos-ante-la-onu/",
+   "titulo": "Tammy Bruce dejó su cargo como embajadora adjunta de Estados Unidos ante la ONU",
+   "resumen": "Su salida se produjo después de varias semanas de desacuerdos dentro de la delegación estadounidense, que también tendrá un cambio en su conducción con la próxima partida de Mike Waltz, quien asumirá como portavoz de la Casa Blanca el 1 de enero",
+   "fecha": "2026-12-17T22:00:35+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/bolivia-cierra-2026-superavit-comercial-us-2-300-millones-luego-tres-anos-deficit_1797544798",
+   "titulo": "Bolivia cierra el 2026 con un superávit comercial de $us 2.300 millones, luego de tres años de déficit",
+   "resumen": "El resultado positivo se alcanzó hasta octubre de 2026, con exportaciones por $us 11.733 millones e importaciones por $us 9.414 millones. El IBCE destaca el aporte del sector exportador y plantea reformas para impulsar la recuperación económica en 2027.",
+   "fecha": "2026-12-17T21:59:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/festival-de-bandas-celebrara-33-anos-de-tradicion-con-homenaje-al-compositor-armando-terceros/",
+   "titulo": "Festival de Bandas celebrará 33 años de tradición con homenaje al compositor Armando Terceros",
+   "resumen": "Santa Cruz, 17 de diciembre de 2026 (ABI).– El Festival de Bandas celebrará su trigésima tercera versión este sábado 19 con un homenaje póstumo al compositor Armando Terceros Rojas, además de la presentación de composiciones inéditas en ritmos tradicionales del oriente boliviano. El encuentro, organizado por la comparsa Crema Camba, se realizará desde las 14:00 […] La entrada Festival de Bandas celebrará 33 años de tradición con homenaje al…",
+   "fecha": "2026-12-17T21:51:49+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-declara-fiscalia-abogado-descarta-haya-cometido-prevaricato_1797544104",
+   "titulo": "Jueza Áñez declara ante la Fiscalía y su abogado descarta que haya cometido prevaricato",
+   "resumen": "La jueza es investigada por haber ordenado la liberación de cuatro brasileños integrantes del PCC, que fueron detenidos en Santa Cruz el 3 de noviembre",
+   "fecha": "2026-12-17T21:48:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/funcionario-de-la-asamblea-es-enviado-chonchocoro-por-caso-de-feminicidio",
+   "titulo": "Funcionario de la Asamblea es enviado a Chonchocoro por caso de feminicidio",
+   "resumen": "El funcionario del Senado, Alejandro A.A., ha sido enviado a la cárcel de Chonchocoro con detención preventiva, tras haber sido imputado por un feminicidio registrado en la ciudad de La Paz, informó la Fiscalía. El caso se registró el martes, cuando el cuerpo de la víctima, una mujer de 31 años, fue encontrado en la habitación de un hospedaje en la zona Sopocachi. Según las investigaciones, el sujeto estaba con la mujer en una discoteca y luego…",
+   "fecha": "2026-12-17T21:46:54+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/senadores-sancionan-y-remiten-al-ejecutivo-paquete-de-cuatro-creditos-por-us-955-millones-a-poco-del-receso-legislativo-ML25590590",
    "titulo": "Senadores sancionan y remiten al Ejecutivo paquete de cuatro créditos por $us 955 millones a poco del receso legislativo",
@@ -41,6 +160,13 @@
    "resumen": "La jueza Carla Lorena Áñez quedó en calidad de aprehendida este jueves, luego de presentarse para brindar su declaración informativa en el marco del proceso abierto por la liberación de… The post Aprehenden a jueza acusada de liberar a cuatro brasileños integrantes del PCC first appeared on Oxígeno Digital .",
    "fecha": "2026-12-17T21:45:02+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/cuales-cuatro-creditos-aprobados-este-jueves-senado_1797543794",
+   "titulo": "¿Cuáles son los cuatro créditos aprobados este jueves por el Senado?",
+   "resumen": "Entre los cuatro créditos, la suma alcanza cerca de los 1.000 millones de dólares. Ahora, el Ejecutivo nacional tiene luz verde para iniciar los trámites para recibir ese financiamiento de organismos internacionales.",
+   "fecha": "2026-12-17T21:43:14+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-hombre-corrio-hacia-la-caravana-de-xi-jinping-en-el-g20-para-entregarle-una-carta-y-fue-arrestado/",
@@ -3387,132 +3513,6 @@
    "resumen": "La modificación responde a la coincidencia de las fechas habituales de depósito con días festivos y el fin de semana, por lo que algunos beneficiarios tendrán que organizar sus gastos con anticipación",
    "fecha": "2026-12-16T17:09:09+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-descalifica-la-creacion-de-la-guardia-crucena-velasco-defiende-la-medida-y-dice-fue-el-mandato-de-un-cabildo/?utm_source=rss&utm_medium=rss&utm_campaign=paz-descalifica-la-creacion-de-la-guardia-crucena-velasco-defiende-la-medida-y-dice-fue-el-mandato-de-un-cabildo",
-   "titulo": "Paz descalifica la creación de la ‘Guardia Cruceña’; Velasco defiende la medida y dice fue el mandato de un cabildo",
-   "resumen": "Después de que la Asamblea Legislativa Departamental de Santa Cruz aprobara la creación de una ‘Guardia Cruceña’, el presidente del Estado, Rodrigo Paz, descalificó la medida y hasta ironizó que… The post Paz descalifica la creación de la ‘Guardia Cruceña’; Velasco defiende la medida y dice fue el mandato de un cabildo first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T16:58:20+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/nueva-york-investiga-que-sabia-la-junta-de-nvidia-sobre-las-relaciones-de-jensen-huang/",
-   "titulo": "Nueva York investiga qué sabía la junta de Nvidia sobre las relaciones de Jensen Huang",
-   "resumen": "Letitia James envió una citación judicial al fabricante de chips para rastrear sus comunicaciones con la Casa Blanca y esclarecer presuntos desvíos de tecnología de inteligencia artificial hacia China",
-   "fecha": "2026-12-16T16:53:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/afectados-de-el-torno-exigen-puentes-y-defensivos-por-temor-a-nuevas-riadas-en-el-departamento-HE25560263",
-   "titulo": "Afectados de El Torno exigen puentes y defensivos por temor a nuevas riadas en el departamento",
-   "resumen": "Doce meses después del suceso, los pobladores señalan que las secuelas persisten y denuncian que la reconstrucción avanza con lentitud",
-   "fecha": "2026-12-16T16:49:15.610364+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/con-un-megaoperativo-recuperan-zona-minera-avasallada-en-sorata-DH25557073",
-   "titulo": "Con un megaoperativo, recuperan zona minera avasallada en Sorata",
-   "resumen": "En el lugar se identificó un campamento ilegal estructurado y equipado, personas realizando trabajos en el sector, vehículos y áreas mineras explotadas sin a...",
-   "fecha": "2026-12-16T16:49:15.610364+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/mujer-es-hallada-sin-vida-y-con-un-golpe-en-la-cabeza-dentro-de-un-motel-su-acompanante-fue-aprehendido-JE25560191",
-   "titulo": "Mujer es hallada sin vida y con un golpe en la cabeza dentro de un motel; su acompañante fue aprehendido",
-   "resumen": "El hecho se suscitó en la zona de Sopocachi en La Paz, según el informe policial, el hombre intentó irse de la habitación solo, pero fue retenido por el pers...",
-   "fecha": "2026-12-16T16:49:15.610364+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/minuto-a-minuto-psg-gana-1-0-a-mamelodi-sundowns-con-gol-de-ferran-torres-KH25559399",
-   "titulo": "Minuto a minuto: PSG gana 1-0 a Mamelodi Sundowns con gol de Ferran Torres",
-   "resumen": "Sigue el minuto a minuto:",
-   "fecha": "2026-12-16T16:49:15.610364+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/el-condado-de-broward-aprobo-el-cierre-de-nueve-escuelas-para-el-ciclo-lectivo-2027-28-por-faltante-de-alumnos/",
-   "titulo": "El condado de Broward aprobó el cierre de nueve escuelas para el ciclo lectivo 2027-28 por faltante de alumnos",
-   "resumen": "La medida, avalada por 5 votos contra 4 constituye la mayor ronda de clausuras del distrito de Florida en su historia y entrará en vigor durante el próximo año académico",
-   "fecha": "2026-12-16T16:48:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/oficial-grinch-la-medida-antinavidena-que-impuso-california-a-los-conductores/",
-   "titulo": "\"Oficial Grinch\": la medida antinavideña que impuso California a los conductores",
-   "resumen": "La policía estatal de caminos actúa ante una vistosa tendencia en las autopistas y abre una discusión pública entre la alegría de fin de año y las normas de seguridad vial",
-   "fecha": "2026-12-16T16:37:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/militares-realizan-operativos-calles-san-matias-asesinato-dos-hombres_1797438897",
-   "titulo": "Militares realizan operativos en las calles de San Matías tras el asesinato de dos hombres",
-   "resumen": "Los dos hechos violentos donde dos hombres fueron asesinados y un niño de dos años resultó herido de bala, llevó a las Fuerzas Armadas a sumarse a los patrullajes de forma conjunta con la Policía",
-   "fecha": "2026-12-16T16:34:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/le-robaron-dinero-cuenta-esta-ruta-reclamar_1797438657",
-   "titulo": "¿Le robaron dinero de su cuenta? Esta es la ruta para reclamar",
-   "resumen": "La ASFI recibió 2.229 reclamos por transferencias no reconocidas entre enero y noviembre. La prevención comienza por no compartir claves, verificar los destinatarios y desconfiar de mensajes urgentes.",
-   "fecha": "2026-12-16T16:30:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/oriente-espera-rival-quedo-bolillero-uno-podria-cruzarse-guabira-nacional-potosi_1797438403",
-   "titulo": "Oriente espera rival: quedó en el bolillero uno y podría cruzarse con Guabirá o Nacional Potosí",
-   "resumen": "La Conmebol confirmó la distribución de los bolilleros para la fase previa de la Copa Sudamericana 2027. Oriente Petrolero y Aurora estarán en el primero, mientras que Guabirá y Nacional Potosí ocuparán el segundo. El sorteo se realizará este jueves en Paraguay.",
-   "fecha": "2026-12-16T16:26:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/institucionalidad-crucena-gobierno-reunen-esta-tarde-ola-criminalidad_1797438142",
-   "titulo": "La institucionalidad cruceña y el Gobierno se reúnen esta tarde ante ola de la criminalidad",
-   "resumen": "El vicepresidente de la entidad cívica, Agustín Zambrana, anticipó que exigirán al ministro de Gobierno una rendición de cuentas sobre los compromisos asumidos el pasado 2 de mayo.",
-   "fecha": "2026-12-16T16:22:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/illanes-reclama-var-definicion-ascenso-abb_1797438020",
-   "titulo": "Illanes reclama VAR para la definición del ascenso ante ABB",
-   "resumen": "El DT de Mineros respaldó el pedido de su dirigencia para contar con asistencia tecnológica en la serie ante ABB, que comienza este martes a las 19:00. Además, recordó que la expulsión en la final de la Simón Bolívar condicionó a su equipo.",
-   "fecha": "2026-12-16T16:20:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/estados-unidos-registrara-automaticamente-al-servicio-militar-a-hombres-de-18-a-25-anos-incluidos-inmigrantes-indocumentados/",
-   "titulo": "Estados Unidos registrará automáticamente al servicio militar a hombres de 18 a 25 años, incluidos inmigrantes indocumentados",
-   "resumen": "A partir del 18 de diciembre, el gobierno federal asume la obligación de inscribir en el padrón a toda la población masculina elegible, en un cambio que lleva décadas sin precedentes en el país",
-   "fecha": "2026-12-16T16:18:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/un-guantelete-de-15-millones-de-dolares-hecho-en-mexico-la-pieza-de-alta-joyeria-que-reune-mas-de-mil-diamantes-y-tecnologia-led/",
-   "titulo": "Un guantelete de 1.5 millones de dólares hecho en México: la pieza de alta joyería que reúne más de mil diamantes y tecnología LED",
-   "resumen": "La creación destaca por la combinación de materiales preciosos, técnicas de joyería y tecnología",
-   "fecha": "2026-12-16T16:18:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/asfi-invita-denunciar-estafas-digitales-pero-no-garantiza-la-devoluci%C3%B3n-del-dinero",
-   "titulo": "ASFI invita a denunciar estafas digitales, pero no garantiza la devolución del dinero",
-   "resumen": "La Autoridad de Supervisión del Sistema Financiero (ASFI) invitó a las personas víctimas de estafas digitales a presentar sus denuncias para que cada caso sea analizado, pero aclaró que no puede garantizar la recuperación del dinero sustraído de sus cuentas bancarias. “Que la gente esté consciente, porque nos cuesta a todos reconocer que en este problema hay una parte que es culpa mía. (...) Desde la ASFI les decimos a cada uno de los que se ha…",
-   "fecha": "2026-12-16T16:16:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/registran-un-nuevo-feminicidio-en-la-ciudad-de-la-paz-la-polic%C3%ADa-investiga",
-   "titulo": "Registran un nuevo feminicidio en la ciudad de La Paz; la Policía investiga",
-   "resumen": "La Policía investiga un nuevo caso de feminicidio registrado en la ciudad de La Paz, luego de que una mujer fuera encontrada sin signos vitales en el interior de un hospedaje, ubicado en la zona de Sopocachi. El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV), coronel Jesús Silva, informó que el hecho fue reportado el martes 15 de diciembre. Según el reporte policial, la víctima fue encontrada en la habitación número 14 del…",
-   "fecha": "2026-12-16T16:16:04+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://otrokanal.com/videos/emision-16-de-diciembre-2026-4/",
-   "titulo": "emisión 16 de diciembre 2026",
-   "resumen": "Otro Kanal - emisión 16 de diciembre, 2026.",
-   "fecha": "2026-12-16T16:10:48+00:00",
-   "medio": "Otro Kanal"
   }
  ]
 }
