@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T09:54:34.738474+00:00",
+ "actualizado": "2026-12-17T10:50:38.490800+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/la-ley-de-inversiones-abre-la-puerta-antelo-pide-una-reglamentacion-disenada-con-el-sector-privado-EF25575643",
+   "titulo": "“La Ley de Inversiones abre la puerta”: Antelo pide una reglamentación diseñada con el sector privado",
+   "resumen": "Jean Pierre Antelo pide que la reglamentación se trabaje con el sector privado, con Proinversión ágil y un marco fiscal que haga que invertir en Bolivia valg...",
+   "fecha": "2026-12-17T10:50:38.490800+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/cuatro-entidades-activan-campana-2-229-reclamos-fraude-digital_1797504062",
+   "titulo": "Cuatro entidades activan campaña tras 2.229 reclamos de fraude digital",
+   "resumen": "Las autoridades advierten sobre el uso de enlaces falsos, llamadas fraudulentas y códigos QR manipulados, mientras analizan nuevos controles para las operaciones bancarias, como reforzar la autenticación",
+   "fecha": "2026-12-17T10:41:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hay-descuentos-pago-anticipado-impuestos-capital-crucena_1797503777",
+   "titulo": "Hay descuentos por el pago anticipado de impuestos en la capital cruceña",
+   "resumen": "La Alcaldía Municipal pide aprovechar el perdonazo tributario que se extenderá hasta el 30 de diciembre",
+   "fecha": "2026-12-17T10:37:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/magia-navidad-reune-familias-espacios-iluminados_1797503643",
+   "titulo": "La magia de la Navidad reúne a las familias en espacios iluminados",
+   "resumen": "Grandes y chicos llegan a los escenarios que tienen decoraciones propias de esta época. La plaza principal, el Altar Papal y el tradicional paseo de la CRE son algunos de los atractivos urbanos",
+   "fecha": "2026-12-17T10:34:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/baches-multiplican-lluvias-reforzaran-tareas-cuatro-contratos_1797503285",
+   "titulo": "Los baches se multiplican con las lluvias y reforzarán tareas con cuatro contratos",
+   "resumen": "La Alcaldía tiene brigadas desplegadas para atender los puntos críticos. Sin embargo, los huecos continúan apareciendo y dificultan la circulación vehicular.Se ampliarán los trabajos en toda la ciudad con una inversión de Bs 30 millones",
+   "fecha": "2026-12-17T10:29:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-senado-de-estados-unidos-aprobo-prohibir-autos-chinos-hasta-2042/",
+   "titulo": "El Senado de Estados Unidos aprobó prohibir autos chinos hasta 2042",
+   "resumen": "La Cámara Alta respaldó por unanimidad la iniciativa que veta vehículos con software y tecnología del país asiático durante al menos 16 años. El texto enmendado regresa a la Cámara de Representantes antes de pasar a la firma presidencial",
+   "fecha": "2026-12-17T10:19:10+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-presidente-trump-veto-la-ley-bipartidista-que-exigia-divulgar-mas-documentos-federales-sobre-jeffrey-epstein/",
+   "titulo": "El presidente Trump vetó la ley bipartidista que exigía divulgar más documentos federales sobre Jeffrey Epstein",
+   "resumen": "La iniciativa, respaldada sin oposición por el Senado y casi por unanimidad en la Cámara de Representantes, buscaba aumentar la transparencia y habilitar demandas contra el Departamento de Justicia por incumplimiento. El mandatario argumenta que expondrá más a las víctimas",
+   "fecha": "2026-12-17T10:03:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/alen-zheng-se-declaro-inocente-en-tampa-tras-huir-a-china-por-el-intento-de-atentado-en-la-base-macdill/",
+   "titulo": "Alen Zheng se declaró inocente en Tampa tras huir a China por el intento de atentado en la base MacDill",
+   "resumen": "La justicia federal de Florida ordenó prisión preventiva para el sospechoso de 20 años expulsado del país asiático y acusado de fabricar un artefacto explosivo casero",
+   "fecha": "2026-12-17T09:55:45+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/america/mundo/2026/12/17/dazzle-la-leona-marina-que-perdio-la-vista-y-aprendio-a-nadar-gracias-al-carino-de-sus-cuidadores/",
    "titulo": "Dazzle, la leona marina que perdió la vista y aprendió a nadar gracias al cariño de sus cuidadores",
@@ -3457,62 +3513,6 @@
    "resumen": "La Asociación de Bancos Privados de Bolivia (Asoban) afirmó que los servicios financieros digitales bancarios funcionan en entornos altamente seguros y atribuyó los recientes fraudes digitales a descuidos e inocencia de los usuarios, quienes entregan información confidencial o acceden a enlaces fraudulentos que permiten a los delincuentes tomar control de sus cuentas.",
    "fecha": "2026-12-15T19:56:36+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/industriales-piden-al-legislativo-no-derogar-la-exencion-de-aranceles-e-iva-a-bienes-de-capital-aprobada-en-julio/?utm_source=rss&utm_medium=rss&utm_campaign=industriales-piden-al-legislativo-no-derogar-la-exencion-de-aranceles-e-iva-a-bienes-de-capital-aprobada-en-julio",
-   "titulo": "Industriales piden al Legislativo no derogar la exención de aranceles e IVA a bienes de capital aprobada en julio",
-   "resumen": "La Cámara Nacional de Industrias (CNI) expresó su preocupación por uno de los incisos de la Disposición Derogatoria y Abrogatoria Única del proyecto de Ley del Presupuesto General del Estado… The post Industriales piden al Legislativo no derogar la exención de aranceles e IVA a bienes de capital aprobada en julio first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T19:53:35+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cochabamba-reportan-deceso-nina-dos-anos-multiples-golpes_1797364320",
-   "titulo": "Cochabamba: reportan el deceso de una niña de dos años por múltiples golpes",
-   "resumen": "El reporte señala que la menor desapareció del pasillo del establecimiento de salud, donde se encontraba internada, por lo que se activaron las investigaciones correspondientes para dar con su paradero",
-   "fecha": "2026-12-15T19:52:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/el-bid-aprueba-nuevo-credito-de-us-400-millones-para-proteger-el-consumo-energetico-de-hogares-vulnerables-en-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=el-bid-aprueba-nuevo-credito-de-us-400-millones-para-proteger-el-consumo-energetico-de-hogares-vulnerables-en-bolivia",
-   "titulo": "El BID aprueba nuevo crédito de $us 400 millones para “proteger el consumo energético de hogares vulnerables en Bolivia”",
-   "resumen": "El Directorio Ejecutivo del Banco Interamericano de Desarrollo (BID) aprobó un préstamo de inversión específica (ESP) de $us 400 millones para preservar el consumo energético de los hogares vulnerables en… The post El BID aprueba nuevo crédito de $us 400 millones para “proteger el consumo energético de hogares vulnerables en Bolivia” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T19:36:28+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-instala-sesion-a-la-espera-de-un-informe-de-comision-sobre-la-ley-de-inversiones-BG25541642",
-   "titulo": "Senado instala sesión a la espera de un informe de comisión sobre la Ley de inversiones",
-   "resumen": "Claudia Mallón, senadora de APB Súmate, señaló que existe una iniciativa legislativa para eliminar el Impuesto a las Grandes Fortunas",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/anapo-advierte-un-vacio-en-el-proyecto-de-ley-de-inversiones-y-plantea-un-articulo-adicional-MG25540792",
-   "titulo": "Anapo advierte un vacío en el proyecto de Ley de Inversiones y plantea un artículo adicional",
-   "resumen": "La propuesta busca que las inversiones productivas en el campo, como sistemas de riego, silos, maquinaria e infraestructura, sean reconocidas como parte de l...",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/comision-del-senado-analiza-este-martes-la-ley-de-inversiones-con-la-propuesta-de-anular-el-igf-en-mesa-NG25540629",
-   "titulo": "Comisión del Senado analiza este martes la Ley de Inversiones con la propuesta de anular el IGF en mesa",
-   "resumen": "La senadora Claudia Mallón, de APB-Súmate, indicó que “hay un informe positivo, hay toda la predisposición” para poder allanar la aprobación de la norma en e...",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-tres-rios-registran-grandes-crecidas-y-el-searpi-no-descarta-niveles-extraordinarios-en-las-proximas-horas-AB25539944",
-   "titulo": "Santa Cruz: Tres ríos registran grandes crecidas y el Searpi no descarta niveles extraordinarios en las próximas horas",
-   "resumen": "“Las crecidas en este momento se están registrando en las zonas del río Yapacaní, Surutú e Ichilo”, sostuvo el titular del Searpi, Diego Jordán, ante las pre...",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/censo-2024-gobierno-denuncia-la-compra-de-mas-de-25-millones-de-cartillas-en-exceso-y-apunta-al-exdirector-del-ine-CB25539812",
-   "titulo": "Censo 2024: Gobierno denuncia la compra de más de 2,5 millones de cartillas “en exceso” y apunta al exdirector del INE",
-   "resumen": "El principal sindicado es el exdirector del Instituto Nacional de Estadística (INE), Humberto Arandia, del Gobierno de Luis Arce. Se estima un daño económico...",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
   }
  ]
 }
