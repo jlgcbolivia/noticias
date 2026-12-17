@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T05:50:14.328695+00:00",
+ "actualizado": "2026-12-17T07:04:46.791194+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/pge-2027-vuelve-a-comision-por-el-voto-de-mas-de-dos-tercios-de-diputados-tras-observaciones-en-sesion-BF25571527",
+   "titulo": "PGE 2027 vuelve a comisión por el voto de más de dos tercios de diputados tras observaciones en sesión",
+   "resumen": "Tras más de cinco horas de debate, los diputados votaron para que el PGE 2027 vuelva a la Comisión de Planificación y subsane las observaciones realizadas du...",
+   "fecha": "2026-12-17T07:04:46.791194+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-ex-dictador-nicolas-maduro-comparece-ante-una-nueva-jueza-en-nueva-york-para-reclamar-inmunidad-y-desestimar-los-cargos-en-su-contra/",
+   "titulo": "El ex dictador Nicolás Maduro comparece ante una nueva jueza en Nueva York para reclamar inmunidad y desestimar los cargos en su contra",
+   "resumen": "La defensa del líder chavista sostiene que tanto él como su esposa Cilia Flores están protegidos por sus funciones institucionales, mientras que los fiscales federales rechazan ese argumento y mantienen las acusaciones por narcotráfico, armas y torturas",
+   "fecha": "2026-12-17T07:00:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-secretario-de-comercio-de-eeuu-declarara-ante-el-senado-por-el-escandalo-de-nvidia-y-las-acusaciones-de-venta-de-chips-a-china/",
+   "titulo": "El secretario de Comercio de EEUU declarará ante el Senado por el escándalo de Nvidia y las acusaciones de venta de chips a China",
+   "resumen": "Howard Lutnick deberá responder ante el Comité Bancario del Senado a partir de las 9 de la mañana, hora local, semanas después de que el director ejecutivo de la compañía, Jensen Huang, enfrentara un interrogatorio similar por parte de legisladores estadounidenses",
+   "fecha": "2026-12-17T07:00:00+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/loteria-powerball-ganadores-del-16-de-diciembre-de-2026/",
    "titulo": "Lotería Powerball: ganadores del 16 de diciembre de 2026",
@@ -3492,27 +3513,6 @@
    "resumen": "La resolución judicial establece nuevos plazos para el registro, incorpora los cambios en los requisitos y determina cuándo se conocerá quiénes podrán avanzar en el trámite migratorio",
    "fecha": "2026-12-15T19:00:31+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/la-farmacia-que-cobro-usd-275000-por-los-farmacos-de-una-ejecucion-en-indiana-quedo-suspendida-indefinidamente/",
-   "titulo": "La farmacia que cobró USD 275.000 por los fármacos de una ejecución en Indiana quedó suspendida indefinidamente",
-   "resumen": "Autoridades regulatorias ordenaron poner bajo cuarentena sus productos estériles; además, remitieron el expediente al fiscal general para revisar posibles irregularidades sanitarias y administrativas",
-   "fecha": "2026-12-15T18:51:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/exdirectora-aisem-pide-suspender-declaracion-cuestiona-citacion-fiscal-receso-judicial_1797360576",
-   "titulo": "Ex directora de la Aisem pide suspender su declaración y cuestiona citación fiscal durante el receso judicial",
-   "resumen": "La exdirectora alegó un impedimento físico por motivos de salud para no comparecer este martes ante la Fiscalía. En un memorial también observó la legalidad de las actuaciones investigativas y advirtió que la citación bajo amenaza de aprehensión vulnera sus garantías constitucionales.",
-   "fecha": "2026-12-15T18:49:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/roca-quiere-avion-exclusivo-futbol-boliviano-proyecta-nueva-copa-cruzair_1797360217",
-   "titulo": "Roca quiere un avión exclusivo para el fútbol boliviano y proyecta una nueva Copa Cruzair",
-   "resumen": "",
-   "fecha": "2026-12-15T18:43:37+00:00",
-   "medio": "El Deber"
   }
  ]
 }
