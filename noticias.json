@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T14:03:13.380569+00:00",
+ "actualizado": "2026-12-17T14:54:48.363442+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,143 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/sin-lara-avila-dirige-la-sesion-del-legislativo-para-definir-la-comision-del-receso-de-fin-de-ano-CK25580013",
+   "titulo": "Sin Lara, Ávila dirige la sesión del Legislativo para definir la comisión del receso de fin de año",
+   "resumen": "En la cita se analiza la resolución que establecerá el periodo de receso legislativo, previsto del 21 de diciembre al 3 de enero, y se designará a los legisl...",
+   "fecha": "2026-12-17T14:54:48.363442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-ratifica-denuncia-contra-la-jueza-anez-y-dice-que-los-cuatro-brasilenos-del-pcc-siguen-detenidos-MF25578554",
+   "titulo": "Fiscalía ratifica denuncia contra la jueza Añez y dice que los cuatro brasileños del PCC siguen detenidos",
+   "resumen": "La información fue brindada por la fiscal departamental Rose María Barrientos, quien señaló que hay una orden de aprehensión para la jueza Carla Lorena Añez,...",
+   "fecha": "2026-12-17T14:54:48.363442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/fiesta-de-fin-de-ano-sin-estado-de-excepcion-esto-dice-el-gobierno-sobre-la-medida-EF25576604",
+   "titulo": "¿Fiesta de fin de año sin Estado de excepción? Esto dice el Gobierno sobre la medida",
+   "resumen": "Consultado por la medida de restricción, el presidente Rodrigo Paz expresó el miércoles su deseo de que no sea necesario asumir ese tipo de decisiones puesto...",
+   "fecha": "2026-12-17T14:54:48.363442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/sorteo-de-la-libertadores-que-equipos-entran-como-se-agrupan-y-quienes-avanzan-AF25578448",
+   "titulo": "Sorteo de la Libertadores: qué equipos entran, cómo se agrupan y quiénes avanzan",
+   "resumen": "Este jueves se realizará el sorteo de las dos primeras fases de la Copa Libertadores 2027. La ceremonia se llevará a cabo en Paraguay a las 11:00 (hora boliviana), y los representantes nacionales, Real Potosí y The Strongest, conocerán a sus rivales. ¿Cómo se realizará el sorteo? El sorteo comenzará...",
+   "fecha": "2026-12-17T14:54:48.363442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/eeuu-condena-a-empresario-inmobiliario-a-20-anos-de-prision-por-estafar-a-345-inversionistas-con-usd-695-millones/",
+   "titulo": "EEUU condena a empresario inmobiliario a 20 años de prisión por estafar a 345 inversionistas con USD 69,5 millones",
+   "resumen": "El juez Fred Biery dijo que Elder no habría frenado el esquema si los agentes no lo hubieran descubierto; unas 345 víctimas perdieron ahorros destinados a su retiro",
+   "fecha": "2026-12-17T14:48:56+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/entel-genero-bs-1-022-millones-utilidades-2026-proyecta-bs-6-000-millones-movimiento-economico_1797518662",
+   "titulo": "Entel generó Bs 1.022 millones en utilidades en 2026 y proyecta más de Bs 6.000 millones en movimiento económico",
+   "resumen": "El acto contó con la presencia del presidente, Rodrigo Paz, quien sostuvo que la estatal inicia una nueva etapa de prestación de servicios desde el Estado a la población boliviana.",
+   "fecha": "2026-12-17T14:44:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/bolivia-comienza-cuenta-regresiva-sudamericano-sub-20_1797518287",
+   "titulo": "Bolivia comienza la cuenta regresiva para el Sudamericano Sub-20",
+   "resumen": "La Verde iniciará en Santa Cruz la recta final de su preparación para el Sudamericano Sub-20, que se disputará desde el 22 de enero en Colombia. Gabriel Ramírez, integrante del cuerpo técnico, confirmó que habrá una preselección y que la lista definitiva será de 23 jugadores.",
+   "fecha": "2026-12-17T14:38:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/17/las-desesperadas-horas-de-los-popes-funcionarios-y-militares-del-regimen-cubano/",
+   "titulo": "Las desesperadas horas de los popes, funcionarios y militares del régimen cubano",
+   "resumen": "Son varios los jerarcas que buscan una salida a una situación que parece irreversible. Contactos de último momento y un debate interno que se acrecienta: cómo preservar una cuota de poder y dinero",
+   "fecha": "2026-12-17T14:35:39+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/medio-ambiente/2026/12/17/un-pantano-con-20000-caimanes-y-campamentos-remotos-como-es-uno-de-los-territorios-mas-aislados-de-estados-unidos/",
+   "titulo": "Un pantano con 20.000 caimanes y campamentos remotos: cómo es uno de los territorios más aislados de Estados Unidos",
+   "resumen": "La reciente distinción de la Unesco puso el foco internacional sobre este ecosistema de Georgia y Florida, donde la vida silvestre, la historia de antiguas comunidades y los planes de expansión turística conviven en un entorno de difícil acceso",
+   "fecha": "2026-12-17T14:31:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/conmebol-prepara-cambios-eliminatorias-mundial-2030_1797517849",
+   "titulo": "Conmebol prepara cambios para las eliminatorias al Mundial 2030",
+   "resumen": "La dirigencia sudamericana se reunirá para avanzar en el calendario y analizar la creación de una Liga de Naciones, ante la clasificación automática de Argentina, Uruguay y Paraguay.",
+   "fecha": "2026-12-17T14:30:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/alerta-roja-chapare-advierten-posibles-desbordes-rios-ichilo-chapare_1797517736",
+   "titulo": "Alerta roja en el Chapare: advierten posibles desbordes de los ríos Ichilo y Chapare",
+   "resumen": "Puerto Villarroel, Entre Ríos, Bulo Bulo, Villa Tunari y otras poblaciones están bajo amenaza, según el Senamhi.",
+   "fecha": "2026-12-17T14:28:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/mas-de-1000-nuevas-leyes-entraran-en-vigor-en-california-el-1-de-enero-de-2027/",
+   "titulo": "Más de 1000 nuevas leyes entrarán en vigor en California el 1 de enero de 2027",
+   "resumen": "Las normas regularán las redes sociales, la inteligencia artificial, los derechos laborales, la reventa de entradas y productos de consumo en todo el estado",
+   "fecha": "2026-12-17T14:24:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/cuatro-dias-musica-26-agrupaciones-detalles-boda-prepara-empresario-minero_1797517368",
+   "titulo": "Cuatro días de música y 26 agrupaciones: los detalles de la boda que prepara un empresario minero",
+   "resumen": "Como dato adicional, se estima que la asistencia podría alcanzar alrededor de 8.000 personas en la primera jornada, 4.000 en la segunda, otras 4.000 en la tercera y hasta 20.000 durante el cierre. Estas cifras corresponden a estimaciones de asistencia",
+   "fecha": "2026-12-17T14:23:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/allanan-casa-hermana-exjefe-felcn-incautan-us-300000-casi-bs-1-millon/202612171021591000616.html",
+   "titulo": "Allanan casa de hermana del exjefe de la FELCN e incautan $us 300.000 y casi Bs 1 millón",
+   "resumen": "La Fiscalía Anticorrupción incautó casi Bs 1 millón y al menos $us 300.000 durante el allanamiento de un inmueble en la ciudad de La Paz, registrado a nombre de una de las hermanas del exdirector nacional de la Fuerza Especial de Lucha Contra el...",
+   "fecha": "2026-12-17T14:21:59+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/condenaron-a-33-anos-de-prision-a-un-ex-misionero-de-ohio-por-abusar-de-decena-de-ninos-en-haiti/",
+   "titulo": "Condenaron a 33 años de prisión a un ex misionero de Ohio por abusar de decena de niños en Haití",
+   "resumen": "El tribunal federal dictó la pena contra Jeriah Mast tras admitir agresiones a más de 30 menores vulnerables. Además deberá pagar una restitución económica para los afectados",
+   "fecha": "2026-12-17T14:17:43+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/tiktok-apelar%C3%A1-la-multa-de-1910-millones-de-euros-por-su-dise%C3%B1o-adictivo",
+   "titulo": "TikTok apelará la multa de 1.910 millones de euros por su diseño adictivo",
+   "resumen": "EUROPA PRESS TikTok ha acusado este jueves a la Comisión Europea de \"ignorar\" sus propuestas de cambio para corregir las irregularidades detectadas por Bruselas en el diseño adictivo de su plataforma, por lo que ha anunciado medidas legales para recurrir la multa de 1.910 millones de euros que le ha sido impuesta por violar la Ley europea de Servicios Digitales (DSA, por sus siglas en inglés). \"No estamos de acuerdo en absoluto con la decisión…",
+   "fecha": "2026-12-17T14:14:58+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/cae-paraguay-exsecretario-bugao-narco-proveia-droga-bolivia-peru-traficarla-brasil-europa_1797516719",
+   "titulo": "Cae en Paraguay el exsecretario de 'Bugão', un narco que se proveía droga de Bolivia y Perú para traficarla a Brasil y Europa",
+   "resumen": "Los informes de las autoridades paraguayas señalan que, pese a estar detenido el capo narcotraficante 'Bugão', su estructura seguía operando debido a la lealtad de sus principales colaboradores, entre ellos Favián Vera Franco",
+   "fecha": "2026-12-17T14:11:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-gobierno-justifica-los-bs-8-3-millones-presupuestados-para-la-oficina-de-la-primera-dama-es-para-gestion-social/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-justifica-los-bs-8-3-millones-presupuestados-para-la-oficina-de-la-primera-dama-es-para-gestion-social",
+   "titulo": "El Gobierno justifica los Bs 8.3 millones presupuestados para la Oficina de la Primera Dama: “Es para gestión social”",
+   "resumen": "El ministro de Economía, Christian Morales, durante su exposición ante la Cámara de Diputados, justificó que el Presupuesto General del Estado destine 8.3 millones de bolivianos a la Oficina de… The post El Gobierno justifica los Bs 8.3 millones presupuestados para la Oficina de la Primera Dama: “Es para gestión social” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T14:08:09+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/dos-muertos-tras-la-caida-de-un-arbol-sobre-vehiculos-en-maryland/",
+   "titulo": "Dos muertos tras la caída de un árbol sobre vehículos en Maryland",
+   "resumen": "Un bebé de tres meses recibió el alta y otra conductora fue trasladada en helicóptero luego del accidente ocurrido en la Ruta 1, cerca de Bel Air",
+   "fecha": "2026-12-17T14:07:59+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/la-ley-de-inversiones-tiene-errores-es-burocratica-y-necesita-ajustes-para-atraer-los-capitales-advierte-analista-LF25578074",
    "titulo": "La Ley de inversiones tiene “errores”, es burocrática y necesita ajustes para atraer los capitales, advierte analista",
@@ -65,10 +198,17 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-pentagono-evalua-enviar-tropas-a-guantanamo-para-realizar-ejercicios-militares-en-medio-de-la-presion-de-trump-sobre-cuba/",
-   "titulo": "El Pentágono evalúa enviar tropas a Guantánamo para realizar ejercicios militares en medio de la presión de Trump sobre Cuba",
+   "titulo": "El Pentágono evalúa enviar cientos de tropas a la base de Guantánamo para realizar ejercicios militares en medio de la presión de Trump sobre Cuba",
    "resumen": "Fuentes oficiales confirmaron a CBS y NBC News la iniciativa preliminar, que no es definitiva y ocurre tras recientes sanciones e intercepción de combustible por USD 3 millones",
    "fecha": "2026-12-17T14:03:13.380569+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/carril-solo-micros-cuatro-paradas-fijas-reorganiza-transito-avenida-grigota_1797515865",
+   "titulo": "Un carril solo para micros y cuatro paradas fijas: se reorganiza el tránsito de la avenida Grigotá",
+   "resumen": "La Alcaldía de Santa Cruz de la Sierra habilitó carriles exclusivos para el transporte público en ambos sentidos de la avenida Grigotá, entre el primero y segundo anillo, además de establecer cuatro paradas para el ascenso y descenso de pasajeros.",
+   "fecha": "2026-12-17T13:57:45+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/nacional/secretario-general-de-la-oea-destaca-el-%E2%80%9Cencuentro-por-bolivia%E2%80%9D-de-rodrigo-paz-y-alienta",
@@ -76,6 +216,13 @@
    "resumen": "El secretario general de la Organización de Estados Americanos (OEA), Albert Ramdin, valoró la iniciativa del “Encuentro por Bolivia” realizado el fin de semana a la cabeza del presidente Rodrigo Paz, como una iniciativa “para propiciar el diálogo” entre actores políticos, organizaciones sociales y representantes de todo el país. El sábado pasado, autoridades del Gobierno y organizaciones se reunieron en La Paz en el denominado “Encuentro por…",
    "fecha": "2026-12-17T13:55:23+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/juez-le-concedio-libertad-no-ha-efectivizado-senala-fiscalia-fallo-favor-4-brasilenos-pcc_1797515700",
+   "titulo": "\"La juez le concedió la libertad, pero no se ha efectivizado\", señala la fiscalía sobre el fallo en favor de 4 brasileños del PCC",
+   "resumen": "La fiscal departamental de Santa Cruz, Rose María Barrientos, advirtió que en cualquier momento los criminales vinculados al Primer Comando Capital (PCC) recobrarán su libertad, debido a la resolución dictada por la juez Carla Lorena Áñez, sobre quien ya pesa una orden de aprehensión",
+   "fecha": "2026-12-17T13:55:00+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/bid-ve-bolivia-cambio-modelo-sector-privado-motor-crecimiento_1797515394",
@@ -146,6 +293,13 @@
    "resumen": "La estudiante de tercer grado sufrió lesiones mortales por un ventilador industrial. La Policía investiga cómo ingresó al área técnica y, por ahora, descarta intervención de terceros",
    "fecha": "2026-12-17T13:20:45+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/mostrador/mostrador/20261217/soboce-traves-netgreen-servicios-ambientales-firma-alianza-municipio",
+   "titulo": "Soboce, a través de NetGreen Servicios Ambientales, firma una alianza con el municipio de Viacha para impulsar la revalorización de residuos urbanos",
+   "resumen": "En el marco de su compromiso con la sostenibilidad y la economía circular, la Sociedad Boliviana de Cemento (SOBOCE), a través de su empresa Netgreen Servicios Ambientales, suscribió una Alianza Público-Privada con el Gobierno Autónomo Municipal de Viacha para implementar una Planta de Selección de Residuos Urbanos, que permitirá recuperar y revalorizar los residuos generados en el municipio, contribuyendo a reducir su impacto ambiental y…",
+   "fecha": "2026-12-17T13:16:28+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/equipos-bolivianos-conoceran-hoy-camino-copas-internacionales_1797513308",
@@ -239,6 +393,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261217/este-jueves-17-termina-estado-excepcion-gobierno-preve-evaluar-proximo-ano",
+   "titulo": "Este jueves 17 termina el estado de excepción y el Gobierno prevé evaluar el próximo año si retomará esa medida",
+   "resumen": "Ante la conclusión del estado de excepción este 17 de diciembre, el Ministerio de Defensa informó que el próximo año, posiblemente en enero, se volverá a evaluar si se retoma esta medida adoptada por el Gobierno para evitar los bloqueos. \"Vamos a evaluar probablemente en los primeros días de enero, en conjunto con los parlamentarios, la posibilidad de continuar con un Estado que ha sido positivo desde el punto de vista de la seguridad de los…",
+   "fecha": "2026-12-17T12:21:42+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/este-jueves-concluye-estado-excepcion-bolivia-paz-espera-navidad-conflictos_1797509960",
    "titulo": "Este jueves concluye el estado de excepción en Bolivia; Paz espera una Navidad sin conflictos",
    "resumen": "La ampliación de 90 días concluye este jueves. Defensa anticipa que analizará con el Legislativo una nueva aplicación en enero de 2027. El estado de excepción en el país comenzó debido a los más de 50 días de bloqueos en carreteras.",
@@ -307,6 +468,13 @@
    "resumen": "La cita en Mar-a-Lago está pautada para el martes 22 de diciembre y será la primera del mandatario estadounidense con el nuevo jefe de Gobierno de Israel, que reemplazó a Benjamin Netanyahu",
    "fecha": "2026-12-17T11:37:28+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/marset-se-niega-llegar-acuerdos-antes-su-juicio-eeuu-juez-le-advierte",
+   "titulo": "Marset se niega a llegar a acuerdos antes de su juicio en EEUU y juez le advierte \"consecuencias\"",
+   "resumen": "El narcotraficante uruguayo Sebastián Marset negó acceder a alcanzar cualquier acuerdo previo a su juicio con la Fiscalía de Estados Unidos, según informó la plataforma Organized Crime and Corruption Reporting Project (OCCRP). La defensa de Marset comunicó al magistrado que está lista para el juicio que se desarrollará el 11 de enero de 2027. Sin embargo, ambas partes no lograron llegar a un acuerdo sobre aspectos relacionados con el proceso.",
+   "fecha": "2026-12-17T11:33:39+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/pais/senado-aprueba-ley-inversiones-cambios-remite-ejecutivo/202612170716271000614.html",
@@ -3345,174 +3513,6 @@
    "resumen": "Ambos ríos superaron su nivel normal ante las persistentes lluvias. Piden a los comunarios suspender toda actividad cerca a estos afluentes para evitar tragedias",
    "fecha": "2026-12-16T00:03:14+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/nino-sobrevivio-ataque-armado-san-matias-sale-terapia-intensiva_1797379226",
-   "titulo": "Niño que sobrevivió a un ataque armado en San Matías sale de terapia intensiva",
-   "resumen": "Su padre fue asesinado en un ataque atribuido a sicarios. En otro hecho violento murió un hombre de 80 años. La Policía y la Fiscalía investigan ambos crímenes.",
-   "fecha": "2026-12-16T00:00:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/caso-motacucito-danilo-confirma-ira-ministerio-publico-este-jueves_1797379225",
-   "titulo": "Caso Motacucito: Danilo Drakic confirma que irá ante el Ministerio Público este jueves",
-   "resumen": "Danilo Drakic y José Luis Ortiz, los dos investigadores responsables del hallazgo de fósiles con casi 600 millones de años enfrentan un proceso abierto por la Alcaldía de Puerto Suárez",
-   "fecha": "2026-12-16T00:00:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/chuquisaca/magistratura-despide-funcionarios-confianza-carlos-spencer_1797379097",
-   "titulo": "Magistratura despide a funcionarios de confianza de Carlos Spencer",
-   "resumen": "El presidente temporal, Julio Baptista, confirmó la desvinculación y reasignación de funcionarios nombrados durante la gestión de Carlos Spencer, con el argumento de garantizar la continuidad institucional",
-   "fecha": "2026-12-15T23:58:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/bolivia-ataque-crimen-organizado_1797378864",
-   "titulo": "Bolivia, bajo el ataque del crimen organizado",
-   "resumen": "",
-   "fecha": "2026-12-15T23:54:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cuarto-hora-cenicienta-suene-grande_1797378580",
-   "titulo": "El cuarto de hora para que la Cenicienta sueñe en grande",
-   "resumen": "Santa Cruz necesita un centro de artes escénicas",
-   "fecha": "2026-12-15T23:49:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/coleccion-navidena-pollo-cerdo-lomito-res_1797378574",
-   "titulo": "Colección navideña, pollo, cerdo y lomito de res",
-   "resumen": "Tres carnes versátiles y rendidoras si buscas algo festivo y jugoso para compartir en la cena de Nochebuena",
-   "fecha": "2026-12-15T23:49:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/victimas-fraudes-digitales-podran-recuperar-dinero-dice-asoban/202612151946361000564.html",
-   "titulo": "¿Víctimas de fraudes digitales podrán recuperar su dinero?, esto dice Asoban",
-   "resumen": "Desde Asoban se informó que las víctimas de fraudes digitales que cuenten con un seguro bancario podrán realizar los trámites correspondientes para encontrar las vías y recuperar el dinero perdido.",
-   "fecha": "2026-12-15T23:46:36+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261215/decano-del-consejo-magistratura-asume-presidencia-esa-instancia-judicial",
-   "titulo": "El decano del Consejo de la Magistratura asume la presidencia de esa instancia judicial",
-   "resumen": "El decano del Consejo de la Magistratura (CM), Manuel Baptista Espinoza, asumió la suplencia legal temporal de la presidencia e de esa instancia judicial, como resultado del impedimento del presidente titular, Carlos Spencer Arancibia, quien cumple detención preventiva por 180 días en el penal de Palmasola, en el marco de una investigación penal por la presunta comisión del delito de violencia familiar o doméstica, informaron en conferencia de…",
-   "fecha": "2026-12-15T23:46:02+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/tras-ser-imputado-arias-pide-a-dockweiler-dejar-el-odio-y-afirma-que-se-defendera-sin-irse-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=tras-ser-imputado-arias-pide-a-dockweiler-dejar-el-odio-y-afirma-que-se-defendera-sin-irse-de-la-paz",
-   "titulo": "Tras ser imputado, Arias pide a Dockweiler “dejar el odio” y afirma que se defenderá sin irse de La Paz",
-   "resumen": "Tras conocerse que fue imputado por los delitos de incumplimiento de deberes y contratos lesivos al Estado, el exalcalde de La Paz, Iván Arias, negó que durante su gestión se… The post Tras ser imputado, Arias pide a Dockweiler “dejar el odio” y afirma que se defenderá sin irse de La Paz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T23:45:47+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/francisco-arce-vestido-lujo_1797378097",
-   "titulo": "Francisco Arce: puro lujo",
-   "resumen": "“Que el diseño no solamente acompañe al cuerpo, sino que cobre vida con él”",
-   "fecha": "2026-12-15T23:41:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/beni/beni-asesinan-brasileno-dos-disparos-cabeza-san-joaquin_1797378043",
-   "titulo": "Beni: asesinan a un brasileño con dos disparos en la cabeza en San Joaquín",
-   "resumen": "La Fiscalía del Beni inició una investigación para esclarecer el crimen del brasileño de 35 años, cuyo cuerpo fue encontrado en inmediaciones de la avenida Circunvalación",
-   "fecha": "2026-12-15T23:40:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senadora-revela-que-estafaron-qr-carcel-palmasola/202612151939401000562.html",
-   "titulo": "Senadora revela que la estafaron con un QR desde la cárcel de Palmasola",
-   "resumen": "La legisladora relató que encontró en Facebook un anuncio de venta de celulares y decidió realizar un pago anticipado de 3.500 bolivianos, equivalente al 50% del precio del equipo que pretendía comprar.",
-   "fecha": "2026-12-15T23:39:40+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261215/lara-firma-acuerdo-camacol-promover-inversiones-bolivia",
-   "titulo": "Lara firma acuerdo Camacol para promover inversiones en Bolivia",
-   "resumen": "El vicepresidente Edmand Lara suscribió en Miami un acuerdo con la Cámara de Comercio Latina de Estados Unidos (Camacol) para promover oportunidades de inversión y fortalecer los vínculos comerciales con Bolivia. El documento fue firmado junto al presidente de esa organización, José Luis Chi, después de un encuentro con representantes empresariales interesados en explorar proyectos en el país. Las conversaciones identificaron posibles…",
-   "fecha": "2026-12-15T23:39:28+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/asamblea-debate-pge-2027-financiado-39-8-deuda-deficit-6-67_1797377812",
-   "titulo": "La Asamblea debate un PGE 2027 financiado en un 39,8% con deuda y con un déficit del 6,67%",
-   "resumen": "El proyecto presupuestario contempla Bs 133.453 millones en fuentes financieras de los recursos consolidados. De ese monto, Bs 80.106 millones corresponden a financiamiento externo y Bs 53.347 millones a otras fuentes internas.",
-   "fecha": "2026-12-15T23:36:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/artecampo-95-mujeres-artesanas-oriente-boliviano_1797377714",
-   "titulo": "Artecampo: el 95% son mujeres artesanas del Oriente boliviano",
-   "resumen": "Elaboran hamacas tejidas a mano, cerámica, tallados en madera y textiles que fusionan las técnicas tradicionales con el diseño contemporáneo",
-   "fecha": "2026-12-15T23:35:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/paz-sobre-la-guardia-cruce%C3%B1a-%E2%80%9C%C2%BFser%C3%A1n-guardabosques-%C2%BF-qu%C3%A9-se-van-dedicar-desconozco%E2%80%9D",
-   "titulo": "Paz sobre la Guardia Cruceña: “¿Serán guardabosques? ¿A qué se van a dedicar? Desconozco”",
-   "resumen": "El presidente Rodrigo Paz afirmó que desconoce las funciones que cumplirá la Guardia Cruceña, cuya ley de creación fue aprobada el lunes por la Asamblea Legislativa Departamental de Santa Cruz, y expresó dudas sobre las tareas que tendrá esta entidad. “Desconozco el formato. La Constitución solo manda a la Policía Nacional para armamento y a las Fuerzas Armadas. No sé, ¿serán guardabosques?, ¿a qué se van a dedicar? No lo sé, desconozco”,…",
-   "fecha": "2026-12-15T23:31:37+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/senado-anuncia-sesion-legislativa-jueves-tratara-receso-parlamentario_1797377434",
-   "titulo": "Senado anuncia sesión legislativa para el jueves en la que se tratará el receso parlamentario",
-   "resumen": "El presidente del Senado, Diego Ávila, anunció la convocatoria para tratar el receso parlamentario, en cumplimiento de los artículos 153 y 154 de la Constitución Política del Estado",
-   "fecha": "2026-12-15T23:30:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sale-a-la-luz-video-de-la-camara-trasera-de-la-cybertruck-del-empresario-rafael-paz-aguilera-HG25545741",
-   "titulo": "Sale a la luz video de la cámara trasera de la Cybertruck del empresario Rafael Paz Aguilera",
-   "resumen": "En el video se observa el momento cuando cinco hombres armados descienden del vehículo en el que se transportaba Rafael Paz Aguilera",
-   "fecha": "2026-12-15T23:27:17.490669+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/magistratura-rechaza-licencia-de-180-dias-de-spencer-baptista-asume-como-presidente-temporal-AG25547711",
-   "titulo": "Magistratura rechaza licencia de 180 días de Spencer; Baptista asume como presidente temporal",
-   "resumen": "El magistrado Manuel Baptista señaló que Carlos Spencer, detenido por violencia doméstica, solicitó 180 días de licencia",
-   "fecha": "2026-12-15T23:27:17.490669+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-con-la-aprobacion-de-creditos-tendremos-cerca-de-us-4500-millones-en-reservas-en-el-banco-central-AG25544895",
-   "titulo": "Paz: “Con la aprobación de créditos tendremos cerca de $us 4.500 millones en reservas en el Banco Central”",
-   "resumen": "El mandatario afirmó que se debe buscar reducir los costos de la formalidad en Bolivia para atraer inversiones, facilitar la actividad empresarial",
-   "fecha": "2026-12-15T23:27:17.490669+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/eeuu-velasco-y-el-presidente-del-bid-hablan-de-la-asamblea-de-gobernadores-2028-que-se-hara-en-santa-cruz-GG25546257",
-   "titulo": "EEUU: Velasco y el presidente del BID hablan de la Asamblea de Gobernadores 2028 que se hará en Santa Cruz",
-   "resumen": "Juan Pablo Velasco, gobernador cruceño, señala que la Asamblea de Gobernadores del BID será una oportunidad para mostrarle al mundo el potencial de Santa Cru...",
-   "fecha": "2026-12-15T23:27:17.490669+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/cuales-son-las-similitudes-entre-el-ataque-a-la-clinica-y-el-atentado-al-empresario-HG25544517",
-   "titulo": "¿Cuáles son las similitudes entre el ataque a la clínica y el atentado al empresario?",
-   "resumen": "En una semana, se registraron dos casos en Santa Cruz en los que hombres armados, con los rostros cubiertos y chalecos antibalas, atacaron violentamente",
-   "fecha": "2026-12-15T23:27:17.490669+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-fiscalia-investiga-como-tentativa-de-asesinato-el-ataque-contra-el-empresario-EG25546112",
-   "titulo": "Santa Cruz: Fiscalía investiga como tentativa de asesinato el ataque contra el empresario",
-   "resumen": "El lunes por la noche, la familia denunció que se trató de un intento de secuestro. En tanto, Fiscalía no descarta ampliar el tipo penal por otros delitos",
-   "fecha": "2026-12-15T23:27:17.490669+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/vivimos-con-miedo-familia-despide-al-hombre-acribillado-por-error-en-san-matias-NG25543592",
-   "titulo": "“Vivimos con miedo”: Familia despide al hombre acribillado por error en San Matías",
-   "resumen": "La noche del domingo, un grupo armado ingresó a la vivienda de un hombre de 88 años, presuntamente en busca de armas de fuego de grueso calibre",
-   "fecha": "2026-12-15T23:27:17.490669+00:00",
-   "medio": "Unitel"
   }
  ]
 }
