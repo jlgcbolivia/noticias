@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T01:57:29.827496+00:00",
+ "actualizado": "2026-12-17T02:52:42.059600+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,80 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-sanciona-la-ley-de-inversiones-sin-tocar-el-igf-hay-criticas-por-mantener-politicas-de-evo-y-arce-BF25571918",
+   "titulo": "Senado sanciona la Ley de Inversiones sin tocar el IGF; hay críticas por mantener “políticas de Evo y Arce”",
+   "resumen": "Pese a las críticas en torno a mantener el Impuesto a las Grandes Fortunas (IGF), considerado un legado del Gobierno de Luis Arce, hubo una mayoría que aprob...",
+   "fecha": "2026-12-17T02:52:42.059600+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/facebook-e-instagram-lanzan-funciones-para-limitar-el-tiempo-de-uso-de-los-adolescentes-en-eeuu-BF25571990",
+   "titulo": "Facebook e Instagram lanzan funciones para limitar el tiempo de uso de los adolescentes en EEUU",
+   "resumen": "Los usuarios de 13 a 17 años recibirán ahora notificaciones tras 15 minutos de uso continuo de las aplicaciones",
+   "fecha": "2026-12-17T02:52:42.059600+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/el-senado-sanciona-la-ley-de-inversiones-sin-tocar-el-impuesto-a-las-grandes-fortunas-y-la-remite-al-ejecutivo/?utm_source=rss&utm_medium=rss&utm_campaign=el-senado-sanciona-la-ley-de-inversiones-sin-tocar-el-impuesto-a-las-grandes-fortunas-y-la-remite-al-ejecutivo",
+   "titulo": "El Senado sanciona la Ley de Inversiones sin tocar el Impuesto a las Grandes Fortunas y la remite al Ejecutivo",
+   "resumen": "La noche de este sábado, la Cámara de Senadores sancionó la Ley de Inversiones y la remitió al Ejecutivo para su promulgación. En una maratónica jornada, el ministro de Economía,… The post El Senado sanciona la Ley de Inversiones sin tocar el Impuesto a las Grandes Fortunas y la remite al Ejecutivo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T02:40:06+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/piden-no-fiarse-descenso-casos-positivos-covid-19-influenza_1797475136",
+   "titulo": "Piden no fiarse del descenso de casos positivos de covid-19 e influenza",
+   "resumen": "EL DEBER constató que pacientes con síntomas de influenza, covid-19 y otras enfermedades respiratorias copan las consultas en los centros de salud",
+   "fecha": "2026-12-17T02:38:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/hay-una-sola-policia-gobierno-desconoce-a-la-guardia-departamental-de-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=hay-una-sola-policia-gobierno-desconoce-a-la-guardia-departamental-de-santa-cruz",
+   "titulo": "“Hay una sola policía”: Gobierno desconoce a la guardia departamental de Santa Cruz",
+   "resumen": "El Gobierno, a través del ministro de Gobierno, Marco Antonio Oviedo, enfatizó su rechazo y desconocimiento a la guardia departamental creada por la Gobernación y la Asamblea Legislativa Departamental de… The post “Hay una sola policía”: Gobierno desconoce a la guardia departamental de Santa Cruz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T02:24:21+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/gustavo-florentin-debera-declarar-tdd-denuncia-marco-velasco_1797473885",
+   "titulo": "Gustavo Florentín deberá declarar ante el TDD por la denuncia de Marco Velasco",
+   "resumen": "El organismo disciplinario de la FBF abrió un proceso sumario contra el estratega por un supuesto incidente ocurrido tras el partido entre Oriente Petrolero y Aurora.",
+   "fecha": "2026-12-17T02:18:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ley-inversiones-supera-ultimo-tramite-legislativo-pasa-ejecutivo-promulgacion_1797473825",
+   "titulo": "La Ley de Inversiones supera su último trámite legislativo y pasa al Ejecutivo para su promulgación",
+   "resumen": "La Cámara Alta concluyó el tratamiento del proyecto luego de aprobarlo en grande con 21 votos, más de dos tercios. A diferencia del tratamiento en grande, que ocupó toda la tarde, la revisión en detalle se resolvió en menos de 30 minutos.",
+   "fecha": "2026-12-17T02:17:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/gobierno-preve-evaluar-en-enero-la-continuidad-del-estado-de-excepcion-y-paz-espera-que-no-sea-necesario/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-preve-evaluar-en-enero-la-continuidad-del-estado-de-excepcion-y-paz-espera-que-no-sea-necesario",
+   "titulo": "Gobierno prevé evaluar en enero la continuidad del estado de excepción y Paz espera que “no sea necesario”",
+   "resumen": "El Gobierno, junto con el Órgano Legislativo, prevé evaluar en los primeros días de enero la posibilidad de dar continuidad al estado de excepción, cuya vigencia concluye este jueves 17… The post Gobierno prevé evaluar en enero la continuidad del estado de excepción y Paz espera que “no sea necesario” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T02:12:22+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/caso-cuoteos-encuesta-refleja-la-desconfianza-ciudadana-en-que-se-sancione-responsables",
+   "titulo": "Caso cuoteos: Encuesta refleja la desconfianza ciudadana en que se sancione a responsables",
+   "resumen": "El 79% de los ciudadanos en el eje central y El Alto tiene poca o ninguna confianza en que las actuales autoridades sancionen a los responsables de las denuncias de reparto de cargos públicos, según una encuesta de Ipsos CIESMORI. El estudio, denominado Percepciones Ciudadanas sobre el Reparto de Cargos Públicos, se conoce después de que diputados oficialistas fueron denunciados por supuestamente ejercer presiones para \"cuotear\" cargos hacia…",
+   "fecha": "2026-12-17T02:00:38+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/dos-tercios-senado-aprueba-grande-ley-inversiones_1797472654",
+   "titulo": "Con más de dos tercios, Senado aprueba en grande la Ley de Inversiones",
+   "resumen": "La propuesta del Gobierno superó los dos tercios en la Cámara Alta y ahora debe pasar a la revisión artículo por artículo. El proyecto busca atraer capital nacional y extranjero; mientras la eliminación del Impuesto a las Grandes Fortunas seguirá un trámite separado.",
+   "fecha": "2026-12-17T01:57:34+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/cual-es-el-acuerdo-que-tienen-con-luis-arce-desde-libre-cuestionan-que-no-se-elimine-el-igf-en-ley-de-inversiones-DF25571640",
    "titulo": "“¿Cuál es el acuerdo que tienen con Luis Arce?”: Desde Libre cuestionan que no se elimine el IGF en Ley de Inversiones",
@@ -71,8 +141,15 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/eso-este-ano-hemos-cambiado-forma-contratacion-personal-salud-afirma-alcalde-caso-funcionaria-solo-marcaba_1797472559",
+   "titulo": "\"Por eso es que desde este año hemos cambiado la forma de contratación del personal en salud\", afirma el alcalde, tras el caso de la funcionaria que solo marcaba",
+   "resumen": "El mismo alcalde confirmó que la funcionaria del Sistema Municipal de Salud que marcaba su ingreso y salida en el sistema biométrico de control de asistencia, pero no permanecía en su puesto de trabajo ya fue destituida, pero ampliarán la investigación hacia sus encubridores",
+   "fecha": "2026-12-17T01:55:59+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/colombia/2026/12/17/estados-unidos-le-puso-condiciones-a-colombia-para-eliminar-aranceles-a-flores-y-otros-productos-habra-trato-preferencial-y-no-se-cobrara-impuestos-a-varios-servicios/",
-   "titulo": "Estados Unidos le puso condiciones a Colombia para eliminar aranceles a flores y otros productos: habrá trato preferencial y no se cobrará impuestos a varios servicios",
+   "titulo": "Estados Unidos le puso condiciones a Colombia para eliminar aranceles a flores y otros productos: habrá trato preferencial y no se cobrarán impuestos a varios servicios",
    "resumen": "Entre otras cosas, el entendimiento prevé que Bogotá suprima las cuotas y los gravámenes agrícolas pendientes para importaciones estadounidenses, aunque aún falta el cierre definitivo",
    "fecha": "2026-12-17T01:53:23+00:00",
    "medio": "Infobae"
@@ -365,6 +442,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261216/canciller-posesiona-al-embajador-bolivia-oea",
+   "titulo": "Canciller posesiona al embajador de Bolivia en la OEA",
+   "resumen": "Guido Rodolfo Áñez Moscoso fue posesionado este miércoles como representante permanente de Bolivia en la Organización de los Estados Americanos (OEA). Durante el acto, anunció que uno de sus principales desafíos será recuperar la presencia internacional del país para proyectarlo como un Estado serio y con una política exterior clara.",
+   "fecha": "2026-12-16T23:22:12+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/cochabamba/exdirectora-asfi-critica-que-lucha-estafas-digitales-sea-solo-campana-informativa/202612161921371000598.html",
    "titulo": "Exdirectora de ASFI critica que la lucha contra estafas digitales sean solo campañas informativas",
    "resumen": "Para Lenny Valdivia, quien dirigió la Autoridad de Supervisión del Sistema Financiero (ASFI), las acciones oficiales frente a las estafas electrónicas se quedan cortas. Señaló que las autoridades ofrecen únicamente consejos y difusión, sin...",
@@ -391,6 +475,13 @@
    "resumen": "Áñez se refirió a estos temas tras jurar el cargo ante el canciller boliviano, Héctor Huanca, en un acto en La Paz. Su designación como embajador fue aprobada previamente a principios de diciembre por el Senado nacional",
    "fecha": "2026-12-16T23:13:27+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/gobierno-santa-cruz-conciertan-plan-contra-crimen",
+   "titulo": "El Gobierno y Santa Cruz conciertan plan contra el crimen",
+   "resumen": "La escalada de violencia y los últimos hechos criminales registrados en Santa Cruz llevaron al Gobierno y a representantes de la institucionalidad cruceña a reunirse este miércoles en el Comité pro Santa Cruz, con el objetivo de coordinar acciones y buscar respuestas conjuntas frente a la inseguridad que aflige al departamento. El encuentro contó con la presencia del ministro de Gobierno, Marco Antonio Oviedo, quien llegó acompañado de los…",
+   "fecha": "2026-12-16T22:50:22+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-ntsb-aun-no-determino-la-causa-del-choque-de-una-avioneta-de-instruccion-contra-una-casa-en-texas/",
@@ -610,11 +701,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261216/que-no-te-roben-tus-ahorros-bolivia-refuerza-prevencion-contra-estafas",
+   "titulo": "Que no te roben tus ahorros: Bolivia refuerza la prevención contra estafas digitales",
+   "resumen": "Antes de transferir dinero, abrir un enlace o responder a una solicitud de actualización de información, la Autoridad de Supervisión del Sistema Financiero (ASFI) recomienda verificar quién está detrás, pues “tus ahorros pueden estar en riesgo”. Con esa premisa, la ASFI y otras tres instituciones estatales lanzaron este miércoles “En línea con tus derechos: prevención de fraudes digitales”, una campaña conjunta que orienta a la ciudadanía sobre…",
+   "fecha": "2026-12-16T21:23:04+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/ypfb-pondra-operacion-estacion-regasificacion-abastecer-gas-tarija_1797456119",
    "titulo": "YPFB pondrá en operación una estación de regasificación para abastecer de gas en Tarija",
    "resumen": "Según informe de YPFB, se inyectará un volumen adicional de 0.33 millones de pies cúbicos por día (MMpcd) de gas natural a la red local para garantizar el abastecimiento a los usuarios domésticos, comerciales e industriales",
    "fecha": "2026-12-16T21:22:27+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261216/israel-eisenkot-condena-ataques-racistas-contra-arabes",
+   "titulo": "Israel: Eisenkot condena ataques \"racistas\" contra árabes",
+   "resumen": "\"Los graves incidentes racistas ocurridos anoche (la del martes) en Jerusalén cruzan una línea roja; no tienen cabida en la sociedad israelí\", afirmó el primer ministro israelí, Gadi Eisenkot, este miércoles en un comunicado, en el que atribuyó lo sucedido al clima de \"incitación, hostilidad y profunda división\" arraigado en los últimos años.",
+   "fecha": "2026-12-16T21:18:51+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/dinero/tenemos-plan-inversion-alrededor-bs-10-millones-afirma-raul-strauss-gerente-fexpocruz_1797455428",
@@ -1112,6 +1217,13 @@
    "resumen": "Brindarán declaración en la fiscalía del municipio de Porongo. Mientras tanto, siguen los operativos y la estricta vigilancia en los dos puentes del Urubó",
    "fecha": "2026-12-16T17:22:02+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/sebastian-marset-conocera-formalmente-este-miercoles-acusacion-eeuu-su",
+   "titulo": "Sebastián Marset conocerá formalmente este miércoles la acusación de EEUU en su contra",
+   "resumen": "Este miércoles, el narcotraficante uruguayo Sebastián Marset deberá comparecer ante la Justicia de Estados Unidos para la lectura formal de los cargos por los que se lo acusa y que enfrenta. Según se conoce, durante la audiencia, Marset será notificado oficialmente de los delitos que se le imputan donde deberá declararse culpable o inocente antes de la instalación del juicio que está previsto para el próximo 11 de enero de 2027. Entre los cargos…",
+   "fecha": "2026-12-16T17:18:13+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://erbol.com.bo/seguridad/dircabi-anuncia-la-subasta-de-cuatro-avionetas-este-diciembre",
@@ -3401,118 +3513,6 @@
    "resumen": "El ministro de Gobierno señaló que el caso está en investigación y confirmó una reunión con la institucionalidad cruceña para analizar el escenario de violen...",
    "fecha": "2026-12-15T17:37:51.890137+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/gobierno-reporta-ataque-armado-contra-policias-tras-incautacion-de-42-toneladas-de-marihuana-en-challapata-JB25538320",
-   "titulo": "Gobierno reporta ataque armado contra policías tras incautación de 4,2 toneladas de marihuana en Challapata",
-   "resumen": "Según el ministro Oviedo, los sujetos atacaron a los efectivos en represalia a la intervención que se hizo a un vehículo que transportaba droga con destino a...",
-   "fecha": "2026-12-15T17:37:51.890137+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/el-consejo-de-la-magistratura-define-este-martes-el-futuro-de-spencer-detenido-en-palmasola-AB25535467",
-   "titulo": "El Consejo de la Magistratura define este martes el futuro de Spencer, detenido en Palmasola",
-   "resumen": "El decano de la Magistratura, Manuel Baptista, indicó que la figura legal es distinta al caso de Romer Saucedo, aunque dijo que la instancia pidió informació...",
-   "fecha": "2026-12-15T17:37:51.890137+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/branko-anuncia-proyecto-de-ley-corta-para-eliminar-el-impuesto-a-las-grandes-fortunas-y-lo-presentara-al-senado-HB25538384",
-   "titulo": "Branko anuncia proyecto de ley corta para eliminar el Impuesto a las Grandes Fortunas y lo presentará al Senado",
-   "resumen": "“Si vos querés que inviertan, ¿cómo le vas a poner un impuesto a los que invierten?”, sostuvo el senador cruceño al señalar que se buscará que el tratamiento...",
-   "fecha": "2026-12-15T17:37:51.890137+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-entrega-en-warnes-un-modulo-educativo-y-88-viviendas-mejoradas-OB25536697",
-   "titulo": "Rodrigo Paz entrega en Warnes un módulo educativo y 88 viviendas mejoradas",
-   "resumen": "“Entregamos 88 viviendas cualitativas en el municipio de Warnes, Santa Cruz, con una inversión de Bs 5,8 millones, mejorando y ampliando los hogares de las f...",
-   "fecha": "2026-12-15T17:37:51.890137+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/donald-trump-rechazo-en-el-g20-un-regimen-global-para-regular-la-inteligencia-artificial/",
-   "titulo": "Donald Trump rechazó en el G20 un régimen global para regular la inteligencia artificial",
-   "resumen": "Durante la sesión de tecnología y energía en Miami, el mandatario estadounidense se opuso a una coordinación internacional de controles sobre sistemas avanzados, mientras los asistentes debatían los riesgos de su desarrollo",
-   "fecha": "2026-12-15T17:34:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/grok-enfrentara-un-juicio-conjunto-en-estados-unidos-por-imagenes-sexuales-de-menores-generadas-con-inteligencia-artificial/",
-   "titulo": "Grok enfrentará un juicio conjunto en Estados Unidos por imágenes sexuales de menores generadas con inteligencia artificial",
-   "resumen": "La orden del 14 de diciembre afecta a SpaceX, que absorbió a xAI, y deja fuera las demandas de los estados de Virginia y Oregón",
-   "fecha": "2026-12-15T17:33:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/paz-afirma-que-est%C3%A1n-haciendo-%E2%80%9Cmagia%E2%80%9D-para-multiplicar-lo-poquito-que-les-dejaron",
-   "titulo": "Paz afirma que están haciendo “magia” para multiplicar lo poquito que les dejaron",
-   "resumen": "El presidente Rodrigo Paz afirmó que su Gobierno está haciendo “magia” para multiplicar los recursos que recibió y ejecutar obras en el país. Durante un acto en Warnes, Santa Cruz, destacó las inversiones destinadas al municipio y sostuvo que, pese a las limitaciones económicas, se están impulsando proyectos. “Estamos haciendo de lo poquito que nos han dejado, lo estamos multiplicando, como los panes. Dios multiplicó panes, multiplicó los peces;…",
-   "fecha": "2026-12-15T17:32:51+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261215/gobierno-reporta-ataque-armado-contra-policias-challapata-historica",
-   "titulo": "Gobierno reporta ataque armado contra policías en Challapata tras histórica incautación de marihuana",
-   "resumen": "Un grupo armado atacó a policías del municipio de Challapata, Oruro, la madrugada de este martes. Según el Gobierno, el hecho se registró como respuesta a la intervención policial que se realizó días antes donde se incautó más de 4 toneladas de marihuana. La noticia fue confirmada por el ministro de Gobierno, Marco Oviedo, quien señaló que los atacantes portaban armas de grueso calibre. “Esta madrugada, un grupo de narcotraficantes atacó con…",
-   "fecha": "2026-12-15T17:29:42+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/familia-ford-ranger-crece-bolivia-christian-automotors-presento-camionetas-ranger-xl-ranger-xlt-automaticas_1797355682",
-   "titulo": "La familia Ford Ranger crece en Bolivia: Christian Automotors presentó las camionetas Ranger XL y Ranger XLT Automáticas",
-   "resumen": "Las nuevas Ford Ranger XL y XLT incorporan un motor 2.3L Turbo EcoBoost de cuatro cilindros, capaz de desarrollar 270 HP, asociado a una transmisión automática de 10 velocidades",
-   "fecha": "2026-12-15T17:28:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-denuncia-sobrecompra-de-cartillas-para-el-censo-del-2024-y-presenta-denuncia-contra-4-exfuncionarios-del-ine/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-denuncia-sobrecompra-de-cartillas-para-el-censo-del-2024-y-presenta-denuncia-contra-4-exfuncionarios-del-ine",
-   "titulo": "Gobierno denuncia sobrecompra de cartillas para el censo del 2024 y presenta denuncia contra 4 exfuncionarios del INE",
-   "resumen": "El viceministro de Transparencia, Yamil García, informó este martes que se identificó que el Instituto Nacional de Estadística (INE) realizó una sobrecompra de cartillas para el censo del 2024 y,… The post Gobierno denuncia sobrecompra de cartillas para el censo del 2024 y presenta denuncia contra 4 exfuncionarios del INE first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T17:27:42+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/comision-arbitros-sanciona-equipo-var-asistente-favorecer-tomayapo_1797355506",
-   "titulo": "Comisión de Árbitros sanciona al equipo del VAR y a un asistente por favorecer a Tomayapo",
-   "resumen": "Hubo posición adelantada en el inicio del ataque que concluyó con el gol de la victoria sobre Universitario. Con ese resultado, el conjunto tarijeño salió de la zona del descenso.",
-   "fecha": "2026-12-15T17:25:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/denuncian-otros-10-proyectos-fallidos-del-fondo-ind%C3%ADgena-desembolsos-particulares-obras",
-   "titulo": "Denuncian otros 10 proyectos \"fallidos\" del Fondo Indígena; desembolsos a particulares, obras incumplidas y ganado observado",
-   "resumen": "El viceministro de Transparencia, Yamil García, informó que se ha presentado una ampliación de denuncia penal por presuntas irregularidades en 10 proyectos financiados por el ex Fondo Indígena, en los que estarían involucradas 35 personas, entre ellas 30 exdirigentes y representantes de comunidades beneficiarias y cinco exfuncionarios de la entidad.",
-   "fecha": "2026-12-15T17:19:17+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/paz-defiende-creditos-externos-afirma-bolivia-necesita-endeudarse-reactivar-economia_1797355045",
-   "titulo": "Paz defiende los créditos externos y afirma que Bolivia necesita endeudarse para reactivar la economía",
-   "resumen": "El presidente justificó la contratación de préstamos para financiar obras e inversiones que generen producción, empleo e ingresos. Sostuvo que es preferible tener varios acreedores para negociar el pago de la deuda y pidió al Parlamento respaldar los créditos.",
-   "fecha": "2026-12-15T17:17:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/riquer-avis-murio-heridas-arma-blanca-pareja-amigo-estan-aprehendidos/202612151312321000545.html",
-   "titulo": "Riquer Avis murió por heridas de arma blanca; su pareja y un amigo están aprehendidos",
-   "resumen": "El hombre, de 41 años, murió por heridas de arma blanca en un domicilio de la zona norte. El fiscal departamental, Eddy Ordóñez, informó que los dos sospechosos serán puestos ante la autoridad judicial y se solicitará su detención preventiva.",
-   "fecha": "2026-12-15T17:12:32+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-anuncia-operativo-conjunto-de-fuerzas-armadas-y-policia-tras-ataques-en-challapata-y-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-anuncia-operativo-conjunto-de-fuerzas-armadas-y-policia-tras-ataques-en-challapata-y-santa-cruz",
-   "titulo": "Gobierno anuncia operativo conjunto de Fuerzas Armadas y Policía tras ataques en Challapata y Santa Cruz",
-   "resumen": "Tras dos ataques con armas de fuego perpetrados en menos de 24 horas, uno en Santa Cruz y el otro en Challapata, el ministro de Gobierno, Marco Antonio Oviedo, informó… The post Gobierno anuncia operativo conjunto de Fuerzas Armadas y Policía tras ataques en Challapata y Santa Cruz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T17:11:50+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/cinco-presuntos-pandilleros-son-acusados-de-siete-asesinatos-y-podrian-enfrentar-la-pena-de-muerte-en-eeuu/",
-   "titulo": "Cinco presuntos pandilleros son acusados de siete asesinatos y podrían enfrentar la pena de muerte en EEUU",
-   "resumen": "Entre las víctimas hay dos estudiantes universitarios confundidos con rivales y un adolescente; un sexto acusado del caso se declaró culpable la semana pasada",
-   "fecha": "2026-12-15T17:09:51+00:00",
-   "medio": "Infobae"
   }
  ]
 }
