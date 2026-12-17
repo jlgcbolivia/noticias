@@ -1,19 +1,110 @@
 {
- "actualizado": "2026-12-17T18:52:48.860643+00:00",
+ "actualizado": "2026-12-17T19:45:53.834320+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
-  "ABI": 0,
+  "ABI": 10,
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/camara-de-diputados-aprueba-en-grande-el-proyecto-de-ley-para-elegir-al-fiscal-general-OK25588446",
+   "titulo": "Cámara de Diputados aprueba en grande el proyecto de ley para elegir al fiscal general",
+   "resumen": "Este proyecto ya pasó por la Cámara de Senadores, por lo que, de aprobarse en la Cámara Baja sin modificaciones, pasará al presidente para su promulgación",
+   "fecha": "2026-12-17T19:45:53.834320+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/jueza-carla-lorena-anez-queda-aprehendida-tras-presentarse-en-la-delcc-senala-fiscal-IK25587780",
+   "titulo": "Jueza Carla Lorena Añez queda aprehendida tras presentarse en la Delcc, señala fiscal",
+   "resumen": "La jueza es investigada por una supuesta orden de liberación del 3 de diciembre en favor de cuatro brasileños, presuntamente vinculados al PCC",
+   "fecha": "2026-12-17T19:45:53.834320+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/la-jueza-del-caso-de-maduro-y-flores-pospone-la-decision-sobre-su-inmunidad-FK25587367",
+   "titulo": "La jueza del caso de Maduro y Flores pospone la decisión sobre su inmunidad",
+   "resumen": "Maduro y Flores permanecen detenidos a la espera de un juicio previsto para el 14 de junio de 2027, en el que afrontarán cargos relacionados con narcotráfico...",
+   "fecha": "2026-12-17T19:45:53.834320+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/efectos-de-la-miner%C3%ADa-sin-agua-para-vivir-ni-producir-las-familias-de-pu%C3%B1aca-deben",
+   "titulo": "Efectos de la minería: Sin agua para vivir ni producir, las familias de Puñaca deben abastecerse en otras comunidades",
+   "resumen": "Sumando Voces Las familias del Ayllu San Agustín de Puñaca, en Oruro, deben trasladarse a otras comunidades e incluso a la ciudad para conseguir agua destinada al consumo, debido al deterioro de sus fuentes hídricas. La situación también afecta sus actividades productivas, ante la pérdida de pastizales y la muerte de animales. Viviana Lima Checa, comunaria de Puñaca, atribuyó estos problemas a la contaminación minera que afecta su territorio…",
+   "fecha": "2026-12-17T19:39:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/luisiana-ejecutara-a-todd-wessinger-el-29-de-enero-por-matar-a-dos-companeros-en-1995/",
+   "titulo": "Luisiana ejecutará a Todd Wessinger el 29 de enero por matar a dos compañeros en 1995",
+   "resumen": "Sus abogados impugnarán la orden ante la Corte Suprema estatal, mientras una demanda federal sobre el gas nitrógeno podría suspender la fecha",
+   "fecha": "2026-12-17T19:38:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/emiten-alerta-roja-por-riesgo-de-desbordes-en-cochabamba-y-naranja-en-otros-cuatro-departamentos/",
+   "titulo": "Emiten alerta roja por riesgo de desbordes en Cochabamba y naranja en otros cuatro departamentos",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– El riesgo de desbordes de ríos por el incremento de sus niveles motivó la emisión de alertas hidrológicas de prioridad roja para Cochabamba y naranja para Chuquisaca, Santa Cruz, Beni y La Paz, vigentes entre el 18 y el 22 de diciembre, según los avisos hidrológicos 59, […] La entrada Emiten alerta roja por riesgo de desbordes en Cochabamba y naranja en otros cuatro departamentos se publicó primero en ABI .",
+   "fecha": "2026-12-17T19:20:40+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-congreso-de-estados-unidos-anulo-el-veto-de-donald-trump-y-ratifico-la-ley-que-obliga-a-difundir-los-archivos-de-epstein/",
+   "titulo": "El Congreso de Estados Unidos anuló el veto de Donald Trump y ratificó la ley que obliga a difundir los archivos de Epstein",
+   "resumen": "Las cámaras aprobaron la medida con 98 a 1 en el Senado y 415 a 5 en Representantes, superando ampliamente la mayoría constitucional requerida para prescindir de la firma presidencial",
+   "fecha": "2026-12-17T19:18:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/santos-neymar-enfrentara-everton-chile-libertadores/202612171514561000636.html",
+   "titulo": "Santos de Neymar se enfrentará al Everton de Chile en la Libertadores",
+   "resumen": "El club chileno Everton dejó a Universidad Católica fuera de la Copa Libertadores y el sorteo realizado este jueves por la Conmebol determinó que deberá enfrentar al Santos de Brasil en la segunda fase del certamen continental, con la posibilidad...",
+   "fecha": "2026-12-17T19:14:56+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/el-magisterio-anuncian-nuevas-protestas-tras-el-estado-de-excepcion-el-gobierno-dice-que-repudia-la-dictadura-sindical/?utm_source=rss&utm_medium=rss&utm_campaign=el-magisterio-anuncian-nuevas-protestas-tras-el-estado-de-excepcion-el-gobierno-dice-que-repudia-la-dictadura-sindical",
+   "titulo": "El Magisterio anuncian nuevas protestas tras el Estado de Excepción; el Gobierno dice que repudia la “dictadura sindical”",
+   "resumen": "A horas de que concluya el Estado de Excepción, la dirigencia del magisterio Urbano anunció que prepara nuevas protestas y movilizaciones; entretanto, desde el Gobierno se enfatizó que se repudia… The post El Magisterio anuncian nuevas protestas tras el Estado de Excepción; el Gobierno dice que repudia la “dictadura sindical” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T19:12:37+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/presentante-fiscalia-jueza-carla-lorena-queda-aprehendida_1797534622",
+   "titulo": "Tras presentante a la Fiscalía, la jueza Carla Lorena queda aprehendida",
+   "resumen": "Es investigada por presunto prevaricato. La Policía y la Fiscalía la buscaban, pero ella hizo una presentación espontánea en el Ministerio Público donde quedó formalmente aprehendida",
+   "fecha": "2026-12-17T19:10:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/zago-seguira-tigre-2027/202612171507261000634.html",
+   "titulo": "Zago seguirá con el Tigre para el 2027",
+   "resumen": "The Strongest comenzó a estructurar su plantel de cara a la temporada 2027 y ya confirmó la continuidad de su director técnico, Carlos Antonio Zago, además de renovar los contratos de tres futbolistas: Santiago Arce, Kevin Romay y Widen Saucedo....",
+   "fecha": "2026-12-17T19:07:26+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/miami-freno-dos-proyectos-en-su-aeropuerto-por-dudas-sobre-acuerdos-sin-licitacion-que-incluian-y-que-puede-pasar-ahora/",
+   "titulo": "Miami frenó dos proyectos en su aeropuerto por dudas sobre acuerdos sin licitación: qué incluían y qué puede pasar ahora",
+   "resumen": "La alcaldesa cuestionó una terminal para jets privados y un tercer alojamiento; los comisionados podrían revertir las decisiones mientras el fiscal general reúne información oficial",
+   "fecha": "2026-12-17T19:06:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/tremendas-madres-episodio-10/",
+   "titulo": "TREMENDAS MADRES – EPISODIO 10",
+   "resumen": "Otro Kanal - Emisión jueves 17 de diciembre, 2026.",
+   "fecha": "2026-12-17T19:05:24+00:00",
+   "medio": "Otro Kanal"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/gobierno-celebra-aprobacion-de-la-ley-de-inversiones-y-anuncia-que-sera-promulgada-en-las-proximas-horas-AK25585522",
    "titulo": "Gobierno celebra aprobación de la Ley de Inversiones y anuncia que será promulgada “en las próximas horas”",
@@ -64,11 +155,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://abi.bo/arbol-navideno-de-15-metros-y-luces-decorativas-esperan-a-las-familias-altenas-en-el-jacha-uta/",
+   "titulo": "Árbol navideño de 15 metros y luces decorativas esperan a las familias alteñas en el Jach’a Uta",
+   "resumen": "El Alto, 17 de diciembre de 2026 (ABI).– Un árbol navideño de 15 metros de altura, luces, figuras decorativas y un domo iluminado forman parte de los atractivos que ofrece el hall del Jach’a Uta a las familias alteñas, que pueden visitar gratuitamente este espacio y disfrutar del ambiente navideño, informó la Alcaldía de El […] La entrada Árbol navideño de 15 metros y luces decorativas esperan a las familias alteñas en el Jach’a Uta se publicó…",
+   "fecha": "2026-12-17T18:52:38+00:00",
+   "medio": "ABI"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/arrestaron-a-un-agente-de-inmigracion-de-california-y-su-pareja-por-cobrar-sobornos-para-aprobar-ciudadanias-y-residencias-permanentes/",
    "titulo": "Arrestaron a un agente de inmigración de California y su pareja por cobrar sobornos para aprobar ciudadanías y residencias permanentes",
    "resumen": "Martin Gomez-Paramo accedía a expedientes meses antes de que le fueran asignados oficialmente, omitía verificar antecedentes penales y evadía aprobaciones de supervisores; ambos enfrentan hasta 20 años de prisión",
    "fecha": "2026-12-17T18:50:26+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/abc-construccion-de-la-via-santiago-de-machaca-hito-iv-reporta-5054-de-avance/",
+   "titulo": "ABC: Construcción de la vía Santiago de Machaca – Hito IV reporta 50,54 % de avance",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – Luego de una inspección, la Administradora Boliviana de Carreteras (ABC) informó que la construcción del tramo III Santiago de Machaca – Hito IV, en el sector de Nazacara, ubicado en el departamento de La Paz, presenta un avance físico del 50,54 % y financiero del 68,45 […] La entrada ABC: Construcción de la vía Santiago de Machaca – Hito IV reporta 50,54 % de avance se publicó primero en ABI .",
+   "fecha": "2026-12-17T18:50:24+00:00",
+   "medio": "ABI"
   },
   {
    "url": "https://oxigeno.bo/ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones/?utm_source=rss&utm_medium=rss&utm_campaign=ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones",
@@ -78,11 +183,53 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://abi.bo/la-quinua-y-las-bacterias-del-altiplano-abren-camino-a-la-produccion-de-bioplasticos/",
+   "titulo": "La quinua y las bacterias del altiplano abren camino a la producción de bioplásticos",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).- Los tallos que quedan después de la cosecha de quinua podrían tener una segunda utilidad: convertirse en materia prima para producir bioplásticos. Una investigación del científico boliviano Diego Alejandro Miranda aprovecha estos residuos agrícolas y bacterias nativas del Salar de Uyuni y la Laguna Colorada, ubicados en […] La entrada La quinua y las bacterias del altiplano abren camino a la producción de…",
+   "fecha": "2026-12-17T18:46:48+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/bolivia-dona-78-viales-de-sueros-antiescorpionicos-a-ecuador-para-reforzar-atencion-en-zonas-amazonicas/",
+   "titulo": "Bolivia dona 78 viales de sueros antiescorpiónicos a Ecuador para reforzar atención en zonas amazónicas",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – El Estado Plurinacional de Bolivia, a través del Ministerio de Salud y Deportes, concretó la donación de 78 viales de sueros antiescorpiónicos a la República del Ecuador, que permitirá reforzar su capacidad de respuesta ante accidentes por picaduras de escorpiones y garantizar la atención oportuna de […] La entrada Bolivia dona 78 viales de sueros antiescorpiónicos a Ecuador para reforzar atención en…",
+   "fecha": "2026-12-17T18:45:34+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/subsecretario-eeuu-celebra-aprobacion-ley-inversiones-este-hito-atraera-inversion-extranjera_1797533016",
+   "titulo": "Subsecretario de EEUU celebra aprobación de la Ley de Inversiones: “Este hito atraerá inversión extranjera\"",
+   "resumen": "Tras la sanción en el Senado la noche del miércoles, el funcionario del Gobierno de Donald Trump afirmó que Bolivia envía una señal clara a los mercados",
+   "fecha": "2026-12-17T18:43:36+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/eeuu-celebra-aprobacion-ley-inversiones-bolivia-considera-que-atraera-inversion-extranjera/202612171442421000632.html",
    "titulo": "EEUU celebra aprobación de Ley de Inversiones en Bolivia y considera que atraerá inversión extranjera",
    "resumen": "Estados Unidos celebró este jueves que la Cámara de Senadores de Bolivia haya aprobado la Ley de Inversiones y consideró que la norma permitirá atraer inversión extranjera que beneficie al país. La posición fue expresada por el subsecretario...",
    "fecha": "2026-12-17T18:42:42+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/la-primera-dama-entrega-de-1-500-paquetes-navidenos-que-beneficiaran-a-6-000-personas-en-el-alto/",
+   "titulo": "La Primera Dama entrega de 1.500 paquetes navideños que beneficiarán a 6.000 personas en El Alto",
+   "resumen": "La Paz 17 de diciembre de 2026 (ABI). – La primera dama Bibi Urquidi, participa en el acto de entrega simbólica de 1.500 paquetes navideños del Subsidio destinados al municipio de El Alto, que permitirán beneficiar aproximadamente a 6.000 personas, considerando un promedio de cuatro integrantes por familia. La iniciativa forma parte de una operación […] La entrada La Primera Dama entrega de 1.500 paquetes navideños que beneficiarán a 6.000…",
+   "fecha": "2026-12-17T18:41:29+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobierno-promete-policias-santa-cruz-pronuncia-guardia-crucena_1797532874",
+   "titulo": "El Gobierno promete más policías para Santa Cruz y se pronuncia sobre la Guardia Cruceña",
+   "resumen": "El vocero presidencial anunció que el 28 de diciembre habrá una nueva reunión para presentar resultados concretos sobre el refuerzo policial.",
+   "fecha": "2026-12-17T18:41:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/tecnologia-boliviana-para-navidad-ylb-promociona-sus-cargadores-portatiles-a-bs-373/",
+   "titulo": "Tecnología boliviana para Navidad: YLB promociona sus cargadores portátiles a Bs 373",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – Por las fiestas de fin de año, la empresa estatal Yacimientos de Litio Bolivianos (YLB) puso a la venta su producción de cargadores portátiles a Bs 373 la unidad. “Presentamos el powerbank YLB (batería externa o cargador portátil). Un producto que hoy llega a la población […] La entrada Tecnología boliviana para Navidad: YLB promociona sus cargadores portátiles a Bs 373 se publicó primero en ABI .",
+   "fecha": "2026-12-17T18:35:17+00:00",
+   "medio": "ABI"
   },
   {
    "url": "https://oxigeno.bo/tras-nuevo-audio-atribuido-a-paz-y-cerimedo-evo-afirma-que-bolivia-vive-un-terrorismo-de-estado/?utm_source=rss&utm_medium=rss&utm_campaign=tras-nuevo-audio-atribuido-a-paz-y-cerimedo-evo-afirma-que-bolivia-vive-un-terrorismo-de-estado",
@@ -99,11 +246,32 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://abi.bo/eeuu-celebra-aprobacion-de-ley-de-inversiones-en-bolivia-y-considera-que-atraera-inversion-extranjera/",
+   "titulo": "EEUU celebra aprobación de Ley de Inversiones en Bolivia y considera que atraerá inversión extranjera",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – Estados Unidos celebró este jueves que la Cámara de Senadores de Bolivia haya aprobado la Ley de Inversiones y consideró que la norma permitirá atraer inversión extranjera que beneficie al país. La posición fue expresada por el subsecretario de Estado para Asuntos del Hemisferio Occidental de […] La entrada EEUU celebra aprobación de Ley de Inversiones en Bolivia y considera que atraerá inversión…",
+   "fecha": "2026-12-17T18:25:12+00:00",
+   "medio": "ABI"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/gobierno-destaca-aprobacion-ley-inversiones-anuncia-promulgacion-proximas-horas/202612171417001000630.html",
    "titulo": "Gobierno destaca la aprobación de la Ley de Inversiones y anuncia su promulgación en las próximas horas",
    "resumen": "José Luis Gálvez, vocero presidencial, afirmó este jueves que en las próximas horas el presidente Rodrigo Paz promulgará la Ley de Inversiones, que fue aprobada este miércoles en la Cámara de Senadores y enviada al Ejecutivo para su promulgación....",
    "fecha": "2026-12-17T18:17:00+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/la-paz-en-ambiente-navideno/",
+   "titulo": "La Paz en ambiente navideño",
+   "resumen": "La Paz 17 de diciembre de 2026 (ABI). – El ambiente navideño se concentra sobre todo en plazas emblemáticas, centros públicos sobre espacios abiertos que sobre fachadas, centros comerciales o edificios. Fotos Jorge Mamani Fotos Jorge Mamani La entrada La Paz en ambiente navideño se publicó primero en ABI .",
+   "fecha": "2026-12-17T18:16:22+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/defensa-civil-entrega-equipos-y-materiales-de-primera-respuesta-a-rescatistas-de-la-armada-en-cobija/",
+   "titulo": "Defensa Civil entrega equipos y materiales de primera respuesta a rescatistas de la Armada en Cobija",
+   "resumen": "Pando, 17 de diciembre de 2026 (ABI). – Para mejorar la capacidad de respuesta ante emergencias, el Viceministerio de Defensa Civil entregó equipos y materiales de primera respuesta al Grupo de Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) de Cobija, en el departamento de Pando. Entre las herramientas entregados están ropa, botas, […] La entrada Defensa Civil entrega equipos y materiales de primera respuesta a rescatistas de la…",
+   "fecha": "2026-12-17T18:10:06+00:00",
+   "medio": "ABI"
   },
   {
    "url": "https://eldeber.com.bo/economia/legislativo-va-receso-completar-tratamiento-pge-2027_1797530389",
@@ -3344,174 +3512,6 @@
    "titulo": "Ocho boletos para Sudamérica: ¿alcanza para que Bolivia vuelva a un Mundial?",
    "resumen": "La Federación Boliviana de Fútbol (FBF) recibió una buena noticia: tiene la opción de luchar por uno de los tres cupos directos o por uno de los dos lugares del repechaje internacional para soñar con llegar al Mundial 2030. “¡Seguimos haciendo historia para Sudamérica!”, señaló el titular de la Conm...",
    "fecha": "2026-12-16T14:01:59.207348+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/samuel-sobre-su-alejamiento-del-gobierno-nos-dimos-cuenta-que-su-principal-objetivo-era-enriquecerse/?utm_source=rss&utm_medium=rss&utm_campaign=samuel-sobre-su-alejamiento-del-gobierno-nos-dimos-cuenta-que-su-principal-objetivo-era-enriquecerse",
-   "titulo": "Samuel sobre su alejamiento del Gobierno: “Nos dimos cuenta que su principal objetivo era enriquecerse”",
-   "resumen": "El líder de Unidad Nacional (UN), Samuel Doria Medina, se refirió a su alejamiento del Gobierno de Rodrigo Paz y señaló que tomó la decisión al percatarse que las actualidades… The post Samuel sobre su alejamiento del Gobierno: “Nos dimos cuenta que su principal objetivo era enriquecerse” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T14:01:59.207348+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/ser-imputado-arias-defiende-puente-victor-paz-estenssoro-es-obra-estrategica/202612160947451000575.html",
-   "titulo": "Tras ser imputado, Arias defiende el puente Víctor Paz Estenssoro: \"Es una obra estratégica\"",
-   "resumen": "Iván Arias defendió la construcción del puente Víctor Paz Estenssoro y aseguró que cuenta con respaldo técnico, tras la imputación fiscal por presuntas irregularidades en la obra.",
-   "fecha": "2026-12-16T13:47:45+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/la-fifa-otorga-dos-repescas-a-sudamerica-y-podria-haber-ocho-selecciones-de-conmebol-en-el-mundial-2030/?utm_source=rss&utm_medium=rss&utm_campaign=la-fifa-otorga-dos-repescas-a-sudamerica-y-podria-haber-ocho-selecciones-de-conmebol-en-el-mundial-2030",
-   "titulo": "La FIFA otorga dos repescas a Sudamérica y podría haber ocho selecciones de Conmebol en el Mundial 2030",
-   "resumen": "El Mundial 2030 que marcará el centenario de la competencia más popular a nivel selecciones será especial. Sudamérica tendrá una parte de la organización del certamen que también se llevará… The post La FIFA otorga dos repescas a Sudamérica y podría haber ocho selecciones de Conmebol en el Mundial 2030 first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T13:42:47+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/marset-conocera-formalmente-este-miercoles-cargos-enfrenta-justicia-estados-unidos_1797428397",
-   "titulo": "Marset conocerá formalmente este miércoles los cargos que enfrenta en la Justicia de Estados Unidos",
-   "resumen": "El narcotraficante uruguayo Sebastián Marset comparecerá ante el tribunal americano para la lectura formal de los cargos incluidos en la tercera acusación sustitutiva presentada por la Fiscalía",
-   "fecha": "2026-12-16T13:39:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/eeuu-imputa-a-cinco-personas-por-un-presunto-fraude-de-usd-139-millones-con-inversiones-en-bonos-internacionales/",
-   "titulo": "EEUU imputa a cinco personas por un presunto fraude de USD 139 millones con inversiones en bonos internacionales",
-   "resumen": "La Fiscalía Federal sostiene que los responsables ofrecían rendimientos garantizados y utilizaban aportes de nuevos participantes para pagar a quienes habían ingresado antes",
-   "fecha": "2026-12-16T13:32:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/exploracion-y-trabajos-en-mayaya-estan-paralizados-y-revilla-anuncia-gestiones-ante-el-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=exploracion-y-trabajos-en-mayaya-estan-paralizados-y-revilla-anuncia-gestiones-ante-el-gobierno",
-   "titulo": "Exploración y trabajos en Mayaya están paralizados y Revilla anuncia gestiones ante el Gobierno",
-   "resumen": "El gobernador de La Paz, Luis Revilla, anunció que gestionará ante el Gobierno nacional la continuidad de las actividades de exploración hidrocarburífera en la localidad de Mayaya, con el propósito… The post Exploración y trabajos en Mayaya están paralizados y Revilla anuncia gestiones ante el Gobierno first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T13:32:00+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/guardia-departamental-santa-cruz-sustituira-policia-estas-seran-atribuciones_1797427679",
-   "titulo": "¿La Guardia Departamental de Santa Cruz sustituirá a la Policía? Estas serán sus atribuciones",
-   "resumen": "La nueva institución tendrá funciones de vigilancia, monitoreo y prevención en las 15 provincias y 56 municipios.",
-   "fecha": "2026-12-16T13:27:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/nuevo-mexico-vuelve-a-presentar-cargos-contra-el-actor-timothy-busfield-lo-acusan-de-delito-sexual-contra-un-menor/",
-   "titulo": "El actor Timothy Busfield vuelve a recibir cargos en Nuevo México: lo acusan de delito sexual contra un menor",
-   "resumen": "El nuevo expediente reúne cuatro imputaciones de contacto criminal en tercer grado y una de maltrato infantil, por hechos presuntamente ocurridos durante el rodaje de \"The Cleaning Lady\" entre 2022 y 2024",
-   "fecha": "2026-12-16T13:27:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-quiere-renovar-matias-abisab-2027_1797427584",
-   "titulo": "Blooming quiere renovar con Matías Abisab para el 2027",
-   "resumen": "La dirigencia busca mantener al mediocampista uruguayo en el plantel, aunque todavía debe resolver las deudas pendientes. Además, José María Carrasco compartió una autocrítica sobre el rendimiento del equipo durante la temporada.",
-   "fecha": "2026-12-16T13:26:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-acelera-trabajos-ordenar-casa-encarar-2027_1797427395",
-   "titulo": "Blooming acelera los trabajos para ordenar la casa y encarar el 2027",
-   "resumen": "La dirigencia celeste tiene varios asuntos pendientes para encarar la próxima temporada. Levantar la sanción de la FIFA, definir al nuevo entrenador y reestructurar el plantel son algunas de las prioridades de una academia que no tendrá competencia internacional.",
-   "fecha": "2026-12-16T13:23:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/refuerzan-operativos-policiales-santa-cruz-oruro-apoyo-ffaa-hechos-violencia/202612160919161000573.html",
-   "titulo": "Refuerzan operativos policiales en Santa Cruz y Oruro con apoyo de las FFAA ante hechos de violencia",
-   "resumen": "Santa Cruz activó el 100% de su capacidad operativa policial, con apoyo aéreo y drones, para reforzar la seguridad y enfrentar al narcotráfico y el narcoterrorismo.",
-   "fecha": "2026-12-16T13:19:16+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/oriente-empieza-blindar-jugadores_1797426993",
-   "titulo": "Oriente empieza a blindar a sus jugadores",
-   "resumen": "El refinero asegura a Flores, Vaca y Berdecio, además negocia con Torres, el regreso de Dani Rojas y la llegada de Adalid Terrazas",
-   "fecha": "2026-12-16T13:16:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/amazon-implementa-su-opcion-de-entrega-mas-rapida-en-miami-y-cientos-de-ciudades-estadounidenses/",
-   "titulo": "Amazon implementa su opción de entrega más rápida en Miami y cientos de ciudades estadounidenses",
-   "resumen": "El gigante del comercio electrónico convirtió su programa piloto en una red nacional justo antes de las fiestas. Desde cinta de enmascarar hasta vinos, el servicio promete resolver cualquier olvido navideño en minutos",
-   "fecha": "2026-12-16T13:13:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/emision-16-de-diciembre-2026/",
-   "titulo": "emisión 16 de diciembre 2026",
-   "resumen": "Sin Maquillaje de 08:00 a 09:00 Brújula Streaming de 09:00 a 10:00 Verdades Convencionales de 10:00 a 11:00 HDP Hablemos Del País de 11:00 a 12:00 Todo Por Partes de 12:00 a 13:00 #bolivia #noticias #información #analisis #OtroKanal",
-   "fecha": "2026-12-16T13:13:24+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol-int/20261216/conmebol-podria-tener-ocho-selecciones-mundial-2030",
-   "titulo": "Conmebol podría tener hasta ocho selecciones en el Mundial 2030",
-   "resumen": "El fútbol sudamericano alcanzó una marca sin precedentes tras la reunión celebrada el pasado miércoles 16 de diciembre en Doha, Catar, donde el Consejo de la FIFA aprobó ampliar la cuota clasificatoria de la región para la Copa del Mundo del Centenario. Con esta resolución, hasta ocho de las diez asociaciones que integran la confederación podrían disputar el torneo. La distribución de los boletos quedó definida bajo un esquema que combina las…",
-   "fecha": "2026-12-16T13:13:10+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/fiscal-quiroga-plantea-incorporar-delitos-digitales-codigo-penal-crear-unidades-especializadas/202612160912261000571.html",
-   "titulo": "Fiscal Quiroga plantea incorporar delitos digitales al Código Penal y crear unidades especializadas",
-   "resumen": "Ante el incremento de fraudes digitales y casos de manipulación informática en el país, el fiscal departamental de La Paz, Gabriel Quiroga, planteó actualizar el Código Penal e incorporar delitos específicos para combatir estos hechos, además de crear unidades especializadas y modernizar las herramientas tecnológicas de la Fiscalía.",
-   "fecha": "2026-12-16T13:12:26+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-exesposa-de-jeff-bezos-dono-usd-1075-millones-a-feeding-america-la-red-de-bancos-de-alimentos-de-estados-unidos/",
-   "titulo": "La exesposa de Jeff Bezos donó USD 1.075 millones a Feeding America, la red de bancos de alimentos de Estados Unidos",
-   "resumen": "La filántropa MacKenzie Scott realizó el mayor aporte de la historia de la organización en un momento en que casi 48 millones de personas enfrentan inseguridad alimentaria",
-   "fecha": "2026-12-16T13:08:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/michigan-demando-a-meta-por-ganar-usd-16000-millones-con-anuncios-de-estafas/",
-   "titulo": "Michigan demandó a Meta por ganar USD 16.000 millones con anuncios de estafas",
-   "resumen": "La fiscal general Dana Nessel acusó a la empresa de permitir anuncios engañosos y de productos prohibidos en Facebook e Instagram, pese a que sus sistemas podían detectar actividades sospechosas",
-   "fecha": "2026-12-16T13:08:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/mineros-abb-primer-asalto-indirecto_1797426094",
-   "titulo": "Mineros y ABB, el primer asalto por el indirecto",
-   "resumen": "El subcampeón de la Copa Simón Bolívar recibirá este miércoles al conjunto paceño en el estadio Víctor Agustín Ugarte, desde las 19:00, por el partido de ida del ascenso-descenso indirecto. La revancha se disputará el domingo en Villa Ingenio.",
-   "fecha": "2026-12-16T13:01:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/la-anulacion-del-impuesto-a-las-fortunas-esta-en-manos-de-diputados-esto-dice-la-constitucion-LH25555295",
-   "titulo": "La anulación del impuesto a las fortunas está en manos de Diputados: Esto dice la Constitución",
-   "resumen": "El presidente de la Cámara de Senadores, Diego Ávila, informó el martes que el Gobierno envió a la Asamblea Legislativa Plurinacional un proyecto de ley que ...",
-   "fecha": "2026-12-16T13:00:13.389535+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/exdirector-de-la-felcc-ataque-contra-rafael-paz-fue-un-intento-de-secuestro-de-su-hija-y-no-un-atentado-contra-el-MH25555458",
-   "titulo": "Exdirector de la Felcc: Ataque contra Rafael Paz fue un intento de secuestro de su hija y no un atentado contra él",
-   "resumen": "Juan Carlos Ramos afirmó que el grupo falló en su planificación, no consideró el blindaje del vehículo y que, de haberse concretado, habría sido el noveno se...",
-   "fecha": "2026-12-16T13:00:13.389535+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/un-departamento-suspende-su-receso-legislativo-por-emergencia-aqui-te-decimos-cual-y-por-que-FH25556452",
-   "titulo": "¿Un departamento suspende su receso legislativo por emergencia? Aquí te decimos cuál y por qué",
-   "resumen": "El receso estaba programado originalmente del 28 de diciembre al 11 de enero. Aguardan el desembolso de recursos destinados al Sedcam y fondos para atender d...",
-   "fecha": "2026-12-16T13:00:13.389535+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/arrestan-a-21-personas-en-operativo-conjunto-en-el-mercado-los-pozos-y-el-parque-el-arenal-BH25555433",
-   "titulo": "Arrestan a 21 personas en operativo conjunto en el mercado Los Pozos y el Parque El Arenal",
-   "resumen": "Los infractores cumplirán ocho horas de arresto tras ser sorprendidos portando sustancias controladas; las autoridades anunciaron que los controles serán con...",
-   "fecha": "2026-12-16T13:00:13.389535+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/listo-para-avengers-doomsday-esto-es-lo-que-debes-saber-antes-de-ver-la-nueva-entrega-MH25555933",
-   "titulo": "¿Listo para Avengers: Doomsday?: Esto es lo que debes saber antes de ver la nueva entrega",
-   "resumen": "La nueva apuesta de Marvel Studios llegará a los cines este 17 de diciembre y los fanáticos deben saber algunos conceptos para entender el conflicto",
-   "fecha": "2026-12-16T13:00:13.389535+00:00",
    "medio": "Unitel"
   }
  ]
