@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T17:43:26.303412+00:00",
+ "actualizado": "2026-12-17T18:52:48.860643+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,164 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/gobierno-celebra-aprobacion-de-la-ley-de-inversiones-y-anuncia-que-sera-promulgada-en-las-proximas-horas-AK25585522",
+   "titulo": "Gobierno celebra aprobación de la Ley de Inversiones y anuncia que será promulgada “en las próximas horas”",
+   "resumen": "Según el Ejecutivo, la norma apunta a atraer proyectos que creen trabajo, incorporen tecnología, aumenten las exportaciones, industrialicen la producción y f...",
+   "fecha": "2026-12-17T18:52:48.860643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-juez-carla-lorena-anez-se-presenta-a-declarar-espero-un-debido-proceso-DK25585314",
+   "titulo": "La juez Carla Lorena Añez se presenta a declarar: “Espero un debido proceso”",
+   "resumen": "La autoridad judicial es investigada por los presuntos delitos de prevaricato e incumplimiento de deberes, por una supuesta orden de liberación del 3 de dici...",
+   "fecha": "2026-12-17T18:52:48.860643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/una-victoria-historica-para-el-futuro-de-bolivia-secretario-de-eeuu-destaca-la-aprobacion-de-la-ley-de-inversiones-KK25584482",
+   "titulo": "“Una victoria histórica para el futuro de Bolivia”: Secretario de EEUU destaca la aprobación de la Ley de Inversiones",
+   "resumen": "El secretario adjunto de Estado para Asuntos del Hemisferio Occidental de los Estados Unidos, Juan Pablo Segura, visitó el país el 3 de diciembre y en ese en...",
+   "fecha": "2026-12-17T18:52:48.860643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/cochabamba-hallan-restos-oseos-cuando-realizaban-el-cambio-de-enlosetado-en-el-pasaje-sucre-PK25585291",
+   "titulo": "Cochabamba: Hallan restos óseos cuando realizaban el cambio de enlosetado en el pasaje Sucre",
+   "resumen": "Fue el personal de Obras Públicas del municipio quien alertó del hallazgo. Personal de la Policía y la Fiscalía llegaron para iniciar con el levantamiento e ...",
+   "fecha": "2026-12-17T18:52:48.860643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/defensa-de-la-juez-anez-pide-anular-la-orden-de-aprehension-en-su-contra-la-acusan-de-liberar-a-miembros-del-pcc-IK25580686",
+   "titulo": "Defensa de la juez Añez pide anular la orden de aprehensión en su contra; la acusan de liberar a miembros del PCC",
+   "resumen": "Cuestionó que se emita un mandamiento de aprehensión y se informe a la prensa antes de citar o notificar formalmente a la investigada",
+   "fecha": "2026-12-17T18:52:48.860643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/la-camara-de-senadores-analiza-cuatro-creditos-internacionales-HK25583444",
+   "titulo": "La Cámara de Senadores analiza cuatro créditos internacionales",
+   "resumen": "Entre los prestamos están el financiamiento de $us 110 millones y $us 95 millones de CAF para una planta solar y una carretera en La Paz, pero además los $us...",
+   "fecha": "2026-12-17T18:52:48.860643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/copa-libertadores-asi-quedaron-los-cruces-de-las-primeras-fases-KK25585609",
+   "titulo": "Copa Libertadores: así quedaron los cruces de las primeras fases",
+   "resumen": "El histórico Nacional uruguayo, tres veces campeón de la Copa Libertadores, abrirá ante el venezolano La Guaria la primera fase previa de la mayor competición de clubes sudamericanos en 2027, de acuerdo al sorteo realizado este jueves por la Conmebol en la ciudad paraguaya de Luque. La llave entre e...",
+   "fecha": "2026-12-17T18:52:48.860643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/arrestaron-a-un-agente-de-inmigracion-de-california-y-su-pareja-por-cobrar-sobornos-para-aprobar-ciudadanias-y-residencias-permanentes/",
+   "titulo": "Arrestaron a un agente de inmigración de California y su pareja por cobrar sobornos para aprobar ciudadanías y residencias permanentes",
+   "resumen": "Martin Gomez-Paramo accedía a expedientes meses antes de que le fueran asignados oficialmente, omitía verificar antecedentes penales y evadía aprobaciones de supervisores; ambos enfrentan hasta 20 años de prisión",
+   "fecha": "2026-12-17T18:50:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones/?utm_source=rss&utm_medium=rss&utm_campaign=ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones",
+   "titulo": "IBCE: Tras tres años de déficit, Bolivia reporta superávit comercial y supera los $us 2.300 millones",
+   "resumen": "Tras tres años de déficit y pese a los bloqueos de caminos registrados durante esta gestión, Bolivia registra una balanza comercial positiva de más de $us 2.300 millones a octubre… The post IBCE: Tras tres años de déficit, Bolivia reporta superávit comercial y supera los $us 2.300 millones first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T18:46:49+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/eeuu-celebra-aprobacion-ley-inversiones-bolivia-considera-que-atraera-inversion-extranjera/202612171442421000632.html",
+   "titulo": "EEUU celebra aprobación de Ley de Inversiones en Bolivia y considera que atraerá inversión extranjera",
+   "resumen": "Estados Unidos celebró este jueves que la Cámara de Senadores de Bolivia haya aprobado la Ley de Inversiones y consideró que la norma permitirá atraer inversión extranjera que beneficie al país. La posición fue expresada por el subsecretario...",
+   "fecha": "2026-12-17T18:42:42+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/tras-nuevo-audio-atribuido-a-paz-y-cerimedo-evo-afirma-que-bolivia-vive-un-terrorismo-de-estado/?utm_source=rss&utm_medium=rss&utm_campaign=tras-nuevo-audio-atribuido-a-paz-y-cerimedo-evo-afirma-que-bolivia-vive-un-terrorismo-de-estado",
+   "titulo": "Tras nuevo audio atribuido a Paz y Cerimedo, Evo afirma que Bolivia vive un “terrorismo de Estado”",
+   "resumen": "Tras la difusión de un nuevo audio atribuido al presidente Rodrigo Paz y al exasesor presidencial, el argentino Fernando Cerimedo, el exmandatario del Estado, Evo Morales, aseveró que Bolivia vive… The post Tras nuevo audio atribuido a Paz y Cerimedo, Evo afirma que Bolivia vive un “terrorismo de Estado” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T18:35:15+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/una-mujer-fue-arrestada-por-dejar-a-su-madre-de-100-anos-bajo-el-sol-en-miami-dade/",
+   "titulo": "Una mujer fue arrestada por dejar a su madre de 100 años bajo el sol en Miami-Dade",
+   "resumen": "Un agente localizó a la anciana sola, desorientada y con temblores junto a un vehículo del estacionamiento del centro comercial Dolphin Mall",
+   "fecha": "2026-12-17T18:28:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-destaca-aprobacion-ley-inversiones-anuncia-promulgacion-proximas-horas/202612171417001000630.html",
+   "titulo": "Gobierno destaca la aprobación de la Ley de Inversiones y anuncia su promulgación en las próximas horas",
+   "resumen": "José Luis Gálvez, vocero presidencial, afirmó este jueves que en las próximas horas el presidente Rodrigo Paz promulgará la Ley de Inversiones, que fue aprobada este miércoles en la Cámara de Senadores y enviada al Ejecutivo para su promulgación....",
+   "fecha": "2026-12-17T18:17:00+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/legislativo-va-receso-completar-tratamiento-pge-2027_1797530389",
+   "titulo": "Legislativo se va al receso sin completar el tratamiento del PGE 2027",
+   "resumen": "El proyecto fue devuelvo a la Comisión de Planificación, Política Económica y Finanzas ante cuestionamientos de parlamentarios que observaron la distribución de los recursos públicos y las prioridades económicas del Gobierno.",
+   "fecha": "2026-12-17T17:59:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/honduras/2026/12/17/denme-otra-oportunidad-la-peticion-de-emiliano-un-hondureno-de-cinco-anos-que-fue-deportado-de-eeuu-a-ecuador/",
+   "titulo": "“Denme otra oportunidad” la petición de Emiliano un hondureño de cinco años que fue deportado de EE.UU. a Ecuador",
+   "resumen": "El menor, de cinco años, reside ahora en Honduras después de que sus padres y su hermana Nissi salieran en junio del país donde transcurrió más de la mitad de su vida",
+   "fecha": "2026-12-17T17:59:25+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/habra-otro-estado-excepcion-2027-esto-dice-gobierno_1797530155",
+   "titulo": "¿Habrá otro estado de excepción en 2027? Esto dice el Gobierno",
+   "resumen": "Bolivia permanece bajo estado de excepción desde el 20 de junio, tras 53 días de bloqueos. La medida vence este 17 de diciembre y no podrá ampliarse por tercera vez consecutiva, por lo que una nueva declaratoria deberá ser considerada en 2027.",
+   "fecha": "2026-12-17T17:55:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/juez-carla-lorena-anez-presento-ministerio-publico-mientras-policia-buscaba_1797529993",
+   "titulo": "La jueza Carla Lorena Áñez se presenta ante el Ministerio Público, mientras la Policía la busca",
+   "resumen": "Carla Lorena Áñez acudió al Ministerio Público mientras efectivos policiales la buscaban en su domicilio y despacho para ejecutar una orden de aprehensión. Antes de ingresar, pidió que se respete el debido proceso.",
+   "fecha": "2026-12-17T17:55:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/dockweiler-sugiere-cambiar-el-estado-de-excepcion-por-una-ley-de-armonizacion-de-derechos/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-sugiere-cambiar-el-estado-de-excepcion-por-una-ley-de-armonizacion-de-derechos",
+   "titulo": "Dockweiler sugiere cambiar el Estado de Excepción por una Ley de Armonización de Derechos",
+   "resumen": "Ante la conclusión del Estado de Excepción declarado por el Gobierno central, el alcalde de La Paz, César Dockweiler, planteó que la Asamblea Legislativa Plurinacional dé celeridad al tratamiento y… The post Dockweiler sugiere cambiar el Estado de Excepción por una Ley de Armonización de Derechos first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T17:52:37+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-censo-confirma-que-la-poblacion-de-estados-unidos-crecio-a-su-menor-ritmo-historico-con-mas-emigrantes-que-inmigrantes/",
+   "titulo": "El censo confirma que la población de Estados Unidos creció a su menor ritmo histórico, con más emigrantes que inmigrantes",
+   "resumen": "El país sumó apenas 507.000 habitantes en un año, menos que durante la pandemia, mientras la migración neta cayó a terreno negativo por primera vez en décadas",
+   "fecha": "2026-12-17T17:52:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/revolucion-propiedad-conversaciones-salon_1797529830",
+   "titulo": "La revolución de la propiedad y conversaciones de salón",
+   "resumen": "",
+   "fecha": "2026-12-17T17:50:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/florida-se-prepara-para-un-invierno-de-lluvias-record-que-zonas-enfrentan-mas-riesgo-de-inundaciones-y-tornados/",
+   "titulo": "Florida se prepara para un invierno de lluvias récord: qué zonas enfrentan más riesgo de inundaciones y tornados",
+   "resumen": "Un frente frío atravesará la península hasta el martes, con tormentas repetitivas, ráfagas dañinas y acumulaciones rápidas en sectores urbanos del centro y norte",
+   "fecha": "2026-12-17T17:50:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-expresa-su-respeto-a-la-creacion-de-la-guardia-departamental-crucena-y-dice-que-la-policia-necesita-una-reingenieria/?utm_source=rss&utm_medium=rss&utm_campaign=lara-expresa-su-respeto-a-la-creacion-de-la-guardia-departamental-crucena-y-dice-que-la-policia-necesita-una-reingenieria",
+   "titulo": "Lara expresa su respeto a la creación de la guardia departamental cruceña y dice que la Policía necesita una “reingeniería”",
+   "resumen": "El vicepresidente del Estado, Edmand Lara, a través de un comunicado, expresó su respeto a la creación de la guardia departamental de Santa Cruz y afirmó que la Policía boliviana… The post Lara expresa su respeto a la creación de la guardia departamental cruceña y dice que la Policía necesita una “reingeniería” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T17:45:14+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/una-victoria-historica-para-el-futuro-de-bolivia-subsecretario-de-eeuu-destaca-la-aprobacion-de-la-ley-de-inversiones-KK25584482",
    "titulo": "“Una victoria histórica para el futuro de Bolivia”: Subsecretario de EEUU destaca la aprobación de la Ley de Inversiones",
@@ -143,7 +297,7 @@
   {
    "url": "https://eldeber.com.bo/pais/realizan-peritaje-balistico-vehiculo-empresario-atacado-pistoleros-urubo_1797526010",
    "titulo": "Realizan peritaje balístico al vehículo del empresario atacado por pistoleros en el Urubó",
-   "resumen": "La fiscal departamental, Rose María Barrientos, dirige la diligencia en el domicilio de Rafael Aguilera. La Policía y la Fiscalía investigan el caso por tentativa de asesinato.",
+   "resumen": "La fiscal departamental, Rose María Barrientos, dirige la diligencia en el domicilio de Rafael Paz Aguilera. La Policía y la Fiscalía investigan el caso por tentativa de asesinato.",
    "fecha": "2026-12-17T16:46:50+00:00",
    "medio": "El Deber"
   },
@@ -162,10 +316,24 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/pais/no-hemos-trabajado-debiamos-asi-fue-cruce-asamblea-legislativa-receso-parlamentario_1797524658",
+   "titulo": "\"No hemos trabajado como debíamos\": Así fue el cruce en la Asamblea Legislativa por el receso parlamentario",
+   "resumen": "Mientras algunos legisladores defendían la constitucionalidad del receso, otros cuestionaban que aún quedan leyes estructurales pendientes y que \"no se trabajó lo suficiente\".",
+   "fecha": "2026-12-17T16:24:18+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/futbol/real-potosi-the-strongest-tienen-rivales-ineditos-libertadores_1797524592",
    "titulo": "Real Potosí y The Strongest tienen rivales inéditos en la Libertadores",
    "resumen": "El Lila acude a la cita por séptima vez, la anterior fue en 2012 y jugará ante Melgar de Perú. El Tigre chocará con Independiente Rivadavia de Mendoza, el décimo adversario de ese país en esta competencia.¿",
    "fecha": "2026-12-17T16:23:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/vientos-fuertes-sensacion-termica-38-c-chubascos-asi-estara-clima-santa-cruz_1797524491",
+   "titulo": "Vientos fuertes, sensación térmica de 38 °C y chubascos: así estará el clima en Santa Cruz",
+   "resumen": "El norte marcará las condiciones del fin de semana, con ráfagas intensas, altas temperaturas y chubascos dispersos, principalmente el viernes y sábado.",
+   "fecha": "2026-12-17T16:21:31+00:00",
    "medio": "El Deber"
   },
   {
@@ -708,6 +876,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/tercer-comando-puro-banda-narcopentecostal-usa-bandera-israel-insignia-gana-fuerza-brasil_1797514389",
+   "titulo": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
+   "resumen": "Hay un detalle que se repite en los decomisos de droga en Río de Janeiro en los últimos años. Entre los paquetes de cocaína y marihuana que incauta la policía, aparece una y otra vez el mismo símbolo: la estrella de David.",
+   "fecha": "2026-12-17T13:33:09+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/manchester-city-podra-jugar-europa-incluso-si-descendido_1797514325",
    "titulo": "Manchester City podrá jugar en Europa incluso si es descendido",
    "resumen": "Los citizens podría disputar competiciones europeas la próxima temporada incluso si recibe una sanción que implique el descenso por sus irregularidades financieras. Sus títulos coperos podrían darle una plaza continental, aunque el proceso disciplinario sigue pendiente.",
@@ -806,6 +981,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/corte-penal-internacional-ordena-arrestar-2-altos-mandos-militares-venezolanos-presuntos-crimenes-lesa-humanidad-gobierno-maduro_1797512233",
+   "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
+   "resumen": "La decisión, la primera de esta naturaleza contra funcionarios del país latinoamericano, está dirigida contra el general Iván Rafael Hernández Dala y el coronel Alexander Enrique Granko Arteaga, informó la Sala de Cuestiones Preliminares de la CPI en un comunicado.",
+   "fecha": "2026-12-17T12:57:13+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/america/mundo/2026/12/17/el-primer-ministro-britanico-andy-burnham-propuso-reemplazar-la-camara-de-los-lores-con-un-senado/",
    "titulo": "El primer ministro británico Andy Burnham propuso reemplazar la Cámara de los Lores con un Senado",
    "resumen": "La iniciativa, incluida en el plan Hope for Britain, prevé una segunda instancia representativa y conservaría la preeminencia de los Comunes. Cómo se elegirían los integrantes y qué resistencia podría tener el proyecto",
@@ -845,6 +1027,13 @@
    "titulo": "Este jueves concluye el estado de excepción en Bolivia; Paz espera una Navidad sin conflictos",
    "resumen": "La ampliación de 90 días concluye este jueves. Defensa anticipa que analizará con el Legislativo una nueva aplicación en enero de 2027. El estado de excepción en el país comenzó debido a los más de 50 días de bloqueos en carreteras.",
    "fecha": "2026-12-17T12:19:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/cuanto-parece-estrategia-maxima-presion-trump-cuba-aplico-venezuela-puede-ser-diferente_1797509734",
+   "titulo": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
+   "resumen": "Estados Unidos quiere cambiar a un gobierno de izquierda en el continente americano. Bloquea su comercio petrolero. Le plantea a su presidente que se exilie en Turquía. Y abre la posibilidad de una intervención militar.",
+   "fecha": "2026-12-17T12:15:34+00:00",
    "medio": "El Deber"
   },
   {
@@ -3323,195 +3512,6 @@
    "titulo": "¿Listo para Avengers: Doomsday?: Esto es lo que debes saber antes de ver la nueva entrega",
    "resumen": "La nueva apuesta de Marvel Studios llegará a los cines este 17 de diciembre y los fanáticos deben saber algunos conceptos para entender el conflicto",
    "fecha": "2026-12-16T13:00:13.389535+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/oficial-fifa-aumenta-cupos-de-repechaje-y-sudamerica-puede-tener-hasta-ocho-selecciones-en-el-mundial-2030-OH25555913",
-   "titulo": "Oficial: FIFA aumenta cupos de repechaje y Sudamérica puede tener hasta ocho selecciones en el Mundial 2030",
-   "resumen": "“¡Histórico para el fútbol sudamericano! Sudamérica podría tener hasta ocho selecciones en la Copa Mundial de la FIFA 2030”, informó el presidente de la Conmebol, Alejandro Domínguez. En la última eliminatoria al Mundial 2026, Bolivia se clasificó al repechaje en Sudamérica, un antecedente que ilusi...",
-   "fecha": "2026-12-16T13:00:13.389535+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/refuerzan-operativos-policiales-en-santa-cruz-y-oruro-con-apoyo-de-las-ffaa-ante-hechos-de",
-   "titulo": "Refuerzan operativos policiales en Santa Cruz y Oruro con apoyo de las FFAA ante hechos de violencia",
-   "resumen": "La Policía y las Fuerzas Armadas reforzaron sus operativos en Santa Cruz y Oruro ante los recientes hechos de violencia. En Challapata se activó un plan conjunto con aproximadamente 115 efectivos policiales, mientras que en Santa Cruz se desplegó el 100% de la capacidad operativa del Comando Departamental. “Como Estado no dejaremos un solo centímetro al narcoterrorismo y al narcotráfico para que traigan dolor y luto a nuestro país”, afirmó el…",
-   "fecha": "2026-12-16T12:56:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/nino-queda-terapia-intensiva-recibir-disparo-balacera-san-matias",
-   "titulo": "Niño queda en terapia intensiva tras recibir un disparo durante una balacera en San Matías",
-   "resumen": "Un niño de dos años resultó gravemente herido en la cabeza durante una balacera registrada el domingo en San Matías, Santa Cruz. El menor de edad fue sometido a una cirugía por una fractura de cráneo y permanece en terapia intensiva. En el mismo ataque murió Ángel S., quien conducía la motocicleta en la que se trasladaba la familia. Según el relato de la tía Tamasa Suárez, la familia regresaba de la promoción de otra sobrina y se encontraba a…",
-   "fecha": "2026-12-16T12:56:17+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cine/20261216/bola-negra-iguala-record-historico-nominaciones-premios-goya",
-   "titulo": "La bola negra iguala el récord histórico de nominaciones a los Premios Goya",
-   "resumen": "La Academia de Cine española confirmó ayer que La bola negra, de Javier Ambrossi y Javier Calvo, ha logrado 20 nominaciones en la 41ª edición de los Premios Goya, de las 21 categorías a las que optaba, una cifra que iguala el récord histórico que ostentaba El buen patrón, de Fernando León de Aranoa, desde 2021, y que a su vez había superado en su momento las 19 candidaturas de Días contados, de Imanol Uribe (1995). Por detrás de La bola negra se…",
-   "fecha": "2026-12-16T12:47:59+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/expulsan-mujer-condenada-16-anos-prision-brasil-lavado-activos-vinculos-pcc_1797425182",
-   "titulo": "Expulsan a una mujer condenada a 16 años de prisión en Brasil por lavado de activos y vínculos con el PCC",
-   "resumen": "La brasileña es pareja de un integrante de la facción criminal del PCC. Fue capturada en Santa Cruz y expulsada tras verificarse su notificación roja en Interpol",
-   "fecha": "2026-12-16T12:46:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261216/mineros-abb-se-enfrentan-hoy-ascenso-descenso-indirecto-villa-imperial",
-   "titulo": "Mineros y ABB se enfrentan hoy por el ascenso-descenso indirecto en la Villa Imperial",
-   "resumen": "Después de cumplir una mala campaña en el campeonato de la División Profesional, ABB visitará hoy al subcampeón de la Copa Nacional Simón Bolívar, FC Mineros Potosí, en el partido de ida de la ronda del ascenso/descenso indirecto. El encuentro se jugará desde las 19:00 en el estadio Víctor Agustín Ugarte, de la Villa Imperial, donde el dueño de casa tratará de obtener ventaja de su localía ante su público y esperar con menos presión el encuentro…",
-   "fecha": "2026-12-16T12:45:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/eeuu-condena-a-empresario-a-ocho-anos-de-prision-por-defraudar-a-medicare-y-medi-cal-debera-restituir-usd-615-millones/",
-   "titulo": "EEUU condena a empresario a ocho años de prisión por defraudar a Medicare y Medi-Cal: deberá restituir USD 61,5 millones",
-   "resumen": "Dueño de un laboratorio de Los Ángeles, pagó a intermediarios por muestras de pruebas de COVID obtenidas con identidades robadas y presentó una declaración de impuestos falsa",
-   "fecha": "2026-12-16T12:44:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261216/gobierno-envia-propuesta-abrogar-impuesto-fortunas-ley-inversion",
-   "titulo": "El Gobierno envía una propuesta para abrogar el impuesto a las fortunas en la Ley de Inversión",
-   "resumen": "El presidente de la Cámara de Senadores, Diego Ávila, informó ayer que el Gobierno envió a la Asamblea Legislativa Plurinacional (ALP) un proyecto de ley que busca abrogar el Impuesto a las Grandes Fortunas (IGF), una norma cuestionada desde diferentes sectores porque ahuyentará la inversión en el país. Aunque ayer estaba previsto el tratamiento de la ley, el Senado postergó su consideración y rechazó la dispensación de trámite. “El Ministerio…",
-   "fecha": "2026-12-16T12:43:11+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/detienen-a-exasesor-del-departamento-de-estado-de-estados-unidos-acusado-de-robar-datos-de-visas-y-pasaportes/",
-   "titulo": "Detienen a exasesor del Departamento de Estado de Estados Unidos acusado de robar datos de visas y pasaportes",
-   "resumen": "Joseph Rittenhouse, asesor sénior de la Oficina de Asuntos Consulares, quedó arrestado el 9 de diciembre y enfrenta un cargo por sustracción de registros de la Base de Datos Consular Consolidada",
-   "fecha": "2026-12-16T12:43:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261216/manfred-plantea-apostar-autos-electricos-abre-electrolinera",
-   "titulo": "Manfred plantea apostar por los autos eléctricos y abre una electrolinera",
-   "resumen": "El alcalde de Cochabamba, Manfred Reyes Villa, propone renovar el transporte público con 500 buses eléctricos y anunció que esta semana presentará un plan al Gobierno nacional. El munícipe indicó que mantiene conversaciones con el Gobierno nacional para presentar un proyecto que contempla la incorporación de 500 buses eléctricos al transporte público, con una distribución prevista en diferentes ciudades del país.",
-   "fecha": "2026-12-16T12:41:30+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/bolivia-tendra-oportunidades-llegar-mundial-2030-sudamerica-contara-seis-cupos-directos-dos-repechaje_1797424825",
-   "titulo": "Bolivia tendrá más oportunidades de llegar al Mundial 2030: Sudamérica contará con seis cupos directos y dos de repechaje",
-   "resumen": "La FIFA aprobó seis plazas directas para Sudamérica, tres de ellas destinadas a los países anfitriones, además de dos posibles boletos mediante el repechaje intercontinental. El nuevo escenario alimenta la ilusión de Bolivia, que buscará poner fin a 36 años de ausencia en una Copa del Mundo y volver a la máxima cita del fútbol en 2030.",
-   "fecha": "2026-12-16T12:40:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261216/granizada-impacta-aiquile-mizque-lluvias-ivirgarzama",
-   "titulo": "La granizada impacta a Aiquile y Mizque; las lluvias a Ivirgarzama",
-   "resumen": "Las granizadas registradas en Aiquile y Mizque dañaron cultivos agrícolas, mientras que las intensas lluvias provocaron inundaciones en Ivirgarzama, municipio de Puerto Villarroel, donde varias viviendas, negocios y áreas productivas quedaron anegados. Las autoridades aguardan la evaluación de los daños para cuantificar las pérdidas. El secretario de Medio Ambiente y Recursos Hídricos de la Gobernación, Óscar Céspedes, informó que la granizada…",
-   "fecha": "2026-12-16T12:39:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/contrataque-narcotraficantes-challapata-deja-tres-policias-heridos",
-   "titulo": "Contrataque de narcotraficantes en Challapata deja tres policías heridos",
-   "resumen": "Tres efectivos policiales resultaron heridos luego de que un grupo de sujetos armados los atacó con armas de fuego, luego de un operativo antidroga realizado y que terminó con la incautación de más de 4,2 toneladas de marihuana, cuyo destino era la frontera con Chile, según reporte de Urgente.bo. “Ayer a la madrugada un grupo de narcotraficantes atacó con armas de fuego de alto calibre a efectivos policiales en Challapata. Este ataque artero y…",
-   "fecha": "2026-12-16T12:37:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/oviedo-dice-que-sicarios-querian-matar-empresario-aun-indagan-motivos",
-   "titulo": "Oviedo dice que sicarios querían matar a empresario y aún indagan los motivos",
-   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, dijo ayer que aún no identificaron a los responsables del intento de asesinato a empresario cruceño y su hija y que aún investigan las razones del atentado De lo que sí hay certeza es que los atacantes intentaron victimar al hombre. “No, todavía no los hemos identificado (a los responsables) este es un proceso que está en investigación por parte de la policía, están viendo organismos de…",
-   "fecha": "2026-12-16T12:35:32+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261216/diesel-choferes-ven-que-gobierno-no-cumplio-acuerdo-llaman-ampliado",
-   "titulo": "Diésel: choferes ven que Gobierno no cumplió acuerdo y llaman a ampliado",
-   "resumen": "La Confederación Sindical de Choferes de Bolivia convocará a un ampliado nacional de dirigentes para analizar lo que considera un incumplimiento de acuerdo de parte del Gobierno con relación al precio del diésel. Limbert Tancara, dirigente del transporte libre nacional dijo que “lamentablemente el viernes ha pasado, estamos ya en martes. ¿Cuántos días han pasado?",
-   "fecha": "2026-12-16T12:33:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261216/sigue-escalada-terrorista-colombia-al-menos-69-heridos-ataque-drones-cauca",
-   "titulo": "Sigue la escalada terrorista en Colombia: al menos 69 heridos tras ataque con drones en Cauca",
-   "resumen": "A 69 aumentó el número de heridos en Inzá, Cauca, luego del ataque con drones cargados con explosivos en la madrugada de ayer. Los hechos ocurrieron en medio de un concierto de las jornadas festivas del municipio, en el marco del cierre de la Feria Agrocultural y Deportiva. Puntualmente, 63 personas fueron llevadas al hospital de Inzá y seis más fueron trasladadas hasta el hospital de La Plata. Según las autoridades, detrás del ataque estarían…",
-   "fecha": "2026-12-16T12:31:56+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/llegue-tener-tanto-dolor-endometriosis-pedi-eutanasia-colombia_1797423752",
-   "titulo": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-   "resumen": "Casi nadie tomó en serio el dolor de Melisa Gaona. En más de una ocasión, los médicos la rechazaron en urgencias, insistiendo en que la punzada en la pelvis no ponía en peligro su vida",
-   "fecha": "2026-12-16T12:22:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/dos-jovenes-menonitas-marcan-hito-convertirse-primeras-bachilleres-colonia_1797423630",
-   "titulo": "Dos jóvenes menonitas marcan un hito al convertirse en las primeras bachilleres de su colonia",
-   "resumen": "Ambas estudiantes se convirtieron en las primeras bachilleres de la Unidad Educativa Esperanza Viva Campo 7, en el municipio de Pailón.",
-   "fecha": "2026-12-16T12:20:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/hallan-restos-de-28-personas-dentro-de-un-camion-de-mudanzas-robado-en-california/",
-   "titulo": "Hallan restos de 28 personas dentro de un camión de mudanzas robado en California",
-   "resumen": "La policía de Torrance encontró 15 cuerpos y 13 urnas con cenizas en un vehículo U-Haul abandonado. La Oficina del Médico Forense de Los Ángeles investiga el origen del cargamento para identificar a los fallecidos y notificar a sus familiares",
-   "fecha": "2026-12-16T12:19:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/un-avion-de-delta-con-199-pasajeros-descendio-de-emergencia-en-florida-tras-caer-las-mascaras-de-oxigeno/",
-   "titulo": "Un avión de Delta con 199 pasajeros descendió de emergencia en Florida tras caer las máscaras de oxígeno",
-   "resumen": "La aeronave cubría la ruta entre Fort Lauderdale y Atlanta cuando descendió hacia Jacksonville; la FAA investigará el incidente y no se informaron heridos por el momento",
-   "fecha": "2026-12-16T12:11:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/condenaron-a-prision-perpetua-a-un-miembro-de-la-pandilla-ms-13-por-dos-asesinatos-en-un-bosque-de-los-angeles/",
-   "titulo": "Condenaron a prisión perpetua a un miembro de la pandilla MS-13 por dos asesinatos en un bosque de Los Ángeles",
-   "resumen": "El fallo del juez Stanley Blumenfeld Jr. siguió a un proceso de 17 días, en el que el acusado fue hallado responsable de conspiración criminal organizada y homicidios vinculados al grupo callejero",
-   "fecha": "2026-12-16T12:05:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-martes-15-de-diciembre-de-2026%f0%9f%94%b4-2/",
-   "titulo": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-16T12:05:01+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/funcionarios-confianza-spencer-fueron-destituidos-consejo-magistratura_1797422520",
-   "titulo": "Los funcionarios de confianza de Spencer fueron destituidos en el Consejo de la Magistratura",
-   "resumen": "La determinación fue asumida en sesión de Sala Plena con el quórum mínimo de dos consejeros, conformado por el decano en ejercicio de la presidencia Manuel Baptista y su colega consejera Gabriela Paula Araoz.",
-   "fecha": "2026-12-16T12:02:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/dolar-flexible-sigue-baja-asi-cotiza-este-miercoles-bolivia_1797422434",
-   "titulo": "El dólar flexible sigue a la baja: así se cotiza este miércoles en Bolivia",
-   "resumen": "La cotización flexible retrocedió cuatro centavos respecto al martes y acumula una caída de 27 centavos desde el 8 de diciembre.",
-   "fecha": "2026-12-16T12:00:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/avengers-doomsday-pelicula-perezosa-ofrece-fans-justo-quieren-critica-bbc-nueva-entrega-marvel_1797422085",
-   "titulo": "\"Avengers Doomsday es una película perezosa, pero ofrece a los fans justo lo que quieren\": la crítica de la BBC sobre la nueva entrega de Marvel",
-   "resumen": "Quienes esperen ver a Robert Downey Jr. en su papel de nuevo villano en Avengers: Doomsday tal vez deban replantearse el significado de la palabra \"ver\".",
-   "fecha": "2026-12-16T11:54:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/policia-despliega-el-100-de-su-personal-drones-y-apoyo-aereo-para-frenar-la-delincuencia-en-santa-cruz-DH25554676",
-   "titulo": "Policía despliega el 100% de su personal, drones y apoyo aéreo para frenar la delincuencia en Santa Cruz",
-   "resumen": "El operativo busca dar una respuesta inmediata ante hechos delictivos mediante el uso de unidades investigativas y vigilancia desde el aire en toda la capita...",
-   "fecha": "2026-12-16T11:52:48.773184+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/madre-es-enviada-a-la-carcel-acusada-de-matar-a-su-bebe-tras-mezclarle-antidepresivos-con-la-leche-JH25554836",
-   "titulo": "Madre es enviada a la cárcel acusada de matar a su bebé tras mezclarle antidepresivos con la leche",
-   "resumen": "La mujer reveló que tenía problemas con su pareja, se presume que eso fue el detonante para que decida matar a su hijo. Fue enviada a la cárcel",
-   "fecha": "2026-12-16T11:52:48.773184+00:00",
    "medio": "Unitel"
   }
  ]
