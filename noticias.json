@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T08:57:48.339262+00:00",
+ "actualizado": "2026-12-17T09:54:34.738474+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/17/dazzle-la-leona-marina-que-perdio-la-vista-y-aprendio-a-nadar-gracias-al-carino-de-sus-cuidadores/",
+   "titulo": "Dazzle, la leona marina que perdió la vista y aprendió a nadar gracias al cariño de sus cuidadores",
+   "resumen": "El fenómeno que inspiró su nombre fue detectado por veterinarios poco después de su rescate en Malibú, antes de que el equipo en Washington desarrollara un método propio basado en sonido y tacto para guiarla en el agua",
+   "fecha": "2026-12-17T09:00:01+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/pge-2027-vuelve-a-comision-por-el-voto-de-mas-de-dos-tercios-de-diputados-tras-observaciones-en-sesion-BF25571527",
    "titulo": "PGE 2027 vuelve a comisión por el voto de más de dos tercios de diputados tras observaciones en sesión",
@@ -533,6 +540,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1797464688",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-16T23:44:48+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/guido-anez-jura-como-embajador-oea-apunta-devolverle-prestigio-internacional-bolivia/202612161944321000600.html",
    "titulo": "Guido Añez jura como embajador ante la OEA y apunta a devolverle prestigio internacional a Bolivia",
    "resumen": "Este miércoles, Guido Añez tomó posesión oficial como representante permanente de Bolivia ante la OEA. En su primer mensaje, fijó como meta principal devolver al país su peso en el escenario global, proyectándolo como una nación seria, con...",
@@ -806,10 +820,31 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/hay-pasar-acuerdos-hechos_1797457340",
+   "titulo": "Hay que pasar de los acuerdos a los hechos",
+   "resumen": "",
+   "fecha": "2026-12-16T21:42:20+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/bbc/financia-bbc-polemico-plan-gobierno-todos-hogares-paguen-us-190-ano_1797457161",
    "titulo": "Cómo se financia la BBC y por qué es polémico el plan del gobierno para que todos los hogares paguen US$190 al año",
    "resumen": "La nueva propuesta del gobierno de Reino Unido de introducir una \"tarifa universal\" que pagarían todos los hogares del país para financiar a la BBC ha desatado una gran disputa política",
    "fecha": "2026-12-16T21:39:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/bolivia-gran-desafio-pacifico_1797456903",
+   "titulo": "Bolivia: el gran desafío en el Pacífico",
+   "resumen": "",
+   "fecha": "2026-12-16T21:35:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/paradoja-ser-pequeno_1797456713",
+   "titulo": "La paradoja de ser pequeño",
+   "resumen": "",
+   "fecha": "2026-12-16T21:31:53+00:00",
    "medio": "El Deber"
   },
   {
@@ -818,6 +853,20 @@
    "resumen": "El índice amplio de las grandes compañías estadounidenses avanzó 80,62 puntos, apoyado por el sector tecnológico, aunque los inversores todavía vigilan las tasas, la inflación y el gasto corporativo global",
    "fecha": "2026-12-16T21:30:45+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/kenny-prieto-corredor-derecho_1797456538",
+   "titulo": "Kenny Prieto, el corredor del Derecho",
+   "resumen": "",
+   "fecha": "2026-12-16T21:28:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/pesebre-belen_1797456364",
+   "titulo": "El pesebre de Belén",
+   "resumen": "",
+   "fecha": "2026-12-16T21:26:04+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/samuel-advierte-que-los-proximos-tres-meses-podrian-marcar-el-fin-del-gobierno-paz-pide-pensar-en-positivo/?utm_source=rss&utm_medium=rss&utm_campaign=samuel-advierte-que-los-proximos-tres-meses-podrian-marcar-el-fin-del-gobierno-paz-pide-pensar-en-positivo",
@@ -845,6 +894,13 @@
    "titulo": "YPFB pondrá en operación una estación de regasificación para abastecer de gas en Tarija",
    "resumen": "Según informe de YPFB, se inyectará un volumen adicional de 0.33 millones de pies cúbicos por día (MMpcd) de gas natural a la red local para garantizar el abastecimiento a los usuarios domésticos, comerciales e industriales",
    "fecha": "2026-12-16T21:22:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/institucionalidad-valor-no-sale-foto_1797456129",
+   "titulo": "Institucionalidad, el valor que no sale en la foto",
+   "resumen": "",
+   "fecha": "2026-12-16T21:22:09+00:00",
    "medio": "El Deber"
   },
   {
@@ -3457,62 +3513,6 @@
    "resumen": "El principal sindicado es el exdirector del Instituto Nacional de Estadística (INE), Humberto Arandia, del Gobierno de Luis Arce. Se estima un daño económico...",
    "fecha": "2026-12-15T19:34:34.003055+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/condecoran-con-la-medalla-al-valor-a-siete-policias-que-frustraron-la-liberacion-de-pablo-escobar-de-goias-HG25540968",
-   "titulo": "Condecoran con la Medalla al Valor a siete policías que frustraron la liberación de ‘Pablo Escobar de Goiás’",
-   "resumen": "Los efectivos repelieron el ataque armado a una clínica y evitaron la fuga del líder criminal Junior de Almeida Maia",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/desborde-de-rio-provoca-inundaciones-en-ivirgarzama-y-deja-anegadas-calles-viviendas-y-cultivos-IB25539625",
-   "titulo": "Desborde de río provoca inundaciones en Ivirgarzama y deja anegadas calles, viviendas y cultivos",
-   "resumen": "El municipio de Puerto Villarroel se ha visto afectado debido a las condiciones climáticas que han causado afectaciones a varias personas",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/paz-dice-que-el-proyecto-del-viru-viru-hub-se-presentara-en-marzo-de-2027-GB25538718",
-   "titulo": "Paz dice que el proyecto del Viru Viru Hub se presentará en marzo de 2027",
-   "resumen": "En ese marco, el presidente Rodrigo Paz anunció que el alcalde Warnes, Mario Cronenbold, ofreció terrenos para ampliar el proyecto a un estación de carga ade...",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/video-con-su-tema-casi-jota-narbaja-puso-a-bailar-a-paz-y-otras-autoridades-en-warnes-KB25539605",
-   "titulo": "Video: Con su tema ‘Casi’, Jota Narbaja puso a bailar a Paz y otras autoridades en Warnes",
-   "resumen": "El artista cruceño puso el toque musical durante la entrega de un módulo educativo e hizo bailar al ritmo del caporal a las autoridades",
-   "fecha": "2026-12-15T19:34:34.003055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/trump-admitio-en-el-g20-que-no-tiene-buena-relacion-con-algunos-lideres-no-los-respeto-ni-lo-mas-minimo/",
-   "titulo": "Trump admitió en el G20 que no tiene buena relación con algunos líderes: “No los respeto ni en lo más mínimo”",
-   "resumen": "Durante una cena en su residencia de Mar-a-Lago, el mandatario estadounidense elogió a la mayoría de los asistentes y destacó especialmente al canciller alemán Friedrich Merz por sus críticas a Vladimir Putin",
-   "fecha": "2026-12-15T19:31:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/canciller-uruguayo-destaca-ventaja-pais-canalizar-exportaciones-bolivia-paraguay_1797362987",
-   "titulo": "Canciller uruguayo destaca ventaja de su país para canalizar exportaciones de Bolivia y Paraguay",
-   "resumen": "Así lo indicó a la prensa un día después de que el presidente de Bolivia, Rodrigo Paz; su homólogo uruguayo, Yamandú Orsi, y el vicepresidente de Paraguay, Antonio Barrios, acordaran avanzar en acciones \"concretas\" para el desarrollo de la hidrovía Paraguay-Paraná mediante el aumento de carga, en el marco de una reunión de la plataforma Urupabol, que asocia a estos tres países",
-   "fecha": "2026-12-15T19:29:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/el-departamento-de-trabajo-suspendio-las-solicitudes-de-green-card-de-kroger-por-una-investigacion-laboral/",
-   "titulo": "El Departamento de Trabajo suspendió las solicitudes de green card de Kroger por una investigación laboral",
-   "resumen": "Empleados extranjeros podrían quedar sin avanzar en trámites migratorios mientras autoridades revisan posibles irregularidades salariales vinculadas con despidos corporativos en supermercados",
-   "fecha": "2026-12-15T19:29:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/familias-del-vuelo-5342-piden-al-congreso-aprobar-la-ley-sobre-seguridad-aerea/",
-   "titulo": "Familiares de las víctimas del vuelo 5342 piden al Congreso aprobar la ley sobre seguridad aérea",
-   "resumen": "El proyecto ya superó al Senado, pero su avance en la Cámara depende del tratamiento del paquete de defensa al que fue incorporado",
-   "fecha": "2026-12-15T19:27:02+00:00",
-   "medio": "Infobae"
   }
  ]
 }
