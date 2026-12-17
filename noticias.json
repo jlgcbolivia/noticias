@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17T14:54:48.363442+00:00",
+ "actualizado": "2026-12-17T15:48:03.320529+00:00",
  "estado": {
-  "Los Tiempos": 20,
+  "Los Tiempos": 0,
   "Opinión": 20,
   "El Deber": 25,
   "La Razón": 0,
@@ -10,10 +10,136 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/defensa-de-la-jueza-anez-pide-anular-la-orden-de-aprehension-en-su-contra-la-acusan-de-liberar-a-miembros-del-pcc-IK25580686",
+   "titulo": "Defensa de la jueza Añez pide anular la orden de aprehensión en su contra; la acusan de liberar a miembros del PCC",
+   "resumen": "Cuestionó que se emita un mandamiento de aprehensión y se informe a la prensa antes de citar o notificar formalmente a la investigada",
+   "fecha": "2026-12-17T15:48:03.320529+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/el-consejo-de-la-magistratura-desvincula-a-emilio-arredondo-su-representante-distrital-en-santa-cruz-CK25580992",
+   "titulo": "El Consejo de la Magistratura desvincula a Emilio Arredondo, su representante distrital en Santa Cruz",
+   "resumen": "Su salida se produce en medio de una reestructuración de personal dentro de esta institución del Órgano Judicial, que en las últimas horas también alcanzó a ...",
+   "fecha": "2026-12-17T15:48:03.320529+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/envian-a-la-carcel-a-sujetos-que-iban-a-bordo-de-un-vehiculo-robado-y-que-abrieron-fuego-contra-la-policia-HK25580896",
+   "titulo": "Envían a la cárcel a sujetos que iban a bordo de un vehículo robado y que abrieron fuego contra la Policía",
+   "resumen": "Dos de los cuatro ocupantes que estaban a bordo de la camioneta que circulaba por la ruta Santa Cruz – Montero, fueron procesados tras ser aprehendidos",
+   "fecha": "2026-12-17T15:48:03.320529+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/emocionante-bachiller-sorprendio-al-interpretar-el-triste-de-jose-jose-en-su-graduacion-BF25577969",
+   "titulo": "¡Emocionante! Bachiller sorprendió al interpretar ‘El triste’ de José José en su graduación",
+   "resumen": "Un estudiante de la promoción 2026 del colegio Buenas Nuevas cautivó a sus compañeros y profesores con un tema clásico",
+   "fecha": "2026-12-17T15:48:03.320529+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/real-potosi-se-enfrentara-a-melgar-de-peru-en-la-primera-fase-de-la-copa-libertadores-IK25581009",
+   "titulo": "Real Potosí se enfrentará a Melgar de Perú en la primera fase de la Copa Libertadores",
+   "resumen": "Real Potosí se enfrentará a Melgar de Arequipa en la primera fase de la Copa Libertadores. El cuadro de la Villa Imperial partirá como local y definirá la llave en condición de visitante. El ganador de la llave rivalizará ante Athletico Paranaense de Brasil, en la segunda fase de la Libertadores. Re...",
+   "fecha": "2026-12-17T15:48:03.320529+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/habra-duelo-cruceno-en-la-sudamericana-oriente-guabira-el-otro-duelo-es-nacional-potosi-aurora-AK25581177",
+   "titulo": "Habrá duelo cruceño en la Sudamericana: Oriente - Guabirá; el otro duelo es Nacional Potosí -Aurora",
+   "resumen": "El sorteo de la fase previa de la Copa Sudamericana 2027, realizado este jueves en Luque, Paraguay, definió los cruces bolivianos y dejó un duelo entre cruceños. Oriente Petrolero se medirá con Guabirá, mientras que Nacional Potosí enfrentará a Aurora, en llaves nacionales a partidos de ida y vuelta...",
+   "fecha": "2026-12-17T15:48:03.320529+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/operan-dos-policias-heridos-challapata-uno-ellos-aun-tiene-proyectil-alojado-region-sacra_1797522065",
+   "titulo": "De los dos policías operados en Challapata; uno de ellos aún tiene un proyectil alojado en la región sacra",
+   "resumen": "Los médicos extrajeron esquirlas de la pierna de un sargento y de la espalda de un oficial. El primero permanece en observación, mientras se evalúa la posibilidad de someterlo a una nueva intervención quirúrgica.",
+   "fecha": "2026-12-17T15:42:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/secretario-general-de-la-oea-destaca-el-encuentro-por-bolivia-realizado-por-rodrigo-paz-y-pide-dialogo-sostenido/?utm_source=rss&utm_medium=rss&utm_campaign=secretario-general-de-la-oea-destaca-el-encuentro-por-bolivia-realizado-por-rodrigo-paz-y-pide-dialogo-sostenido",
+   "titulo": "Secretario General de la OEA destaca el ‘Encuentro por Bolivia’ realizado por Rodrigo Paz y pide “diálogo sostenido”",
+   "resumen": "El secretario ejecutivo de la Organización de Estados Americanos, Albert Ramdin, destacó el ‘Encuentro por Bolivia’ realizado el fin de semana por el presidente del Estado boliviano, Rodrigo Paz, y… The post Secretario General de la OEA destaca el ‘Encuentro por Bolivia’ realizado por Rodrigo Paz y pide “diálogo sostenido” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T15:40:10+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/todo-definido-aurora-enfrentara-nacional-potosi-fase-previa-copa-sudamericana/202612171136041000618.html",
+   "titulo": "Todo definido: Aurora enfrentará a Nacional Potosí en la fase previa de la Copa Sudamericana",
+   "resumen": "¡El camino por la ´Gran Conquista´ arranca para el Celeste! Aurora ya conoce a su rival para la fase preliminar de la Copa Sudamericana: el cuadro cochabambino se medirá ante Nacional Potosí en busca de un boleto a la fase de grupos del certamen...",
+   "fecha": "2026-12-17T15:36:04+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/dos-tercios-votos-asamblea-legislativa-aprueba-receso-fin-ano_1797521759",
+   "titulo": "Con más de dos tercios de votos, la Asamblea Legislativa aprueba su receso de fin de año",
+   "resumen": "Más de dos tercios de senadores y diputados respaldaron la pausa parlamentaria, que se extenderá del 21 de diciembre al 4 de enero. La decisión se tomó pese a los cuestionamientos de legisladores que pedían suspender o reducir el receso por las leyes y proyectos pendientes de tratamiento.",
+   "fecha": "2026-12-17T15:35:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-muerte-del-mono-punch-impulso-masivamente-las-ventas-del-orangutan-de-peluche-a-nivel-mundial/",
+   "titulo": "La muerte del mono Punch impulsó masivamente las ventas del orangután de peluche a nivel mundial",
+   "resumen": "El adiós al pequeño primate japonés en Tokio provocó que miles de personas adquirieran el objeto de tela en las tiendas digitales de Ikea como homenaje a ese viral y entrañable vínculo. Un fenómeno similar ocurrió con el campeonato de New York Knicks y una marca de ropa",
+   "fecha": "2026-12-17T15:23:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/nacional-potosi-aurora-y-guabira-oriente-los-cruces-de-la-primera-fase-de-la-sudamericana-2027/?utm_source=rss&utm_medium=rss&utm_campaign=nacional-potosi-aurora-y-guabira-oriente-los-cruces-de-la-primera-fase-de-la-sudamericana-2027",
+   "titulo": "Nacional Potosí- Aurora y Guabirá- Oriente: los cruces de la primera fase de la Sudamericana 2027",
+   "resumen": "La mañana de este jueves, la Conmebol sorteó los cruces de las primeras fases de la Copa Sudamericana 2027. A diferencia de años anteriores, esta vez los duelos serán con… The post Nacional Potosí- Aurora y Guabirá- Oriente: los cruces de la primera fase de la Sudamericana 2027 first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T15:21:55+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/magisterio-anuncia-m%C3%A1s-protestas-una-vez-fenecido-el-estado-de-excepci%C3%B3n",
+   "titulo": "Magisterio anuncia más protestas una vez fenecido el estado de excepción",
+   "resumen": "El magisterio urbano de La Paz anunció nuevas medidas de presión contra el Gobierno, una vez concluido el estado de excepción este 17 de diciembre. Entre sus principales demandas están la renuncia del ministro de Educación, Erik Sanjinés, el respeto a los acuerdos suscritos y la restitución del proceso de institucionalización de cargos educativos. Anaí Bozo, ejecutiva del magisterio urbano de La Paz, informó a ERBOL que este jueves el sector…",
+   "fecha": "2026-12-17T15:21:04+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-propone-una-ley-para-regular-la-inteligencia-artificial-y-proteger-los-datos-personales/?utm_source=rss&utm_medium=rss&utm_campaign=lara-propone-una-ley-para-regular-la-inteligencia-artificial-y-proteger-los-datos-personales",
+   "titulo": "Lara propone una Ley para regular la Inteligencia Artificial y proteger los datos personales",
+   "resumen": "El vicepresidente del Estado, Edmand Lara, informó que presentará un Proyecto de Ley para regular la Inteligencia Artificial y proteger los datos personales. A través de un comunicado difundido en… The post Lara propone una Ley para regular la Inteligencia Artificial y proteger los datos personales first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T15:13:35+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/leyes-pendientes-criticas-asamblea-legislativa-plurinacional-debate-receso-fin-ano_1797520395",
+   "titulo": "Entre leyes pendientes y críticas, la Asamblea Legislativa debate su receso de fin de año",
+   "resumen": "Mientras algunos legisladores piden suspender o reducir la pausa, otros defienden el cumplimiento de la Constitución. Las críticas apuntan a la falta de sesiones y al retraso de leyes estructurales.",
+   "fecha": "2026-12-17T15:13:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/hablemos-del-pais-16/",
+   "titulo": "HABLEMOS DEL PAÍS",
+   "resumen": "🔴 HABLEMOS DEL PAÍS | JUEVES 17 DE DICIEMBRE Este jueves analizamos la economía boliviana y los desafíos del sistema electoral, junto a especialistas. 🟡 BLOQUE 1 | ECONOMÍA EN BOLIVIA: ¿QUÉ HICIMOS BIEN Y QUÉ NOS FALTA? El economista Antonio Murillo nos acompaña para analizar la situación económica del país, los aciertos y los desafíos pendientes. 🟡 BLOQUE 2 | ¿ESTÁ EN DUDA EL SISTEMA ELECTORAL EN BOLIVIA? Las constantes denuncias de candidatos…",
+   "fecha": "2026-12-17T15:11:34+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://oxigeno.bo/diputados-devuelve-a-comision-el-pge-2027-samuel-anticipa-se-aprobara-por-decreto-pero-no-tendra-legitimidad/?utm_source=rss&utm_medium=rss&utm_campaign=diputados-devuelve-a-comision-el-pge-2027-samuel-anticipa-se-aprobara-por-decreto-pero-no-tendra-legitimidad",
+   "titulo": "Diputados devuelve a Comisión el PGE 2027; Samuel anticipa se aprobará por Decreto pero no tendrá “legitimidad”",
+   "resumen": "En las últimas horas, el pleno de la Cámara de Diputados determinó devolver a la Comisión de Planificación, Política Económica y Finanzas el Proyecto de Ley referido al Presupuesto General… The post Diputados devuelve a Comisión el PGE 2027; Samuel anticipa se aprobará por Decreto pero no tendrá “legitimidad” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-17T15:03:27+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/declaran-monumento-historico-al-edificio-de-un-iconico-restaurante-de-la-ruta-66-en-santa-monica-ante-la-amenaza-de-demolicion/",
+   "titulo": "Declaran monumento histórico al edificio de un icónico restaurante de la Ruta 66 en Santa Mónica ante la amenaza de demolición",
+   "resumen": "La Comisión de Monumentos votó por unanimidad para proteger un edificio Googie de 1959 que una firma inmobiliaria buscaba reemplazar por un complejo residencial de ocho plantas",
+   "fecha": "2026-12-17T15:01:06+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/sin-lara-avila-dirige-la-sesion-del-legislativo-para-definir-la-comision-del-receso-de-fin-de-ano-CK25580013",
    "titulo": "Sin Lara, Ávila dirige la sesión del Legislativo para definir la comisión del receso de fin de año",
@@ -41,6 +167,13 @@
    "resumen": "Este jueves se realizará el sorteo de las dos primeras fases de la Copa Libertadores 2027. La ceremonia se llevará a cabo en Paraguay a las 11:00 (hora boliviana), y los representantes nacionales, Real Potosí y The Strongest, conocerán a sus rivales. ¿Cómo se realizará el sorteo? El sorteo comenzará...",
    "fecha": "2026-12-17T14:54:48.363442+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/pollitos-nacidos-altiplano-adaptados-altura-apuesta-umsa-autonomia-avicola-paz/202612171053081000611.html",
+   "titulo": "Pollitos nacidos en el altiplano y adaptados a la altura, la apuesta de la UMSA por la autonomía avícola de La Paz",
+   "resumen": "Estudiantes de Medicina Veterinaria y Zootecnia investigan las condiciones de incubación frente al frío y la altura, con el objetivo de desarrollar aves reproductoras propias y fortalecer la producción avícola en La Paz.",
+   "fecha": "2026-12-17T14:53:08+00:00",
+   "medio": "Opinión"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/eeuu-condena-a-empresario-inmobiliario-a-20-anos-de-prision-por-estafar-a-345-inversionistas-con-usd-695-millones/",
@@ -3380,139 +3513,6 @@
    "resumen": "“Hay un receso que es obligatorio a fin de año”, señaló Diego Ávila, presidente de la Cámara de Senadores, que anunció que convocará a la Asamblea Legislativ...",
    "fecha": "2026-12-16T01:22:04.190421+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/doria-medina-sobre-ley-de-inversiones-si-no-hay-un-acuerdo-esa-ley-no-va-a-ayudar-va-a-perjudicar-LG25548434",
-   "titulo": "Doria Medina sobre Ley de Inversiones: “Si no hay un acuerdo, esa ley no va a ayudar, va a perjudicar”",
-   "resumen": "Doria Medina cuestionó que se cierre una nueva gestión sin designar embajadores en los principales países del mundo, sin leyes estructurales, sin reordenar l...",
-   "fecha": "2026-12-16T01:22:04.190421+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/que-es-lo-que-dijo-rodrigo-paz-sobre-la-guardia-departamental-crucena-BG25547677",
-   "titulo": "¿Qué es lo que dijo Rodrigo Paz sobre la Guardia Departamental Cruceña?",
-   "resumen": "La Ley de la creación de la Guardia Departamental fue aprobada este lunes por la Asamblea Legislativa Departamental de Santa Cruz y pasó al gobernador para s...",
-   "fecha": "2026-12-16T01:22:04.190421+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/trump-dice-al-g20-que-eeuu-rechaza-totalmente-la-regulacion-mundial-de-la-ia-BG25548944",
-   "titulo": "Trump dice al G20 que EEUU “rechaza totalmente” la regulación mundial de la IA",
-   "resumen": "El mandatario estadounidense favorece un enfoque poco intervencionista en la regulación de la IA, a la que denomina “súper inteligencia”",
-   "fecha": "2026-12-16T01:22:04.190421+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/imane-khelif-gana-por-nocaut-tecnico-en-su-primer-combate-de-boxeo-profesional-PG25548979",
-   "titulo": "Imane Khelif gana por nocaut técnico en su primer combate de boxeo profesional",
-   "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat, en su primer combate como profesional. Durante una velada “Ella está de regreso” en la Maison de la Mutualité, recint...",
-   "fecha": "2026-12-16T01:22:04.190421+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/caso-fondioc-reactivan-investigacion-10-proyectos-productivos_1797383719",
-   "titulo": "Caso Fondioc: reactivan investigación de 10 proyectos productivos",
-   "resumen": "El fiscal Miguel Cardozo informó que se secuestró documentación relacionada con 10 proyectos que forman parte de la investigación actual, debido a que la anterior comisión de fiscales “no ha entrado al fondo de la investigación”",
-   "fecha": "2026-12-16T01:15:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/manuel-baptista-asume-presidencia-consejo-mientras-spencer-carcel/202612152114351000566.html",
-   "titulo": "Manuel Baptista asume la presidencia del Consejo mientras Spencer está en la cárcel",
-   "resumen": "El cambio se produce a pocas semanas de que Gabriela Paula Araoz López, actual consejera suplente, deba asumir la titularidad en enero, como parte de la transición institucional ya definida.",
-   "fecha": "2026-12-16T01:14:35+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/caso-fondo-indigena-arce-participa-de-la-inspeccion-ocular-y-reitera-que-el-no-formo-parte-del-directorio/?utm_source=rss&utm_medium=rss&utm_campaign=caso-fondo-indigena-arce-participa-de-la-inspeccion-ocular-y-reitera-que-el-no-formo-parte-del-directorio",
-   "titulo": "Caso Fondo Indígena: Arce participa de la inspección ocular y reitera que él no formó parte del Directorio",
-   "resumen": "El expresidente del Estado, Luis Arce, salió de la clínica en la que recibe atención médica para participar de la inspección ocular del caso Fondo Indígena. También formó parte la… The post Caso Fondo Indígena: Arce participa de la inspección ocular y reitera que él no formó parte del Directorio first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T01:01:56+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/presentan-nueva-propuesta-de-ley-de-muerte-digna-y-eutanasia-en-homenaje-aldrin-ichuta",
-   "titulo": "Presentan nueva propuesta de ley de muerte digna y eutanasia en homenaje a Aldrin Ichuta",
-   "resumen": "El diputado Diego Brañez informó que representantes de distintas fuerzas políticas presentaron una nueva propuesta de Ley de Cuidados Paliativos, Muerte Digna y Eutanasia, que llevará el nombre de Aldrin Ichuta, el joven que impulsó esta iniciativa mientras padecía cáncer y falleció el pasado 16 de noviembre.",
-   "fecha": "2026-12-16T01:00:49+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/200-liberados-indulto-delcy-rodriguez-venezuela-confirma-ong-foro-penal_1797382234",
-   "titulo": "Más de 200 liberados tras indulto de Delcy Rodríguez en Venezuela, confirma ONG Foro Penal",
-   "resumen": "En una lista, publicada por el director vicepresidente de la ONG, Gonzalo Himiob, actualizada hasta las 18:25 hora local (22:25 GMT), figuran nombres como Jorge Alayeto Bigott, un comerciante venezolano con nacionalidad española que fue detenido en agosto de 2017, acusado de participar en el asalto al fuerte militar Paramacay",
-   "fecha": "2026-12-16T00:50:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/trump-indultos-venezuela-nadie-pensaba-fuese-posible_1797382060",
-   "titulo": "Trump, sobre los indultos en Venezuela: \"Nadie pensaba que fuese posible\"",
-   "resumen": "Delcy Rodríguez anunció el lunes \"el indulto más grande de la historia\" de Venezuela, que alcanzará a un millar de personas procesadas por el \"conflicto político\" en el país, incluidos 300 presos",
-   "fecha": "2026-12-16T00:47:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/robor%C3%A9-denuncian-desmonte-de-dos-mil-hect%C3%A1reas-m%C3%A1s-de-la-mitad-%E2%80%9Csin-autorizaci%C3%B3n",
-   "titulo": "Roboré: denuncian desmonte de dos mil hectáreas, más de la mitad “sin autorización conocida”",
-   "resumen": "La Región Alrededor de dos mil hectáreas de bosque se desmontaron en 2026 en la zona de uso forestal del municipio de Roboré, al sureste de Santa Cruz, y el 55 por ciento de esa cifra no tiene ninguna autorización de desmonte conocida, según la “Denuncia pública: Deforestación 2026 en la zona de uso forestal del municipio de Roboré”, presentada por el Movimiento en Defensa del Valle de Tucabaca y Defensores de los Recursos Naturales de Roboré.",
-   "fecha": "2026-12-16T00:45:12+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/lluvias-no-dan-tregua-paraguay-suben-18-fallecidos-fenomeno-nino_1797381778",
-   "titulo": "Las lluvias no dan tregua a Paraguay y suben a 18 los fallecidos por el fenómeno El Niño",
-   "resumen": "El gobernador del departamento de Amambay (norte), Juan Acosta, confirmó al medio ABC TV la muerte de una mujer de la comunidad indígena Itá Jeguaka, que fue arrastrada por un alud de tierra provocado por las lluvias que caen desde anoche en la región",
-   "fecha": "2026-12-16T00:42:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/tras-la-cumbre-del-g20-donald-trump-recibe-a-xi-jinping-con-la-agenda-centrada-en-salvaguardas-para-la-inteligencia-artificial-y-la-tregua-comercial/",
-   "titulo": "Tras el G20, Trump y Xi mantuvieron una cena privada para abordar la tregua comercial y el futuro de la inteligencia artificial",
-   "resumen": "El encuentro se produjo tras dos jornadas marcadas por la presión de los líderes occidentales sobre Rusia por la guerra en Ucrania y por un giro de varios socios comerciales de Washington, que optaron por estrechar lazos entre sí al margen de Estados Unidos.",
-   "fecha": "2026-12-16T00:25:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/no-hay-movimiento-adicional-la-fbf-libera-los-audios-del-var-y-dice-fue-correcto-no-cobrar-penal-para-bolivar/?utm_source=rss&utm_medium=rss&utm_campaign=no-hay-movimiento-adicional-la-fbf-libera-los-audios-del-var-y-dice-fue-correcto-no-cobrar-penal-para-bolivar",
-   "titulo": "“No hay movimiento adicional”: LA FBF libera los audios del VAR y dice fue correcto no cobrar penal para Bolívar",
-   "resumen": "La Federación Boliviana de Fútbol (FBF) liberó los audios del VAR de la última fecha y calificó de “decisión correcta” las tres decisiones arbitrales más importantes tomadas por Ivo Méndez… The post “No hay movimiento adicional”: LA FBF libera los audios del VAR y dice fue correcto no cobrar penal para Bolívar first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T00:24:42+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/seran-guardabosques-paz-pregunta-alcance-guardia-autonomica-santa-cruz_1797380588",
-   "titulo": "¿Serán guardabosques?: Paz pregunta por el alcance de la guardia autonómica de Santa Cruz",
-   "resumen": "El mandatario dijo desconocer las atribuciones de la iniciativa cruceña, pidió dejar de lado los intereses políticos y admitió que existen regiones del país donde el Estado no ejerce plenamente su soberanía.",
-   "fecha": "2026-12-16T00:23:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/trump-revelo-que-respaldo-el-regreso-de-huang-a-nvidia-para-evitar-una-crisis-bursatil-como-la-de-2008/",
-   "titulo": "Trump reveló que respaldó el regreso de Huang a Nvidia para evitar una crisis bursátil como la de 2008",
-   "resumen": "El presidente, que declaró millones de dólares en acciones del fabricante de chips, defiende al ejecutivo el día en que la pérdida de la compañía desde octubre llegó al 50%. El secretario de Comercio declara el jueves en el Senado por las exportaciones a China",
-   "fecha": "2026-12-16T00:18:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-defensa-de-dos-acusados-en-florida-pidio-bloquear-la-pena-de-muerte-automatica-por-inconstitucional/",
-   "titulo": "La defensa de dos acusados en Florida pidió bloquear la pena de muerte automática por inconstitucional",
-   "resumen": "Abogados sostienen que esta norma impide valorar circunstancias individuales y contradice precedentes constitucionales; juez R. Anthony Salem deberá analizar argumentos, respuesta estatal llegará 4 enero",
-   "fecha": "2026-12-16T00:14:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/manuel-baptista-asume-la-presidencia-del-consejo-mientras-spencer-est%C3%A1-en-la-c%C3%A1rcel",
-   "titulo": "Manuel Baptista asume la presidencia del Consejo mientras Spencer está en la cárcel",
-   "resumen": "Iván Ramos - Periodismo Que Cuenta Manuel Baptista asumió temporalmente la Presidencia del Consejo de la Magistratura tras la detención preventiva de Carlos Spencer por 180 días. El cambio se produce a pocas semanas de que Gabriela Paula Araoz López, actual consejera suplente, deba asumir la titularidad en enero, como parte de la transición institucional ya definida. El decano Manuel Baptista Espinoza quedó al frente del Consejo de la…",
-   "fecha": "2026-12-16T00:04:06+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/alertan-posibles-desbordes-rios-ichilo-yapacani-piden-comunarios-precaucion_1797379394",
-   "titulo": "Alertan posibles desbordes en ríos Ichilo y Yapacaní, piden a comunarios precaución",
-   "resumen": "Ambos ríos superaron su nivel normal ante las persistentes lluvias. Piden a los comunarios suspender toda actividad cerca a estos afluentes para evitar tragedias",
-   "fecha": "2026-12-16T00:03:14+00:00",
-   "medio": "El Deber"
   }
  ]
 }
