@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T08:05:47.686576+00:00",
+ "actualizado": "2026-12-17T08:57:48.339262+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -99,6 +99,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261216/celebran-resultados-economicos-entel-2026",
+   "titulo": "Celebran los resultados económicos de Entel en 2026",
+   "resumen": "El ministro de Obras Públicas, Mauricio Zamora, destacó este miércoles por la noche que Entel S.A. logró Bs 1.022 millones en utilidades en el primer año de gestión del presidente Rodrigo Paz, monto que se destinó a fortalecer la cobertura, modernidad y conectividad en el país y apoyar en los bonos sociales. La empresa estatal registró Bs 600 millones de utilidades en 2024 y Bs 550 millones en 2025.",
+   "fecha": "2026-12-17T03:08:10+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/jueza-carla-lorena-anez-no-existe-orden-libertad-brasilenos-siguen-detenidos_1797476677",
    "titulo": "Jueza Carla Lorena Áñez: “No existe una orden de libertad, los brasileños siguen detenidos”",
    "resumen": "La magistrada aseguró que los brasileños permanecen en Palmasola y que pretenden responsabilizarla por una detención preventiva que no fue ampliada por el Ministerio Público",
@@ -111,6 +118,13 @@
    "resumen": "El ministro de Economía defendió los objetivos del presupuesto ante el pleno; mientras que legisladores de distintas fuerzas políticas cuestionaron las prioridades de asignación de recursos y reclamaron mayor inversión en áreas como educación.",
    "fecha": "2026-12-17T03:00:03+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261216/lara-impulsa-ley-frenar-estafas-inteligencia-artificial-proteger-datos",
+   "titulo": "Lara impulsa una ley para frenar estafas con inteligencia artificial y proteger datos personales",
+   "resumen": "El vicepresidente Edmand Lara instruyó a sus equipos técnicos elaborar con urgencia un proyecto de Ley de Protección de Datos Personales y regulación de la inteligencia artificial. La Vicepresidencia anunció la iniciativa este 16 de diciembre mediante un comunicado. Según el documento, la necesidad surgió en reuniones en Madrid previas al Foro Iberoamericano, en encuentros con el secretario general de la OEA y en la Cumbre para la Tolerancia y…",
+   "fecha": "2026-12-17T02:56:04+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/politica/senado-sanciona-la-ley-de-inversiones-sin-tocar-el-igf-hay-criticas-por-mantener-politicas-de-evo-y-arce-BF25571918",
@@ -155,6 +169,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261216/diputados-debaten-pge-2027-opositores-critican-proyecto",
+   "titulo": "Diputados debaten el PGE 2027, opositores critican el proyecto",
+   "resumen": "La Cámara de Diputados inició este miércoles el tratamiento del Presupuesto General del Estado (PGE) 2027, con la presencia del ministro de Economía y Finanzas Públicas, Christian Morales, y legisladores de distintas fuerzas políticas. En la parte inicial de la sesión, Morales expuso los alcances y objetivos del presupuesto propuesto por el Gobierno, que contempla medidas enfocadas a la estabilidad económica. “Es importante iniciar sobre los…",
+   "fecha": "2026-12-17T02:19:26+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/gustavo-florentin-debera-declarar-tdd-denuncia-marco-velasco_1797473885",
    "titulo": "Gustavo Florentín deberá declarar ante el TDD por la denuncia de Marco Velasco",
    "resumen": "El organismo disciplinario de la FBF abrió un proceso sumario contra el estratega por un supuesto incidente ocurrido tras el partido entre Oriente Petrolero y Aurora.",
@@ -174,6 +195,13 @@
    "resumen": "El Gobierno, junto con el Órgano Legislativo, prevé evaluar en los primeros días de enero la posibilidad de dar continuidad al estado de excepción, cuya vigencia concluye este jueves 17… The post Gobierno prevé evaluar en enero la continuidad del estado de excepción y Paz espera que “no sea necesario” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-17T02:12:22+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261216/senado-sanciona-ley-inversiones",
+   "titulo": "Senado sanciona la Ley de Inversiones",
+   "resumen": "Pese a los cuestionamientos sobre la permanencia del Impuesto a las Grandes Fortunas (IGF), creado durante el Gobierno de Luis Arce, el Senado aprobó la noche de este miércoles la Ley de Inversiones sin incorporar modificaciones para eliminar ese tributo. “Se ha aprobado la ley en su estación en grande y en detalle. Por lo tanto, la misma es sancionada en este momento”, sostuvo el presidente de la Cámara Alta, Diego Ávila. Con la decisión de la…",
+   "fecha": "2026-12-17T02:09:57+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://erbol.com.bo/nacional/caso-cuoteos-encuesta-refleja-la-desconfianza-ciudadana-en-que-se-sancione-responsables",
@@ -3484,34 +3512,6 @@
    "titulo": "Familiares de las víctimas del vuelo 5342 piden al Congreso aprobar la ley sobre seguridad aérea",
    "resumen": "El proyecto ya superó al Senado, pero su avance en la Cámara depende del tratamiento del paquete de defensa al que fue incorporado",
    "fecha": "2026-12-15T19:27:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/oruro/oruro-joven-recupera-bebe-fue-vendida-tiktok_1797361808",
-   "titulo": "Oruro: una joven recupera a su bebé que fue vendida por TikTok",
-   "resumen": "La compradora ofreció a la madre hacerse cargo de su último mes de gestación y ayudarla a dar a luz, luego se quedó con la bebé, pero la madre intentó recuperar a su hija y se lo negaron. El caso fue denunciado en la Policía y se logró su rescate",
-   "fecha": "2026-12-15T19:10:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/farmacorp-amarket-farmacias-dr-osvaldo-llevan-domingos-ahorro-clientes-junto-yape_1797361470",
-   "titulo": "Farmacorp, Amarket y Farmacias Dr. Osvaldo llevan los “Domingos de ahorro” a sus clientes junto a Yape",
-   "resumen": "La campaña tendrá alcance nacional y estará vigente del 8 de noviembre de 2026, promoviendo el ahorro familiar y acceso a medicamentos a través de pagos digitales",
-   "fecha": "2026-12-15T19:04:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-defiende-los-creditos-internacionales-y-dice-que-es-la-unica-manera-de-salir-adelante/?utm_source=rss&utm_medium=rss&utm_campaign=paz-defiende-los-creditos-internacionales-y-dice-que-es-la-unica-manera-de-salir-adelante",
-   "titulo": "Paz defiende los créditos internacionales y dice que “es la única manera de salir adelante”",
-   "resumen": "El presidente del Estado, Rodrigo Paz, defendió la política de su Gobierno respecto a la adquisición de créditos internacionales y aseveró que “es la única manera de salir adelante”. En… The post Paz defiende los créditos internacionales y dice que “es la única manera de salir adelante” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-15T19:00:49+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/eeuu-debera-reabrir-la-loteria-de-visas-2027-cuando-podran-inscribirse-los-solicitantes/",
-   "titulo": "EEUU deberá reabrir la lotería de visas 2027: cuándo podrán inscribirse los solicitantes",
-   "resumen": "La resolución judicial establece nuevos plazos para el registro, incorpora los cambios en los requisitos y determina cuándo se conocerá quiénes podrán avanzar en el trámite migratorio",
-   "fecha": "2026-12-15T19:00:31+00:00",
    "medio": "Infobae"
   }
  ]
