@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:52:42.059600+00:00",
+ "actualizado": "2026-12-17T03:48:20.212112+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,69 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/emiten-orden-de-aprehension-contra-juez-acusada-de-liberar-a-presuntos-integrantes-del-pcc-LF25571749",
+   "titulo": "Emiten orden de aprehensión contra juez acusada de liberar a presuntos integrantes del PCC",
+   "resumen": "La Policía llegó al piso 13 del Palacio de Justicia de la capital cruceña pero la juez no estaba en su despacho",
+   "fecha": "2026-12-17T03:48:20.212112+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/lanzan-la-ley-de-protecci%C3%B3n-de-la-ni%C3%B1ez-y-adolescencia-en-situaci%C3%B3n-de-calle",
+   "titulo": "Lanzan la ley de protección de la niñez y adolescencia en situación de calle",
+   "resumen": "El Gobierno lanzó oficialmente la Ley 1798 de Prevención y Atención Intersectorial a Niñas, Niños y Adolescentes en Situación de Calle y en Riesgo a la Situación de Calle, que establece mecanismos de prevención, atención especializada y reintegración de esta población. El acto se desarrolló en la Casa Grande del Pueblo, con la participación de autoridades, organizaciones sociales e instituciones que trabajan en la defensa de los derechos de la…",
+   "fecha": "2026-12-17T03:38:01+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eju.tv/2026/12/dolar-baja-dos-centavos-y-se-cotiza-en-bs-1181/",
+   "titulo": "Dólar baja dos centavos y se cotiza en Bs 11,81",
+   "resumen": "",
+   "fecha": "2026-12-17T03:32:29+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/efectivos-de-umopar-secuestran-300-litros-de-acetato-de-etilo-en-santa-cruz/",
+   "titulo": "Efectivos de Umopar secuestran 300 litros de acetato de etilo en Santa Cruz",
+   "resumen": "",
+   "fecha": "2026-12-17T03:28:50+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/senado-preve-tratar-el-viernes-una-norma-para-la-reforma-de-la-constitucion/",
+   "titulo": "Senado prevé tratar el viernes una norma para la reforma de la Constitución",
+   "resumen": "",
+   "fecha": "2026-12-17T03:26:06+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/gustavo-florentin-debera-declarar-ante-el-tdd-por-la-denuncia-de-marco-velasco/",
+   "titulo": "Gustavo Florentín deberá declarar ante el TDD por la denuncia de Marco Velasco",
+   "resumen": "",
+   "fecha": "2026-12-17T03:21:26+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/senado-sanciona-sin-modificaciones-la-ley-de-inversiones-y-la-remite-para-promulgaci%C3%B3n",
+   "titulo": "Senado sanciona sin modificaciones la Ley de Inversiones y la remite para promulgación",
+   "resumen": "Pese a pedidos de modificar y ampliar los alcances de la Ley de Inversiones, el Senado sancionó este miércoles el proyecto de ley tal cual fue aprobado en la Cámara de Diputados. Con esa decisión, ahora corresponde la promulgación del presidente Rodrigo Paz. Durante la sesión, hubo tensión por los reclamos de facción de Libre del ala “tutista”, que decidió abstenerse porque demandaba puntos como la abrogación del Impuesto a las Grandes Fortunas,…",
+   "fecha": "2026-12-17T03:15:05+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jueza-carla-lorena-anez-no-existe-orden-libertad-brasilenos-siguen-detenidos_1797476677",
+   "titulo": "Jueza Carla Lorena Áñez: “No existe una orden de libertad, los brasileños siguen detenidos”",
+   "resumen": "La magistrada aseguró que los brasileños permanecen en Palmasola y que pretenden responsabilizarla por una detención preventiva que no fue ampliada por el Ministerio Público",
+   "fecha": "2026-12-17T03:04:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/diputados-debate-pge-2027-criticas-gasto-diferencias-gobierno_1797476403",
+   "titulo": "Diputados debaten el PGE 2027 entre críticas al gasto y diferencias con el Gobierno",
+   "resumen": "El ministro de Economía defendió los objetivos del presupuesto ante el pleno; mientras que legisladores de distintas fuerzas políticas cuestionaron las prioridades de asignación de recursos y reclamaron mayor inversión en áreas como educación.",
+   "fecha": "2026-12-17T03:00:03+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/politica/senado-sanciona-la-ley-de-inversiones-sin-tocar-el-igf-hay-criticas-por-mantener-politicas-de-evo-y-arce-BF25571918",
    "titulo": "Senado sanciona la Ley de Inversiones sin tocar el IGF; hay críticas por mantener “políticas de Evo y Arce”",
    "resumen": "Pese a las críticas en torno a mantener el Impuesto a las Grandes Fortunas (IGF), considerado un legado del Gobierno de Luis Arce, hubo una mayoría que aprob...",
@@ -27,6 +90,13 @@
    "resumen": "Los usuarios de 13 a 17 años recibirán ahora notificaciones tras 15 minutos de uso continuo de las aplicaciones",
    "fecha": "2026-12-17T02:52:42.059600+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-alista-observatorio-vigilar-crimen-organizado_1797475477",
+   "titulo": "Santa Cruz alista un observatorio para vigilar al crimen organizado",
+   "resumen": "Jorge Santiestevan indicó que los resultados iniciales de los acuerdos con el Gobierno nacional serán evaluados el 28 de diciembre, fecha en la que las partes volverán a reunirse para revisar el cumplimiento de los compromisos y los indicadores de criminalidad",
+   "fecha": "2026-12-17T02:44:37+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/el-senado-sanciona-la-ley-de-inversiones-sin-tocar-el-impuesto-a-las-grandes-fortunas-y-la-remite-al-ejecutivo/?utm_source=rss&utm_medium=rss&utm_campaign=el-senado-sanciona-la-ley-de-inversiones-sin-tocar-el-impuesto-a-las-grandes-fortunas-y-la-remite-al-ejecutivo",
@@ -3443,76 +3513,6 @@
    "resumen": "La autoridad de seguridad recibió diez reportes de sobrecalentamiento y fuego, uno de ellos relacionado con una quemadura leve. La compañía ofrece unidades nuevas sin costo a quienes cumplan con el procedimiento establecido",
    "fecha": "2026-12-15T18:28:09+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/lluvias-provocan-grandes-crecidas-tres-rios-santa-cruz-searpi-pide-extremar-precauciones_1797358688",
-   "titulo": "Lluvias provocan grandes crecidas en tres ríos de Santa Cruz y el Searpi pide extremar precauciones",
-   "resumen": "Las precipitaciones registradas durante la noche del lunes y la mañana de este martes provocaron grandes crecidas en los ríos Surutú, Yapacaní e Ichilo, además de incrementos en los niveles del Piraí y Chané. El Searpi mantiene un monitoreo permanente ante la persistencia de las lluvias y recomienda a la población que habita y trabaja en las riberas tomar medidas de precaución.",
-   "fecha": "2026-12-15T18:18:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/la-familia-de-brian-thompson-pidio-cadena-perpetua-para-luigi-mangione-por-el-homicidio/",
-   "titulo": "La familia de Brian Thompson pidió cadena perpetua para Luigi Mangione por el homicidio",
-   "resumen": "Los allegados del ejecutivo de UnitedHealthcare presentaron cartas ante el tribunal federal antes de la audiencia de pena, donde describieron el impacto de su muerte y cuestionaron la celebración pública del ataque",
-   "fecha": "2026-12-15T18:14:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/solo-partido-polemica-ano-porfidio-serrano-dirigira-ida-indirecto_1797357859",
-   "titulo": "Con solo un partido (con polémica) en el año, Porfidio Serrano dirigirá la ida del indirecto",
-   "resumen": "El juez designado estuvo en el lance entre San Antonio y Guabirá del 7 de febrero de 2026 por el Torneo Amistoso. El club de Montero le abrió proceso porque en tiempo reglamentario no cobró al menos tres penales. Mineros y ABB jugarán este miércoles (19.00) en Potosí.",
-   "fecha": "2026-12-15T18:04:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/condenaron-a-cuatro-hombres-por-el-secuestro-y-asesinato-de-un-hombre-desaparecido-en-filadelfia-desde-2006/",
-   "titulo": "Condenaron a cuatro hombres por el secuestro y asesinato de un hombre desaparecido en Filadelfia desde 2006",
-   "resumen": "Veredicto federal cerró expediente abierto durante casi dos décadas, mientras acusados afrontan cadena perpetua obligatoria ante la justicia tras una investigación prolongada",
-   "fecha": "2026-12-15T18:03:04+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/galvez-abre-puerta-otro-estado-excepcion-2027-si-persisten-bloqueos_1797357691",
-   "titulo": "Gálvez abre la puerta a otro estado de excepción en 2027 si persisten los bloqueos",
-   "resumen": "El Gobierno de Rodrigo Paz no cierra la posibilidad de recurrir nuevamente al estado de excepción en 2027 si persisten los conflictos sociales y las acciones que afecten los derechos de la población.",
-   "fecha": "2026-12-15T18:01:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/velasco-gestiona-apoyo-eeuu-inteligencia-crimen-organizado-no-podemos-permitir-miedo-apodere-nuestra-gente_1797357414",
-   "titulo": "Velasco gestiona apoyo de EEUU en inteligencia contra el crimen organizado: “No podemos permitir que el miedo se apodere de nuestra gente”",
-   "resumen": "El frustrado intento de secuestro del empresario Rafael Paz Aguilera generó una serie de pronunciamientos de autoridades departamentales y dirigentes cívicos de Santa Cruz, quienes demandaron acciones concretas contra la creciente criminalidad.",
-   "fecha": "2026-12-15T17:56:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261215/arce-patty-son-trasladados-instalaciones-del-fondo-indigena-inspeccion",
-   "titulo": "Arce y Patty son trasladados a instalaciones del Fondo Indígena para una inspección ocular",
-   "resumen": "El expresidente Luis Arce y la exdiputada Lidia Patty paticiparon este martes de una inspección técnica ocular, ordenada por la Fiscalía, en el marco de las investigaciones por el caso Fondo Indígena. El pasado 8 de diciembre, el viceministro de Transparencia, Yamil García, reveló que la exministra de Desarrollo Rural y Tierras, Nemesia Achacollo, ofertó propiedades por casi cuatro millones de dólares en la ciudad de Santa Cruz.",
-   "fecha": "2026-12-15T17:43:28+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/anuncian-construccion-132-viviendas-sociales-bs-40-millones-pavimentacion_1797356322",
-   "titulo": "Anuncian la construcción de 132 viviendas sociales y Bs 40 millones para pavimentación",
-   "resumen": "Durante una visita del presidente Rodrigo Paz a Warnes se entregó 88 casas y anunció nuevos proyectos de infraestructura. El alcalde Mario Cronenbold también informó sobre recursos para concluir e iluminar la autopista Santa Cruz-Warnes.",
-   "fecha": "2026-12-15T17:38:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/santa-cruz-no-puede-ser-presa-de-mafias-paz-remarca-lucha-contra-el-crimen-organizado-EB25537627",
-   "titulo": "“Santa Cruz no puede ser presa de mafias”: Paz remarca lucha contra el crimen organizado",
-   "resumen": "“Si quieres inversiones, si quieres seriedad, empleo, industrias que se instale en Bolivia, no solo la nacional, tenemos que garantizar que este un país libr...",
-   "fecha": "2026-12-15T17:37:51.890137+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/no-tenemos-ningun-dato-gobierno-investiga-los-moviles-del-atentado-a-empresario-cruceno-en-el-urubo-GB25537405",
-   "titulo": "“No tenemos ningún dato”: Gobierno investiga los móviles del atentado a empresario cruceño en el Urubó",
-   "resumen": "El ministro de Gobierno señaló que el caso está en investigación y confirmó una reunión con la institucionalidad cruceña para analizar el escenario de violen...",
-   "fecha": "2026-12-15T17:37:51.890137+00:00",
-   "medio": "Unitel"
   }
  ]
 }
