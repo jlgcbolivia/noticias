@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T03:48:20.212112+00:00",
+ "actualizado": "2026-12-17T04:53:52.899507+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,24 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/17/loteria-powerball-ganadores-del-16-de-diciembre-de-2026/",
+   "titulo": "Lotería Powerball: ganadores del 16 de diciembre de 2026",
+   "resumen": "Esta lotería estadounidense lleva a cabo tres sorteos a la semana, los lunes, miércoles y sábados, en los que puedes ganar varios millones de dólares",
+   "fecha": "2026-12-17T04:31:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/fenece-el-estado-de-excepci%C3%B3n-y-el-gobierno-prev%C3%A9-evaluar-el-pr%C3%B3ximo-a%C3%B1o-si-retomar%C3%A1-esa",
+   "titulo": "Fenece el estado de excepción y el Gobierno prevé evaluar el próximo año si retomará esa medida",
+   "resumen": "Ante la conclusión del estado de excepción este 17 de diciembre, el Ministerio de Defensa informó que el próximo año, posiblemente en enero, se volverá a evaluar si se retoma esta medida adoptada por el Gobierno para evitar los bloqueos. “Vamos a evaluar probablemente en los primeros días de enero, en conjunto con los parlamentarios, la posibilidad de continuar con un Estado que ha sido positivo desde el punto de vista de la seguridad de los…",
+   "fecha": "2026-12-17T04:15:38+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/emiten-orden-de-aprehension-contra-juez-acusada-de-liberar-a-presuntos-integrantes-del-pcc-LF25571749",
    "titulo": "Emiten orden de aprehensión contra juez acusada de liberar a presuntos integrantes del PCC",
@@ -3499,20 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-15T18:43:37+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-pide-extremar-medidas-seguridad-personal-lluvias-santa-cruz_1797359504",
-   "titulo": "Alcaldía pide extremar medidas de seguridad personal ante las lluvias en Santa Cruz",
-   "resumen": "El Departamento de Emergencia Municipal recomendó a la población evitar permanecer debajo de árboles frondosos, gigantografías y estructuras inestables durante las precipitaciones. Asimismo, instó a los trabajadores de la construcción a utilizar equipos de protección personal y activó el monitoreo en sectores del río Piraí.",
-   "fecha": "2026-12-15T18:32:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/15/retiran-del-mercado-mas-de-101000-baterias-externas-por-riesgo-de-incendio-que-modelos-estan-afectados-y-como-obtener-un-reemplazo/",
-   "titulo": "Retiran del mercado más de 101.000 baterías externas por riesgo de incendio: qué modelos están afectados y cómo obtener un reemplazo",
-   "resumen": "La autoridad de seguridad recibió diez reportes de sobrecalentamiento y fuego, uno de ellos relacionado con una quemadura leve. La compañía ofrece unidades nuevas sin costo a quienes cumplan con el procedimiento establecido",
-   "fecha": "2026-12-15T18:28:09+00:00",
-   "medio": "Infobae"
   }
  ]
 }
