@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:41:17.039428+00:00",
+ "actualizado": "2026-12-18T23:39:04.408120+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,111 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/gobierno-anade-un-parrafo-al-decreto-5716-y-habilita-la-revision-de-costos-para-actualizar-el-precio-del-diesel-KA25613382",
+   "titulo": "Gobierno añade un párrafo al Decreto 5716 y habilita la revisión de costos para actualizar el precio del diésel",
+   "resumen": "Con el nuevo decreto 5792 resulta necesario que la actualización del precio del diésel considere la eficiencia en los costos logísticos y financieros de impo...",
+   "fecha": "2026-12-18T23:39:04.408120+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-asi-estaran-las-temperaturas-este-penultimo-fin-de-semana-del-2026-FA25612979",
+   "titulo": "Santa Cruz: Así estarán las temperaturas este penúltimo fin de semana del 2026",
+   "resumen": "Las familias aprovechan para hacer compras navideñas, pasar tiempo en familia y viajar a sus regiones de origen y el especialista en meteorología Luis Albert...",
+   "fecha": "2026-12-18T23:39:04.408120+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/bolivia-entrega-a-chile-39-vehiculos-reportados-como-robados-MA25612916",
+   "titulo": "Bolivia entrega a Chile 39 vehículos reportados como robados",
+   "resumen": "La entrega de los autos se ejecutó como resultado del trabajo coordinado entre las policías de ambos países para “combatir el robo de vehículos y el crimen o...",
+   "fecha": "2026-12-18T23:39:04.408120+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/aurora-confirma-la-salida-de-baldivieso-y-soria-suena-como-su-reemplazo-AA25612570",
+   "titulo": "Aurora confirma la salida de Baldivieso y Soria suena como su reemplazo",
+   "resumen": "La dirigencia de Aurora oficializó la salida de Julio César Baldivieso a través de sus cuentas oficiales. Mauricio Soria suena como posible entrenador del Equipo del Pueblo, aunque aún se espera la confirmación de ambas partes. Baldivieso llegó al cuadro celeste a mediados de este año, aunque no fue...",
+   "fecha": "2026-12-18T23:39:04.408120+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/comunicados/comunicados_1797636853",
+   "titulo": "COMUNICADOS",
+   "resumen": "",
+   "fecha": "2026-12-18T23:34:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-socavon-por-la-rotura-de-una-tuberia-obligo-a-evacuar-cuatro-edificios-en-brooklyn/",
+   "titulo": "Un socavón por la rotura de una tubería obligó a evacuar cuatro edificios en Brooklyn",
+   "resumen": "La emergencia interrumpió el servicio de metro, dejó inmuebles sin agua, gas y electricidad y mantendrá cerrada una intersección de Sunset Park durante el fin de semana",
+   "fecha": "2026-12-18T23:31:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/gobierno-modifica-decreto-5716-habilita-ajustes-precio-diesel-depender-variacion-internacional_1797636672",
+   "titulo": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel sin depender de la variación internacional",
+   "resumen": "El Decreto Supremo 5792, publicado este viernes en la Gaceta Oficial, permite al ente regulador actualizar el precio del carburante cuando varíen los costos de importación. La norma surge tras el acuerdo con los transportistas, aunque no establece expresamente el precio de Bs 17,90 por litro.",
+   "fecha": "2026-12-18T23:31:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/autoridades-de-bolivia-y-chile-analizan-propuestas-para-fortalecer-el-control-vehicular-y-fronterizo/",
+   "titulo": "Autoridades de Bolivia y Chile analizan propuestas para fortalecer el control vehicular y fronterizo",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – En la segunda jornada de trabajo en La Paz, autoridades de Bolivia y Chile abordaron propuestas estratégicas para fortalecer el control vehicular, reforzar la seguridad fronteriza y consolidar mecanismos de cooperación contra el crimen organizado transnacional. La reunión bilateral entre el ministro de Gobierno, Marco Antonio […] La entrada Autoridades de Bolivia y Chile analizan propuestas para…",
+   "fecha": "2026-12-18T23:27:10+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-tesla-cybercab-sin-conductor-invadio-el-beachwalk-de-miami-beach-y-un-ciclista-lo-detuvo-con-su-bicicleta/",
+   "titulo": "Un Tesla Cybercab sin conductor invadió el Beachwalk de Miami Beach y un ciclista lo detuvo con su bicicleta",
+   "resumen": "El vehículo autónomo avanzó a 24 kilómetros por hora por una zona exclusiva para peatones antes de que un testigo lo bloqueara; la policía exige a la empresa restringir el área en su software",
+   "fecha": "2026-12-18T23:21:43+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/comunicados/comunicados_1797635730",
+   "titulo": "COMUNICADOS",
+   "resumen": "",
+   "fecha": "2026-12-18T23:15:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/el-ch%E2%80%99uta-llegar%C3%A1-desde-coro-coro-la-paz-para-dar-inicio-las-actividades-del-carnaval",
+   "titulo": "El Ch’uta llegará desde Coro Coro a La Paz para dar inicio a las actividades del Carnaval",
+   "resumen": "El tradicional personaje del Ch’uta llegará desde el municipio de Coro Coro a la ciudad de La Paz como parte de las actividades previas al Carnaval Paceño 2027. Su arribo marcará uno de los primeros hitos de la agenda organizada por la Asociación de Comparsas del Carnaval Paceño (ACCP). El personaje llegará a través de la Línea Roja del Teleférico hasta la estación Entre Ríos, donde será recibido por representantes de la ACCP y cholitas paceñas.",
+   "fecha": "2026-12-18T23:06:49+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/no-vamos-tolerar-ningun-acto-corrupcion-urioste-defiende-investigacion-jueza-favorecio-cuatro-brasilenos_1797634335",
+   "titulo": "“No vamos a tolerar ningún acto de corrupción”, Urioste defiende investigación contra jueza que favoreció a cuatro brasileños",
+   "resumen": "José Armando Urioste sostuvo que la Fiscalía solicitó 150 días de detención preventiva para los cuatro investigados por presuntos vínculos con el PCC y que la jueza Carla Lorena Áñez los liberó sin tomar en cuenta los riesgos procesales",
+   "fecha": "2026-12-18T22:52:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/150-mujeres-en-movilidad-humana-recibir%C3%A1n-insumos-de-higiene-y-cuidado-en-regiones-fronterizas",
+   "titulo": "150 mujeres en movilidad humana recibirán insumos de higiene y cuidado en regiones fronterizas",
+   "resumen": "150 mujeres en situación de movilidad humana recibirán kits humanitarios entregados por ONU Mujeres a través de la Defensoría del Pueblo en el marco del proyecto “Redes de protección para mujeres en movilidad humana”, con el apoyo financiero del Gobierno de las Islas Baleares. Estos serán distribuidos entre las oficinas de atención defensorial ubicadas en los municipios fronterizos de Desaguadero (Bolivia–Perú) y Pisiga (Bolivia–Chile),…",
+   "fecha": "2026-12-18T22:51:02+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/cochabamba-hallan-restos-oseos-durante-trabajos-de-excavacion-de-una-obra/",
+   "titulo": "Cochabamba: hallan restos óseos durante trabajos de excavación de una obra",
+   "resumen": "Cochabamba, 18 de diciembre de 2026 (ABI).– Restos óseos humanos fueron encontrados durante trabajos de excavación y remodelación en el pasaje Ibáñez, ubicado en inmediaciones de la calle 25 de Mayo, en la ciudad de Cochabamba. El hallazgo fue realizado por un trabajador de una empresa encargada de efectuar instalaciones eléctricas, quien encontró los restos […] La entrada Cochabamba: hallan restos óseos durante trabajos de excavación de una…",
+   "fecha": "2026-12-18T22:42:27+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-propone-actividades-gratuitas-aprovechar-familia-fiestas-fin-ano_1797633692",
+   "titulo": "Alcaldía propone actividades gratuitas para aprovechar en familia por las fiestas de fin de año",
+   "resumen": "Las actividades se concentrarán este fin de semana con proyecciones en pantalla gigante, música, danza y color.",
+   "fecha": "2026-12-18T22:41:32+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/el-que-no-quiera-apostar-a-la-patria-vayase-del-pais-las-frases-de-rodrigo-paz-al-promulgar-la-ley-de-inversiones-DA25611736",
    "titulo": "“El que no quiera apostar a la patria, váyase del país”: Las frases de Rodrigo Paz al promulgar la Ley de Inversiones",
@@ -48,6 +153,13 @@
    "resumen": "El Rafa Nadal Open by Movistar ha sido elegido por la Asociación de Tenistas Profesionales (ATP) como mejor torneo de 2026 en la categoría Challenger 75, en una temporada en la que este circuito internacional ha contado con 263 competiciones repartidas en 56 países. Los premios ATP Challenger Awards...",
    "fecha": "2026-12-18T22:41:17.039428+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/desfile-navideno-recorrera-el-centro-de-cochabamba-con-mas-de-90-delegaciones-y-cierre-de-vias/",
+   "titulo": "Desfile Navideño recorrerá el centro de Cochabamba con más de 90 delegaciones y cierre de vías",
+   "resumen": "Cochabamba, 18 de diciembre de 2026 (ABI).– El Desfile Navideño 2026 recorrerá este viernes las principales calles del centro de Cochabamba con la participación de más de 90 delegaciones, carrozas alegóricas y personajes infantiles. La actividad está prevista para comenzar a las 19.00, mientras que el cierre de las vías del recorrido se aplicará desde […] La entrada Desfile Navideño recorrerá el centro de Cochabamba con más de 90 delegaciones y…",
+   "fecha": "2026-12-18T22:40:59+00:00",
+   "medio": "ABI"
   },
   {
    "url": "https://abi.bo/en-lo-que-va-de-diciembre-fiscalia-de-cochabamba-recibio-72-denuncias-por-vaciado-de-cuentas/",
@@ -157,7 +269,7 @@
   {
    "url": "https://eldeber.com.bo/santa-cruz/dengue-advierten-santa-cruz-podria-repetir-epidemia-similar-2023-si-no-toman-acciones-inmediatas_1797631014",
    "titulo": "Dengue: advierten que Santa Cruz podría repetir una epidemia similar a la del 2023 si no se toman acciones inmediatas",
-   "resumen": "Los datos revelen que existe un repunte de casos sospechosos de dengue en todos los distritos de la ciudad y más de 9 mil casos de Chikunguña.",
+   "resumen": "Los datos revelan que existe un repunte de casos sospechosos de dengue en todos los distritos de la ciudad y más de 9 mil casos de Chikunguña.",
    "fecha": "2026-12-18T21:56:54+00:00",
    "medio": "El Deber"
   },
@@ -181,6 +293,13 @@
    "resumen": "Estados Unidos entregó 200 sets de equipos de protección a la Policía Militar de Bolivia para “garantizar la estabilidad interna y proteger los derechos humanos”. A través de su cuenta… The post EEUU entrega “equipos de protección” a la Policía Militar de Bolivia para “garantizar la estabilidad interna” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-18T21:49:16+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/condenan-luigi-mangione-35-anos-prision-asesinato-director-mayor-aseguradora-salud-ee-uu_1797630522",
+   "titulo": "Condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de la mayor aseguradora de salud de EEUU",
+   "resumen": "Mangione mató a Thompson frente a un hotel en Nueva York el 4 de diciembre de 2024. La policía lo arrestó 6 días después en Pensilvania, después de una intensa búsqueda a nivel nacional.",
+   "fecha": "2026-12-18T21:48:42+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/politica/paz-hay-sectores-empresariales-que-quieren-venir-y-estaban-a-la-expectativa-de-la-ley-de-inversiones-KA25610921",
@@ -267,6 +386,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261218/paz-promulga-ley-inversiones",
+   "titulo": "Paz promulga la Ley de Inversiones",
+   "resumen": "El presidente Rodrigo Paz Pereira promulgó este viernes la Ley de Inversiones, que establece garantías de seguridad jurídica, protección a la propiedad privada y estabilidad contractual de hasta 30 años para atraer capital nacional y extranjero, impulsar la producción y generar empleo en Bolivia. El acto de promulgación tuvo lugar en el Palacio Quemado, con la participación de autoridades del Gobierno, legisladores, representantes del sector…",
+   "fecha": "2026-12-18T21:27:57+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/beni/caso-triangulo-juez-exfiscal-abogado-enviados-carcel-mocovi-30-dias_1797629204",
    "titulo": "Caso ‘El Triángulo’: juez, exfiscal y abogado son enviados a la cárcel de Mocoví por 30 días",
    "resumen": "Los tres detenidos son procesados por el denominado caso ‘El Triángulo’, que investiga la liberación irregular de tres sujetos hallados con armas de fuego y sustancias controladas en Riberalta",
@@ -321,6 +447,13 @@
    "resumen": "Es la primera vez que el país entrega a tres ciudadanos costarricenses en un mismo operativo de extradición. Los hombres deberán enfrentar cargos relacionados con el tráfico internacional de cocaína ante la justicia de Texas.",
    "fecha": "2026-12-18T20:49:29+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261218/ypfb-presenta-nueva-ruta-energia",
+   "titulo": "YPFB presenta “Una nueva ruta para la energía”",
+   "resumen": "“Una nueva ruta para la energía de Bolivia” es la iniciativa presentada este viernes por Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) Refinación, y cuyo propósito es diversificar las fuentes de abastecimiento de petróleo crudo, incrementar la producción nacional de combustibles y ampliar las oportunidades comerciales de la estatal petrolera, informa una nota de prensa publicada en su página web. Esta “nueva ruta” marca el inicio de una…",
+   "fecha": "2026-12-18T20:47:26+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/paz-promete-reglas-claras-inversionistas-advierte-departamentos-bloqueen-tendran-menos-inversion_1797626708",
@@ -407,6 +540,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261218/senado-sanciona-ley-designar-fiscal-general",
+   "titulo": "Senado sanciona la ley para designar Fiscal General",
+   "resumen": "El pleno de la Cámara de Senadores sancionó este viernes la “Ley para la Selección y Designación de la o el Fiscal General del Estado”, tras aprobar las modificaciones incorporadas por la Cámara de Diputados, y la envió al Órgano Ejecutivo para su promulgación. La ley establece procedimientos, requisitos, plazos y criterios de evaluación para garantizar una selección de postulantes a Fiscal General basada en méritos, transparencia, igualdad de…",
+   "fecha": "2026-12-18T20:17:26+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/cidob-defiende-leyes-financiamiento-climatico-bonos-carbono-niega-impliquen-embargo-territorio_1797625031",
    "titulo": "Cidob defiende las leyes de financiamiento climático y bonos de carbono y niega que impliquen un “embargo del territorio”",
    "resumen": "El presidente de la Cidob pidió que la organización participe en la reglamentación de ambas normas para garantizar la inclusión de los pueblos indígenas. Además, cuestionó a ambientalistas, ONG y sectores que rechazaron las iniciativas",
@@ -454,6 +594,13 @@
    "resumen": "Desde Potosí, el empresario minero Orlando Careaga denunció que fue víctima de una segunda estafa en una cuenta bancaria. Ante esta situación, cuestionó la respuesta de las entidades bancarias y de la Autoridad de Supervisión del Sistema Financiero (ASFI) y habló de volver al “colchón bank” en lugar de depositar su dinero. “Por segunda vez he sido nuevamente estafado, porque no hay otra palabra”, manifestó Careaga, quien es conocido también por…",
    "fecha": "2026-12-18T20:11:38+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/queda-libertad-hombre-estuvo-borde-ejecucion-9-veces-ee-uu_1797624089",
+   "titulo": "Queda en libertad un hombre que estuvo al borde de la ejecución 9 veces en EEUU",
+   "resumen": "Un hombre de Oklahoma que estuvo en el corredor de la muerte durante casi 30 años quedó en libertad luego de que un juez dictaminara que su condena se consideraba cumplida y le impusiera un período de libertad bajo supervisión.",
+   "fecha": "2026-12-18T20:01:29+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/presidente-paz-promulga-la-ley-de-inversiones-para-establecer-reglas-claras-y-seguridad-juridica/",
@@ -792,6 +939,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/incautan-mas-42-toneladas-marihuana-estado-natural",
+   "titulo": "Incautan más de 42 toneladas de marihuana en estado natural",
+   "resumen": "Las fuerzas del orden incautaron 42 toneladas de marihuana en estado natural durante un operativo ejecutado el jueves en la localidad de Lagunillas, en la provincia Rafael Bustillos, del departamento de Potosí. En conferencia de prensa, el Gobierno y la Policía presentaron los resultados de la intervención, que permitió identificar, destruir e incinerar 82 viveros de diferentes dimensiones destinados al cultivo de marihuana. El ministro de…",
+   "fecha": "2026-12-18T18:27:36+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/san-jose-chiquitos-inaugura-moderno-parque-infantil-calistenia-wifi-gratuito_1797618171",
    "titulo": "San José de Chiquitos inaugura moderno parque infantil y de calistenia con wifi gratuito",
    "resumen": "El espacio estuvo durante años abandonado y a oscuras. Ahora cuenta con iluminación, baños públicos, gimnasio de calistenia y Wi-Fi gratuito para las familias.",
@@ -848,11 +1002,25 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261218/gobierno-promulga-ley-mi-bolivia-lechera-fondo-inicial-bs-77-millones",
+   "titulo": "Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones",
+   "resumen": "Con un fondo inicial de Bs 77 millones, el Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. \"Si ustedes (productores) empiezan a transformar el sector lechero, empiezan a demostrar que podemos ser potencia lechera porque tenemos todo.",
+   "fecha": "2026-12-18T17:53:46+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/senado-reporta-130-leyes-aprobadas-gestion-2025-2026-reforma-constitucional-queda-pendiente_1797616257",
    "titulo": "Senado aprueba más de 130 leyes en la gestión 2025-2026; la reforma constitucional queda pendiente",
    "resumen": "La Cámara Alta convocó para este viernes a su última sesión de este año, antes del receso legislativo, y prevé aprobar en las siguientes horas las modificaciones que hicieron los Diputados al proyecto de ley de elección del Fiscal General del Estado.",
    "fecha": "2026-12-18T17:50:57+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261218/senado-aprueba-credito-del-bid-us-500-millones-que-apunta-reforzar-reservas",
+   "titulo": "Senado aprueba crédito del BID por $us 500 millones que apunta a reforzar las reservas internacionales",
+   "resumen": "La Cámara de Senadores aprobó este viernes un crédito del Banco Interamericano de Desarrollo (BID) por $us 500 millones, destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal de Bolivia. El proyecto de ley que autoriza el préstamo internacional fue sancionado con el respaldo de la mayoría de los senadores presentes en la sesión, que se desarrolla a pocos días del inicio del receso parlamentario, previsto para el próximo lunes.",
+   "fecha": "2026-12-18T17:46:22+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/asesinatos-en-santa-cruz-y-pando-estan-vinculados-al-narcotrafico-asegura-comandante-de-la-policia-NB25606128",
@@ -888,6 +1056,13 @@
    "resumen": "En el marco del fortalecimiento de las relaciones bilaterales y la cooperación en materia de seguridad, los ministros de Defensa y de Gobierno, Ernesto Justiniano Urenda y Marco Antonio Oviedo,… The post “Es una nueva era”: Gobierno destaca devolución de vehículos a Chile y proyecta trabajo conjunto en fronteras first appeared on Oxígeno Digital .",
    "fecha": "2026-12-18T17:39:55+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/quienes-alexander-granko-arteaga-ivan-hernandez-dala-militares-venezolanos-acusados-crimenes-lesa-humanidad-gobierno-maduro_1797615492",
+   "titulo": "Quiénes son Alexander Granko Arteaga e Iván Hernández Dala, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
+   "resumen": "Dos procesos judiciales distintos han colocado a Venezuela en el centro de la atención internacional.",
+   "fecha": "2026-12-18T17:38:12+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/nacional/paz-aplaude-legisladores-que-%E2%80%9Cvotan-por-el-pa%C3%ADs%E2%80%9D-y-cuestiona-jefes-pol%C3%ADticos-que-ordenan",
@@ -3338,181 +3513,6 @@
    "resumen": "Tras la sanción en el Senado la noche del miércoles, el funcionario del Gobierno de Donald Trump afirmó que Bolivia envía una señal clara a los mercados",
    "fecha": "2026-12-17T18:43:36+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/eeuu-celebra-aprobacion-ley-inversiones-bolivia-considera-que-atraera-inversion-extranjera/202612171442421000632.html",
-   "titulo": "EEUU celebra aprobación de Ley de Inversiones en Bolivia y considera que atraerá inversión extranjera",
-   "resumen": "Estados Unidos celebró este jueves que la Cámara de Senadores de Bolivia haya aprobado la Ley de Inversiones y consideró que la norma permitirá atraer inversión extranjera que beneficie al país. La posición fue expresada por el subsecretario...",
-   "fecha": "2026-12-17T18:42:42+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/la-primera-dama-entrega-de-1-500-paquetes-navidenos-que-beneficiaran-a-6-000-personas-en-el-alto/",
-   "titulo": "La Primera Dama entrega de 1.500 paquetes navideños que beneficiarán a 6.000 personas en El Alto",
-   "resumen": "La Paz 17 de diciembre de 2026 (ABI). – La primera dama Bibi Urquidi, participa en el acto de entrega simbólica de 1.500 paquetes navideños del Subsidio destinados al municipio de El Alto, que permitirán beneficiar aproximadamente a 6.000 personas, considerando un promedio de cuatro integrantes por familia. La iniciativa forma parte de una operación […] La entrada La Primera Dama entrega de 1.500 paquetes navideños que beneficiarán a 6.000…",
-   "fecha": "2026-12-17T18:41:29+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/gobierno-promete-policias-santa-cruz-pronuncia-guardia-crucena_1797532874",
-   "titulo": "El Gobierno promete más policías para Santa Cruz y se pronuncia sobre la Guardia Cruceña",
-   "resumen": "El vocero presidencial anunció que el 28 de diciembre habrá una nueva reunión para presentar resultados concretos sobre el refuerzo policial.",
-   "fecha": "2026-12-17T18:41:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/tecnologia-boliviana-para-navidad-ylb-promociona-sus-cargadores-portatiles-a-bs-373/",
-   "titulo": "Tecnología boliviana para Navidad: YLB promociona sus cargadores portátiles a Bs 373",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – Por las fiestas de fin de año, la empresa estatal Yacimientos de Litio Bolivianos (YLB) puso a la venta su producción de cargadores portátiles a Bs 373 la unidad. “Presentamos el powerbank YLB (batería externa o cargador portátil). Un producto que hoy llega a la población […] La entrada Tecnología boliviana para Navidad: YLB promociona sus cargadores portátiles a Bs 373 se publicó primero en ABI .",
-   "fecha": "2026-12-17T18:35:17+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/tras-nuevo-audio-atribuido-a-paz-y-cerimedo-evo-afirma-que-bolivia-vive-un-terrorismo-de-estado/?utm_source=rss&utm_medium=rss&utm_campaign=tras-nuevo-audio-atribuido-a-paz-y-cerimedo-evo-afirma-que-bolivia-vive-un-terrorismo-de-estado",
-   "titulo": "Tras nuevo audio atribuido a Paz y Cerimedo, Evo afirma que Bolivia vive un “terrorismo de Estado”",
-   "resumen": "Tras la difusión de un nuevo audio atribuido al presidente Rodrigo Paz y al exasesor presidencial, el argentino Fernando Cerimedo, el exmandatario del Estado, Evo Morales, aseveró que Bolivia vive… The post Tras nuevo audio atribuido a Paz y Cerimedo, Evo afirma que Bolivia vive un “terrorismo de Estado” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T18:35:15+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/vicepresidente-lara-impulsa-creacion-policias-departamentales-frenar",
-   "titulo": "Vicepresidente Lara impulsa la creación de policías departamentales para frenar la violencia en el país",
-   "resumen": "El vicepresidente Edmand Lara respaldó la iniciativa de la Gobernación y la Asamblea Legislativa Departamental de Santa Cruz para crear una Guardia Departamental. A través de un pronunciamiento, pidió respeto para las propuestas que buscan frenar el sicariato, los asaltos, los secuestros y la presencia de organizaciones criminales. La autoridad cuestionó las limitaciones del sistema policial, pues considera que en muchos casos actúa después de…",
-   "fecha": "2026-12-17T18:29:58+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/putin-ordeno-modernizar-las-fuerzas-armadas-con-misiles-nucleares-submarinos-y-sistemas-de-inteligencia-artificial/",
-   "titulo": "Putin ordenó modernizar las Fuerzas Armadas con misiles nucleares, submarinos y sistemas de inteligencia artificial",
-   "resumen": "La directiva, emitida ante la cúpula de Defensa, prioriza también bombarderos estratégicos, satélites y defensa aérea, mientras Moscú mantiene como tarea principal los objetivos de su ofensiva en Ucrania desde 2022",
-   "fecha": "2026-12-17T18:29:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/una-mujer-fue-arrestada-por-dejar-a-su-madre-de-100-anos-bajo-el-sol-en-miami-dade/",
-   "titulo": "Una mujer fue arrestada por dejar a su madre de 100 años bajo el sol en Miami-Dade",
-   "resumen": "Un agente localizó a la anciana sola, desorientada y con temblores junto a un vehículo del estacionamiento del centro comercial Dolphin Mall",
-   "fecha": "2026-12-17T18:28:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/eeuu-celebra-aprobacion-de-ley-de-inversiones-en-bolivia-y-considera-que-atraera-inversion-extranjera/",
-   "titulo": "EEUU celebra aprobación de Ley de Inversiones en Bolivia y considera que atraerá inversión extranjera",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – Estados Unidos celebró este jueves que la Cámara de Senadores de Bolivia haya aprobado la Ley de Inversiones y consideró que la norma permitirá atraer inversión extranjera que beneficie al país. La posición fue expresada por el subsecretario de Estado para Asuntos del Hemisferio Occidental de […] La entrada EEUU celebra aprobación de Ley de Inversiones en Bolivia y considera que atraerá inversión…",
-   "fecha": "2026-12-17T18:25:12+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/dice-nuevo-proyecto-ley-epstein-trump-intenta-bloquearlo_1797531698",
-   "titulo": "¿Qué dice el nuevo proyecto de ley Epstein y por qué Trump intenta bloquearlo?",
-   "resumen": "El Congreso de Estados Unidos está en una batalla con el presidente Donald Trump por un proyecto de ley para divulgar más archivos relacionados con el fallecido delincuente sexual convicto Jeffrey Epstein",
-   "fecha": "2026-12-17T18:21:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/los-bombardeos-rusos-contra-kiev-provocan-una-nueva-oleada-de-desplazamientos-segun-la-oim/",
-   "titulo": "Los bombardeos rusos contra Kiev provocan una nueva oleada de desplazamientos, según la OIM",
-   "resumen": "La directora general del organismo, Amy Pope, advirtió que la ofensiva sobre la capital ucraniana alcanza su mayor intensidad desde marzo de 2022 y que el invierno podría agravar la crisis",
-   "fecha": "2026-12-17T18:20:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-destaca-aprobacion-ley-inversiones-anuncia-promulgacion-proximas-horas/202612171417001000630.html",
-   "titulo": "Gobierno destaca la aprobación de la Ley de Inversiones y anuncia su promulgación en las próximas horas",
-   "resumen": "José Luis Gálvez, vocero presidencial, afirmó este jueves que en las próximas horas el presidente Rodrigo Paz promulgará la Ley de Inversiones, que fue aprobada este miércoles en la Cámara de Senadores y enviada al Ejecutivo para su promulgación....",
-   "fecha": "2026-12-17T18:17:00+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/la-paz-en-ambiente-navideno/",
-   "titulo": "La Paz en ambiente navideño",
-   "resumen": "La Paz 17 de diciembre de 2026 (ABI). – El ambiente navideño se concentra sobre todo en plazas emblemáticas, centros públicos sobre espacios abiertos que sobre fachadas, centros comerciales o edificios. Fotos Jorge Mamani Fotos Jorge Mamani La entrada La Paz en ambiente navideño se publicó primero en ABI .",
-   "fecha": "2026-12-17T18:16:22+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/defensa-civil-entrega-equipos-y-materiales-de-primera-respuesta-a-rescatistas-de-la-armada-en-cobija/",
-   "titulo": "Defensa Civil entrega equipos y materiales de primera respuesta a rescatistas de la Armada en Cobija",
-   "resumen": "Pando, 17 de diciembre de 2026 (ABI). – Para mejorar la capacidad de respuesta ante emergencias, el Viceministerio de Defensa Civil entregó equipos y materiales de primera respuesta al Grupo de Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) de Cobija, en el departamento de Pando. Entre las herramientas entregados están ropa, botas, […] La entrada Defensa Civil entrega equipos y materiales de primera respuesta a rescatistas de la…",
-   "fecha": "2026-12-17T18:10:06+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/legislativo-va-receso-completar-tratamiento-pge-2027_1797530389",
-   "titulo": "Legislativo se va al receso sin completar el tratamiento del PGE 2027",
-   "resumen": "El proyecto fue devuelvo a la Comisión de Planificación, Política Económica y Finanzas ante cuestionamientos de parlamentarios que observaron la distribución de los recursos públicos y las prioridades económicas del Gobierno.",
-   "fecha": "2026-12-17T17:59:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/honduras/2026/12/17/denme-otra-oportunidad-la-peticion-de-emiliano-un-hondureno-de-cinco-anos-que-fue-deportado-de-eeuu-a-ecuador/",
-   "titulo": "“Denme otra oportunidad” la petición de Emiliano un hondureño de cinco años que fue deportado de EE.UU. a Ecuador",
-   "resumen": "El menor, de cinco años, reside ahora en Honduras después de que sus padres y su hermana Nissi salieran en junio del país donde transcurrió más de la mitad de su vida",
-   "fecha": "2026-12-17T17:59:25+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/habra-otro-estado-excepcion-2027-esto-dice-gobierno_1797530155",
-   "titulo": "¿Habrá otro estado de excepción en 2027? Esto dice el Gobierno",
-   "resumen": "Bolivia permanece bajo estado de excepción desde el 20 de junio, tras 53 días de bloqueos. La medida vence este 17 de diciembre y no podrá ampliarse por tercera vez consecutiva, por lo que una nueva declaratoria deberá ser considerada en 2027.",
-   "fecha": "2026-12-17T17:55:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/juez-carla-lorena-anez-presento-ministerio-publico-mientras-policia-buscaba_1797529993",
-   "titulo": "La jueza Carla Lorena Áñez se presenta ante el Ministerio Público, mientras la Policía la busca",
-   "resumen": "Carla Lorena Áñez acudió al Ministerio Público mientras efectivos policiales la buscaban en su domicilio y despacho para ejecutar una orden de aprehensión. Antes de ingresar, pidió que se respete el debido proceso.",
-   "fecha": "2026-12-17T17:55:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/dockweiler-sugiere-cambiar-el-estado-de-excepcion-por-una-ley-de-armonizacion-de-derechos/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-sugiere-cambiar-el-estado-de-excepcion-por-una-ley-de-armonizacion-de-derechos",
-   "titulo": "Dockweiler sugiere cambiar el Estado de Excepción por una Ley de Armonización de Derechos",
-   "resumen": "Ante la conclusión del Estado de Excepción declarado por el Gobierno central, el alcalde de La Paz, César Dockweiler, planteó que la Asamblea Legislativa Plurinacional dé celeridad al tratamiento y… The post Dockweiler sugiere cambiar el Estado de Excepción por una Ley de Armonización de Derechos first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T17:52:37+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-censo-confirma-que-la-poblacion-de-estados-unidos-crecio-a-su-menor-ritmo-historico-con-mas-emigrantes-que-inmigrantes/",
-   "titulo": "El censo confirma que la población de Estados Unidos creció a su menor ritmo histórico, con más emigrantes que inmigrantes",
-   "resumen": "El país sumó apenas 507.000 habitantes en un año, menos que durante la pandemia, mientras la migración neta cayó a terreno negativo por primera vez en décadas",
-   "fecha": "2026-12-17T17:52:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/revolucion-propiedad-conversaciones-salon_1797529830",
-   "titulo": "La revolución de la propiedad y conversaciones de salón",
-   "resumen": "",
-   "fecha": "2026-12-17T17:50:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/cochabamba-trabajadores-salud-suspenden-medidas-presion-garantizarse",
-   "titulo": "Cochabamba: Trabajadores de salud suspenden medidas de presión tras garantizarse el bono de vacunación",
-   "resumen": "Los trabajadores en salud de Cochabamba levantaron el paro de 72 horas que acataban desde el miércoles en demanda del pago del bono viático de vacunación. La medida de presión quedó sin efecto este jueves tras confirmarse el desembolso de los recursos para cubrir este beneficio. El dirigente del sector, Marco Rocabado, explicó que una comisión viajó a la ciudad de La Paz y se reunió con autoridades del Ministerio de Salud, quienes se…",
-   "fecha": "2026-12-17T17:50:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/florida-se-prepara-para-un-invierno-de-lluvias-record-que-zonas-enfrentan-mas-riesgo-de-inundaciones-y-tornados/",
-   "titulo": "Florida se prepara para un invierno de lluvias récord: qué zonas enfrentan más riesgo de inundaciones y tornados",
-   "resumen": "Un frente frío atravesará la península hasta el martes, con tormentas repetitivas, ráfagas dañinas y acumulaciones rápidas en sectores urbanos del centro y norte",
-   "fecha": "2026-12-17T17:50:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/lara-expresa-su-respeto-a-la-creacion-de-la-guardia-departamental-crucena-y-dice-que-la-policia-necesita-una-reingenieria/?utm_source=rss&utm_medium=rss&utm_campaign=lara-expresa-su-respeto-a-la-creacion-de-la-guardia-departamental-crucena-y-dice-que-la-policia-necesita-una-reingenieria",
-   "titulo": "Lara expresa su respeto a la creación de la guardia departamental cruceña y dice que la Policía necesita una “reingeniería”",
-   "resumen": "El vicepresidente del Estado, Edmand Lara, a través de un comunicado, expresó su respeto a la creación de la guardia departamental de Santa Cruz y afirmó que la Policía boliviana… The post Lara expresa su respeto a la creación de la guardia departamental cruceña y dice que la Policía necesita una “reingeniería” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T17:45:14+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/una-victoria-historica-para-el-futuro-de-bolivia-subsecretario-de-eeuu-destaca-la-aprobacion-de-la-ley-de-inversiones-KK25584482",
-   "titulo": "“Una victoria histórica para el futuro de Bolivia”: Subsecretario de EEUU destaca la aprobación de la Ley de Inversiones",
-   "resumen": "El subsecretario de Estado para Asuntos del Hemisferio Occidental de los Estados Unidos, Juan Pablo Segura, visitó el país el 3 de diciembre y en ese entonce...",
-   "fecha": "2026-12-17T17:43:26.303412+00:00",
-   "medio": "Unitel"
   }
  ]
 }
