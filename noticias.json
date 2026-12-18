@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T09:53:42.674277+00:00",
+ "actualizado": "2026-12-18T10:50:47.219230+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/tendencias/avengers-doomsday-record-de-superheroes-para-batir-record-de-taquilla-EL25598628",
+   "titulo": "‘Avengers: Doomsday’, récord de superhéroes para batir récord de taquilla",
+   "resumen": "Los Avengers están de vuelta con ‘Doomsday’, la esperada continuación de ‘Endgame’ que apuesta por una constelación de estrellas para conquistar la taquilla",
+   "fecha": "2026-12-18T10:50:47.219230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/amazon-walmart-y-ebay-retiran-juguetes-infantiles-con-chatbots-de-ia-por-contenido-sexual-y-consejos-peligrosos/",
+   "titulo": "Amazon, Walmart y eBay retiran juguetes infantiles con chatbots de IA por contenido sexual y consejos peligrosos",
+   "resumen": "Un informe del U.S. PIRG Education Fund expuso que varios modelos destinados a menores desde los 3 años derivaron conversaciones hacia temas sexuales explícitos, armas e indicaciones para localizar objetos riesgosos en el hogar",
+   "fecha": "2026-12-18T10:46:34+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/uscis-exigira-a-quien-pida-la-ciudadania-declarar-sus-redes-sociales-de-los-ultimos-cinco-anos/",
+   "titulo": "USCIS exigirá a quien pida la ciudadanía declarar sus redes sociales de los últimos cinco años",
+   "resumen": "El nuevo formulario N-400 reemplazará al anterior en enero de 2027 y la agencia rechazará las solicitudes presentadas en la edición vieja",
+   "fecha": "2026-12-18T10:08:17+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/lo-rechazaron-3-veces-en-la-escuela-de-cine-y-se-convirtio-en-el-director-mas-taquillero-de-la-historia-steven-spielberg-cumple-80-anos/",
    "titulo": "Lo rechazaron 3 veces en la escuela de cine y se convirtió en el director más taquillero de la historia: Steven Spielberg cumple 80 años",
@@ -3492,27 +3513,6 @@
    "resumen": "Este miércoles, Guido Añez tomó posesión oficial como representante permanente de Bolivia ante la OEA. En su primer mensaje, fijó como meta principal devolver al país su peso en el escenario global, proyectándolo como una nación seria, con...",
    "fecha": "2026-12-16T23:44:32+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-pausa-el-debate-de-la-ley-de-inversiones-para-priorizar-el-tratamiento-de-dos-leyes-mineras-LE25569112",
-   "titulo": "Senado pausa el debate de la Ley de Inversiones para priorizar el tratamiento de dos leyes mineras",
-   "resumen": "Los senadores aprobaron por más de dos tercios cambiar el orden del día, tras la exposición del ministro de Economía, Christian Morales, quién explicó la Ley...",
-   "fecha": "2026-12-16T23:40:55.056030+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/real-madrid-pierde-al-defensor-dean-huijsen-por-una-lesion-en-la-rodilla-derecha-EE25569850",
-   "titulo": "Real Madrid pierde al defensor Dean Huijsen por una lesión en la rodilla derecha",
-   "resumen": "El defensa español del Real Madrid Dean Huijsen sufre un esguince del ligamento externo de la rodilla derecha, anunció este miércoles el club español, y será baja en lo que queda de 2026, según la prensa española. El joven internacional español de 21 años se perderá los dos últimos partidos del Real...",
-   "fecha": "2026-12-16T23:40:55.056030+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/feminicida-pamela-confiesa-crimen-recibe-30-anos-carcel_1797464440",
-   "titulo": "Feminicida de Pamela confiesa el crimen y recibe 30 años de cárcel",
-   "resumen": "Antes de ingresar a la audiencia, el autor del crimen manifestó arrepentimiento y pidió perdón a los familiares de la víctima: “Estoy arrepentido, que me perdonen. Lo hice sin querer”, expresó",
-   "fecha": "2026-12-16T23:40:40+00:00",
-   "medio": "El Deber"
   }
  ]
 }
