@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T17:42:43.170179+00:00",
+ "actualizado": "2026-12-18T18:54:15.703995+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,202 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-sanciona-ley-para-elegir-al-fiscal-general-del-estado-y-la-remite-al-ejecutivo-para-su-promulgacion-KB25608165",
+   "titulo": "Senado sanciona ley para elegir al Fiscal General del Estado y la remite al Ejecutivo para su promulgación",
+   "resumen": "En una primera instancia, la Cámara de Diputados aprobó el proyecto; sin embargo, incluyeron modificaciones que fueron aprobadas por la Cámara de Senadores",
+   "fecha": "2026-12-18T18:54:15.703995+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-aprueba-transferencia-excepcional-de-recursos-a-las-gobernaciones-para-prediarios-y-el-bono-de-vacunacion-GB25606110",
+   "titulo": "Senado aprueba transferencia excepcional de recursos a las gobernaciones para prediarios y el bono de vacunación",
+   "resumen": "Se trata de la Ley de transferencia excepcional de recursos a los gobiernos autónomos departamentales. El presidente de la Cámara de Senadores, Diego Ávila, ...",
+   "fecha": "2026-12-18T18:54:15.703995+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/brasilenos-y-bolivianos-estan-vinculados-en-el-ataque-armado-a-una-clinica-crucena-dice-la-policia-FB25607075",
+   "titulo": "Brasileños y bolivianos están vinculados en el ataque armado a una clínica cruceña, dice la Policía",
+   "resumen": "El comandante general de la Policía dijo aclaró que hasta el momento ya suman 26 los aprehendidos por el intento de liberar a Junior de Almeida",
+   "fecha": "2026-12-18T18:54:15.703995+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ypfb-cambia-su-modelo-de-negocio-importara-crudo-para-refinarlo-y-venderlo-en-el-pais-MB25605922",
+   "titulo": "YPFB cambia su modelo de negocio: importará crudo para refinarlo y venderlo en el país",
+   "resumen": "El presidente de la empresa estatal, Sebastián Daroca, calificó la medida como “un antes y un después” en la forma en que funcionaban las refinerías en Boliv...",
+   "fecha": "2026-12-18T18:54:15.703995+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-diaspora-politica-y-civil-boliviana-el-gran-tema-a-abordar-el-2027-IF25578202",
+   "titulo": "La diáspora política y civil boliviana, el gran tema a abordar el 2027",
+   "resumen": "",
+   "fecha": "2026-12-18T18:54:15.703995+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-promulga-ley-bolivia-lechera-fondo-inicial-bs-77-millones/202612181451531000690.html",
+   "titulo": "Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones",
+   "resumen": "Con un fondo inicial de Bs 77 millones, el Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. “Si ustedes...",
+   "fecha": "2026-12-18T18:51:53+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/florentin-rompe-silencio-rechaza-denuncia-podria-dejarlo-tres-anos-dirigir_1797619531",
+   "titulo": "Florentín rompe el silencio y rechaza la denuncia que podría dejarlo hasta tres años sin dirigir",
+   "resumen": "El entrenador paraguayo se pronunció tras ser denunciado ante el Tribunal de Disciplina Deportiva de la FBF por una supuesta agresión al exjugador de Oriente Petrolero Marco Velasco. El DT negó las acusaciones y expresó su preocupación por un posible intento de apartarlo del equipo. Su continuidad en el conjunto refinero todavía no está definida.",
+   "fecha": "2026-12-18T18:45:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/paz-promulga-la-ley-mi-bolivia-lechera/",
+   "titulo": "Paz promulga la ley “Mi Bolivia Lechera”",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. Fotos Oficina del Presidente Fotos Oficina del Presidente La entrada Paz promulga la ley “Mi Bolivia Lechera” se publicó primero en ABI .",
+   "fecha": "2026-12-18T18:43:46+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/anh-decomisa-mas-9300-litros-gasolina-operativos-chuquisaca-cochabamba/202612181442301000688.html",
+   "titulo": "ANH decomisa más de 9.300 litros de gasolina en operativos en Chuquisaca y Cochabamba",
+   "resumen": "La Agencia Nacional de Hidrocarburos (ANH), en coordinación con la Policía Boliviana y el Ministerio Público, decomisó más de 9.300 litros de gasolina en dos operativos realizados en los departamentos de Chuquisaca y Cochabamba, donde se...",
+   "fecha": "2026-12-18T18:42:30+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/chile-y-bolivia-fijan-agenda-de-trabajo-con-cuatro-puntos-en-materia-de-seguridad/",
+   "titulo": "Chile y Bolivia fijan agenda de trabajo con cuatro puntos en materia de seguridad",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Tras una reunión entre ministros del área de seguridad de Bolivia y Chile, realizada en La Paz, se determinó una agenda de trabajo basada en cuatro ejes para luchar de manera coordinada contra el crimen organizado. El ministro de Gobierno, Marco Antonio Oviedo, informó que, durante la […] La entrada Chile y Bolivia fijan agenda de trabajo con cuatro puntos en materia de seguridad se publicó primero en ABI .",
+   "fecha": "2026-12-18T18:37:13+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/incautan-mas-42-toneladas-marihuana-estado-natural/202612181434541000686.html",
+   "titulo": "Incautan más de 42 toneladas de marihuana en estado natural",
+   "resumen": "Las fuerzas del orden incautaron 42 toneladas de marihuana en estado natural durante un operativo ejecutado el jueves en la localidad de Lagunillas, en la provincia Rafael Bustillos, del departamento de Potosí. En conferencia de prensa, el...",
+   "fecha": "2026-12-18T18:34:54+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/anh-decomisa-mas-de-9-300-litros-de-gasolina-en-operativos-en-chuquisaca-y-cochabamba/",
+   "titulo": "ANH decomisa más de 9.300 litros de gasolina en operativos en Chuquisaca y Cochabamba",
+   "resumen": "Chuquisaca, 18 de diciembre de 2026 (ABI).- La Agencia Nacional de Hidrocarburos (ANH), en coordinación con la Policía Boliviana y el Ministerio Público, decomisó más de 9.300 litros de gasolina en dos operativos realizados en los departamentos de Chuquisaca y Cochabamba, donde se identificaron un punto de acopio de combustible y un vehículo que transportaba […] La entrada ANH decomisa más de 9.300 litros de gasolina en operativos en Chuquisaca…",
+   "fecha": "2026-12-18T18:34:48+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-aplaude-legisladores-que-votan-pais-cuestiona-jefes-politicos-que-ordenan-rechazar-leyes/202612181432451000684.html",
+   "titulo": "Paz aplaude a legisladores que “votan por el país” y cuestiona a jefes políticos que ordenan rechazar leyes",
+   "resumen": "El presidente Rodrigo Paz destacó a los diputados y senadores que respaldan proyectos de ley por encima de las instrucciones partidarias y cuestionó a los jefes políticos que ordenarían rechazar iniciativas. “Ya hay parlamentarios, diputados,...",
+   "fecha": "2026-12-18T18:32:45+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/el-magisterio-protagoniza-la-primera-movilizacion-despues-del-estado-de-excepcion-y-se-enfrenta-con-la-policia/?utm_source=rss&utm_medium=rss&utm_campaign=el-magisterio-protagoniza-la-primera-movilizacion-despues-del-estado-de-excepcion-y-se-enfrenta-con-la-policia",
+   "titulo": "El Magisterio protagoniza la primera movilización después del Estado de Excepción y se enfrenta con la Policía",
+   "resumen": "Culminado el Estado de ·Excepción, el sector del magisterio fue el primer sector que salió en movilizaciones en la Sede de Gobierno, aunque eso no evitó que tenga fuertes cruces… The post El Magisterio protagoniza la primera movilización después del Estado de Excepción y se enfrenta con la Policía first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T18:32:06+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/sacaba-vivira-desfile-navideno-renos-elfos-reyes-magos-otros-personajes/202612181431431000682.html",
+   "titulo": "Sacaba vivirá su desfile navideño con renos, elfos, Reyes Magos y otros personajes",
+   "resumen": "Papá Noeles, renos, elfos, cascanueces, Reyes Magos y hasta el Grinch serán parte de la actividad que comenzará hoy, a las 18:30, en inmediaciones del Cementerio General y concluirá en la plaza 6 de Agosto.",
+   "fecha": "2026-12-18T18:31:43+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/recetar-comunidad-investigacion-colombia-bolivia-que-salud-mental-toca-puerta-centros-barrio/202612181430181000681.html",
+   "titulo": "¿Recetar comunidad? La investigación de Colombia y Bolivia con el que la salud mental toca la puerta de los centros de barrio",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} El estudio, que ya realiza pruebas pilotos -de un método colombiano- en dos centros de primer nivel de Santa Cruz de la Sierra, es impulsado por el Centro NIHR LatAm, que en Bolivia tiene como pieza clave a la Universidad Franz Tamayo (Unifranz) y en Colombia a la Pontificia Universidad Javeriana.",
+   "fecha": "2026-12-18T18:30:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/tres-barrios-san-jose-chiquitos-seran-beneficiados-nueva-obra-pavimento_1797618601",
+   "titulo": "Tres barrios de San José de Chiquitos serán beneficiados con una nueva obra de pavimento",
+   "resumen": "La Alcaldía firmó un contrato por Bs 2,3 millones para ejecutar 605 metros de pavimento rígido en la zona oeste. Los trabajos comenzarán la próxima semana y beneficiarán a tres barrios.",
+   "fecha": "2026-12-18T18:30:01+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/dos-ministros-kast-estuvieron-esta-semana-bolivia-agenda-energia-seguridad_1797618569",
+   "titulo": "Dos ministros de Kast estuvieron esta semana en Bolivia con una agenda de energía y seguridad",
+   "resumen": "Ximena Rincón visitó Santa Cruz y Martín Arrau llegó a La Paz. Bolivia y Chile llevan 48 años sin embajadores y preparan el viaje de Rodrigo Paz a Santiago, previsto para abril de 2027.",
+   "fecha": "2026-12-18T18:29:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/calendario-confirmado-bolivianos-libertadores-sudamericana-2027_1797618516",
+   "titulo": "Calendario confirmado para los bolivianos en la Libertadores y Sudamericana 2027",
+   "resumen": "Los cruces entre equipos bolivianos ya tienen fechas y horarios definidos para sus partidos de ida y vuelta en las fases preliminares de los torneos internacionales. Real Potosí también conoce cuándo debutará en la Libertadores y cuándo disputará la revancha en Perú.",
+   "fecha": "2026-12-18T18:28:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/san-jose-chiquitos-inaugura-moderno-parque-infantil-calistenia-wifi-gratuito_1797618171",
+   "titulo": "San José de Chiquitos inaugura moderno parque infantil y de calistenia con wifi gratuito",
+   "resumen": "El espacio estuvo durante años abandonado y a oscuras. Ahora cuenta con iluminación, baños públicos, gimnasio de calistenia y Wi-Fi gratuito para las familias.",
+   "fecha": "2026-12-18T18:24:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-exmaestro-de-florida-llega-a-39-cargos-por-imagenes-de-abuso-infantil-generadas-con-inteligencia-artificial/",
+   "titulo": "Un exmaestro de Florida llega a 39 cargos por imágenes de abuso infantil generadas con inteligencia artificial",
+   "resumen": "Los detectives identificaron dos víctimas menores en los dispositivos del acusado y ampliaron la imputación dos veces en una semana",
+   "fecha": "2026-12-18T18:18:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/gobierno-promulga-ley-bolivia-lechera-fondo-inicial-bs-77-5-millones_1797617760",
+   "titulo": "Gobierno promulga la Ley Mi Bolivia Lechera con un fondo inicial de Bs 77,5 millones",
+   "resumen": "El ministro de Producción Sostenible, Medio Ambiente y Agua, Óscar Mario Justiniano, afirmó que Bolivia debe pasar a liderar la producción de leche y el incremento de la producción debe estar acompañado de mejoras genética",
+   "fecha": "2026-12-18T18:16:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/bolivia-entrega-39-vehiculos-recuperados-a-chile-y-proyecta-agenda-de-seguridad-para-2027/",
+   "titulo": "Bolivia entrega 39 vehículos recuperados a Chile y proyecta agenda de seguridad para 2027",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- El gobierno boliviano entregó este viernes 39 vehículos recuperados al Gobierno de Chile en un acto desarrollado en instalaciones de la Academia Nacional de Policías (Anapol), como parte de los resultados de la cooperación bilateral en materia de seguridad. El ministro de Gobierno, Marco Antonio Oviedo, resaltó […] La entrada Bolivia entrega 39 vehículos recuperados a Chile y proyecta agenda de seguridad…",
+   "fecha": "2026-12-18T18:05:06+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/camara-de-senadores-sanciona-credito-de-us-500-millones-del-bid/",
+   "titulo": "Cámara de Senadores sanciona crédito de $us 500 millones del BID",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El pleno de la Cámara de Senadores sancionó este viernes el proyecto de ley que aprueba un contrato de préstamo de hasta $us 500 millones con el Banco Interamericano de Desarrollo (BID), destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal de Bolivia. La […] La entrada Cámara de Senadores sanciona crédito de $us 500 millones del BID se publicó primero en ABI .",
+   "fecha": "2026-12-18T18:02:52+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/condenan-a-mas-de-49-anos-de-prision-al-conductor-que-mato-a-una-familia-en-un-choque-a-132-kmh/",
+   "titulo": "Condenan a más de 49 años de prisión al conductor que mató a una familia en un choque a 132 km/h",
+   "resumen": "El jurado lo halló culpable de asesinato en segundo grado y aplicó una agravante; entre las víctimas hay un niño de 8 años y su abogado anunció que apelará",
+   "fecha": "2026-12-18T18:02:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/18/estados-unidos-amplia-la-presion-sobre-cuba-sanciono-a-diez-entidades-y-cinco-personas-vinculadas-con-la-economia-de-la-dictadura/",
+   "titulo": "Estados Unidos amplía la presión sobre Cuba: sancionó a diez entidades y cinco personas vinculadas con la economía de la dictadura",
+   "resumen": "La Oficina de Control de Activos Extranjeros incorporó a los designados bajo la Orden Ejecutiva 14404, con alcance sobre un banco británico, firmas financieras, una operación petrolera y comercializadoras de energía solar",
+   "fecha": "2026-12-18T18:01:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-felicita-a-legisladores-que-votan-por-el-pais-mas-que-por-un-partido-politico-y-critica-a-jefes-que-piden-votar-no/?utm_source=rss&utm_medium=rss&utm_campaign=paz-felicita-a-legisladores-que-votan-por-el-pais-mas-que-por-un-partido-politico-y-critica-a-jefes-que-piden-votar-no",
+   "titulo": "Paz felicita a legisladores que “votan por el país más que por un partido político” y critica a “jefes” que piden “votar no”",
+   "resumen": "El presidente del Estado, Rodrigo Paz, felicitó este viernes a los legisladores que “votan por el país más que por un partido político” y aprueben las leyes que tienen “impacto… The post Paz felicita a legisladores que “votan por el país más que por un partido político” y critica a “jefes” que piden “votar no” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T17:54:54+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/senado-reporta-130-leyes-aprobadas-gestion-2025-2026-reforma-constitucional-queda-pendiente_1797616257",
+   "titulo": "Senado aprueba más de 130 leyes en la gestión 2025-2026; la reforma constitucional queda pendiente",
+   "resumen": "La Cámara Alta convocó para este viernes a su última sesión de este año, antes del receso legislativo, y prevé aprobar en las siguientes horas las modificaciones que hicieron los Diputados al proyecto de ley de elección del Fiscal General del Estado.",
+   "fecha": "2026-12-18T17:50:57+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/asesinatos-en-santa-cruz-y-pando-estan-vinculados-al-narcotrafico-asegura-comandante-de-la-policia-NB25606128",
    "titulo": "Asesinatos en Santa Cruz y Pando “están vinculados al narcotráfico”, asegura comandante de la Policía",
@@ -34,6 +230,13 @@
    "resumen": "“Se amplia hasta el 30 de junio de 2027 el plazo para la regularización de las deudas tributarias de la Ley 1733”, se lee en el artículo 2 del documento que ...",
    "fecha": "2026-12-18T17:42:43.170179+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/gobierno-promulga-ley-mi-bolivia-lechera-con-un-fondo-inicial-de-bs-77-millones/",
+   "titulo": "Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Con un fondo inicial de Bs 77 millones, el Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. “Si ustedes (productores) empiezan a transformar el sector lechero, […] La entrada Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones se publicó…",
+   "fecha": "2026-12-18T17:40:59+00:00",
+   "medio": "ABI"
   },
   {
    "url": "https://oxigeno.bo/es-una-nueva-era-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras/?utm_source=rss&utm_medium=rss&utm_campaign=es-una-nueva-era-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras",
@@ -57,11 +260,25 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://erbol.com.bo/seguridad/incautan-m%C3%A1s-de-42-toneladas-de-marihuana-en-estado-natural",
+   "titulo": "Incautan más de 42 toneladas de marihuana en estado natural",
+   "resumen": "Las fuerzas del orden incautaron 42 toneladas de marihuana en estado natural durante un operativo ejecutado el jueves en la localidad de Lagunillas, en la provincia Rafael Bustillos, del departamento de Potosí. En conferencia de prensa, el Gobierno y la Policía presentaron los resultados de la intervención, que permitió identificar, destruir e incinerar 82 viveros de diferentes dimensiones destinados al cultivo de marihuana. El ministro de…",
+   "fecha": "2026-12-18T17:27:09+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/senado-aprueba-credito-bid-us-500-millones-que-apunta-reforzar-reservas-internacionales/202612181326221000679.html",
    "titulo": "Senado aprueba crédito del BID por $us 500 millones que apunta a reforzar las reservas internacionales",
    "resumen": "La Cámara de Senadores aprobó este viernes un crédito del Banco Interamericano de Desarrollo (BID) por $us 500 millones, destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal de Bolivia. El proyecto de ley que autoriza el...",
    "fecha": "2026-12-18T17:26:22+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-calcula-necesita-us-350-millones-importar-crudo_1797614021",
+   "titulo": "YPFB calcula que necesita $us 350 millones para importar crudo",
+   "resumen": "El gerente de la estatal, Jorge Paniagua, señaló que los recursos permitirán financiar la compra de los primeros 10.000 barriles adicionales. La empresa prevé acudir inicialmente a la banca nacional y luego buscar la autosostenibilidad del negocio",
+   "fecha": "2026-12-18T17:13:41+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/festejo-navideno-para-las-ninas-y-los-ninos-de-la-instituto-boliviano-de-la-ceguera/",
@@ -3296,223 +3513,6 @@
    "resumen": "El analista Ramiro Cavero apuntó a la Agencia Boliviana de Inversiones que se crea con la norma y advirtió que “lamentablemente la ley nos regresa a las époc...",
    "fecha": "2026-12-17T14:03:13.380569+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/montero-justicia-condena-a-30-anos-de-carcel-al-autor-del-feminicidio-de-pamela-ovando-MF25579072",
-   "titulo": "Montero: Justicia condena a 30 años de cárcel al autor del feminicidio de Pamela Ovando",
-   "resumen": "El acusado, quien permanecía prófugo, fue capturado en Cochabamba y trasladado a Santa Cruz para su audiencia cautelar",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/delincuentes-encuentran-su-paraiso-fiscal-en-bolivia-dice-aguirre-que-exige-auditar-segip-sereci-y-migracion-GF25577634",
-   "titulo": "Delincuentes “encuentran su paraíso fiscal” en Bolivia, dice Aguirre, que exige auditar Segip, Sereci y Migración",
-   "resumen": "La vicegobernadora de Santa Cruz exige militarizar San Matías y las fronteras al considerar que estas zonas han sido “tomadas” por organizaciones criminales",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/envian-a-la-carcel-a-sujeto-acusado-de-agresion-sexual-contra-un-adolescente-al-que-tambien-contagio-vih-PF25579350",
-   "titulo": "Envían a la cárcel a sujeto acusado de agresión sexual contra un adolescente al que también contagió VIH",
-   "resumen": "La Fiscalía de Santa Cruz informó sobre el caso en el que la víctima es un menor de edad de 16 años. El acusado ya fue enviado a la cárcel",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/demanda-de-pasajes-en-terminales-de-buses-sube-en-cochabamba-y-santa-cruz-pero-es-baja-en-la-paz-KF25578516",
-   "titulo": "Demanda de pasajes en terminales de buses sube en Cochabamba y Santa Cruz, pero es baja en La Paz",
-   "resumen": "“Está vacío no más. No hay mucho pasajero, ya no es como años anteriores”, señaló una operadora de pasajes en terminal de La Paz",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/que-la-policia-patrulle-en-lugar-de-estar-remolcando-con-gruas-senala-vicegobernadora-crucena-en-medio-de-ola-de-inseguridad-HF25577514",
-   "titulo": "Que la Policía patrulle “en lugar de estar remolcando con grúas”, señala vicegobernadora cruceña en medio de ola de inseguridad",
-   "resumen": "Paola Aguirre exigió que se asigne 1.000 efectivos policiales más al departamento para patrullaje. También criticó que se planteen entregas progresivas cada ...",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/expulsan-a-brasilena-con-condena-de-16-anos-de-prision-por-lavado-de-activos-y-vinculos-con-el-pcc-PF25578250",
-   "titulo": "Expulsan a brasileña con condena de 16 años de prisión por lavado de activos y vínculos con el PCC",
-   "resumen": "La mujer de 31 años fue capturada por la Felcn en la capital cruceña, se conoce que tenía varios antecedentes en su contra, además de un sello rojo de Interp...",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-pentagono-evalua-enviar-tropas-a-guantanamo-para-realizar-ejercicios-militares-en-medio-de-la-presion-de-trump-sobre-cuba/",
-   "titulo": "El Pentágono evalúa enviar cientos de tropas a la base de Guantánamo para realizar ejercicios militares en medio de la presión de Trump sobre Cuba",
-   "resumen": "Fuentes oficiales confirmaron a CBS y NBC News la iniciativa preliminar, que no es definitiva y ocurre tras recientes sanciones e intercepción de combustible por USD 3 millones",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/carril-solo-micros-cuatro-paradas-fijas-reorganiza-transito-avenida-grigota_1797515865",
-   "titulo": "Un carril solo para micros y cuatro paradas fijas: se reorganiza el tránsito de la avenida Grigotá",
-   "resumen": "La Alcaldía de Santa Cruz de la Sierra habilitó carriles exclusivos para el transporte público en ambos sentidos de la avenida Grigotá, entre el primero y segundo anillo, además de establecer cuatro paradas para el ascenso y descenso de pasajeros.",
-   "fecha": "2026-12-17T13:57:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/secretario-general-de-la-oea-destaca-el-%E2%80%9Cencuentro-por-bolivia%E2%80%9D-de-rodrigo-paz-y-alienta",
-   "titulo": "Secretario general de la OEA destaca el “Encuentro por Bolivia” de Rodrigo Paz y alienta a seguir participando",
-   "resumen": "El secretario general de la Organización de Estados Americanos (OEA), Albert Ramdin, valoró la iniciativa del “Encuentro por Bolivia” realizado el fin de semana a la cabeza del presidente Rodrigo Paz, como una iniciativa “para propiciar el diálogo” entre actores políticos, organizaciones sociales y representantes de todo el país. El sábado pasado, autoridades del Gobierno y organizaciones se reunieron en La Paz en el denominado “Encuentro por…",
-   "fecha": "2026-12-17T13:55:23+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/juez-le-concedio-libertad-no-ha-efectivizado-senala-fiscalia-fallo-favor-4-brasilenos-pcc_1797515700",
-   "titulo": "\"La juez le concedió la libertad, pero no se ha efectivizado\", señala la fiscalía sobre el fallo en favor de 4 brasileños del PCC",
-   "resumen": "La fiscal departamental de Santa Cruz, Rose María Barrientos, advirtió que en cualquier momento los criminales vinculados al Primer Comando Capital (PCC) recobrarán su libertad, debido a la resolución dictada por la juez Carla Lorena Áñez, sobre quien ya pesa una orden de aprehensión",
-   "fecha": "2026-12-17T13:55:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bid-ve-bolivia-cambio-modelo-sector-privado-motor-crecimiento_1797515394",
-   "titulo": "El BID ve en Bolivia un cambio de modelo con el sector privado como motor del crecimiento",
-   "resumen": "Bolivia \"tiene cuatro locomotoras\" que pueden impulsar su economía y captar inversiones de cara a este nuevo ciclo: la minería, la agroindustria, el turismo y la energía",
-   "fecha": "2026-12-17T13:49:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/hay-que-ajustarse-los-cinturones-economia-no-recomienda-que-haya-incremento-salarial-el-2027/?utm_source=rss&utm_medium=rss&utm_campaign=hay-que-ajustarse-los-cinturones-economia-no-recomienda-que-haya-incremento-salarial-el-2027",
-   "titulo": "“Hay que ajustarse los cinturones”: Economía no recomienda que haya incremento salarial el 2027",
-   "resumen": "El Ministerio de Economía, a través del viceministro del Tesoro, Óscar Navarro, aseguró que el país tiene que “ajustarse los cinturones” y aseveró que desde esa Cartera de Estado no… The post “Hay que ajustarse los cinturones”: Economía no recomienda que haya incremento salarial el 2027 first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T13:49:35+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/sacaba-retiro-mas-122-toneladas-residuos-del-rio-maylanco-rocha",
-   "titulo": "Sacaba retiró más de 122 toneladas de residuos del río Maylanco-Rocha",
-   "resumen": "El Gobierno Autónomo Municipal de Sacaba desarrolló dos jornadas de limpieza y recuperación del río Maylanco-Rocha durante 2026, logrando retirar 122,36 toneladas de residuos e intervenir 21 sectores del cauce. La primera jornada, realizada el 9 de mayo, movilizó a aproximadamente 950 personas y permitió intervenir 10 áreas de los distritos 2, 4 y 6, alcanzando una superficie de 5,27 hectáreas y recolectando 96 toneladas de residuos.Entre los…",
-   "fecha": "2026-12-17T13:43:53+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/desborde-rios-afecta-al-tropico-calor-llegara-34-grados",
-   "titulo": "Desborde de ríos afecta al Trópico y el calor llegará a los 34 grados",
-   "resumen": "Las intensas lluvias provocaron la crecida y el desborde de varios ríos en el Trópico de Cochabamba, con afectaciones en zonas agrícolas, viviendas y caminos. Los ríos Chapare, Chimoré y Magareño registraron crecidas. A este panorama se suma el pronóstico de temperaturas máximas de hasta 34 grados Celsiud en Cochabamba hasta el viernes. En las riberas del río Chapare, la crecida afecta parte de la producción agrícola y caminos, según el reporte…",
-   "fecha": "2026-12-17T13:42:13+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261217/desborde-rios-afecta-al-tropico-cochabamba-calor-llegara-34-grados",
-   "titulo": "Desborde de ríos afecta al trópico de Cochabamba y el calor llegará a los 34 grados",
-   "resumen": "Las intensas lluvias provocaron la crecida y el desborde de varios ríos en el trópico de Cochabamba, con afectaciones en zonas agrícolas, viviendas y caminos. Los ríos Chapare, Chimoré y Magareño registraron crecidas. A este panorama se suma el pronóstico de temperaturas máximas de hasta 34 grados Celsiud en Cochabamba hasta el viernes. En las riberas del río Chapare, la crecida afecta parte de la producción agrícola y caminos, según el reporte…",
-   "fecha": "2026-12-17T13:42:13+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261217/asfi-recomienda-usuarios-bancos-prevenir-estafas-digitales-denunciar",
-   "titulo": "ASFI recomienda a usuarios de bancos prevenir estafas digitales y denunciar",
-   "resumen": "Ante las últimas denuncias de ciberestafas o estadas digitales en Bolivia, la Asociación de Bancos Privados de Bolivia (Asoban) alertó que los usuarios del sistema financiero se han convertido en el principal blanco de los ciberdelincuentes, que buscan obtener información confidencial a través de engaños para acceder a sus cuentas bancarias.",
-   "fecha": "2026-12-17T13:40:28+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/gobierno-acuerda-crucenos-incrementar-accion-anticrimen",
-   "titulo": "Gobierno acuerda con cruceños incrementar acción anticrimen",
-   "resumen": "En una reunión con representantes cruceños, ayer el Gobierno comprometió incrementar de manera gradual e inmediata los efectivos policiales en Santa Cruz, impulsar modificaciones normativas para endurecer las sanciones contra el sicariato y el crimen organizado, además de reforzar los controles migratorios, de armas y fronterizos. La reunión se produjo ayer para abordar la crisis de seguridad que atraviesa el departamento.",
-   "fecha": "2026-12-17T13:38:55+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261217/paz-espera-que-no-sea-necesario-ampliar-estado-excepcion-pais",
-   "titulo": "Paz espera “que no sea necesario” ampliar estado de excepción en el país",
-   "resumen": "El presidente del Estado, Rodrigo Paz, se refirió a la finalización del Estado de Excepción y expresó su confianza en que no sea necesario volver a declarar la medida y, dijo, “la población quiere pasar una Navidad tranquila”. El estado de excepción en Bolivia rige desde el 20 de junio de 2026. Se amplió el 17 de septiembre y tiene prevista su conclusión hoy, 17 de diciembre . En contacto con la prensa, Paz aseveró que las decisiones “mayormente…",
-   "fecha": "2026-12-17T13:37:13+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-resalta-utilidades-de-bs-1-022-millones-de-entel-y-afirma-que-la-estatal-inicia-una-nueva-etapa/?utm_source=rss&utm_medium=rss&utm_campaign=paz-resalta-utilidades-de-bs-1-022-millones-de-entel-y-afirma-que-la-estatal-inicia-una-nueva-etapa",
-   "titulo": "Paz resalta utilidades de Bs 1.022 millones de Entel y afirma que la estatal inicia una nueva etapa",
-   "resumen": "El presidente Rodrigo Paz resaltó este miércoles las utilidades de Bs 1.022 millones que generó la Empresa Nacional de Telecomunicaciones (Entel) durante 2026 y afirmó que la estatal inicia una… The post Paz resalta utilidades de Bs 1.022 millones de Entel y afirma que la estatal inicia una nueva etapa first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T13:36:22+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/bata-inaugura-tienda-numero-100-bolivia-anuncia-nuevas-aperturas-2027_1797514549",
-   "titulo": "Bata inaugura su tienda número 100 en Bolivia y anuncia nuevas aperturas para 2027",
-   "resumen": "Bajo el concepto “100 tiendas después, la historia continúa”, la compañía reafirma su apuesta de largo plazo por el mercado boliviano y proyecta nuevas aperturas para 2027",
-   "fecha": "2026-12-17T13:35:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261217/diputados-quieren-aprobar-leyes-del-pge-eleccion-fiscal-antes-receso",
-   "titulo": "Diputados quieren aprobar leyes del PGE y elección de fiscal antes de receso",
-   "resumen": "La Cámara de Diputados tiene previsto cerrar la gestión legislativa 2026, antes del receso parlamentario que inicia la próxima semana, con el tratamiento y aprobación del Presupuesto General del Estado (PGE) 2027 y la aprobación de la ley marco para la elección del Fiscal General del Estado, según reporte de Urgente.bo. “Se está pisando acelerador.",
-   "fecha": "2026-12-17T13:35:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/oriente-cruza-dedos-guabira-sorteo-sudamericana_1797514490",
-   "titulo": "Oriente cruza los dedos por Guabirá en el sorteo de la Sudamericana",
-   "resumen": "El equipo albiverde quedó ubicado en el bolillero 1 de Bolivia para el sorteo de la fase preliminar de la Copa Sudamericana y tiene como posibles rivales a Guabirá o Nacional Potosí. En Oriente esperan evitar los 4.090 metros de altura de la Villa Imperial.",
-   "fecha": "2026-12-17T13:34:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-senado-de-filipinas-destituyo-a-la-vicepresidenta-sara-duterte-por-no-poder-explicar-el-origen-de-su-fortuna/",
-   "titulo": "El Senado de Filipinas destituyó a la vicepresidenta Sara Duterte por no poder explicar el origen de su fortuna",
-   "resumen": "La decisión asesta un golpe a sus aspiraciones presidenciales para 2028, y culmina la caída para el clan familiar, cuyo patriarca y ex mandatario filipino Rodrigo Duterte",
-   "fecha": "2026-12-17T13:34:24+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/eeuu-eliminara-el-tps-para-los-ciudadanos-de-este-pais-en-febrero-de-2027-quienes-perderan-la-proteccion/",
-   "titulo": "EEUU eliminará el TPS para los ciudadanos de este país en febrero de 2027: quiénes perderán la protección",
-   "resumen": "La decisión alcanza a 2.018 beneficiarios que actualmente residen en territorio estadounidense y establece un período de transición para quienes dependen de este programa migratorio",
-   "fecha": "2026-12-17T13:33:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/tercer-comando-puro-banda-narcopentecostal-usa-bandera-israel-insignia-gana-fuerza-brasil_1797514389",
-   "titulo": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
-   "resumen": "Hay un detalle que se repite en los decomisos de droga en Río de Janeiro en los últimos años. Entre los paquetes de cocaína y marihuana que incauta la policía, aparece una y otra vez el mismo símbolo: la estrella de David.",
-   "fecha": "2026-12-17T13:33:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/cubanos-celebran-liberacion-presos-pero-piden-amnistia-total",
-   "titulo": "Los cubanos celebran la liberación de presos, pero piden la amnistía total",
-   "resumen": "Uno tenía 19 años cuando escribió en un cartel la frase “Leche para los niños” y terminó condenado a diez años de prisión. La otra tenía 22 y usaba un avatar negro en Facebook cuando fue destinada a pasar el mismo tiempo de encierro por burlarse del presidente Miguel Díaz-Canel. Él es Marcos de la Luz Caballero Granados y ella Sulmira Martínez Pérez, dos jóvenes a los que el Gobierno cubano convirtió en presos políticos y que excarceló junto a…",
-   "fecha": "2026-12-17T13:32:41+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/manchester-city-podra-jugar-europa-incluso-si-descendido_1797514325",
-   "titulo": "Manchester City podrá jugar en Europa incluso si es descendido",
-   "resumen": "Los citizens podría disputar competiciones europeas la próxima temporada incluso si recibe una sanción que implique el descenso por sus irregularidades financieras. Sus títulos coperos podrían darle una plaza continental, aunque el proceso disciplinario sigue pendiente.",
-   "fecha": "2026-12-17T13:32:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/paola-aguirre-gente-quiere-ver-policias-calles-no-remolcando-vehiculos-mal-estacionados_1797513915",
-   "titulo": "Paola Aguirre: “La gente quiere ver policías en las calles, no remolcando vehículos mal estacionados”",
-   "resumen": "La vicegobernadora de Santa Cruz cuestionó la falta de resultados de la reunión interinstitucional con el Gobierno. Reclamó una mayor asignación de policías para el departamento y exigió acciones urgentes frente al avance del crimen organizado.",
-   "fecha": "2026-12-17T13:25:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/estados-unidos-aprobo-una-ley-que-exigira-alertas-anticolision-en-los-aviones-tras-el-accidente-que-dejo-67-muertos-en-washington/",
-   "titulo": "El Congreso de Estados Unidos aprobó una ley que exigirá alertas anticolisión en los aviones tras el accidente que dejó 67 muertos en Washington",
-   "resumen": "La legislación, que aguarda la firma de Donald Trump, es la respuesta del poder legislativo a la mayor tragedia aérea del país en más de 20 años",
-   "fecha": "2026-12-17T13:22:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/una-nina-de-9-anos-murio-tras-ser-encontrada-dentro-del-sistema-de-climatizacion-de-una-escuela-primaria-en-saint-louis/",
-   "titulo": "Una niña de 9 años murió tras ser encontrada dentro del sistema de climatización de una escuela primaria en Saint Louis",
-   "resumen": "La estudiante de tercer grado sufrió lesiones mortales por un ventilador industrial. La Policía investiga cómo ingresó al área técnica y, por ahora, descarta intervención de terceros",
-   "fecha": "2026-12-17T13:20:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/mostrador/mostrador/20261217/soboce-traves-netgreen-servicios-ambientales-firma-alianza-municipio",
-   "titulo": "Soboce, a través de NetGreen Servicios Ambientales, firma una alianza con el municipio de Viacha para impulsar la revalorización de residuos urbanos",
-   "resumen": "En el marco de su compromiso con la sostenibilidad y la economía circular, la Sociedad Boliviana de Cemento (SOBOCE), a través de su empresa Netgreen Servicios Ambientales, suscribió una Alianza Público-Privada con el Gobierno Autónomo Municipal de Viacha para implementar una Planta de Selección de Residuos Urbanos, que permitirá recuperar y revalorizar los residuos generados en el municipio, contribuyendo a reducir su impacto ambiental y…",
-   "fecha": "2026-12-17T13:16:28+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
