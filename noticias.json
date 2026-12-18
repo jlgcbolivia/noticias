@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T15:44:25.064350+00:00",
+ "actualizado": "2026-12-18T16:44:51.656385+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,129 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tension-en-la-paz-los-maestros-marchan-en-el-primer-dia-sin-el-estado-de-excepcion-DB25605464",
+   "titulo": "Tensión en La Paz: Los maestros marchan en el primer día sin el Estado de excepción",
+   "resumen": "Un reforzado contingente policial sigue de cerca la movilización mientras se escucha la detonación de petardos y arengas contra la administración de Rodrigo ...",
+   "fecha": "2026-12-18T16:44:51.656385+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/alcaldia-crucena-clausura-locales-que-no-contaban-con-permisos-hubo-personas-arrestadas-BB25604577",
+   "titulo": "Alcaldía cruceña clausura locales que no contaban con permisos, hubo personas arrestadas",
+   "resumen": "El personal municipal realizó operativos en la zona del Plan Tres Mil, hubo intervenciones en varios negocios",
+   "fecha": "2026-12-18T16:44:51.656385+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/inundaciones-por-el-nino-desplazan-un-pueblo-casi-entero-en-paraguay-DB25605204",
+   "titulo": "Inundaciones por El Niño desplazan un pueblo casi entero en Paraguay",
+   "resumen": "Paraguay enfrenta una doble emergencia climática. A las inundaciones por el desborde de los ríos se sumó un temporal que dejó más de una decena de muertos",
+   "fecha": "2026-12-18T16:44:51.656385+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/anulan-la-condena-de-130-anos-a-richard-allen-por-los-asesinatos-de-dos-adolescentes-en-delphi-y-ordenan-un-nuevo-juicio/",
+   "titulo": "Anulan la condena de 130 años a Richard Allen por los asesinatos de dos adolescentes en Delphi y ordenan un nuevo juicio",
+   "resumen": "Dos jueces de Indiana determinaron que el proceso contra el hombre señalado de matar a Abby Williams y Libby German en 2017 no cumplió los estándares constitucionales mínimos para garantizar un veredicto confiable",
+   "fecha": "2026-12-18T16:42:35+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/newsom-avanzara-con-la-conmutacion-de-166-penas-de-muerte-en-california-mientras-espera-el-fallo-del-tribunal/",
+   "titulo": "Newsom avanzará con la conmutación de 166 penas de muerte en California mientras espera el fallo del tribunal",
+   "resumen": "El gobernador busca transformar cada sentencia capital vigente en cadena perpetua sin posibilidad de libertad condicional, pero la Corte Suprema frenó por ahora su iniciativa más amplia de clemencia masiva",
+   "fecha": "2026-12-18T16:41:32+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/tres-personas-son-acribilladas-sorata-presumen-que-autores-dedican-robo-minerales/202612181219231000678.html",
+   "titulo": "Tres personas son acribilladas en Sorata; presumen que los autores se dedican al robo de minerales",
+   "resumen": "Tres personas fueron asesinadas a balazos en la comunidad de Yani, ubicada en el municipio de Sorata, La Paz. La Fiscalía maneja como primera hipótesis que el triple crimen estaría relacionado con el robo de minerales y presume que los autores...",
+   "fecha": "2026-12-18T16:19:23+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/es-una-nueva-era-para-bolivia-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras/",
+   "titulo": "“Es una nueva era para Bolivia”: Gobierno destaca devolución de vehículos a Chile y proyecta trabajo conjunto en fronteras",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- En el marco del fortalecimiento de las relaciones bilaterales y la cooperación en materia de seguridad, los ministros de Defensa y de Gobierno, Ernesto Justiniano Urenda y Marco Antonio Oviedo, respectivamente, participaron junto al ministro de Seguridad Pública de Chile, Martín Arrau García, en el acto de […] La entrada “Es una nueva era para Bolivia”: Gobierno destaca devolución de vehículos a Chile y…",
+   "fecha": "2026-12-18T16:15:54+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-busca-financiar-banca-privada-importacion-crudo-refinerias_1797610464",
+   "titulo": "YPFB busca financiar con la banca privada la importación de crudo para sus refinerías",
+   "resumen": "Sebastián Daroca anunció la incorporación de nuevos proveedores, alternativas logísticas y entidades financieras al modelo de abastecimiento. La estatal busca que sus refinerías compren petróleo, lo procesen y comercialicen directamente sus derivados.",
+   "fecha": "2026-12-18T16:14:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-30/",
+   "titulo": "TODO POR PARTES",
+   "resumen": "Otro Kanal - Emisión 18 de diciembre, 2026.",
+   "fecha": "2026-12-18T16:14:04+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/kentucky-confirmo-la-cadena-perpetua-de-brooks-houck-por-la-muerte-de-crystal-rogers-aunque-nunca-hallaron-su-cuerpo/",
+   "titulo": "Kentucky confirmó la cadena perpetua de Brooks Houck por la muerte de Crystal Rogers, aunque nunca hallaron su cuerpo",
+   "resumen": "La Corte Suprema estatal dejó firme la condena por asesinato del exnovio de la madre de cinco hijos, desaparecida en 2015, y sostuvo que las pruebas circunstanciales bastaban para el veredicto",
+   "fecha": "2026-12-18T16:13:35+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/eeuu-equipa-policia-militar-bolivia-200-sets-proteccion_1797610340",
+   "titulo": "EEUU equipa a la Policía Militar de Bolivia con 200 sets de protección",
+   "resumen": "La donación incluye cascos, protectores de pecho y piernas, además de bastones. El material será distribuido entre unidades del Ejército y la Armada.",
+   "fecha": "2026-12-18T16:12:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-hombre-podria-recibir-dos-penas-de-muerte-por-asesinar-a-la-esposa-de-su-primo-y-a-la-expareja-de-su-novia/",
+   "titulo": "Un hombre podría recibir dos penas de muerte por asesinar a la esposa de su primo y a la expareja de su novia",
+   "resumen": "El juez decidirá si impone la pena capital o la cadena perpetua tras una audiencia prevista para abril de 2027, mientras el primo que habría encargado el crimen espera juicio",
+   "fecha": "2026-12-18T16:11:39+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/revilla-defiende-sus-visitas-provincias-y-dice-que-antecesores-eran-de-%E2%80%9Cescritorio-y-veces",
+   "titulo": "Revilla defiende sus visitas a provincias y dice que antecesores eran de “escritorio y, a veces, con cervezas”",
+   "resumen": "El gobernador Luis Revilla defendió sus visitas a las provincias del departamento de La Paz, como parte de su gestión y de la necesidad de conocer los 87 municipios. Revilla se pronunció respecto a las críticas de su antecesor, Santos Quispe, quien calificó los viajes del gobernador como de “turismo”. Consideró “gracioso” que se califique de “turismo” una actividad de trabajo. “Yo tengo que hacer mi trabajo en las 20 provincias y los 87…",
+   "fecha": "2026-12-18T16:10:21+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/ypfb-despacha-57-millones-de-litros-diarios-de-diesel-y-garantiza-el-abastecimiento-en-bolivia/",
+   "titulo": "YPFB despacha 5,7 millones de litros diarios de diésel y garantiza el abastecimiento en Bolivia",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) despacha un promedio de 5,7 millones de litros diarios de diésel oil al mercado interno en los últimos días, volumen que permite garantizar el abastecimiento de este combustible en el país, pese a las dificultades climáticas que afectan las operaciones de carga […] La entrada YPFB despacha 5,7 millones de litros diarios de diésel y garantiza el…",
+   "fecha": "2026-12-18T16:08:54+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/una-grieta-en-un-acantilado-del-sur-de-california-obliga-a-un-hotel-de-lujo-a-realizar-obras-de-emergencia/",
+   "titulo": "Video: una grieta en un acantilado del sur de California obliga a un hotel de lujo a realizar obras de emergencia",
+   "resumen": "La fisura, detectada en un acantilado sobre Salt Creek Beach en Dana Point, ya provocó el cierre parcial del sendero costero más frecuentado de la zona",
+   "fecha": "2026-12-18T15:49:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/santa-claus-el-pueblo-de-estados-unidos-donde-la-navidad-se-vive-todo-el-ano/",
+   "titulo": "Santa Claus, el pueblo de Estados Unidos donde la Navidad se vive todo el año",
+   "resumen": "Su singular denominación dio origen a una propuesta que combina celebraciones temáticas, un parque de diversiones y sitios históricos en el condado de Spencer",
+   "fecha": "2026-12-18T15:46:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/senado-sesiona-aprueba-credito-bid-us-500-millones_1797608745",
+   "titulo": "El Senado sesiona y aprueba crédito del BID por $us 500 millones",
+   "resumen": "El financiamiento contempla recursos de libre disponibilidad presupuestaria, orientados a atender las necesidades de liquidez y contribuir a la estabilidad económica del país en el corto plazo.",
+   "fecha": "2026-12-18T15:45:45+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/el-senado-sanciona-el-credito-del-bid-por-us-500-millones-el-gobierno-dice-que-es-para-reforzar-las-reservas-DB25603123",
    "titulo": "El Senado sanciona el crédito del BID por $us 500 millones; el Gobierno dice que es para reforzar las reservas",
@@ -62,6 +181,20 @@
    "resumen": "Beni, 18 de diciembre de 2026 (ABI).- Productos rezagados del subsidio alimentario encontraron una nueva utilidad al convertirse en paquetes navideños para familias que necesitan apoyo. En Beni, la Primera Dama de Bolivia, Bibi Urquidi, encabezó la entrega simbólica de 5.500 de estos paquetes, destinados a hogares en situación de vulnerabilidad. “Lo que hoy entregamos […] La entrada Primera Dama entrega 5.500 paquetes navideños para familias…",
    "fecha": "2026-12-18T15:42:13+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-busca-regresar-tiar-enfrentar-mafias-compartir-informacion-inteligencia_1797608489",
+   "titulo": "Bolivia busca regresar al TIAR para enfrentar a las mafias y compartir información de inteligencia",
+   "resumen": "Guido ‘Chelelo’ Áñez, nuevo embajador ante la OEA, prevé presentar sus cartas credenciales el 11 de enero. Pidió revisar los casos del hotel Las Américas y de Leopoldo Fernández.",
+   "fecha": "2026-12-18T15:41:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/eeuu-dona-200-sets-equipo-proteccion-policia-militar/202612181141151000676.html",
+   "titulo": "EEUU dona 200 sets de equipo de protección para la Policía Militar",
+   "resumen": "La dotación comprende cascos, protectores de pecho, protectores de piernas y bastones. De acuerdo con la distribución prevista, 150 sets serán destinados al Ejército y los 50 restantes a la Armada, informó la Embajada de EEUU.",
+   "fecha": "2026-12-18T15:41:15+00:00",
+   "medio": "Opinión"
   },
   {
    "url": "https://www.opinion.com.bo/pais/anulo-capacidad-debate-cuestionan-aprobacion-acelerada-leyes-rodillo-parlamentario/202612181132471000674.html",
@@ -3380,139 +3513,6 @@
    "resumen": "El Senado sancionó sin modificaciones la Ley de Inversiones, que ahora pasa al Ejecutivo para su promulgación, tras una sesión que se extendió por varias horas y en la que surgieron cuestionamientos sobre la permanencia del IGF y los incentivos tributarios.",
    "fecha": "2026-12-17T11:16:27+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/lanzan-ley-proteccion-ninez-adolescencia-situacion-calle/202612170709441000613.html",
-   "titulo": "Lanzan la ley de protección de la niñez y adolescencia en situación de calle",
-   "resumen": "El Gobierno lanzó oficialmente la Ley 1798 de Prevención y Atención Intersectorial a Niñas, Niños y Adolescentes en Situación de Calle y en Riesgo a la Situación de Calle, que establece mecanismos de prevención, atención especializada y...",
-   "fecha": "2026-12-17T11:09:44+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-camara-de-representantes-aprueba-extender-la-ley-de-vigilancia-mas-cuestionada-de-estados-unidos/",
-   "titulo": "La Cámara de Representantes aprueba extender la ley de vigilancia más cuestionada de Estados Unidos",
-   "resumen": "Con 333 votos a favor y 88 en contra, la Sección 702 de FISA logra una prórroga de seis meses con el Senado dividido y el debate sobre privacidad aún abierto",
-   "fecha": "2026-12-17T11:06:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-piloto-con-condena-federal-desaparecio-con-una-avioneta-en-new-hampshire-y-la-policia-cree-que-huyo-de-estados-unidos/",
-   "titulo": "Un piloto con condena federal desapareció con una avioneta en New Hampshire y la policía cree que huyó de Estados Unidos",
-   "resumen": "Andrew Mahn, de 31 años, cumplía libertad supervisada por fraude de pasaporte y ciberataque; la aeronave alquilada sigue sin aparecer y el FBI participa de la investigación",
-   "fecha": "2026-12-17T11:02:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-chile-sellan-hoja-ruta-intercambio-energia-electrica_1797505204",
-   "titulo": "Bolivia y Chile sellan una hoja de ruta para el intercambio de energía eléctrica",
-   "resumen": "Los dos países avanzan hacia la interconexión eléctrica con el respaldo del BID y CAF. La ministra chilena de Energía, Ximena Rincón, reveló a EL DEBER que su país desaprovecha energía renovable equivalente al consumo de tres millones de usuarios",
-   "fecha": "2026-12-17T11:00:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/piden-aprehender-jueza-libero-cuatro-pcc_1797504980",
-   "titulo": "Piden aprehender a jueza que liberó a cuatro brasileños vinculados al PCC",
-   "resumen": "La Fiscalía cuestionó la liberación de extranjeros acusados de tráfico de armas y asociación delictuosa.",
-   "fecha": "2026-12-17T10:57:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-hombre-de-las-vegas-fue-acusado-de-un-fraude-de-usd-56-millones-al-programa-de-medicare/",
-   "titulo": "Un hombre de Las Vegas fue acusado de un fraude de USD 56 millones al programa de Medicare",
-   "resumen": "La justicia federal acusó a Dell John Navata por tramitar cobros indebidos al seguro público de salud estadounidense mediante tratamientos cutáneos inexistentes, aprovechando una ventana previa al recorte de tarifas del organismo estatal",
-   "fecha": "2026-12-17T10:54:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/fiscalia-eeuu-convocara-testigos-bolivianos-juicio-sebastian-marset_1797504830",
-   "titulo": "Fiscalía de EEUU convocará a testigos bolivianos al juicio contra Sebastián Marset",
-   "resumen": "La defensa del uruguayo rechazó acuerdos previos. El juicio comenzará el 11 de enero y puede prolongarse debido a la participación de testigos internacionales. Enfrenta cuatro cargos con el riesgo de una condena de cadena perpetua",
-   "fecha": "2026-12-17T10:53:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-ratifica-que-ejecutara-captura-evo-morales-dice-que-hara-cuando-pueda/202612170653071000609.html",
-   "titulo": "Gobierno ratifica que ejecutará la captura de Evo Morales, pero dice que se hará “cuando se pueda”",
-   "resumen": "El ministro de Gobierno, Marco Oviedo, aclaró que la aprehensión del expresidente no dependía del estado de excepción y aseguró que la decisión del Ejecutivo sigue vigente.",
-   "fecha": "2026-12-17T10:53:07+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/la-ley-de-inversiones-abre-la-puerta-antelo-pide-una-reglamentacion-disenada-con-el-sector-privado-EF25575643",
-   "titulo": "“La Ley de Inversiones abre la puerta”: Antelo pide una reglamentación diseñada con el sector privado",
-   "resumen": "Jean Pierre Antelo pide que la reglamentación se trabaje con el sector privado, con Proinversión ágil y un marco fiscal que haga que invertir en Bolivia valg...",
-   "fecha": "2026-12-17T10:50:38.490800+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/gobierno-anuncia-control-policias-santa-cruz-demanda-plazos_1797504544",
-   "titulo": "El Gobierno anuncia más control y policías, pero Santa Cruz demanda plazos",
-   "resumen": "Autoridades nacionales y representantes de la institucionalidad cruceña acordaron reforzar la lucha contra el crimen organizado, con cambios normativos, controles fronterizos y mayor presencia policial. La próxima evaluación será el 28 de diciembre",
-   "fecha": "2026-12-17T10:49:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/ayelet-shaked-fue-elegida-como-directora-general-del-ministerio-de-defensa-de-israel-sera-la-primera-mujer-en-el-cargo/",
-   "titulo": "Ayelet Shaked fue elegida como directora general del Ministerio de Defensa de Israel: será la primera mujer en el cargo",
-   "resumen": "El ministro Avigdor Liberman propuso a la ex titular de Justicia y del Interior, que se había retirado de la política en 2022. El nombramiento debe ser aprobado por el Gobierno de Gadi Eisenkot",
-   "fecha": "2026-12-17T10:48:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/estado-excepcion-concluye-jueves-continuidad-sera-evaluada-enero/202612170647461000608.html",
-   "titulo": "Estado de excepción concluye este jueves y su continuidad será evaluada en enero",
-   "resumen": "El estado de excepción concluye este jueves y el Gobierno evaluará en enero, junto con los parlamentarios, la posibilidad de retomarlo para evitar nuevos bloqueos.",
-   "fecha": "2026-12-17T10:47:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/produccion-agro-crece-11-5-pesar-alza-costos_1797504264",
-   "titulo": "Producción del agro crece un 11,5% a pesar de alza de costos",
-   "resumen": "La Cámara Agropecuaria el Oriente presentó su balance de gestión y destacó que en exportaciones alcanzaron en divisas ingresos hasta $us 1.619 millones",
-   "fecha": "2026-12-17T10:44:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/cuatro-entidades-activan-campana-2-229-reclamos-fraude-digital_1797504062",
-   "titulo": "Cuatro entidades activan campaña tras 2.229 reclamos de fraude digital",
-   "resumen": "Las autoridades advierten sobre el uso de enlaces falsos, llamadas fraudulentas y códigos QR manipulados, mientras analizan nuevos controles para las operaciones bancarias, como reforzar la autenticación",
-   "fecha": "2026-12-17T10:41:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/hay-descuentos-pago-anticipado-impuestos-capital-crucena_1797503777",
-   "titulo": "Hay descuentos por el pago anticipado de impuestos en la capital cruceña",
-   "resumen": "La Alcaldía Municipal pide aprovechar el perdonazo tributario que se extenderá hasta el 30 de diciembre",
-   "fecha": "2026-12-17T10:37:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/magia-navidad-reune-familias-espacios-iluminados_1797503643",
-   "titulo": "La magia de la Navidad reúne a las familias en espacios iluminados",
-   "resumen": "Grandes y chicos llegan a los escenarios que tienen decoraciones propias de esta época. La plaza principal, el Altar Papal y el tradicional paseo de la CRE son algunos de los atractivos urbanos",
-   "fecha": "2026-12-17T10:34:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/baches-multiplican-lluvias-reforzaran-tareas-cuatro-contratos_1797503285",
-   "titulo": "Los baches se multiplican con las lluvias y reforzarán tareas con cuatro contratos",
-   "resumen": "La Alcaldía tiene brigadas desplegadas para atender los puntos críticos. Sin embargo, los huecos continúan apareciendo y dificultan la circulación vehicular.Se ampliarán los trabajos en toda la ciudad con una inversión de Bs 30 millones",
-   "fecha": "2026-12-17T10:29:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-senado-de-estados-unidos-aprobo-prohibir-autos-chinos-hasta-2042/",
-   "titulo": "El Senado de Estados Unidos aprobó prohibir autos chinos hasta 2042",
-   "resumen": "La Cámara Alta respaldó por unanimidad la iniciativa que veta vehículos con software y tecnología del país asiático durante al menos 16 años. El texto enmendado regresa a la Cámara de Representantes antes de pasar a la firma presidencial",
-   "fecha": "2026-12-17T10:19:10+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-presidente-trump-veto-la-ley-bipartidista-que-exigia-divulgar-mas-documentos-federales-sobre-jeffrey-epstein/",
-   "titulo": "El presidente Trump vetó la ley bipartidista que exigía divulgar más documentos federales sobre Jeffrey Epstein",
-   "resumen": "La iniciativa, respaldada sin oposición por el Senado y casi por unanimidad en la Cámara de Representantes, buscaba aumentar la transparencia y habilitar demandas contra el Departamento de Justicia por incumplimiento. El mandatario argumenta que expondrá más a las víctimas",
-   "fecha": "2026-12-17T10:03:12+00:00",
-   "medio": "Infobae"
   }
  ]
 }
