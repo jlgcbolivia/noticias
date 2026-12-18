@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:54:15.703995+00:00",
+ "actualizado": "2026-12-18T19:50:21.201014+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,150 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-promulga-la-ley-de-inversiones-MB25608589",
+   "titulo": "Rodrigo Paz promulga la Ley de Inversiones",
+   "resumen": "Se trata de un nuevo marco normativo que apunta a estimular la llegada de capitales al país, el cual pasó el filtro legislativo con observaciones como la per...",
+   "fecha": "2026-12-18T19:50:21.201014+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/senado-sanciona-ley-para-elegir-al-fiscal-general-y-confirma-la-ampliacion-del-interinato-de-urioste-KB25608165",
+   "titulo": "Senado sanciona ley para elegir al Fiscal General y confirma la ampliación del interinato de Urioste",
+   "resumen": "Tras su aprobación en ambas cámaras legislativas, el proyecto de ley deberá ser remitido al Órgano Ejecutivo para su promulgación por parte del presidente Ro...",
+   "fecha": "2026-12-18T19:50:21.201014+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/velasco-sobre-la-lucha-contra-el-crimen-organizado-no-podemos-solo-con-lo-que-tenemos-en-bolivia-GB25603261",
+   "titulo": "Velasco sobre la lucha contra el crimen organizado: “No podemos solo con lo que tenemos en Bolivia”",
+   "resumen": "Juan Pablo Velasco, gobernador de Santa Cruz, se encuentra en EEUU con una agenda que incluye cooperaciones económicas y de seguridad",
+   "fecha": "2026-12-18T19:50:21.201014+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/diputados-sanciona-ley-que-amplia-por-seis-meses-el-alivio-tributario-y-la-remite-al-ejecutivo-para-su-promulgacion-OB25608996",
+   "titulo": "Diputados sanciona ley que amplía por seis meses el alivio tributario y la remite al Ejecutivo para su promulgación",
+   "resumen": "En horas de la mañana, la Cámara de Senadores aprobó la ampliación del programa de alivio tributario por seis meses. De esta manera, el beneficio se ampliará...",
+   "fecha": "2026-12-18T19:50:21.201014+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/civico-exige-al-gobierno-reforzar-la-frontera-tras-tres-asesinatos-en-la-zona-limitrofe-con-brasil-EB25606406",
+   "titulo": "Cívico exige al Gobierno reforzar la frontera tras tres asesinatos en la zona limítrofe con Brasil",
+   "resumen": "Asimismo pidió mayor presencia militar y planteó que los ministros de Gobierno y Defensa operen desde Santa Cruz; además, reiteró su rechazo a un nuevo Estad...",
+   "fecha": "2026-12-18T19:50:21.201014+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-revolucion-de-la-propiedad-y-conversaciones-de-salon-IF25572183",
+   "titulo": "La revolución de la propiedad y conversaciones de salón",
+   "resumen": "",
+   "fecha": "2026-12-18T19:50:21.201014+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/el-asesinato-de-jkf-y-sus-indecorosas-novedades-OF25570842",
+   "titulo": "El asesinato de JKF y sus indecorosas novedades",
+   "resumen": "",
+   "fecha": "2026-12-18T19:50:21.201014+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/ypfb-impulsa-nuevo-modelo-de-refinacion-que-proyecta-incrementar-en-10-000-barriles-la-produccion-en-2027/",
+   "titulo": "YPFB impulsa nuevo modelo de refinación que proyecta incrementar en 10.000 barriles la producción en 2027",
+   "resumen": "Santa Cruz, 18 de diciembre de 2026 (ABI).- YPFB Refinación S.A., subsidiaria de YPFB Corporación, presentó este viernes en Santa Cruz una nueva iniciativa para transformar el modelo de refinación en el país, que contempla la importación de petróleo crudo para su procesamiento en las refinerías bolivianas y proyecta incrementar en 10.000 barriles adicionales la […] La entrada YPFB impulsa nuevo modelo de refinación que proyecta incrementar en…",
+   "fecha": "2026-12-18T19:43:57+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/ypfb-despacha-57-millones-de-litros-de-diesel-oil-y-garantiza-abastecimiento-en-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=ypfb-despacha-57-millones-de-litros-de-diesel-oil-y-garantiza-abastecimiento-en-bolivia",
+   "titulo": "YPFB despacha 5,7 millones de litros de diésel oil y garantiza abastecimiento en Bolivia",
+   "resumen": "En los últimos días, Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) despachó un volumen promedio de 5,7 millones de litros diarios de Diésel Oil al mercado interno, situación que, según la institución,… The post YPFB despacha 5,7 millones de litros de diésel oil y garantiza abastecimiento en Bolivia first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T19:43:21+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/tras-el-escandalo-de-nvidia-estados-unidos-sumo-a-la-filial-indonesia-de-megaspeed-a-su-lista-negra-comercial/",
+   "titulo": "Tras el escándalo de Nvidia, Estados Unidos sumó a la filial indonesia de Megaspeed a su lista negra comercial",
+   "resumen": "La decisión impide a la compañía recibir tecnología avanzada estadounidense y se produce mientras autoridades de Washington y Singapur investigan presunto contrabando de semiconductores Nvidia hacia China, comprados por la empresa",
+   "fecha": "2026-12-18T19:30:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/fin-ciclo-emperador-baldivieso-deja-aurora-soria-suena-fuerte-regresar/202612181526211000694.html",
+   "titulo": "Fin de ciclo para el ‘Emperador’: Baldivieso deja Aurora y Soria suena fuerte para regresar",
+   "resumen": "Tras varios días de incertidumbre y especulaciones en el entorno del club, la dirigencia de Aurora oficializó este viernes la salida de Julio César Baldivieso y de todo su cuerpo técnico. La decisión se concretó precisamente en el día del...",
+   "fecha": "2026-12-18T19:26:21+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/el-rapero-de-island-boys-acumulo-dos-arrestos-en-tres-dias-en-miami-por-drogas-y-un-choque-sin-nunca-haber-tenido-licencia/",
+   "titulo": "El rapero de Island Boys acumuló dos arrestos en tres días en Miami por drogas y un choque sin nunca haber tenido licencia",
+   "resumen": "Flyysoulja, del dúo viral de TikTok, fue detenido el lunes con cocaína y Xanax en su camioneta y volvió a ser arrestado el miércoles al protagonizar una colisión mientras manejaba sin credencial",
+   "fecha": "2026-12-18T19:22:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/experiencia-laboral-comienza-antes-titulo-estudiantes-que-construyen-futuro-profesional-universidad/202612181516361000692.html",
+   "titulo": "La experiencia laboral comienza antes del título: estudiantes que construyen su futuro profesional en la universidad",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Esta experiencia permite que los futuros profesionales no solo acumulen conocimientos teóricos, sino que aprendan a resolver problemas, trabajar con otras personas y aplicar lo aprendido en situaciones concretas.",
+   "fecha": "2026-12-18T19:16:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/sucre-entregan-semillas-y-abono-a-productores-del-distrito-7-para-recuperar-cultivos-afectados-por-granizadas/",
+   "titulo": "Sucre: Entregan semillas y abono a productores del Distrito 7 para recuperar cultivos afectados por granizadas",
+   "resumen": "Chuquisaca, 18 de diciembre de 2026 (ABI).- La Alcaldía de Sucre, mediante la Subalcaldía del Distrito 7, entregó semillas de papaya, semillas de tomate y abono foliar a familias productoras de las comunidades La Angostura, La Compuerta y Vilcalata, con el propósito de contribuir a la recuperación de sus cultivos afectados por los cambios climáticos […] La entrada Sucre: Entregan semillas y abono a productores del Distrito 7 para recuperar…",
+   "fecha": "2026-12-18T19:16:09+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/senado-sanciona-ley-para-la-seleccion-y-designacion-del-fiscal-general/",
+   "titulo": "Senado sanciona ley para la selección y designación del Fiscal General",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El pleno de la Cámara de Senadores sancionó este viernes el proyecto de “Ley para la Selección y Designación de la o el Fiscal General del Estado”, tras aprobar las modificaciones incorporadas por la Cámara de Diputados, y lo remitió al Órgano Ejecutivo para su promulgación. […] La entrada Senado sanciona ley para la selección y designación del Fiscal General se publicó primero en ABI .",
+   "fecha": "2026-12-18T19:13:18+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/el-bcb-insta-a-confiar-en-billetes-de-la-serie-b-e-intensificara-campana-de-socializacion/?utm_source=rss&utm_medium=rss&utm_campaign=el-bcb-insta-a-confiar-en-billetes-de-la-serie-b-e-intensificara-campana-de-socializacion",
+   "titulo": "El BCB insta a confiar en billetes de la serie B e intensificará campaña de socialización",
+   "resumen": "El Banco Central de Bolivia (BCB) instó a la población a no rechazar los billetes de la serie B y confiar en su validez, ya que se encuentran en circulación,… The post El BCB insta a confiar en billetes de la serie B e intensificará campaña de socialización first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T19:12:29+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/arrestan-a-un-hombre-acusado-de-matar-a-su-madre-y-vivir-cuatro-dias-junto-a-su-cuerpo/",
+   "titulo": "Arrestan a un hombre acusado de matar a su madre y vivir cuatro días junto a su cuerpo",
+   "resumen": "Los detectives dicen que limpió la escena y usó la tarjeta bancaria de la víctima para comprar licor, y que en 2022 la policía ya había visto heridas en ella",
+   "fecha": "2026-12-18T19:10:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/bolivia-impulsa-acciones-conjuntas-de-seguridad-bajo-el-escudo-de-las-americas/",
+   "titulo": "Bolivia impulsa acciones conjuntas de seguridad bajo el Escudo de las Américas",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Mediante una mayor participación coordinada de las Fuerzas Armadas y la Policía Boliviana en iniciativas de cooperación regional contra las amenazas transnacionales, Bolivia busca avanzar hacia acciones conjuntas de seguridad en el marco del Escudo de las Américas. El ministro de Defensa, Ernesto Justiniano Urenda, informó que […] La entrada Bolivia impulsa acciones conjuntas de seguridad bajo el Escudo de…",
+   "fecha": "2026-12-18T19:08:04+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/buscan-por-asesinato-al-profugo-del-tiroteo-en-un-bar-de-florida-que-dejo-tres-muertos/",
+   "titulo": "Buscan por asesinato al prófugo del tiroteo en un bar de Florida que dejó tres muertos",
+   "resumen": "La Policía de Winter Haven identificó a Decoryenn Lequa Feacher como sospechoso y ofreció una recompensa de USD 5.000 por datos que permitan localizarlo",
+   "fecha": "2026-12-18T19:02:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/concejo-de-la-paz-aprueba-su-separacion-administrativa-del-ejecutivo-no-habra-mas-alcaldes-autoritarios/?utm_source=rss&utm_medium=rss&utm_campaign=concejo-de-la-paz-aprueba-su-separacion-administrativa-del-ejecutivo-no-habra-mas-alcaldes-autoritarios",
+   "titulo": "Concejo de La Paz aprueba su separación administrativa del Ejecutivo: “No habrá más alcaldes autoritarios”",
+   "resumen": "El Concejo Municipal de La Paz aprobó la Ley Municipal Autonómica de Separación Administrativa y Financiera de los órganos Legislativo y Ejecutivo, una normativa que permitirá al ente deliberante gestionar… The post Concejo de La Paz aprueba su separación administrativa del Ejecutivo: “No habrá más alcaldes autoritarios” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T19:01:13+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/senado-sanciona-ley-para-elegir-al-fiscal-general-del-estado-y-la-remite-al-ejecutivo-para-su-promulgacion-KB25608165",
    "titulo": "Senado sanciona ley para elegir al Fiscal General del Estado y la remite al Ejecutivo para su promulgación",
@@ -50,11 +190,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://abi.bo/bcb-insta-a-confiar-en-billetes-de-la-serie-b-e-intensificara-campana-de-socializacion/",
+   "titulo": "BCB insta a confiar en billetes de la serie B e intensificará campaña de socialización",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El Banco Central de Bolivia (BCB) instó a la población a no rechazar los billetes de la serie B y confiar en su validez, ya que se encuentran en circulación, y anunció que intensificará la campaña de socialización en mercados y centros comerciales. El presidente del […] La entrada BCB insta a confiar en billetes de la serie B e intensificará campaña de socialización se publicó primero en ABI .",
+   "fecha": "2026-12-18T18:54:13+00:00",
+   "medio": "ABI"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/gobierno-promulga-ley-bolivia-lechera-fondo-inicial-bs-77-millones/202612181451531000690.html",
    "titulo": "Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones",
    "resumen": "Con un fondo inicial de Bs 77 millones, el Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. “Si ustedes...",
    "fecha": "2026-12-18T18:51:53+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/vallegrande-mira-mercado-chino-exportar-carne-fortalecer-produccion-tecnologia_1797619644",
+   "titulo": "Vallegrande mira al mercado chino para exportar carne y fortalecer su producción con tecnología",
+   "resumen": "El municipio busca inversiones para instalar industrias, procesar alimentos y abrir mercados para la producción de los Valles. Entre las propuestas está un frigorífico para exportar carne y busca tecnología para industrializar frutas y hortalizas.",
+   "fecha": "2026-12-18T18:47:24+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/florentin-rompe-silencio-rechaza-denuncia-podria-dejarlo-tres-anos-dirigir_1797619531",
@@ -69,6 +223,13 @@
    "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. Fotos Oficina del Presidente Fotos Oficina del Presidente La entrada Paz promulga la ley “Mi Bolivia Lechera” se publicó primero en ABI .",
    "fecha": "2026-12-18T18:43:46+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/senado-sanciona-ley-elegir-nuevo-fiscal-general-abre-camino-nueva-designacion_1797619391",
+   "titulo": "Senado sanciona ley para elegir nuevo Fiscal General y abre camino a una nueva designación",
+   "resumen": "La Cámara Alta aceptó las modificaciones introducidas por Diputados al proyecto de ley, que establece un plazo máximo de 90 días para desarrollar el proceso de selección.",
+   "fecha": "2026-12-18T18:43:11+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/anh-decomisa-mas-9300-litros-gasolina-operativos-chuquisaca-cochabamba/202612181442301000688.html",
@@ -97,6 +258,13 @@
    "resumen": "Chuquisaca, 18 de diciembre de 2026 (ABI).- La Agencia Nacional de Hidrocarburos (ANH), en coordinación con la Policía Boliviana y el Ministerio Público, decomisó más de 9.300 litros de gasolina en dos operativos realizados en los departamentos de Chuquisaca y Cochabamba, donde se identificaron un punto de acopio de combustible y un vehículo que transportaba […] La entrada ANH decomisa más de 9.300 litros de gasolina en operativos en Chuquisaca…",
    "fecha": "2026-12-18T18:34:48+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-promulga-ley-inversiones-busca-capitales-empleo_1797618887",
+   "titulo": "Paz promulga la Ley de Inversiones en busca de capitales y empleo",
+   "resumen": "La norma, que fue sancionada por el Legislativo, establece garantías para los inversionistas, incentivos productivos y mecanismos para agilizar trámites. La eliminación del Impuesto a las Grandes Fortunas no fue incluida y deberá tratarse por separado.",
+   "fecha": "2026-12-18T18:34:47+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/paz-aplaude-legisladores-que-votan-pais-cuestiona-jefes-politicos-que-ordenan-rechazar-leyes/202612181432451000684.html",
@@ -3345,174 +3513,6 @@
    "resumen": "En las últimas horas, el pleno de la Cámara de Diputados determinó devolver a la Comisión de Planificación, Política Económica y Finanzas el Proyecto de Ley referido al Presupuesto General… The post Diputados devuelve a Comisión el PGE 2027; Samuel anticipa se aprobará por Decreto pero no tendrá “legitimidad” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-17T15:03:27+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/declaran-monumento-historico-al-edificio-de-un-iconico-restaurante-de-la-ruta-66-en-santa-monica-ante-la-amenaza-de-demolicion/",
-   "titulo": "Declaran monumento histórico al edificio de un icónico restaurante de la Ruta 66 en Santa Mónica ante la amenaza de demolición",
-   "resumen": "La Comisión de Monumentos votó por unanimidad para proteger un edificio Googie de 1959 que una firma inmobiliaria buscaba reemplazar por un complejo residencial de ocho plantas",
-   "fecha": "2026-12-17T15:01:06+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/sin-lara-avila-dirige-la-sesion-del-legislativo-para-definir-la-comision-del-receso-de-fin-de-ano-CK25580013",
-   "titulo": "Sin Lara, Ávila dirige la sesión del Legislativo para definir la comisión del receso de fin de año",
-   "resumen": "En la cita se analiza la resolución que establecerá el periodo de receso legislativo, previsto del 21 de diciembre al 3 de enero, y se designará a los legisl...",
-   "fecha": "2026-12-17T14:54:48.363442+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-ratifica-denuncia-contra-la-jueza-anez-y-dice-que-los-cuatro-brasilenos-del-pcc-siguen-detenidos-MF25578554",
-   "titulo": "Fiscalía ratifica denuncia contra la jueza Añez y dice que los cuatro brasileños del PCC siguen detenidos",
-   "resumen": "La información fue brindada por la fiscal departamental Rose María Barrientos, quien señaló que hay una orden de aprehensión para la jueza Carla Lorena Añez,...",
-   "fecha": "2026-12-17T14:54:48.363442+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/fiesta-de-fin-de-ano-sin-estado-de-excepcion-esto-dice-el-gobierno-sobre-la-medida-EF25576604",
-   "titulo": "¿Fiesta de fin de año sin Estado de excepción? Esto dice el Gobierno sobre la medida",
-   "resumen": "Consultado por la medida de restricción, el presidente Rodrigo Paz expresó el miércoles su deseo de que no sea necesario asumir ese tipo de decisiones puesto...",
-   "fecha": "2026-12-17T14:54:48.363442+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/sorteo-de-la-libertadores-que-equipos-entran-como-se-agrupan-y-quienes-avanzan-AF25578448",
-   "titulo": "Sorteo de la Libertadores: qué equipos entran, cómo se agrupan y quiénes avanzan",
-   "resumen": "Este jueves se realizará el sorteo de las dos primeras fases de la Copa Libertadores 2027. La ceremonia se llevará a cabo en Paraguay a las 11:00 (hora boliviana), y los representantes nacionales, Real Potosí y The Strongest, conocerán a sus rivales. ¿Cómo se realizará el sorteo? El sorteo comenzará...",
-   "fecha": "2026-12-17T14:54:48.363442+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/pollitos-nacidos-altiplano-adaptados-altura-apuesta-umsa-autonomia-avicola-paz/202612171053081000611.html",
-   "titulo": "Pollitos nacidos en el altiplano y adaptados a la altura, la apuesta de la UMSA por la autonomía avícola de La Paz",
-   "resumen": "Estudiantes de Medicina Veterinaria y Zootecnia investigan las condiciones de incubación frente al frío y la altura, con el objetivo de desarrollar aves reproductoras propias y fortalecer la producción avícola en La Paz.",
-   "fecha": "2026-12-17T14:53:08+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/eeuu-condena-a-empresario-inmobiliario-a-20-anos-de-prision-por-estafar-a-345-inversionistas-con-usd-695-millones/",
-   "titulo": "EEUU condena a empresario inmobiliario a 20 años de prisión por estafar a 345 inversionistas con USD 69,5 millones",
-   "resumen": "El juez Fred Biery dijo que Elder no habría frenado el esquema si los agentes no lo hubieran descubierto; unas 345 víctimas perdieron ahorros destinados a su retiro",
-   "fecha": "2026-12-17T14:48:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/entel-genero-bs-1-022-millones-utilidades-2026-proyecta-bs-6-000-millones-movimiento-economico_1797518662",
-   "titulo": "Entel generó Bs 1.022 millones en utilidades en 2026 y proyecta más de Bs 6.000 millones en movimiento económico",
-   "resumen": "El acto contó con la presencia del presidente, Rodrigo Paz, quien sostuvo que la estatal inicia una nueva etapa de prestación de servicios desde el Estado a la población boliviana.",
-   "fecha": "2026-12-17T14:44:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/bolivia-comienza-cuenta-regresiva-sudamericano-sub-20_1797518287",
-   "titulo": "Bolivia comienza la cuenta regresiva para el Sudamericano Sub-20",
-   "resumen": "La Verde iniciará en Santa Cruz la recta final de su preparación para el Sudamericano Sub-20, que se disputará desde el 22 de enero en Colombia. Gabriel Ramírez, integrante del cuerpo técnico, confirmó que habrá una preselección y que la lista definitiva será de 23 jugadores.",
-   "fecha": "2026-12-17T14:38:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/17/las-desesperadas-horas-de-los-popes-funcionarios-y-militares-del-regimen-cubano/",
-   "titulo": "Las desesperadas horas de los popes, funcionarios y militares del régimen cubano",
-   "resumen": "Son varios los jerarcas que buscan una salida a una situación que parece irreversible. Contactos de último momento y un debate interno que se acrecienta: cómo preservar una cuota de poder y dinero",
-   "fecha": "2026-12-17T14:35:39+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/medio-ambiente/2026/12/17/un-pantano-con-20000-caimanes-y-campamentos-remotos-como-es-uno-de-los-territorios-mas-aislados-de-estados-unidos/",
-   "titulo": "Un pantano con 20.000 caimanes y campamentos remotos: cómo es uno de los territorios más aislados de Estados Unidos",
-   "resumen": "La reciente distinción de la Unesco puso el foco internacional sobre este ecosistema de Georgia y Florida, donde la vida silvestre, la historia de antiguas comunidades y los planes de expansión turística conviven en un entorno de difícil acceso",
-   "fecha": "2026-12-17T14:31:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/conmebol-prepara-cambios-eliminatorias-mundial-2030_1797517849",
-   "titulo": "Conmebol prepara cambios para las eliminatorias al Mundial 2030",
-   "resumen": "La dirigencia sudamericana se reunirá para avanzar en el calendario y analizar la creación de una Liga de Naciones, ante la clasificación automática de Argentina, Uruguay y Paraguay.",
-   "fecha": "2026-12-17T14:30:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/alerta-roja-chapare-advierten-posibles-desbordes-rios-ichilo-chapare_1797517736",
-   "titulo": "Alerta roja en el Chapare: advierten posibles desbordes de los ríos Ichilo y Chapare",
-   "resumen": "Puerto Villarroel, Entre Ríos, Bulo Bulo, Villa Tunari y otras poblaciones están bajo amenaza, según el Senamhi.",
-   "fecha": "2026-12-17T14:28:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/mas-de-1000-nuevas-leyes-entraran-en-vigor-en-california-el-1-de-enero-de-2027/",
-   "titulo": "Más de 1000 nuevas leyes entrarán en vigor en California el 1 de enero de 2027",
-   "resumen": "Las normas regularán las redes sociales, la inteligencia artificial, los derechos laborales, la reventa de entradas y productos de consumo en todo el estado",
-   "fecha": "2026-12-17T14:24:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cuatro-dias-musica-26-agrupaciones-detalles-boda-prepara-empresario-minero_1797517368",
-   "titulo": "Cuatro días de música y 26 agrupaciones: los detalles de la boda que prepara un empresario minero",
-   "resumen": "Como dato adicional, se estima que la asistencia podría alcanzar alrededor de 8.000 personas en la primera jornada, 4.000 en la segunda, otras 4.000 en la tercera y hasta 20.000 durante el cierre. Estas cifras corresponden a estimaciones de asistencia",
-   "fecha": "2026-12-17T14:23:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/allanan-casa-hermana-exjefe-felcn-incautan-us-300000-casi-bs-1-millon/202612171021591000616.html",
-   "titulo": "Allanan casa de hermana del exjefe de la FELCN e incautan $us 300.000 y casi Bs 1 millón",
-   "resumen": "La Fiscalía Anticorrupción incautó casi Bs 1 millón y al menos $us 300.000 durante el allanamiento de un inmueble en la ciudad de La Paz, registrado a nombre de una de las hermanas del exdirector nacional de la Fuerza Especial de Lucha Contra el...",
-   "fecha": "2026-12-17T14:21:59+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/condenaron-a-33-anos-de-prision-a-un-ex-misionero-de-ohio-por-abusar-de-decena-de-ninos-en-haiti/",
-   "titulo": "Condenaron a 33 años de prisión a un ex misionero de Ohio por abusar de decena de niños en Haití",
-   "resumen": "El tribunal federal dictó la pena contra Jeriah Mast tras admitir agresiones a más de 30 menores vulnerables. Además deberá pagar una restitución económica para los afectados",
-   "fecha": "2026-12-17T14:17:43+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/tiktok-apelar%C3%A1-la-multa-de-1910-millones-de-euros-por-su-dise%C3%B1o-adictivo",
-   "titulo": "TikTok apelará la multa de 1.910 millones de euros por su diseño adictivo",
-   "resumen": "EUROPA PRESS TikTok ha acusado este jueves a la Comisión Europea de \"ignorar\" sus propuestas de cambio para corregir las irregularidades detectadas por Bruselas en el diseño adictivo de su plataforma, por lo que ha anunciado medidas legales para recurrir la multa de 1.910 millones de euros que le ha sido impuesta por violar la Ley europea de Servicios Digitales (DSA, por sus siglas en inglés). \"No estamos de acuerdo en absoluto con la decisión…",
-   "fecha": "2026-12-17T14:14:58+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cae-paraguay-exsecretario-bugao-narco-proveia-droga-bolivia-peru-traficarla-brasil-europa_1797516719",
-   "titulo": "Cae en Paraguay el exsecretario de 'Bugão', un narco que se proveía droga de Bolivia y Perú para traficarla a Brasil y Europa",
-   "resumen": "Los informes de las autoridades paraguayas señalan que, pese a estar detenido el capo narcotraficante 'Bugão', su estructura seguía operando debido a la lealtad de sus principales colaboradores, entre ellos Favián Vera Franco",
-   "fecha": "2026-12-17T14:11:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cine/20261217/odisea-lidera-7-categorias-listas-preliminares-oscar",
-   "titulo": "La Odisea lidera, con 7 categorías, las listas preliminares de los Óscar",
-   "resumen": "La Odisea (The Odyssey), película dirigida por Christopher Nolan, lidera con siete menciones las primeras listas preliminares de los premios Óscar, anunciadas por la Academia de Hollywood como paso previo a las nominaciones oficiales del próximo 21 de enero, tras superar la primera selección en 12 categorías. De acuerdo con el anuncio oficial de la institución cinematográfica, el largometraje basado en la epopeya griega figura en las…",
-   "fecha": "2026-12-17T14:09:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/el-gobierno-justifica-los-bs-8-3-millones-presupuestados-para-la-oficina-de-la-primera-dama-es-para-gestion-social/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-justifica-los-bs-8-3-millones-presupuestados-para-la-oficina-de-la-primera-dama-es-para-gestion-social",
-   "titulo": "El Gobierno justifica los Bs 8.3 millones presupuestados para la Oficina de la Primera Dama: “Es para gestión social”",
-   "resumen": "El ministro de Economía, Christian Morales, durante su exposición ante la Cámara de Diputados, justificó que el Presupuesto General del Estado destine 8.3 millones de bolivianos a la Oficina de… The post El Gobierno justifica los Bs 8.3 millones presupuestados para la Oficina de la Primera Dama: “Es para gestión social” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T14:08:09+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/dos-muertos-tras-la-caida-de-un-arbol-sobre-vehiculos-en-maryland/",
-   "titulo": "Dos muertos tras la caída de un árbol sobre vehículos en Maryland",
-   "resumen": "Un bebé de tres meses recibió el alta y otra conductora fue trasladada en helicóptero luego del accidente ocurrido en la Ruta 1, cerca de Bel Air",
-   "fecha": "2026-12-17T14:07:59+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261217/capilla-sixtina-del-altiplano-ya-esta-restaurada-apoyo-eeuu",
-   "titulo": "La Capilla Sixtina del Altiplano ya está restaurada con el apoyo de EEUU",
-   "resumen": "El gobierno de Estados Unidos destinó 66,240 dólares del Fondo de Preservación Cultural de Estados Unidos de América para restaurar la iglesia de Curahuara de Carangas, conocida como la “Capilla Sixtina del Altiplano”. El proyecto comenzó en abril y duró más de siete meses. El templo con su majestuoso techo con murales impresionantes está ubicado en la provincia Sajama, del departamento de Oruro. “Desde hace más de 25 años, la Embajada de…",
-   "fecha": "2026-12-17T14:07:53+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/la-ley-de-inversiones-tiene-errores-es-burocratica-y-necesita-ajustes-para-atraer-los-capitales-advierte-analista-LF25578074",
-   "titulo": "La Ley de inversiones tiene “errores”, es burocrática y necesita ajustes para atraer los capitales, advierte analista",
-   "resumen": "El analista Ramiro Cavero apuntó a la Agencia Boliviana de Inversiones que se crea con la norma y advirtió que “lamentablemente la ley nos regresa a las époc...",
-   "fecha": "2026-12-17T14:03:13.380569+00:00",
-   "medio": "Unitel"
   }
  ]
 }
