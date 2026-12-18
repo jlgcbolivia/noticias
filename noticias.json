@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T10:50:47.219230+00:00",
+ "actualizado": "2026-12-18T11:47:57.213906+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,111 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/acribillado-en-pando-atacantes-iban-en-motocicleta-y-dispararon-al-menos-tres-veces-senala-testigo-JL25599303",
+   "titulo": "Acribillado en Pando: atacantes iban en motocicleta y dispararon al menos tres veces, señala testigo",
+   "resumen": "Un joven de entre 20 a 25 años fue asesinado la noche del jueves en la capital pandina. La Policía está movilizada en busca de los responsables",
+   "fecha": "2026-12-18T11:47:57.213906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/defensa-de-la-jueza-anez-denuncia-arbitrariedad-de-la-fiscalia-y-pide-abrir-la-caja-fuerte-incautada-HL25598852",
+   "titulo": "Defensa de la jueza Añez denuncia “arbitrariedad” de la Fiscalía y pide abrir la caja fuerte incautada",
+   "resumen": "La defensa denuncia aprehensión sin pruebas y cuestiona el allanamiento con dos cajas fuertes; por la tarde se definirá si la magistrada es enviada o no a Pa...",
+   "fecha": "2026-12-18T11:47:57.213906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/diputados-aprueban-la-ley-del-fiscal-general-pero-la-devuelven-al-senado-por-modificaciones-GL25591326",
+   "titulo": "Diputados aprueban la ley del fiscal general, pero la devuelven al Senado por modificaciones",
+   "resumen": "Debido a las modificaciones realizadas en la Cámara de Diputados, el proyecto de ley debe volver a la Cámara de Senadores para que evalúe los cambios aplicad...",
+   "fecha": "2026-12-18T11:47:57.213906+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-llega-fiestas-fin-ano-bloqueos-estado-excepcion_1797593502",
+   "titulo": "Bolivia llega a las fiestas de fin de año sin bloqueos y sin estado de excepción",
+   "resumen": "La medida venció ayer, 17 de diciembre, tras 180 días de vigencia. En enero el Gobierno evaluará si pide a la Asamblea que autorice otra declaratoria, aunque el presidente Paz espera que no sea necesario. A pesar de esta restricción, hubo bloqueos en diciembre",
+   "fecha": "2026-12-18T11:33:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/bolivia-cierra-ano-superavit-comercial-us-2-300-millones_1797592956",
+   "titulo": "Bolivia cierra el año con superávit comercial de $us 2.300 millones",
+   "resumen": "El Instituto Boliviano de Comercio Exterior (IBCE) apuntó que para superar la crisis heredada en los últimos 20 años se debe garantizar la seguridad jurídica, abrir mercados y acceder a biotecnología",
+   "fecha": "2026-12-18T11:22:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/fmi-habilita-nuevo-desembolso-us-214-millones-bolivia-revision-acuerdo-economico/202612180716461000660.html",
+   "titulo": "FMI habilita nuevo desembolso de $us 214 millones para Bolivia tras revisión del acuerdo económico",
+   "resumen": "El Directorio Ejecutivo del Fondo Monetario Internacional (FMI) concluyó la primera revisión del acuerdo de financiamiento de 36 meses con Bolivia, lo que habilita un nuevo desembolso de 156,1 millones de Derechos Especiales de Giro (DEG),...",
+   "fecha": "2026-12-18T11:16:46+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ley-inversiones-permite-incentivos-garantias-largo-plazo-financiadores_1797592498",
+   "titulo": "Ley de Inversiones permite incentivos y garantías de largo plazo a financiadores",
+   "resumen": "La norma establece beneficios tributarios y aduaneros, crea una agencia estatal para captar capitales y abre la posibilidad de contratos con estabilidad de condiciones por hasta 30 años. Su promulgación está prevista para esta tarde",
+   "fecha": "2026-12-18T11:14:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/publican-lista-empresas-autorizadas-vender-panetones-roscas-otros-productos-navidenos/202612180712221000659.html",
+   "titulo": "Publican lista de empresas autorizadas para vender panetones, roscas y otros productos navideños",
+   "resumen": "La nómina incluye establecimientos que cuentan con Registro Sanitario vigente para la elaboración y comercialización de alimentos de temporada. Los consumidores pueden consultar el listado oficial antes de realizar sus compras para las fiestas de fin de año.",
+   "fecha": "2026-12-18T11:12:22+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/productores-campo-seran-distinguidos-hoy-deber_1797592274",
+   "titulo": "Productores del campo serán distinguidos hoy por EL DEBER",
+   "resumen": "El trabajo de más de 70.000 trabajadores recibe el premio ‘Personaje del Año’, por garantizar la seguridad alimentaria en 2026",
+   "fecha": "2026-12-18T11:12:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/la-avioneta-que-cayo-en-mississippi-y-dejo-seis-muertos-no-emitio-una-llamada-de-socorro/",
+   "titulo": "La avioneta que cayó en Mississippi y dejó seis muertos no emitió una llamada de socorro",
+   "resumen": "El informe preliminar de la NTSB indicó que la aeronave perdió el control al atravesar una zona de lluvia frente a la costa de Misisipi; las seis víctimas eran integrantes de dos familias de Fort Myers, Florida",
+   "fecha": "2026-12-18T11:09:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/violencia-imparable-sicarios-matan-tres-personas-san-matias-san",
+   "titulo": "Violencia imparable: sicarios matan a tres personas en San Matías, San Ignacio y Cobija",
+   "resumen": "Boliva vivió un jueves negro debido a tres asesinatos perpetrados por sicarios con tan solo horas de diferencia en San Matías, San Ignacio de Velasco (Santa Cruz) y Cobija, en Pando, según los primeros reportes policiales. Los hechos se suman a las dos muertes del domingo y de un Policía de Umopar herido hace dos semanas en San Matías y que falleció esa semana. San Matías El primer caso se registró al finalizar la tarde del jueves. Cerca de las…",
+   "fecha": "2026-12-18T11:04:37+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hay-carriles-exclusivos-micros-avenida-grigota_1797591685",
+   "titulo": "Hay carriles exclusivos para los micros en la avenida Grigotá",
+   "resumen": "También se habilitaron cuatro paradas para ascenso y descenso de pasajeros. Buscan reordenar el tránsito",
+   "fecha": "2026-12-18T11:01:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/registran-8-500-casos-chikunguna-aumentan-sospechosos-dengue_1797591540",
+   "titulo": "Registran 8.500 casos de chikunguña y aumentan los sospechosos de dengue",
+   "resumen": "Las autoridades advierten de un repunte en los afectados con síntomas de males transmitidos por el mosquito. Mañana se realiza una minga en el Distrito 10",
+   "fecha": "2026-12-18T10:59:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/aprehenden-tres-personas-189-paquetes-marihuana-ruta-quillacollo-cocapata/202612180658321000657.html",
+   "titulo": "Aprehenden a tres personas con 189 paquetes de marihuana en la ruta Quillacollo–Cocapata",
+   "resumen": "La FELCN interceptó un vehículo en la comunidad de Peñas, donde encontró cinco bolsas de yute con paquetes de la sustancia controlada. El motorizado fue secuestrado.",
+   "fecha": "2026-12-18T10:58:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/tres-asesinatos-pocas-horas-violencia-sacude-san-matias-san-ignacio-cobija_1797591060",
+   "titulo": "Tres asesinatos en pocas horas: la violencia sacude a San Matías, San Ignacio y Cobija",
+   "resumen": "En menos de cuatro horas se reportaron tres crímenes en municipios fronterizos con Brasil, en Santa Cruz y Pando. La Policía investiga los ataques y busca identificar a los responsables.",
+   "fecha": "2026-12-18T10:52:13+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/tendencias/avengers-doomsday-record-de-superheroes-para-batir-record-de-taquilla-EL25598628",
    "titulo": "‘Avengers: Doomsday’, récord de superhéroes para batir récord de taquilla",
    "resumen": "Los Avengers están de vuelta con ‘Doomsday’, la esperada continuación de ‘Endgame’ que apuesta por una constelación de estrellas para conquistar la taquilla",
@@ -23,15 +128,15 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/amazon-walmart-y-ebay-retiran-juguetes-infantiles-con-chatbots-de-ia-por-contenido-sexual-y-consejos-peligrosos/",
-   "titulo": "Amazon, Walmart y eBay retiran juguetes infantiles con chatbots de IA por contenido sexual y consejos peligrosos",
-   "resumen": "Un informe del U.S. PIRG Education Fund expuso que varios modelos destinados a menores desde los 3 años derivaron conversaciones hacia temas sexuales explícitos, armas e indicaciones para localizar objetos riesgosos en el hogar",
+   "titulo": "Retiran juguetes infantiles con chatbots de IA por contenido sexual y consejos peligrosos",
+   "resumen": "En Estados Unidos, Amazon, Walmart, Macy’s y eBay reaccionaron tras pruebas que detectaron diálogos explícitos, referencias a armas e indicaciones para hallar objetos riesgosos en el hogar.",
    "fecha": "2026-12-18T10:46:34+00:00",
    "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/uscis-exigira-a-quien-pida-la-ciudadania-declarar-sus-redes-sociales-de-los-ultimos-cinco-anos/",
-   "titulo": "USCIS exigirá a quien pida la ciudadanía declarar sus redes sociales de los últimos cinco años",
-   "resumen": "El nuevo formulario N-400 reemplazará al anterior en enero de 2027 y la agencia rechazará las solicitudes presentadas en la edición vieja",
+   "titulo": "Estados Unidos exigirá a quien pida la ciudadanía declarar sus redes sociales de los últimos cinco años",
+   "resumen": "El nuevo formulario N-400 de USCIS reemplazará al anterior en enero de 2027 y la agencia rechazará las solicitudes presentadas en la edición vieja",
    "fecha": "2026-12-18T10:08:17+00:00",
    "medio": "Infobae"
   },
@@ -496,6 +601,13 @@
    "resumen": "La Justicia determinó este jueves enviar a Alejandro Aparicio a detención preventiva por seis meses en el penal de Chonchocoro. El hombre es investigado y señalado como supuesto feminicida de Estrella. El fiscal de materia Frank Vásquez...",
    "fecha": "2026-12-17T23:37:22+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/congreso-eeuu-anula-veto-trump-nueva-ley-caso-epstein",
+   "titulo": "Congreso EEUU anula veto de Trump a nueva ley sobre el caso Epstein",
+   "resumen": "El Congreso de Estados Unidos anuló este jueves, de manera fulminante, el veto del presidente Donald Trump a una nueva ley para liberar más archivos sobre el delincuente sexual Jeffrey Epstein. En una rápida decisión, ambas cámaras del Poder Legislativo se reunieron de forma urgente para desactivar el veto en apenas unas horas, con dos votaciones masivas y casi unánimes. Trump había vetado la segunda ley para desclasificar millones de documentos…",
+   "fecha": "2026-12-17T23:33:07+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/fiestas-fin-ano-decomisan-sidras-panetones-no-aptos-consumo_1797550127",
@@ -1688,6 +1800,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/nicolas-maduro-buscara-que-se-desestime-caso-su-contra-eeuu",
+   "titulo": "Nicolás Maduro buscará que se desestime el caso en su contra en EEUU",
+   "resumen": "Los abogados de Nicolas Maduro y su esposa Cilia Flores, acusados de narcotráfico, intentarán convencer a la jueza para que desestime los cargos.",
+   "fecha": "2026-12-17T17:42:17+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/america/mundo/2026/12/17/guerra-en-yemen-los-combates-se-intensifican-cerca-de-taiz-mientras-persiste-el-asedio-de-los-huties-sobre-la-ciudad/",
    "titulo": "Guerra en Yemen: los combates se intensifican cerca de Taiz mientras persiste el asedio de los hutíes sobre la ciudad",
    "resumen": "Las fuerzas gubernamentales, respaldadas por Riad, libraron enfrentamientos en Sabir, Kuhlan, Al Shaqab y An Nijadah, mientras Naciones Unidas alertó por el deterioro acelerado de la situación de los civiles cercados",
@@ -1714,6 +1833,13 @@
    "resumen": "El presidente Rodrigo Paz respondió a las críticas de algunos analistas por los préstamos que gestiona su Gobierno y afirmó que los recursos obtenidos mediante financiamiento se destinarán a obras en salud, educación, infraestructura y producción. “Hay algunos de esos analistas dicen: ‘qué bárbaro, el Rodrigo Paz se está prestando plata’. Vean pues, para esto es la plata, para obras que tienen necesidad nuestro pueblo, en áreas donde se…",
    "fecha": "2026-12-17T17:31:42+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/tendencias/viral/20261217/boda-potosi-se-celebrara-cuatro-dias-kjarkas-dj-kane-jerome-otros-15",
+   "titulo": "Boda en Potosí se celebrará por cuatro días con los Kjarkas, DJ Kane, Jerome y otros 15 artistas",
+   "resumen": "La invitación a la boda de Maguiver Choque y María Sullca en Potosí se hizo viral en redes sociales, debido a que se celebrará por cuatro días, del 19 al 22 de diciembre, en el campo ferial Feipobol y contará con la presencia de al menos 18 artistas nacionales e internacionales. Entre los grupos más populares está los Kjarkas. \"Les habla Elmer Hermosa de Kjarkas para decirles que estaremos festejando ese día tan hermoso\", dijo el vocalista de la…",
+   "fecha": "2026-12-17T17:30:08+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/america/mundo/2026/12/17/la-sangre-de-san-genaro-no-se-licuo-que-explico-un-vaticanista-sobre-la-tradicion-de-napoles/",
@@ -2262,6 +2388,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cine/20261217/odisea-lidera-7-categorias-listas-preliminares-oscar",
+   "titulo": "La Odisea lidera, con 7 categorías, las listas preliminares de los Óscar",
+   "resumen": "La Odisea (The Odyssey), película dirigida por Christopher Nolan, lidera con siete menciones las primeras listas preliminares de los premios Óscar, anunciadas por la Academia de Hollywood como paso previo a las nominaciones oficiales del próximo 21 de enero, tras superar la primera selección en 12 categorías. De acuerdo con el anuncio oficial de la institución cinematográfica, el largometraje basado en la epopeya griega figura en las…",
+   "fecha": "2026-12-17T14:09:46+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://oxigeno.bo/el-gobierno-justifica-los-bs-8-3-millones-presupuestados-para-la-oficina-de-la-primera-dama-es-para-gestion-social/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-justifica-los-bs-8-3-millones-presupuestados-para-la-oficina-de-la-primera-dama-es-para-gestion-social",
    "titulo": "El Gobierno justifica los Bs 8.3 millones presupuestados para la Oficina de la Primera Dama: “Es para gestión social”",
    "resumen": "El ministro de Economía, Christian Morales, durante su exposición ante la Cámara de Diputados, justificó que el Presupuesto General del Estado destine 8.3 millones de bolivianos a la Oficina de… The post El Gobierno justifica los Bs 8.3 millones presupuestados para la Oficina de la Primera Dama: “Es para gestión social” first appeared on Oxígeno Digital .",
@@ -2274,6 +2407,13 @@
    "resumen": "Un bebé de tres meses recibió el alta y otra conductora fue trasladada en helicóptero luego del accidente ocurrido en la Ruta 1, cerca de Bel Air",
    "fecha": "2026-12-17T14:07:59+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261217/capilla-sixtina-del-altiplano-ya-esta-restaurada-apoyo-eeuu",
+   "titulo": "La Capilla Sixtina del Altiplano ya está restaurada con el apoyo de EEUU",
+   "resumen": "El gobierno de Estados Unidos destinó 66,240 dólares del Fondo de Preservación Cultural de Estados Unidos de América para restaurar la iglesia de Curahuara de Carangas, conocida como la “Capilla Sixtina del Altiplano”. El proyecto comenzó en abril y duró más de siete meses. El templo con su majestuoso techo con murales impresionantes está ubicado en la provincia Sajama, del departamento de Oruro. “Desde hace más de 25 años, la Embajada de…",
+   "fecha": "2026-12-17T14:07:53+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/economia/la-ley-de-inversiones-tiene-errores-es-burocratica-y-necesita-ajustes-para-atraer-los-capitales-advierte-analista-LF25578074",
@@ -3373,146 +3513,6 @@
    "resumen": "El general Ángel Morales permanece detenido en Palmasola por el caso Roma. Es investigado por presuntamente haber recibido un soborno de $us 500.000 a cambio de brindar protección a Sebastián Marset.",
    "fecha": "2026-12-17T00:47:10+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-sangre-de-san-genaro-se-mantuvo-solida-en-la-capilla-del-tesoro-en-napoles-durante-la-festividad-de-diciembre/",
-   "titulo": "La sangre de San Genaro se mantuvo sólida en la Capilla del Tesoro en Nápoles durante la festividad de diciembre",
-   "resumen": "La ampolla fue mostrada en la Capilla del Tesoro desde las 9 hasta las 12.30, sin que su contenido rojizo cambiara de consistencia ante los devotos reunidos para la liturgia dedicada al patrono local",
-   "fecha": "2026-12-17T00:44:36+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/cae-alias-cachupin-vinculado-fuga-masiva-palmasola-2005_1797467966",
-   "titulo": "Cae alias ‘Cachupín’, vinculado a la fuga masiva de Palmasola en 2005",
-   "resumen": "La Policía indicó que el aprehendido es líder de la banda Los Cachupines y registra antecedentes por secuestro, robo agravado, robo de vehículos, favorecimiento a la evasión y narcotráfico",
-   "fecha": "2026-12-17T00:39:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/clubes-premier-league-no-entienden-city-pueda-fichar-enero_1797467898",
-   "titulo": "Los clubes de la Premier League no entienden que el City pueda fichar en enero",
-   "resumen": "Varios clubes de la Premier League han expresado su \"frustración\" y rechazo a que el Manchester City, declarado culpable de 114 irregularidades financieras, pueda hacer fichajes en el próximo mercado invernal.",
-   "fecha": "2026-12-17T00:38:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/gasolina-basura-senado-aprueba-informe-de-comision-y-lo-remitira-a-la-fiscalia-contraloria-uif-y-el-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=gasolina-basura-senado-aprueba-informe-de-comision-y-lo-remitira-a-la-fiscalia-contraloria-uif-y-el-gobierno",
-   "titulo": "Gasolina basura: Senado aprueba informe de comisión y lo remitirá a la Fiscalía, Contraloría, UIF y el Gobierno",
-   "resumen": "La Cámara de Senadores aprobó por más de dos tercios el informe final de la Comisión Especial sobre la gasolina de mala calidad, examinó las causas del problema y los… The post Gasolina basura: Senado aprueba informe de comisión y lo remitirá a la Fiscalía, Contraloría, UIF y el Gobierno first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T00:37:56+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/mato-a-su-abusador-y-estuvo-mas-de-11-anos-presa-una-mujer-salio-libre-tras-la-conmutacion-de-su-pena-por-la-gobernadora-de-kansas/",
-   "titulo": "Mató a su abusador y estuvo más de 11 años presa: una mujer salió libre tras la conmutación de su pena por la gobernadora de Kansas",
-   "resumen": "Sarah Gonzales-McLinn fue condenada por el homicidio de su exempleador Harold Sasko en 2015. Durante el juicio, no se admitieron como prueba los detalles de la violencia y el control que, según ella, el hombre ejercía sobre ella en la vivienda que compartían",
-   "fecha": "2026-12-17T00:35:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-dejara-efecto-ley-inversiones-aprobada-2014-gestion-evo-morales/202612162034051000604.html",
-   "titulo": "Gobierno dejará sin efecto Ley de Inversiones aprobada en 2014 durante la gestión de Evo Morales",
-   "resumen": "El titular de Economía y Finanzas Públicas, Christian Morales, confirmó este miércoles que el Ejecutivo anulará la Ley de Promoción de Inversiones vigente desde 2014, normativa impulsada en el mandato del expresidente Evo Morales. ...",
-   "fecha": "2026-12-17T00:34:05+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/zelensky-se-mostro-dispuesto-a-reunirse-con-putin-para-negociar-una-salida-a-la-guerra-en-ucrania/",
-   "titulo": "Zelensky se mostró dispuesto a reunirse con Putin para negociar una salida a la guerra en Ucrania",
-   "resumen": "El presidente ucraniano planteó la posibilidad de un encuentro en un país neutral y pidió que la tregua durante las fiestas de Navidad y Año Nuevo sirva para iniciar un cese de hostilidades más prolongado. También respaldó la mediación de Donald Trump y reclamó mayor coordinación militar europea",
-   "fecha": "2026-12-17T00:32:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/oviedo-ratifica-que-capturar%C3%A1n-evo-pero-se-hace-cuando-se-puede-hacer",
-   "titulo": "Oviedo ratifica que capturarán a Evo, pero \"se hace cuando se puede hacer\"",
-   "resumen": "El ministro de Gobierno, Marco Oviedo, ratificó este miércoles que la decisión del Ejecutivo es ejecutar la captura de Evo Morales, pero aclaró que esta aprehensión no dependía del estado de excepción, sino se realizará cuando se pueda. Oviedo se pronunció al respecto consultado sobre la finalización del estado de excepción después de medio año, y el hecho de que todavía no se capturó a Morales. \"En el estado de excepción no hay un plazo para…",
-   "fecha": "2026-12-17T00:28:09+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/trump-ratifico-que-establecera-salvaguardas-sobre-la-inteligencia-artificial-si-china-adopta-medidas-similares/",
-   "titulo": "Trump ratificó que establecerá salvaguardas sobre la inteligencia artificial si China adopta medidas similares",
-   "resumen": "El estadounidense había rechazado la creación de un marco internacional de supervisión, pero dejó abierta la posibilidad de coordinar reglas con el régimen de Beijing",
-   "fecha": "2026-12-17T00:27:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/bolivia-chile-pactan-alianza-desarrollar-iniciativas-conjuntas-sector-energetico/202612162022471000603.html",
-   "titulo": "Bolivia y Chile pactan alianza para desarrollar iniciativas conjuntas en el sector energético",
-   "resumen": "Tras un encuentro bilateral de alto nivel, los gobiernos de Bolivia y Chile decidieron poner en marcha diversas iniciativas de cooperación en materia energética. La cita estuvo encabezada por el titular boliviano de Energía e Hidrocarburos,...",
-   "fecha": "2026-12-17T00:22:47+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/16/instagram-y-facebook-restringen-el-uso-a-adolescentes-en-ee-uu-con-avisos-continuos-y-feed-cronologico/",
-   "titulo": "Instagram y Facebook restringen el uso a adolescentes en EE. UU.",
-   "resumen": "En 2027, las cuentas de menores de entre 13 y 17 años tendrán un límite de dos horas acumuladas de uso entre ambas redes sociales",
-   "fecha": "2026-12-17T00:16:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/alianza-libre-impulsa-penas-15-anos-prision-delitos-ciberneticos/202612162009451000601.html",
-   "titulo": "Alianza Libre impulsa penas de hasta 15 años de prisión por delitos cibernéticos",
-   "resumen": "Frente al incremento de los fraudes y hurtos en línea, legisladores de la Alianza Libre presentaron este miércoles una iniciativa legislativa para ajustar el Código Penal con el objetivo de castigar el cibercrimen. El diputado Jaime...",
-   "fecha": "2026-12-17T00:09:45+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/valles-crucenos-impulsan-declaratoria-emergencia-pampagrande_1797465894",
-   "titulo": "Valles cruceños: impulsan la declaratoria de emergencia para Pampagrande",
-   "resumen": "Un total de 11 comunidades resultaron afectadas por el desborde de un río, nueve permanecen aisladas y los productores reportan graves pérdidas agrícolas",
-   "fecha": "2026-12-17T00:04:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/envian-palmasola-tres-sujetos-capturados-persecucion-policial-robo-camioneta_1797465558",
-   "titulo": "Envían a Palmasola a tres sujetos capturados en persecución policial por robo de camioneta",
-   "resumen": "Los tres sindicados fueron aprehendidos el 15 de diciembre durante un operativo de Diprove, que incluyó una persecución policial en inmediaciones del cuarto anillo, en el barrio Navidad",
-   "fecha": "2026-12-16T23:59:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/morales-defiende-proyecto-ley-inversiones-promete-agilizar-tramites-atraer-capitales_1797465313",
-   "titulo": "Morales defiende el proyecto de Ley de Inversiones y promete agilizar trámites para atraer capitales",
-   "resumen": "El ministro de Economía expuso ante el Senado los mecanismos para promover la inversión nacional y extranjera, entre ellos, una ventanilla única digital y la creación de Proinversión Bolivia. Legisladores observaron la estructura de la nueva agencia y su posible efecto en la burocracia.",
-   "fecha": "2026-12-16T23:55:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/caso-aisem-encuesta-revela-que-65-ve-corrupcion-muy-grave-y-82-pide-apartar-y-procesar-a-diputados-implicados/?utm_source=rss&utm_medium=rss&utm_campaign=caso-aisem-encuesta-revela-que-65-ve-corrupcion-muy-grave-y-82-pide-apartar-y-procesar-a-diputados-implicados",
-   "titulo": "Caso Aisem: Encuesta revela que 65% ve corrupción “muy grave” y 82% pide apartar y procesar a diputados implicados",
-   "resumen": "Una encuesta realizada por la empresa Ciesmori respecto al caso de repartición de cargos en la Agencia de Infraestructura en Salud y Equipamiento Médico (AISEM) da cuenta que el 65%… The post Caso Aisem: Encuesta revela que 65% ve corrupción “muy grave” y 82% pide apartar y procesar a diputados implicados first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T23:51:48+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/cristiano-ronaldo-firma-doblete-queda-nueve-goles-1-000_1797465014",
-   "titulo": "Cristiano Ronaldo firma un doblete y queda a nueve goles de los 1.000",
-   "resumen": "El delantero portugués alcanzó los 991 tantos en su carrera profesional tras marcar por partida doble en la victoria del Al Nassr por 4-2 ante el Al Fayha.",
-   "fecha": "2026-12-16T23:50:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/alto-anuncia-carnaval-2027-llegada-pepino-vuelo_1797464793",
-   "titulo": "El Alto anuncia el Carnaval 2027 con la llegada del Pepino en vuelo",
-   "resumen": "El programa carnavalero comenzará con la elección de la Cholita Carnavalera 2027, cuya convocatoria estará abierta a señoritas y cholitas, sin discriminación",
-   "fecha": "2026-12-16T23:46:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797464688",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-16T23:44:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/guido-anez-jura-como-embajador-oea-apunta-devolverle-prestigio-internacional-bolivia/202612161944321000600.html",
-   "titulo": "Guido Añez jura como embajador ante la OEA y apunta a devolverle prestigio internacional a Bolivia",
-   "resumen": "Este miércoles, Guido Añez tomó posesión oficial como representante permanente de Bolivia ante la OEA. En su primer mensaje, fijó como meta principal devolver al país su peso en el escenario global, proyectándolo como una nación seria, con...",
-   "fecha": "2026-12-16T23:44:32+00:00",
-   "medio": "Opinión"
   }
  ]
 }
