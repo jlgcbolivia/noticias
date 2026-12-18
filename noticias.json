@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T01:03:20.600218+00:00",
+ "actualizado": "2026-12-18T01:57:49.638055+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,101 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-a-punta-de-pistola-roban-moto-a-un-adulto-mayor-y-despues-la-utilizan-para-cometer-otro-asalto-GL25594354",
+   "titulo": "Santa Cruz: A punta de pistola roban moto a un adulto mayor y después la utilizan para cometer otro asalto",
+   "resumen": "Una tarde de violencia e inseguridad se vivió en la ciudad de Santa Cruz de la Sierra este jueves, luego de que dos sujetos armados sembraran el terror desde...",
+   "fecha": "2026-12-18T01:57:49.638055+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/endrick-pide-salir-del-madrid-en-el-mercado-de-pases-para-tener-mas-minutos-ML25593719",
+   "titulo": "Endrick pide salir del Madrid en el mercado de pases para tener más minutos",
+   "resumen": "Con poco tiempo de juego en el Real Madrid, el joven atacante brasileño Endrick admitió este jueves su deseo de salir del club blanco en el mercado de enero. Endrick participó este jueves en la victoria 3-1 ante el Ávila por los dieciseisavos de final de la Copa del Rey, un duelo que el entrenador J...",
+   "fecha": "2026-12-18T01:57:49.638055+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-anuncia-endurecimiento-leyes-mayor-control-policial-ola-violencia-pais/202612172146371000653.html",
+   "titulo": "Gobierno anuncia endurecimiento de leyes y mayor control policial ante ola de violencia en el país",
+   "resumen": "El Gobierno anunció un paquete de reformas legales y medidas operativas para enfrentar el avance del crimen organizado, que incluye tipificar el sicariato y el narcoterrorismo como delitos autónomos, reforzar los controles de seguridad y ampliar la coordinación entre instituciones, tras la escalada de hechos violentos registrada principalmente en Santa Cruz.",
+   "fecha": "2026-12-18T01:46:37+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/seguro-agrario-minka-indemniza-con-mas-de-bs-17-millones-a-21-630-productores-de-seis-departamentos/",
+   "titulo": "Seguro Agrario Minka indemniza con más de Bs 17 millones a 21.630 productores de seis departamentos",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).- El presidente Rodrigo Paz encabezó el acto de indemnización del Seguro Agrario Minka de Bs 17.022.427,50 que beneficia a 21.630 productores de la agricultura familiar de Chuquisaca, Cochabamba, La Paz, Oruro, Potosí y Santa Cruz. El primer mandatario destacó la unidad y la producción como pilares para […] La entrada Seguro Agrario Minka indemniza con más de Bs 17 millones a 21.630 productores de seis…",
+   "fecha": "2026-12-18T01:39:24+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/directorio-del-fmi-autoriza-un-segundo-desembolso-de-us-214-millones-para-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=directorio-del-fmi-autoriza-un-segundo-desembolso-de-us-214-millones-para-bolivia",
+   "titulo": "Directorio del FMI autoriza un segundo desembolso de $us 214 millones para Bolivia",
+   "resumen": "El Fondo Monetario Internacional (FMI) autorizó un segundo desembolso de 214 millones de dólares para Bolivia. “El Directorio Ejecutivo del Fondo Monetario Internacional concluyó la primera revisión del acuerdo con… The post Directorio del FMI autoriza un segundo desembolso de $us 214 millones para Bolivia first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T01:31:10+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/ecuador-aprueba-aumentar-penas-crimen-organizado-reducirlas-militares_1797557321",
+   "titulo": "Ecuador aprueba aumentar las penas al crimen organizado y reducirlas a los militares",
+   "resumen": "El proyecto aprobado, que busca \"combatir la impunidad\" según el oficialismo, contempla 130 artículos reformatorios, incide sobre 174 disposiciones del código penal e incluye la tipificación de nuevos delitos",
+   "fecha": "2026-12-18T01:28:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/china-eleva-escala-nacional-investigacion-escandalo-carne-cerdos-enfermos_1797557207",
+   "titulo": "China eleva a escala nacional la investigación sobre escándalo de carne de cerdos enfermos",
+   "resumen": "La Oficina de Seguridad Alimentaria del Consejo de Estado (Ejecutivo chino) puso el caso bajo supervisión especial y ordenó a la provincia de Heilongjiang investigar a fondo el sacrificio y venta ilegal de estos animales, castigar a los responsables y depurar responsabilidades",
+   "fecha": "2026-12-18T01:26:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/fujimori-suma-segunda-dimision-dentro-gabinete-cuatro-meses-mandato-peru_1797557030",
+   "titulo": "Fujimori suma la segunda dimisión dentro de su gabinete en cuatro meses de mandato en Perú",
+   "resumen": "La directora del programa social Juntos, Never Miranda, confirmó al Canal N la renuncia de la ministra y adujo \"motivos personales\". \"Nos ha pedido que redoblemos esfuerzos, continuemos la linea, y, si podemos mejorar, que mejoremos en función de los que más nos necesitan\", agregó",
+   "fecha": "2026-12-18T01:23:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/posponen-lanzamiento-satelite-europeo-busca-mejorar-pronosticos-climaticos_1797556881",
+   "titulo": "Posponen el lanzamiento del satélite europeo que busca mejorar pronósticos climáticos",
+   "resumen": "El satélite debía despegar a bordo de un cohete portador Ariane desde el puerto espacial europeo en la Guyana Francesa a las 21.36 hora local (00.36 GMT), pero un minuto antes del lanzamiento el director de operaciones anunció que el despegue se cancelaba",
+   "fecha": "2026-12-18T01:21:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobernadora-tarija-niega-promulgar-incremento-salarial-asambleistas_1797556708",
+   "titulo": "Gobernadora de Tarija descarta promulgar el incremento salarial de asambleístas",
+   "resumen": "El asambleísta y jefe de Bancada de Patria, Rodrigo Delgado, confirmó que el incremento salarial se aprobó por dos tercios de los asambleístas asistentes a la sesión",
+   "fecha": "2026-12-18T01:18:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/calendario-lunar-2026-como-se-vera-la-luna-en-diciembre-desde-estados-unidos/",
+   "titulo": "Calendario lunar 2026: cómo se verá la luna en diciembre desde Estados Unidos",
+   "resumen": "En los siguientes días, el satélite natural que rodea nuestro mundo adornará la noche con estas fases",
+   "fecha": "2026-12-18T01:16:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-interpone-accion-libertad-fiscal-departamental-santa-cruz_1797556089",
+   "titulo": "Jueza Áñez interpone una acción de libertad contra la fiscal Departamental de Santa Cruz",
+   "resumen": "La audiencia se realizará este viernes, a las 8:15, en el Palacio de Justicia de Santa Cruz. La juzgadora denuncia la vulneración de sus derechos y niega haber ordenado la liberación de cuatro brasileños vinculados al PCC",
+   "fecha": "2026-12-18T01:08:09+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/diputados-aprueban-con-modificaciones-la-ley-para-la-designacion-del-fiscal-general-del-estado/?utm_source=rss&utm_medium=rss&utm_campaign=diputados-aprueban-con-modificaciones-la-ley-para-la-designacion-del-fiscal-general-del-estado",
+   "titulo": "Diputados aprueban con modificaciones la Ley para la designación del Fiscal General y la devuelve al Senado",
+   "resumen": "La Cámara de Diputados aprobó, con modificaciones, el Proyecto de Ley que establece las etapas, requisitos, procedimientos, plazos y garantías para la selección y designación de la o el Fiscal… The post Diputados aprueban con modificaciones la Ley para la designación del Fiscal General y la devuelve al Senado first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T01:04:04+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -107,7 +198,7 @@
   },
   {
    "url": "https://eldeber.com.bo/economia/fmi-autoriza-segundo-desembolso-inmediato-bolivia-us-214-millones_1797552462",
-   "titulo": "FMI autoriza segundo desembolso inmediato a Bolivia de $us. 214 millones",
+   "titulo": "FMI autoriza segundo desembolso inmediato a Bolivia de $us 214 millones",
    "resumen": "La autorización se dio en el marco del Servicio Ampliado del FMI (SAF) y llega tras la aprobación de la Ley de Inversiones",
    "fecha": "2026-12-18T00:07:42+00:00",
    "medio": "El Deber"
@@ -3422,97 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-16T21:46:29.568136+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/45-tecnicos-16-clubes-asi-movieron-banquillos-futbol-boliviano-2026_1797457370",
-   "titulo": "45 técnicos en 16 clubes: así se movieron los banquillos del fútbol boliviano en 2026",
-   "resumen": "Ningún club de la División Profesional mantuvo al mismo entrenador durante toda la temporada 2026. GV San José fue el equipo que más técnicos utilizó, con seis. Conocé cuántos y cuáles fueron los DT que pasaron por cada club del fútbol boliviano.",
-   "fecha": "2026-12-16T21:42:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/hay-pasar-acuerdos-hechos_1797457340",
-   "titulo": "Hay que pasar de los acuerdos a los hechos",
-   "resumen": "",
-   "fecha": "2026-12-16T21:42:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/financia-bbc-polemico-plan-gobierno-todos-hogares-paguen-us-190-ano_1797457161",
-   "titulo": "Cómo se financia la BBC y por qué es polémico el plan del gobierno para que todos los hogares paguen US$190 al año",
-   "resumen": "La nueva propuesta del gobierno de Reino Unido de introducir una \"tarifa universal\" que pagarían todos los hogares del país para financiar a la BBC ha desatado una gran disputa política",
-   "fecha": "2026-12-16T21:39:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/bolivia-gran-desafio-pacifico_1797456903",
-   "titulo": "Bolivia: el gran desafío en el Pacífico",
-   "resumen": "",
-   "fecha": "2026-12-16T21:35:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/paradoja-ser-pequeno_1797456713",
-   "titulo": "La paradoja de ser pequeño",
-   "resumen": "",
-   "fecha": "2026-12-16T21:31:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/las-acciones-tecnologicas-impulsan-a-wall-street-a-su-mejor-jornada-en-casi-un-mes/",
-   "titulo": "Las tecnológicas impulsan a Wall Street a su mejor jornada en un mes: el S&P 500 cortó una racha de tres caídas seguidas",
-   "resumen": "El índice amplio de las grandes compañías estadounidenses avanzó 80,62 puntos, apoyado por el sector tecnológico, aunque los inversores todavía vigilan las tasas, la inflación y el gasto corporativo global",
-   "fecha": "2026-12-16T21:30:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/kenny-prieto-corredor-derecho_1797456538",
-   "titulo": "Kenny Prieto, el corredor del Derecho",
-   "resumen": "",
-   "fecha": "2026-12-16T21:28:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/pesebre-belen_1797456364",
-   "titulo": "El pesebre de Belén",
-   "resumen": "",
-   "fecha": "2026-12-16T21:26:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/samuel-advierte-que-los-proximos-tres-meses-podrian-marcar-el-fin-del-gobierno-paz-pide-pensar-en-positivo/?utm_source=rss&utm_medium=rss&utm_campaign=samuel-advierte-que-los-proximos-tres-meses-podrian-marcar-el-fin-del-gobierno-paz-pide-pensar-en-positivo",
-   "titulo": "Samuel advierte que los próximos tres meses podrían marcar el fin del Gobierno; Paz pide “pensar en positivo”",
-   "resumen": "El empresario y exaliado del Gobierno, Samuel Doria Medina, alertó que los próximos tres meses podrían marcar el fin del Gobierno de Rodrigo Paz, debido a la inconformidad popular. En… The post Samuel advierte que los próximos tres meses podrían marcar el fin del Gobierno; Paz pide “pensar en positivo” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T21:24:14+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/gobierno-anuncia-policias-controles-fronterizos-penas-sicariato_1797456190",
-   "titulo": "Gobierno anuncia más policías, controles fronterizos y penas por sicariato",
-   "resumen": "El Ejecutivo acordó con la institucionalidad cruceña un paquete de medidas contra el crimen organizado. Las autoridades evaluarán su cumplimiento el 28 de diciembre",
-   "fecha": "2026-12-16T21:23:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261216/que-no-te-roben-tus-ahorros-bolivia-refuerza-prevencion-contra-estafas",
-   "titulo": "Que no te roben tus ahorros: Bolivia refuerza la prevención contra estafas digitales",
-   "resumen": "Antes de transferir dinero, abrir un enlace o responder a una solicitud de actualización de información, la Autoridad de Supervisión del Sistema Financiero (ASFI) recomienda verificar quién está detrás, pues “tus ahorros pueden estar en riesgo”. Con esa premisa, la ASFI y otras tres instituciones estatales lanzaron este miércoles “En línea con tus derechos: prevención de fraudes digitales”, una campaña conjunta que orienta a la ciudadanía sobre…",
-   "fecha": "2026-12-16T21:23:04+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ypfb-pondra-operacion-estacion-regasificacion-abastecer-gas-tarija_1797456119",
-   "titulo": "YPFB pondrá en operación una estación de regasificación para abastecer de gas en Tarija",
-   "resumen": "Según informe de YPFB, se inyectará un volumen adicional de 0.33 millones de pies cúbicos por día (MMpcd) de gas natural a la red local para garantizar el abastecimiento a los usuarios domésticos, comerciales e industriales",
-   "fecha": "2026-12-16T21:22:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/institucionalidad-valor-no-sale-foto_1797456129",
-   "titulo": "Institucionalidad, el valor que no sale en la foto",
-   "resumen": "",
-   "fecha": "2026-12-16T21:22:09+00:00",
-   "medio": "El Deber"
   }
  ]
 }
