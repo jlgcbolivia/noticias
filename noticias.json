@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T04:54:06.439922+00:00",
+ "actualizado": "2026-12-18T05:49:50.535936+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/violencia-sin-freno-en-bolivia-tres-asesinatos-en-un-mismo-dia-con-horas-de-diferencia-y-en-municipios-distintos-GL25596536",
+   "titulo": "Violencia sin freno en Bolivia: Tres asesinatos en un mismo día, con horas de diferencia y en municipios distintos",
+   "resumen": "Los municipios cruceños de San Matías y San Ignacio de Velasco, así como el pandino de Cobija, fueron escenarios de tres asesinatos a tiros el jueves",
+   "fecha": "2026-12-18T05:49:50.535936+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/luigi-mangione-enfrenta-una-posible-cadena-perpetua-por-el-asesinato-del-director-ejecutivo-de-unitedhealthcare-en-nueva-york/",
+   "titulo": "Luigi Mangione será sentenciado este viernes por el asesinato del director ejecutivo de UnitedHealthcare en Nueva York",
+   "resumen": "El acusado recibirá la condena por cargos federales de acoso vinculados al asesinato a tiros de Brian Thompson. También enfrenta un proceso por asesinato ante la Justicia estatal y se declaró culpable en agosto de dos cargos de acoso que derivaron en la muerte del ejecutivo en 2024",
+   "fecha": "2026-12-18T05:15:18+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://oxigeno.bo/paz-resalta-nuevo-desembolso-del-fmi-y-la-sancion-de-la-ley-de-inversiones-dice-es-para-mejorar-la-vida-de-los-bolivianos/?utm_source=rss&utm_medium=rss&utm_campaign=paz-resalta-nuevo-desembolso-del-fmi-y-la-sancion-de-la-ley-de-inversiones-dice-es-para-mejorar-la-vida-de-los-bolivianos",
    "titulo": "Paz resalta nuevo desembolso del FMI y la sanción de la Ley de Inversiones, dice es para “mejorar la vida de los bolivianos”",
@@ -162,11 +176,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/veintena-muchachos-se-llevan-otro-que-trago-capsulas-droga",
+   "titulo": "Veintena de muchachos se llevan a otro que tragó cápsulas con droga",
+   "resumen": "La Policía en Puerto Quijarro está movilizada para encontrar a un adolescente de 14 años que estaba internado en un hospital ya que se detectó que había tragado cápsulas con droga. Un grupo de jóvenes ingresó al centro de salud y sacó al paciente. “Cerca de las nueve de la mañana (de este jueves) habría venido una (veintena de personas) de la comunidad ayorea a sacar a este joven de la sala de Emergencia donde se encontraba recibiendo suero para…",
+   "fecha": "2026-12-18T01:48:27+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/gobierno-anuncia-endurecimiento-leyes-mayor-control-policial-ola-violencia-pais/202612172146371000653.html",
    "titulo": "Gobierno anuncia endurecimiento de leyes y mayor control policial ante ola de violencia en el país",
    "resumen": "El Gobierno anunció un paquete de reformas legales y medidas operativas para enfrentar el avance del crimen organizado, que incluye tipificar el sicariato y el narcoterrorismo como delitos autónomos, reforzar los controles de seguridad y ampliar la coordinación entre instituciones, tras la escalada de hechos violentos registrada principalmente en Santa Cruz.",
    "fecha": "2026-12-18T01:46:37+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261217/fmi-decide-nuevo-desembolso-credito-bolivia-us-214-millones",
+   "titulo": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones",
+   "resumen": "El Directorio Ejecutivo del Fondo Monetario Internacional (FMI) concluyó la primera revisión del acuerdo con Bolivia en el marco del Servicio Ampliado del FMI (SAF), y decidió un desembolso inmediato de aproximadamente 214 millones de dólares, informa un artículo de prensa publicado en la página web de esa entidad financiera. Con ese monto, el total de desembolsos del FMI al Gobierno de Bolivia alcanza a unos 428 millones de dólares, hasta ahora.",
+   "fecha": "2026-12-18T01:41:38+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/seguro-agrario-minka-indemniza-con-mas-de-bs-17-millones-a-21-630-productores-de-seis-departamentos/",
@@ -447,6 +475,13 @@
    "resumen": "La norma recibió el visto bueno de ambas Cámaras del Legislativo y quedó pendiente de promulgación por parte del Ejecutivo",
    "fecha": "2026-12-17T23:21:26+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/ministro-seguridad-publica-chile-se-reunio-oviedo",
+   "titulo": "Ministro de Seguridad Pública de Chile se reunió con Oviedo",
+   "resumen": "Bolivia y Chile trabajan en una agenda de cooperación destinada a combatir los delitos transnacionales y facilitar la coordinación entre sus sistemas policiales y de inteligencia, con mecanismos modernos y resultados concretos, informó el ministro de gobierno Marco Antonio Oviedo. Esa autoridad gubernamental se reunió la tarde de este jueves con el ministro de Seguridad Pública de Chile, Carlos Martín Arrau García-Huidobro, este jueves en La…",
+   "fecha": "2026-12-17T23:21:24+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/liberaron-a-la-adolescente-de-15-anos-vinculada-con-la-muerte-de-un-chef-en-el-metro-de-nueva-york/",
@@ -928,6 +963,13 @@
    "url": "https://www.lostiempos.com/actualidad/pais/20261217/camara-baja-aprueba-grande-proyecto-ley-designar-fiscal-general",
    "titulo": "La Cámara Baja aprueba en grande el proyecto de ley para designar Fiscal General",
    "resumen": "Con más de dos tercios de los votos, la Cámara de Diputados aprobó este jueves, en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fiscal General del Estado. “Queda aprobado el proyecto de ley en su estación en grande”, señaló el presidente de Diputados, Roberto Castro. El diputado Manolo Rojas, miembro de la Comisión de Justicia Plural que analizó previamente la norma, explicó que la propuesta busca…",
+   "fecha": "2026-12-17T20:32:45+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261217/diputados-aprueba-detalle-modificaciones-proyecto-designar-fiscal-general",
+   "titulo": "Diputados aprueba en detalle y con modificaciones el proyecto para designar Fiscal General",
+   "resumen": "La Cámara de Diputados aprobó el proyecto de ley que establece el procedimiento para la selección y designación del nuevo Fiscal General del Estado, luego de concluir el tratamiento de sus artículos y disposiciones finales. La normativa fue aprobada con modificaciones y deberá retornar a la Cámara de Senadores para continuar su trámite legislativo.",
    "fecha": "2026-12-17T20:32:45+00:00",
    "medio": "Los Tiempos"
   },
@@ -3471,48 +3513,6 @@
    "resumen": "El informe preliminar sobre el accidente cerca de Scurry describe las maniobras previas al descenso, el impacto contra una vivienda y el estado de los restos",
    "fecha": "2026-12-16T22:49:12+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/eeuu-convocara-testigos-bolivia-juicio-marset-inicia-enero-2027_1797461079",
-   "titulo": "EEUU convocará a testigos de Bolivia para juicio de Marset, que inicia en enero de 2027",
-   "resumen": "Durante la audiencia ante el Tribunal Federal de Virginia, la Fiscalía anunció que convocará a testigos de los países sudamericanos que tienen procesos contra Marset, entre ellos Bolivia, Colombia y Paraguay",
-   "fecha": "2026-12-16T22:44:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/bolivia-busca-instalar-un-centro-de-coordinacion-con-fuerzas-de-seguridad-de-brasil-y-chile-segun-ministro-JE25567428",
-   "titulo": "Bolivia busca instalar un centro de coordinación con fuerzas de seguridad de Brasil y Chile, según ministro",
-   "resumen": "El ministro de la Presidencia señaló que en los próximos días se tendrá la visita de autoridades del área de seguridad de ambos países con miras a fortalecer...",
-   "fecha": "2026-12-16T22:42:28.291880+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/ley-de-inversiones-plantea-crear-una-agencia-con-un-directorio-conformado-por-representantes-del-ejecutivo-y-empresarios-BE25567314",
-   "titulo": "Ley de Inversiones plantea crear una agencia con un directorio conformado por representantes del Ejecutivo y empresarios",
-   "resumen": "La propuesta contempla la creación de la Agencia Boliviana de Inversiones y una ventanilla única para facilitar y agilizar los trámites de inversión en el pa...",
-   "fecha": "2026-12-16T22:42:28.291880+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/morales-defiende-la-ley-de-inversiones-ante-consultas-de-los-senadores-en-el-pleno-CE25567959",
-   "titulo": "Morales defiende la Ley de Inversiones ante consultas de los senadores en el pleno",
-   "resumen": "Legisladores de las fuerzas políticas expresaron sus cuestionamientos a varios aspectos del proyecto y plantearon observaciones al ministro de Economía duran...",
-   "fecha": "2026-12-16T22:42:28.291880+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/construyendo-una-narrativa-de-compromisos-compartidos-BB25534306",
-   "titulo": "Construyendo una narrativa de compromisos compartidos",
-   "resumen": "",
-   "fecha": "2026-12-16T22:42:28.291880+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ypfb-descarta-traslado-gerencia-nacional-redes-gas-ductos-sucre-santa-cruz_1797460493",
-   "titulo": "YPFB descarta el traslado de la Gerencia Nacional de Redes de Gas y Ductos de Sucre a Santa Cruz",
-   "resumen": "YPFB reafirma que la sede oficial de la Gerencia Nacional de Redes de Gas y Ductos se mantiene en la ciudad de Sucre, en estricto cumplimiento de Ley N° 3058 que establece a la capital del país",
-   "fecha": "2026-12-16T22:34:53+00:00",
-   "medio": "El Deber"
   }
  ]
 }
