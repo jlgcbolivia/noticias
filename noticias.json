@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:59:02.811476+00:00",
+ "actualizado": "2026-12-18T13:58:00.936773+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,111 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/velasco-santa-cruz-no-fue-a-pedir-ayuda-a-eeuu-fue-a-buscar-capital-tecnologia-y-sociedades-estrategicas-HB25601677",
+   "titulo": "Velasco: Santa Cruz no fue a pedir ayuda a EEUU, “fue a buscar capital, tecnología y sociedades estratégicas”",
+   "resumen": "El gobernador cruceño anunció que el lunes presentará una obra de salud inédita en Bolivia, con recursos propios y cooperación internacional, y confirmó que ...",
+   "fecha": "2026-12-18T13:58:00.936773+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/se-desarrolla-la-audiencia-de-libertad-de-la-jueza-anez-denunciada-por-los-delitos-de-prevaricato-e-incumplimiento-de-deberes-KB25600857",
+   "titulo": "Se desarrolla la audiencia de libertad de la jueza Añez, denunciada por los delitos de prevaricato e incumplimiento de deberes",
+   "resumen": "Su abogado defensor, Jorge Valda, planteó una acción de libertad argumentando irregularidades en la denuncia de la Fiscalía",
+   "fecha": "2026-12-18T13:58:00.936773+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ningun-modelo-es-sostenible-con-deuda-los-creditos-no-resuelven-los-problemas-de-la-economia-advierte-chavez-EB25600499",
+   "titulo": "Ningún modelo es sostenible con deuda, los créditos no resuelven los problemas de la economía, advierte Chávez",
+   "resumen": "El economista Gonzalo Chávez advirtió que los créditos “son salvavidas” que “no van a resolver la economía boliviana”.",
+   "fecha": "2026-12-18T13:58:00.936773+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/incendio-estructural-afecta-vivienda-en-sarcobamba-cochabamba-y-deja-tres-intoxicados-NB25600836",
+   "titulo": "Incendio estructural afecta vivienda en Sarcobamba, Cochabamba, y deja tres intoxicados",
+   "resumen": "Bomberos, voluntarios y Policía restringen el tránsito cerca de la avenida América mientras enfrían el inmueble; todos los ocupantes lograron salir a tiempo ...",
+   "fecha": "2026-12-18T13:58:00.936773+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/terminal-de-buses-de-la-paz-anuncia-nivelacion-de-tarifas-desde-el-19-de-diciembre/?utm_source=rss&utm_medium=rss&utm_campaign=terminal-de-buses-de-la-paz-anuncia-nivelacion-de-tarifas-desde-el-19-de-diciembre",
+   "titulo": "Terminal de Buses de La Paz anuncia nivelación de tarifas desde el 19 de diciembre",
+   "resumen": "El Gobierno Autónomo Municipal de La Paz, a través de la Entidad Descentralizada Municipal Terminal de Buses La Paz, impulsa mejoras en la infraestructura y los servicios de esta estación… The post Terminal de Buses de La Paz anuncia nivelación de tarifas desde el 19 de diciembre first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T13:52:50+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/gpt-63-astra-reconstruyo-documentos-triturados-del-caso-epstein-y-ahora-pone-en-jaque-un-metodo-de-privacidad-centenario/",
+   "titulo": "GPT-6.3 Astra reconstruyó documentos triturados del caso Epstein y ahora pone en jaque un método de privacidad centenario",
+   "resumen": "Un estudiante de Stanford rearmó 109 páginas de archivos fragmentados en horas con el modelo de OpenAI, un hallazgo que especialistas advierten como una amenaza directa a los métodos tradicionales de destrucción documental",
+   "fecha": "2026-12-18T13:52:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/denuncias-vecinales-terminan-cinco-rocolas-clausuradas-distrito-7_1797601854",
+   "titulo": "Denuncias vecinales terminan con cinco rocolas clausuradas en el Distrito 7",
+   "resumen": "La Alcaldía intervino siete establecimientos en la avenida 16 de Julio y cerró cinco por vender bebidas alcohólicas sin autorización municipal.",
+   "fecha": "2026-12-18T13:52:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/paz-atribuye-el-retorno-al-superavit-comercial-a-la-capacidad-productiva-de-bolivia-pese-a-los-bloqueos/",
+   "titulo": "Paz atribuye el retorno al superávit comercial a la capacidad productiva de Bolivia pese a los bloqueos",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El presidente Rodrigo Paz vinculó el retorno de Bolivia al superávit comercial con el esfuerzo de los sectores productivos que mantuvieron sus actividades pese a las dificultades y los bloqueos registrados durante 2026. Afirmó que producir más y vender los productos nacionales al mundo abre oportunidades para […] La entrada Paz atribuye el retorno al superávit comercial a la capacidad productiva de Bolivia…",
+   "fecha": "2026-12-18T13:52:11+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/samuel-el-primer-trimestre-del-2027-sera-determinante-para-el-gobierno-puede-ser-el-ultimo-del-presidente-paz/?utm_source=rss&utm_medium=rss&utm_campaign=samuel-el-primer-trimestre-del-2027-sera-determinante-para-el-gobierno-puede-ser-el-ultimo-del-presidente-paz",
+   "titulo": "Samuel: El Primer trimestre del 2027 será determinante para el Gobierno, puede ser el último del presidente Paz",
+   "resumen": "El empresario y exaliado del Ejecutivo, Samuel Doria Medina, afirmó que el primer trimestre del 2027 será “determinante” para el Gobierno ya que, aseguró, muchos sectores creen que será el… The post Samuel: El Primer trimestre del 2027 será determinante para el Gobierno, puede ser el último del presidente Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T13:45:33+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/the-strongest-quiere-jugar-libertadores-villa-ingenio_1797600996",
+   "titulo": "The Strongest quiere jugar la Libertadores en Villa Ingenio",
+   "resumen": "El presidente del Tigre, Daniel Terrazas, confirmó que el escenario de El Alto está inscrito ante la Conmebol y que realizarán las gestiones para recibir allí a Independiente Rivadavia, por la vuelta de la Fase 2.",
+   "fecha": "2026-12-18T13:36:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/ley-de-inversiones-gobierno-estima-que-los-primeros-pasos-se-vean-en-seis-meses-y-los-resultados-en-dos-o-tres-anos/?utm_source=rss&utm_medium=rss&utm_campaign=ley-de-inversiones-gobierno-estima-que-los-primeros-pasos-se-vean-en-seis-meses-y-los-resultados-en-dos-o-tres-anos",
+   "titulo": "Ley de Inversiones: Gobierno estima que los primeros pasos se vean en seis meses y los resultados en dos o tres años",
+   "resumen": "Después de que la Asamblea Legislativa haya sancionado la Ley de Inversiones, el viceministro del Tesoro y Crédito Público, Óscar Navarro, estimó que los primeros avances para la aplicación de… The post Ley de Inversiones: Gobierno estima que los primeros pasos se vean en seis meses y los resultados en dos o tres años first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T13:34:14+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/aprehenden-seis-brasilenos-presunto-intento-rescate-junior-almeida/202612180922361000662.html",
+   "titulo": "Aprehenden a seis brasileños por presunto intento de rescate de Junior Almeida",
+   "resumen": "Este viernes, seis ciudadanos brasileños fueron aprehendidos durante un operativo de inteligencia realizado en una vivienda del Plan 3000, en Santa Cruz. Los extranjeros son investigados por su presunta participación en el intento de rescate de...",
+   "fecha": "2026-12-18T13:22:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/rodrigo-paz-destaca-desembolso-de-us-214-millones-del-fmi-y-alista-promulgacion-de-la-ley-de-inversiones/",
+   "titulo": "Rodrigo Paz destaca desembolso de $us 214 millones del FMI y alista promulgación de la Ley de Inversiones",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- El presidente de Bolivia, Rodrigo Paz, destacó la aprobación de la primera revisión del programa con el Fondo Monetario Internacional (FMI), que habilita un nuevo desembolso de $us 214 millones destinado a fortalecer las reservas internacionales. Mediante un posteo en sus redes sociales, el jefe de Estado […] La entrada Rodrigo Paz destaca desembolso de $us 214 millones del FMI y alista promulgación de la…",
+   "fecha": "2026-12-18T13:21:48+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/los-robotaxis-de-waymo-registran-menos-accidentes-que-los-conductores-humanos-que-revelan-las-cifras/",
+   "titulo": "Los robotaxis de Waymo registran menos accidentes que los conductores humanos: qué revelan las cifras",
+   "resumen": "La compañía acumuló 339 millones de millas de circulación autónoma en 11 regiones y reportó una reducción de 84% en las colisiones con personas heridas",
+   "fecha": "2026-12-18T13:19:30+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/la-fda-aprobo-glemway-el-primer-farmaco-contra-la-obesidad-que-combina-glp-1-y-amilina/",
+   "titulo": "La FDA aprobó Glemway, el primer fármaco contra la obesidad que combina GLP-1 y amilina",
+   "resumen": "Novo Nordisk lanzará en enero la inyección semanal, que combina semaglutida y cagrilintida y mostró reducciones de peso de hasta 20 % en ensayos clínicos",
+   "fecha": "2026-12-18T13:08:11+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/jueza-anez-ya-esta-en-el-palacio-de-justicia-para-su-audiencia-de-accion-de-libertad-KB25600857",
    "titulo": "Jueza Añez ya está en el Palacio de Justicia para su audiencia de acción de libertad",
@@ -3408,111 +3513,6 @@
    "resumen": "La Cámara de Diputados inició este miércoles el tratamiento del Presupuesto General del Estado (PGE) 2027, con la presencia del ministro de Economía y Finanzas Públicas, Christian Morales, y legisladores de distintas fuerzas políticas. En la parte inicial de la sesión, Morales expuso los alcances y objetivos del presupuesto propuesto por el Gobierno, que contempla medidas enfocadas a la estabilidad económica. “Es importante iniciar sobre los…",
    "fecha": "2026-12-17T02:19:26+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/gustavo-florentin-debera-declarar-tdd-denuncia-marco-velasco_1797473885",
-   "titulo": "Gustavo Florentín deberá declarar ante el TDD por la denuncia de Marco Velasco",
-   "resumen": "El organismo disciplinario de la FBF abrió un proceso sumario contra el estratega por un supuesto incidente ocurrido tras el partido entre Oriente Petrolero y Aurora.",
-   "fecha": "2026-12-17T02:18:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ley-inversiones-supera-ultimo-tramite-legislativo-pasa-ejecutivo-promulgacion_1797473825",
-   "titulo": "La Ley de Inversiones supera su último trámite legislativo y pasa al Ejecutivo para su promulgación",
-   "resumen": "La Cámara Alta concluyó el tratamiento del proyecto luego de aprobarlo en grande con 21 votos, más de dos tercios. A diferencia del tratamiento en grande, que ocupó toda la tarde, la revisión en detalle se resolvió en menos de 30 minutos.",
-   "fecha": "2026-12-17T02:17:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-preve-evaluar-en-enero-la-continuidad-del-estado-de-excepcion-y-paz-espera-que-no-sea-necesario/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-preve-evaluar-en-enero-la-continuidad-del-estado-de-excepcion-y-paz-espera-que-no-sea-necesario",
-   "titulo": "Gobierno prevé evaluar en enero la continuidad del estado de excepción y Paz espera que “no sea necesario”",
-   "resumen": "El Gobierno, junto con el Órgano Legislativo, prevé evaluar en los primeros días de enero la posibilidad de dar continuidad al estado de excepción, cuya vigencia concluye este jueves 17… The post Gobierno prevé evaluar en enero la continuidad del estado de excepción y Paz espera que “no sea necesario” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T02:12:22+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261216/senado-sanciona-ley-inversiones",
-   "titulo": "Senado sanciona la Ley de Inversiones",
-   "resumen": "Pese a los cuestionamientos sobre la permanencia del Impuesto a las Grandes Fortunas (IGF), creado durante el Gobierno de Luis Arce, el Senado aprobó la noche de este miércoles la Ley de Inversiones sin incorporar modificaciones para eliminar ese tributo. “Se ha aprobado la ley en su estación en grande y en detalle. Por lo tanto, la misma es sancionada en este momento”, sostuvo el presidente de la Cámara Alta, Diego Ávila. Con la decisión de la…",
-   "fecha": "2026-12-17T02:09:57+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/trump-celebro-el-intercambio-de-prisioneros-entre-rusia-y-ucrania-seguiremos-trabajando-para-lograr-una-paz-duradera/",
-   "titulo": "Trump celebró el intercambio de prisioneros entre Rusia y Ucrania: “Seguiremos trabajando para lograr una paz duradera”",
-   "resumen": "“Hoy fue un día hermoso para miles de familias. No hay mayor regalo de Navidad que poder llevar a un ser querido de regreso a casa”, afirmó el presidente de Estados Unidos, quien destacó la labor de sus enviados en Bielorrusia para supervisar el canje de rehenes",
-   "fecha": "2026-12-17T02:01:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/caso-cuoteos-encuesta-refleja-la-desconfianza-ciudadana-en-que-se-sancione-responsables",
-   "titulo": "Caso cuoteos: Encuesta refleja la desconfianza ciudadana en que se sancione a responsables",
-   "resumen": "El 79% de los ciudadanos en el eje central y El Alto tiene poca o ninguna confianza en que las actuales autoridades sancionen a los responsables de las denuncias de reparto de cargos públicos, según una encuesta de Ipsos CIESMORI. El estudio, denominado Percepciones Ciudadanas sobre el Reparto de Cargos Públicos, se conoce después de que diputados oficialistas fueron denunciados por supuestamente ejercer presiones para \"cuotear\" cargos hacia…",
-   "fecha": "2026-12-17T02:00:38+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/dos-tercios-senado-aprueba-grande-ley-inversiones_1797472654",
-   "titulo": "Con más de dos tercios, Senado aprueba en grande la Ley de Inversiones",
-   "resumen": "La propuesta del Gobierno superó los dos tercios en la Cámara Alta y ahora debe pasar a la revisión artículo por artículo. El proyecto busca atraer capital nacional y extranjero; mientras la eliminación del Impuesto a las Grandes Fortunas seguirá un trámite separado.",
-   "fecha": "2026-12-17T01:57:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/cual-es-el-acuerdo-que-tienen-con-luis-arce-desde-libre-cuestionan-que-no-se-elimine-el-igf-en-ley-de-inversiones-DF25571640",
-   "titulo": "“¿Cuál es el acuerdo que tienen con Luis Arce?”: Desde Libre cuestionan que no se elimine el IGF en Ley de Inversiones",
-   "resumen": "“Siguen las mismas líneas, las mismas políticas que ha implantado Evo Morales, el Tilín Arce y, obviamente, ahora también”, señaló el jefe de la bancada de L...",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-aprueba-en-grande-y-por-mas-de-dos-tercios-el-proyecto-de-ley-de-inversiones-HF25570362",
-   "titulo": "Senado aprueba en grande y por más de dos tercios el proyecto de Ley de Inversiones",
-   "resumen": "El pleno de la Cámara de Senadores debate este miércoles el proyecto de Ley de Inversiones, con la presencia del ministro de Economía, Christian Morales, qui...",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/sector-agropecuario-cierra-el-2026-con-cadenas-productivas-que-aun-siguen-en-terapia-intensiva-IF25570998",
-   "titulo": "Sector agropecuario cierra el 2026 con “cadenas productivas que aún siguen en terapia intensiva”",
-   "resumen": "Si bien hubo un aumento general en cuanto a producción, desde la CAO señalaron que hubo un decrecimiento en la superficie cultivada de granos estratégicos co...",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-sanciona-la-ampliacion-de-dos-contratos-mineros-y-los-remite-al-ejecutivo-para-su-promulgacion-CF25571267",
-   "titulo": "Senado sanciona la ampliación de dos contratos mineros y los remite al Ejecutivo para su promulgación",
-   "resumen": "Las normas contemplan la ampliación de contratos vinculados a las operaciones mineras de Sinchi Wayra y Comibol, así como Illapa y Mallku Khota",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/ministro-de-defensa-sobre-el-estado-de-excepcion-lo-que-funciona-hay-que-mantenerlo-FF25571015",
-   "titulo": "Ministro de Defensa sobre el Estado de excepción: “Lo que funciona hay que mantenerlo”",
-   "resumen": "“Este año ya no hay posibilidad de ampliarlo; entonces, en los primeros días de enero, será un tema que probablemente lo vamos a conversar tanto en el Ejecut...",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/velasco-comparte-fotos-de-su-encuentro-con-el-presidente-argentino-javier-milei-NF25571286",
-   "titulo": "Velasco comparte fotos de su encuentro con el presidente argentino Javier Milei",
-   "resumen": "“Gracias por las palabras presidente Javier Milei nos vemos en Davos”, posteó el gobernador cruceño en sus redes sociales junto a dos fotos en donde aparece ...",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/victor-munoz-marca-doblete-y-conduce-al-liverpool-a-las-semis-de-la-copa-de-la-liga-CF25571366",
-   "titulo": "Víctor Muñoz marca doblete y conduce al Liverpool a las ‘semis’ de la Copa de la Liga",
-   "resumen": "El Liverpool venció al Bournemouth (4-2) con un doblete del español Víctor Muñoz y se clasificó este miércoles a semifinales de la Copa de la Liga inglesa, igual que hizo el Crystal Palace al vencer 1-0 al Sunderland. El entrenador del Liverpool, Andoni Iraola, hizo rotaciones para este duelo con su...",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/fiorentina-elimina-al-napoli-por-penales-y-avanza-a-cuartos-en-la-copa-italia-GF25571205",
-   "titulo": "Fiorentina elimina al Napoli por penales y avanza a cuartos en la Copa Italia",
-   "resumen": "La Fiorentina se clasificó a cuartos de final de la Copa de Italia al superar en la tanda de penales (5-4 después de un empate 1-1) al Napoli, este miércoles en un pulso de octavos entre dos históricos del Calcio en horas bajas. El sueco Alieu Njie adelantó a los toscanos en el minuto 24 en el estad...",
-   "fecha": "2026-12-17T01:57:29.827496+00:00",
-   "medio": "Unitel"
   }
  ]
 }
