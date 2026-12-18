@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T01:57:49.638055+00:00",
+ "actualizado": "2026-12-18T02:52:55.811532+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,80 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-jueza-anez-pasa-la-noche-en-celdas-policiales-a-la-espera-de-dos-audiencias-para-este-viernes-IL25594419",
+   "titulo": "La jueza Añez pasa la noche en celdas policiales a la espera de dos audiencias para este viernes",
+   "resumen": "La jueza Carla Lorena Añez tiene dos audiencias previstas para este viernes: una por la mañana y otra por la tarde",
+   "fecha": "2026-12-18T02:52:55.811532+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/bolivia-y-chile-consolidan-agenda-enfocada-en-seguridad-para-combatir-el-crimen-organizado-transnacional-FL25594881",
+   "titulo": "Bolivia y Chile consolidan agenda enfocada en seguridad para combatir el crimen organizado transnacional",
+   "resumen": "Según el Ministerio de Gobierno, el encuentro responde a los compromisos asumidos por los presidentes de ambos países, quienes establecieron la seguridad com...",
+   "fecha": "2026-12-18T02:52:55.811532+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/senamhi-emite-alertas-roja-y-naranja-por-desbordes-de-rios-cochabamba-IL25595058",
+   "titulo": "Senamhi emite alertas roja y naranja por desbordes de ríos Cochabamba",
+   "resumen": "La alerta rige desde este viernes 15 de diciembre y durará hasta el 22 de diciembre",
+   "fecha": "2026-12-18T02:52:55.811532+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/senado-sanciona-cuatro-proyectos-de-financiamiento-para-energia-desarrollo-economico-y-conectividad-vial/",
+   "titulo": "Senado sanciona cuatro proyectos de financiamiento para energía, desarrollo económico y conectividad vial",
+   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).- La Cámara de Senadores sancionó este jueves cuatro proyectos de ley de financiamiento externo destinados a la construcción de una planta solar en Potosí, el respaldo a políticas de sostenibilidad fiscal y crecimiento económico, y la ejecución de obras complementarias en la carretera Santa Bárbara–Caranavi. Al inicio […] La entrada Senado sanciona cuatro proyectos de financiamiento para energía, desarrollo…",
+   "fecha": "2026-12-18T02:45:45+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/toman-colegio-abogados-exigir-elija-nueva-directiva_1797560723",
+   "titulo": "Toman el Colegio de Abogados para exigir que se elija una nueva directiva",
+   "resumen": "",
+   "fecha": "2026-12-18T02:25:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/volvemos-tener-superavit-comercial-reacciona-presidente-paz_1797560598",
+   "titulo": "\"Volvemos a tener superávit comercial\", reacciona el presidente Paz",
+   "resumen": "El Instituto Boliviano de Comercio Exterior (IBCE) reportó que Bolivia volverá a cerrar una gestión con superávit comercial, que supera los $us 2.300 millones, después de tres años consecutivos de déficit",
+   "fecha": "2026-12-18T02:23:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/arrestan-cerca-50-personas-operativo-zona-mercado-pozos_1797559893",
+   "titulo": "Arrestan a cerca de 50 personas en operativo en la zona del mercado Los Pozos",
+   "resumen": "El secretario municipal de Seguridad Ciudadana y Abastecimiento, Paulo Viruez, informó que entre las personas arrestadas se encontraban algunas en estado de ebriedad",
+   "fecha": "2026-12-18T02:11:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-chile-activan-agenda-policial-conjunta-combatir-narcotrafico-crimen-transnacional_1797559757",
+   "titulo": "Bolivia y Chile activan una agenda policial conjunta para combatir el narcotráfico y el crimen transnacional",
+   "resumen": "Las autoridades señalaron que la alianza responde a los compromisos asumidos por los presidentes de ambos países, que establecieron la seguridad como una prioridad de sus relaciones bilaterales",
+   "fecha": "2026-12-18T02:09:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/phasa-ancestral-innovacion-emprendedora-boliviana-desarrolla-mas-140-productos-partir-arcillas-altiplano/202612172206351000655.html",
+   "titulo": "Wilma convierte una arcilla ancestral del altiplano en más de 140 productos de cosmética natural",
+   "resumen": "Lo que durante generaciones fue una arcilla utilizada para el consumo tradicional hoy se transforma en una alternativa para la cosmética y la medicina natural. A través de la investigación científica, Wilma Ticona, emprendedora de la UMSA, creó Benton, un proyecto que revaloriza más de 20 variedades de phasa y las convierte en jabones, cremas, desodorantes y otros productos.",
+   "fecha": "2026-12-18T02:06:35+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/todo-uso-recurso-publico-debe-mostrar-resultados-positivos-caso-radares-no-ha-sido-unico-no-ha-resultado-asi-advierte-contralora-general-interina_1797559438",
+   "titulo": "\"Todo uso de recurso público debe mostrar resultados positivos (y el caso radares) no ha sido el único que no ha resultado así\", advierte la contralora General interina",
+   "resumen": "La autoridad explicó que así como el caso radares, hay otros que se investigan desde la institución",
+   "fecha": "2026-12-18T02:03:58+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/santa-cruz-a-punta-de-pistola-roban-moto-a-un-adulto-mayor-y-despues-la-utilizan-para-cometer-otro-asalto-GL25594354",
    "titulo": "Santa Cruz: A punta de pistola roban moto a un adulto mayor y después la utilizan para cometer otro asalto",
@@ -27,6 +97,13 @@
    "resumen": "Con poco tiempo de juego en el Real Madrid, el joven atacante brasileño Endrick admitió este jueves su deseo de salir del club blanco en el mercado de enero. Endrick participó este jueves en la victoria 3-1 ante el Ávila por los dieciseisavos de final de la Copa del Rey, un duelo que el entrenador J...",
    "fecha": "2026-12-18T01:57:49.638055+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/gobierno-destina-bs-17-millones-pago-indemnizaciones-seguro-agrario-minka-campana-2025-2026_1797558893",
+   "titulo": "Gobierno destina Bs 17 millones al pago de indemnizaciones del Seguro Agrario Minka en la campaña 2025-2026",
+   "resumen": "El programa tiene por objetivo proteger la producción agrícola frente a los efectos del cambio climático y contribuir a la continuidad productiva. El pago se entregó a más de 21.000 productores de seis departamentos",
+   "fecha": "2026-12-18T01:54:53+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/gobierno-anuncia-endurecimiento-leyes-mayor-control-policial-ola-violencia-pais/202612172146371000653.html",
@@ -156,8 +233,8 @@
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/asesinan-ciudadano-brasileno-san-matias_1797554866",
-   "titulo": "Asesinan a un ciudadano brasileño en San Matías",
-   "resumen": "Se conoce, hasta el momento, que un grupo armado llegó hasta donde el extranjero estaba cenando",
+   "titulo": "Acribillan a un brasileño en San Matías y suman tres asesinatos en menos de una semana",
+   "resumen": "El ataque armado ocurrió la noche de este jueves en el municipio fronterizo de Santa Cruz. Reportes preliminares señalan que sujetos encapuchados llegaron en un vehículo y abrieron fuego contra la víctima",
    "fecha": "2026-12-18T00:47:46+00:00",
    "medio": "El Deber"
   },
@@ -3436,83 +3513,6 @@
    "resumen": "La exdirectora de la Autoridad de Supervisión del Sistema Financiero (ASFI), Lenny Valdivia, consideró que las medidas presentadas por las autoridades para prevenir los fraudes digitales se limitan a una campaña de concientización y recomendaciones para los usuarios, y cuestionó que no se haya expuesto un plan estructurado con acciones y mecanismos de seguimiento.",
    "fecha": "2026-12-16T22:12:02+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/premian-contribuyentes-puntuales-alcaldia-santa-cruz-sierra_1797458958",
-   "titulo": "Alcaldía de Santa Cruz de la Sierra: ya rige el 20% de descuento para los contribuyentes puntuales",
-   "resumen": "El Gobierno Autónomo Municipal de Santa Cruz de la Sierra recordó a los contribuyentes que el Perdonazo Tributario se encuentra vigente hasta el próximo miércoles 30 de diciembre",
-   "fecha": "2026-12-16T22:10:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/costa-rica/2026/12/16/tribunal-de-estados-unidos-frena-la-organizacion-de-miss-universo-2027-en-costa-rica-y-pone-en-duda-su-designacion-como-pais-anfitrion/",
-   "titulo": "Tribunal de Estados Unidos frena la organización de Miss Universo 2027 en Costa Rica y pone en duda su designación como país anfitrión",
-   "resumen": "Una orden de restricción temporal impide avanzar con los preparativos del certamen de belleza en territorio costarricense. La disputa enfrenta a dos grupos empresariales que reclaman los derechos de organización del evento, mientras Vietnam se mantiene como la sede defendida por una de las partes.",
-   "fecha": "2026-12-16T22:10:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/cbf-oficializa-apoyo-reeleccion-infantino-presidente-fifa_1797458885",
-   "titulo": "La CBF oficializa su apoyo a la reelección de Infantino como presidente de la FIFA",
-   "resumen": "La Confederación Brasileña de Fútbol (CBF) anunció este miércoles su apoyo oficial a la reelección del suizo Gianni Infantino como presidente de la FIFA para el periodo 2027-2031, en una carta en la que destacó el fortalecimiento de las relaciones institucionales entre ambas entidades.",
-   "fecha": "2026-12-16T22:08:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/dos-hombres-de-nueva-york-van-a-prision-por-un-fraude-de-usd-21-millones-contra-seguros-de-accidentes-de-auto/",
-   "titulo": "Dos hombres de Nueva York van a prisión por un fraude de USD 21 millones contra seguros de accidentes de auto",
-   "resumen": "Un juez federal condenó a Kenan Tariverdi y Dilshod Islamov a 27 y 30 meses de cárcel por facturar evaluaciones psicológicas inexistentes y lavar las ganancias con cheques firmados en blanco",
-   "fecha": "2026-12-16T22:04:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/operativos-contrabando-dejan-afectacion-bs-5-5-millones-menos-semana_1797458388",
-   "titulo": "Operativos contra el contrabando dejan una afectación de Bs 5,5 millones en menos de una semana",
-   "resumen": "Los operativos en distintos puntos del país permitieron el secuestro de motocicletas, camiones, vehículos pequeños, además de alimentos",
-   "fecha": "2026-12-16T21:59:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/estamos-cayendo-a-20000-pies-por-minuto-el-informe-de-la-ntsb-sobre-el-learjet-que-dejo-nueve-muertos-en-florida/",
-   "titulo": "‘Estamos cayendo a 20.000 pies por minuto’: el informe de la NTSB sobre el Learjet que dejó nueve muertos en Florida",
-   "resumen": "Un documento preliminar reconstruyó los instantes finales durante vuelo ejecutivo tras atravesar hielo y turbulencia sobre territorio estadounidense antes del impacto fatal, según autoridades federales",
-   "fecha": "2026-12-16T21:51:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/marset-rechaza-acuerdos-fiscalia-eeuu-juez-le-advierte-posibles-consecuencias-economicas_1797457718",
-   "titulo": "Marset rechaza negociar con la Fiscalía de EEUU y se encamina a un juicio en enero",
-   "resumen": "La negativa de Marset implica que la Fiscalía deberá presentar ante el jurado los argumentos que sustenten cada uno de los cargos, entre ellos las pruebas obtenidas en Bolivia",
-   "fecha": "2026-12-16T21:49:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/gobierno-e-institucionalidad-crucena-llegan-a-seis-puntos-de-consensos-ante-ola-de-violencia-HE25566133",
-   "titulo": "Gobierno e institucionalidad cruceña llegan a seis puntos de consensos ante ola de violencia",
-   "resumen": "Se prevé tener una próxima reunión el 28 de diciembre. “Bolivia no va a ser nunca más santuario ni del crimen organizado ni del narcoterrorismo”, sostuvo el ...",
-   "fecha": "2026-12-16T21:46:29.568136+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/diputado-de-unidad-considera-que-el-proyecto-para-abrogar-el-impuesto-a-las-fortunas-sera-tratado-en-enero-OE25565920",
-   "titulo": "Diputado de Unidad considera que el proyecto para abrogar el Impuesto a las Fortunas “será tratado en enero”",
-   "resumen": "Gabriel Corvera explicó que la norma requiere un análisis profundo y señaló que ambas cámaras legislativas tienen otros proyectos pendientes que deben ser tr...",
-   "fecha": "2026-12-16T21:46:29.568136+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/elon-musk-repostea-publicacion-sobre-el-cybertruck-que-resistio-el-ataque-a-empresario-cruceno-HE25567220",
-   "titulo": "Elon Musk repostea publicación sobre el Cybertruck que resistió el ataque a empresario cruceño",
-   "resumen": "Según el informe de la Fiscalía, el Cybertruck recibió 13 impactos de bala, cuatro de ellos impactaron directamente contra el vehículo, mientras que los demá...",
-   "fecha": "2026-12-16T21:46:29.568136+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/no-necesitamos-ser-iguales-para-tener-una-identidad-comun-BE25566546",
-   "titulo": "No necesitamos ser iguales para tener una identidad común",
-   "resumen": "",
-   "fecha": "2026-12-16T21:46:29.568136+00:00",
-   "medio": "Unitel"
   }
  ]
 }
