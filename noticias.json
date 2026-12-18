@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T07:06:15.451850+00:00",
+ "actualizado": "2026-12-18T08:11:30.281256+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/violencia-sin-freno-en-bolivia-tres-asesinatos-en-un-mismo-dia-con-horas-de-diferencia-GL25596536",
+   "titulo": "Violencia sin freno en Bolivia: Tres asesinatos en un mismo día, con horas de diferencia",
+   "resumen": "Los municipios cruceños de San Matías y San Ignacio de Velasco, así como el pandino de Cobija, fueron escenarios de tres asesinatos a tiros el jueves",
+   "fecha": "2026-12-18T08:11:30.281256+00:00",
+   "medio": "Unitel"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/violencia-sin-freno-en-bolivia-tres-asesinatos-en-un-mismo-dia-con-horas-de-diferencia-y-en-municipios-distintos-GL25596536",
    "titulo": "Violencia sin freno en Bolivia: Tres asesinatos en un mismo día, con horas de diferencia y en municipios distintos",
@@ -3506,13 +3513,6 @@
    "resumen": "La escalada de violencia y los últimos hechos criminales registrados en Santa Cruz llevaron al Gobierno y a representantes de la institucionalidad cruceña a reunirse este miércoles en el Comité pro Santa Cruz, con el objetivo de coordinar acciones y buscar respuestas conjuntas frente a la inseguridad que aflige al departamento. El encuentro contó con la presencia del ministro de Gobierno, Marco Antonio Oviedo, quien llegó acompañado de los…",
    "fecha": "2026-12-16T22:50:22+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/16/la-ntsb-aun-no-determino-la-causa-del-choque-de-una-avioneta-de-instruccion-contra-una-casa-en-texas/",
-   "titulo": "La NTSB aún no determinó la causa del choque de una avioneta de instrucción contra una casa en Texas",
-   "resumen": "El informe preliminar sobre el accidente cerca de Scurry describe las maniobras previas al descenso, el impacto contra una vivienda y el estado de los restos",
-   "fecha": "2026-12-16T22:49:12+00:00",
-   "medio": "Infobae"
   }
  ]
 }
