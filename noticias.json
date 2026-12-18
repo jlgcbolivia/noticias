@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:58:00.936773+00:00",
+ "actualizado": "2026-12-18T14:53:52.687496+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,101 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/viceministro-dice-que-primeros-pasos-de-la-ley-de-inversiones-se-veran-en-seis-meses-y-los-resultados-en-dos-o-tres-anos-KB25601568",
+   "titulo": "Viceministro dice que primeros pasos de la Ley de Inversiones se verán en seis meses y los resultados, en dos o tres años",
+   "resumen": "El viceministro del Tesoro y Crédito Público, Óscar Navarro, remarcó que la norma busca recuperar la confianza de los inversionistas nacionales, quienes, seg...",
+   "fecha": "2026-12-18T14:53:52.687496+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/un-terremoto-de-magnitud-72-sacude-la-costa-norte-de-japon-AB25602604",
+   "titulo": "Un terremoto de magnitud 7,2 sacude la costa norte de Japón",
+   "resumen": "El sismo se produjo a unos 40 kilómetros de profundidad frente a la costa este de Hokkaido",
+   "fecha": "2026-12-18T14:53:52.687496+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/medico-la-vida-del-adolescente-sacado-por-la-fuerza-de-un-hospital-corre-riesgo-por-las-capsulas-de-droga-que-tiene-en-su-estomago-AB25601991",
+   "titulo": "Médico: La vida del adolescente sacado por la fuerza de un hospital “corre riesgo” por las cápsulas de droga que tiene en su estómago",
+   "resumen": "El director del nosocomio alertó que el menor solo eliminó cinco de unas 35 cápsulas y que el traslado fue planificado hacia una comunidad ayorea",
+   "fecha": "2026-12-18T14:53:52.687496+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/el-fbi-busca-al-presunto-lider-mexicano-del-cartel-jalisco-nueva-generacion-por-una-estafa-de-usd-350-millones-contra-6000-estadounidenses/",
+   "titulo": "El FBI busca al presunto líder mexicano del Cártel Jalisco Nueva Generación por una estafa de USD 350 millones contra 6.000 estadounidenses",
+   "resumen": "Las autoridades federales colocaron a Julio César Montero Pinzón entre los diez fugitivos más buscados del país. El Departamento de Justicia ofrece USD 10 millones a quien brinde información para localizarlo",
+   "fecha": "2026-12-18T14:45:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/vamos-tener-nuestras-propias-reglas-santa-cruz-sierra-acerca-tener-carta-organica_1797604043",
+   "titulo": "\"Vamos a tener nuestras propias reglas\": Santa Cruz de la Sierra se acerca a tener su Carta Orgánica",
+   "resumen": "El Concejo Municipal de la capital cruceña prevé aprobar la próxima semana el documento que busca definir las reglas propias de la ciudad. Luego deberá pasar por el Tribunal Constitucional y un referéndum.",
+   "fecha": "2026-12-18T14:27:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/gobierno-dice-que-no-hay-planes-inmediatos-de-un-nuevo-estado-de-excepcion-pero-advierte-no-permitira-los-bloqueos/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-dice-que-no-hay-planes-inmediatos-de-un-nuevo-estado-de-excepcion-pero-advierte-no-permitira-los-bloqueos",
+   "titulo": "Gobierno dice que no hay “planes inmediatos” de un nuevo Estado de Excepción, pero advierte no permitirá los bloqueos",
+   "resumen": "El vocero presidencial, José Luis Gálvez, aseveró que el Gobierno tiene “planes inmediatos” de dictar un nuevo Estado de Excepción; sin embargo, advirtió que usará todas las “herramientas” a su… The post Gobierno dice que no hay “planes inmediatos” de un nuevo Estado de Excepción, pero advierte no permitirá los bloqueos first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T14:24:23+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-tiene-via-libre-fichar-armar-plantel-2027_1797603519",
+   "titulo": "Blooming tiene vía libre para fichar y armar su plantel para 2027",
+   "resumen": "La Academia cruceña dejó atrás las inhibiciones de la FIFA tras desembolsar más de 114 mil dólares. La dirigencia trabaja en la conformación del plantel y en la búsqueda de un nuevo entrenador.",
+   "fecha": "2026-12-18T14:18:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/tras-la-fachada-5/",
+   "titulo": "Tras la fachada",
+   "resumen": "Panorama de la Bolivia urbana contemporánea I Tras la fachada Viernes 18 de diciembre Conduce Guido Alejo Invitado Carlos Villagómez",
+   "fecha": "2026-12-18T14:15:29+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/richard-glossip-quedo-libre-tras-casi-tres-decadas-bajo-custodia-en-oklahoma/",
+   "titulo": "Richard Glossip quedó libre tras casi tres décadas bajo custodia en Oklahoma",
+   "resumen": "La jueza Natalie Mai consideró cumplida la pena por encubrimiento del antiguo condenado a muerte, quien enfrentó nueve fechas de ejecución desde 1997",
+   "fecha": "2026-12-18T14:11:14+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/panetones-crudos-y-proveedor-sin-registro-sanitario-desatan-reclamos-en-la-usfx",
+   "titulo": "Panetones crudos y proveedor sin registro sanitario desatan reclamos en la USFX",
+   "resumen": "Iván Ramos - Periodismo que Cuenta El Senasag identificó a Bocatto como proveedora de los panetones decomisados por no ser aptos para el consumo humano y confirmó que la empresa carece de registro sanitario. Los trabajadores cuestionan la calidad del canastón, el destino de sus aportes y exigen cuentas a la dirigencia sindical. «El panetón está crudo» fue una de las observaciones que motivó el decomiso de los productos entregados a los…",
+   "fecha": "2026-12-18T14:10:56+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/aaps-activa-una-estrategia-nacional-para-verificar-la-calidad-del-agua-potable/",
+   "titulo": "AAPS activa una estrategia nacional para verificar la calidad del agua potable",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– La calidad del agua potable que llega a los hogares bolivianos tendrá nuevos mecanismos de verificación con la puesta en marcha de una estrategia nacional de la Autoridad de Fiscalización y Control Social de Agua Potable y Saneamiento Básico (AAPS), que contempla controles extraordinarios, análisis de laboratorios […] La entrada AAPS activa una estrategia nacional para verificar la calidad del agua potable…",
+   "fecha": "2026-12-18T14:10:24+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/nexocorp-cierra-ano-nueva-sucursal-integral-farmacorp-amarket-ventura-mall-sur_1797602685",
+   "titulo": "Nexocorp cierra el año con una nueva sucursal integral de Farmacorp y Amarket en Ventura Mall Sur",
+   "resumen": "El nuevo espacio integra salud, bienestar y conveniencia, amplía su oferta con una nueva categoría de productos para el hogar y ofrece horarios extendidos de atención: la farmacia de 07:00 a 23:00 y el supermercado las 24 horas del día",
+   "fecha": "2026-12-18T14:04:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-atribuye-el-retorno-al-superavit-comercial-a-la-capacidad-productiva-de-bolivia-pese-a-los-bloqueos/?utm_source=rss&utm_medium=rss&utm_campaign=paz-atribuye-el-retorno-al-superavit-comercial-a-la-capacidad-productiva-de-bolivia-pese-a-los-bloqueos",
+   "titulo": "Paz atribuye el retorno al superávit comercial a la capacidad productiva de Bolivia pese a los bloqueos",
+   "resumen": "El presidente Rodrigo Paz vinculó el retorno de Bolivia al superávit comercial con el esfuerzo de los sectores productivos que mantuvieron sus actividades pese a las dificultades y los bloqueos… The post Paz atribuye el retorno al superávit comercial a la capacidad productiva de Bolivia pese a los bloqueos first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T14:00:41+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/velasco-santa-cruz-no-fue-a-pedir-ayuda-a-eeuu-fue-a-buscar-capital-tecnologia-y-sociedades-estrategicas-HB25601677",
    "titulo": "Velasco: Santa Cruz no fue a pedir ayuda a EEUU, “fue a buscar capital, tecnología y sociedades estratégicas”",
@@ -3422,97 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-17T03:26:06+00:00",
    "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/gustavo-florentin-debera-declarar-ante-el-tdd-por-la-denuncia-de-marco-velasco/",
-   "titulo": "Gustavo Florentín deberá declarar ante el TDD por la denuncia de Marco Velasco",
-   "resumen": "",
-   "fecha": "2026-12-17T03:21:26+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/senado-sanciona-sin-modificaciones-la-ley-de-inversiones-y-la-remite-para-promulgaci%C3%B3n",
-   "titulo": "Senado sanciona sin modificaciones la Ley de Inversiones y la remite para promulgación",
-   "resumen": "Pese a pedidos de modificar y ampliar los alcances de la Ley de Inversiones, el Senado sancionó este miércoles el proyecto de ley tal cual fue aprobado en la Cámara de Diputados. Con esa decisión, ahora corresponde la promulgación del presidente Rodrigo Paz. Durante la sesión, hubo tensión por los reclamos de facción de Libre del ala “tutista”, que decidió abstenerse porque demandaba puntos como la abrogación del Impuesto a las Grandes Fortunas,…",
-   "fecha": "2026-12-17T03:15:05+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261216/celebran-resultados-economicos-entel-2026",
-   "titulo": "Celebran los resultados económicos de Entel en 2026",
-   "resumen": "El ministro de Obras Públicas, Mauricio Zamora, destacó este miércoles por la noche que Entel S.A. logró Bs 1.022 millones en utilidades en el primer año de gestión del presidente Rodrigo Paz, monto que se destinó a fortalecer la cobertura, modernidad y conectividad en el país y apoyar en los bonos sociales. La empresa estatal registró Bs 600 millones de utilidades en 2024 y Bs 550 millones en 2025.",
-   "fecha": "2026-12-17T03:08:10+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jueza-carla-lorena-anez-no-existe-orden-libertad-brasilenos-siguen-detenidos_1797476677",
-   "titulo": "Jueza Carla Lorena Áñez: “No existe una orden de libertad, los brasileños siguen detenidos”",
-   "resumen": "La magistrada aseguró que los brasileños permanecen en Palmasola y que pretenden responsabilizarla por una detención preventiva que no fue ampliada por el Ministerio Público",
-   "fecha": "2026-12-17T03:04:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/diputados-debate-pge-2027-criticas-gasto-diferencias-gobierno_1797476403",
-   "titulo": "Diputados debaten el PGE 2027 entre críticas al gasto y diferencias con el Gobierno",
-   "resumen": "El ministro de Economía defendió los objetivos del presupuesto ante el pleno; mientras que legisladores de distintas fuerzas políticas cuestionaron las prioridades de asignación de recursos y reclamaron mayor inversión en áreas como educación.",
-   "fecha": "2026-12-17T03:00:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261216/lara-impulsa-ley-frenar-estafas-inteligencia-artificial-proteger-datos",
-   "titulo": "Lara impulsa una ley para frenar estafas con inteligencia artificial y proteger datos personales",
-   "resumen": "El vicepresidente Edmand Lara instruyó a sus equipos técnicos elaborar con urgencia un proyecto de Ley de Protección de Datos Personales y regulación de la inteligencia artificial. La Vicepresidencia anunció la iniciativa este 16 de diciembre mediante un comunicado. Según el documento, la necesidad surgió en reuniones en Madrid previas al Foro Iberoamericano, en encuentros con el secretario general de la OEA y en la Cumbre para la Tolerancia y…",
-   "fecha": "2026-12-17T02:56:04+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-sanciona-la-ley-de-inversiones-sin-tocar-el-igf-hay-criticas-por-mantener-politicas-de-evo-y-arce-BF25571918",
-   "titulo": "Senado sanciona la Ley de Inversiones sin tocar el IGF; hay críticas por mantener “políticas de Evo y Arce”",
-   "resumen": "Pese a las críticas en torno a mantener el Impuesto a las Grandes Fortunas (IGF), considerado un legado del Gobierno de Luis Arce, hubo una mayoría que aprob...",
-   "fecha": "2026-12-17T02:52:42.059600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/facebook-e-instagram-lanzan-funciones-para-limitar-el-tiempo-de-uso-de-los-adolescentes-en-eeuu-BF25571990",
-   "titulo": "Facebook e Instagram lanzan funciones para limitar el tiempo de uso de los adolescentes en EEUU",
-   "resumen": "Los usuarios de 13 a 17 años recibirán ahora notificaciones tras 15 minutos de uso continuo de las aplicaciones",
-   "fecha": "2026-12-17T02:52:42.059600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-alista-observatorio-vigilar-crimen-organizado_1797475477",
-   "titulo": "Santa Cruz alista un observatorio para vigilar al crimen organizado",
-   "resumen": "Jorge Santiestevan indicó que los resultados iniciales de los acuerdos con el Gobierno nacional serán evaluados el 28 de diciembre, fecha en la que las partes volverán a reunirse para revisar el cumplimiento de los compromisos y los indicadores de criminalidad",
-   "fecha": "2026-12-17T02:44:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/el-senado-sanciona-la-ley-de-inversiones-sin-tocar-el-impuesto-a-las-grandes-fortunas-y-la-remite-al-ejecutivo/?utm_source=rss&utm_medium=rss&utm_campaign=el-senado-sanciona-la-ley-de-inversiones-sin-tocar-el-impuesto-a-las-grandes-fortunas-y-la-remite-al-ejecutivo",
-   "titulo": "El Senado sanciona la Ley de Inversiones sin tocar el Impuesto a las Grandes Fortunas y la remite al Ejecutivo",
-   "resumen": "La noche de este sábado, la Cámara de Senadores sancionó la Ley de Inversiones y la remitió al Ejecutivo para su promulgación. En una maratónica jornada, el ministro de Economía,… The post El Senado sanciona la Ley de Inversiones sin tocar el Impuesto a las Grandes Fortunas y la remite al Ejecutivo first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T02:40:06+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/piden-no-fiarse-descenso-casos-positivos-covid-19-influenza_1797475136",
-   "titulo": "Piden no fiarse del descenso de casos positivos de covid-19 e influenza",
-   "resumen": "EL DEBER constató que pacientes con síntomas de influenza, covid-19 y otras enfermedades respiratorias copan las consultas en los centros de salud",
-   "fecha": "2026-12-17T02:38:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/hay-una-sola-policia-gobierno-desconoce-a-la-guardia-departamental-de-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=hay-una-sola-policia-gobierno-desconoce-a-la-guardia-departamental-de-santa-cruz",
-   "titulo": "“Hay una sola policía”: Gobierno desconoce a la guardia departamental de Santa Cruz",
-   "resumen": "El Gobierno, a través del ministro de Gobierno, Marco Antonio Oviedo, enfatizó su rechazo y desconocimiento a la guardia departamental creada por la Gobernación y la Asamblea Legislativa Departamental de… The post “Hay una sola policía”: Gobierno desconoce a la guardia departamental de Santa Cruz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T02:24:21+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261216/diputados-debaten-pge-2027-opositores-critican-proyecto",
-   "titulo": "Diputados debaten el PGE 2027, opositores critican el proyecto",
-   "resumen": "La Cámara de Diputados inició este miércoles el tratamiento del Presupuesto General del Estado (PGE) 2027, con la presencia del ministro de Economía y Finanzas Públicas, Christian Morales, y legisladores de distintas fuerzas políticas. En la parte inicial de la sesión, Morales expuso los alcances y objetivos del presupuesto propuesto por el Gobierno, que contempla medidas enfocadas a la estabilidad económica. “Es importante iniciar sobre los…",
-   "fecha": "2026-12-17T02:19:26+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
