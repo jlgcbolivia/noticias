@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:56:44.869832+00:00",
+ "actualizado": "2026-12-18T09:53:42.674277+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,17 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/lo-rechazaron-3-veces-en-la-escuela-de-cine-y-se-convirtio-en-el-director-mas-taquillero-de-la-historia-steven-spielberg-cumple-80-anos/",
+   "titulo": "Lo rechazaron 3 veces en la escuela de cine y se convirtió en el director más taquillero de la historia: Steven Spielberg cumple 80 años",
+   "resumen": "El creador de Tiburón, E.T. y La lista de Schindler nació en Cincinnati en 1946. Cómo una película de circo, los Boy Scouts y una cámara de 8 mm marcaron el comienzo de su carrera",
+   "fecha": "2026-12-18T09:00:01+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/violencia-sin-freno-en-bolivia-tres-asesinatos-en-un-mismo-dia-con-horas-de-diferencia-GL25596536",
    "titulo": "Violencia sin freno en Bolivia: Tres asesinatos en un mismo día, con horas de diferencia",
@@ -384,6 +391,13 @@
    "resumen": "El gobierno de Donald Trump estudia maniobras desde la base de Guantánamo como mensaje a las autoridades de la dictadura, en paralelo con contactos discretos sobre presos, medidas económicas y una posible apertura política, reportó CNN",
    "fecha": "2026-12-18T00:06:40+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/asimetrias-precios-control-90-red-surtidores-frenan-importacion-privada-diesel_1797552350",
+   "titulo": "Asimetrías en precios y control sobre el 90% de la red de surtidores frenan la importación privada de diésel",
+   "resumen": "",
+   "fecha": "2026-12-18T00:05:50+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/despliegan-ocho-brigadas-salud-incremento-dengue-chikungunya-malaria-norte-paceno/202612172005151000652.html",
@@ -953,6 +967,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/estado-funcion-publica_1797539661",
+   "titulo": "El Estado y la función pública",
+   "resumen": "",
+   "fecha": "2026-12-17T20:34:21+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-justicia-de-estados-unidos-cuestiono-la-inmunidad-del-ex-dictador-nicolas-maduro-y-aplazo-el-fallo-sobre-su-proceso-penal/",
    "titulo": "La Justicia de Estados Unidos cuestionó la inmunidad del ex dictador Nicolás Maduro y aplazó el fallo sobre su proceso penal",
    "resumen": "La magistrada Analisa Torres puso en duda cómo el ex líder del chavismo puede reclamar los privilegios de un jefe de Estado si Washington desconoce su legitimidad presidencial desde hace siete años",
@@ -981,6 +1002,13 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1797539542",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-17T20:32:22+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/cochabamba/alerta-roja-cochabamba-11-rios-amenazan-desbordes-tropico-22-diciembre/202612171629181000644.html",
    "titulo": "Hay alerta roja en Cochabamba; 11 ríos amenazan con desbordes en el Trópico hasta el 22 de diciembre",
    "resumen": "La UGRyAD de la Gobernación informó que el municipio más golpeado con las recientes lluvias fue Puerto Villarroel, en la región del Trópico.",
@@ -1002,11 +1030,32 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/imprescindible-cambiar-constitucion_1797538948",
+   "titulo": "Es imprescindible cambiar de Constitución",
+   "resumen": "",
+   "fecha": "2026-12-17T20:22:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/the-game-awards-vitrina-ingenieria-transmedia_1797538802",
+   "titulo": "The Game Awards: vitrina de la ingeniería transmedia",
+   "resumen": "",
+   "fecha": "2026-12-17T20:20:02+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/america/mundo/2026/12/17/el-kremlin-incluyo-el-mar-negro-en-la-tregua-navidena-pero-amenazo-con-responder-a-ataques-ucranianos/",
    "titulo": "El Kremlin incluyó el mar Negro en la tregua navideña pero amenazó con responder a ataques ucranianos",
    "resumen": "Dmitri Peskov aclaró que las tres pausas de 48 horas, previstas entre el 24 de diciembre y el 8 de enero, cubrirán la zona marítima si Kiev no inicia operaciones ofensivas",
    "fecha": "2026-12-17T20:19:28+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/sicariato_1797538641",
+   "titulo": "El sicariato",
+   "resumen": "",
+   "fecha": "2026-12-17T20:17:21+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/ejecutivo-edil-y-concejo-municipal-de-la-paz-buscan-limar-diferencias-con-reunion-programatica/",
@@ -1027,6 +1076,13 @@
    "titulo": "La Gaceta Oficial estrena nueva plataforma web",
    "resumen": "La nueva plataforma mantiene el mismo dominio institucional (www.gacetaoficialdebolivia.gob.bo) y permite a abogados, estudiantes, investigadores, servidores públicos y a la población en general consultar disposiciones legales con mayor facilidad, incluso fuera del país",
    "fecha": "2026-12-17T20:11:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/bolivia-vale_1797538265",
+   "titulo": "Bolivia Vale",
+   "resumen": "",
+   "fecha": "2026-12-17T20:11:05+00:00",
    "medio": "El Deber"
   },
   {
@@ -3457,62 +3513,6 @@
    "resumen": "Antes de ingresar a la audiencia, el autor del crimen manifestó arrepentimiento y pidió perdón a los familiares de la víctima: “Estoy arrepentido, que me perdonen. Lo hice sin querer”, expresó",
    "fecha": "2026-12-16T23:40:40+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/combate-al-crimen-autoridades-comprometen-m%C3%A1s-polic%C3%ADas-para-santa-cruz-endurecer-leyes-y",
-   "titulo": "Combate al crimen: Autoridades comprometen más policías para Santa Cruz, endurecer leyes y control migratorio",
-   "resumen": "En reunión con representantes cruceños, el Gobierno comprometió incrementar de manera gradual e inmediata los efectivos policiales en Santa Cruz, impulsar modificaciones normativas para endurecer las sanciones contra el sicariato y el crimen organizado, además de reforzar los controles migratorios, de armas y fronterizos. La reunión se produjo este miércoles para abordar la crisis de seguridad que atraviesa el departamento.",
-   "fecha": "2026-12-16T23:33:50+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/chile-ofrece-bolivia-excedentes-energia-limpia-mantiene-gas-agenda_1797463611",
-   "titulo": "Chile ofrece a Bolivia excedentes de energía limpia y mantiene el gas en su agenda",
-   "resumen": "La ministra chilena de Energía, Ximena Rincón, reveló a EL DEBER que su país desaprovecha electricidad equivalente al consumo de tres millones de usuarios. Apuesta por la complementariedad energética entre ambos países.",
-   "fecha": "2026-12-16T23:26:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261216/canciller-posesiona-al-embajador-bolivia-oea",
-   "titulo": "Canciller posesiona al embajador de Bolivia en la OEA",
-   "resumen": "Guido Rodolfo Áñez Moscoso fue posesionado este miércoles como representante permanente de Bolivia en la Organización de los Estados Americanos (OEA). Durante el acto, anunció que uno de sus principales desafíos será recuperar la presencia internacional del país para proyectarlo como un Estado serio y con una política exterior clara.",
-   "fecha": "2026-12-16T23:22:12+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/exdirectora-asfi-critica-que-lucha-estafas-digitales-sea-solo-campana-informativa/202612161921371000598.html",
-   "titulo": "Exdirectora de ASFI critica que la lucha contra estafas digitales sean solo campañas informativas",
-   "resumen": "Para Lenny Valdivia, quien dirigió la Autoridad de Supervisión del Sistema Financiero (ASFI), las acciones oficiales frente a las estafas electrónicas se quedan cortas. Señaló que las autoridades ofrecen únicamente consejos y difusión, sin...",
-   "fecha": "2026-12-16T23:21:37+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cochabamba-desbordes-rios-afectan-comunidades-tropico_1797463068",
-   "titulo": "Cochabamba: desbordes de ríos afectan a comunidades del Trópico",
-   "resumen": "De acuerdo con el reporte, el agua ingresó a viviendas, anegó sembradíos y cubrió calles y avenidas, dificultando la circulación vehicular y peatonal",
-   "fecha": "2026-12-16T23:17:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/dockweiler-asegura-que-la-ley-del-alivio-tributario-fue-archivado-el-concejo-le-desmiente-y-dice-fue-modificado/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-asegura-que-la-ley-del-alivio-tributario-fue-archivado-el-concejo-le-desmiente-y-dice-fue-modificado",
-   "titulo": "Dockweiler asegura que la Ley del Alivio Tributario fue archivado; el Concejo le desmiente y dice fue modificada",
-   "resumen": "Surgen contradicciones respecto a la Ley del Alivio Tributario. Mientras el alcalde de La Paz, César Dockweiler, aseguró que los concejales decidieron archivar la propuesta, desde el Concejo se desmintió… The post Dockweiler asegura que la Ley del Alivio Tributario fue archivado; el Concejo le desmiente y dice fue modificada first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-16T23:14:08+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-ve-retos-oea-2027-situaciones-cuba-venezuela-nicaragua-haiti_1797462807",
-   "titulo": "Bolivia ve como retos de OEA para 2027 situaciones en Cuba, Venezuela, Nicaragua y Haití",
-   "resumen": "Áñez se refirió a estos temas tras jurar el cargo ante el canciller boliviano, Héctor Huanca, en un acto en La Paz. Su designación como embajador fue aprobada previamente a principios de diciembre por el Senado nacional",
-   "fecha": "2026-12-16T23:13:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261216/gobierno-santa-cruz-conciertan-plan-contra-crimen",
-   "titulo": "El Gobierno y Santa Cruz conciertan plan contra el crimen",
-   "resumen": "La escalada de violencia y los últimos hechos criminales registrados en Santa Cruz llevaron al Gobierno y a representantes de la institucionalidad cruceña a reunirse este miércoles en el Comité pro Santa Cruz, con el objetivo de coordinar acciones y buscar respuestas conjuntas frente a la inseguridad que aflige al departamento. El encuentro contó con la presencia del ministro de Gobierno, Marco Antonio Oviedo, quien llegó acompañado de los…",
-   "fecha": "2026-12-16T22:50:22+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
