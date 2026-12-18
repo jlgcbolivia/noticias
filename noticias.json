@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T16:44:51.656385+00:00",
+ "actualizado": "2026-12-18T17:42:43.170179+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,94 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/asesinatos-en-santa-cruz-y-pando-estan-vinculados-al-narcotrafico-asegura-comandante-de-la-policia-NB25606128",
+   "titulo": "Asesinatos en Santa Cruz y Pando “están vinculados al narcotráfico”, asegura comandante de la Policía",
+   "resumen": "La autoridad policial se refirió a los recientes hechos de asesinato que ocurrieron en zonas fronterizas; por lo que informó que se desplegó personal a estos...",
+   "fecha": "2026-12-18T17:42:43.170179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/distrito-10-alista-segunda-minga-contra-el-dengue-zika-y-chikungunya-con-600-funcionarios-JB25604805",
+   "titulo": "Distrito 10 alista segunda minga contra el dengue, zika y chikungunya con 600 funcionarios",
+   "resumen": "La jornada de limpieza iniciará desde las 08:00, con concentración en el Coliseo Alas de Paz y 35 puntos de acopio habilitados",
+   "fecha": "2026-12-18T17:42:43.170179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/el-senado-aprueba-la-ampliacion-del-alivio-tributario-por-seis-meses-y-envia-la-ley-a-diputados-AB25604510",
+   "titulo": "El Senado aprueba la ampliación del alivio tributario por seis meses y envía la ley a Diputados",
+   "resumen": "“Se amplia hasta el 30 de junio de 2027 el plazo para la regularización de las deudas tributarias de la Ley 1733”, se lee en el artículo 2 del documento que ...",
+   "fecha": "2026-12-18T17:42:43.170179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/es-una-nueva-era-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras/?utm_source=rss&utm_medium=rss&utm_campaign=es-una-nueva-era-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras",
+   "titulo": "“Es una nueva era”: Gobierno destaca devolución de vehículos a Chile y proyecta trabajo conjunto en fronteras",
+   "resumen": "En el marco del fortalecimiento de las relaciones bilaterales y la cooperación en materia de seguridad, los ministros de Defensa y de Gobierno, Ernesto Justiniano Urenda y Marco Antonio Oviedo,… The post “Es una nueva era”: Gobierno destaca devolución de vehículos a Chile y proyecta trabajo conjunto en fronteras first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-18T17:39:55+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-aplaude-legisladores-que-%E2%80%9Cvotan-por-el-pa%C3%ADs%E2%80%9D-y-cuestiona-jefes-pol%C3%ADticos-que-ordenan",
+   "titulo": "Paz aplaude a legisladores que “votan por el país” y cuestiona a jefes políticos que ordenan rechazar leyes",
+   "resumen": "El presidente Rodrigo Paz destacó a los diputados y senadores que respaldan proyectos de ley por encima de las instrucciones partidarias y cuestionó a los jefes políticos que ordenarían rechazar iniciativas. “Ya hay parlamentarios, diputados, senadores que ya están votando por el país más que por el partido político y eso merece un fuerte aplauso desde el Ejecutivo. Porque a algunitos sus jefes le dicen: ‘No, votá todo no.\" Pero hay algunos que…",
+   "fecha": "2026-12-18T17:34:02+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/incautan-m%C3%A1s-de-4-toneladas-de-marihuana-en-estado-natural",
+   "titulo": "Incautan más de 4 toneladas de marihuana en estado natural",
+   "resumen": "Las fuerzas del orden incautaron 42 toneladas de marihuana en estado natural durante un operativo ejecutado el jueves en la localidad de Lagunillas, en la provincia Rafael Bustillos, del departamento de Potosí. En conferencia de prensa, el Gobierno y la Policía presentaron los resultados de la intervención, que permitió identificar, destruir e incinerar 82 viveros de diferentes dimensiones destinados al cultivo de marihuana. El ministro de…",
+   "fecha": "2026-12-18T17:27:09+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senado-aprueba-credito-bid-us-500-millones-que-apunta-reforzar-reservas-internacionales/202612181326221000679.html",
+   "titulo": "Senado aprueba crédito del BID por $us 500 millones que apunta a reforzar las reservas internacionales",
+   "resumen": "La Cámara de Senadores aprobó este viernes un crédito del Banco Interamericano de Desarrollo (BID) por $us 500 millones, destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal de Bolivia. El proyecto de ley que autoriza el...",
+   "fecha": "2026-12-18T17:26:22+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/festejo-navideno-para-las-ninas-y-los-ninos-de-la-instituto-boliviano-de-la-ceguera/",
+   "titulo": "Festejo Navideño para las niñas y los niños de la Instituto Boliviano de la Ceguera",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- La magia de la Navidad llegó al Instituto Boliviano de la Ceguera a través de su Dirección Departamental en La Paz, se llevó adelante un hermoso festejo navideño para las niñas y los niños, de la institución. Fotos Jorge Mamani Fotos Jorge Mamani La entrada Festejo Navideño para las niñas y los niños de la Instituto Boliviano de la Ceguera se publicó primero en ABI .",
+   "fecha": "2026-12-18T17:10:44+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/fuerzas-armadas-reciben-200-trajes-de-proteccion-de-estados-unidos-para-operaciones-de-apoyo-interno/",
+   "titulo": "Fuerzas Armadas reciben 200 trajes de protección de Estados Unidos para operaciones de apoyo interno",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Las Fuerzas Armadas de Bolivia recibieron 200 equipos de protección donados por el Gobierno de Estados Unidos, mediante la Oficina de Asuntos Internacionales de Narcóticos y Aplicación de la Ley (INL), los cuales serán destinados al personal de las Policías Militares del Ejército y la Armada Boliviana. […] La entrada Fuerzas Armadas reciben 200 trajes de protección de Estados Unidos para operaciones de…",
+   "fecha": "2026-12-18T17:06:12+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/las-6-conclusiones-de-la-audiencia-de-howard-lutnick-en-el-senado-de-estados-unidos-por-los-chips-de-nvidia-desviados-a-china/",
+   "titulo": "Las 6 conclusiones de la audiencia de Howard Lutnick en el Senado de Estados Unidos por los chips de Nvidia desviados a China",
+   "resumen": "Tres horas de interrogatorio bipartidista dejaron al descubierto tensiones internas en la administración Trump sobre quién tiene la responsabilidad de proteger la tecnología estadounidense",
+   "fecha": "2026-12-18T17:03:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/caida-produccion-crudo-deja-ociosa-60-capacidad-refinerias_1797612305",
+   "titulo": "La caída en la producción de crudo deja ociosa más del 60% de la capacidad de las refinerías",
+   "resumen": "Las plantas procesaron 24.067 barriles diarios entre enero y julio de 2026, frente a una capacidad de diseño conjunta de 63.750 barriles. La empresa busca compensar la menor disponibilidad de materia prima con importaciones de petróleo.",
+   "fecha": "2026-12-18T16:45:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/operativo-antidroga-en-lagunillas-destruyen-82-viveros-con-42-toneladas-de-marihuana-y-estiman-dano-de-us-7-millones/",
+   "titulo": "Operativo antidroga en Lagunillas: destruyen 82 viveros con 42 toneladas de marihuana y estiman daño de $us 7 millones",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Tras un trabajo de inteligencia, la Fuerza Especial de Lucha Contra el Narcotráfico (Felcn) realizó un operativo en la localidad de Lagunillas, en el departamento de Potosí, con un resultado “récord” de una incautación de 42 toneladas de marihuana que se encontraban en 82 viveros. “Esto ha […] La entrada Operativo antidroga en Lagunillas: destruyen 82 viveros con 42 toneladas de marihuana y estiman daño de…",
+   "fecha": "2026-12-18T16:45:01+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/tension-en-la-paz-los-maestros-marchan-en-el-primer-dia-sin-el-estado-de-excepcion-DB25605464",
    "titulo": "Tensión en La Paz: Los maestros marchan en el primer día sin el Estado de excepción",
@@ -36,6 +120,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/pais/ley-inversiones-tardara-tres-anos-mostrar-resultados-concretos-bolivia_1797612192",
+   "titulo": "La Ley de Inversiones tardaría hasta tres años en mostrar resultados concretos en Bolivia, según viceministro",
+   "resumen": "El Gobierno prevé que las primeras señales de llegada de capitales se perciban en seis a ocho meses.",
+   "fecha": "2026-12-18T16:43:12+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/anulan-la-condena-de-130-anos-a-richard-allen-por-los-asesinatos-de-dos-adolescentes-en-delphi-y-ordenan-un-nuevo-juicio/",
    "titulo": "Anulan la condena de 130 años a Richard Allen por los asesinatos de dos adolescentes en Delphi y ordenan un nuevo juicio",
    "resumen": "Dos jueces de Indiana determinaron que el proceso contra el hombre señalado de matar a Abby Williams y Libby German en 2017 no cumplió los estándares constitucionales mínimos para garantizar un veredicto confiable",
@@ -48,6 +139,41 @@
    "resumen": "El gobernador busca transformar cada sentencia capital vigente en cadena perpetua sin posibilidad de libertad condicional, pero la Corte Suprema frenó por ahora su iniciativa más amplia de clemencia masiva",
    "fecha": "2026-12-18T16:41:32+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-devuelve-chile-40-vehiculos-recuperados-tres-departamentos_1797612044",
+   "titulo": "Bolivia devuelve a Chile 40 vehículos recuperados en tres departamentos",
+   "resumen": "De visita en Bolivia, el ministro chileno Martín Arrau participó en la entrega. Ambos países prevén tener listo a principios de febrero un plan contra el crimen organizado.",
+   "fecha": "2026-12-18T16:40:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/distrito-10-capital-crucena-alista-segunda-minga-dengue-zika-chikungunya_1797612021",
+   "titulo": "La capital cruceña alista la segunda minga contra el dengue, zika y chikungunya; será en el Distrito 10",
+   "resumen": "Unos 600 funcionarios participarán en la jornada de limpieza que se realizará este sábado 19 de diciembre en el Distrito 10. Se habilitarán 35 puntos de acopio para retirar posibles criaderos de mosquitos.",
+   "fecha": "2026-12-18T16:40:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/capturan-6-brasilenos-vinculados-rescate-frustrado-lider-criminal-junior-almeida_1797611910",
+   "titulo": "Capturan a 6 brasileños vinculados al rescate frustrado del líder criminal Junior de Almeida",
+   "resumen": "La Policía realizó operativos en la terminal Bimodal y en la zona del Plan Tres Mil, donde cayeron los extranjeros y un boliviano, que presuntamente integraban el grupo armado que irrumpió una clínica en busca de recuperar al líder de la organización 'Amigos do Estado'",
+   "fecha": "2026-12-18T16:38:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/investigan-triple-asesinato-balazos-sorata-vinculado-al-presunto-robo",
+   "titulo": "Investigan triple asesinato a balazos en Sorata vinculado al presunto robo de minerales",
+   "resumen": "Tres personas perdieron la vida tras ser atacadas con impactos de arma de fuego en la comunidad de Yani, perteneciente al municipio de Sorata, en el departamento de La Paz. Según los reportes preliminares del Ministerio Público, el hecho estaría relacionado con actividades ilícitas de sustracción de minerales. De acuerdo con el informe brindado por el fiscal coordinador de La Paz, Edwin Sarmiento, pobladores de la zona auxiliaron a los heridos y…",
+   "fecha": "2026-12-18T16:35:03+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/reos-hallados-bs-50-mil-23-celulares-televisores-bebidas-requisa-carcel-san-pablo-quillacollo_1797610920",
+   "titulo": "Hallan Bs 50 mil, 23 celulares, 120 televisores y otros objetos prohibidos en la cárcel de Quillacollo",
+   "resumen": "Una requisa sorpresa permitió encontrar una gran cantidad de objetos de valor y artículos prohibidos en poder de los internos de la cárcel de San Pablo de Quillacollo, donde permanecen detenidas 650 personas. La Policía anunció que intensificará los controles para prevenir posibles incidentes.",
+   "fecha": "2026-12-18T16:22:00+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/policial/tres-personas-son-acribilladas-sorata-presumen-que-autores-dedican-robo-minerales/202612181219231000678.html",
@@ -111,6 +237,13 @@
    "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) despacha un promedio de 5,7 millones de litros diarios de diésel oil al mercado interno en los últimos días, volumen que permite garantizar el abastecimiento de este combustible en el país, pese a las dificultades climáticas que afectan las operaciones de carga […] La entrada YPFB despacha 5,7 millones de litros diarios de diésel y garantiza el…",
    "fecha": "2026-12-18T16:08:54+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/aprehenden-seis-extranjeros-nexos-ataque-clinica",
+   "titulo": "Aprehenden a seis extranjeros por nexos con el ataque a la clínica",
+   "resumen": "La Policía aprehendió este viernes a seis personas de nacionalidad extranjera por su presunta participación en el ataque a la clínica privada en Santa Cruz, que el pasado 7 de diciembre un grupo armado intentó rescatar al narcotraficante Júnior de Almeida más conocido como el “Pablo Escobar de Goiás”. De acuerdo a la información preliminar, la captura ocurrió en la madrugada luego de un allanamiento realizado por la Policía a un inmueble ubicado…",
+   "fecha": "2026-12-18T16:05:03+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/una-grieta-en-un-acantilado-del-sur-de-california-obliga-a-un-hotel-de-lujo-a-realizar-obras-de-emergencia/",
@@ -582,6 +715,20 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261218/quince-canciones-integran-disco-no-14-del-reconocido-guitarrista-marcos",
+   "titulo": "Quince canciones integran el disco Nº 14 del reconocido guitarrista Marcos Puña",
+   "resumen": "La decimocuarta producción discográfica del reconocido guitarrista orureño Marcos Puña se llama Tricolor, y emergerá este lunes en el acto de presentación que tendrá lugar en el Centro Boliviano Americano (CBA), a partir de las 19:00. El intérprete nacional explicó que el disco es un caleidoscopio de música boliviana de todos los departamentos, con adaptaciones para guitarra instrumental, en el que exhibe su sonido y expresión en arreglos hechos…",
+   "fecha": "2026-12-18T12:47:59+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261218/crianza-era-pantallas-falta-tiempo-emocional-al-dialogo",
+   "titulo": "Crianza en la era de las pantallas, de la falta de tiempo emocional al diálogo",
+   "resumen": "Hace pocos días vi “El poder de la red”, la nueva película de Aaron Sorkin, que reconstruye la historia de Frances Haugen, una exempleada de Facebook que, en 2021, junto con Jeff Horwitz, periodista de The Wall Street Journal, reveló documentos internos de la compañía. En su comparecencia ante el Senado estadounidense, denunció que la empresa conocía, sin ambages, los riesgos que sus plataformas representaban para la salud mental de los…",
+   "fecha": "2026-12-18T12:45:29+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/alerta-roja-chapare-11-rios-amenazan-desbordes-22-diciembre_1797597761",
    "titulo": "Alerta roja en el Chapare: 11 ríos amenazan con desbordes hasta el 22 de diciembre",
    "resumen": "El Senamhi advierte sobre crecidas repentinas en las cuencas de los ríos Ichilo y Chapare, en Cochabamba. Puerto Villarroel, Villa Tunari, Entre Ríos, Chimoré e Ivirgarzama están entre las poblaciones bajo amenaza.",
@@ -596,11 +743,46 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261218/bolivia-sufre-contraccion-del-pib-del-195-pero-exportaciones-mejoran",
+   "titulo": "Bolivia sufre una contracción del PIB del 1,95%, pero las exportaciones mejoran",
+   "resumen": "Bolivia proyecta cerrar 2026 con una contracción del Producto Interno Bruto (PIB) del 1,95 %, la mayor desde 2020, mientras que Cochabamba registraría una caída del 2,09 %. Pese a este escenario, las exportaciones nacionales alcanzarían un récord histórico de $us 14.312 millones, con un crecimiento del 47,53 % respecto a 2025, según el Balance Económico Empresarial 2026, presentado ayer por la Federación de Entidades Empresariales Privadas de…",
+   "fecha": "2026-12-18T12:39:54+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261218/denuncias-ciberestafas-att-habilita-portal-denunciar-llamadas-mensajes",
+   "titulo": "Ante denuncias de ciberestafas, la ATT habilita portal para denunciar llamadas y mensajes",
+   "resumen": "La Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) puso ayer a disposición de la población la plataforma digital “Bloquea la Estafa”, un portal que permite denunciar llamadas y mensajes fraudulentos recibidos en territorio nacional, con el objetivo de facilitar la identificación y el bloqueo de las líneas telefónicas involucradas. El servicio está disponible a través de la página bloquealaestafa.att.gob.bo,…",
+   "fecha": "2026-12-18T12:37:51+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/elizabeth-holmes-pide-anular-su-condena-por-fraude-y-denuncia-que-el-gobierno-oculto-28-millones-de-archivos-de-theranos/",
    "titulo": "Elizabeth Holmes pide anular su condena por fraude y denuncia que el gobierno ocultó 28 millones de archivos de Theranos",
    "resumen": "La exdirectora ejecutiva de Theranos presentó la moción ante un tribunal de California; sus abogados sostienen que esos registros eran centrales para la defensa y nunca llegaron al jurado",
    "fecha": "2026-12-18T12:37:05+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261218/cochabamba-intenso-calor-tropico-alerta-desbordes",
+   "titulo": "Cochabamba con intenso calor y el trópico con alerta por desbordes",
+   "resumen": "Las condiciones climáticas son distintas en Cochabamba. Mientras los valles registran altas temperaturas y se preparan para jornadas de intenso sol, en el Trópico las lluvias provocan inundaciones y daños en comunidades, cultivos y criaderos de peces. El director departamental del Senamhi, Erick Sossa, informó que para este viernes se prevén cielos despejados y temperaturas máximas de entre 32 y 34 grados. Las mínimas estarán entre 14 y 18…",
+   "fecha": "2026-12-18T12:36:14+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/policia-unodc-incineran-mas-cuatro-toneladas-marihuana",
+   "titulo": "La Policía y la Unodc incineran más de cuatro toneladas de marihuana",
+   "resumen": "La Oficina de las Naciones Contra la Droga y el Delito (Unocd) en Bolivia avaló el pasado miércoles la incineración de 4,2 toneladas de marihuana confiscada por la Fuerza Especial de Lucha Contra el Narcotráfico (Felcn), con una afectación al ilícito de 5,5 millones de dólares, según reporte del portal El Fulgor. La Dirección Departamental de la Felcn de Oruro desarrolló la destrucción e incineración de sustancias controladas, cumpliendo con los…",
+   "fecha": "2026-12-18T12:34:13+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261218/gobierno-analizara-nuevo-estado-excepcion-2027-solo-si-es-necesario",
+   "titulo": "Gobierno analizará nuevo estado de excepción en 2027, “solo si es necesario”",
+   "resumen": "El vocero presidencial José Luis Gálvez afirmó ayer que el Gobierno no descarta solicitar un nuevo estado de excepción en 2027, pero aclaró que esa posibilidad dependerá de que se produzcan nuevos bloqueos y hechos de violencia, además de contar con la aprobación de la Asamblea Legislativa y cumplir los procedimientos establecidos en la Constitución y las leyes, según reporte de Brújula Digital. “Si fuese necesario en la siguiente gestión, si…",
+   "fecha": "2026-12-18T12:30:56+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/instala-audiencia-accion-libertad-interpuesta-jueza-aprehendida-prevaricato_1797597032",
@@ -615,6 +797,20 @@
    "resumen": "La FAA bajó la sanción a 30 días tras un proceso con el sindicato, pese a que el inspector general había anunciado su salida del servicio dos días antes",
    "fecha": "2026-12-18T12:30:31+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261218/denuncian-que-gobierno-quiere-evitar-debate-del-pge-aprobar-decreto",
+   "titulo": "Denuncian que Gobierno quiere evitar debate del PGE y aprobar por decreto",
+   "resumen": "Las legisladoras Lissa Claros (de Libre) y Ana María Crispin (del PDC) coincidieron en que el tratamiento del Presupuesto General del Estado del 2027 develó que la mayoría de la Asamblea Legislativa Plurinacional (ALP) estaría sometida al Gobierno de Rodrigo Paz y por eso se gestó un cálculo político para que la normativa entre en vigencia sin las modificaciones por falta de tiempo para su análisis, según reporte de ANF. “Más que un fracaso, se…",
+   "fecha": "2026-12-18T12:27:55+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261218/cuba-se-queda-medicinas-mientras-crecen-ansiedad-estres-poblacion",
+   "titulo": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población",
+   "resumen": "Cuba atraviesa una crisis de salud mental silenciosa y en expansión: el colapso de su industria farmacéutica estatal deja a miles de pacientes psiquiátricos sin acceso a medicamentos básicos, en medio de un deterioro económico que los propios cubanos describen como insoportable. María Elena Domínguez, jubilada habanera, enciende una vela en la hornalla de su cocina —símbolo cotidiano de los frecuentes apagones— y prepara una infusión de hierbas…",
+   "fecha": "2026-12-18T12:25:59+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/miami-dade-college-probara-cursos-de-nvidia-para-formar-tecnicos-en-inteligencia-artificial/",
@@ -3317,202 +3513,6 @@
    "resumen": "En el marco de su compromiso con la sostenibilidad y la economía circular, la Sociedad Boliviana de Cemento (SOBOCE), a través de su empresa Netgreen Servicios Ambientales, suscribió una Alianza Público-Privada con el Gobierno Autónomo Municipal de Viacha para implementar una Planta de Selección de Residuos Urbanos, que permitirá recuperar y revalorizar los residuos generados en el municipio, contribuyendo a reducir su impacto ambiental y…",
    "fecha": "2026-12-17T13:16:28+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/equipos-bolivianos-conoceran-hoy-camino-copas-internacionales_1797513308",
-   "titulo": "Los equipos bolivianos conocerán hoy su camino en las copas internacionales",
-   "resumen": "Real Potosí, The Strongest, Oriente Petrolero, Aurora, Guabirá y Nacional Potosí estarán pendientes del sorteo de las fases preliminares. Bolívar y Always Ready ya tienen asegurado su lugar en la fase de grupos de la Libertadores.",
-   "fecha": "2026-12-17T13:15:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/dt-definido-blooming-negocia-jugadores-reforzarse_1797512669",
-   "titulo": "Sin DT definido, Blooming ya negocia con jugadores para reforzarse",
-   "resumen": "La academia cruceña apunta a una renovación profunda de su plantel, con la salida de Cristian Paulucci y de cerca del 80% de los futbolistas. Mientras continúa evaluando opciones para elegir a su nuevo entrenador, la dirigencia ya comenzó a negociar con jugadores nacionales y tiene algunos acuerdos encaminados.",
-   "fecha": "2026-12-17T13:04:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senado-preve-tratar-manana-norma-reforma-constitucion/202612170904061000615.html",
-   "titulo": "Senado prevé tratar mañana una norma para la reforma de la Constitución",
-   "resumen": "El presidente de la Cámara de Senadores, Diego Ávila, manifestó ayer que se prevé tratar esta semana una normativa para la reforma de la Constitución Política del Estado (CPE). “Solo como un anuncio, esperamos el día viernes poder tratar la...",
-   "fecha": "2026-12-17T13:04:06+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/una-familia-muerta-en-un-choque-de-2024-antecedentes-viales-y-un-jurado-sin-veredicto-dividen-a-carolina-del-norte/",
-   "titulo": "Una familia muerta en un choque de 2024, antecedentes viales y un jurado sin veredicto dividen a Carolina del Norte",
-   "resumen": "Los doce jurados retomarán las deliberaciones sobre Jordan Porter, acusado de asesinato en segundo grado tras la colisión fatal ocurrida durante el feriado de Memorial Day",
-   "fecha": "2026-12-17T13:02:39+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/una-semana-despues-del-hecho-se-presento-a-declarar-el-director-policial-que-protagonizo-accidente-en-santa-cruz-DF25577613",
-   "titulo": "Una semana después del hecho, se presentó a declarar el director policial que protagonizó accidente en Santa Cruz",
-   "resumen": "El actual director de la Fatescipol estuvo involucrado en un hecho de tránsito que dejó una persona herida. Acudió a la EPI 8 a declarar y quedó en libertad",
-   "fecha": "2026-12-17T12:58:11.009051+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/debate-del-pge-2027-se-frena-en-puerta-del-receso-es-continuismo-del-mas-y-se-basa-en-creditos-advierte-claros-HF25577066",
-   "titulo": "Debate del PGE 2027 se frena en puerta del receso; “es continuismo del MAS y se basa en créditos”, advierte Claros",
-   "resumen": "La Cámara Baja informó que el propósito de devolver el documento a la comisión es elaborar un nuevo informe que contemple las observaciones planteadas en el ...",
-   "fecha": "2026-12-17T12:58:11.009051+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/virales/la-viral-boda-de-maguiver-y-maria-cuatro-dias-de-fiesta-con-artistas-nacionales-e-internacionales-FF25576883",
-   "titulo": "La viral boda de Maguiver y María: cuatro días de fiesta con artistas nacionales e internacionales",
-   "resumen": "Potosí se prepara para la “Boda del Año 2026”, con una cartelera musical de lujo",
-   "fecha": "2026-12-17T12:58:11.009051+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/la-diaspora-politica-y-civil-boliviana-el-gran-tema-a-abordar-el-2027-IF25578202",
-   "titulo": "La diáspora política y civil boliviana, el gran tema a abordar el 2027",
-   "resumen": "",
-   "fecha": "2026-12-17T12:58:11.009051+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/la-revolucion-de-la-propiedad-y-conversaciones-de-salon-IF25572183",
-   "titulo": "La revolución de la propiedad y conversaciones de salón",
-   "resumen": "",
-   "fecha": "2026-12-17T12:58:11.009051+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/corte-penal-internacional-ordena-arrestar-2-altos-mandos-militares-venezolanos-presuntos-crimenes-lesa-humanidad-gobierno-maduro_1797512233",
-   "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
-   "resumen": "La decisión, la primera de esta naturaleza contra funcionarios del país latinoamericano, está dirigida contra el general Iván Rafael Hernández Dala y el coronel Alexander Enrique Granko Arteaga, informó la Sala de Cuestiones Preliminares de la CPI en un comunicado.",
-   "fecha": "2026-12-17T12:57:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-primer-ministro-britanico-andy-burnham-propuso-reemplazar-la-camara-de-los-lores-con-un-senado/",
-   "titulo": "El primer ministro británico Andy Burnham propuso reemplazar la Cámara de los Lores con un Senado",
-   "resumen": "La iniciativa, incluida en el plan Hope for Britain, prevé una segunda instancia representativa y conservaría la preeminencia de los Comunes. Cómo se elegirían los integrantes y qué resistencia podría tener el proyecto",
-   "fecha": "2026-12-17T12:53:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/condenan-a-un-cubano-en-tampa-por-liderar-una-red-de-trafico-de-migrantes-fraude-de-visas-y-lavado-de-usd-22-millones/",
-   "titulo": "Condenan a un cubano en Tampa por liderar una red de tráfico de migrantes, fraude de visas y lavado de USD 22 millones",
-   "resumen": "Un tribunal federal de Florida sentenció a cinco años y medio de prisión a Yuniel Lima-Santos, integrante de una organización que introdujo ilegalmente a miles de cubanos con documentos falsos y blanqueó las ganancias a través de empresas fantasma",
-   "fecha": "2026-12-17T12:48:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/zelensky-se-reune-con-los-lideres-de-la-ue-tras-lanzar-duras-criticas-a-donald-trump-por-su-postura-ante-la-invasion-rusa/",
-   "titulo": "Zelensky se reúne con los líderes de la UE tras lanzar duras críticas a Donald Trump por su postura ante la invasión rusa",
-   "resumen": "El mandatario ucraniano calificó de absurdas las declaraciones del jefe de la Casa Blanca en Miami, donde sugirió que Moscú buscaba detener las hostilidades mientras Kiev pretendía continuar con los enfrentamientos armados",
-   "fecha": "2026-12-17T12:31:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/subieron-395-murieron-219-el-relato-de-un-sobreviviente-de-una-de-las-travesias-migratorias-mas-mortiferas-de-senegal/",
-   "titulo": "Subieron 395, murieron 219: el relato de un sobreviviente de una de las travesías migratorias más mortíferas de Senegal",
-   "resumen": "Mamadou Moussa Diop relató a la AFP cómo abordó una embarcación endeble y sobrecargada, donde el agua potable pronto se agotó. Empezaron a beber del mar y la tragedia fue inevitable: “Nos vimos obligados a arrojar los cuerpos al agua”",
-   "fecha": "2026-12-17T12:22:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261217/este-jueves-17-termina-estado-excepcion-gobierno-preve-evaluar-proximo-ano",
-   "titulo": "Este jueves 17 termina el estado de excepción y el Gobierno prevé evaluar el próximo año si retomará esa medida",
-   "resumen": "Ante la conclusión del estado de excepción este 17 de diciembre, el Ministerio de Defensa informó que el próximo año, posiblemente en enero, se volverá a evaluar si se retoma esta medida adoptada por el Gobierno para evitar los bloqueos. \"Vamos a evaluar probablemente en los primeros días de enero, en conjunto con los parlamentarios, la posibilidad de continuar con un Estado que ha sido positivo desde el punto de vista de la seguridad de los…",
-   "fecha": "2026-12-17T12:21:42+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/este-jueves-concluye-estado-excepcion-bolivia-paz-espera-navidad-conflictos_1797509960",
-   "titulo": "Este jueves concluye el estado de excepción en Bolivia; Paz espera una Navidad sin conflictos",
-   "resumen": "La ampliación de 90 días concluye este jueves. Defensa anticipa que analizará con el Legislativo una nueva aplicación en enero de 2027. El estado de excepción en el país comenzó debido a los más de 50 días de bloqueos en carreteras.",
-   "fecha": "2026-12-17T12:19:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/cuanto-parece-estrategia-maxima-presion-trump-cuba-aplico-venezuela-puede-ser-diferente_1797509734",
-   "titulo": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
-   "resumen": "Estados Unidos quiere cambiar a un gobierno de izquierda en el continente americano. Bloquea su comercio petrolero. Le plantea a su presidente que se exilie en Turquía. Y abre la posibilidad de una intervención militar.",
-   "fecha": "2026-12-17T12:15:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/4-controles-debe-realizar-antes-comprar-paneton-navideno-santa-cruz_1797509563",
-   "titulo": "4 controles que debe realizar antes de comprar un panetón navideño en Santa Cruz",
-   "resumen": "El municipio autorizó 21 marcas de panetones para su comercialización durante las fiestas de fin de año.",
-   "fecha": "2026-12-17T12:12:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/hielo-caida-a-250-metros-por-segundo-y-una-grabadora-danada-que-revelo-el-informe-preliminar-del-accidente-del-learjet-60-en-florida/",
-   "titulo": "Hielo, caída a 250 metros por segundo y una grabadora dañada: qué reveló el informe preliminar del accidente del Learjet 60 en Florida",
-   "resumen": "La NTSB detalló los últimos minutos del vuelo chárter siniestrado el 1 de noviembre en Greenacres: nueve muertos, restos dispersos a kilómetros del punto de impacto y una caja negra con daños cuya recuperación está en duda",
-   "fecha": "2026-12-17T12:10:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/edicion-especial-en-otro-kanal/",
-   "titulo": "¡EDICIÓN ESPECIAL EN OTRO KANAL!",
-   "resumen": "🟣 ¡EDICIÓN ESPECIAL EN OTRO KANAL! EVALUACIÓN DEL 2026: EL CAMBIO QUE NO FUE Este jueves 17 de diciembre, reunimos al equipo de periodistas y analistas de Otro Kanal en un programa conjunto de cierre para hacer el balance definitivo de lo que marcó a Bolivia este 2026: las promesas, los giros pendientes y lo que realmente dejó el año. ✳️ NOS ACOMPAÑAN EN VIVO: ✅ Eduardo Pando Solares ✅ Andrés Gómez Vela ✅ Shirley Gutierrez ✅ Mery Vaca ✅ Raúl…",
-   "fecha": "2026-12-17T12:09:02+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-aeropuerto-de-lincoln-county-habia-avisado-que-sus-luces-estaban-apagadas-dias-antes-de-que-cayera-una-avioneta/",
-   "titulo": "El aeropuerto de Lincoln County había avisado que sus luces estaban apagadas días antes de que cayera una avioneta",
-   "resumen": "El aviso operativo emitido el 13 de diciembre advertía problemas en parte de las luces, mientras los investigadores analizan el siniestro que causó dos muertes",
-   "fecha": "2026-12-17T12:08:11+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/declararon-culpable-al-hombre-acusado-de-matar-a-la-esposa-de-su-primo-en-florida-y-evaluan-la-pena-de-muerte/",
-   "titulo": "Declararon culpable al hombre acusado de matar a la esposa de su primo en Florida y evalúan la pena de muerte",
-   "resumen": "Los doce integrantes del tribunal hallaron culpable al procesado por dos homicidios premeditados en Tampa, tras comprobarse su autoría material en una conspiración motivada por dinero",
-   "fecha": "2026-12-17T11:48:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/este-17-de-diciembre-termina-la-prorroga-del-estado-de-excepcion-el-gobierno-anuncia-que-evaluara-la-medida-en-enero-GF25576642",
-   "titulo": "Este 17 de diciembre termina la prórroga del Estado de excepción; el Gobierno anuncia que evaluará la medida en enero",
-   "resumen": "Tras 90 días de prórroga y cerca de seis meses desde su declaratoria inicial por los bloqueos, el Estado de excepción termina este jueves en el país",
-   "fecha": "2026-12-17T11:47:03.249230+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/salud/paro-de-salud-en-cochabamba-es-un-gran-perjuicio-para-la-poblacion-reclaman-pacientes-GF25576536",
-   "titulo": "Paro de salud en Cochabamba: “Es un gran perjuicio para la población”, reclaman pacientes",
-   "resumen": "Los trabajadores de Cochabamba cumplen un nuevo paro de 72 horas exigiendo el pago del bono de vacunación, lo que ha provocado un perjuicio en la atención de...",
-   "fecha": "2026-12-17T11:47:03.249230+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sin-rastros-de-los-sicarios-en-san-matias-el-temor-frena-declaraciones-y-preocupa-la-inseguridad-en-en-municipio-BF25575958",
-   "titulo": "Sin rastros de los sicarios en San Matías: el temor frena declaraciones y preocupa la inseguridad en en municipio",
-   "resumen": "El pasado domingo, dos hombres fueron asesinados y un menor de edad quedó herido de bala. No hay detenidos ni rastros de los atacantes, mientras testigos y f...",
-   "fecha": "2026-12-17T11:47:03.249230+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/gadi-eisenkot-viajara-a-florida-para-mantener-reuniones-de-presentacion-y-trabajo-con-donald-trump/",
-   "titulo": "Gadi Eisenkot viajará a Florida para mantener reuniones de presentación y trabajo con Donald Trump",
-   "resumen": "La cita en Mar-a-Lago está pautada para el martes 22 de diciembre y será la primera del mandatario estadounidense con el nuevo jefe de Gobierno de Israel, que reemplazó a Benjamin Netanyahu",
-   "fecha": "2026-12-17T11:37:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/marset-se-niega-llegar-acuerdos-antes-su-juicio-eeuu-juez-le-advierte",
-   "titulo": "Marset se niega a llegar a acuerdos antes de su juicio en EEUU y juez le advierte \"consecuencias\"",
-   "resumen": "El narcotraficante uruguayo Sebastián Marset negó acceder a alcanzar cualquier acuerdo previo a su juicio con la Fiscalía de Estados Unidos, según informó la plataforma Organized Crime and Corruption Reporting Project (OCCRP). La defensa de Marset comunicó al magistrado que está lista para el juicio que se desarrollará el 11 de enero de 2027. Sin embargo, ambas partes no lograron llegar a un acuerdo sobre aspectos relacionados con el proceso.",
-   "fecha": "2026-12-17T11:33:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senado-aprueba-ley-inversiones-cambios-remite-ejecutivo/202612170716271000614.html",
-   "titulo": "Senado aprueba la Ley de Inversiones sin cambios y la remite al Ejecutivo",
-   "resumen": "El Senado sancionó sin modificaciones la Ley de Inversiones, que ahora pasa al Ejecutivo para su promulgación, tras una sesión que se extendió por varias horas y en la que surgieron cuestionamientos sobre la permanencia del IGF y los incentivos tributarios.",
-   "fecha": "2026-12-17T11:16:27+00:00",
-   "medio": "Opinión"
   }
  ]
 }
