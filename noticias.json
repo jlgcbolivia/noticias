@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T11:47:57.213906+00:00",
+ "actualizado": "2026-12-18T12:59:02.811476+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,125 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/jueza-anez-ya-esta-en-el-palacio-de-justicia-para-su-audiencia-de-accion-de-libertad-KB25600857",
+   "titulo": "Jueza Añez ya está en el Palacio de Justicia para su audiencia de acción de libertad",
+   "resumen": "Su abogado defensor, Jorge Valda, planteó una acción de libertad argumentando irregularidades en la denuncia de la Fiscalía",
+   "fecha": "2026-12-18T12:59:02.811476+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/aprehenden-a-seis-extranjeros-en-operativo-por-el-ataque-armado-a-una-clinica-crucena-GB25600565",
+   "titulo": "Aprehenden a seis extranjeros en operativo por el ataque armado a una clínica cruceña",
+   "resumen": "La captura se registró durante un operativo realizado por la Policía en la zona del Plan Tres Mil, donde se halló indumentario que se presume fue utilizada p...",
+   "fecha": "2026-12-18T12:59:02.811476+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/precio-de-la-carne-de-cerdo-sube-en-la-paz-cochabamba-y-santa-cruz-a-una-semana-de-navidad-CB25600525",
+   "titulo": "Precio de la carne de cerdo sube en La Paz, Cochabamba y Santa Cruz a una semana de Navidad",
+   "resumen": "Comerciantes del eje central reportan alzas de entre Bs 2 y Bs 3 en varios cortes, anticipan nuevos incrementos hacia fin de año y señalan que las familias y...",
+   "fecha": "2026-12-18T12:59:02.811476+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/el-receso-frena-el-debate-del-pge-2027-y-la-seleccion-del-fiscal-general-denuncia-la-oposicion-CL25599469",
+   "titulo": "El receso frena el debate del PGE 2027 y la selección del fiscal general, denuncia la oposición",
+   "resumen": "Un grupo de diputados y senadores ha cuestionado el receso tras considerar que en la mesa hay temas urgentes para tratar, entre ellos el Presupuesto General ...",
+   "fecha": "2026-12-18T12:59:02.811476+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-sin-vida-y-con-disparos-a-tres-mineros-de-una-familia-en-una-comunidad-de-sorata-LB25600029",
+   "titulo": "Hallan sin vida y con disparos a tres mineros de una familia en una comunidad de Sorata",
+   "resumen": "Según el informe de la Fiscalía, las víctimas se dirigían a la mina para desarrollar sus actividades laborales cuando fueron interceptados por sujetos a quie...",
+   "fecha": "2026-12-18T12:59:02.811476+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/policia-busca-al-adolescente-sacado-a-la-fuerza-del-hospital-de-puerto-quijarro-con-mas-de-25-capsulas-de-droga-en-el-estomago-CB25600046",
+   "titulo": "Policía busca al adolescente sacado a la fuerza del hospital de Puerto Quijarro con más de 25 cápsulas de droga en el estómago",
+   "resumen": "El menor de edad solo había expulsado 5 de las 32 cápsulas cuando una turba de unas 20 personas irrumpió en el hospital, lo desconectó del suero y se lo llev...",
+   "fecha": "2026-12-18T12:59:02.811476+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/camara-capto-el-atraco-y-abuso-que-sufrio-una-joven-por-parte-de-un-supuesto-delivery-OB25600178",
+   "titulo": "Cámara captó el atraco y abuso que sufrió una joven por parte de un supuesto delivery",
+   "resumen": "El hecho se registró en la capital cruceña, donde imágenes revelan como una mujer es interceptada por un motocicleta y este termina amenazándola con un arma ...",
+   "fecha": "2026-12-18T12:59:02.811476+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/cuanto-esta-dolar-este-viernes-18-diciembre-cotizacion-volvio-bajar_1797598007",
+   "titulo": "¿A cuánto está el dólar este viernes 18 de diciembre? La cotización sigue en picada",
+   "resumen": "La divisa estadounidense mantiene su descenso por décima jornada consecutiva desde su último pico.",
+   "fecha": "2026-12-18T12:48:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/alerta-roja-chapare-11-rios-amenazan-desbordes-22-diciembre_1797597761",
+   "titulo": "Alerta roja en el Chapare: 11 ríos amenazan con desbordes hasta el 22 de diciembre",
+   "resumen": "El Senamhi advierte sobre crecidas repentinas en las cuencas de los ríos Ichilo y Chapare, en Cochabamba. Puerto Villarroel, Villa Tunari, Entre Ríos, Chimoré e Ivirgarzama están entre las poblaciones bajo amenaza.",
+   "fecha": "2026-12-18T12:42:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/elizabeth-holmes-pide-anular-su-condena-por-fraude-y-denuncia-que-el-gobierno-oculto-28-millones-de-archivos-de-theranos/",
+   "titulo": "Elizabeth Holmes pide anular su condena por fraude y denuncia que el gobierno ocultó 28 millones de archivos de Theranos",
+   "resumen": "La exdirectora ejecutiva de Theranos presentó la moción ante un tribunal de California; sus abogados sostienen que esos registros eran centrales para la defensa y nunca llegaron al jurado",
+   "fecha": "2026-12-18T12:37:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/instala-audiencia-accion-libertad-interpuesta-jueza-aprehendida-prevaricato_1797597032",
+   "titulo": "Se instala la audiencia de acción de libertad interpuesta por la jueza aprehendida por prevaricato",
+   "resumen": "Carla Lorena Áñez pasó de ser juzgadora a estar sentada en el banquillo de los acusados, luego de abrirse una investigación en su contra por presunto prevaricato, resoluciones contrarias a la ley, incumplimiento de deberes entre otros delitos, luego de emitir un fallo de libertad en favor de cuatro brasileños vinculados al PCC",
+   "fecha": "2026-12-18T12:30:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/los-dos-controladores-de-laguardia-que-se-fueron-antes-del-choque-mortal-fueron-suspendidos-no-despedidos/",
+   "titulo": "Los dos controladores de LaGuardia que se fueron antes del choque mortal fueron suspendidos, no despedidos",
+   "resumen": "La FAA bajó la sanción a 30 días tras un proceso con el sindicato, pese a que el inspector general había anunciado su salida del servicio dos días antes",
+   "fecha": "2026-12-18T12:30:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/miami-dade-college-probara-cursos-de-nvidia-para-formar-tecnicos-en-inteligencia-artificial/",
+   "titulo": "Miami Dade College probará cursos de NVIDIA para formar técnicos en inteligencia artificial",
+   "resumen": "La institución de Miami fue seleccionada entre seis centros educativos para capacitar estudiantes y trabajadores en operación de centros de datos, refrigeración, energía y redes de alta capacidad",
+   "fecha": "2026-12-18T12:10:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/nueva-york-aprobo-un-proyecto-de-ley-que-regula-por-primera-vez-el-sistema-de-entregas-de-amazon-y-protege-a-los-repartidores/",
+   "titulo": "Nueva York aprobó un proyecto de ley que regula por primera vez el sistema de entregas de Amazon y protege a los repartidores",
+   "resumen": "El Concejo Municipal votó 41 a 8 la Delivery Protection Act, una norma que obliga a las empresas de distribución de última milla a asumir responsabilidades laborales y de seguridad vial sobre sus repartidores subcontratados",
+   "fecha": "2026-12-18T12:07:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/18/estados-unidos-prepara-una-norma-para-rastrear-chips-y-bloquear-su-uso-en-china/",
+   "titulo": "Estados Unidos prepara una norma para rastrear chips y bloquear su uso en China",
+   "resumen": "La iniciativa impondrá a los fabricantes de semiconductores que incluyan un software. La presión crece tras la confirmación del contrabando de estos productos claves para el desarrollo de IA",
+   "fecha": "2026-12-18T12:04:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/alla-sociedad-netflix-sobrevivientes-tragedia-andes-le-contaron-bbc-decisiones-les-salvaron-vida_1797595204",
+   "titulo": "\"Más allá de la Sociedad\" en Netflix: lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
+   "resumen": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
+   "fecha": "2026-12-18T12:00:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-fue-aprehendida-acusada-prevaricato-fallo-favor-cuatro-brasilenos-vinculados-pcc_1797594789",
+   "titulo": "Jueza Áñez fue aprehendida y acusada de prevaricato por fallo a favor de cuatro brasileños vinculados al PCC",
+   "resumen": "La jueza Carla Lorena Áñez fue aprehendida tras ser investigada por presuntas irregularidades en una resolución que benefició a cuatro brasileños vinculados al PCC.",
+   "fecha": "2026-12-18T11:53:24+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/acribillado-en-pando-atacantes-iban-en-motocicleta-y-dispararon-al-menos-tres-veces-senala-testigo-JL25599303",
    "titulo": "Acribillado en Pando: atacantes iban en motocicleta y dispararon al menos tres veces, señala testigo",
@@ -34,6 +153,20 @@
    "resumen": "Debido a las modificaciones realizadas en la Cámara de Diputados, el proyecto de ley debe volver a la Cámara de Senadores para que evalúe los cambios aplicad...",
    "fecha": "2026-12-18T11:47:57.213906+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/piden-auditar-segip-otras-tres-entidades-frenar-crimen_1797594343",
+   "titulo": "Piden auditar Segip y otras tres entidades para frenar al crimen",
+   "resumen": "El Gobierno promete más policías para Santa Cruz. Los avances se evaluarán el 28 de diciembre. Brasil pide evitar que las mafias tengan “el pase libre de los turistas”",
+   "fecha": "2026-12-18T11:46:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/concluyo-estado-excepcion-conflictos-sociales-siguen-acechando-gobierno_1797593982",
+   "titulo": "Concluyó el estado de excepción, pero los conflictos sociales siguen acechando al Gobierno",
+   "resumen": "Bolivia cierra este viernes seis meses bajo un régimen excepcional, mientras el Gobierno apuesta por evitar nuevos conflictos durante las fiestas de fin de año. Los maestros anuncian movilizaciones en La Paz, el transporte sigue en emergencia por el DS 5716 y el Ejecutivo evaluará en enero si vuelve a aplicar la medida.",
+   "fecha": "2026-12-18T11:39:42+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/bolivia-llega-fiestas-fin-ano-bloqueos-estado-excepcion_1797593502",
@@ -141,6 +274,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/trump-dice-no-tiene-nada-ocultar-despues-congreso-anulara-veto-documentos-epstein_1797585911",
+   "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, dijo que no tiene \"nada que ocultar\" después de que el Congreso de su país anulara el veto presidencial a un proyecto de ley que obligaba a la publicación de más archivos relacionados con el fallecido delincuente sexual Jeffrey Epstein.",
+   "fecha": "2026-12-18T09:25:11+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/lo-rechazaron-3-veces-en-la-escuela-de-cine-y-se-convirtio-en-el-director-mas-taquillero-de-la-historia-steven-spielberg-cumple-80-anos/",
    "titulo": "Lo rechazaron 3 veces en la escuela de cine y se convirtió en el director más taquillero de la historia: Steven Spielberg cumple 80 años",
    "resumen": "El creador de Tiburón, E.T. y La lista de Schindler nació en Cincinnati en 1946. Cómo una película de circo, los Boy Scouts y una cámara de 8 mm marcaron el comienzo de su carrera",
@@ -162,11 +302,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://erbol.com.bo/econom%C3%ADa/ley-de-inversiones-viceministro-estima-que-los-primeros-pasos-se-ver%C3%A1n-en-seis-meses-y-los",
+   "titulo": "Ley de Inversiones: Viceministro estima que los primeros pasos se verán en seis meses y los resultados en dos o tres años",
+   "resumen": "El viceministro del Tesoro y Crédito Público, Óscar Navarro, estimó que los primeros resultados de la aplicación de la nueva Ley de Inversiones comenzarán a observarse en un plazo de seis a ocho meses, mientras que los efectos concretos en la economía podrían evidenciarse en dos o tres años. Navarro explicó que la norma busca establecer reglas claras para los inversionistas nacionales y extranjeros, generar seguridad jurídica y captar capitales…",
+   "fecha": "2026-12-18T05:19:17+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/18/luigi-mangione-enfrenta-una-posible-cadena-perpetua-por-el-asesinato-del-director-ejecutivo-de-unitedhealthcare-en-nueva-york/",
    "titulo": "Luigi Mangione será sentenciado este viernes por el asesinato del director ejecutivo de UnitedHealthcare en Nueva York",
    "resumen": "El acusado recibirá la condena por cargos federales de acoso vinculados al asesinato a tiros de Brian Thompson. También enfrenta un proceso por asesinato ante la Justicia estatal y se declaró culpable en agosto de dos cargos de acoso que derivaron en la muerte del ejecutivo en 2024",
    "fecha": "2026-12-18T05:15:18+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/hay-empresas-chinas-estan-pagando-jovenes-africanos-jueguen-videojuegos_1797569815",
+   "titulo": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
+   "resumen": "Los juegos en línea han experimentado un auge de popularidad en toda África en los últimos años, y ahora están demostrando ser una forma de ganar dinero.",
+   "fecha": "2026-12-18T04:56:55+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/paz-resalta-nuevo-desembolso-del-fmi-y-la-sancion-de-la-ley-de-inversiones-dice-es-para-mejorar-la-vida-de-los-bolivianos/?utm_source=rss&utm_medium=rss&utm_campaign=paz-resalta-nuevo-desembolso-del-fmi-y-la-sancion-de-la-ley-de-inversiones-dice-es-para-mejorar-la-vida-de-los-bolivianos",
@@ -3359,160 +3513,6 @@
    "resumen": "La Fiorentina se clasificó a cuartos de final de la Copa de Italia al superar en la tanda de penales (5-4 después de un empate 1-1) al Napoli, este miércoles en un pulso de octavos entre dos históricos del Calcio en horas bajas. El sueco Alieu Njie adelantó a los toscanos en el minuto 24 en el estad...",
    "fecha": "2026-12-17T01:57:29.827496+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/eso-este-ano-hemos-cambiado-forma-contratacion-personal-salud-afirma-alcalde-caso-funcionaria-solo-marcaba_1797472559",
-   "titulo": "\"Por eso es que desde este año hemos cambiado la forma de contratación del personal en salud\", afirma el alcalde, tras el caso de la funcionaria que solo marcaba",
-   "resumen": "El mismo alcalde confirmó que la funcionaria del Sistema Municipal de Salud que marcaba su ingreso y salida en el sistema biométrico de control de asistencia, pero no permanecía en su puesto de trabajo ya fue destituida, pero ampliarán la investigación hacia sus encubridores",
-   "fecha": "2026-12-17T01:55:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/colombia/2026/12/17/estados-unidos-le-puso-condiciones-a-colombia-para-eliminar-aranceles-a-flores-y-otros-productos-habra-trato-preferencial-y-no-se-cobrara-impuestos-a-varios-servicios/",
-   "titulo": "Estados Unidos le puso condiciones a Colombia para eliminar aranceles a flores y otros productos: habrá trato preferencial y no se cobrarán impuestos a varios servicios",
-   "resumen": "Entre otras cosas, el entendimiento prevé que Bogotá suprima las cuotas y los gravámenes agrícolas pendientes para importaciones estadounidenses, aunque aún falta el cierre definitivo",
-   "fecha": "2026-12-17T01:53:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/produccion-oro-peru-sufre-desconcentracion-manos-pequenos-mineros_1797471727",
-   "titulo": "La producción de oro de Perú sufre una “desconcentración” en manos de pequeños mineros",
-   "resumen": "El exviceministro del Ambiente y representante de CooperAcción, José de Echave, señaló cómo hace cuatro décadas eran cuatro grandes empresas quienes controlaban el 80 % de la producción de oro de Perú, mientras que y ahora representan apenas el 30 %",
-   "fecha": "2026-12-17T01:42:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/brasil-preve-ingresos-record-turismo-proxima-temporada-alta_1797471528",
-   "titulo": "Brasil prevé ingresos récord por turismo en la próxima temporada alta",
-   "resumen": "De acuerdo con la Confederación Nacional del Comercio de Bienes, Servicios y Turismo (CNC), los ingresos esperados por Brasil durante el verano austral superarán en un 1,7 % los del mismo periodo de la temporada anterior, que igualmente fueron récord",
-   "fecha": "2026-12-17T01:38:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/abb-da-golpe-autoridad-potosi-golea-1-4-cd-mineros-queda-paso-permanencia/202612162137221000606.html",
-   "titulo": "ABB da un golpe de autoridad en Potosí: golea 1-4 a CD Mineros y queda a un paso de la permanencia",
-   "resumen": "Con el oficio de quien ya sabe jugar estas instancias límite, el Club ABB dio un paso gigante para asegurar su plaza en la División Profesional tras imponerse con una contundente goleada de 1-4 ante CD Mineros en el estadio Víctor Agustín Ugarte...",
-   "fecha": "2026-12-17T01:37:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/panama-detiene-cuatro-personas-traficar-aletas-tiburon-mercado-asiatico_1797471427",
-   "titulo": "Panamá detiene a cuatro personas por traficar aletas de tiburón hacia el mercado asiático",
-   "resumen": "Durante la operación se logró la incautación de 9.725 aletas secas de tiburón, equivalentes a 900 kilogramos, y 35 kilogramos de pepino de mar. \"En conjunto, ambos cargamentos tienen un valor estimado en el mercado ilícito que supera los 1,2 millones de dólares\", revelaron las autoridades",
-   "fecha": "2026-12-17T01:37:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/peru-anuncia-adhesion-tratado-neutralidad-canal-panama_1797471318",
-   "titulo": "Perú anuncia su adhesión al Tratado de Neutralidad del Canal de Panamá",
-   "resumen": "Este tratado tiene por objetivo garantizar que la vía acuática, que se ha visto envuelta en una competencia estratégica entre Estados Unidos y China, permanezca abierta y segura para el tránsito pacífico de buques de todas las naciones, tanto en tiempos de paz como de guerra",
-   "fecha": "2026-12-17T01:35:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/aguirre-cuestiona-falta-policias-santa-cruz-reunion-sabor-poco_1797470574",
-   "titulo": "La vicegobernadora cuestiona la falta de policías para Santa Cruz",
-   "resumen": "La vicegobernadora de Santa Cruz reclamó que el Gobierno no definió cuántos efectivos serán destinados al departamento, ni en qué plazo. También pidió presencia militar en las ciudades y una reforma para combatir la corrupción institucional.",
-   "fecha": "2026-12-17T01:22:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-planteara-reformas-para-combatir-el-sicariato-e-incrementara-policias-en-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-planteara-reformas-para-combatir-el-sicariato-e-incrementara-policias-en-santa-cruz",
-   "titulo": "Gobierno planteará reformas para combatir el sicariato e incrementará policías en Santa Cruz",
-   "resumen": "Reformas para combatir el sicariato e incrementar el número de efectivos policiales en Santa Cruz son algunos de los compromisos asumidos por autoridades del Gobierno tras una reunión con representantes… The post Gobierno planteará reformas para combatir el sicariato e incrementará policías en Santa Cruz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T01:11:12+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-retoma-el-debate-de-la-ley-de-inversiones-tras-aprobar-dos-leyes-mineras-LE25569112",
-   "titulo": "Senado retoma el debate de la Ley de Inversiones tras aprobar dos leyes mineras",
-   "resumen": "Los senadores aprobaron por más de dos tercios cambiar el orden del día, tras la exposición del ministro de Economía, Christian Morales, quién explicó la Ley...",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/diputados-debaten-el-pge-2027-en-medio-de-criticas-y-observaciones-de-varias-fuerzas-politicas-EF25570242",
-   "titulo": "Diputados debaten el PGE 2027 en medio de críticas y observaciones de varias fuerzas políticas",
-   "resumen": "Durante la sesión, legisladores de varias fuerzas políticas observaron la distribución de los recursos del PGE 2027. En la sesión estuvo presente el ministro...",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/marset-desafia-a-la-fiscalia-de-eeuu-rechaza-acuerdos-y-va-a-juicio-sin-concesiones-segun-reporte-DF25570535",
-   "titulo": "Marset desafía a la Fiscalía de EEUU: Rechaza acuerdos y va a juicio sin concesiones, según reporte",
-   "resumen": "Al rechazar cualquier estipulación, Marset y su defensa dejaron claro que pretenden obligar a la Fiscalía a esforzarse al máximo para presentar cada argument...",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobierno-anuncia-que-abrogara-la-ley-de-promocion-de-inversiones-creada-en-2014-por-evo-morales-BE25568584",
-   "titulo": "Gobierno anuncia que abrogará la “Ley de Promoción de Inversiones” creada en 2014 por Evo Morales",
-   "resumen": "El ministro de Economía, Christian Morales, señaló que la nueva Ley de Inversiones contempla dejar sin efecto la norma de 2014, tras el cuestionamiento del s...",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/es-una-reunion-con-sabor-a-poco-dice-aguirre-tras-encuentro-con-el-gobierno-por-la-inseguridad-BE25569888",
-   "titulo": "“Es una reunión con sabor a poco”, dice Aguirre tras encuentro con el Gobierno por la inseguridad",
-   "resumen": "Aguirre consideró que si bien las determinaciones sobre seguridad que se tomaron son necesarias, no son estructurales para brindar calma a la ciudadanía",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/el-asesinato-de-jkf-y-sus-indecorosas-novedades-OF25570842",
-   "titulo": "El asesinato de JKF y sus indecorosas novedades",
-   "resumen": "",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/colo-colo-anuncia-la-renovacion-de-contrato-con-vozinha-para-la-temporada-2027-KF25570318",
-   "titulo": "Colo Colo anuncia la renovación de contrato con Vozinha para la temporada 2027",
-   "resumen": "Colo Colo confirmó la continuidad del caboverdiano Josimar José Évora Dias para la temporada 2027, en la cual el campeón del fútbol chileno afrontará cinco competencias: Torneo Nacional, Copa Chile, Copa de la Liga, Supercopa y Copa Libertadores. La renovación del portero, de 40 años estaba, se dio ...",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/atletico-madrid-liquida-al-arosa-en-la-copa-con-poker-de-goles-de-arnau-ortiz-EF25570051",
-   "titulo": "Atlético Madrid liquida al Arosa en la Copa con póker de goles de Arnau Ortiz",
-   "resumen": "Una demoledora pegada de Arnau Ortiz, autor de cuatro goles, solucionó el pase a la siguiente ronda del Atlético Madrid frente al Arosa (0-5), fulminado en el arranque del segundo tiempo por la exhibición del atacante rojiblanco. Pese al tempranero tanto del argentino Cuti Romero, con un espectacula...",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/el-madrid-pierde-al-defensor-dean-huijsen-por-una-lesion-en-la-rodilla-derecha-EE25569850",
-   "titulo": "El Madrid pierde al defensor Dean Huijsen por una lesión en la rodilla derecha",
-   "resumen": "El defensa español del Real Madrid Dean Huijsen sufre un esguince del ligamento externo de la rodilla derecha, anunció este miércoles el club español, y será baja en lo que queda de 2026, según la prensa española. El joven internacional español de 21 años se perderá los dos últimos partidos del Real...",
-   "fecha": "2026-12-17T01:03:39.932131+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/abb-golea-mineros-potosi-da-gran-paso-permanencia_1797469366",
-   "titulo": "ABB golea a Mineros en Potosí y da un gran paso hacia la permanencia",
-   "resumen": "El conjunto paceño se impuso por 4-1 en el partido de ida del descenso indirecto y definirá la serie este domingo en Villa Ingenio.",
-   "fecha": "2026-12-17T01:02:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/cesan-cargo-representante-distrital-consejo-magistratura-santa-cruz_1797468733",
-   "titulo": "Cesan del cargo al representante distrital del Consejo de la Magistratura en Santa Cruz",
-   "resumen": "El martes, durante una conferencia de prensa, el decano en ejercicio de la Presidencia, Manuel Baptista, y la consejera Gabriela Paula Araoz confirmaron el cese de funciones de ocho autoridades y funcionarios",
-   "fecha": "2026-12-17T00:52:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-inteligencia-de-canada-senalo-a-iran-por-los-ataques-contra-sinagogas-y-el-consulado-de-estados-unidos-en-toronto/",
-   "titulo": "La inteligencia de Canadá señaló a Irán por los ataques contra sinagogas y el consulado de Estados Unidos en Toronto",
-   "resumen": "El jefe del servicio de inteligencia canadiense aseguró que los episodios presentan características propias de operaciones de Teherán. El primer ministro, Mark Carney, prometió tomar todas las medidas necesarias para proteger a la población",
-   "fecha": "2026-12-17T00:48:33+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/incautan-us-300-000-casi-bs-1-millon-casa-hermana-exjefe-felcn_1797468430",
-   "titulo": "Incautan $us 300.000 y casi Bs 1 millón en casa de una hermana del exjefe de la Felcn",
-   "resumen": "El general Ángel Morales permanece detenido en Palmasola por el caso Roma. Es investigado por presuntamente haber recibido un soborno de $us 500.000 a cambio de brindar protección a Sebastián Marset.",
-   "fecha": "2026-12-17T00:47:10+00:00",
-   "medio": "El Deber"
   }
  ]
 }
