@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T17:37:17.308445+00:00",
+ "actualizado": "2026-12-19T18:47:24.055599+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,101 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-jueza-anez-se-enfrenta-a-la-justicia-este-sabado-en-una-audiencia-que-inicio-con-retrasos-AD25620660",
+   "titulo": "La jueza Áñez se enfrenta a la Justicia este sábado en una audiencia que inició con retrasos",
+   "resumen": "La autoridad jurisdiccional es investigada acusada por los presuntos delitos de prevaricato e incumplimiento de deberes",
+   "fecha": "2026-12-19T18:47:24.055599+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/el-plazo-para-cumplir-la-inspeccion-tecnica-vehicular-sin-multas-termina-el-domingo-se-ampliara-ID25621191",
+   "titulo": "El plazo para cumplir la Inspección técnica vehicular sin multas termina el domingo, ¿se ampliará?",
+   "resumen": "A un día del vencimiento, conductores hacen largas filas en los puntos de inspección y la Policía advierte que quienes no cumplan pagarán Bs 100 de multa",
+   "fecha": "2026-12-19T18:47:24.055599+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/bolivia-entrega-a-la-policia-de-brasil-a-un-ciudadano-buscado-por-trafico-de-drogas-AD25620451",
+   "titulo": "Bolivia entrega a la Policía de Brasil a un ciudadano buscado por tráfico de drogas",
+   "resumen": "Este ciudadano brasileño contaba con una orden de captura de su país. La entrega a la Policía de Brasil se realizó este sábado",
+   "fecha": "2026-12-19T18:47:24.055599+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/cae-en-cochabamba-un-pesado-criminal-brasileno-de-la-banda-balanacara-es-acusado-de-siete-asesinatos-AD25620606",
+   "titulo": "Cae en Cochabamba un pesado criminal brasileño de la banda Balanacara; es acusado de siete asesinatos",
+   "resumen": "El sujeto, de 23 años de edad, se escondía en Bolivia bajo el nombre falso de Jesús Silva Ribeiro",
+   "fecha": "2026-12-19T18:47:24.055599+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/cuatro-alertas-vigentes-por-lluvias-y-posibles-desbordes-afectaran-a-varias-regiones-del-pais-IA25617197",
+   "titulo": "Cuatro alertas vigentes por lluvias y posibles desbordes afectarán a varias regiones del país",
+   "resumen": "El Senamhi activó alertas de prioridad naranja, roja y amarilla, ante el pronóstico de vientos de hasta 90 kilómetros por hora y el incremento progresivo y r...",
+   "fecha": "2026-12-19T18:47:24.055599+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/arcilla-ancestral-mas-140-productos-innovacion-emprendedora-umsa/202612191438001000734.html",
+   "titulo": "De una arcilla ancestral a más de 140 productos: la innovación de una emprendedora de la UMSA",
+   "resumen": "La phasa, una arcilla ancestral que se comercializa en los mercados bolivianos para consumo humano, encontró nuevas aplicaciones en jabones, cremas, desodorantes y productos de medicina natural. Detrás de esta transformación está Wilma Ticona,...",
+   "fecha": "2026-12-19T18:38:00+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/olfato-xaomi-frustra-envio-cocaina-oculta-artesanias-destino-islas-canarias/202612191430071000731.html",
+   "titulo": "El olfato de 'Xaomi' frustra envío de cocaína oculta en artesanías con destino a las Islas Canarias",
+   "resumen": "12, 600 kilos de clorhidrato de cocaína fueron detectados por el olfato del can antidrogas “Xaomi”. La sustancia controlada estaba camuflada en dos cajas con artesanías de porcelana fina y tenían como destino las Islas Canarias, en España,...",
+   "fecha": "2026-12-19T18:30:07+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/declararon-apto-para-ser-juzgado-al-acusado-de-apunalar-a-una-mujer-en-una-libreria-mientras-compraba-regalos-de-navidad/",
+   "titulo": "Declararon apto para ser juzgado al acusado de apuñalar a una mujer en una librería mientras compraba regalos de Navidad",
+   "resumen": "El juez Donald Hafele resolvió que Antonio Moore, de 41 años, comprende los cargos y puede colaborar con su defensa en el caso por la muerte de Rita Loncharich en Florida",
+   "fecha": "2026-12-19T18:27:25+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/el-olfato-de-xaomi-frustra-env%C3%ADo-de-coca%C3%ADna-oculta-en-artesan%C3%ADas-con-destino-las-islas",
+   "titulo": "El olfato de 'Xaomi' frustra envío de cocaína oculta en artesanías con destino a las Islas Canarias",
+   "resumen": "12, 600 kilos de clorhidrato de cocaína fueron detectados por el olfato del can antidrogas “Xaomi”. La sustancia controlada estaba camuflada en dos cajas con artesanías de porcelana fina y tenían como destino las Islas Canarias, en España, informó el director general de la Fuerza Especial de Lucha Contra el Narcotráfico (FELCN), coronel Marcelo Acuña. El jefe policial explicó que, por las características de los objetos, la sustancia no podía ser…",
+   "fecha": "2026-12-19T18:23:08+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ufologo-boliviano-afirma-cia-investigo-lago-titicaca_1797703425",
+   "titulo": "Ufólogo boliviano afirma que la CIA investigó en el lago Titicaca",
+   "resumen": "Según Javier Cordero, la CIA estudió unas supuestas bases de la civilización de los seres azules según se recoge en un archivo desclasificado de experimentos de visión remota de esa entidad estadounidense",
+   "fecha": "2026-12-19T18:03:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/tarija/tarija-asambleista-insto-revocar-incremento-salarial_1797703173",
+   "titulo": "Tarija: Asambleísta instó a revocar el incremento salarial",
+   "resumen": "El asambleísta Mario Cavero exhortó a la directiva y a sus colegas asambleístas a convocar a una sesión de emergencia donde se pueda dar marcha atrás con la decisión de aprobar la ley de incremento salarial",
+   "fecha": "2026-12-19T17:59:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-instruye-reforzar-controles-extranjeros-todos-puntos-ingreso-pais/202612191342001000729.html",
+   "titulo": "Gobierno instruye reforzar controles a extranjeros en todos los puntos de ingreso al país",
+   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, instruyó a la Dirección General de Migración (DIGEMIG) realizar controles exhaustivos a los ciudadanos extranjeros que ingresen al país, ante el incremento de hechos delictivos presuntamente...",
+   "fecha": "2026-12-19T17:42:00+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/revilla-entrega-semillas-alfalfa-cajas-apicolas-municipios-paz-proyecta-mayor-inversion-2027/202612191337351000727.html",
+   "titulo": "Revilla entrega semillas de alfalfa y cajas apícolas a municipios de La Paz y proyecta mayor inversión para 2027",
+   "resumen": "El gobernador de La Paz, Luis Revilla, entregó este viernes 840 cajas de producción apícola y 4.200 kilos de semillas de alfalfa destinados a ocho municipios del departamento, en beneficio de aproximadamente mil familias productoras. Durante...",
+   "fecha": "2026-12-19T17:37:35+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/hombre-muere-atropellado-por-un-vehiculo-cuando-intentaba-cruzar-la-autopista-la-paz-el-alto-DA25619965",
    "titulo": "Hombre muere atropellado por un vehículo cuando intentaba cruzar la Autopista La Paz – El Alto",
@@ -27,6 +118,13 @@
    "resumen": "El artista compartió escenario con Dat Polo y Hazel durante un evento benéfico en el Teatro al Aire Libre de La Paz",
    "fecha": "2026-12-19T17:37:17.308445+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/viajar-en-avion-desde-eeuu-estos-juguetes-no-podran-pasar-el-control-de-seguridad-si-superan-los-100-mililitros/",
+   "titulo": "Viajar en avión desde EEUU: estos juguetes no podrán pasar el control de seguridad si superan los 100 mililitros",
+   "resumen": "La medida alcanza a los artículos infantiles que contienen gel o líquido y establece condiciones específicas para transportarlos dentro de la cabina",
+   "fecha": "2026-12-19T17:32:26+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/pais/convierten-sucre-primer-micro-transporte-publico-diesel-gnv/202612191331571000725.html",
@@ -491,6 +589,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261219/gobierno-perfila-enero-analisis-tripartito-al-posible-incremento-salarial",
+   "titulo": "Gobierno perfila en enero análisis tripartito al posible incremento salarial",
+   "resumen": "El Gobierno podría comenzar en enero el análisis de un posible incremento salarial. A diferencia de gestiones anteriores, el debate podría desarrollarse con la participación de los trabajadores y el empresariado privado. El ministro de Economía y Finanzas Públicas, Christian Morales, consideró que el tema amerita ser evaluado de manera tripartita para evitar inconvenientes o desacuerdos. “(El incremento salarial) es un tema que tenemos que ir…",
+   "fecha": "2026-12-19T12:40:46+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/hombre-de-florida-es-arrestado-tras-amenazar-en-telegram-con-un-tiroteo-contra-judios-y-afroamericanos/",
    "titulo": "Hombre de Florida es arrestado tras amenazar en Telegram con un tiroteo contra judíos y afroamericanos",
    "resumen": "Detectives de San Petersburgo hallaron en su casa el rifle AK fotografiado en las publicaciones y munición en vivo; el acusado confesó que planeaba atacar en los próximos cuatro a seis meses",
@@ -531,6 +636,13 @@
    "resumen": "Según el pronóstico, este sábado el clima estará inestable, las ráfagas de vientos alcanzarán los 70 kilómetros por hora y con temperaturas entre los 24°C y 30°C",
    "fecha": "2026-12-19T12:01:10+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261219/gobierno-modifica-decreto-5716-e-incorpora-mecanismo-actualizar-precio",
+   "titulo": "Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
+   "resumen": "El Gobierno aprobó el Decreto Supremo 5792, que modifica el Decreto Supremo 5716 e incorpora un mecanismo para actualizar los componentes de la estructura de costos del precio regulado del Diésel Oíl, cuando se registren variaciones en sus valores. De acuerdo con el decreto, publicado en la GacetaOficial, la modificación faculta al Ente Regulador a ajustar estos componentes, relacionados con la importación, transporte, almacenamiento y otros…",
+   "fecha": "2026-12-19T11:38:43+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/california-se-convierte-en-el-primer-estado-en-prohibir-la-fabricacion-e-instalacion-de-mesadas-de-cuarzo-por-riesgo-de-silicosis/",
@@ -3400,118 +3512,6 @@
    "titulo": "Posponen el lanzamiento del satélite europeo que busca mejorar pronósticos climáticos",
    "resumen": "El satélite debía despegar a bordo de un cohete portador Ariane desde el puerto espacial europeo en la Guyana Francesa a las 21.36 hora local (00.36 GMT), pero un minuto antes del lanzamiento el director de operaciones anunció que el despegue se cancelaba",
    "fecha": "2026-12-18T01:21:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobernadora-tarija-niega-promulgar-incremento-salarial-asambleistas_1797556708",
-   "titulo": "Gobernadora de Tarija descarta promulgar el incremento salarial de asambleístas",
-   "resumen": "El asambleísta y jefe de Bancada de Patria, Rodrigo Delgado, confirmó que el incremento salarial se aprobó por dos tercios de los asambleístas asistentes a la sesión",
-   "fecha": "2026-12-18T01:18:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/calendario-lunar-2026-como-se-vera-la-luna-en-diciembre-desde-estados-unidos/",
-   "titulo": "Calendario lunar 2026: cómo se verá la luna en diciembre desde Estados Unidos",
-   "resumen": "En los siguientes días, el satélite natural que rodea nuestro mundo adornará la noche con estas fases",
-   "fecha": "2026-12-18T01:16:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-interpone-accion-libertad-fiscal-departamental-santa-cruz_1797556089",
-   "titulo": "Jueza Áñez interpone una acción de libertad contra la fiscal Departamental de Santa Cruz",
-   "resumen": "La audiencia se realizará este viernes, a las 8:15, en el Palacio de Justicia de Santa Cruz. La juzgadora denuncia la vulneración de sus derechos y niega haber ordenado la liberación de cuatro brasileños vinculados al PCC",
-   "fecha": "2026-12-18T01:08:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/diputados-aprueban-con-modificaciones-la-ley-para-la-designacion-del-fiscal-general-del-estado/?utm_source=rss&utm_medium=rss&utm_campaign=diputados-aprueban-con-modificaciones-la-ley-para-la-designacion-del-fiscal-general-del-estado",
-   "titulo": "Diputados aprueban con modificaciones la Ley para la designación del Fiscal General y la devuelve al Senado",
-   "resumen": "La Cámara de Diputados aprobó, con modificaciones, el Proyecto de Ley que establece las etapas, requisitos, procedimientos, plazos y garantías para la selección y designación de la o el Fiscal… The post Diputados aprueban con modificaciones la Ley para la designación del Fiscal General y la devuelve al Senado first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T01:04:04+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
-   "titulo": "Economía creativa Evolución en Cochabamba",
-   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
-   "fecha": "2026-12-18T01:03:20.600218+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/fmi-aprueba-un-nuevo-desembolso-inmediato-para-bolivia-por-us-214-millones-FL25593600",
-   "titulo": "FMI aprueba un nuevo “desembolso inmediato” para Bolivia por $us 214 millones",
-   "resumen": "Tras la Primera Revisión en el marco del acuerdo del Servicio Ampliado del Fondo (SAF) de Bolivia, el organismo ponderó la “sólida adhesión a una agenda de r...",
-   "fecha": "2026-12-18T01:03:20.600218+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tercer-asesinato-en-menos-de-una-semana-en-san-matias-la-victima-era-un-ciudadano-brasileno-BL25593763",
-   "titulo": "Tercer asesinato en menos de una semana en San Matías: la víctima era un ciudadano brasileño",
-   "resumen": "Se trata del tercer acribillado reportado esta semana en el municipio de San Matías",
-   "fecha": "2026-12-18T01:03:20.600218+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-promulgara-la-ley-de-inversiones-este-viernes-segun-ministerio-de-economia-HL25593510",
-   "titulo": "Rodrigo Paz promulgará la Ley de Inversiones este viernes, según Ministerio de Economía",
-   "resumen": "El Ministerio convocó a un acto para este viernes a las 15:00 en el Hall del Palacio Quemado, luego de que el Legislativo sancionara la norma sin eliminar el...",
-   "fecha": "2026-12-18T01:03:20.600218+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/diputados-aprueban-ley-del-fiscal-general-pero-la-devuelven-al-senado-por-modificaciones-GL25591326",
-   "titulo": "Diputados aprueban ley del fiscal general pero la devuelven al Senado por modificaciones",
-   "resumen": "Debido a las modificaciones realizadas en la Cámara de Diputados, el proyecto de ley debe volver a la Cámara de Senadores para que evalúe los cambios aplicad...",
-   "fecha": "2026-12-18T01:03:20.600218+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/con-una-tierna-imagen-el-fundador-de-facebook-anuncia-el-nacimiento-de-su-cuarto-hijo-AL25593737",
-   "titulo": "Con una tierna imagen, el fundador de Facebook anuncia el nacimiento de su cuarto hijo",
-   "resumen": "El empresario es el tercer hombre más rico del mundo, y dirige Meta, el conglomerado al que pertenecen Facebook, Instagram o WhatsApp",
-   "fecha": "2026-12-18T01:03:20.600218+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/diputados-aprueba-proyecto-de-ley-para-elegir-al-fiscal-general-y-lo-devuelve-al-senado",
-   "titulo": "Diputados aprueba proyecto de ley para elegir al Fiscal General y lo devuelve al Senado",
-   "resumen": "La Cámara de Diputados aprobó en grande y en detalle, con modificaciones, el proyecto de ley que regula el proceso de selección y designación del Fiscal General del Estado. La norma fue devuelta al Senado para su revisión. El diputado Manolo Rojas explicó que entre los cambios se incorporó la posibilidad de que los postulantes impugnen o soliciten una reconsideración ante una eventual inhabilitación. También se estableció que las decisiones de…",
-   "fecha": "2026-12-18T01:00:36+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/asesinan-ciudadano-brasileno-san-matias_1797554866",
-   "titulo": "Acribillan a un brasileño en San Matías y suman tres asesinatos en menos de una semana",
-   "resumen": "El ataque armado ocurrió la noche de este jueves en el municipio fronterizo de Santa Cruz. Reportes preliminares señalan que sujetos encapuchados llegaron en un vehículo y abrieron fuego contra la víctima",
-   "fecha": "2026-12-18T00:47:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/senado-sanciona-cuatro-cr%C3%A9ditos-externos-por-us-955-millones-para-energ%C3%ADa-finanzas-y",
-   "titulo": "Senado sanciona cuatro créditos externos por $us 955 millones para energía, finanzas y carreteras",
-   "resumen": "La Cámara de Senadores sancionó este jueves cuatro proyectos de ley que autorizan créditos externos por un total de $us 955 millones, destinados a políticas de sostenibilidad fiscal, crecimiento económico, construcción de una planta solar en Potosí y obras complementarias en la carretera Santa Bárbara–Caranavi. Según el Ministerio de Economía, los recursos están destinados a “fortalecer la sostenibilidad fiscal, respaldar la recuperación…",
-   "fecha": "2026-12-18T00:41:39+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/autorizaciones-de-seguridad-en-venta-la-trama-de-usd-1-millon-que-permitia-acceder-a-informacion-secreta-y-ultrasecreta-de-estados-unidos/",
-   "titulo": "Autorizaciones de seguridad en venta: la trama que permitía acceder a información secreta y ultrasecreta de Estados Unidos",
-   "resumen": "Cinco detenidos, dos de ellos empleados navales, son acusados de integrar una maniobra que involucró a más de 1.000 postulantes y llevó a cientos de ellos a puestos en organismos federales",
-   "fecha": "2026-12-18T00:37:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/fmi-habilita-nuevo-desembolso-de-us-214-millones-para-bolivia-tras-revisi%C3%B3n-del-acuerdo",
-   "titulo": "FMI habilita nuevo desembolso de $us 214 millones para Bolivia tras revisión del acuerdo económico",
-   "resumen": "El Directorio Ejecutivo del Fondo Monetario Internacional (FMI) concluyó la primera revisión del acuerdo de financiamiento de 36 meses con Bolivia, lo que habilita un nuevo desembolso de 156,1 millones de Derechos Especiales de Giro (DEG), equivalentes a aproximadamente $us 214 millones.",
-   "fecha": "2026-12-18T00:24:18+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/saludo-navideno-arzobispo-santa-cruz-exhorta-buscar-reconciliacion_1797553451",
-   "titulo": "Saludo navideño: arzobispo de Santa Cruz exhorta a buscar la reconciliación",
-   "resumen": "La jornada se centró en el mensaje de la autoridad eclesiástica que instó a buscar a Dios para tener paz interior y paz con la familia",
-   "fecha": "2026-12-18T00:24:11+00:00",
    "medio": "El Deber"
   }
  ]
