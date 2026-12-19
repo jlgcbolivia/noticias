@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:39:04.408120+00:00",
+ "actualizado": "2026-12-19T01:02:03.169289+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,185 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/el-presidente-de-la-cni-pide-un-pais-libre-de-bloqueos-tras-la-promulgacion-de-la-ley-de-inversiones-EA25611360",
+   "titulo": "El presidente de la CNI pide un “país libre de bloqueos” tras la promulgación de la Ley de Inversiones",
+   "resumen": "Gonzalo Morales, presidente de la Cámara Nacional de Industrias, brindó su discurso en el acto de promulgación de la Ley de Inversiones y pidió que los bloqu...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-pide-90-dias-de-detencion-preventiva-para-jueza-anez-la-audiencia-sera-este-sabado-HA25614210",
+   "titulo": "Fiscalía pide 90 días de detención preventiva para jueza Áñez; la audiencia será este sábado",
+   "resumen": "La jueza Carla Lorena Áñez es investigada por presunto prevaricato y será sentada frente a un juez cautelar este sábado a las 9:00. Su defensa sostiene que a...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/el-ch-uta-busca-convertirse-en-patrimonio-de-la-humanidad-con-miras-al-carnaval-2027-DA25614124",
+   "titulo": "El Ch’uta busca convertirse en Patrimonio de la Humanidad con miras al Carnaval 2027",
+   "resumen": "El alcalde César Dockweiler anunció que se alistan gestiones para impulsar la declaratoria del personaje emblemático del Carnaval paceño, que ya cuenta con r...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/diputado-del-pdc-estima-que-el-nuevo-fiscal-general-sera-elegido-y-posesionado-hasta-mediados-de-febrero-de-2027-OA25613863",
+   "titulo": "Diputado del PDC estima que el nuevo Fiscal General será elegido y posesionado hasta mediados de febrero de 2027",
+   "resumen": "El diputado Manolo Rojas explicó que el proceso de selección contempla una calificación de 200 puntos, de los cuales 120 corresponden a méritos y 80 a la eva...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/mangione-condenado-a-35-anos-de-prision-por-matar-al-ejecutivo-de-aseguradora-medica-de-eeuu-BA25613772",
+   "titulo": "Mangione, condenado a 35 años de prisión por matar al ejecutivo de aseguradora médica de EEUU",
+   "resumen": "Mangione atribuyó el crimen a sus problemas crónicos de espalda y a su frustración con la industria de los seguros médicos en EEUU, cuyo funcionamiento ha si...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/luis-diaz-conduce-al-bayern-munich-a-un-triunfo-balsamico-ante-el-werder-HA25614074",
+   "titulo": "Luis Díaz conduce al Bayern Múnich a un triunfo balsámico ante el Werder",
+   "resumen": "El Bayern de Múnich se reencontró con el triunfo al superar 2-0 en casa al Werder Bremen, este viernes en el partido que abrió la 14ª jornada de la Bundesliga y que supuso el último compromiso del gigante bávaro en 2026. Después de dos derrotas consecutivas, el Bayern estaba obligado a despertar en ...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/la-lazio-golea-6-2-en-frosinone-y-refuerza-todavia-mas-su-liderato-GA25613885",
+   "titulo": "La Lazio golea 6-2 en Frosinone y refuerza todavía más su liderato",
+   "resumen": "La Lazio ejerció de líder en su visita al Frosinone, al que venció 6 a 2 para reforzar su primera plaza en la Serie A, este viernes en la apertura de la 16ª jornada del campeonato italiano. Gracias a este triunfo, el equipo romano se distancia con cinco puntos de ventaja sobre el segundo, el Inter d...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/seguira-en-liga-de-quito-gabriel-villamil-revela-que-su-prioridad-es-continuar-en-el-exterior-KA25613458",
+   "titulo": "¿Seguirá en Liga de Quito? Gabriel Villamil revela que su prioridad es continuar en el exterior",
+   "resumen": "Gabriel Villamil, mediocampista de Liga Deportiva Universitaria de Quito, confesó este viernes que su idea es seguir en el fútbol del exterior, aunque algún club boliviano buscaría su regreso. “La verdad que no es mi idea volver al país; quiero aprovechar estos años, con la experiencia que he agarra...",
+   "fecha": "2026-12-19T01:02:03.169289+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-jurado-declaro-culpable-por-fraude-electronico-al-soldado-que-aposto-por-la-captura-de-maduro-y-lo-absolvio-de-otros-cargos/",
+   "titulo": "Un jurado declaró culpable por fraude electrónico al soldado que apostó por la captura de Maduro y lo absolvió de otros cargos",
+   "resumen": "El sargento de primera clase Gannon Ken Van Dyke obtuvo más de USD 400.000 tras participar en la operación para arrestar al entonces presidente venezolano",
+   "fecha": "2026-12-19T01:00:42+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/alto-rompe-record-temperatura-224-centigrados/202612182055201000705.html",
+   "titulo": "El Alto rompe récord de temperatura con 22,4° centígrados",
+   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que la ciudad de El Alto rompió un récord histórico de calor, con 22,4 grados centígrados, este pasado jueves, 17 de diciembre. Además, se ha roto un récord en...",
+   "fecha": "2026-12-19T00:55:20+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/denuncian-despidos-ministerio-trabajo-camacho-explica-que-requiere-entorno-confianza/202612182049411000703.html",
+   "titulo": "Denuncian despidos en el Ministerio de Trabajo; Camacho explica que requiere “entorno de confianza”",
+   "resumen": "Funcionarios del Ministerio de Trabajo denunciaron desvinculaciones laborales en esa cartera de Estado y lamentaron que se haga en época de Navidad. En tanto, el recientemente posesionado ministro Pablo Camacho justificó los cambios al señalar...",
+   "fecha": "2026-12-19T00:49:41+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/la-cob-anuncia-ampliado-nacional-por-la-falta-de-repuestas-del-gobierno-y-en-rechazo-a-modificar-la-constitucion/?utm_source=rss&utm_medium=rss&utm_campaign=la-cob-anuncia-ampliado-nacional-por-la-falta-de-repuestas-del-gobierno-y-en-rechazo-a-modificar-la-constitucion",
+   "titulo": "La COB anuncia ampliado nacional por la falta de repuestas del Gobierno y en rechazo a modificar la Constitución",
+   "resumen": "El secretario ejecutivo de la Central Obrera Boliviana (COB), Mario Argollo, informó que en una reunión ampliada se determinó convocar a un cabildo nacional para “tomar decisiones” ante la falta… The post La COB anuncia ampliado nacional por la falta de repuestas del Gobierno y en rechazo a modificar la Constitución first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-19T00:49:38+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/dos-guacamayos-fueron-rescatados-en-oruro-y-se-recuperan-en-el-bioparque/",
+   "titulo": "Dos guacamayos fueron rescatados en Oruro y se recuperan en el Bioparque",
+   "resumen": "Oruro, 18 de diciembre de 2026 (ABI). – Dos guacamayos fueron rescatados en Oruro y, desde la noche del miércoles, se encuentran en proceso de recuperación en el Bioparque Municipal, para luego ser liberados en su hábitat natural, en el oriente boliviano. Efectivos de la Fuerza Especial Contra Delitos Ambientales (FELCDA) fueron los encargados de […] La entrada Dos guacamayos fueron rescatados en Oruro y se recuperan en el Bioparque se publicó…",
+   "fecha": "2026-12-19T00:46:26+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-modifica-decreto-fijacion-precio-diesel/202612182045561000701.html",
+   "titulo": "Gobierno modifica el decreto de fijación del precio del diésel",
+   "resumen": "El Gobierno promulgó el Decreto Supremo 5792, que modifica el DS 5716 y habilita al Ente Regulador a actualizar los componentes de la estructura de costos de importación que determinan el precio regulado del diésel. A diferencia de un precio...",
+   "fecha": "2026-12-19T00:45:56+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/american-airlines-es-la-unica-aerolinea-de-eeuu-en-el-top-10-mundial-de-puntualidad-y-atencion-al-pasajero-y-se-consolida-como-la-mejor-del-pais/",
+   "titulo": "American Airlines es la única aerolínea de EE.UU. en el top 10 mundial de puntualidad y atención al pasajero y se consolida como la mejor del país",
+   "resumen": "El AirHelp Score 2026 evaluó 118 compañías con datos de 26 millones de vuelos y encuestas en 68 países, y la aerolínea texana superó a Delta, Hawaiian y United con una puntuación total de 7,20 sobre 10",
+   "fecha": "2026-12-19T00:36:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-modifica-el-decreto-de-fijaci%C3%B3n-del-precio-del-di%C3%A9sel",
+   "titulo": "Gobierno modifica el decreto de fijación del precio del diésel",
+   "resumen": "El Gobierno promulgó el Decreto Supremo 5792, que modifica el DS 5716 y habilita al Ente Regulador a actualizar los componentes de la estructura de costos de importación que determinan el precio regulado del diésel. A diferencia de un precio congelado, el mecanismo mantiene la variación del precio del combustible en función del mercado internacional. El DS 5716 establece una banda de ajuste de más o menos 5% respecto al precio referencial: si la…",
+   "fecha": "2026-12-19T00:28:49+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel",
+   "titulo": "Gobierno modifica el Decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
+   "resumen": "El Gobierno aprobó el Decreto Supremo 5792, que modifica el Decreto Supremo 5716 e incorpora un mecanismo para actualizar los componentes de la estructura de costos del precio regulado del… The post Gobierno modifica el Decreto 5716 e incorpora mecanismo para actualizar el precio del diésel first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-19T00:27:03+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/consejo-contra-la-trata-y-trafico-de-personas-avanza-en-estrategia-de-prevencion-y-sensibilizacion/",
+   "titulo": "Consejo contra la Trata y Tráfico de Personas avanza en estrategia de prevención y sensibilización",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El Consejo Plurinacional contra la Trata y Tráfico de Personas, presidido por la viceministra Jessica Echeverría, avanzó este viernes en la construcción de una estrategia comunicacional de alcance nacional para fortalecer la prevención, sensibilización y el acceso a información sobre las diferentes modalidades de estos delitos. […] La entrada Consejo contra la Trata y Tráfico de Personas avanza en…",
+   "fecha": "2026-12-19T00:22:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/florida-cambia-sus-reglas-electorales-desde-enero-estas-son-las-identificaciones-que-ya-no-serviran-para-votar/",
+   "titulo": "Florida cambia sus reglas electorales desde enero: estas son las identificaciones que ya no servirán para votar",
+   "resumen": "La reforma incorpora además un sistema de verificación de ciudadanía para nuevos registrantes y quienes modifiquen sus datos, con posibilidad de ser removidos del padrón si no acreditan su estatus en el plazo previsto",
+   "fecha": "2026-12-19T00:21:02+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/la-paz-contara-con-una-nueva-planta-de-oxigeno-medicinal-que-preve-entrar-en-funcionamiento-en-2027/",
+   "titulo": "La Paz contará con una nueva planta de oxígeno medicinal que prevé entrar en funcionamiento en 2027",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El Ministerio de Salud y Deportes, la Universidad Mayor de San Andrés (UMSA), la Organización Panamericana de la Salud (OPS/OMS) y el Programa Mundial de Alimentos (PMA) coordinan la instalación de una nueva planta de oxígeno medicinal en predios de esa casa de estudios superiores, que se […] La entrada La Paz contará con una nueva planta de oxígeno medicinal que prevé entrar en funcionamiento en 2027 se…",
+   "fecha": "2026-12-19T00:07:18+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/especialista-advierte-que-el-modelo-extractivista-profundiza-la-presi%C3%B3n-sobre-los",
+   "titulo": "Especialista advierte que el modelo extractivista profundiza la presión sobre los territorios indígenas y el medio ambiente",
+   "resumen": "Sumando Voces La falta de una política ambiental clara y la continuidad de un modelo de desarrollo basado en actividades extractivas profundizan los riesgos para los territorios indígenas, los recursos naturales y la seguridad alimentaria en Bolivia, advirtió Fernando Canedo, expresidente del Movimiento Agroecológico Boliviano, durante el último programa de 2026 de Sumando Voces en Directo.",
+   "fecha": "2026-12-19T00:06:30+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/trump-dijo-que-se-reunira-con-kim-jong-un-en-2027-y-amenazo-con-retirar-tropas-estadounidenses-de-corea-del-sur/",
+   "titulo": "Trump dijo que se reunirá con Kim Jong-un en 2027 y analiza retirar tropas estadounidenses de Corea del Sur",
+   "resumen": "El mandatario estadounidense afirmó en Mar-a-Lago que el eventual encuentro sería el primero entre ambos líderes en más de siete años, tras tres citas durante su primer mandato, incluida la de 2019 en zona desmilitarizada",
+   "fecha": "2026-12-19T00:01:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/empleada-de-usps-en-hialeah-se-entrega-a-la-policia-tras-viralizarse-el-video-de-su-ataque-a-un-cliente/",
+   "titulo": "Empleada de USPS en Hialeah se entrega a la policía tras viralizarse el video de su ataque a un cliente",
+   "resumen": "Una cartera del servicio postal fue arrestada y compareció ante la corte después de que imágenes filmadas dentro de la sucursal mostraran cómo le arrebató documentos legales a un usuario, lo empujó y lo amenazó con un dispensador de cinta",
+   "fecha": "2026-12-19T00:00:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel/",
+   "titulo": "Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El Gobierno aprobó el Decreto Supremo 5792, que modifica el Decreto Supremo 5716 e incorpora un mecanismo para actualizar los componentes de la estructura de costos del precio regulado del Diésel Oíl, cuando se registren variaciones en sus valores.De acuerdo con el decreto, publicado en la GacetaOficial, […] La entrada Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del…",
+   "fecha": "2026-12-18T23:50:27+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/comunicados/comunicados_1797637193",
+   "titulo": "COMUNICADOS",
+   "resumen": "",
+   "fecha": "2026-12-18T23:39:53+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/gobierno-anade-un-parrafo-al-decreto-5716-y-habilita-la-revision-de-costos-para-actualizar-el-precio-del-diesel-KA25613382",
    "titulo": "Gobierno añade un párrafo al Decreto 5716 y habilita la revisión de costos para actualizar el precio del diésel",
@@ -43,6 +218,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/comunicados/comunicados_1797637047",
+   "titulo": "COMUNICADOS",
+   "resumen": "",
+   "fecha": "2026-12-18T23:37:27+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/comunicados/comunicados_1797636853",
    "titulo": "COMUNICADOS",
    "resumen": "",
@@ -64,6 +246,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/pando/asesinado-pando-joven-20-anos-antecedentes-penales_1797636644",
+   "titulo": "Asesinado en Pando es un joven de 20 años con antecedentes penales",
+   "resumen": "La víctima fue identificada este martes y murió tras recibir dos disparos, según la autopsia. La Policía informó que el joven tenía antecedentes penales",
+   "fecha": "2026-12-18T23:30:44+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/autoridades-de-bolivia-y-chile-analizan-propuestas-para-fortalecer-el-control-vehicular-y-fronterizo/",
    "titulo": "Autoridades de Bolivia y Chile analizan propuestas para fortalecer el control vehicular y fronterizo",
    "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – En la segunda jornada de trabajo en La Paz, autoridades de Bolivia y Chile abordaron propuestas estratégicas para fortalecer el control vehicular, reforzar la seguridad fronteriza y consolidar mecanismos de cooperación contra el crimen organizado transnacional. La reunión bilateral entre el ministro de Gobierno, Marco Antonio […] La entrada Autoridades de Bolivia y Chile analizan propuestas para…",
@@ -82,6 +271,13 @@
    "titulo": "COMUNICADOS",
    "resumen": "",
    "fecha": "2026-12-18T23:15:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/silva-bolivia-tiene-oportunidad-recuperar-terreno-mercados-carbono_1797635217",
+   "titulo": "Silva: “Bolivia tiene una oportunidad de recuperar terreno en los mercados de carbono”",
+   "resumen": "Desde Fundare, de Cainco, destacan que la Ley de Financiamiento y de Bonos de Carbono establece un marco legal que no solo aborda los mercados de carbono, sino que también incorpora aspectos novedosos, como la biodiversidad y mecanismos de pago por resultados.",
+   "fecha": "2026-12-18T23:06:57+00:00",
    "medio": "El Deber"
   },
   {
@@ -3317,202 +3513,6 @@
    "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– El riesgo de desbordes de ríos por el incremento de sus niveles motivó la emisión de alertas hidrológicas de prioridad roja para Cochabamba y naranja para Chuquisaca, Santa Cruz, Beni y La Paz, vigentes entre el 18 y el 22 de diciembre, según los avisos hidrológicos 59, […] La entrada Emiten alerta roja por riesgo de desbordes en Cochabamba y naranja en otros cuatro departamentos se publicó primero en ABI .",
    "fecha": "2026-12-17T19:20:40+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/el-congreso-de-estados-unidos-anulo-el-veto-de-donald-trump-y-ratifico-la-ley-que-obliga-a-difundir-los-archivos-de-epstein/",
-   "titulo": "El Congreso de Estados Unidos anuló el veto de Donald Trump y ratificó la ley que obliga a difundir los archivos de Epstein",
-   "resumen": "Las cámaras aprobaron la medida con 98 a 1 en el Senado y 415 a 5 en Representantes, superando ampliamente la mayoría constitucional requerida para prescindir de la firma presidencial",
-   "fecha": "2026-12-17T19:18:29+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/seis-testigos-atentado-armado-empresario-cruceno-brindan-declaracion-fiscalia_1797535040",
-   "titulo": "Seis \"testigos\" del atentado armado contra un empresario cruceño brindan su declaración en la Fiscalía",
-   "resumen": "Familiares y testigos circunstanciales brindaron su declaración ante la comisión fiscal que investiga el atentado armado que sufrió un empresario el pasado lunes, 14 de diciembre, en el ingreso de un condominio en la zona del Urubó, en Porongo",
-   "fecha": "2026-12-17T19:17:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/santos-neymar-enfrentara-everton-chile-libertadores/202612171514561000636.html",
-   "titulo": "Santos de Neymar se enfrentará al Everton de Chile en la Libertadores",
-   "resumen": "El club chileno Everton dejó a Universidad Católica fuera de la Copa Libertadores y el sorteo realizado este jueves por la Conmebol determinó que deberá enfrentar al Santos de Brasil en la segunda fase del certamen continental, con la posibilidad...",
-   "fecha": "2026-12-17T19:14:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/el-magisterio-anuncian-nuevas-protestas-tras-el-estado-de-excepcion-el-gobierno-dice-que-repudia-la-dictadura-sindical/?utm_source=rss&utm_medium=rss&utm_campaign=el-magisterio-anuncian-nuevas-protestas-tras-el-estado-de-excepcion-el-gobierno-dice-que-repudia-la-dictadura-sindical",
-   "titulo": "El Magisterio anuncian nuevas protestas tras el Estado de Excepción; el Gobierno dice que repudia la “dictadura sindical”",
-   "resumen": "A horas de que concluya el Estado de Excepción, la dirigencia del magisterio Urbano anunció que prepara nuevas protestas y movilizaciones; entretanto, desde el Gobierno se enfatizó que se repudia… The post El Magisterio anuncian nuevas protestas tras el Estado de Excepción; el Gobierno dice que repudia la “dictadura sindical” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T19:12:37+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/presentante-fiscalia-jueza-carla-lorena-queda-aprehendida_1797534622",
-   "titulo": "Tras presentarse a la Fiscalía, la jueza Carla Lorena queda aprehendida",
-   "resumen": "Es investigada por presunto prevaricato. La Policía y la Fiscalía la buscaban, pero ella hizo una presentación espontánea en el Ministerio Público donde quedó formalmente aprehendida",
-   "fecha": "2026-12-17T19:10:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/zago-seguira-tigre-2027/202612171507261000634.html",
-   "titulo": "Zago seguirá con el Tigre para el 2027",
-   "resumen": "The Strongest comenzó a estructurar su plantel de cara a la temporada 2027 y ya confirmó la continuidad de su director técnico, Carlos Antonio Zago, además de renovar los contratos de tres futbolistas: Santiago Arce, Kevin Romay y Widen Saucedo....",
-   "fecha": "2026-12-17T19:07:26+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/miami-freno-dos-proyectos-en-su-aeropuerto-por-dudas-sobre-acuerdos-sin-licitacion-que-incluian-y-que-puede-pasar-ahora/",
-   "titulo": "Miami frenó dos proyectos en su aeropuerto por dudas sobre acuerdos sin licitación: qué incluían y qué puede pasar ahora",
-   "resumen": "La alcaldesa cuestionó una terminal para jets privados y un tercer alojamiento; los comisionados podrían revertir las decisiones mientras el fiscal general reúne información oficial",
-   "fecha": "2026-12-17T19:06:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/poblacion-ee-uu-crecio-ritmo-registrado-historia-porque-personas-marchan-pais-llegan_1797534387",
-   "titulo": "La población de EE.UU. creció al ritmo más bajo registrado en su historia porque más personas se marchan del país de las que llegan",
-   "resumen": "La población de Estados Unidos creció al ritmo más bajo registrado en su historia, dado que más personas se marcharon del país de las que entraron en su territorio",
-   "fecha": "2026-12-17T19:06:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/tremendas-madres-episodio-10/",
-   "titulo": "TREMENDAS MADRES – EPISODIO 10",
-   "resumen": "Otro Kanal - Emisión jueves 17 de diciembre, 2026.",
-   "fecha": "2026-12-17T19:05:24+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261217/eeuu-califica-victoria-historica-aprobacion-ley-inversiones-bolivia",
-   "titulo": "EEUU califica de “victoria histórica” la aprobación de la Ley de Inversiones en Bolivia",
-   "resumen": "El subsecretario de Estado de Estados Unidos para Asuntos del Hemisferio Occidental, Juan Pablo Segura, celebró este jueves la aprobación de la nueva Ley de Inversiones en la Asamblea Legislativa Plurinacional (ALP) de Bolivia, calificándola como una “victoria histórica” para el futuro económico del país. A través de su cuenta oficial en la red social X (@WHAAsstSecty), el alto funcionario estadounidense destacó que la norma impulsada por el…",
-   "fecha": "2026-12-17T18:59:56+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/nacio-en-pleno-vuelo-sobre-el-atlantico-y-recibio-un-regalo-inesperado-un-boleto-gratis-por-ano-hasta-los-18/",
-   "titulo": "Nació en pleno vuelo sobre el Atlántico y recibió un regalo inesperado: un boleto gratis por año hasta los 18",
-   "resumen": "El equipo de cabina coordinó la atención con un médico que viajaba como pasajero; los servicios de emergencia aguardaban a la madre y al recién nacido en Guadalupe tras el aterrizaje",
-   "fecha": "2026-12-17T18:56:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/italia-registro-mas-de-5000-ciberataques-en-10-meses-y-aprobo-525-millones-de-euros-para-reforzar-su-defensa/",
-   "titulo": "Italia registró más de 5.000 ciberataques en 10 meses y aprobó 525 millones de euros para reforzar su defensa",
-   "resumen": "El balance entre enero y octubre de 2026 incluye ofensivas contra escuelas, supermercados y transporte. En noviembre, el país sufrió un 25% por encima del promedio mundial en intrusiones registradas",
-   "fecha": "2026-12-17T18:56:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobierno-celebra-aprobacion-de-la-ley-de-inversiones-y-anuncia-que-sera-promulgada-en-las-proximas-horas-AK25585522",
-   "titulo": "Gobierno celebra aprobación de la Ley de Inversiones y anuncia que será promulgada “en las próximas horas”",
-   "resumen": "Según el Ejecutivo, la norma apunta a atraer proyectos que creen trabajo, incorporen tecnología, aumenten las exportaciones, industrialicen la producción y f...",
-   "fecha": "2026-12-17T18:52:48.860643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/la-juez-carla-lorena-anez-se-presenta-a-declarar-espero-un-debido-proceso-DK25585314",
-   "titulo": "La juez Carla Lorena Añez se presenta a declarar: “Espero un debido proceso”",
-   "resumen": "La autoridad judicial es investigada por los presuntos delitos de prevaricato e incumplimiento de deberes, por una supuesta orden de liberación del 3 de dici...",
-   "fecha": "2026-12-17T18:52:48.860643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/una-victoria-historica-para-el-futuro-de-bolivia-secretario-de-eeuu-destaca-la-aprobacion-de-la-ley-de-inversiones-KK25584482",
-   "titulo": "“Una victoria histórica para el futuro de Bolivia”: Secretario de EEUU destaca la aprobación de la Ley de Inversiones",
-   "resumen": "El secretario adjunto de Estado para Asuntos del Hemisferio Occidental de los Estados Unidos, Juan Pablo Segura, visitó el país el 3 de diciembre y en ese en...",
-   "fecha": "2026-12-17T18:52:48.860643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/cochabamba-hallan-restos-oseos-cuando-realizaban-el-cambio-de-enlosetado-en-el-pasaje-sucre-PK25585291",
-   "titulo": "Cochabamba: Hallan restos óseos cuando realizaban el cambio de enlosetado en el pasaje Sucre",
-   "resumen": "Fue el personal de Obras Públicas del municipio quien alertó del hallazgo. Personal de la Policía y la Fiscalía llegaron para iniciar con el levantamiento e ...",
-   "fecha": "2026-12-17T18:52:48.860643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/defensa-de-la-juez-anez-pide-anular-la-orden-de-aprehension-en-su-contra-la-acusan-de-liberar-a-miembros-del-pcc-IK25580686",
-   "titulo": "Defensa de la juez Añez pide anular la orden de aprehensión en su contra; la acusan de liberar a miembros del PCC",
-   "resumen": "Cuestionó que se emita un mandamiento de aprehensión y se informe a la prensa antes de citar o notificar formalmente a la investigada",
-   "fecha": "2026-12-17T18:52:48.860643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/la-camara-de-senadores-analiza-cuatro-creditos-internacionales-HK25583444",
-   "titulo": "La Cámara de Senadores analiza cuatro créditos internacionales",
-   "resumen": "Entre los prestamos están el financiamiento de $us 110 millones y $us 95 millones de CAF para una planta solar y una carretera en La Paz, pero además los $us...",
-   "fecha": "2026-12-17T18:52:48.860643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/copa-libertadores-asi-quedaron-los-cruces-de-las-primeras-fases-KK25585609",
-   "titulo": "Copa Libertadores: así quedaron los cruces de las primeras fases",
-   "resumen": "El histórico Nacional uruguayo, tres veces campeón de la Copa Libertadores, abrirá ante el venezolano La Guaria la primera fase previa de la mayor competición de clubes sudamericanos en 2027, de acuerdo al sorteo realizado este jueves por la Conmebol en la ciudad paraguaya de Luque. La llave entre e...",
-   "fecha": "2026-12-17T18:52:48.860643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/arbol-navideno-de-15-metros-y-luces-decorativas-esperan-a-las-familias-altenas-en-el-jacha-uta/",
-   "titulo": "Árbol navideño de 15 metros y luces decorativas esperan a las familias alteñas en el Jach’a Uta",
-   "resumen": "El Alto, 17 de diciembre de 2026 (ABI).– Un árbol navideño de 15 metros de altura, luces, figuras decorativas y un domo iluminado forman parte de los atractivos que ofrece el hall del Jach’a Uta a las familias alteñas, que pueden visitar gratuitamente este espacio y disfrutar del ambiente navideño, informó la Alcaldía de El […] La entrada Árbol navideño de 15 metros y luces decorativas esperan a las familias alteñas en el Jach’a Uta se publicó…",
-   "fecha": "2026-12-17T18:52:38+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/arrestaron-a-un-agente-de-inmigracion-de-california-y-su-pareja-por-cobrar-sobornos-para-aprobar-ciudadanias-y-residencias-permanentes/",
-   "titulo": "Arrestaron a un agente de inmigración de California y su pareja por cobrar sobornos para aprobar ciudadanías y residencias permanentes",
-   "resumen": "Martin Gomez-Paramo accedía a expedientes meses antes de que le fueran asignados oficialmente, omitía verificar antecedentes penales y evadía aprobaciones de supervisores; ambos enfrentan hasta 20 años de prisión",
-   "fecha": "2026-12-17T18:50:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/abc-construccion-de-la-via-santiago-de-machaca-hito-iv-reporta-5054-de-avance/",
-   "titulo": "ABC: Construcción de la vía Santiago de Machaca – Hito IV reporta 50,54 % de avance",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – Luego de una inspección, la Administradora Boliviana de Carreteras (ABC) informó que la construcción del tramo III Santiago de Machaca – Hito IV, en el sector de Nazacara, ubicado en el departamento de La Paz, presenta un avance físico del 50,54 % y financiero del 68,45 […] La entrada ABC: Construcción de la vía Santiago de Machaca – Hito IV reporta 50,54 % de avance se publicó primero en ABI .",
-   "fecha": "2026-12-17T18:50:24+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/groenlandia-inauguro-el-nuevo-aeropuerto-internacional-de-ilulissat-con-un-vuelo-directo-desde-copenhague/",
-   "titulo": "Groenlandia inauguró el nuevo aeropuerto internacional de Ilulissat con un vuelo directo desde Copenhague",
-   "resumen": "La infraestructura de 5.000 metros cuadrados permite recibir aeronaves de mayor tamaño y elimina las conexiones. En su primer servicio trasladó a 169 pasajeros en un trayecto de cuatro horas y media hasta la llamada \"Ciudad de los Icebergs\", con el primer ministro Jens-Frederik Nielsen entre los pasajeros",
-   "fecha": "2026-12-17T18:49:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones/?utm_source=rss&utm_medium=rss&utm_campaign=ibce-tras-tres-anos-de-deficit-bolivia-reporta-superavit-comercial-y-supera-los-us-2-300-millones",
-   "titulo": "IBCE: Tras tres años de déficit, Bolivia reporta superávit comercial y supera los $us 2.300 millones",
-   "resumen": "Tras tres años de déficit y pese a los bloqueos de caminos registrados durante esta gestión, Bolivia registra una balanza comercial positiva de más de $us 2.300 millones a octubre… The post IBCE: Tras tres años de déficit, Bolivia reporta superávit comercial y supera los $us 2.300 millones first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T18:46:49+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/la-quinua-y-las-bacterias-del-altiplano-abren-camino-a-la-produccion-de-bioplasticos/",
-   "titulo": "La quinua y las bacterias del altiplano abren camino a la producción de bioplásticos",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).- Los tallos que quedan después de la cosecha de quinua podrían tener una segunda utilidad: convertirse en materia prima para producir bioplásticos. Una investigación del científico boliviano Diego Alejandro Miranda aprovecha estos residuos agrícolas y bacterias nativas del Salar de Uyuni y la Laguna Colorada, ubicados en […] La entrada La quinua y las bacterias del altiplano abren camino a la producción de…",
-   "fecha": "2026-12-17T18:46:48+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/chile-recupera-cuatro-vehiculos-robados-que-eran-trasladados-bolivia-hay",
-   "titulo": "Chile recupera cuatro vehículos robados que eran trasladados a Bolivia; hay dos aprehendidos",
-   "resumen": "Cuatro vehículos robados en Chile, que pretendían ser trasladados hacia Bolivia, fueron recuperados por Carabineros de la 2.ª Comisaría de San Pedro de Atacama. Por dos de estos casos, dos ciudadanos bolivianos fueron aprehendidos. Los primeros dos motorizados fueron detectados en las cercanías del paso no habilitado Polque, cuando se desplazaban en dirección al límite internacional con Bolivia.",
-   "fecha": "2026-12-17T18:46:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/bolivia-dona-78-viales-de-sueros-antiescorpionicos-a-ecuador-para-reforzar-atencion-en-zonas-amazonicas/",
-   "titulo": "Bolivia dona 78 viales de sueros antiescorpiónicos a Ecuador para reforzar atención en zonas amazónicas",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – El Estado Plurinacional de Bolivia, a través del Ministerio de Salud y Deportes, concretó la donación de 78 viales de sueros antiescorpiónicos a la República del Ecuador, que permitirá reforzar su capacidad de respuesta ante accidentes por picaduras de escorpiones y garantizar la atención oportuna de […] La entrada Bolivia dona 78 viales de sueros antiescorpiónicos a Ecuador para reforzar atención en…",
-   "fecha": "2026-12-17T18:45:34+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/subsecretario-eeuu-celebra-aprobacion-ley-inversiones-este-hito-atraera-inversion-extranjera_1797533016",
-   "titulo": "Subsecretario de EEUU celebra aprobación de la Ley de Inversiones: “Este hito atraerá inversión extranjera\"",
-   "resumen": "Tras la sanción en el Senado la noche del miércoles, el funcionario del Gobierno de Donald Trump afirmó que Bolivia envía una señal clara a los mercados",
-   "fecha": "2026-12-17T18:43:36+00:00",
-   "medio": "El Deber"
   }
  ]
 }
