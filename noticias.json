@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T14:41:30.369554+00:00",
+ "actualizado": "2026-12-19T15:39:59.076200+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,76 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/policias-realizan-operativos-por-diferentes-zonas-de-san-matias-en-busca-de-los-sicarios-que-asesinaron-a-tres-personas-IA25618770",
+   "titulo": "Policías realizan operativos por diferentes zonas de San Matías en busca de los sicarios que asesinaron a tres personas",
+   "resumen": "Unidades especializadas de la Policía están desplazadas por distintos sectores de este municipio cruceño en busca de los responsables de las muertes de tres ...",
+   "fecha": "2026-12-19T15:39:59.076200+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/cochabamba-registra-488-denuncias-por-apropiaci%C3%B3n-indebida-de-fondos-bancarios-72",
+   "titulo": "Cochabamba registra 488 denuncias por apropiación indebida de fondos bancarios; 72 corresponden a diciembre",
+   "resumen": "La Fiscal Departamental de Cochabamba, informó que la Unidad de Análisis recibió 72 denuncias por el delito de apropiación indebida de fondos financieros, relacionadas con el vaciamiento de cuentas bancarias, entre el 1 y el 16 de diciembre de 2026. Con estos nuevos registros, la cifra asciende a 488 casos en lo que va del año. Los municipios de Cercado, Quillacollo, Sacaba y la región del Trópico concentran la mayor cantidad de denuncias.",
+   "fecha": "2026-12-19T15:36:27+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-juez-anulo-la-condena-a-muerte-de-un-hombre-que-lleva-33-anos-en-el-corredor-de-la-muerte-por-el-asesinato-de-una-nina/",
+   "titulo": "Un juez anuló la condena a muerte de un hombre que lleva 33 años en el corredor de la muerte por el asesinato de una niña",
+   "resumen": "El magistrado del condado de Hamilton concluyó que la fiscalía ocultó declaraciones de testigos, informes policiales y un reporte del FBI que podría haber cambiado el veredicto de 1993",
+   "fecha": "2026-12-19T15:32:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/piloto-de-new-hampshire-afirma-estar-en-rusia-tras-dejar-una-avioneta-en-quebec/",
+   "titulo": "Piloto de New Hampshire afirma estar en Rusia tras dejar una avioneta en Quebec",
+   "resumen": "Andrew Mahn apareció en una videollamada junto al exagente John Mark Dougan, mientras el FBI aún no confirma que esté en Moscú",
+   "fecha": "2026-12-19T15:30:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/hallan-intacto-en-estados-unidos-un-barco-cargado-con-2000-barriles-de-polvora-hundido-en-1880-en-el-lago-superior/",
+   "titulo": "Hallan intacto en Estados Unidos un barco cargado con 2.000 barriles de pólvora hundido en 1880 en el lago Superior",
+   "resumen": "Una organización que buscaba un avión militar perdido en 1962 topó con la goleta de madera en el fondo del lago, casi 150 años después de su naufragio, con los mástiles erguidos y pintura aún visible en el casco",
+   "fecha": "2026-12-19T15:25:04+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/vocero-sobre-la-subvenci%C3%B3n-de-la-gasolina-y-el-gas-%E2%80%98podemos-estar-tranquilos-no-hay-la",
+   "titulo": "Vocero sobre la subvención de la gasolina y el gas: ‘Podemos estar tranquilos, no hay la intención de abordarlo’",
+   "resumen": "El vocero presidencial, José Luis Gálvez, aseguró que no existe una fecha ni la intención del Gobierno de abordar el retiro de la subvención a la gasolina y al gas. “Podemos decir con total y absoluta claridad que podemos estar tranquilos. Muy tranquilos”, respondió ante la consulta de medios cruceños. El vocero aseguró que el gobierno va tomando las medidas cuidando el menor impacto posible en la población, por lo que reitero, que podemos estar…",
+   "fecha": "2026-12-19T15:22:36+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/un-sistema-de-riego-de-bs-1-millon-fortalece-la-produccion-de-40-familias-de-irupana/",
+   "titulo": "Un sistema de riego de Bs 1 millón fortalece la producción de 40 familias de Irupana",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – Unas 40 familias productoras de la comunidad Totoral, en el municipio paceño de Irupana, ya cuentan con un sistema de riego que mejora el acceso al agua para sus cultivos de papa, arveja, haba y hortalizas, gracias a una obra que demandó una inversión de Bs […] La entrada Un sistema de riego de Bs 1 millón fortalece la producción de 40 familias de Irupana se publicó primero en ABI .",
+   "fecha": "2026-12-19T15:02:21+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/nvidia-revelo-al-congreso-de-estados-unidos-nuevos-detalles-sobre-la-restitucion-de-jensen-huang-y-sus-charlas-con-el-equipo-de-trump/",
+   "titulo": "Nvidia reveló al Congreso de Estados Unidos nuevos detalles sobre la restitución de Jensen Huang y sus charlas con el equipo de Trump",
+   "resumen": "La compañía de procesadores envió una carta a legisladores en Washington para explicar que funcionarios federales descartaron riesgos de seguridad antes del retorno del CEO",
+   "fecha": "2026-12-19T14:52:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/marco-rubio-habilita-procesos-de-deportacion-contra-mas-de-4440-refugiados-somalies-en-eeuu/",
+   "titulo": "Marco Rubio habilitó procesos de deportación contra más de 4.440 refugiados somalíes sin Green Card en EEUU",
+   "resumen": "La determinación del secretario de Estado permite al Departamento de Seguridad Nacional avanzar contra quienes no obtuvieron la residencia permanente",
+   "fecha": "2026-12-19T14:50:02+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/paz-afirma-que-el-gobierno-cumplio-con-el-transporte-tras-introducir-mejoras-de-eficiencia-en-el-precio-del-diesel/",
+   "titulo": "Paz afirma que el Gobierno cumplió con el transporte tras introducir mejoras de eficiencia en el precio del diésel",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El Gobierno cumplió con su palabra con el sector del transporte al establecer que el precio del diésel refleje las “mejoras en eficiencia” mediante la aprobación del Decreto Supremo 5792, afirmó este sábado el presidente Rodrigo Paz. “Ayer aprobamos el Decreto Supremo 5792, cumpliendo con nuestra […] La entrada Paz afirma que el Gobierno cumplió con el transporte tras introducir mejoras de eficiencia en…",
+   "fecha": "2026-12-19T14:42:34+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/el-dolar-se-cotiza-a-bs-1174-este-sabado-y-continua-con-su-tendencia-a-bajar-BA25618191",
    "titulo": "El dólar se cotiza a Bs 11,74 este sábado y continúa con su tendencia a bajar",
@@ -85,6 +155,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/pais/galvez-defiende-pge-2027-asegura-gobierno-cumplio-plazos-presentacion_1797689662",
+   "titulo": "Gálvez defiende el PGE 2027 y asegura que el Gobierno cumplió los plazos de presentación",
+   "resumen": "La Asamblea Legislativa debe considerar el proyecto del Presupuesto General del Estado (PGE) dentro de los 60 días de su presentación. Si no es aprobado en ese periodo, el proyecto original presentado por el Gobierno se da por aprobado y entra en vigencia desde el 1 de enero.",
+   "fecha": "2026-12-19T14:14:22+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-fallo-judicial-prohibe-a-trump-recluir-a-migrantes-en-la-base-de-guantanamo/",
    "titulo": "Un fallo judicial prohíbe a Trump recluir a migrantes en la base de Guantánamo",
    "resumen": "Una jueza federal resolvió que la Casa Blanca carece de aval legal para internar a extranjeros en territorio cubano y frenó futuros traslados hacia ese enclave",
@@ -131,6 +208,13 @@
    "titulo": "BoomPark crece y amplía su segundo nivel: más grande, más emocionante y para toda la familia",
    "resumen": "La nueva propuesta cuenta con dos grandes áreas pensadas para todas las edades: Área Kids, para niños menores de 7 años, con juegos y actividades acordes a su edad, donde pueden explorar y disfrutar con seguridad; y un Área General para niños desde los 8 años, jóvenes y adultos que quieran saltar, jugar y compartir experiencias llenas de energía",
    "fecha": "2026-12-19T13:44:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ausencia-juez-retrasa-audiencia-carla-anez-quien-llego-8-abogados-fuerte-resguardo-policial_1797687673",
+   "titulo": "Ausencia del juez retrasa la audiencia contra Carla Áñez, quien llegó con 8 abogados y bajo fuerte resguardo policial",
+   "resumen": "La audiencia cautelar fijada para las 9:00, aún no comenzó por la ausencia del juez. La Fiscalía imputó a Carla Lorena Áñez por prevaricato, incumplimiento de deberes y otros delitos, y pidió 180 días de detención preventiva en Palmasola.",
+   "fecha": "2026-12-19T13:41:13+00:00",
    "medio": "El Deber"
   },
   {
@@ -3429,90 +3513,6 @@
    "resumen": "Este jueves culmina el Estado de excepción, prorrogado en septiembre, mientras crecen los pedidos para extenderlo y agilizar la ley antibloqueos.",
    "fecha": "2026-12-17T22:41:57.919295+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-investiga-la-muerte-de-tres-mineros-bala-en-conflicto-en-yani",
-   "titulo": "Fiscalía investiga la muerte de tres mineros a bala en conflicto en Yani",
-   "resumen": "El Ministerio Público investiga la muerte de tres hombres, integrantes de una misma familia y cooperativistas mineros, quienes fueron encontrados sin vida con impactos de arma de fuego en la comunidad de Yani, ubicada en la localidad de Sorata, departamento de La Paz. Las muertes se reportaron el martes, sin embargo, entonces no había mayores datos sobre los sucesos.",
-   "fecha": "2026-12-17T22:41:45+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-onu-voto-una-resolucion-sobre-derechos-humanos-en-corea-del-norte-por-primera-vez-en-mas-de-una-decada/",
-   "titulo": "La ONU votó una resolución sobre derechos humanos en Corea del Norte por primera vez en más de una década",
-   "resumen": "Estados Unidos rompió el consenso con el que se aprobaba la condena desde 2016 y se abstuvo por las referencias a la Corte Penal Internacional. El texto obtuvo 95 apoyos, 24 menos que en el recuento anterior",
-   "fecha": "2026-12-17T22:36:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/dockweiler-insiste-que-el-concejo-archivo-la-ley-de-alivio-tributario-concejal-dice-no-se-subordinaran/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-insiste-que-el-concejo-archivo-la-ley-de-alivio-tributario-concejal-dice-no-se-subordinaran",
-   "titulo": "Dockweiler insiste que el Concejo archivó la Ley de Alivio Tributario; concejal dice no se subordinarán",
-   "resumen": "El alcalde de La Paz, César Dockweiler, insistió este jueves que el Concejo Municipal archivó el Proyecto de Ley del Alivio Tributario. Dockweiler había convocado a los concejales a una… The post Dockweiler insiste que el Concejo archivó la Ley de Alivio Tributario; concejal dice no se subordinarán first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T22:35:55+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/ke-personajes-llega-santa-cruz-mega-frater-tremendazos_1797546508",
-   "titulo": "Ke Personajes llega a Santa Cruz para el Mega Frater de los Tremendazos",
-   "resumen": "La comparsa coronadora del Carnaval Cruceño 2027 anunció una fiesta abierta al público para el jueves, 21 de enero del 2027, en Sonilum Plaza",
-   "fecha": "2026-12-17T22:28:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-reino-unido-quiere-abolir-la-camara-de-los-lores-tras-700-anos-esto-es-lo-que-implica/",
-   "titulo": "El Reino Unido quiere abolir la Cámara de los Lores tras 700 años: esto es lo que implica",
-   "resumen": "La propuesta de Andy Burnham prevé renovar antes de 2029 el órgano revisor del Parlamento con representantes elegidos por la ciudadanía",
-   "fecha": "2026-12-17T22:26:59+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-fiscalia-de-dallas-respalda-revisar-el-caso-de-darlie-routier-condenada-a-muerte-por-matar-a-su-hijo-de-5-anos-en-1996/",
-   "titulo": "La fiscalía de Dallas respalda revisar el caso de Darlie Routier, condenada a muerte por matar a su hijo de 5 años en 1996",
-   "resumen": "La defensa sostiene que nueva evidencia genética respalda la hipótesis de que un intruso ingresó a la casa la noche del 5 de junio",
-   "fecha": "2026-12-17T22:26:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/autoridades-bolivia-chile-reunen-fortalecer-lucha-crimen-organizado_1797546242",
-   "titulo": "Autoridades de Bolivia y Chile se reúnen para fortalecer la lucha contra el crimen organizado",
-   "resumen": "La visita oficial del ministro chileno y de los altos mandos policiales se desarrolla entre el 16 y el 18 de diciembre, en el marco de los esfuerzos para consolidar la cooperación bilateral frente a las organizaciones criminales",
-   "fecha": "2026-12-17T22:24:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/real-madrid-vence-real-avila-avanza-octavos-final-copa-rey_1797546093",
-   "titulo": "Real Madrid vence al Real Ávila y avanza a octavos de final de la Copa del Rey",
-   "resumen": "El conjunto dirigido por José Mourinho se impuso por 3-1 con goles de Denzel Dumfries, Carlos Espí y Vinícius Júnior.",
-   "fecha": "2026-12-17T22:21:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/analisis-bbc-trump-enfrenta-nuevo-furia-republicanos-archivos-caso-epstein_1797545963",
-   "titulo": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso Epstein",
-   "resumen": "Puede que Donald Trump quiera dar por terminado el asunto de los archivos Epstein, pero los archivos Epstein no han terminado con él",
-   "fecha": "2026-12-17T22:19:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/arrestaron-en-connecticut-a-un-hombre-buscado-en-florida-por-la-muerte-de-un-bebe-de-cuatro-meses/",
-   "titulo": "Arrestaron en Connecticut a un hombre buscado en Florida por la muerte de un bebé de cuatro meses",
-   "resumen": "Los alguaciles federales localizaron al sospechoso, quien enfrenta acusaciones de homicidio y maltrato infantil mientras espera ser trasladado ante autoridades judiciales del condado",
-   "fecha": "2026-12-17T22:17:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/real-potosi-vuelve-libertadores-14-anos-decada-competencia-internacional_1797545584",
-   "titulo": "Real Potosí vuelve a la Libertadores tras 14 años y una década sin competencia internacional",
-   "resumen": "El cuadro potosino disputará por séptima vez la Copa Libertadores, certamen en el que no participa desde 2012. Conocé sus antecedentes internacionales y el camino que deberá recorrer en la edición 2027.",
-   "fecha": "2026-12-17T22:13:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/bantrab-cierra-el-caso-dhk-un-capitulo-heredado-de-la-administracion-anterior/",
-   "titulo": "Bantrab cierra el caso DHK, un capítulo heredado de la administración anterior",
-   "resumen": "La resolución de la Corte de Constitucionalidad pone fin en Guatemala a un litigio que nació de una operación de 2013 y llega en el año en que el banco cumple 60 años",
-   "fecha": "2026-12-17T22:12:41+00:00",
-   "medio": "Infobae"
   }
  ]
 }
