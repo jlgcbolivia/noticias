@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:39:48.255257+00:00",
+ "actualizado": "2026-12-19T12:52:36.112739+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/mataron-a-maradona-la-justicia-argentina-dictara-sentencia-contra-seis-acusados-CA25617137",
+   "titulo": "¿Mataron a Maradona? La justicia argentina dictará sentencia contra seis acusados",
+   "resumen": "Tres jueces resolverán la suerte de tres médicos, dos enfermeros y un psicólogo que atendieron al astro del fútbol las dos semanas previas a su fallecimiento",
+   "fecha": "2026-12-19T12:52:36.112739+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/hombre-de-florida-es-arrestado-tras-amenazar-en-telegram-con-un-tiroteo-contra-judios-y-afroamericanos/",
+   "titulo": "Hombre de Florida es arrestado tras amenazar en Telegram con un tiroteo contra judíos y afroamericanos",
+   "resumen": "Detectives de San Petersburgo hallaron en su casa el rifle AK fotografiado en las publicaciones y munición en vivo; el acusado confesó que planeaba atacar en los próximos cuatro a seis meses",
+   "fecha": "2026-12-19T12:39:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/luigi-mangione-admitio-que-un-pensamiento-maligno-lo-llevo-a-matar-al-ceo-de-unitedhealthcare/",
+   "titulo": "Luigi Mangione admitió que un “pensamiento maligno” lo llevó a matar al CEO de UnitedHealthcare",
+   "resumen": "El acusado descartó su declaración preparada y habló de forma improvisada ante la jueza Margaret Garnett, que lo condenó a 35 años y cinco meses de prisión federal por el asesinato de Brian Thompson",
+   "fecha": "2026-12-19T12:14:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/la-ntsb-votara-en-2027-la-causa-del-accidente-del-vuelo-de-ups-en-louisville/",
+   "titulo": "La NTSB votará en 2027 la causa del accidente del vuelo de UPS en Louisville",
+   "resumen": "El organismo estadounidense definirá los hallazgos, la causa probable y las recomendaciones de seguridad por el choque del carguero que dejó 15 muertos tras despegar rumbo a Hawái",
+   "fecha": "2026-12-19T12:11:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/dolar-flexible-baja-noveno-dia-consecutivo-cotiza-bs-11-74_1797682062",
+   "titulo": "El dólar flexible baja por noveno día consecutivo y se cotiza en Bs 11,74",
+   "resumen": "La cotización desciende desde el 9 de diciembre y acumula una caída de Bs 0,36.",
+   "fecha": "2026-12-19T12:07:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-amanece-lluvias-mantendran-chubascos-cielos-nublados-fin-semana_1797681670",
+   "titulo": "Santa Cruz amanece con lluvias y se mantendrán los chubascos y cielos nublados durante el fin de semana",
+   "resumen": "Según el pronóstico, este sábado el clima estará inestable, las ráfagas de vientos alcanzarán los 70 kilómetros por hora y con temperaturas entre los 24°C y 30°C",
+   "fecha": "2026-12-19T12:01:10+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/california-se-convierte-en-el-primer-estado-en-prohibir-la-fabricacion-e-instalacion-de-mesadas-de-cuarzo-por-riesgo-de-silicosis/",
    "titulo": "California se convierte en el primer estado en prohibir la fabricación e instalación de mesadas de cuarzo por riesgo de silicosis",
@@ -41,6 +83,13 @@
    "resumen": "El presidente Rodrigo Paz cuestionó este viernes 18 de diciembre a quienes no confían en el futuro del país y critican las propuestas de su Gobierno, luego de promulgar la Ley de Inversiones en un acto realizado en Palacio de Gobierno. “Es la...",
    "fecha": "2026-12-19T11:17:57+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/cenicienta-vida-real-chica-pobre-gales-convirtio-princesa-nordica_1797677954",
+   "titulo": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
+   "resumen": "Una noche de 1943, cuando Lilian tenía 27 años y estaba con unos amigos en un exclusivo bar de cócteles, sintió que alguien la estaba mirando y, según cuenta en su biografía, le preguntó al gerente del lugar quién era el apuesto desconocido. \"Es su alteza real el príncipe Bertil de Suecia\", le informó",
+   "fecha": "2026-12-19T10:59:14+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/opinion/gigante-industrial-pyme-familiar-encrucijada-constitucional-economica-producir_1797677860",
@@ -92,6 +141,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/casi-obsesion-julmust-refresco-navideno-sueco-rivaliza-coca-cola_1797674695",
+   "titulo": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
+   "resumen": "Los orígenes del julmust se remontan a 1910, cuando el químico Harry Roberts y su padre, Robert Roberts, desarrollaron una bebida navideña sin alcohol. La bebida tenía como objetivo ayudar a combatir el elevado consumo de alcohol en Suecia.",
+   "fecha": "2026-12-19T10:04:55+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/artistas-de-nueva-york-abandonan-la-ciudad-por-el-alto-costo-de-vida-y-la-falta-de-vivienda-asequible/",
    "titulo": "Artistas de Nueva York abandonan la ciudad por el alto costo de vida y la falta de vivienda asequible",
    "resumen": "Un informe del Center for an Urban Future reveló que la población de artistas residentes en la ciudad cayó 4,4% entre 2019 y 2024, después de quince años de crecimiento sostenido.",
@@ -106,11 +162,39 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/rfi/finaliza-salvador-juicio-medio-millar-pandilleros-barrio-18_1797664006",
+   "titulo": "Finaliza en El Salvador juicio contra medio millar de pandilleros del Barrio 18",
+   "resumen": "En la acusación formal contra Barrio 18 figuran más de 19.400 delitos, incluido el de \"pertenencia a una organización terrorista\", que es castigado con pena perpetua, según la fiscalía",
+   "fecha": "2026-12-19T07:06:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/inundaciones-provocadas-nino-dejan-11-muertos-12-desaparecidos-ecuador_1797663415",
+   "titulo": "Las inundaciones provocadas por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador",
+   "resumen": "En imágenes difundidas por medios locales se observa como el lodo acarrea enormes palos a su paso por las calles, mientras algunos pobladores se resguardan en la terraza de una vivienda. El Comité de Operaciones de Emergencia de San Vicente declaró zona de desastre al poblado",
+   "fecha": "2026-12-19T06:56:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/singularidad-ia-momento-maquinas-seran-inteligentes-humanos-sabremos-si-hemos-llegado-ella_1797656447",
+   "titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
+   "resumen": "El cofundador de Google DeepMind, Demis Hassabis, y el director ejecutivo de OpenAI, Sam Altman, creen que estamos a punto de llegar a la singularidad. Jack Clark, cofundador de Anthropic, fue este martes un paso más allá al afirmar que la singularidad ya comenzó hace unos meses.",
+   "fecha": "2026-12-19T05:00:47+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/resultados-de-mega-millions-todos-los-numeros-ganadores-del-18-de-diciembre-de-2026/",
    "titulo": "Resultados de Mega Millions: todos los números ganadores del 18 de diciembre de 2026",
    "resumen": "Esta lotería estadounidense lleva a cabo dos sorteos a la semana, todos los martes y viernes, en los que se tiene la posibilidad de obtener varios millones de dólares",
    "fecha": "2026-12-19T04:31:20+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/acusaci%C3%B3n-formal-por-caso-harinas-franklin-flores-el-clan-r%C3%ADos-y-dos-exministros-ir%C3%A1n",
+   "titulo": "Acusación formal por caso harinas: Franklin Flores, el clan Ríos y dos exministros irán a juicio",
+   "resumen": "La Fiscalía ha presentado la acusación formal por uno de los hechos de corrupción más sonados del último periodo del MAS: el caso harinas. El exdirigente panificador Rubén Ríos y familiares suyos encabezan la lista, seguidos del exgerente de Emapa, Franklin Flores, y los exministros de Desarrollo Productivo, Néstor Huanca y Zenón Mamani. En este caso, según la investigación, el “clan familiar” de Rubén Ríos vendía harina a Emapa mediante una…",
+   "fecha": "2026-12-19T04:24:52+00:00",
+   "medio": "Erbol"
   },
   {
    "url": "https://eju.tv/2026/12/gobierno-crea-por-decreto-la-subasta-de-energias-renovables/",
@@ -3429,90 +3513,6 @@
    "resumen": "El jefe policial de Puerto Quijarro exhortó a la comunidad ayorea a devolver al menor para que continúe con la atención médica y advirtió que la interrupción del tratamiento podría poner en riesgo su vida",
    "fecha": "2026-12-17T21:06:46+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/trump-abrio-la-puerta-a-salvaguardas-mutuas-sobre-inteligencia-artificial-si-china-adopta-medidas-equivalentes/",
-   "titulo": "Trump abrió la puerta a salvaguardas mutuas sobre inteligencia artificial si China adopta medidas equivalentes",
-   "resumen": "El mandatario estadounidense condicionó cualquier pacto regulatorio con Pekín a la reciprocidad, tras reunirse casi cuatro horas con Xi Jinping durante la cumbre del G20 celebrada esta semana en Florida",
-   "fecha": "2026-12-17T21:05:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-departamento-siniestralidad-motos-representan-40-casos_1797541245",
-   "titulo": "Santa Cruz es el departamento con más siniestralidad, las motos representan el 40% de los casos",
-   "resumen": "Hasta fines de noviembre se desembolsaron Bs 123 millones para pagos en la cobertura de seguros donde 25 mil personas resultaron afectadas en un total de 20 mil eventos",
-   "fecha": "2026-12-17T21:00:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/vocero-pedir%C3%A1-informe-sobre-aportes-que-paz-y-sus-ministros-comprometieron-para-pacientes",
-   "titulo": "Vocero pedirá informe sobre aportes que Paz y sus ministros comprometieron para pacientes renales y con cáncer",
-   "resumen": "El vocero presidencial, José Luis Gálvez, anunció que solicitará un informe sobre los aportes voluntarios del 50% de los salarios del presidente Rodrigo Paz y sus ministros, comprometidos en mayo para apoyar programas de salud destinados a personas con cáncer y enfermedades renales. “No conozco los datos específicos, pero sí la voluntad ha sido manifiesta”, afirmó Gálvez al ser consultado sobre la fiscalización de la senadora María Elena…",
-   "fecha": "2026-12-17T20:54:15+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-salda-deudas-espera-fifa-levante-sanciones_1797540800",
-   "titulo": "Blooming salda sus deudas y espera que la FIFA levante las sanciones",
-   "resumen": "La Academia cruceña desembolsó 114.730,05 dólares para cancelar las deudas con los cinco futbolistas extranjeros que habían demandado al club.",
-   "fecha": "2026-12-17T20:53:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/que-tipo-de-proyectos-se-buscan-atraer-con-la-ley-de-inversiones-esto-dice-el-gobierno-MK25589027",
-   "titulo": "¿Qué tipo de proyectos se buscan atraer con la Ley de Inversiones? Esto dice el Gobierno",
-   "resumen": "“Esta ley no busca inversiones por la inversión misma, sino inversiones que se conviertan en empleo, en producción y en bienestar para los bolivianos”, dijo ...",
-   "fecha": "2026-12-17T20:47:28.877910+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/turba-irrumpe-en-un-hospital-para-llevarse-a-un-adolescente-que-trago-droga-senala-la-policia-JK25589536",
-   "titulo": "Turba irrumpe en un hospital para llevarse a un adolescente que tragó droga, señala la Policía",
-   "resumen": "Más de 20 personas ingresaron al Hospital Príncipe de Paz de Puerto Quijarro para retirar a un menor edad que tenía cápsulas de droga en su organismo",
-   "fecha": "2026-12-17T20:47:28.877910+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/guardia-departamental-crucena-gobierno-pondera-la-iniciativa-pero-pide-concertacion-y-respeto-a-las-leyes-NK25589325",
-   "titulo": "Guardia Departamental cruceña: Gobierno pondera la iniciativa, pero pide concertación y respeto a las leyes",
-   "resumen": "“Necesitamos fortalecer nuestra Policía. A la par, se irán desarrollando otras iniciativas, pero ahora es cuando se necesita invertir en ellos”, dijo el voce...",
-   "fecha": "2026-12-17T20:47:28.877910+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/imagenes-asi-quedo-la-cybertruck-del-empresario-rafael-paz-tras-el-ataque-armado-BK25587402",
-   "titulo": "Imágenes: Así quedó la cybertruck del empresario Rafael Paz tras el ataque armado",
-   "resumen": "El vehículo recibió 13 disparos, tanto en las llantas como en los vidrios, según el informe de la Fiscalía",
-   "fecha": "2026-12-17T20:47:28.877910+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/cuatro-creditos-que-trata-el-senado-ascienden-a-us-955-millones-y-tendran-dos-destinos-especificos-dice-ministro-HK25588429",
-   "titulo": "Cuatro créditos que trata el Senado ascienden a $us 955 millones y tendrán dos destinos específicos, dice ministro",
-   "resumen": "El ministro de Economía señaló que se apunta a fortalecer las reservas internacionales netas y contar con los recursos para pagar todos los proyectos de inve...",
-   "fecha": "2026-12-17T20:47:28.877910+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/el-presidente-del-tigre-quiere-jugar-en-el-alto-ante-rivadavia-por-copa-libertadores-AK25588877",
-   "titulo": "El presidente del Tigre quiere jugar en El Alto ante Rivadavia por Copa Libertadores",
-   "resumen": "El presidente de The Strongest, Daniel Terrazas, pretende llevar a Independiente Rivadavia a El Alto para el encuentro de vuelta por la segunda fase de la Copa Libertadores. El dirigente confía en que su equipo puede alcanzar la fase de grupos de la máxima competencia de clubes del continente. “Esta...",
-   "fecha": "2026-12-17T20:47:28.877910+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/florentin-es-citado-por-tribunal-de-la-fbf-por-denuncia-del-defensor-velasco-HK25586890",
-   "titulo": "Florentín es citado por Tribunal de la FBF por denuncia del defensor Velasco",
-   "resumen": "El Tribunal de Disciplina Deportiva (TDD) de la Federación Boliviana de Fútbol (FBF) le abrió un “proceso sumario deportivo” al entrenador Gustavo Florentín por la denuncia interpuesta por el jugador Marco Velasco por supuesta agresión. El profesional paraguayo deberá declarar el miércoles 23 de dic...",
-   "fecha": "2026-12-17T20:47:28.877910+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/gobierno-entrega-sistema-de-agua-potable-para-975-familias-de-coroico-con-inversion-de-bs-222-millones/",
-   "titulo": "Gobierno entrega sistema de agua potable para 975 familias de Coroico con inversión de Bs 22,2 millones",
-   "resumen": "Coroico, 17 de diciembre de 2026 (ABI).– El presidente Rodrigo Paz y el ministro de Producción Sostenible, Medio Ambiente y Agua, Óscar Mario Justiniano, entregaron este jueves el proyecto de construcción del Sistema de Agua Potable en el municipio de Coroico, departamento de La Paz, que cuenta con una inversión superior a Bs 22,2 millones […] La entrada Gobierno entrega sistema de agua potable para 975 familias de Coroico con inversión de Bs…",
-   "fecha": "2026-12-17T20:41:25+00:00",
-   "medio": "ABI"
   }
  ]
 }
