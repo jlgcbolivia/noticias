@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T01:57:56.454390+00:00",
+ "actualizado": "2026-12-19T02:50:23.791092+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/cuba-sigue-apostando-por-el-dialogo-con-eeuu-pese-a-la-posibilidad-de-agresion-militar-PB25605390",
+   "titulo": "Cuba sigue apostando por el \"diálogo\" con EEUU pese a la \"posibilidad de agresión militar\"",
+   "resumen": "Varios medios estadounidenses han publicado informaciones basadas en fuentes anónimas supuestamente vinculadas a la Administración Trump, que se refieren a p...",
+   "fecha": "2026-12-19T02:50:23.791092+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/a-una-semana-de-navidad-bolivia-celebra-con-un-concierto-desfile-y-otras-actividades-AA25614675",
+   "titulo": "A una semana de Navidad, Bolivia celebra con un concierto, desfile y otras actividades",
+   "resumen": "Cientos de familias participaron este viernes en actividades navideñas en La Paz, Cochabamba y Santa Cruz, donde conciertos, desfiles y decoraciones llenaron...",
+   "fecha": "2026-12-19T02:50:23.791092+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/victimas-epstein-demandan-departamento-justicia-anulacion-veto-trump_1797648180",
+   "titulo": "Víctimas de Epstein demandan al Departamento de Justicia tras anulación del veto de Trump",
+   "resumen": "Las demandas, presentadas en tribunales federales de Nueva York y Washington, denuncian que el Departamento de Justicia divulgó documentos que permitían identificar a algunas víctimas mientras mantenía bajo reserva información sobre personas vinculadas a Epstein.",
+   "fecha": "2026-12-19T02:43:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/incremento-salarial-ministro-de-trabajo-estima-iniciar-las-negociaciones-en-enero-economia-recomienda-no-aplicar-la-medida/?utm_source=rss&utm_medium=rss&utm_campaign=incremento-salarial-ministro-de-trabajo-estima-iniciar-las-negociaciones-en-enero-economia-recomienda-no-aplicar-la-medida",
+   "titulo": "Incremento salarial: Ministro de Trabajo estima iniciar las negociaciones en enero; Economía recomienda no aplicar la medida",
+   "resumen": "El ministro de Trabajo, Pablo Camacho, anunció que las negociaciones respecto al incremento salarial iniciarían en enero del 2027, tanto con los trabajadores como los empresarios para “ponernos de acuerdo… The post Incremento salarial: Ministro de Trabajo estima iniciar las negociaciones en enero; Economía recomienda no aplicar la medida first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-19T02:31:01+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/frases-sobresalientes-entrega-patuju-bronce_1797645968",
+   "titulo": "\"Cuando muchos pensaron que nos íbamos a detener, nosotros encontramos razones para seguir\", esta y otras 7 frases durante la entrega del Patujú de Bronce",
+   "resumen": "Klaus Ferking, presidente de la CAO y en representación del sector productivo, destacó en una de las líneas de su discurso que a pesar de haber sido un año difícil, los agricultores cumplieron con el país.",
+   "fecha": "2026-12-19T02:06:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/maribel-condori-periodista-de-abi-recibe-reconocimiento-en-premio-de-periodismo-economico/",
+   "titulo": "Maribel Condori, periodista de ABI, recibe reconocimiento en premio de periodismo económico",
+   "resumen": "Santa Cruz, 18 de diciembre de 2026 (ABI).– La periodista de la Agencia Boliviana de Información (ABI), Maribel Condori Monrroy, obtuvo el segundo lugar con su reportaje “El crédito después del desembolso: historias de productores que apostaron por crecer”, en la categoría “El crédito: acceso y oportunidades de desarrollo económico y social” de la sexta […] La entrada Maribel Condori, periodista de ABI, recibe reconocimiento en premio de…",
+   "fecha": "2026-12-19T02:06:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/gobierno-perfila-en-enero-analisis-tripartito-al-posible-incremento-salarial/",
+   "titulo": "Gobierno perfila en enero análisis tripartito al posible incremento salarial",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El Gobierno podría comenzar en enero el análisis de un posible incremento salarial. A diferencia de gestiones anteriores, el debate podría desarrollarse con la participación de los trabajadores y el empresariado privado. El ministro de Economía y Finanzas Públicas, Christian Morales, consideró que el tema amerita ser […] La entrada Gobierno perfila en enero análisis tripartito al posible incremento…",
+   "fecha": "2026-12-19T02:05:37+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/revilla-entrega-semillas-de-alfalfa-y-cajas-apicolas-a-municipios-de-la-paz-y-proyecta-mayor-inversion-para-2027/",
+   "titulo": "Revilla entrega semillas de alfalfa y cajas apícolas a municipios de La Paz y proyecta mayor inversión para 2027",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El gobernador de La Paz, Luis Revilla, entregó este viernes 840 cajas de producción apícola y 4.200 kilos de semillas de alfalfa destinados a ocho municipios del departamento, en beneficio de aproximadamente mil familias productoras. Durante el acto de entrega a los municipios de Ancoraimes, Chua Cocani, […] La entrada Revilla entrega semillas de alfalfa y cajas apícolas a municipios de La Paz y proyecta…",
+   "fecha": "2026-12-19T02:03:07+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/donald-trump-dijo-que-sucedera-algo-muy-trascendental-en-cuba-en-menos-de-dos-anos-van-a-caer/",
+   "titulo": "Donald Trump dijo que sucederá algo “muy trascendental” en Cuba en menos de dos años: “Van a caer”",
+   "resumen": "El mandatario estadounidense anticipó que un episodio “positivo” para los cubanos podría producirse antes de los próximos 24 meses. “No quiero seguir hablando ahora mismo de derrocar un régimen ni a nadie más, pero no tendrán más remedio que caer”, aseguró",
+   "fecha": "2026-12-19T02:00:00+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/ministro-estima-iniciar-las-negociaciones-por-el-incremento-salarial-a-partir-de-enero-CA25614503",
    "titulo": "Ministro estima iniciar las negociaciones por el incremento salarial a partir de enero",
@@ -41,6 +104,13 @@
    "resumen": "Gabriel Villamil, jugador habitualmente convocado a la selección boliviana, tuvo palabras de elogio hacia el entrenador de la Verde, Óscar Villegas, quien fue criticado debido a los últimos resultados negativos después de haber estado cerca del Mundial 2026. “Es buena la relación con Óscar, hemos pa...",
    "fecha": "2026-12-19T01:57:56.454390+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/san-ignacio-asesinato-joven-alertan-amenazas-estudiantes_1797645319",
+   "titulo": "San Ignacio: tras el asesinato de un joven, alertan sobre amenazas a estudiantes",
+   "resumen": "Una denuncia de pobladores advierte sobre presuntas amenazas dirigidas a estudiantes y el posible reclutamiento de jóvenes por organizaciones criminales en San Ignacio",
+   "fecha": "2026-12-19T01:55:19+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/salud-y-bienestar/cirugia-tratamiento-reduccion-peso-logra-pacientes-obesidad_1797644848",
@@ -244,6 +314,13 @@
    "resumen": "El Gobierno aprobó el Decreto Supremo 5792, que modifica el Decreto Supremo 5716 e incorpora un mecanismo para actualizar los componentes de la estructura de costos del precio regulado del… The post Gobierno modifica el Decreto 5716 e incorpora mecanismo para actualizar el precio del diésel first appeared on Oxígeno Digital .",
    "fecha": "2026-12-19T00:27:03+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/tierra-no-espera-futuro-no-construye-excusas-frases-productores-personajes-ano_1797639915",
+   "titulo": "Bajo la premisa de que \"el futuro no se construye con excusas\", los productores recibieron el galardón del Personaje del Año",
+   "resumen": "La ceremonia que tuvo lugar en el Hotel Novotel reunió a autoridades y representantes del sector productivo.",
+   "fecha": "2026-12-19T00:25:15+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/consejo-contra-la-trata-y-trafico-de-personas-avanza-en-estrategia-de-prevencion-y-sensibilizacion/",
@@ -3436,83 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-17T20:11:05+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/ley-1798-bolivia-marca-hito-proteccion-ninez-adolescencia-calle/202612171610451000642.html",
-   "titulo": "Ley 1798: Bolivia marca un hito en la protección de la niñez y adolescencia en la calle",
-   "resumen": "Después de 16 años de espera, Bolivia marca un hito en la protección de los derechos de la niñez y adolescencia con el lanzamiento oficial de la Ley N.º 1798 de Prevención y Atención Intersectorial a Niñas, Niños y Adolescentes en Situación de...",
-   "fecha": "2026-12-17T20:10:45+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/brasil-ratifica-trabajo-conjunto-con-bolivia-para-combatir-a-organizaciones-delictivas/",
-   "titulo": "Brasil ratifica trabajo conjunto con Bolivia para combatir a organizaciones delictivas",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – El embajador de Brasil en Bolivia, Luis Henrique Sobreira, ratificó este jueves que la Policía Federal de su país trabajará de manera conjunta con la Policía Boliviana para hacer frente a las organizaciones criminales que generan zozobra y temor en las poblaciones fronterizas de ambos países. […] La entrada Brasil ratifica trabajo conjunto con Bolivia para combatir a organizaciones delictivas se publicó…",
-   "fecha": "2026-12-17T20:09:40+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/la-sec-ordeno-a-seis-promotores-de-cryptofx-pagar-usd-74-millones-por-un-fraude-que-afecto-a-miles-de-inversionistas-latinos/",
-   "titulo": "La SEC ordenó a seis promotores de CryptoFX pagar USD 7,4 millones por un fraude que afectó a miles de inversionistas latinos",
-   "resumen": "El tribunal federal de Texas dictó fallos contra los acusados, pero todavía no informó cuándo ni cuánto recibirán las víctimas del esquema basado en criptomonedas y divisas",
-   "fecha": "2026-12-17T20:05:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-jueves-17-de-diciembre-de-2026%f0%9f%94%b4/",
-   "titulo": "🔴 EN VIVO: Jueves 17 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Jueves 17 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-17T20:05:15+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/deslizamiento-deja-13-muertos-huancavelica-peru",
-   "titulo": "Deslizamiento deja 13 muertos en Huancavelica, Perú",
-   "resumen": "Al menos 13 personas murieron, decenas de familias se vieron afectadas por un deslizamiento de lodo en la región de Huancavelica, en los Andes centrales de Perú, informaron este jueves las autoridades. Los primeros reportes señalan que el alud, que ocurrió la noche del miércoles tras varios días de fuertes lluvias, dejó además 12 heridos (siete de ellos de gravedad) y cuatro desaparecidos. El deslizamiento destruyó 23 viviendas y afectó a otras…",
-   "fecha": "2026-12-17T20:04:56+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/hallan-casi-270-paquetes-de-droga-ocultos-entre-botellas-para-reciclaje-en-santa-cruz/",
-   "titulo": "Hallan casi 270 paquetes de droga ocultos entre botellas para reciclaje en Santa Cruz",
-   "resumen": "Santa Cruz, 17 de diciembre de 2026 (ABI). – Efectivos de la Unidad Móvil de Patrullaje Rural (Umopar) descubrieron un cargamento de 269 paquetes de marihuana que estaban camuflados entre botellas destinadas al reciclaje, en un camión Nissan Cóndor que circulaba por Puerto Quijarro, Santa Cruz. El hallazgo fue posible durante un operativo de control […] La entrada Hallan casi 270 paquetes de droga ocultos entre botellas para reciclaje en Santa…",
-   "fecha": "2026-12-17T20:00:34+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/bolivia-proyecta-mayor-contraccion-economica-2020-fepc-plantea-6-reformas-2027/202612171600231000640.html",
-   "titulo": "Bolivia proyecta su mayor contracción económica desde 2020;la FEPC plantea 6 reformas para 2027",
-   "resumen": "Pese a este escenario, se prevé que las exportaciones nacionales alcanzarían un récord histórico de USD 14.312 millones, con un crecimiento del 47,53 % respecto a 2025.",
-   "fecha": "2026-12-17T20:00:23+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/aprueban-grande-proyecto-ley-eleccion-fiscal-general_1797537579",
-   "titulo": "Aprueban en grande el proyecto de ley para la elección del Fiscal General",
-   "resumen": "El diputado Manolo Rojas, miembro de la Comisión de Justicia Plural que analizó previamente la norma, explicó que la propuesta busca consolidar una ley permanente para cada designación y establecer etapas, requisitos, plazos y garantías para seleccionar a una autoridad idónea",
-   "fecha": "2026-12-17T19:59:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-vuelve-a-defender-los-creditos-y-responde-a-sus-detractores-vean-pues-para-esto-es-la-plata-para-obras/?utm_source=rss&utm_medium=rss&utm_campaign=paz-vuelve-a-defender-los-creditos-y-responde-a-sus-detractores-vean-pues-para-esto-es-la-plata-para-obras",
-   "titulo": "Paz vuelve a defender los créditos y responde a sus detractores: “Vean pues, para esto es la plata, para obras”",
-   "resumen": "En un acto en Coroico, el presidente del Estado, Rodrigo Paz, volvió a defender los créditos internacionales obtenidos por su Gobierno y afirmó que son usados para “obras que tienen… The post Paz vuelve a defender los créditos y responde a sus detractores: “Vean pues, para esto es la plata, para obras” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T19:55:48+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/israel-dio-detalles-del-error-en-un-ataque-que-causo-la-muerte-de-cuatro-cascos-azules-en-siria/",
-   "titulo": "Israel dio detalles del error en un ataque que causó la muerte de cuatro cascos azules en Siria",
-   "resumen": "Oficiales militares explicaron que el disparo pasó por encima de la cresta a la que apuntaba y cayó sobre un puesto de la ONU marcado en sus sistemas. El ejército ya había reconocido ataques por error contra personal del organismo en Líbano y Gaza",
-   "fecha": "2026-12-17T19:51:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/diputados-aprueba-en-grande-el-proyecto-de-ley-para-la-eleccion-del-fiscal-general/",
-   "titulo": "Diputados aprueba en grande el proyecto de ley para la elección del Fiscal General",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– Con más de dos tercios de los votos, la Cámara de Diputados aprobó este jueves, en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fiscal General del Estado. “Queda aprobado el proyecto de ley en su estación en grande”, […] La entrada Diputados aprueba en grande el proyecto de ley para la elección del Fiscal General se publicó primero en ABI .",
-   "fecha": "2026-12-17T19:51:28+00:00",
-   "medio": "ABI"
   }
  ]
 }
