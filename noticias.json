@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T06:55:39.035226+00:00",
+ "actualizado": "2026-12-19T07:51:49.958422+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/luigi-mangione-de-una-vida-de-privilegios-a-ser-condenado-por-el-asesinato-de-un-ceo/",
+   "titulo": "Luigi Mangione: de una vida de privilegios a ser condenado por el asesinato de un CEO",
+   "resumen": "Pese a haber evitado la pena de muerte en enero y la cadena perpetua el viernes en el proceso federal, el joven de 28 años afronta otro juicio ante la Justicia del estado de Nueva York",
+   "fecha": "2026-12-19T07:20:58+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/resultados-de-mega-millions-todos-los-numeros-ganadores-del-18-de-diciembre-de-2026/",
    "titulo": "Resultados de Mega Millions: todos los números ganadores del 18 de diciembre de 2026",
@@ -3506,13 +3513,6 @@
    "resumen": "La UGRyAD de la Gobernación informó que el municipio más golpeado con las recientes lluvias fue Puerto Villarroel, en la región del Trópico.",
    "fecha": "2026-12-17T20:29:18+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/presidente-paz-entrega-obras-titulos-y-compromete-mas-de-bs-11-millones-para-los-yungas/",
-   "titulo": "Presidente Paz entrega obras, títulos y compromete más de Bs 11 millones para Los Yungas",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz Pereira encabezó este jueves una jornada de entregas y acuerdos en la localidad de Mururata (Coroico), donde inauguró un centro de salud, otorgó títulos de propiedad y concretó convenios por más de 11 millones de bolivianos para proyectos y de infraestructura en la […] La entrada Presidente Paz entrega obras, títulos y compromete más de Bs 11 millones para Los Yungas se publicó…",
-   "fecha": "2026-12-17T20:29:01+00:00",
-   "medio": "ABI"
   }
  ]
 }
