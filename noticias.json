@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T01:02:03.169289+00:00",
+ "actualizado": "2026-12-19T01:57:56.454390+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/ministro-estima-iniciar-las-negociaciones-por-el-incremento-salarial-a-partir-de-enero-CA25614503",
+   "titulo": "Ministro estima iniciar las negociaciones por el incremento salarial a partir de enero",
+   "resumen": "“La idea es poder conversar entre todos, trabajadores y empleadores. Este es el momento de ponernos de acuerdo y poder avanzar”, sostuvo el ministro de Traba...",
+   "fecha": "2026-12-19T01:57:56.454390+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos-HA25614434",
+   "titulo": "Trump asegura que algo “muy dramático” ocurrirá en Cuba antes de dos años",
+   "resumen": "“No quiero estar hablando de derrocar un régimen ni a nadie más en este momento, pero hay algunos que van a caer. No van a tener más opción que caer”, señaló...",
+   "fecha": "2026-12-19T01:57:56.454390+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-enfila-promulgacion-de-norma-que-permite-liberar-bs-222-millones-en-favor-de-las-gobernaciones-GA25614376",
+   "titulo": "Paz enfila promulgación de norma que permite liberar Bs 222 millones en favor de las gobernaciones",
+   "resumen": "“Cumplimos el compromiso con las gobernaciones”, sostuvo el presidente a través de sus redes sociales. “A partir de 2027, estos gastos serán responsabilidad ...",
+   "fecha": "2026-12-19T01:57:56.454390+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/siento-que-le-tenemos-un-carino-especial-por-oscar-la-confesion-de-gabriel-villamil-sobre-villegas-GA25614471",
+   "titulo": "“Siento que le tenemos un cariño especial por Óscar”, la confesión de Gabriel Villamil sobre Villegas",
+   "resumen": "Gabriel Villamil, jugador habitualmente convocado a la selección boliviana, tuvo palabras de elogio hacia el entrenador de la Verde, Óscar Villegas, quien fue criticado debido a los últimos resultados negativos después de haber estado cerca del Mundial 2026. “Es buena la relación con Óscar, hemos pa...",
+   "fecha": "2026-12-19T01:57:56.454390+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/salud-y-bienestar/cirugia-tratamiento-reduccion-peso-logra-pacientes-obesidad_1797644848",
+   "titulo": "La cirugía: el tratamiento que más reducción de peso logra en pacientes con obesidad",
+   "resumen": "Los pacientes que tuvieron una intervención de bypass gástrico redujeron su peso corporal en un 31%; los que se sometieron una gastrectomía en manga un 25%, y los que tomaron el medicamento tirzepatida un 15%.",
+   "fecha": "2026-12-19T01:49:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/segundo-desembolso-fmi-us-211-millones-llegara-bolivia-proxima-semana_1797644452",
+   "titulo": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
+   "resumen": "El presidente del BCB manifestó que estos fondos estarán destinados al fortalecimiento de las reservas internacionales y anticipó que su ingreso permitirá incrementar los activos externos",
+   "fecha": "2026-12-19T01:40:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/hijo-mayor-maradona-llega-argentina-asistir-lectura-veredicto-juicio_1797644111",
+   "titulo": "Hijo mayor de Maradona llega a Argentina para asistir a lectura del veredicto del juicio",
+   "resumen": "Tras dos meses de deliberación, el Tribunal Oral en lo Criminal (TOC) N.º 7 de San Isidro, Buenos Aires, dará a conocer el veredicto sobre seis acusados por la muerte de Maradona.",
+   "fecha": "2026-12-19T01:35:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/se-consideraba-el-moises-de-la-nueva-era-y-estafo-a-creyentes-un-pastor-fue-arrestado-por-desviar-usd-2-millones-para-pagar-su-vida-de-lujos/",
+   "titulo": "Se consideraba el “Moisés de la Nueva Era” y estafó a creyentes: un pastor fue arrestado por desviar USD 2 millones para pagar su vida de lujos",
+   "resumen": "El presunto líder religioso exigía aportes semanales a integrantes que vivían con escasos recursos, mientras el dinero terminaba en alquileres millonarios, vehículos Tesla, hoteles en Las Vegas y restaurantes caros",
+   "fecha": "2026-12-19T01:25:24+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/morales-ya-piensa-en-las-proximas-elecciones-y-llama-a-recuperar-la-patria-con-o-sin-evo/?utm_source=rss&utm_medium=rss&utm_campaign=morales-ya-piensa-en-las-proximas-elecciones-y-llama-a-recuperar-la-patria-con-o-sin-evo",
+   "titulo": "Morales ya piensa en las próximas elecciones y llama a recuperar la patria “con o sin Evo”",
+   "resumen": "El expresidente Evo Morales ya piensa en las próximas elecciones – programadas para el 2030- y llamó a sus seguidores a prepararse para “recuperar la patria” ya sea “con o… The post Morales ya piensa en las próximas elecciones y llama a recuperar la patria “con o sin Evo” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-19T01:17:53+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/magistratura-proyecta-cooperacion-con-el-pnud-para-impulsar-la-reforma-de-la-justicia/",
+   "titulo": "Magistratura proyecta cooperación con el PNUD para impulsar la reforma de la justicia",
+   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – La consejera de la Magistratura, Gabriela Araoz, sostuvo este viernes una reunión con el representante residente a. i. del Programa de las Naciones Unidas para el Desarrollo (PNUD) en Bolivia, Martín Santiago Herrero, con el propósito de establecer líneas de cooperación internacional que contribuyan a impulsar […] La entrada Magistratura proyecta cooperación con el PNUD para impulsar la reforma de la…",
+   "fecha": "2026-12-19T01:15:18+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/autoridades-bolivia-chile-analizan-propuestas-fortalecer-control-vehicular-fronterizo/202612182111171000711.html",
+   "titulo": "Autoridades de Bolivia y Chile analizan propuestas para fortalecer el control vehicular y fronterizo",
+   "resumen": "En la segunda jornada de trabajo en La Paz, autoridades de Bolivia y Chile abordaron propuestas estratégicas para fortalecer el control vehicular, reforzar la seguridad fronteriza y consolidar mecanismos de cooperación contra el crimen organizado...",
+   "fecha": "2026-12-19T01:11:17+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/bcb-reforzara-campana-mercados-transporte-garantizar-aceptacion-billetes-serie-b_1797642426",
+   "titulo": "BCB reforzará campaña en mercados y transporte para garantizar la aceptación de billetes de la serie B",
+   "resumen": "El titular del BCB exhortó a las comerciantes y gremialistas a aceptar los billetes de la serie B y confiar en su validez, ante las dudas que persisten en algunos sectores por el temor a tener dificultades para utilizarlos o cambiarlos en las entidades financieras.",
+   "fecha": "2026-12-19T01:07:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/que-va-diciembre-fiscalia-cochabamba-recibio-72-denuncias-vaciado-cuentas/202612182104541000709.html",
+   "titulo": "En lo que va de diciembre, Fiscalía de Cochabamba recibió 72 denuncias por vaciado de cuentas",
+   "resumen": "Entre el 1 y el 16 de diciembre, la Unidad de Análisis del Ministerio Público de Cochabamba recibió 72 denuncias por el delito de apropiación indebida de fondos financieros, relacionadas con el vaciado de cuentas bancarias. Con estos nuevos...",
+   "fecha": "2026-12-19T01:04:54+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/condenan-prision-7-bomberos-funcionarios-forestales-incendios-dejaron-130-muertos-chile-2024_1797642192",
+   "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile",
+   "resumen": "Un tribunal chileno condenó este viernes a siete exbomberos y funcionarios forestales a entre 20 y 38 años de prisión por provocar incendios masivos que causaron la muerte de 138 personas en febrero de 2024.",
+   "fecha": "2026-12-19T01:03:12+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/el-presidente-de-la-cni-pide-un-pais-libre-de-bloqueos-tras-la-promulgacion-de-la-ley-de-inversiones-EA25611360",
    "titulo": "El presidente de la CNI pide un “país libre de bloqueos” tras la promulgación de la Ley de Inversiones",
@@ -78,6 +176,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.opinion.com.bo/pais/dos-guacamayos-fueron-rescatados-oruro-recuperan-bioparque/202612182100181000707.html",
+   "titulo": "Dos guacamayos fueron rescatados en Oruro y se recuperan en el Bioparque",
+   "resumen": "Dos guacamayos fueron rescatados en Oruro y, desde la noche del miércoles, se encuentran en proceso de recuperación en el Bioparque Municipal, para luego ser liberados en su hábitat natural, en el oriente boliviano. Efectivos de la Fuerza...",
+   "fecha": "2026-12-19T01:00:18+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/alto-rompe-record-temperatura-224-centigrados/202612182055201000705.html",
    "titulo": "El Alto rompe récord de temperatura con 22,4° centígrados",
    "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que la ciudad de El Alto rompió un récord histórico de calor, con 22,4 grados centígrados, este pasado jueves, 17 de diciembre. Además, se ha roto un récord en...",
@@ -97,6 +202,13 @@
    "resumen": "El secretario ejecutivo de la Central Obrera Boliviana (COB), Mario Argollo, informó que en una reunión ampliada se determinó convocar a un cabildo nacional para “tomar decisiones” ante la falta… The post La COB anuncia ampliado nacional por la falta de repuestas del Gobierno y en rechazo a modificar la Constitución first appeared on Oxígeno Digital .",
    "fecha": "2026-12-19T00:49:38+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/audiencia-jueza-anez-sera-este-sabado-fiscalia-pedira-detencion-palmasola_1797641214",
+   "titulo": "Audiencia de jueza Áñez será este sábado y la Fiscalía pedirá su detención en Palmasola",
+   "resumen": "La audiencia cautelar fue fijada para este sábado a las 09:00 en el Palacio de Justicia de Santa Cruz. La Fiscalía Anticorrupción sostiene que existen declaraciones testificales e indicios que respaldan la imputación por prevaricato e incumplimiento de deberes",
+   "fecha": "2026-12-19T00:46:54+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/dos-guacamayos-fueron-rescatados-en-oruro-y-se-recuperan-en-el-bioparque/",
@@ -3400,118 +3512,6 @@
    "titulo": "Diputados aprueba en grande el proyecto de ley para la elección del Fiscal General",
    "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– Con más de dos tercios de los votos, la Cámara de Diputados aprobó este jueves, en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fiscal General del Estado. “Queda aprobado el proyecto de ley en su estación en grande”, […] La entrada Diputados aprueba en grande el proyecto de ley para la elección del Fiscal General se publicó primero en ABI .",
    "fecha": "2026-12-17T19:51:28+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/efectos-mineria-agua-vivir-ni-producir-familias-punaca-deben-abastecerse-otras-comunidades/202612171549461000638.html",
-   "titulo": "Puñaca, sin agua para vivir ni producir por los efectos de la minería",
-   "resumen": "Las familias del Ayllu San Agustín de Puñaca, en Oruro, deben trasladarse a otras comunidades e incluso a la ciudad para conseguir agua destinada al consumo, debido al deterioro de sus fuentes hídricas. La situación también afecta sus actividades...",
-   "fecha": "2026-12-17T19:49:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/la-union-europea-endurecio-las-sanciones-contra-rusia-y-apunto-a-sus-atletas-las-criptomonedas-y-el-petroleo/",
-   "titulo": "La Unión Europea endureció las sanciones contra Rusia y apuntó a sus atletas, las criptomonedas y el petróleo",
-   "resumen": "El bloque comunitario incorporó nuevas restricciones financieras y tecnológicas para cerrar los mecanismos que utiliza Moscú para eludir los controles internacionales y sostener su maquinaria de guerra",
-   "fecha": "2026-12-17T19:49:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/paz-anuncia-us-95-millones-para-construir-una-nueva-carretera-entre-santa-barbara-coroico-caranavi/",
-   "titulo": "Paz anuncia $us 95 millones para construir una nueva carretera entre Santa Bárbara – Coroico – Caranavi",
-   "resumen": "Coroico, 17 de diciembre de 2026 (ABI).– El presidente Rodrigo Paz anunció este jueves que el Gobierno aseguró un financiamiento de $us 95 millones para la construcción de una nueva carretera entre Santa Bárbara, Coroico y Caranavi, en el norte del departamento de La Paz, cuyo proceso de supervisión será licitado la próxima semana. “Se […] La entrada Paz anuncia $us 95 millones para construir una nueva carretera entre Santa Bárbara – Coroico –…",
-   "fecha": "2026-12-17T19:49:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tres-jueces-crucenos-eeuu-revoco-visa-declaran-fiscalia_1797536844",
-   "titulo": "Tres jueces cruceños, a los que EEUU revocó la visa, declaran ante la Fiscalía",
-   "resumen": "Los tres se retiraron en libertad y continúan en funciones. En septiembre, el Consejo de la Magistratura ordenó revisar los fallos que emitieron entre 2024 y 2026.",
-   "fecha": "2026-12-17T19:47:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gaceta-oficial-estrena-nueva-plataforma-web-con-normas-digitalizadas-desde-1825-por-sus-70-anos/",
-   "titulo": "Gaceta Oficial estrena nueva plataforma web con normas digitalizadas desde 1825 por sus 70 años",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI). – En su 70 aniversario de vida institucional, la Gaceta Oficial del Estado Plurinacional de Bolivia relanzó su página web con una nueva imagen gráfica, herramientas de búsqueda potenciadas, una navegación más sencilla y el archivo histórico completo desde 1825. “Hoy damos un paso trascendental en este […] La entrada Gaceta Oficial estrena nueva plataforma web con normas digitalizadas desde 1825 por sus 70…",
-   "fecha": "2026-12-17T19:47:06+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/camara-de-diputados-aprueba-en-grande-el-proyecto-de-ley-para-elegir-al-fiscal-general-OK25588446",
-   "titulo": "Cámara de Diputados aprueba en grande el proyecto de ley para elegir al fiscal general",
-   "resumen": "Este proyecto ya pasó por la Cámara de Senadores, por lo que, de aprobarse en la Cámara Baja sin modificaciones, pasará al presidente para su promulgación",
-   "fecha": "2026-12-17T19:45:53.834320+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/jueza-carla-lorena-anez-queda-aprehendida-tras-presentarse-en-la-delcc-senala-fiscal-IK25587780",
-   "titulo": "Jueza Carla Lorena Añez queda aprehendida tras presentarse en la Delcc, señala fiscal",
-   "resumen": "La jueza es investigada por una supuesta orden de liberación del 3 de diciembre en favor de cuatro brasileños, presuntamente vinculados al PCC",
-   "fecha": "2026-12-17T19:45:53.834320+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/la-jueza-del-caso-de-maduro-y-flores-pospone-la-decision-sobre-su-inmunidad-FK25587367",
-   "titulo": "La jueza del caso de Maduro y Flores pospone la decisión sobre su inmunidad",
-   "resumen": "Maduro y Flores permanecen detenidos a la espera de un juicio previsto para el 14 de junio de 2027, en el que afrontarán cargos relacionados con narcotráfico...",
-   "fecha": "2026-12-17T19:45:53.834320+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/toyosa-davosan-celebran-solidaridad-entrega-toyota-raize-0-km_1797536598",
-   "titulo": "Toyosa y Davosan celebran la solidaridad con la entrega de un Toyota Raize 0 km",
-   "resumen": "La iniciativa permitió recaudar fondos destinados a la compra de medicamentos para personas que necesitan asistencia en salud, uniendo el compromiso empresarial con la solidaridad ciudadana",
-   "fecha": "2026-12-17T19:44:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-juez-suspende-el-plazo-de-10-dias-para-apelar-deportaciones-en-estados-unidos-se-mantienen-los-30-dias/",
-   "titulo": "Un juez suspende el plazo de 10 días para apelar deportaciones en Estados Unidos: se mantienen los 30 días",
-   "resumen": "El fallo también bloquea la renuncia automática a argumentos no incluidos en la apelación inicial y el recorte de plazos en procesos disciplinarios contra abogados migratorios",
-   "fecha": "2026-12-17T19:43:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/leo-eguez-fue-sincero-yo-queria-nos-toque-oriente_1797536561",
-   "titulo": "Leo Egüez fue sincero: \"Yo quería que nos toque Oriente\"",
-   "resumen": "El entrenador de Guabirá se mostró contento por el enfrentamiento ante el equipo refinero en la Sudamericana 2027 y anticipó dos partidos de alta intensidad, con estadios llenos en Montero y Santa Cruz.",
-   "fecha": "2026-12-17T19:42:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/efectos-de-la-miner%C3%ADa-sin-agua-para-vivir-ni-producir-las-familias-de-pu%C3%B1aca-deben",
-   "titulo": "Efectos de la minería: Sin agua para vivir ni producir, las familias de Puñaca deben abastecerse en otras comunidades",
-   "resumen": "Sumando Voces Las familias del Ayllu San Agustín de Puñaca, en Oruro, deben trasladarse a otras comunidades e incluso a la ciudad para conseguir agua destinada al consumo, debido al deterioro de sus fuentes hídricas. La situación también afecta sus actividades productivas, ante la pérdida de pastizales y la muerte de animales. Viviana Lima Checa, comunaria de Puñaca, atribuyó estos problemas a la contaminación minera que afecta su territorio…",
-   "fecha": "2026-12-17T19:39:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/compras-aguinaldos-pagos-qr-proteger-dinero-fiestas_1797536368",
-   "titulo": "Compras, aguinaldos y pagos por QR: ¿cómo proteger su dinero durante las fiestas?",
-   "resumen": "Las fiestas de fin de año representan una oportunidad para los ciberdelincuentes. El gerente de Negocios Digitales y Marketing del Banco Ganadero, recomendó adoptar hábitos de verificación antes de confirmar cualquier operación",
-   "fecha": "2026-12-17T19:39:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/luisiana-ejecutara-a-todd-wessinger-el-29-de-enero-por-matar-a-dos-companeros-en-1995/",
-   "titulo": "Luisiana ejecutará a Todd Wessinger el 29 de enero por matar a dos compañeros en 1995",
-   "resumen": "Sus abogados impugnarán la orden ante la Corte Suprema estatal, mientras una demanda federal sobre el gas nitrógeno podría suspender la fecha",
-   "fecha": "2026-12-17T19:38:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/chile-recupera-cuatro-vehiculos-robados-eran-trasladados-bolivia-hay-dos-aprehendidos_1797535907",
-   "titulo": "Chile recupera cuatro vehículos robados que eran trasladados a Bolivia; hay dos aprehendidos",
-   "resumen": "Los aprehendidos son dos jóvenes de 21 y 25 años que ahora enfrentarán el delito de receptación de vehículos en la justicia chilena.",
-   "fecha": "2026-12-17T19:31:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/emiten-alerta-roja-por-riesgo-de-desbordes-en-cochabamba-y-naranja-en-otros-cuatro-departamentos/",
-   "titulo": "Emiten alerta roja por riesgo de desbordes en Cochabamba y naranja en otros cuatro departamentos",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– El riesgo de desbordes de ríos por el incremento de sus niveles motivó la emisión de alertas hidrológicas de prioridad roja para Cochabamba y naranja para Chuquisaca, Santa Cruz, Beni y La Paz, vigentes entre el 18 y el 22 de diciembre, según los avisos hidrológicos 59, […] La entrada Emiten alerta roja por riesgo de desbordes en Cochabamba y naranja en otros cuatro departamentos se publicó primero en ABI .",
-   "fecha": "2026-12-17T19:20:40+00:00",
    "medio": "ABI"
   }
  ]
