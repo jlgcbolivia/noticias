@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T09:43:22.106329+00:00",
+ "actualizado": "2026-12-19T10:40:13.621248+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/artistas-de-nueva-york-abandonan-la-ciudad-por-el-alto-costo-de-vida-y-la-falta-de-vivienda-asequible/",
+   "titulo": "Artistas de Nueva York abandonan la ciudad por el alto costo de vida y la falta de vivienda asequible",
+   "resumen": "Un informe del Center for an Urban Future reveló que la población de artistas residentes en la ciudad cayó 4,4% entre 2019 y 2024, después de quince años de crecimiento sostenido.",
+   "fecha": "2026-12-19T09:42:33+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/luigi-mangione-de-una-vida-de-privilegios-a-ser-condenado-por-el-asesinato-de-un-ceo/",
    "titulo": "Luigi Mangione: de una vida de privilegios a ser condenado por el asesinato de un CEO",
@@ -1049,6 +1056,13 @@
    "resumen": "Desde Potosí, el empresario minero Orlando Careaga denunció que fue víctima de una segunda estafa en una cuenta bancaria. Ante esta situación, cuestionó la respuesta de las entidades bancarias y de la Autoridad de Supervisión del Sistema Financiero (ASFI) y habló de volver al “colchón bank” en lugar de depositar su dinero. “Por segunda vez he sido nuevamente estafado, porque no hay otra palabra”, manifestó Careaga, quien es conocido también por…",
    "fecha": "2026-12-18T20:11:38+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1797624131",
+   "titulo": "Cara a cara",
+   "resumen": "El trepidante ritmo para aprobar leyes acarrea imprecisiones que no pasan desapercibidas. En la Ley de Inversiones perdura el Impuesto a las Grandes Fortunas, algo que es catalogado como desincentivo para los entendidos",
+   "fecha": "2026-12-18T20:02:11+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/bbc/queda-libertad-hombre-estuvo-borde-ejecucion-9-veces-ee-uu_1797624089",
@@ -3499,20 +3513,6 @@
    "resumen": "La Cámara de Diputados aprobó el proyecto de ley que establece el procedimiento para la selección y designación del nuevo Fiscal General del Estado, luego de concluir el tratamiento de sus artículos y disposiciones finales. La normativa fue aprobada con modificaciones y deberá retornar a la Cámara de Senadores para continuar su trámite legislativo.",
    "fecha": "2026-12-17T20:32:45+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797539542",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-17T20:32:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/alerta-roja-cochabamba-11-rios-amenazan-desbordes-tropico-22-diciembre/202612171629181000644.html",
-   "titulo": "Hay alerta roja en Cochabamba; 11 ríos amenazan con desbordes en el Trópico hasta el 22 de diciembre",
-   "resumen": "La UGRyAD de la Gobernación informó que el municipio más golpeado con las recientes lluvias fue Puerto Villarroel, en la región del Trópico.",
-   "fecha": "2026-12-17T20:29:18+00:00",
-   "medio": "Opinión"
   }
  ]
 }
