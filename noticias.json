@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:45:20.338929+00:00",
+ "actualizado": "2026-12-19T14:41:30.369554+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,104 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/economia/el-dolar-se-cotiza-a-bs-1174-este-sabado-y-continua-con-su-tendencia-a-bajar-BA25618191",
+   "titulo": "El dólar se cotiza a Bs 11,74 este sábado y continúa con su tendencia a bajar",
+   "resumen": "Los datos del Banco Central informaron, a través de su página web, que la moneda estadounidense continúa bajando en nuestro país",
+   "fecha": "2026-12-19T14:41:30.369554+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/en-epoca-navidena-haaland-sorprende-a-ninos-vestido-de-papa-noel-para-entregar-regalos-inolvidables-AA25617447",
+   "titulo": "En época navideña: Haaland sorprende a niños vestido de Papá Noel para entregar regalos inolvidables",
+   "resumen": "El jugador dejó por un momento el uniforme deportivo para ponerse el traje rojo de Santa Claus, repartir regalos y protagonizar emotivos encuentros con niños",
+   "fecha": "2026-12-19T14:41:30.369554+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/roger-mariaca-el-fiscal-boliviano-que-acumul%C3%B3-poder-mientras-el-narcotr%C3%A1fico-extend%C3%ADa-sus",
+   "titulo": "Roger Mariaca: el fiscal boliviano que acumuló poder mientras el narcotráfico extendía sus redes",
+   "resumen": "CONNECTAS El 23 de septiembre de 2026, Roger Mariaca, entonces fiscal general del Estado de Bolivia, recibió la Medalla al Mérito Municipal, por el servicio ciudadano profesional, una alta distinción de Santa Cruz de la Sierra, la ciudad más grande de Bolivia. Este acto público escenificaba el poder y el reconocimiento institucional que había alcanzado.",
+   "fecha": "2026-12-19T14:33:19+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/la-amazonia-beniana-recibira-us-10-millones-para-prevenir-incendios-y-recuperar-bosques/",
+   "titulo": "La amazonia beniana recibirá $us 10 millones para prevenir incendios y recuperar bosques",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – La amazonia beniana contará con una inversión de hasta $us 10 millones para fortalecer la prevención de incendios forestales, recuperar ecosistemas y proteger los medios de vida de las familias de Riberalta y Guayaramerín, mediante un acuerdo de donación suscrito por el Gobierno con la Agencia […] La entrada La amazonia beniana recibirá $us 10 millones para prevenir incendios y recuperar bosques se…",
+   "fecha": "2026-12-19T14:33:09+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/frente-a-luigi-mangione-la-viuda-del-ceo-de-unitedhealthcare-dijo-que-su-familia-quedo-destrozada-y-revelo-su-ultimo-mensaje/",
+   "titulo": "Frente a Luigi Mangione, la viuda del CEO de UnitedHealthcare dijo que su familia quedó \"destrozada\" y reveló su último mensaje",
+   "resumen": "Paulette Thompson leyó su declaración entre lágrimas en el tribunal federal de Manhattan, donde el asesino de Brian Thompson recibió una condena de 35 años y cinco meses",
+   "fecha": "2026-12-19T14:33:09+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/soat-puede-cubrir-bs-46-mil-persona-accidentado-fallece-luego-recibir-atencion-medica/202612191024211000697.html",
+   "titulo": "SOAT puede cubrir hasta Bs 46 mil por persona si accidentado fallece luego de recibir atención médica",
+   "resumen": "El seguro contempla hasta Bs 24.000 para gastos médicos y Bs 22.000 por muerte accidental o invalidez total permanente. Las víctimas están protegidas incluso si el conductor está ebrio.",
+   "fecha": "2026-12-19T14:24:21+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/mpuestos-nacionales-actualiza-importes-tributarios-transporte-interdepartamental/202612191022361000718.html",
+   "titulo": "Impuestos Nacionales actualiza importes tributarios para el transporte interdepartamental",
+   "resumen": "El Servicio de Impuestos Nacionales (SIN) actualizó los importes del Impuesto sobre las Utilidades de las Empresas (IUE) para el transporte público interdepartamental, del Impuesto a las Salidas Aéreas al Exterior (ISAE) y de la alícuota máxima...",
+   "fecha": "2026-12-19T14:22:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/acpi-y-aplp-denuncian-agresiones-policiales-contra-periodistas-y-exigen-investigar",
+   "titulo": "ACPI y APLP denuncian agresiones policiales contra periodistas y exigen investigar responsabilidades",
+   "resumen": "La Asociación de Corresponsales de la Prensa Internacional (ACPI) y la Asociación de Periodistas de La Paz (APLP) denunciaron y condenaron las agresiones físicas cometidas por efectivos de la Policía Boliviana contra trabajadores de la prensa durante la cobertura de las movilizaciones de maestros rurales, registradas el viernes 18 de diciembre en la ciudad de La Paz. Según las denuncias, dos asociados de la ACPI fueron víctimas de violencia…",
+   "fecha": "2026-12-19T14:19:14+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/la-faa-evalua-dar-a-la-inteligencia-artificial-tareas-del-control-aereo/",
+   "titulo": "La FAA evalúa dar a la inteligencia artificial tareas del control aéreo",
+   "resumen": "La agencia estadounidense analiza que sistemas automatizados asuman funciones en la gestión de vuelos, aunque sostiene que los controladores humanos seguirán interviniendo y que cualquier avance dependerá de su seguridad",
+   "fecha": "2026-12-19T14:18:14+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/acusacion-formal-caso-harinas-franklin-flores-clan-rios-dos-exministros-iran-juicio/202612191015081000717.html",
+   "titulo": "Acusación formal por caso harinas: Franklin Flores, el clan Ríos y dos exministros irán a juicio",
+   "resumen": "La Fiscalía ha presentado la acusación formal por uno de los hechos de corrupción más sonados del último periodo del MAS: el caso harinas. El exdirigente panificador Rubén Ríos y familiares suyos encabezan la lista, seguidos del exgerente de...",
+   "fecha": "2026-12-19T14:15:08+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-fallo-judicial-prohibe-a-trump-recluir-a-migrantes-en-la-base-de-guantanamo/",
+   "titulo": "Un fallo judicial prohíbe a Trump recluir a migrantes en la base de Guantánamo",
+   "resumen": "Una jueza federal resolvió que la Casa Blanca carece de aval legal para internar a extranjeros en territorio cubano y frenó futuros traslados hacia ese enclave",
+   "fecha": "2026-12-19T13:56:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/impuestos-nacionales-actualiza-importes-tributarios-para-el-transporte-interdepartamental-y-salidas-aereas-al-exterior/",
+   "titulo": "Impuestos Nacionales actualiza importes tributarios para el transporte interdepartamental y salidas aéreas al exterior",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – El Servicio de Impuestos Nacionales (SIN) actualizó los importes del Impuesto sobre las Utilidades de las Empresas (IUE) para el transporte público interdepartamental, del Impuesto a las Salidas Aéreas al Exterior (ISAE) y de la alícuota máxima del Impuesto Especial a los Hidrocarburos y sus Derivados […] La entrada Impuestos Nacionales actualiza importes tributarios para el transporte interdepartamental…",
+   "fecha": "2026-12-19T13:56:23+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-destaca-captura-46-cabecillas-crimen-organizado-respalda-auditar-instituciones_1797688014",
+   "titulo": "Gobierno destaca la captura de 46 cabecillas del crimen organizado y respalda auditar instituciones",
+   "resumen": "El vocero presidencial señaló que la captura de los principales integrantes de organizaciones criminales plantea nuevos desafíos ya que cuando pierden a sus líderes, los mandos medios y bajos pueden entrar en disputas internas e incrementar la violencia.",
+   "fecha": "2026-12-19T13:46:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-planifica-pretemporada-alista-renovacion-plantel-2027_1797687985",
+   "titulo": "Blooming planifica su pretemporada y alista una renovación del plantel para 2027",
+   "resumen": "La Academia cruceña busca comenzar cuanto antes su preparación para el próximo campeonato, previsto para finales de enero. Fabricio Franzhek, secretario general del club, anticipó cambios importantes en el equipo tras una temporada en la que terminó décimo y sin clasificación internacional.",
+   "fecha": "2026-12-19T13:46:25+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/cuatros-alertas-vigentes-por-lluvias-y-posibles-desbordes-afectaran-a-varias-regiones-del-pais-IA25617197",
    "titulo": "Cuatros alertas vigentes por lluvias y posibles desbordes afectarán a varias regiones del país",
    "resumen": "El Senamhi activó alertas de prioridad naranja, roja y amarilla, ante el pronóstico de vientos de hasta 90 kilómetros por hora y el incremento progresivo y r...",
@@ -27,6 +125,13 @@
    "resumen": "La autoridad jurisdiccional es acusada de favorecer a cuatro ciudadanos brasileños que serían parte de la organización criminal del Primer Comando de la Capi...",
    "fecha": "2026-12-19T13:45:20.338929+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/boompark-crece-amplia-segundo-nivel-grande-emocionante-toda-familiaboompark-crece-amplia-segundo-nivel-grande-emocionante-toda-familia_1797687809",
+   "titulo": "BoomPark crece y amplía su segundo nivel: más grande, más emocionante y para toda la familia",
+   "resumen": "La nueva propuesta cuenta con dos grandes áreas pensadas para todas las edades: Área Kids, para niños menores de 7 años, con juegos y actividades acordes a su edad, donde pueden explorar y disfrutar con seguridad; y un Área General para niños desde los 8 años, jóvenes y adultos que quieran saltar, jugar y compartir experiencias llenas de energía",
+   "fecha": "2026-12-19T13:44:33+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/el-cambio-de-uscis-que-podria-dejarte-fuera-de-estados-unidos-por-hasta-10-anos/",
@@ -3407,111 +3512,6 @@
    "titulo": "Bantrab cierra el caso DHK, un capítulo heredado de la administración anterior",
    "resumen": "La resolución de la Corte de Constitucionalidad pone fin en Guatemala a un litigio que nació de una operación de 2013 y llega en el año en que el banco cumple 60 años",
    "fecha": "2026-12-17T22:12:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261217/senado-sanciona-4-leyes-autorizando-prestamos-us-955-millones",
-   "titulo": "El Senado sanciona 4 leyes autorizando préstamos por $us 955 millones",
-   "resumen": "Cuatro créditos por cerca de 1.000 millones de dólares fueron sancionados este jueves por la Cámara de Senadores lo que significa que el Gobierno tiene luz verde para iniciar los trámites que le permitirán recibir ese financiamiento de organismos internacionales. Estos cuatro créditos lograron el visto bueno de la Cámara de Diputados días atrás por lo que la Cámara de Senadores actuaba como instancia revisora. Al haberles dado el visto bueno, el…",
-   "fecha": "2026-12-17T22:12:31+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-nuevo-cargo-agrava-la-situacion-del-joven-acusado-de-matar-a-un-conductor-de-uber-en-fort-lauderdale-el-dia-de-accion-de-gracias/",
-   "titulo": "Un nuevo cargo agrava la situación del joven acusado de matar a un conductor de Uber en Fort Lauderdale el Día de Acción de Gracias",
-   "resumen": "La policía lo señala por robar una pistola horas antes del crimen; la víctima, padre de dos hijos en Cuba, había empezado su turno a las 3 de la madrugada",
-   "fecha": "2026-12-17T22:05:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/despliegan-ocho-brigadas-de-salud-ante-incremento-de-dengue-chikungunya-y-malaria-en-el-norte-paceno/",
-   "titulo": "Despliegan ocho brigadas de salud ante incremento de dengue, chikungunya y malaria en el norte paceño",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– La Gobernación de La Paz desplegó ocho brigadas de salud en el norte paceño para contener el incremento de casos de dengue, chikungunya y malaria, que superan los 2.000 en los municipios de Apolo, Ixiamas, San Buenaventura, Guanay, Teoponte y Mapiri, informó el director del Servicio Departamental […] La entrada Despliegan ocho brigadas de salud ante incremento de dengue, chikungunya y malaria en el norte…",
-   "fecha": "2026-12-17T22:05:11+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/tammy-bruce-dejo-su-cargo-como-embajadora-adjunta-de-estados-unidos-ante-la-onu/",
-   "titulo": "Tammy Bruce dejó su cargo como embajadora adjunta de Estados Unidos ante la ONU",
-   "resumen": "Su salida se produjo después de varias semanas de desacuerdos dentro de la delegación estadounidense, que también tendrá un cambio en su conducción con la próxima partida de Mike Waltz, quien asumirá como portavoz de la Casa Blanca el 1 de enero",
-   "fecha": "2026-12-17T22:00:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/bolivia-cierra-2026-superavit-comercial-us-2-300-millones-luego-tres-anos-deficit_1797544798",
-   "titulo": "Bolivia cierra el 2026 con un superávit comercial de $us 2.300 millones, luego de tres años de déficit",
-   "resumen": "El resultado positivo se alcanzó hasta octubre de 2026, con exportaciones por $us 11.733 millones e importaciones por $us 9.414 millones. El IBCE destaca el aporte del sector exportador y plantea reformas para impulsar la recuperación económica en 2027.",
-   "fecha": "2026-12-17T21:59:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/festival-de-bandas-celebrara-33-anos-de-tradicion-con-homenaje-al-compositor-armando-terceros/",
-   "titulo": "Festival de Bandas celebrará 33 años de tradición con homenaje al compositor Armando Terceros",
-   "resumen": "Santa Cruz, 17 de diciembre de 2026 (ABI).– El Festival de Bandas celebrará su trigésima tercera versión este sábado 19 con un homenaje póstumo al compositor Armando Terceros Rojas, además de la presentación de composiciones inéditas en ritmos tradicionales del oriente boliviano. El encuentro, organizado por la comparsa Crema Camba, se realizará desde las 14:00 […] La entrada Festival de Bandas celebrará 33 años de tradición con homenaje al…",
-   "fecha": "2026-12-17T21:51:49+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-declara-fiscalia-abogado-descarta-haya-cometido-prevaricato_1797544104",
-   "titulo": "Jueza Áñez declara ante la Fiscalía y su abogado descarta que haya cometido prevaricato",
-   "resumen": "La jueza es investigada por haber ordenado la liberación de cuatro brasileños integrantes del PCC, que fueron detenidos en Santa Cruz el 3 de noviembre",
-   "fecha": "2026-12-17T21:48:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/hallan-restos-oseos-ingreso-cementerio-esquilan-grande-colcapirhua",
-   "titulo": "Hallan restos óseos en el ingreso a cementerio de Esquilán Grande, en Colcapirhua",
-   "resumen": "Los policías de la Felcc de Colcapirhua se constituyeron hoy en la zona de Esquilán Grande, en la puerta del cementerio, donde evidenciaron la presencia de un cráneo humano incompleto (solo parte superior), que se encontraba colgado de un árbol de algarrobo sujetado por una fierro. El caso fue remitido al fiscal de turno de Coña Coña, quien dispuso que se realice el levantamiento del resto óseo. El médico forense de turno quien previo análisis…",
-   "fecha": "2026-12-17T21:46:57+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/funcionario-de-la-asamblea-es-enviado-chonchocoro-por-caso-de-feminicidio",
-   "titulo": "Funcionario de la Asamblea es enviado a Chonchocoro por caso de feminicidio",
-   "resumen": "El funcionario del Senado, Alejandro A.A., ha sido enviado a la cárcel de Chonchocoro con detención preventiva, tras haber sido imputado por un feminicidio registrado en la ciudad de La Paz, informó la Fiscalía. El caso se registró el martes, cuando el cuerpo de la víctima, una mujer de 31 años, fue encontrado en la habitación de un hospedaje en la zona Sopocachi. Según las investigaciones, el sujeto estaba con la mujer en una discoteca y luego…",
-   "fecha": "2026-12-17T21:46:54+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senadores-sancionan-y-remiten-al-ejecutivo-paquete-de-cuatro-creditos-por-us-955-millones-a-poco-del-receso-legislativo-ML25590590",
-   "titulo": "Senadores sancionan y remiten al Ejecutivo paquete de cuatro créditos por $us 955 millones a poco del receso legislativo",
-   "resumen": "Los cuatro créditos ya pasaron por la Cámara de Diputados y el Senado por lo que el Gobierno tiene luz verde para contraer esos financiamientos",
-   "fecha": "2026-12-17T21:46:19.686025+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/el-resultado-es-la-quiebra-samuel-critica-al-gobierno-por-presumir-de-una-fortuna-prestada-basada-en-creditos-FL25590306",
-   "titulo": "“El resultado es la quiebra”: Samuel critica al Gobierno por presumir de una “fortuna prestada” basada en créditos",
-   "resumen": "El líder de Unidad Nacional comparó la deuda de Bolivia con hipotecar una casa para vivir de préstamos y lanzó un dardo al presidente Rodrigo Paz",
-   "fecha": "2026-12-17T21:46:19.686025+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/juicio-contra-marset-en-eeuu-fiscalia-preve-convocar-a-testigos-de-bolivia-MK25587920",
-   "titulo": "Juicio contra Marset en EEUU: Fiscalía prevé convocar a testigos de Bolivia",
-   "resumen": "Marset enfrenta cargos por narcoterrorismo, tráfico de cocaína en alta mar y lavado de activos",
-   "fecha": "2026-12-17T21:46:19.686025+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/aprehenden-a-jueza-acusada-de-liberar-a-cuatro-brasilenos-integrantes-del-pcc/?utm_source=rss&utm_medium=rss&utm_campaign=aprehenden-a-jueza-acusada-de-liberar-a-cuatro-brasilenos-integrantes-del-pcc",
-   "titulo": "Aprehenden a jueza acusada de liberar a cuatro brasileños integrantes del PCC",
-   "resumen": "La jueza Carla Lorena Áñez quedó en calidad de aprehendida este jueves, luego de presentarse para brindar su declaración informativa en el marco del proceso abierto por la liberación de… The post Aprehenden a jueza acusada de liberar a cuatro brasileños integrantes del PCC first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-17T21:45:02+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cuales-cuatro-creditos-aprobados-este-jueves-senado_1797543794",
-   "titulo": "¿Cuáles son los cuatro créditos aprobados este jueves por el Senado?",
-   "resumen": "Entre los cuatro créditos, la suma alcanza cerca de los 1.000 millones de dólares. Ahora, el Ejecutivo nacional tiene luz verde para iniciar los trámites para recibir ese financiamiento de organismos internacionales.",
-   "fecha": "2026-12-17T21:43:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/17/un-hombre-corrio-hacia-la-caravana-de-xi-jinping-en-el-g20-para-entregarle-una-carta-y-fue-arrestado/",
-   "titulo": "Un hombre corrió hacia la caravana de Xi Jinping en la cumbre del G20 para entregarle una carta y fue arrestado",
-   "resumen": "Las autoridades habían advertido a los vecinos que no interfirieran el paso de la comitiva, pero el acusado calculó el momento e ingresó a la calle para acercarse al mandatario chino",
-   "fecha": "2026-12-17T21:42:49+00:00",
    "medio": "Infobae"
   }
  ]
