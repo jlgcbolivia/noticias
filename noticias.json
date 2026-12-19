@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:38:58.318734+00:00",
+ "actualizado": "2026-12-19T22:38:58.967076+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,122 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 6,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/aprehenden-al-juez-gutierrez-minutos-despues-de-liberar-a-la-jueza-anez-investigada-por-favorecer-miembros-del-pcc-LD25624258",
+   "titulo": "Aprehenden al juez Gutiérrez minutos después de liberar a la jueza Áñez, investigada por favorecer miembros del PCC",
+   "resumen": "De manera preliminar, se conoce que el juez Álvaro Gutiérrez fue aprehendido por actuar en flagrancia por el delito de prevaricato",
+   "fecha": "2026-12-19T22:38:58.967076+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/jueza-anez-queda-en-libertad-con-medidas-cautelares-tras-la-audiencia-FD25624089",
+   "titulo": "Jueza Áñez queda en libertad con medidas cautelares tras la audiencia",
+   "resumen": "La audiencia se realizó este sábado. El juez Álvaro Gutiérrez determinó que la jueza Áñez se defienda en libertad en el caso donde es investigada por, supues...",
+   "fecha": "2026-12-19T22:38:58.967076+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://otrokanal.com/videos/brujula-streaming-viernes-11-de-diciembre-de-2026/",
+   "titulo": "Brújula Streaming | Viernes 11 de diciembre de 2026",
+   "resumen": "🔴¡En vivo! Brújula Streaming | Viernes 11 de diciembre de 2026 🔵 Brújula Streaming con toda la información y el análisis que necesitas conocer. 🗣️ Comentaremos las noticias más importantes de la semana y los temas que marcan agenda. 📌 Repasaremos el quehacer noticioso más importante.",
+   "fecha": "2026-12-19T22:36:31+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://otrokanal.com/videos/brujula-streaming-jueves-10-de-diciembre-de-2026-2/",
+   "titulo": "Brújula Streaming | Jueves 10 de diciembre de 2026",
+   "resumen": "🔴¡En vivo! Brújula Streaming | Jueves 10 de diciembre de 2026 🔵 Brújula Streaming con toda la información y el análisis que necesitas conocer. 🗣️ Con el abogado Iván Salame analizaremos la Ley de Inversiones, que ya se encuentra en debate en el Legislativo. 📌 Repasaremos el quehacer noticioso más importante.",
+   "fecha": "2026-12-19T22:35:35+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://otrokanal.com/videos/%f0%9f%9f%a3-viernes-de-podcast-con-ramiro-soriano-arce/",
+   "titulo": "🟣 Viernes de podcast con: Ramiro Soriano Arce",
+   "resumen": "🟣 Viernes de podcast con: ▶️ RAMIRO SORIANO ARCE Director de orquesta de coros, compositor y referente de la música en Bolivia 🔵 Luego viene Brújula Streaming",
+   "fecha": "2026-12-19T22:33:55+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://otrokanal.com/videos/edicion-especial-en-otro-kanal-2/",
+   "titulo": "¡EDICIÓN ESPECIAL EN OTRO KANAL!",
+   "resumen": "🟣 ¡EDICIÓN ESPECIAL EN OTRO KANAL! EVALUACIÓN DEL 2026: EL CAMBIO QUE NO FUE Este jueves 17 de diciembre, reunimos al equipo de periodistas y analistas de Otro Kanal en un programa conjunto de cierre para hacer el balance definitivo de lo que marcó a Bolivia este 2026: las promesas, los giros pendientes y lo que realmente dejó el año. ✳️ NOS ACOMPAÑAN EN VIVO: ✅ Eduardo Pando Solares ✅ Andrés Gómez Vela ✅ Shirley Gutierrez ✅ Mery Vaca ✅ Raúl…",
+   "fecha": "2026-12-19T22:32:37+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://otrokanal.com/videos/presupuesto-e-impuesto-a-las-grandes-fortunas/",
+   "titulo": "PRESUPUESTO E IMPUESTO A LAS GRANDES FORTUNAS",
+   "resumen": "🟣 Este miércoles 16 de diciembre en Sin Maquillaje con Mery Vaca: PRESUPUESTO E IMPUESTO A LAS GRANDES FORTUNAS La agenda económica se impone esta semana. Y nosotros queremos darle una mirada desde el punto de vista económico y social. 🎙️INVITADOS: ➡️ JAIME CORONADO, Economista ➡️ LOURDES MONTERO, Directora País de Oxfam en Bolivia",
+   "fecha": "2026-12-19T22:30:32+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://otrokanal.com/videos/la-deficiente-conectividad-e-infraestructura-logistica-de-bolivia/",
+   "titulo": "LA DEFICIENTE CONECTIVIDAD E INFRAESTRUCTURA LOGÍSTICA DE BOLIVIA",
+   "resumen": "Martes 15 de diciembre en Sin Maquillaje con Mery Vaca: LA DEFICIENTE CONECTIVIDAD E INFRAESTRUCTURA LOGÍSTICA DE BOLIVIA En el marco de Urupabol, los gobiernos decidieron impulsar corredores biocéanicos y la Hidrovía Paraguay-Paraná. Más allá de los anuncios, ¿cómo está la conectividad física de Bolivia? ¿Tiene por dónde sacar sus exportaciones más allá de los puertos chilenos? ¿O estamos al margen? ¿Por qué? 🎙️INVITADOS: ➡️ MANUEL CONTRERAS,…",
+   "fecha": "2026-12-19T22:28:13+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/patricio-pato-rodriguez-anticipa-salida-batallini-despide-bolivar_1797719148",
+   "titulo": "Patricio 'Pato' Rodríguez anticipa su salida y Batallini se despide de Bolívar",
+   "resumen": "La Academia paceña comienza a registrar sus primeras salidas tras perder el título de la temporada. Ambos futbolistas anunciaron su alejamiento a través de sus redes sociales.",
+   "fecha": "2026-12-19T22:25:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/sancionan-ley-que-amplia-alivio-tributario-junio-2027/202612191811551000737.html",
+   "titulo": "Sancionan ley que amplía el alivio tributario hasta junio de 2027",
+   "resumen": "La Asamblea Legislativa Plurinacional sancionó la ley que amplía por seis meses el plazo del programa de alivio tributario establecido en la Ley 1733. Tras ser aprobada el viernes por la noche en el Senado, la Cámara de Diputados dio el...",
+   "fecha": "2026-12-19T22:11:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/gobernacion-de-la-paz-traslada-a-una-jaguar-con-anemia-severa-a-senda-verde/",
+   "titulo": "Gobernación de La Paz traslada a una jaguar con anemia severa a Senda Verde",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – Una jaguar hembra prejuvenil, procedente de Santa Cruz y con un diagnóstico de anemia severa, fue trasladada por la Gobernación de La Paz al Centro de Custodia de Fauna Silvestre Senda Verde, en el municipio de Coroico, donde continuará su proceso de recuperación. El felino arribó […] La entrada Gobernación de La Paz traslada a una jaguar con anemia severa a Senda Verde se publicó primero en ABI .",
+   "fecha": "2026-12-19T22:05:51+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/bolivia-es-mujer-paz-anuncia-el-fortalecimiento-del-papel-productivo-de-las-mujeres-tras-encuentro-sobre-gestion-del-agua/",
+   "titulo": "“Bolivia es mujer”: Paz anuncia el fortalecimiento del papel productivo de las mujeres tras encuentro sobre gestión del agua",
+   "resumen": "Comarapa, Santa Cruz, 19 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz anunció este sábado que las conclusiones del encuentro interdepartamental “Mujeres que Transforman la Gestión del Agua” serán tomadas en cuenta para fortalecer el rol productivo de las mujeres en el país. Durante su participación virtual, el mandatario afirmó que “Bolivia es […] La entrada “Bolivia es mujer”: Paz anuncia el fortalecimiento del papel productivo de…",
+   "fecha": "2026-12-19T22:02:53+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/juez-dispone-libertad-carla-lorena-anez-queda-aprehendido-audiencia_1797717334",
+   "titulo": "Juez dispone la libertad de Carla Lorena Añez y queda aprehendido tras audiencia",
+   "resumen": "Al concluir la audiencia, agentes de la Fuerza Especial de Lucha Contra el Crimen (Felcc) aprehendieron al juez Álvaro Gutiérrez",
+   "fecha": "2026-12-19T21:55:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/gobierno-entrega-bs-161-983-a-171-productores-afectados-por-eventos-climaticos-de-comarapa-y-el-trigal/",
+   "titulo": "Gobierno entrega Bs 161.983 a 171 productores afectados por eventos climáticos de Comarapa y El Trigal",
+   "resumen": "Comarapa, Santa Cruz, 19 de diciembre de 2026 (ABI). – Un total de 171 productores de los municipios de Comarapa y El Trigal, en el departamento de Santa Cruz, recibieron este sábado Bs 161.983 en indemnizaciones del Seguro Agrario Minka para respaldar su recuperación frente a las pérdidas ocasionadas por fenómenos climáticos durante la campaña […] La entrada Gobierno entrega Bs 161.983 a 171 productores afectados por eventos climáticos de…",
+   "fecha": "2026-12-19T21:45:36+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-23-ambulancias-tienen-habilitacion-vencida-gobernacion-registra-39-denuncias_1797716595",
+   "titulo": "Santa Cruz: 23 ambulancias tienen su habilitación vencida y la Gobernación registra 39 denuncias",
+   "resumen": "El reporte del Sedes identifica 57 ambulancias registradas en ese departamento, de las cuales 31 tienen autorización vigente. Desde la Gobernación se informó que suspendieron vehículos que no cumplían las condiciones y se cerraron clínicas que no estaban habilitadas para atender emergencias.",
+   "fecha": "2026-12-19T21:43:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-asegura-que-cumplio-tiempos-dice-que-pais-puede-empezar-ano-presupuesto/202612191741111000735.html",
+   "titulo": "Gobierno asegura que cumplió con los tiempos y dice que el país no puede empezar el año sin presupuesto",
+   "resumen": "El vocero presidencial, José Luis Gálvez, aseguró que el Gobierno cumplió “al pie de la letra” con los plazos y entregó el proyecto del Presupuesto General del Estado (PGE) 2027 a finales de octubre. “Los tiempos han sido cumplidos por...",
+   "fecha": "2026-12-19T21:41:11+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/un-nuevo-ramal-del-teleferico-en-el-alto-esto-es-lo-que-se-sabe-ID25622947",
    "titulo": "¿Un nuevo ramal del teleférico en El Alto? Esto es lo que se sabe",
@@ -66,7 +178,7 @@
   {
    "url": "https://abi.bo/aprehenden-a-brasileno-integrante-de-la-organizacion-balas-na-cara-en-cochabamba/",
    "titulo": "Aprehenden a brasileño integrante de la organización “Balas na Cara” en Cochabamba",
-   "resumen": "Cochabamba, 18 de diciembre de 2026 (ABI). – El ciudadano brasileño Márcio Guilherme Frutuoso da Silva fue aprehendido en Cochabamba, ya que contaba con antecedentes ligados a siete homicidios, tenía una sentencia de 30 años de prisión y formaría parte de la organización delictiva “Balas na Cara”. Mediante la coordinación y cooperación con la Policía […] La entrada Aprehenden a brasileño integrante de la organización “Balas na Cara” en…",
+   "resumen": "Cochabamba, 19 de diciembre de 2026 (ABI). – El ciudadano brasileño Márcio Guilherme Frutuoso da Silva fue aprehendido en Cochabamba, ya que contaba con antecedentes ligados a siete homicidios, tenía una sentencia de 30 años de prisión y formaría parte de la organización delictiva “Balas na Cara”. Mediante la coordinación y cooperación con la Policía […] La entrada Aprehenden a brasileño integrante de la organización “Balas na Cara” en…",
    "fecha": "2026-12-19T20:43:04+00:00",
    "medio": "ABI"
   },
@@ -101,7 +213,7 @@
   {
    "url": "https://abi.bo/instruyen-control-migratorio-exhaustivo-para-el-ingreso-de-extranjeros-al-pais/",
    "titulo": "Instruyen control migratorio exhaustivo para el ingreso de extranjeros al país",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – Un control migratorio exhaustivo para el ingreso de ciudadanos extranjeros al territorio nacional fue instruido por el ministro de Gobierno, Marco Antonio Oviedo, con el objetivo de proteger a la población ante los hechos delictivos registrados, principalmente en Santa Cruz. En un comunicado, el Ministerio de […] La entrada Instruyen control migratorio exhaustivo para el ingreso de extranjeros al país se…",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – Un control migratorio exhaustivo para el ingreso de ciudadanos extranjeros al territorio nacional fue instruido por el ministro de Gobierno, Marco Antonio Oviedo, con el objetivo de proteger a la población ante los hechos delictivos registrados, principalmente en Santa Cruz. En un comunicado, el Ministerio de […] La entrada Instruyen control migratorio exhaustivo para el ingreso de extranjeros al país se…",
    "fecha": "2026-12-19T20:37:52+00:00",
    "medio": "ABI"
   },
@@ -136,7 +248,7 @@
   {
    "url": "https://abi.bo/vocero-presidencial-afirma-que-no-hay-fecha-para-analizar-la-subvencion-de-la-gasolina/",
    "titulo": "Vocero presidencial afirma que no hay fecha para analizar la subvención de la gasolina",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El vocero presidencial, José Luis Gálvez, afirmó este sábado que no existe una fecha establecida por el Gobierno para analizar la subvención de la gasolina, por lo que consideró que la población puede estar “tranquila”. “Podemos estar tranquilos. En realidad, ¿eso qué significa? Que no hay […] La entrada Vocero presidencial afirma que no hay fecha para analizar la subvención de la gasolina se publicó…",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – El vocero presidencial, José Luis Gálvez, afirmó este sábado que no existe una fecha establecida por el Gobierno para analizar la subvención de la gasolina, por lo que consideró que la población puede estar “tranquila”. “Podemos estar tranquilos. En realidad, ¿eso qué significa? Que no hay […] La entrada Vocero presidencial afirma que no hay fecha para analizar la subvención de la gasolina se publicó…",
    "fecha": "2026-12-19T20:20:28+00:00",
    "medio": "ABI"
   },
@@ -416,7 +528,7 @@
   {
    "url": "https://abi.bo/paz-remite-al-legislativo-proyecto-de-ley-para-que-el-regimen-agropecuario-unificado-pase-a-gobernaciones/",
    "titulo": "Paz remite al Legislativo proyecto de ley para que el Régimen Agropecuario Unificado pase a gobernaciones",
-   "resumen": "Santa Cruz, 18 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz informó este sábado que se remitió a la Asamblea Legislativa Plurinacional un proyecto de ley para que el Régimen Agropecuario Unificado (RAU) pueda pasar a dominio de las gobernaciones. En una entrevista con la periodista Maggy Talavera, en Santa Cruz de la […] La entrada Paz remite al Legislativo proyecto de ley para que el Régimen Agropecuario Unificado pase a…",
+   "resumen": "Santa Cruz, 19 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz informó este sábado que se remitió a la Asamblea Legislativa Plurinacional un proyecto de ley para que el Régimen Agropecuario Unificado (RAU) pueda pasar a dominio de las gobernaciones. En una entrevista con la periodista Maggy Talavera, en Santa Cruz de la […] La entrada Paz remite al Legislativo proyecto de ley para que el Régimen Agropecuario Unificado pase a…",
    "fecha": "2026-12-19T17:02:49+00:00",
    "medio": "ABI"
   },
@@ -3400,118 +3512,6 @@
    "titulo": "Bolivia llega a las fiestas de fin de año sin bloqueos y sin estado de excepción",
    "resumen": "La medida venció ayer, 17 de diciembre, tras 180 días de vigencia. En enero el Gobierno evaluará si pide a la Asamblea que autorice otra declaratoria, aunque el presidente Paz espera que no sea necesario. A pesar de esta restricción, hubo bloqueos en diciembre",
    "fecha": "2026-12-18T11:33:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/bolivia-cierra-ano-superavit-comercial-us-2-300-millones_1797592956",
-   "titulo": "Bolivia cierra el año con superávit comercial de $us 2.300 millones",
-   "resumen": "El Instituto Boliviano de Comercio Exterior (IBCE) apuntó que para superar la crisis heredada en los últimos 20 años se debe garantizar la seguridad jurídica, abrir mercados y acceder a biotecnología",
-   "fecha": "2026-12-18T11:22:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/fmi-habilita-nuevo-desembolso-us-214-millones-bolivia-revision-acuerdo-economico/202612180716461000660.html",
-   "titulo": "FMI habilita nuevo desembolso de $us 214 millones para Bolivia tras revisión del acuerdo económico",
-   "resumen": "El Directorio Ejecutivo del Fondo Monetario Internacional (FMI) concluyó la primera revisión del acuerdo de financiamiento de 36 meses con Bolivia, lo que habilita un nuevo desembolso de 156,1 millones de Derechos Especiales de Giro (DEG),...",
-   "fecha": "2026-12-18T11:16:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ley-inversiones-permite-incentivos-garantias-largo-plazo-financiadores_1797592498",
-   "titulo": "Ley de Inversiones permite incentivos y garantías de largo plazo a financiadores",
-   "resumen": "La norma establece beneficios tributarios y aduaneros, crea una agencia estatal para captar capitales y abre la posibilidad de contratos con estabilidad de condiciones por hasta 30 años. Su promulgación está prevista para esta tarde",
-   "fecha": "2026-12-18T11:14:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/publican-lista-empresas-autorizadas-vender-panetones-roscas-otros-productos-navidenos/202612180712221000659.html",
-   "titulo": "Publican lista de empresas autorizadas para vender panetones, roscas y otros productos navideños",
-   "resumen": "La nómina incluye establecimientos que cuentan con Registro Sanitario vigente para la elaboración y comercialización de alimentos de temporada. Los consumidores pueden consultar el listado oficial antes de realizar sus compras para las fiestas de fin de año.",
-   "fecha": "2026-12-18T11:12:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/productores-campo-seran-distinguidos-hoy-deber_1797592274",
-   "titulo": "Productores del campo serán distinguidos hoy por EL DEBER",
-   "resumen": "El trabajo de más de 70.000 trabajadores recibe el premio ‘Personaje del Año’, por garantizar la seguridad alimentaria en 2026",
-   "fecha": "2026-12-18T11:12:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/la-avioneta-que-cayo-en-mississippi-y-dejo-seis-muertos-no-emitio-una-llamada-de-socorro/",
-   "titulo": "La avioneta que cayó en Mississippi y dejó seis muertos no emitió una llamada de socorro",
-   "resumen": "El informe preliminar de la NTSB indicó que la aeronave perdió el control al atravesar una zona de lluvia frente a la costa de Misisipi; las seis víctimas eran integrantes de dos familias de Fort Myers, Florida",
-   "fecha": "2026-12-18T11:09:33+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/violencia-imparable-sicarios-matan-tres-personas-san-matias-san",
-   "titulo": "Violencia imparable: sicarios matan a tres personas en San Matías, San Ignacio y Cobija",
-   "resumen": "Boliva vivió un jueves negro debido a tres asesinatos perpetrados por sicarios con tan solo horas de diferencia en San Matías, San Ignacio de Velasco (Santa Cruz) y Cobija, en Pando, según los primeros reportes policiales. Los hechos se suman a las dos muertes del domingo y de un Policía de Umopar herido hace dos semanas en San Matías y que falleció esa semana. San Matías El primer caso se registró al finalizar la tarde del jueves. Cerca de las…",
-   "fecha": "2026-12-18T11:04:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/hay-carriles-exclusivos-micros-avenida-grigota_1797591685",
-   "titulo": "Hay carriles exclusivos para los micros en la avenida Grigotá",
-   "resumen": "También se habilitaron cuatro paradas para ascenso y descenso de pasajeros. Buscan reordenar el tránsito",
-   "fecha": "2026-12-18T11:01:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/francia-elimina-definitivamente-deber-conyugal-matrimonios_1797591623",
-   "titulo": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
-   "resumen": "El Código Civil establece que el matrimonio no supone una obligación de cumplir deberes de \"intimidad\" entre los cónyuges.",
-   "fecha": "2026-12-18T11:00:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/registran-8-500-casos-chikunguna-aumentan-sospechosos-dengue_1797591540",
-   "titulo": "Registran 8.500 casos de chikunguña y aumentan los sospechosos de dengue",
-   "resumen": "Las autoridades advierten de un repunte en los afectados con síntomas de males transmitidos por el mosquito. Mañana se realiza una minga en el Distrito 10",
-   "fecha": "2026-12-18T10:59:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/aprehenden-tres-personas-189-paquetes-marihuana-ruta-quillacollo-cocapata/202612180658321000657.html",
-   "titulo": "Aprehenden a tres personas con 189 paquetes de marihuana en la ruta Quillacollo–Cocapata",
-   "resumen": "La FELCN interceptó un vehículo en la comunidad de Peñas, donde encontró cinco bolsas de yute con paquetes de la sustancia controlada. El motorizado fue secuestrado.",
-   "fecha": "2026-12-18T10:58:32+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tres-asesinatos-pocas-horas-violencia-sacude-san-matias-san-ignacio-cobija_1797591060",
-   "titulo": "Tres asesinatos en pocas horas: la violencia sacude a San Matías, San Ignacio y Cobija",
-   "resumen": "En menos de cuatro horas se reportaron tres crímenes en municipios fronterizos con Brasil, en Santa Cruz y Pando. La Policía investiga los ataques y busca identificar a los responsables.",
-   "fecha": "2026-12-18T10:52:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/avengers-doomsday-record-de-superheroes-para-batir-record-de-taquilla-EL25598628",
-   "titulo": "‘Avengers: Doomsday’, récord de superhéroes para batir récord de taquilla",
-   "resumen": "Los Avengers están de vuelta con ‘Doomsday’, la esperada continuación de ‘Endgame’ que apuesta por una constelación de estrellas para conquistar la taquilla",
-   "fecha": "2026-12-18T10:50:47.219230+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/amazon-walmart-y-ebay-retiran-juguetes-infantiles-con-chatbots-de-ia-por-contenido-sexual-y-consejos-peligrosos/",
-   "titulo": "Retiran juguetes infantiles con chatbots de IA por contenido sexual y consejos peligrosos",
-   "resumen": "En Estados Unidos, Amazon, Walmart, Macy’s y eBay reaccionaron tras pruebas que detectaron diálogos explícitos, referencias a armas e indicaciones para hallar objetos riesgosos en el hogar.",
-   "fecha": "2026-12-18T10:46:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/uscis-exigira-a-quien-pida-la-ciudadania-declarar-sus-redes-sociales-de-los-ultimos-cinco-anos/",
-   "titulo": "Estados Unidos exigirá a quien pida la ciudadanía declarar sus redes sociales de los últimos cinco años",
-   "resumen": "El nuevo formulario N-400 de USCIS reemplazará al anterior en enero de 2027 y la agencia rechazará las solicitudes presentadas en la edición vieja",
-   "fecha": "2026-12-18T10:08:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/trump-dice-no-tiene-nada-ocultar-despues-congreso-anulara-veto-documentos-epstein_1797585911",
-   "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, dijo que no tiene \"nada que ocultar\" después de que el Congreso de su país anulara el veto presidencial a un proyecto de ley que obligaba a la publicación de más archivos relacionados con el fallecido delincuente sexual Jeffrey Epstein.",
-   "fecha": "2026-12-18T09:25:11+00:00",
    "medio": "El Deber"
   }
  ]
