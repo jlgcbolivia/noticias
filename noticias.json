@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:52:36.112739+00:00",
+ "actualizado": "2026-12-19T13:45:20.338929+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,76 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/cuatros-alertas-vigentes-por-lluvias-y-posibles-desbordes-afectaran-a-varias-regiones-del-pais-IA25617197",
+   "titulo": "Cuatros alertas vigentes por lluvias y posibles desbordes afectarán a varias regiones del país",
+   "resumen": "El Senamhi activó alertas de prioridad naranja, roja y amarilla, ante el pronóstico de vientos de hasta 90 kilómetros por hora y el incremento progresivo y r...",
+   "fecha": "2026-12-19T13:45:20.338929+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/jueza-anez-estara-frente-a-un-juez-este-sabado-tras-ser-imputada-por-prevaricato-e-incumplimiento-de-deberes-CA25617533",
+   "titulo": "Jueza Áñez estará frente a un juez este sábado tras ser imputada por prevaricato e incumplimiento de deberes",
+   "resumen": "La autoridad jurisdiccional es acusada de favorecer a cuatro ciudadanos brasileños que serían parte de la organización criminal del Primer Comando de la Capi...",
+   "fecha": "2026-12-19T13:45:20.338929+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/el-cambio-de-uscis-que-podria-dejarte-fuera-de-estados-unidos-por-hasta-10-anos/",
+   "titulo": "El cambio de USCIS que podría dejarte fuera de Estados Unidos por hasta 10 años",
+   "resumen": "Una nueva guía sobre presencia ilegal revierte un criterio vigente desde 2012 y afecta a quienes viajaron al exterior con permiso de viaje anticipado o protección temporaria",
+   "fecha": "2026-12-19T13:34:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/ocultar-qui%C3%A9n-eres-para-sobrevivir-al-cuartel-las-experiencias-lgbtiq",
+   "titulo": "Ocultar quién eres para sobrevivir al cuartel: las experiencias LGBTIQ+",
+   "resumen": "Karem Mendoza Gutierrez Humillaciones públicas, vigilancia sobre la orientación sexual y barreras legales: testimonios de personas LGBTIQ+ que hicieron el servicio militar en Bolivia muestran qué significa ocultar quién eres para sobrevivir al cuartel. Como parte de una serie sonora sobre masculinidades y experiencias en el servicio militar, este episodio recoge las historias de David, Diego, Antonio y Samira, y las reflexiones de especialistas…",
+   "fecha": "2026-12-19T13:31:19+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/san-jose-chiquitos-conquista-hexacampeonato-18-corona-campeonato-chiquitano-basquet_1797687010",
+   "titulo": "San José de Chiquitos conquista su hexacampeonato y la 18.ª corona en el Campeonato Chiquitano de Básquet",
+   "resumen": "Con esta consagración, el conjunto josesano ratifica su hegemonía regional y cierra la 39.ª edición del torneo, reafirmando su condición de referente histórico del básquet chiquitano.",
+   "fecha": "2026-12-19T13:30:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/registros-de-la-faa-exponen-16-cuasi-choques-en-lax-con-tres-aviones-que-giraron-mal-desde-la-misma-pista-en-13-meses/",
+   "titulo": "Registros de la FAA exponen 16 cuasi choques en LAX, con tres aviones que giraron mal desde la misma pista en 13 meses",
+   "resumen": "Documentos obtenidos vía FOIA revelan un patrón de desviaciones no explicadas en el aeropuerto angelino, donde el caso más grave involucró a un vuelo de Air France con 500 pasajeros a bordo",
+   "fecha": "2026-12-19T13:17:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/capturaron-en-islas-virgenes-a-k-drian-el-cantante-urbano-mas-buscado-de-puerto-rico-y-condenado-a-118-anos-por-un-doble-crimen/",
+   "titulo": "Capturaron en Islas Vírgenes a K-Drian, el cantante urbano más buscado de Puerto Rico y condenado a 118 años por un doble crimen",
+   "resumen": "Ángel Luis Resto Mojica, de 34 años, llevaba más de tres años prófugo tras quitarse la tobillera electrónica; agentes federales y el SWAT del Departamento de Policía lo arrestaron en Frederiksted",
+   "fecha": "2026-12-19T13:09:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-jurado-declaro-culpable-a-una-mujer-de-74-anos-de-estafar-usd-15-millones-incluido-un-teleferico-de-colorado/",
+   "titulo": "Un jurado declaró culpable a una mujer de 74 años de estafar USD 15 millones, incluido un teleférico de Colorado",
+   "resumen": "Sandra Pierce Bacon prometía préstamos que nunca llegaron y devolvía el dinero de unas víctimas con los pagos de otras; su socia ya admitió su participación",
+   "fecha": "2026-12-19T13:08:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/este-estado-de-eeuu-prohibira-cuatro-ingredientes-en-los-alimentos-desde-2027-cuales-son-y-que-productos-cambiaran/",
+   "titulo": "Este estado de EEUU prohibirá cuatro ingredientes en los alimentos desde 2027: cuáles son y qué productos cambiarán",
+   "resumen": "La medida obligará a fabricantes, distribuidores y comercios a revisar sus fórmulas antes de que comience a regir la nueva normativa",
+   "fecha": "2026-12-19T13:03:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/brasilenos-pcc-liberados-jueza-marcaban-victimas-antes-eliminarlas_1797685326",
+   "titulo": "Brasileños del PCC liberados por una jueza “marcaban” a sus víctimas antes de eliminarlas",
+   "resumen": "En sus celulares hallaron fotografías de personas marcadas como objetivos de asesinato. La fiscal que los imputó denunció amenazas de muerte. Este sábado, a las 9:00, será la audiencia cautelar de la jueza Carla Lorena Áñez, quien les dio libertad.",
+   "fecha": "2026-12-19T13:02:06+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/mataron-a-maradona-la-justicia-argentina-dictara-sentencia-contra-seis-acusados-CA25617137",
    "titulo": "¿Mataron a Maradona? La justicia argentina dictará sentencia contra seis acusados",
@@ -3443,76 +3513,6 @@
    "resumen": "Las autoridades habían advertido a los vecinos que no interfirieran el paso de la comitiva, pero el acusado calculó el momento e ingresó a la calle para acercarse al mandatario chino",
    "fecha": "2026-12-17T21:42:49+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-gobierno-de-egipto-entrenara-a-una-nueva-policia-civil-palestina-para-operar-en-gaza/",
-   "titulo": "El gobierno de Egipto entrenará a una nueva policía civil palestina para operar en Gaza",
-   "resumen": "El convenio fue suscrito con la Junta para la Paz y el NCAG, organismos encargados de la gestión del enclave bajo el plan de posguerra respaldado por Estados Unidos en el territorio",
-   "fecha": "2026-12-17T21:36:04+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/jaime-quispe-da-vida-al-grinch-y-max-con-sus-manos-en-sucre/",
-   "titulo": "Jaime Quispe da vida al Grinch y Max con sus manos en Sucre",
-   "resumen": "Sucre, 17 de diciembre de 2026 (ABI).- El Grinch, el personaje verde que intenta robarse la Navidad, y Max, su fiel perro, saltaron de la pantalla a la realidad en Sucre, Chuquisaca, gracias al trabajo artesanal de Jaime Quispe. El escultor dio forma a ambos personajes con plastoformo, papel maché y pintura, en una apuesta […] La entrada Jaime Quispe da vida al Grinch y Max con sus manos en Sucre se publicó primero en ABI .",
-   "fecha": "2026-12-17T21:34:52+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/fichajes-renovaciones-guabira-busca-tener-definido-equipo-antes-navidad_1797543117",
-   "titulo": "Entre fichajes y renovaciones, Guabirá busca “tener definido el equipo” antes de Navidad",
-   "resumen": "En conversación con Última Jugada de DIEZ, Leonardo Égüez habló sobre los futbolistas que continuarán en Guabirá, confirmó la salida de Samuel Garzón y brindó detalles sobre la conformación del plantel para la temporada 2027.",
-   "fecha": "2026-12-17T21:32:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/festival-de-bandas-celebra-33-anos-de-tradicion/",
-   "titulo": "Festival de Bandas celebra 33 años de tradición",
-   "resumen": "La Paz, 12 de diciembre de 2026 (ABI). – La música oriental sigue haciendo historia. El Festival de Bandas llega a su edición número 33 con composiciones inéditas de taquirari, chovena, brincao y carnaval. La entrada Festival de Bandas celebra 33 años de tradición se publicó primero en ABI .",
-   "fecha": "2026-12-17T21:28:29+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/aprehenden-a-jueza-acusada-de-liberar-a-cuatro-brasilenos-integrantes-del-pcc/",
-   "titulo": "Aprehenden a jueza acusada de liberar a cuatro brasileños integrantes del PCC",
-   "resumen": "Santa Cruz, 17 de diciembre de 2026 (ABI). – La jueza Carla Lorena Áñez quedó en calidad de aprehendida este jueves, luego de presentarse para brindar su declaración informativa en el marco del proceso abierto por la liberación de cuatro brasileños vinculados al Primer Comando de la Capital (PCC). Acompañada de su abogado, Jorge Valda, […] La entrada Aprehenden a jueza acusada de liberar a cuatro brasileños integrantes del PCC se publicó primero…",
-   "fecha": "2026-12-17T21:23:21+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261217/francia-elimina-definitivamente-deber-conyugal",
-   "titulo": "Francia elimina definitivamente el \"deber conyugal\"",
-   "resumen": "El Senado de Francia aprobó este jueves poner fin al \"deber conyugal\" y estableció en el Código Civil que el matrimonio no implica ninguna obligación de mantener relaciones sexuales. La decisión legislativa se produce dos años después de que el país fuera condenado por el Tribunal Europeo de Derechos Humanos (TEDH). La iniciativa ya había sido aprobada por unanimidad la semana pasada por la Asamblea Nacional (Cámara Baja).",
-   "fecha": "2026-12-17T21:15:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/mantienen-asistencia-seguimiento-monitoreo-riadas-sucre-granizada-tarvita_1797542138",
-   "titulo": "Mantienen la asistencia, el seguimiento y el monitoreo tras riadas en Sucre y granizada en Tarvita",
-   "resumen": "De acuerdo con un reporte institucional, en el Distrito 8 del municipio de Sucre, tras los eventos de riada y mazamorra que afectaron a Tumpeka, Caraviri, Sacopaya y Palcapampa, se desarrollaron acciones de evaluación y respuesta junto a la Unidad Militar de Emergencias y Ecología, la Dirección Municipal de Gestión de Riesgos y efectivos del Batallón de Ingeniería V “Ovando”",
-   "fecha": "2026-12-17T21:15:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/17/el-canciller-de-israel-visito-emiratos-en-su-primer-viaje-internacional/",
-   "titulo": "El canciller de Israel visitó Emiratos en su primer viaje internacional",
-   "resumen": "Yair Lapid se reunió en Abu Dabi con Abdulá bin Zayed una semana después de asumir. El comunicado emiratí habló de Gaza y de la relación bilateral, sin mencionar los dos grupos que ambos países integran con Estados Unidos",
-   "fecha": "2026-12-17T21:12:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/camara-de-diputados-suscribe-convenio-para-fortalecer-la-proteccion-de-los-derechos-de-los-migrantes/",
-   "titulo": "Cámara de Diputados suscribe convenio para fortalecer la protección de los derechos de los migrantes",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).– El presidente de la Cámara de Diputados, Roberto Castro, suscribió un acuerdo de cooperación con la jefa de oficina de la Organización Internacional para las Migraciones (OIM), Pamela Teresa Fernández Dávila Gómez, con el propósito de fortalecer el trabajo conjunto y garantizar una coordinación eficiente en materia […] La entrada Cámara de Diputados suscribe convenio para fortalecer la protección de los…",
-   "fecha": "2026-12-17T21:12:13+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/irrumpen-hospital-puerto-quijarro-retiran-fuerza-menor-capsulas-droga_1797541606",
-   "titulo": "Irrumpen en hospital de Puerto Quijarro y retiran por la fuerza a un menor con cápsulas de droga",
-   "resumen": "El jefe policial de Puerto Quijarro exhortó a la comunidad ayorea a devolver al menor para que continúe con la atención médica y advirtió que la interrupción del tratamiento podría poner en riesgo su vida",
-   "fecha": "2026-12-17T21:06:46+00:00",
-   "medio": "El Deber"
   }
  ]
 }
