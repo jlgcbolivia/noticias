@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T03:47:50.405259+00:00",
+ "actualizado": "2026-12-19T04:47:25.331902+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/resultados-de-mega-millions-todos-los-numeros-ganadores-del-18-de-diciembre-de-2026/",
+   "titulo": "Resultados de Mega Millions: todos los números ganadores del 18 de diciembre de 2026",
+   "resumen": "Esta lotería estadounidense lleva a cabo dos sorteos a la semana, todos los martes y viernes, en los que se tiene la posibilidad de obtener varios millones de dólares",
+   "fecha": "2026-12-19T04:31:20+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://eju.tv/2026/12/gobierno-crea-por-decreto-la-subasta-de-energias-renovables/",
    "titulo": "Gobierno crea por decreto la Subasta de Energías Renovables",
@@ -3506,13 +3513,6 @@
    "resumen": "Chuquisaca, 17 de diciembre de 2026 (ABI). – El Viceministerio de Defensa Civil informó que mantiene acciones de respuesta, seguimiento y coordinación interinstitucional en Chuquisaca, atendiendo las afectaciones ocasionadas por eventos adversos y canalizando los requerimientos identificados en las comunidades. De acuerdo con un reporte institucional, en el Distrito 8 del municipio de Sucre, tras […] La entrada Defensa Civil mantiene asistencia,…",
    "fecha": "2026-12-17T20:28:51+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/imprescindible-cambiar-constitucion_1797538948",
-   "titulo": "Es imprescindible cambiar de Constitución",
-   "resumen": "",
-   "fecha": "2026-12-17T20:22:28+00:00",
-   "medio": "El Deber"
   }
  ]
 }
