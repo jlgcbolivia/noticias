@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:42:09.521433+00:00",
+ "actualizado": "2026-12-19T21:38:58.318734+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/un-nuevo-ramal-del-teleferico-en-el-alto-esto-es-lo-que-se-sabe-ID25622947",
+   "titulo": "¿Un nuevo ramal del teleférico en El Alto? Esto es lo que se sabe",
+   "resumen": "Durante una reunión técnica e informativa con dirigentes vecinales, desarrollada esta semana, se evaluaron los alcances del proyecto. En marzo se conocerán l...",
+   "fecha": "2026-12-19T21:38:58.318734+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/le-roban-el-celular-en-vivo-a-una-periodista-mientras-informaba-sobre-inseguridad-FD25623512",
+   "titulo": "Le roban el celular en vivo a una periodista mientras informaba sobre inseguridad",
+   "resumen": "Las imágenes se difundieron rápidamente en redes sociales, pues el delincuente quedó con el rostor plenamente identificable",
+   "fecha": "2026-12-19T21:38:58.318734+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/que-ocurre-en-el-cerebro-y-el-corazon-cuando-dos-personas-se-expresan-amor-una-investigacion-de-la-umsa-lo-explora/",
+   "titulo": "¿Qué ocurre en el cerebro y el corazón cuando dos personas se expresan amor? Una investigación de la UMSA lo explora",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – Tomarse de las manos, mirarse a los ojos, recordar cómo nació una historia de amor e incluso imaginar que se recibe el cariño de la persona amada son experiencias que generan respuestas en el cerebro y el corazón. Carolina Gutiérrez, de la Universidad Mayor de San […] La entrada ¿Qué ocurre en el cerebro y el corazón cuando dos personas se expresan amor? Una investigación de la UMSA lo explora se publicó…",
+   "fecha": "2026-12-19T21:23:34+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/anh-decomisa-250-litros-gasolina-san-julian_1797715256",
+   "titulo": "ANH decomisa 250 litros de gasolina en San Julián",
+   "resumen": "El operativo se realizó en conjunto con responsables del municipio para evitar que el combustible se desvíe a otros usos",
+   "fecha": "2026-12-19T21:20:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/la-gobernadora-de-nueva-york-veto-una-ley-que-prohibia-los-precios-basados-en-algoritmos-y-datos-personales/",
+   "titulo": "La gobernadora de Nueva York vetó una ley que prohibía los precios basados en algoritmos y datos personales",
+   "resumen": "La funcionaria demócrata consideró que el proyecto era demasiado amplio, aunque coincidió con el objetivo de proteger a los consumidores. Los patrocinadores anticiparon que volverán a presentarlo en enero",
+   "fecha": "2026-12-19T21:09:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/encuentro-interdepartamental-de-mujeres/",
+   "titulo": "Encuentro interdepartamental de mujeres",
+   "resumen": "La Paz, 19 de diciembre de 2026 (ABI).- Debido a las condiciones climatológicas adversas que impidieron su traslado hasta el municipio de Comarapa, el presidente del Estado, Rodrigo Paz Pereira, participó de manera virtual en el Encuentro Interdepartamental “Mujeres que Transforman la Gestión del Agua”. Fotos Oficina del Presidente Fotos Oficina del Presidente La entrada Encuentro interdepartamental de mujeres se publicó primero en ABI .",
+   "fecha": "2026-12-19T21:02:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/luisa-nayar-comparte-encuentro-navideno-pacientes-renales_1797713522",
+   "titulo": "Luisa Nayar comparte un encuentro navideño con pacientes renales",
+   "resumen": "La presidente del Concejo Municipal visita diversas instituciones para entregar canastones y compartir los días previos a la Navidad con los sectores vulnerables",
+   "fecha": "2026-12-19T20:52:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/aprehenden-a-brasileno-integrante-de-la-organizacion-balas-na-cara-en-cochabamba/",
+   "titulo": "Aprehenden a brasileño integrante de la organización “Balas na Cara” en Cochabamba",
+   "resumen": "Cochabamba, 18 de diciembre de 2026 (ABI). – El ciudadano brasileño Márcio Guilherme Frutuoso da Silva fue aprehendido en Cochabamba, ya que contaba con antecedentes ligados a siete homicidios, tenía una sentencia de 30 años de prisión y formaría parte de la organización delictiva “Balas na Cara”. Mediante la coordinación y cooperación con la Policía […] La entrada Aprehenden a brasileño integrante de la organización “Balas na Cara” en…",
+   "fecha": "2026-12-19T20:43:04+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/vocero-sobre-la-subvencion-de-la-gasolina-y-el-gas-tomamos-las-previsiones-para-que-ese-tema-no-este-en-agenda-DD25621471",
    "titulo": "Vocero sobre la subvención de la gasolina y el gas: “Tomamos las previsiones para que ese tema no esté en agenda”",
@@ -34,6 +90,13 @@
    "resumen": "Maguiver Choque y María Sullca celebran cuatro días de fiesta con artistas nacionales e internacionales desde este 19 de diciembre",
    "fecha": "2026-12-19T20:42:09.521433+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/haaland-marca-doblete-mantiene-manchester-city-pelea-liderato_1797712707",
+   "titulo": "Haaland marca un doblete y mantiene al Manchester City en la pelea por el liderato",
+   "resumen": "El noruego fue decisivo en el triunfo por 2-1 ante el Hull, que le permitió al City reencontrarse con la victoria y acercarse al Arsenal en la cima de la Premier League.",
+   "fecha": "2026-12-19T20:38:27+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/instruyen-control-migratorio-exhaustivo-para-el-ingreso-de-extranjeros-al-pais/",
@@ -135,7 +198,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/19/condenaron-a-eric-weinberg-productor-de-la-serie-scrubs-por-agresiones-sexuales-contra-siete-mujeres/",
-   "titulo": "Condenaron a Eric Weinberg, productor de la serie ‘Scrubs’, por agresiones sexuales contra siete mujeres",
+   "titulo": "Declararon culpable a Eric Weinberg, productor de la serie ‘Scrubs’, por agresiones sexuales contra siete mujeres",
    "resumen": "Un jurado determinó que el exproductor empleó su trayectoria en Hollywood para atraer a las víctimas a supuestas sesiones fotográficas en su casa, donde las aislaba y coaccionaba",
    "fecha": "2026-12-19T19:40:15+00:00",
    "medio": "Infobae"
@@ -3450,69 +3513,6 @@
    "resumen": "El presidente de Estados Unidos, Donald Trump, dijo que no tiene \"nada que ocultar\" después de que el Congreso de su país anulara el veto presidencial a un proyecto de ley que obligaba a la publicación de más archivos relacionados con el fallecido delincuente sexual Jeffrey Epstein.",
    "fecha": "2026-12-18T09:25:11+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/lo-rechazaron-3-veces-en-la-escuela-de-cine-y-se-convirtio-en-el-director-mas-taquillero-de-la-historia-steven-spielberg-cumple-80-anos/",
-   "titulo": "Lo rechazaron 3 veces en la escuela de cine y se convirtió en el director más taquillero de la historia: Steven Spielberg cumple 80 años",
-   "resumen": "El creador de Tiburón, E.T. y La lista de Schindler nació en Cincinnati en 1946. Cómo una película de circo, los Boy Scouts y una cámara de 8 mm marcaron el comienzo de su carrera",
-   "fecha": "2026-12-18T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/violencia-sin-freno-en-bolivia-tres-asesinatos-en-un-mismo-dia-con-horas-de-diferencia-GL25596536",
-   "titulo": "Violencia sin freno en Bolivia: Tres asesinatos en un mismo día, con horas de diferencia",
-   "resumen": "Los municipios cruceños de San Matías y San Ignacio de Velasco, así como el pandino de Cobija, fueron escenarios de tres asesinatos a tiros el jueves",
-   "fecha": "2026-12-18T08:11:30.281256+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/violencia-sin-freno-en-bolivia-tres-asesinatos-en-un-mismo-dia-con-horas-de-diferencia-y-en-municipios-distintos-GL25596536",
-   "titulo": "Violencia sin freno en Bolivia: Tres asesinatos en un mismo día, con horas de diferencia y en municipios distintos",
-   "resumen": "Los municipios cruceños de San Matías y San Ignacio de Velasco, así como el pandino de Cobija, fueron escenarios de tres asesinatos a tiros el jueves",
-   "fecha": "2026-12-18T05:49:50.535936+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/ley-de-inversiones-viceministro-estima-que-los-primeros-pasos-se-ver%C3%A1n-en-seis-meses-y-los",
-   "titulo": "Ley de Inversiones: Viceministro estima que los primeros pasos se verán en seis meses y los resultados en dos o tres años",
-   "resumen": "El viceministro del Tesoro y Crédito Público, Óscar Navarro, estimó que los primeros resultados de la aplicación de la nueva Ley de Inversiones comenzarán a observarse en un plazo de seis a ocho meses, mientras que los efectos concretos en la economía podrían evidenciarse en dos o tres años. Navarro explicó que la norma busca establecer reglas claras para los inversionistas nacionales y extranjeros, generar seguridad jurídica y captar capitales…",
-   "fecha": "2026-12-18T05:19:17+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/luigi-mangione-enfrenta-una-posible-cadena-perpetua-por-el-asesinato-del-director-ejecutivo-de-unitedhealthcare-en-nueva-york/",
-   "titulo": "Luigi Mangione será sentenciado este viernes por el asesinato del director ejecutivo de UnitedHealthcare en Nueva York",
-   "resumen": "El acusado recibirá la condena por cargos federales de acoso vinculados al asesinato a tiros de Brian Thompson. También enfrenta un proceso por asesinato ante la Justicia estatal y se declaró culpable en agosto de dos cargos de acoso que derivaron en la muerte del ejecutivo en 2024",
-   "fecha": "2026-12-18T05:15:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/hay-empresas-chinas-estan-pagando-jovenes-africanos-jueguen-videojuegos_1797569815",
-   "titulo": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
-   "resumen": "Los juegos en línea han experimentado un auge de popularidad en toda África en los últimos años, y ahora están demostrando ser una forma de ganar dinero.",
-   "fecha": "2026-12-18T04:56:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-resalta-nuevo-desembolso-del-fmi-y-la-sancion-de-la-ley-de-inversiones-dice-es-para-mejorar-la-vida-de-los-bolivianos/?utm_source=rss&utm_medium=rss&utm_campaign=paz-resalta-nuevo-desembolso-del-fmi-y-la-sancion-de-la-ley-de-inversiones-dice-es-para-mejorar-la-vida-de-los-bolivianos",
-   "titulo": "Paz resalta nuevo desembolso del FMI y la sanción de la Ley de Inversiones, dice es para “mejorar la vida de los bolivianos”",
-   "resumen": "A través de sus cuentas en las redes sociales, el presidente del Estado, Rodrigo Paz, resaltó el nuevo desembolso aprobado por el Fondo Monetario Internacional (FMI) para el país y… The post Paz resalta nuevo desembolso del FMI y la sanción de la Ley de Inversiones, dice es para “mejorar la vida de los bolivianos” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T03:44:45+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://oxigeno.bo/senado-sanciona-cuatro-creditos-por-us-955-millones-para-energia-desarrollo-economico-y-conectividad-vial/?utm_source=rss&utm_medium=rss&utm_campaign=senado-sanciona-cuatro-creditos-por-us-955-millones-para-energia-desarrollo-economico-y-conectividad-vial",
-   "titulo": "Senado sanciona cuatro créditos por $us 955 millones para energía, desarrollo económico y conectividad vial",
-   "resumen": "La Cámara de Senadores sancionó este jueves cuatro proyectos de ley de financiamiento externo destinados a la construcción de una planta solar en Potosí, el respaldo a políticas de sostenibilidad… The post Senado sanciona cuatro créditos por $us 955 millones para energía, desarrollo económico y conectividad vial first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T03:26:53+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/fmi-anuncia-segundo-desembolso-inmediato-de-us-214-millones-para-bolivia/",
-   "titulo": "FMI anuncia segundo desembolso inmediato de $us 214 millones para Bolivia",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).- El Fondo Monetario Internacional (FMI) anunció este jueves que Bolivia recibirá un segundo desembolso inmediato de $us 214 millones, tras concluir la primera revisión del acuerdo de 36 meses del acuerdo con Bolivia en el marco del Servicio Ampliado (SAF). Con este desembolso, el pasuma 312,1 millones […] La entrada FMI anuncia segundo desembolso inmediato de $us 214 millones para Bolivia se publicó primero…",
-   "fecha": "2026-12-18T03:18:06+00:00",
-   "medio": "ABI"
   }
  ]
 }
