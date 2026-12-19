@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:47:24.055599+00:00",
+ "actualizado": "2026-12-19T19:41:14.042386+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-19T19:41:14.042386+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/fallece-vico-laura-maestro-de-la-cumbia-boliviana-AD25621221",
+   "titulo": "Fallece Vico Laura, maestro de la cumbia boliviana",
+   "resumen": "Familiares, amigos y agrupaciones del ámbito de la música tropical del país se han sumado a las muestras de pesar tras destacar su aporte y el vacío que deja...",
+   "fecha": "2026-12-19T19:41:14.042386+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tome-sus-previsiones-asi-estara-el-clima-en-santa-cruz-KA25618507",
+   "titulo": "Tome sus previsiones: Así estará el clima en Santa Cruz",
+   "resumen": "La capital cruceña amaneció con lluvia y el Senamhi prevé chubascos aislados durante la tarde",
+   "fecha": "2026-12-19T19:41:14.042386+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/cae-en-cochabamba-un-criminal-brasileno-de-la-banda-balanacara-es-acusado-de-siete-asesinatos-AD25620606",
+   "titulo": "Cae en Cochabamba un criminal brasileño de la banda Balanacara; es acusado de siete asesinatos",
+   "resumen": "El sujeto, de 23 años de edad, se escondía en Bolivia bajo el nombre falso de Jesús Silva Ribeiro",
+   "fecha": "2026-12-19T19:41:14.042386+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/festival-chocolate-endulza-fin-semana-ex-colegio-santa-ana_1797708738",
+   "titulo": "El Festival del Chocolate endulza el fin de semana en el ex Colegio Santa Ana",
+   "resumen": "Los visitantes pueden recorrer los stands, probar y comprar directamente de los productores, disfrutar de presentaciones artísticas, experiencias para niños y un ambiente pensado para compartir en familia y con amigos.",
+   "fecha": "2026-12-19T19:32:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/urupabol-versus-comite-intergubernamental-hidrovia-desempolvar-duplicar_1797708667",
+   "titulo": "URUPABOL versus el Comité Intergubernamental de Hidrovía: ¿desempolvar para duplicar?",
+   "resumen": "",
+   "fecha": "2026-12-19T19:31:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/avengers-doomsday-rompio-el-record-de-funciones-previas-con-usd-75-millones-en-estados-unidos/",
+   "titulo": "“Avengers: Doomsday” rompió el récord de funciones previas con USD 75 millones en Estados Unidos",
+   "resumen": "La película de Marvel superó los USD 72 millones de “Spider-Man: Brand New Day” y los analistas proyectan una recaudación inédita en su primer fin de semana en cines",
+   "fecha": "2026-12-19T19:06:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/una-tormenta-amenaza-los-viajes-de-navidad-con-nieve-lluvias-e-inundaciones-en-gran-parte-de-estados-unidos/",
+   "titulo": "Una tormenta amenaza los viajes de Navidad con nieve, lluvias e inundaciones en gran parte de Estados Unidos",
+   "resumen": "El sistema comenzará a afectar el noroeste este fin de semana y alcanzará la costa Este antes de las celebraciones, aunque persiste incertidumbre sobre su trayectoria, intensidad y horarios de precipitación",
+   "fecha": "2026-12-19T19:06:36+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/capturan-integrante-bala-na-cara-acusado-siete-asesinatos_1797707147",
+   "titulo": "Capturan a integrante de 'Bala na cara' acusado por siete asesinatos",
+   "resumen": "El detenido es señalado como miembro de Bala na Cara, organización criminal que opera en el sur de Brasil. Tiene una condena vigente por 30 años de prisión",
+   "fecha": "2026-12-19T19:05:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/19/eeuu-alcanza-un-record-de-esperanza-de-vida-bajaron-las-muertes-por-sobredosis-y-otras-enfermedades/",
+   "titulo": "EEUU alcanza un récord de esperanza de vida: bajaron las muertes por sobredosis y otras enfermedades",
+   "resumen": "El nuevo informe de los CDC muestra cambios en las principales causas de mortalidad y diferencias entre hombres, mujeres y distintos grupos de población",
+   "fecha": "2026-12-19T19:01:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/sucre-celebra-reconocimiento-guadalupe-busca-llevar-chuntunqui-unesco_1797706529",
+   "titulo": "Sucre celebra el reconocimiento de Guadalupe y busca llevar el Chuntunqui ante la Unesco",
+   "resumen": "El certificado físico que reconoce a la festividad de la Virgen de Guadalupe fue entregado a las autoridades locales este 17 de diciembre, la candidatura del Chuntunqui comenzará a tomar forma con la preparación de su expediente durante 2027.",
+   "fecha": "2026-12-19T18:55:29+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/la-jueza-anez-se-enfrenta-a-la-justicia-este-sabado-en-una-audiencia-que-inicio-con-retrasos-AD25620660",
    "titulo": "La jueza Áñez se enfrenta a la Justicia este sábado en una audiencia que inició con retrasos",
@@ -48,6 +125,13 @@
    "resumen": "El Senamhi activó alertas de prioridad naranja, roja y amarilla, ante el pronóstico de vientos de hasta 90 kilómetros por hora y el incremento progresivo y r...",
    "fecha": "2026-12-19T18:47:24.055599+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/camuflan-12-6-kilos-cocaina-figuras-porcelana-enviarlas-espana_1797706028",
+   "titulo": "Camuflan 12,6 kilos de cocaína en figuras de porcelana para enviarlas a España",
+   "resumen": "El cargamento, que pretendía llegar hasta las Islas Canarias (España), representa una afectación económica estimada en 22.680 dólares",
+   "fecha": "2026-12-19T18:47:08+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/arcilla-ancestral-mas-140-productos-innovacion-emprendedora-umsa/202612191438001000734.html",
@@ -3428,90 +3512,6 @@
    "titulo": "\"Todo uso de recurso público debe mostrar resultados positivos (y el caso radares) no ha sido el único que no ha resultado así\", advierte la contralora General interina",
    "resumen": "La autoridad explicó que así como el caso radares, hay otros que se investigan desde la institución",
    "fecha": "2026-12-18T02:03:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-a-punta-de-pistola-roban-moto-a-un-adulto-mayor-y-despues-la-utilizan-para-cometer-otro-asalto-GL25594354",
-   "titulo": "Santa Cruz: A punta de pistola roban moto a un adulto mayor y después la utilizan para cometer otro asalto",
-   "resumen": "Una tarde de violencia e inseguridad se vivió en la ciudad de Santa Cruz de la Sierra este jueves, luego de que dos sujetos armados sembraran el terror desde...",
-   "fecha": "2026-12-18T01:57:49.638055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/endrick-pide-salir-del-madrid-en-el-mercado-de-pases-para-tener-mas-minutos-ML25593719",
-   "titulo": "Endrick pide salir del Madrid en el mercado de pases para tener más minutos",
-   "resumen": "Con poco tiempo de juego en el Real Madrid, el joven atacante brasileño Endrick admitió este jueves su deseo de salir del club blanco en el mercado de enero. Endrick participó este jueves en la victoria 3-1 ante el Ávila por los dieciseisavos de final de la Copa del Rey, un duelo que el entrenador J...",
-   "fecha": "2026-12-18T01:57:49.638055+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/gobierno-destina-bs-17-millones-pago-indemnizaciones-seguro-agrario-minka-campana-2025-2026_1797558893",
-   "titulo": "Gobierno destina Bs 17 millones al pago de indemnizaciones del Seguro Agrario Minka en la campaña 2025-2026",
-   "resumen": "El programa tiene por objetivo proteger la producción agrícola frente a los efectos del cambio climático y contribuir a la continuidad productiva. El pago se entregó a más de 21.000 productores de seis departamentos",
-   "fecha": "2026-12-18T01:54:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261217/veintena-muchachos-se-llevan-otro-que-trago-capsulas-droga",
-   "titulo": "Veintena de muchachos se llevan a otro que tragó cápsulas con droga",
-   "resumen": "La Policía en Puerto Quijarro está movilizada para encontrar a un adolescente de 14 años que estaba internado en un hospital ya que se detectó que había tragado cápsulas con droga. Un grupo de jóvenes ingresó al centro de salud y sacó al paciente. “Cerca de las nueve de la mañana (de este jueves) habría venido una (veintena de personas) de la comunidad ayorea a sacar a este joven de la sala de Emergencia donde se encontraba recibiendo suero para…",
-   "fecha": "2026-12-18T01:48:27+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-anuncia-endurecimiento-leyes-mayor-control-policial-ola-violencia-pais/202612172146371000653.html",
-   "titulo": "Gobierno anuncia endurecimiento de leyes y mayor control policial ante ola de violencia en el país",
-   "resumen": "El Gobierno anunció un paquete de reformas legales y medidas operativas para enfrentar el avance del crimen organizado, que incluye tipificar el sicariato y el narcoterrorismo como delitos autónomos, reforzar los controles de seguridad y ampliar la coordinación entre instituciones, tras la escalada de hechos violentos registrada principalmente en Santa Cruz.",
-   "fecha": "2026-12-18T01:46:37+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261217/fmi-decide-nuevo-desembolso-credito-bolivia-us-214-millones",
-   "titulo": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones",
-   "resumen": "El Directorio Ejecutivo del Fondo Monetario Internacional (FMI) concluyó la primera revisión del acuerdo con Bolivia en el marco del Servicio Ampliado del FMI (SAF), y decidió un desembolso inmediato de aproximadamente 214 millones de dólares, informa un artículo de prensa publicado en la página web de esa entidad financiera. Con ese monto, el total de desembolsos del FMI al Gobierno de Bolivia alcanza a unos 428 millones de dólares, hasta ahora.",
-   "fecha": "2026-12-18T01:41:38+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/seguro-agrario-minka-indemniza-con-mas-de-bs-17-millones-a-21-630-productores-de-seis-departamentos/",
-   "titulo": "Seguro Agrario Minka indemniza con más de Bs 17 millones a 21.630 productores de seis departamentos",
-   "resumen": "La Paz, 17 de diciembre de 2026 (ABI).- El presidente Rodrigo Paz encabezó el acto de indemnización del Seguro Agrario Minka de Bs 17.022.427,50 que beneficia a 21.630 productores de la agricultura familiar de Chuquisaca, Cochabamba, La Paz, Oruro, Potosí y Santa Cruz. El primer mandatario destacó la unidad y la producción como pilares para […] La entrada Seguro Agrario Minka indemniza con más de Bs 17 millones a 21.630 productores de seis…",
-   "fecha": "2026-12-18T01:39:24+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/directorio-del-fmi-autoriza-un-segundo-desembolso-de-us-214-millones-para-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=directorio-del-fmi-autoriza-un-segundo-desembolso-de-us-214-millones-para-bolivia",
-   "titulo": "Directorio del FMI autoriza un segundo desembolso de $us 214 millones para Bolivia",
-   "resumen": "El Fondo Monetario Internacional (FMI) autorizó un segundo desembolso de 214 millones de dólares para Bolivia. “El Directorio Ejecutivo del Fondo Monetario Internacional concluyó la primera revisión del acuerdo con… The post Directorio del FMI autoriza un segundo desembolso de $us 214 millones para Bolivia first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T01:31:10+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/ecuador-aprueba-aumentar-penas-crimen-organizado-reducirlas-militares_1797557321",
-   "titulo": "Ecuador aprueba aumentar las penas al crimen organizado y reducirlas a los militares",
-   "resumen": "El proyecto aprobado, que busca \"combatir la impunidad\" según el oficialismo, contempla 130 artículos reformatorios, incide sobre 174 disposiciones del código penal e incluye la tipificación de nuevos delitos",
-   "fecha": "2026-12-18T01:28:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/china-eleva-escala-nacional-investigacion-escandalo-carne-cerdos-enfermos_1797557207",
-   "titulo": "China eleva a escala nacional la investigación sobre escándalo de carne de cerdos enfermos",
-   "resumen": "La Oficina de Seguridad Alimentaria del Consejo de Estado (Ejecutivo chino) puso el caso bajo supervisión especial y ordenó a la provincia de Heilongjiang investigar a fondo el sacrificio y venta ilegal de estos animales, castigar a los responsables y depurar responsabilidades",
-   "fecha": "2026-12-18T01:26:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/fujimori-suma-segunda-dimision-dentro-gabinete-cuatro-meses-mandato-peru_1797557030",
-   "titulo": "Fujimori suma la segunda dimisión dentro de su gabinete en cuatro meses de mandato en Perú",
-   "resumen": "La directora del programa social Juntos, Never Miranda, confirmó al Canal N la renuncia de la ministra y adujo \"motivos personales\". \"Nos ha pedido que redoblemos esfuerzos, continuemos la linea, y, si podemos mejorar, que mejoremos en función de los que más nos necesitan\", agregó",
-   "fecha": "2026-12-18T01:23:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/posponen-lanzamiento-satelite-europeo-busca-mejorar-pronosticos-climaticos_1797556881",
-   "titulo": "Posponen el lanzamiento del satélite europeo que busca mejorar pronósticos climáticos",
-   "resumen": "El satélite debía despegar a bordo de un cohete portador Ariane desde el puerto espacial europeo en la Guyana Francesa a las 21.36 hora local (00.36 GMT), pero un minuto antes del lanzamiento el director de operaciones anunció que el despegue se cancelaba",
-   "fecha": "2026-12-18T01:21:21+00:00",
    "medio": "El Deber"
   }
  ]
