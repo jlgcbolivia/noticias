@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T11:39:48.461968+00:00",
+ "actualizado": "2026-12-20T12:56:10.629623+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,48 @@
  },
  "noticias": [
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/estados-unidos-designa-al-maniac-murder-cult-como-organizacion-terrorista-tras-vincularlo-a-un-tiroteo-escolar-y-un-complot-con-caramelos-envenenados/",
+   "titulo": "Estados Unidos designa al \"Maniac Murder Cult\" como organización terrorista tras vincularlo a un tiroteo escolar y un complot con caramelos envenenados",
+   "resumen": "El Departamento de Estado aplicó una doble sanción al grupo neonazi, que opera principalmente en internet y recluta menores para cometer actos de violencia",
+   "fecha": "2026-12-20T12:39:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/cancilleria-activa-gestiones-rae-defender-origen-boliviano-diablada_1797769944",
+   "titulo": "Cancillería activa gestiones ante la RAE para defender el origen boliviano de la Diablada",
+   "resumen": "La RAE modificó la definición de la danza y ahora la presenta como típica de Bolivia, Chile y Perú. La versión que reconocía el origen boliviano de la diablada estuvo vigente por más de 30 años.",
+   "fecha": "2026-12-20T12:32:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-exingeniero-de-xai-denuncio-que-lo-despidieron-por-advertir-sobre-riesgos-de-seguridad-con-grok/",
+   "titulo": "Un exingeniero de xAI denunció que lo despidieron por advertir sobre riesgos de seguridad con Grok",
+   "resumen": "Devin Kim sostiene que perdió su puesto en septiembre de 2025, cuando preparaba un informe interno sobre posibles usos peligrosos del chatbot de inteligencia artificial. Su testimonio figura en el caso de cuatro fiscales estatales",
+   "fecha": "2026-12-20T12:07:45+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/navidad-ano-nuevo-ministerio-trabajo-confirma-feriados-proyectan-dos-fines-semana-largos_1797767325",
+   "titulo": "Navidad y Año Nuevo: Ministerio de Trabajo confirma feriados y se proyectan dos fines de semana largos",
+   "resumen": "También se dispone horario continuo los días 24 y 31 de diciembre en el sector público. En el ámbito privado, la aplicación dependerá de acuerdos entre empleadores y trabajadores",
+   "fecha": "2026-12-20T11:48:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261220/asociacion-magistrados-exige-independencia-judicial-anuncia-denuncia",
+   "titulo": "Asociación de Magistrados exige independencia judicial y anuncia denuncia en la CIDH y la ONU",
+   "resumen": "La Asociación de Magistrados de Bolivia (Amabol) calificó la aprehensión de los dos jueces en Santa Cruz como grave y manifestó “su más enérgico rechazo a toda forma de persecución, intimidación, represalia o instrumentalización del poder punitivo del Estado contra quienes ejercen la función jurisdiccional”. En ese marco, anunció denuncias ante organismos internacionales, según Unitel.",
+   "fecha": "2026-12-20T11:48:22+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/nunca-habia-visto-nada-igual-25-anos-informando-ciberseguridad-artex-herramienta-ia-esta-potenciando-hackeos-masivos_1797767268",
+   "titulo": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
+   "resumen": "Artex parece ser la primera herramienta con la que ese riesgo hipotético se ha convertido en realidad. Permite a usuarios con poca experiencia convertir un chatbot en un hacker capaz de realizar ciberataques automatizados con escasa supervisión humana",
+   "fecha": "2026-12-20T11:47:48+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/jueces-detenidos-asociacion-de-magistrados-exige-independencia-judicial-y-anuncia-denuncia-en-la-cidh-y-la-onu-ED25627300",
    "titulo": "Jueces detenidos: Asociación de Magistrados exige independencia judicial y anuncia denuncia en la CIDH y la ONU",
    "resumen": "El juez Álvaro Gutiérrez fue aprehendido este sábado, al término de la audiencia cautelar en la que dispuso la libertad con medidas sustitutivas de la jueza ...",
@@ -29,6 +71,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261220/ucrania-lanza-ataque-drones-misiles-contra-puente-kerch",
+   "titulo": "Ucrania lanza ataque con drones y misiles contra el puente de Kerch",
+   "resumen": "Las Fuerzas Armadas de Ucrania atacaron la madrugada de este domingo con más de 200 drones y misiles el puente de Crimea, que une Rusia con la península ucraniana de Crimea, anexionada ilegalmente por Moscú en 2014, informaron las autoridades impuestas por el Kremlin. Esto obligó a suspender el tráfico ferroviario por segunda vez en una semana. \"El enemigo ha atacado una vez más el puente de Crimea. En total, lanzó más de 200 drones y misiles\",…",
+   "fecha": "2026-12-20T11:18:23+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eju.tv/2026/12/el-ministerio-de-trabajo-confirma-los-feriados-de-navidad-y-ano-nuevo-para-el-25-de-diciembre-y-el-1-de-enero/",
    "titulo": "El Ministerio de Trabajo confirma los feriados de Navidad y Año Nuevo para el 25 de diciembre y el 1 de enero",
    "resumen": "",
@@ -41,6 +90,41 @@
    "resumen": "La víctima tenía el equipaje listo para un crucero familiar; las inundaciones en Sanford habrían vuelto indistinguibles los caminos y los estanques",
    "fecha": "2026-12-20T10:22:39+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/secreto-sobrevivientes-periodista-investigo-accidente-avion-chapecoense-6-personas-salvaron-71-murieron_1797760630",
+   "titulo": "\"El secreto de los sobrevivientes\": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron",
+   "resumen": "Javier Sinay, autor del libro, muestra qué papel desempeñaron las compañías de seguros, las autoridades de varios países y una aerolínea con dificultades financieras en la cadena de acontecimientos que condujo a la tragedia",
+   "fecha": "2026-12-20T09:57:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/violencia-decenas-heridos-protestas-nuevo-gobierno-israel-convocadas-netanyahu_1797760306",
+   "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+   "resumen": "Netanyahu, el político que más tiempo ha ocupado el cargo de primer ministro en la historia de Israel, afirmó el sábado que se trataba de una \"lucha\" por su \"hogar\". \"Lucharemos en la Knéset, en las calles y en todas partes por nuestra identidad y por nuestra propia existencia\", arengó a los manifestantes",
+   "fecha": "2026-12-20T09:51:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/abuchean-vicepresidente-eeuu-conferencia-conservadora_1797758423",
+   "titulo": "Abuchean al vicepresidente de EEUU en una conferencia conservadora",
+   "resumen": "La contundente derrota de los republicanos en las elecciones legislativas de medio mandato de noviembre en Estados Unidos ha suscitado dudas sobre si los votantes preferirían a alguien que no esté vinculado al gobierno de Trump",
+   "fecha": "2026-12-20T09:20:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/iran-prohibe-videojuego-gta-vi-violencia-desnudez_1797750660",
+   "titulo": "Irán prohíbe el videojuego GTA VI por violencia y desnudez",
+   "resumen": "La prohibición se da después de que las versiones anteriores de la franquicia también enfrentaron restricciones en Irán por su contenido. Sin embargo, podría ser difícil aplicar la prohibición dado que el juego está disponible digitalmente en tiendas en línea",
+   "fecha": "2026-12-20T07:11:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/adolescentes-vulnerables-captadas-rusia-envenenar-soldados-ucrania_1797742492",
+   "titulo": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
+   "resumen": "En octubre, un militar fue presuntamente envenenado por una joven de 16 años en Kyiv, y en Járkov un colombiano que prestaba servicio en la Guardia Nacional de Ucrania fue asesinado por dos chicas menores de edad",
+   "fecha": "2026-12-20T04:54:52+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/20/resultados-de-powerball-todos-los-numeros-ganadores-del-19-de-diciembre-del-2026/",
@@ -97,6 +181,13 @@
    "resumen": "",
    "fecha": "2026-12-20T03:00:18+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261219/magistrados-se-declaran-emergencia-denuncia-vulneracion-independencia",
+   "titulo": "Magistrados se declaran en emergencia y denuncia vulneración a la independencia tras aprehensión del juez",
+   "resumen": "La Asociación de Magistrados de Santa Cruz se declaró en emergencia, con alcance nacional, tras la aprehensión del juez Álvaro Gutiérrez, quien fue detenido por efectivos policiales luego de emitir una resolución que dispuso la liberación de la jueza Carla Lorena Áñez. La presidenta de la institución calificó el hecho como un “atropello” y advirtió que “una independencia judicial que está siendo amedrentada no tiene un Estado de derecho”.",
+   "fecha": "2026-12-20T02:53:38+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.lostiempos.com/actualidad/seguridad/20261219/aprehenden-brasileno-integrante-organizacion-balas-na-cara-cochabamba",
@@ -202,6 +293,13 @@
    "resumen": "La marca realizó el BYD Shark Experience Project en Santa Cruz, una jornada que permitió conocer las prestaciones de la camioneta híbrida enchufable en una pista off-road que recreó las condiciones de los caminos cruceños",
    "fecha": "2026-12-20T01:35:34+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/planes-hoy-siete-ferias-esperan-choclo-frutilla-platos-tipicos/202612192130401000751.html",
+   "titulo": "¿Sin planes para hoy? Siete ferias te esperan con choclo, frutilla y platos típicos",
+   "resumen": "Las actividades se realizarán en Sacaba, Tiquipaya, Quillacollo, Sipe Sipe, Capinota y Villa Rivero. La oferta incluye humintas, jak’a lawa, choclo con quesillo, platos típicos, productos derivados de frutas y hortalizas, además de música y actividades tradicionales.",
+   "fecha": "2026-12-20T01:30:40+00:00",
+   "medio": "Opinión"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/personaje-ano-productores-crucenos-reciben-distincion-aporte-bolivia_1797730145",
@@ -313,6 +411,13 @@
    "titulo": "Aplazan por segunda vez lanzamiento del satélite europeo que mejorará pronóstico climático",
    "resumen": "El satélite debía despegar este domingo desde el puerto espacial europeo en la Guayana Francesa a bordo del Ariane 6 a las 21.36 hora local (00.36 GMT), después de haber sido aplazado el primer intento de lanzamiento el viernes",
    "fecha": "2026-12-20T00:47:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/enjambre-horrores-cotidianos-esta-pulsera-ia-escucho-conversaciones-privadas-semanas_1797727338",
+   "titulo": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
+   "resumen": "Los dispositivos tecnológicos tienen la capacidad de escuchar y gestionar la información que reciben. Las empresas cuentan con un detallado diario de actividades de sus usuarios",
+   "fecha": "2026-12-20T00:42:18+00:00",
    "medio": "El Deber"
   },
   {
@@ -3408,111 +3513,6 @@
    "resumen": "El Gobierno prevé que las primeras señales de llegada de capitales se perciban en seis a ocho meses.",
    "fecha": "2026-12-18T16:43:12+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/anulan-la-condena-de-130-anos-a-richard-allen-por-los-asesinatos-de-dos-adolescentes-en-delphi-y-ordenan-un-nuevo-juicio/",
-   "titulo": "Anulan la condena de 130 años a Richard Allen por los asesinatos de dos adolescentes en Delphi y ordenan un nuevo juicio",
-   "resumen": "Dos jueces de Indiana determinaron que el proceso contra el hombre señalado de matar a Abby Williams y Libby German en 2017 no cumplió los estándares constitucionales mínimos para garantizar un veredicto confiable",
-   "fecha": "2026-12-18T16:42:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/newsom-avanzara-con-la-conmutacion-de-166-penas-de-muerte-en-california-mientras-espera-el-fallo-del-tribunal/",
-   "titulo": "Newsom avanzará con la conmutación de 166 penas de muerte en California mientras espera el fallo del tribunal",
-   "resumen": "El gobernador busca transformar cada sentencia capital vigente en cadena perpetua sin posibilidad de libertad condicional, pero la Corte Suprema frenó por ahora su iniciativa más amplia de clemencia masiva",
-   "fecha": "2026-12-18T16:41:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-devuelve-chile-40-vehiculos-recuperados-tres-departamentos_1797612044",
-   "titulo": "Bolivia devuelve a Chile 40 vehículos recuperados en tres departamentos",
-   "resumen": "De visita en Bolivia, el ministro chileno Martín Arrau participó en la entrega. Ambos países prevén tener listo a principios de febrero un plan contra el crimen organizado.",
-   "fecha": "2026-12-18T16:40:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/distrito-10-capital-crucena-alista-segunda-minga-dengue-zika-chikungunya_1797612021",
-   "titulo": "La capital cruceña alista la segunda minga contra el dengue, zika y chikungunya; será en el Distrito 10",
-   "resumen": "Unos 600 funcionarios participarán en la jornada de limpieza que se realizará este sábado 19 de diciembre en el Distrito 10. Se habilitarán 35 puntos de acopio para retirar posibles criaderos de mosquitos.",
-   "fecha": "2026-12-18T16:40:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/capturan-6-brasilenos-vinculados-rescate-frustrado-lider-criminal-junior-almeida_1797611910",
-   "titulo": "Capturan a 6 brasileños vinculados al rescate frustrado del líder criminal Junior de Almeida",
-   "resumen": "La Policía realizó operativos en la terminal Bimodal y en la zona del Plan Tres Mil, donde cayeron los extranjeros y un boliviano, que presuntamente integraban el grupo armado que irrumpió una clínica en busca de recuperar al líder de la organización 'Amigos do Estado'",
-   "fecha": "2026-12-18T16:38:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/investigan-triple-asesinato-balazos-sorata-vinculado-al-presunto-robo",
-   "titulo": "Investigan triple asesinato a balazos en Sorata vinculado al presunto robo de minerales",
-   "resumen": "Tres personas perdieron la vida tras ser atacadas con impactos de arma de fuego en la comunidad de Yani, perteneciente al municipio de Sorata, en el departamento de La Paz. Según los reportes preliminares del Ministerio Público, el hecho estaría relacionado con actividades ilícitas de sustracción de minerales. De acuerdo con el informe brindado por el fiscal coordinador de La Paz, Edwin Sarmiento, pobladores de la zona auxiliaron a los heridos y…",
-   "fecha": "2026-12-18T16:35:03+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/reos-hallados-bs-50-mil-23-celulares-televisores-bebidas-requisa-carcel-san-pablo-quillacollo_1797610920",
-   "titulo": "Hallan Bs 50 mil, 23 celulares, 120 televisores y otros objetos prohibidos en la cárcel de Quillacollo",
-   "resumen": "Una requisa sorpresa permitió encontrar una gran cantidad de objetos de valor y artículos prohibidos en poder de los internos de la cárcel de San Pablo de Quillacollo, donde permanecen detenidas 650 personas. La Policía anunció que intensificará los controles para prevenir posibles incidentes.",
-   "fecha": "2026-12-18T16:22:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/tres-personas-son-acribilladas-sorata-presumen-que-autores-dedican-robo-minerales/202612181219231000678.html",
-   "titulo": "Tres personas son acribilladas en Sorata; presumen que los autores se dedican al robo de minerales",
-   "resumen": "Tres personas fueron asesinadas a balazos en la comunidad de Yani, ubicada en el municipio de Sorata, La Paz. La Fiscalía maneja como primera hipótesis que el triple crimen estaría relacionado con el robo de minerales y presume que los autores...",
-   "fecha": "2026-12-18T16:19:23+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/es-una-nueva-era-para-bolivia-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras/",
-   "titulo": "“Es una nueva era para Bolivia”: Gobierno destaca devolución de vehículos a Chile y proyecta trabajo conjunto en fronteras",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- En el marco del fortalecimiento de las relaciones bilaterales y la cooperación en materia de seguridad, los ministros de Defensa y de Gobierno, Ernesto Justiniano Urenda y Marco Antonio Oviedo, respectivamente, participaron junto al ministro de Seguridad Pública de Chile, Martín Arrau García, en el acto de […] La entrada “Es una nueva era para Bolivia”: Gobierno destaca devolución de vehículos a Chile y…",
-   "fecha": "2026-12-18T16:15:54+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ypfb-busca-financiar-banca-privada-importacion-crudo-refinerias_1797610464",
-   "titulo": "YPFB busca financiar con la banca privada la importación de crudo para sus refinerías",
-   "resumen": "Sebastián Daroca anunció la incorporación de nuevos proveedores, alternativas logísticas y entidades financieras al modelo de abastecimiento. La estatal busca que sus refinerías compren petróleo, lo procesen y comercialicen directamente sus derivados.",
-   "fecha": "2026-12-18T16:14:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/todo-por-partes-30/",
-   "titulo": "TODO POR PARTES",
-   "resumen": "Otro Kanal - Emisión 18 de diciembre, 2026.",
-   "fecha": "2026-12-18T16:14:04+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/kentucky-confirmo-la-cadena-perpetua-de-brooks-houck-por-la-muerte-de-crystal-rogers-aunque-nunca-hallaron-su-cuerpo/",
-   "titulo": "Kentucky confirmó la cadena perpetua de Brooks Houck por la muerte de Crystal Rogers, aunque nunca hallaron su cuerpo",
-   "resumen": "La Corte Suprema estatal dejó firme la condena por asesinato del exnovio de la madre de cinco hijos, desaparecida en 2015, y sostuvo que las pruebas circunstanciales bastaban para el veredicto",
-   "fecha": "2026-12-18T16:13:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/eeuu-equipa-policia-militar-bolivia-200-sets-proteccion_1797610340",
-   "titulo": "EEUU equipa a la Policía Militar de Bolivia con 200 sets de protección",
-   "resumen": "La donación incluye cascos, protectores de pecho y piernas, además de bastones. El material será distribuido entre unidades del Ejército y la Armada.",
-   "fecha": "2026-12-18T16:12:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-hombre-podria-recibir-dos-penas-de-muerte-por-asesinar-a-la-esposa-de-su-primo-y-a-la-expareja-de-su-novia/",
-   "titulo": "Un hombre podría recibir dos penas de muerte por asesinar a la esposa de su primo y a la expareja de su novia",
-   "resumen": "El juez decidirá si impone la pena capital o la cadena perpetua tras una audiencia prevista para abril de 2027, mientras el primo que habría encargado el crimen espera juicio",
-   "fecha": "2026-12-18T16:11:39+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/revilla-defiende-sus-visitas-provincias-y-dice-que-antecesores-eran-de-%E2%80%9Cescritorio-y-veces",
-   "titulo": "Revilla defiende sus visitas a provincias y dice que antecesores eran de “escritorio y, a veces, con cervezas”",
-   "resumen": "El gobernador Luis Revilla defendió sus visitas a las provincias del departamento de La Paz, como parte de su gestión y de la necesidad de conocer los 87 municipios. Revilla se pronunció respecto a las críticas de su antecesor, Santos Quispe, quien calificó los viajes del gobernador como de “turismo”. Consideró “gracioso” que se califique de “turismo” una actividad de trabajo. “Yo tengo que hacer mi trabajo en las 20 provincias y los 87…",
-   "fecha": "2026-12-18T16:10:21+00:00",
-   "medio": "Erbol"
   }
  ]
 }
