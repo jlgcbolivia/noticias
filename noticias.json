@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T01:00:31.989147+00:00",
+ "actualizado": "2026-12-20T01:52:15.177190+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,55 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/cae-una-adulta-mayor-que-pretendia-viajar-a-italia-con-18-matracas-de-quirquincho-ND25626092",
+   "titulo": "Cae una adulta mayor que pretendía viajar a Italia con 18 matracas de quirquincho",
+   "resumen": "Los uniformados aprehendieron a la propietaria de la maleta en el aeropuerto y ahora deberá enfrentar una investigación por el delito de tráfico ilegal de vi...",
+   "fecha": "2026-12-20T01:52:15.177190+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/inspeccion-tecnica-vehicular-vence-domingo-policia-aun-evalua-posible-ampliacion/202612192145381000755.html",
+   "titulo": "La inspección técnica vehicular vence este domingo y la Policía aún evalúa una posible ampliación",
+   "resumen": "Los conductores tienen hasta este domingo 20 de diciembre para cumplir con la inspección técnica vehicular (ITV) 2026 sin exponerse a una multa de Bs 100. Ante la proximidad del vencimiento, la Policía amplió el horario de atención en los puntos...",
+   "fecha": "2026-12-20T01:45:38+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/sucre-investigan-a-dos-personas-por-acopio-de-mas-de-8-000-litros-de-gasolina-con-destino-a-potosi/",
+   "titulo": "Sucre: investigan a dos personas por acopio de más de 8.000 litros de gasolina con destino a Potosí",
+   "resumen": "Chuquisaca, 19 de diciembre de 2026 (ABI). – El Ministerio Público activó una investigación en contra de Edgar F. R. y Wilder C. C., quienes tenían en su poder 8.600 litros de gasolina, transportados en un camión y con presunto destino al norte de Potosí. Los antecedentes señalan que el 17 de diciembre, durante un […] La entrada Sucre: investigan a dos personas por acopio de más de 8.000 litros de gasolina con destino a Potosí se publicó primero…",
+   "fecha": "2026-12-20T01:41:14+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/aprehenden-juez-que-dispuso-libertad-colega-carla-anez/202612192137561000753.html",
+   "titulo": "Aprehenden a juez que dispuso la libertad de su colega Carla Áñez",
+   "resumen": "El abogado Jorge Valda, defensor de la jueza Carla Áñez, denunció la aprehensión del juez Álvaro Gutiérrez, quien dispuso que su defendida enfrente en libertad el proceso penal que se sigue en su contra. El jurista calificó el hecho como un...",
+   "fecha": "2026-12-20T01:37:56+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/plaza-irradia-navidad-espectacular-mapping-fachada-casa-cultura_1797730664",
+   "titulo": "La plaza irradia navidad con un espectacular Mapping en la fachada de la Casa de la Cultura",
+   "resumen": "El alcalde Manuel Saavedra participó de la proyección audiovisual que se realizó en las paredes de la Casa de la Cultura, convirtiendo la Plaza 24 de Septiembre en un espacio de encuentro y entretenimiento familiar",
+   "fecha": "2026-12-20T01:37:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/byd-pone-prueba-potencia-tecnologia-shark-experiencia-todoterreno_1797730534",
+   "titulo": "BYD pone a prueba la potencia y tecnología de su Shark en una experiencia todoterreno",
+   "resumen": "La marca realizó el BYD Shark Experience Project en Santa Cruz, una jornada que permitió conocer las prestaciones de la camioneta híbrida enchufable en una pista off-road que recreó las condiciones de los caminos cruceños",
+   "fecha": "2026-12-20T01:35:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/aprehenden-juez-que-dispuso-la-libertad-de-su-colega-carla-%C3%A1%C3%B1ez",
+   "titulo": "Aprehenden a juez que dispuso la libertad de su colega Carla Áñez",
+   "resumen": "El abogado Jorge Valda, defensor de la jueza Carla Áñez, denunció la aprehensión del juez Álvaro Gutiérrez, quien dispuso que su defendida enfrente en libertad el proceso penal que se sigue en su contra. El jurista calificó el hecho como un atentado contra la independencia judicial y exigió respeto a las decisiones jurisdiccionales. Mediante un pronunciamiento en sus redes sociales, Valda informó que Áñez recuperó su libertad y cuestionó que el…",
+   "fecha": "2026-12-20T01:11:19+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/paz-dice-que-envio-al-legislativo-una-ley-para-que-el-regimen-agropecuario-unificado-pase-a-las-gobernaciones-CD25625711",
    "titulo": "Paz dice que envió al Legislativo una ley para que el Régimen Agropecuario Unificado pase a las gobernaciones",
@@ -36,11 +85,32 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/eeuu-avala-vender-armas-israel-6-000-millones-dolares-antes-visita-eisenkot_1797728417",
+   "titulo": "EEUU avala vender armas a Israel por 6.000 millones de dólares antes de visita de Eisenkot",
+   "resumen": "La transacción, notificada el viernes de manera formal al Congreso por el Departamento de Estado, contempla transferir bombas de 2.000 libras (más de 900 kilogramos) y grandes ojivas a Israel, además de armas letales a los Emiratos Árabes Unidos, expuso Hakeem Jeffries, líder de los demócratas en la Cámara baja, en un pronunciamiento",
+   "fecha": "2026-12-20T01:00:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/conforman-comision-abogados-defender-juez-gutierrez-anuncian-accion-libertad_1797728356",
+   "titulo": "Conforman comisión de abogados para defender al juez Gutiérrez y anuncian acción de libertad",
+   "resumen": "Ese equipo jurídico buscará la liberación de la autoridad judicial, aprehendida tras emitir una resolución de medidas cautelares. La defensa cuestiona el procedimiento y advierte una vulneración de la independencia judicial.",
+   "fecha": "2026-12-20T00:59:16+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://oxigeno.bo/santa-cruz-juez-libera-a-su-colega-que-favorecio-a-brasilenos-miembros-del-pcc-y-es-aprehendido/?utm_source=rss&utm_medium=rss&utm_campaign=santa-cruz-juez-libera-a-su-colega-que-favorecio-a-brasilenos-miembros-del-pcc-y-es-aprehendido",
    "titulo": "Santa Cruz: Juez libera a su colega que favoreció a brasileños miembros del PCC y es aprehendido",
    "resumen": "La Justicia en Santa Cruz dispuso medidas sustitutivas para la jueza Carla Lorena Áñez dentro del proceso que enfrenta por ordenar la libertad de cuatro ciudadanos brasileños integrantes del Primer… The post Santa Cruz: Juez libera a su colega que favoreció a brasileños miembros del PCC y es aprehendido first appeared on Oxígeno Digital .",
    "fecha": "2026-12-20T00:55:35+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/ecuador-gestiona-ayuda-internacional-afectados-nino-deja-74-fallecidos_1797728135",
+   "titulo": "Ecuador gestiona ayuda internacional para afectados por El Niño, que deja 74 fallecidos",
+   "resumen": "La UE apoya con un millón de euros (1.067.350 dólares al cambio actual) para agua potable, saneamiento e higiene, mientras que India aporta diez millones de tabletas de cloro y equipos contra incendios forestales",
+   "fecha": "2026-12-20T00:55:35+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/la-inspeccion-tecnica-vehicular-vence-este-domingo-y-la-policia-aun-evalua-una-posible-ampliacion/",
@@ -3443,76 +3513,6 @@
    "resumen": "El vocero presidencial, José Luis Gálvez, aseveró que el Gobierno tiene “planes inmediatos” de dictar un nuevo Estado de Excepción; sin embargo, advirtió que usará todas las “herramientas” a su… The post Gobierno dice que no hay “planes inmediatos” de un nuevo Estado de Excepción, pero advierte no permitirá los bloqueos first appeared on Oxígeno Digital .",
    "fecha": "2026-12-18T14:24:23+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-tiene-via-libre-fichar-armar-plantel-2027_1797603519",
-   "titulo": "Blooming tiene vía libre para fichar y armar su plantel para 2027",
-   "resumen": "La Academia cruceña dejó atrás las inhibiciones de la FIFA tras desembolsar más de 114 mil dólares. La dirigencia trabaja en la conformación del plantel y en la búsqueda de un nuevo entrenador.",
-   "fecha": "2026-12-18T14:18:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/tras-la-fachada-5/",
-   "titulo": "Tras la fachada",
-   "resumen": "Panorama de la Bolivia urbana contemporánea I Tras la fachada Viernes 18 de diciembre Conduce Guido Alejo Invitado Carlos Villagómez",
-   "fecha": "2026-12-18T14:15:29+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/richard-glossip-quedo-libre-tras-casi-tres-decadas-bajo-custodia-en-oklahoma/",
-   "titulo": "Richard Glossip quedó libre tras casi tres décadas bajo custodia en Oklahoma",
-   "resumen": "La jueza Natalie Mai consideró cumplida la pena por encubrimiento del antiguo condenado a muerte, quien enfrentó nueve fechas de ejecución desde 1997",
-   "fecha": "2026-12-18T14:11:14+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/panetones-crudos-y-proveedor-sin-registro-sanitario-desatan-reclamos-en-la-usfx",
-   "titulo": "Panetones crudos y proveedor sin registro sanitario desatan reclamos en la USFX",
-   "resumen": "Iván Ramos - Periodismo que Cuenta El Senasag identificó a Bocatto como proveedora de los panetones decomisados por no ser aptos para el consumo humano y confirmó que la empresa carece de registro sanitario. Los trabajadores cuestionan la calidad del canastón, el destino de sus aportes y exigen cuentas a la dirigencia sindical. «El panetón está crudo» fue una de las observaciones que motivó el decomiso de los productos entregados a los…",
-   "fecha": "2026-12-18T14:10:56+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/aaps-activa-una-estrategia-nacional-para-verificar-la-calidad-del-agua-potable/",
-   "titulo": "AAPS activa una estrategia nacional para verificar la calidad del agua potable",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– La calidad del agua potable que llega a los hogares bolivianos tendrá nuevos mecanismos de verificación con la puesta en marcha de una estrategia nacional de la Autoridad de Fiscalización y Control Social de Agua Potable y Saneamiento Básico (AAPS), que contempla controles extraordinarios, análisis de laboratorios […] La entrada AAPS activa una estrategia nacional para verificar la calidad del agua potable…",
-   "fecha": "2026-12-18T14:10:24+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/nexocorp-cierra-ano-nueva-sucursal-integral-farmacorp-amarket-ventura-mall-sur_1797602685",
-   "titulo": "Nexocorp cierra el año con una nueva sucursal integral de Farmacorp y Amarket en Ventura Mall Sur",
-   "resumen": "El nuevo espacio integra salud, bienestar y conveniencia, amplía su oferta con una nueva categoría de productos para el hogar y ofrece horarios extendidos de atención: la farmacia de 07:00 a 23:00 y el supermercado las 24 horas del día",
-   "fecha": "2026-12-18T14:04:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-atribuye-el-retorno-al-superavit-comercial-a-la-capacidad-productiva-de-bolivia-pese-a-los-bloqueos/?utm_source=rss&utm_medium=rss&utm_campaign=paz-atribuye-el-retorno-al-superavit-comercial-a-la-capacidad-productiva-de-bolivia-pese-a-los-bloqueos",
-   "titulo": "Paz atribuye el retorno al superávit comercial a la capacidad productiva de Bolivia pese a los bloqueos",
-   "resumen": "El presidente Rodrigo Paz vinculó el retorno de Bolivia al superávit comercial con el esfuerzo de los sectores productivos que mantuvieron sus actividades pese a las dificultades y los bloqueos… The post Paz atribuye el retorno al superávit comercial a la capacidad productiva de Bolivia pese a los bloqueos first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T14:00:41+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/velasco-santa-cruz-no-fue-a-pedir-ayuda-a-eeuu-fue-a-buscar-capital-tecnologia-y-sociedades-estrategicas-HB25601677",
-   "titulo": "Velasco: Santa Cruz no fue a pedir ayuda a EEUU, “fue a buscar capital, tecnología y sociedades estratégicas”",
-   "resumen": "El gobernador cruceño anunció que el lunes presentará una obra de salud inédita en Bolivia, con recursos propios y cooperación internacional, y confirmó que ...",
-   "fecha": "2026-12-18T13:58:00.936773+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/se-desarrolla-la-audiencia-de-libertad-de-la-jueza-anez-denunciada-por-los-delitos-de-prevaricato-e-incumplimiento-de-deberes-KB25600857",
-   "titulo": "Se desarrolla la audiencia de libertad de la jueza Añez, denunciada por los delitos de prevaricato e incumplimiento de deberes",
-   "resumen": "Su abogado defensor, Jorge Valda, planteó una acción de libertad argumentando irregularidades en la denuncia de la Fiscalía",
-   "fecha": "2026-12-18T13:58:00.936773+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/ningun-modelo-es-sostenible-con-deuda-los-creditos-no-resuelven-los-problemas-de-la-economia-advierte-chavez-EB25600499",
-   "titulo": "Ningún modelo es sostenible con deuda, los créditos no resuelven los problemas de la economía, advierte Chávez",
-   "resumen": "El economista Gonzalo Chávez advirtió que los créditos “son salvavidas” que “no van a resolver la economía boliviana”.",
-   "fecha": "2026-12-18T13:58:00.936773+00:00",
-   "medio": "Unitel"
   }
  ]
 }
