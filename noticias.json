@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T13:58:02.681349+00:00",
+ "actualizado": "2026-12-20T14:53:58.861475+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,55 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-jueza-anez-viajo-a-colombia-recientemente-el-gobierno-investiga-el-flujo-migratorio-LD25629640",
+   "titulo": "La jueza Áñez viajó a Colombia recientemente; el Gobierno investiga el flujo migratorio",
+   "resumen": "Además del presunto favorecimiento a miembros del PCC, las pesquisas contra la autoridad judicial alcanzan a su flujo migratorio, revelaron fuentes del Gobie...",
+   "fecha": "2026-12-20T14:53:58.861475+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/ocho-operativos-permiten-el-comiso-de-mercancia-de-contrabando-valuada-en-mas-de-bs-722-000/",
+   "titulo": "Ocho operativos permiten el comiso de mercancía de contrabando valuada en más de Bs 722.000",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Ocho operativos ejecutados en cinco departamentos permitieron el comiso de mercancía valorada en aproximadamente Bs 722.660 y con un peso estimado de 26,07 toneladas, informó este domingo la Aduana Nacional. Los controles físico-documentales se desarrollaron en rutas estratégicas de Santa Cruz, Tarija, Cochabamba, Potosí y Oruro, […] La entrada Ocho operativos permiten el comiso de mercancía de…",
+   "fecha": "2026-12-20T14:48:53+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-pedraza-enoumba-ventura_1797776914",
+   "titulo": "Oriente tras Pedraza, Enoumbá y Ventura",
+   "resumen": "La dirigencia albiverde inició los contactos con los tres futbolistas para reforzar el plantel de cara a la temporada 2027. Ventura ve con buenos ojos regresar a Santa Cruz y vestir nuevamente la camiseta refinera.",
+   "fecha": "2026-12-20T14:28:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/grupo-iberoamericano-de-magistrados-denuncia-criminalizaci%C3%B3n-de-jueces-en-bolivia",
+   "titulo": "Grupo Iberoamericano de Magistrados denuncia criminalización de jueces en Bolivia",
+   "resumen": "El Grupo Iberoamericano de la Unión Internacional de Magistrados (UIM) expresó su enérgico rechazo a la aprehensión de la jueza Carla Áñez y manifestó su profunda preocupación por la detención del juez Álvaro Gutiérrez, al advertir una tendencia a la “criminalización” del ejercicio de la función jurisdiccional en Bolivia.",
+   "fecha": "2026-12-20T14:26:32+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/reportan-la-explosion-de-un-local-de-comida-rapida-en-la-ciudad-de-oruro/",
+   "titulo": "Reportan la explosión de un local de comida rápida en la ciudad de Oruro",
+   "resumen": "Oruro, 20 de diciembre de 2026 (ABI). – Un local de comida rápida sufrió una explosión este domingo en la calle Pagador, entre Adolfo Mier y Junín, de la ciudad de Oruro. Debido a este hecho, se reportó preliminarmente que al menos dos personas resultaron heridas. La onda expansiva destruyó gran parte del establecimiento y […] La entrada Reportan la explosión de un local de comida rápida en la ciudad de Oruro se publicó primero en ABI .",
+   "fecha": "2026-12-20T14:18:15+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/la-crisis-de-gatos-callejeros-en-estados-unidos-crece-y-los-graneros-se-abren-como-refugio-alternativo/",
+   "titulo": "La crisis de gatos callejeros en Estados Unidos crece y los graneros se abren como refugio alternativo",
+   "resumen": "Rescatistas de Nueva York promueven la reubicación de felinos salvajes en establos mientras la sobrepoblación supera con creces la capacidad de adopción disponible en el país",
+   "fecha": "2026-12-20T14:04:45+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/ministerio-de-trabajo-confirma-feriados-nacionales-por-navidad-y-ano-nuevo/",
+   "titulo": "Ministerio de Trabajo confirma feriados nacionales por Navidad y Año Nuevo",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI).– El Ministerio de Trabajo confirmó los feriados nacionales del viernes 25 de diciembre, por Navidad, y del viernes 1 de enero de 2027, por Año Nuevo, fechas en las que se suspenderán las actividades públicas y privadas en todo el territorio nacional. Mediante el comunicado DGTHSO-0053/2026, difundido […] La entrada Ministerio de Trabajo confirma feriados nacionales por Navidad y Año Nuevo se publicó primero…",
+   "fecha": "2026-12-20T14:01:28+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/san-matias-agentes-de-la-policia-ejecutan-allanamientos-en-busca-de-los-sicarios-y-aprehenden-a-un-exconcejal-KD25625870",
    "titulo": "San Matías: Agentes de la Policía ejecutan allanamientos en busca de los sicarios y aprehenden a un exconcejal",
@@ -41,6 +90,13 @@
    "resumen": "La renuncia del entrenador argentino Gustavo Álvarez a Liga de Quito abre una leve posibilidad de que el boliviano Gabriel Villamil permanezca en el equipo ecuatoriano, aunque esa opción dependerá de las decisiones que tome la dirigencia. Desde la llegada de Álvarez, el técnico no tomó en cuenta al ...",
    "fecha": "2026-12-20T13:58:02.681349+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-abuelo-de-nueva-jersey-fue-imputado-por-la-muerte-de-sus-dos-nietos-en-un-accidente-de-lancha-mientras-conducia-ebrio/",
+   "titulo": "Un abuelo de Nueva Jersey fue imputado por la muerte de sus dos nietos en un accidente de lancha mientras conducía ebrio",
+   "resumen": "Un gran jurado lo acusó de cuatro cargos de homicidio meses después del choque en el Canal Intracostero",
+   "fecha": "2026-12-20T13:53:31+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/20/la-gobernadora-de-nueva-york-vuelve-a-vetar-el-proyecto-de-ley-para-sumar-conductores-en-los-trenes-del-metro/",
@@ -3457,62 +3513,6 @@
    "resumen": "El jurado lo halló culpable de asesinato en segundo grado y aplicó una agravante; entre las víctimas hay un niño de 8 años y su abogado anunció que apelará",
    "fecha": "2026-12-18T18:02:08+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/18/estados-unidos-amplia-la-presion-sobre-cuba-sanciono-a-diez-entidades-y-cinco-personas-vinculadas-con-la-economia-de-la-dictadura/",
-   "titulo": "Estados Unidos amplía la presión sobre Cuba: sancionó a diez entidades y cinco personas vinculadas con la economía de la dictadura",
-   "resumen": "La Oficina de Control de Activos Extranjeros incorporó a los designados bajo la Orden Ejecutiva 14404, con alcance sobre un banco británico, firmas financieras, una operación petrolera y comercializadoras de energía solar",
-   "fecha": "2026-12-18T18:01:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-felicita-a-legisladores-que-votan-por-el-pais-mas-que-por-un-partido-politico-y-critica-a-jefes-que-piden-votar-no/?utm_source=rss&utm_medium=rss&utm_campaign=paz-felicita-a-legisladores-que-votan-por-el-pais-mas-que-por-un-partido-politico-y-critica-a-jefes-que-piden-votar-no",
-   "titulo": "Paz felicita a legisladores que “votan por el país más que por un partido político” y critica a “jefes” que piden “votar no”",
-   "resumen": "El presidente del Estado, Rodrigo Paz, felicitó este viernes a los legisladores que “votan por el país más que por un partido político” y aprueben las leyes que tienen “impacto… The post Paz felicita a legisladores que “votan por el país más que por un partido político” y critica a “jefes” que piden “votar no” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T17:54:54+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261218/gobierno-promulga-ley-mi-bolivia-lechera-fondo-inicial-bs-77-millones",
-   "titulo": "Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones",
-   "resumen": "Con un fondo inicial de Bs 77 millones, el Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. \"Si ustedes (productores) empiezan a transformar el sector lechero, empiezan a demostrar que podemos ser potencia lechera porque tenemos todo.",
-   "fecha": "2026-12-18T17:53:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/senado-reporta-130-leyes-aprobadas-gestion-2025-2026-reforma-constitucional-queda-pendiente_1797616257",
-   "titulo": "Senado aprueba más de 130 leyes en la gestión 2025-2026; la reforma constitucional queda pendiente",
-   "resumen": "La Cámara Alta convocó para este viernes a su última sesión de este año, antes del receso legislativo, y prevé aprobar en las siguientes horas las modificaciones que hicieron los Diputados al proyecto de ley de elección del Fiscal General del Estado.",
-   "fecha": "2026-12-18T17:50:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261218/senado-aprueba-credito-del-bid-us-500-millones-que-apunta-reforzar-reservas",
-   "titulo": "Senado aprueba crédito del BID por $us 500 millones que apunta a reforzar las reservas internacionales",
-   "resumen": "La Cámara de Senadores aprobó este viernes un crédito del Banco Interamericano de Desarrollo (BID) por $us 500 millones, destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal de Bolivia. El proyecto de ley que autoriza el préstamo internacional fue sancionado con el respaldo de la mayoría de los senadores presentes en la sesión, que se desarrolla a pocos días del inicio del receso parlamentario, previsto para el próximo lunes.",
-   "fecha": "2026-12-18T17:46:22+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/asesinatos-en-santa-cruz-y-pando-estan-vinculados-al-narcotrafico-asegura-comandante-de-la-policia-NB25606128",
-   "titulo": "Asesinatos en Santa Cruz y Pando “están vinculados al narcotráfico”, asegura comandante de la Policía",
-   "resumen": "La autoridad policial se refirió a los recientes hechos de asesinato que ocurrieron en zonas fronterizas; por lo que informó que se desplegó personal a estos...",
-   "fecha": "2026-12-18T17:42:43.170179+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/distrito-10-alista-segunda-minga-contra-el-dengue-zika-y-chikungunya-con-600-funcionarios-JB25604805",
-   "titulo": "Distrito 10 alista segunda minga contra el dengue, zika y chikungunya con 600 funcionarios",
-   "resumen": "La jornada de limpieza iniciará desde las 08:00, con concentración en el Coliseo Alas de Paz y 35 puntos de acopio habilitados",
-   "fecha": "2026-12-18T17:42:43.170179+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-senado-aprueba-la-ampliacion-del-alivio-tributario-por-seis-meses-y-envia-la-ley-a-diputados-AB25604510",
-   "titulo": "El Senado aprueba la ampliación del alivio tributario por seis meses y envía la ley a Diputados",
-   "resumen": "“Se amplia hasta el 30 de junio de 2027 el plazo para la regularización de las deudas tributarias de la Ley 1733”, se lee en el artículo 2 del documento que ...",
-   "fecha": "2026-12-18T17:42:43.170179+00:00",
-   "medio": "Unitel"
   }
  ]
 }
