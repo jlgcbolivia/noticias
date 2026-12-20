@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T02:47:19.642888+00:00",
+ "actualizado": "2026-12-20T03:47:46.558983+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,34 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eju.tv/2026/12/el-adios-a-luis-landriscina-poeta-del-humor-y-heroe-de-la-literatura-oral-argentina/",
+   "titulo": "El adiós a Luis Landriscina, poeta del humor y héroe de la literatura oral argentina",
+   "resumen": "",
+   "fecha": "2026-12-20T03:40:00+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/juez-y-dos-funcionarios-los-tres-aprehendidos-por-el-caso-carla-anez/",
+   "titulo": "Juez y dos funcionarios, los tres aprehendidos por el caso Carla Áñez",
+   "resumen": "",
+   "fecha": "2026-12-20T03:27:59+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/paz-atribuye-los-bloqueos-a-redes-ilicitas-y-descarta-gobernar-pendiente-de-las-encuestas/",
+   "titulo": "Paz atribuye los bloqueos a redes ilícitas y descarta gobernar pendiente de las encuestas",
+   "resumen": "",
+   "fecha": "2026-12-20T03:07:29+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/ee-uu-ataco-otra-lancha-en-el-pacifico-y-tres-personas-sobrevivieron/",
+   "titulo": "EE.UU. atacó otra lancha en el Pacífico y tres personas sobrevivieron",
+   "resumen": "",
+   "fecha": "2026-12-20T03:00:18+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/cae-una-adulta-mayor-que-pretendia-viajar-a-italia-con-18-matracas-de-quirquincho-ND25626092",
    "titulo": "Cae una adulta mayor que pretendía viajar a Italia con 18 matracas de quirquincho",
@@ -3485,34 +3513,6 @@
    "resumen": "El sismo se produjo a unos 40 kilómetros de profundidad frente a la costa este de Hokkaido",
    "fecha": "2026-12-18T14:53:52.687496+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/medico-la-vida-del-adolescente-sacado-por-la-fuerza-de-un-hospital-corre-riesgo-por-las-capsulas-de-droga-que-tiene-en-su-estomago-AB25601991",
-   "titulo": "Médico: La vida del adolescente sacado por la fuerza de un hospital “corre riesgo” por las cápsulas de droga que tiene en su estómago",
-   "resumen": "El director del nosocomio alertó que el menor solo eliminó cinco de unas 35 cápsulas y que el traslado fue planificado hacia una comunidad ayorea",
-   "fecha": "2026-12-18T14:53:52.687496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/el-fbi-busca-al-presunto-lider-mexicano-del-cartel-jalisco-nueva-generacion-por-una-estafa-de-usd-350-millones-contra-6000-estadounidenses/",
-   "titulo": "El FBI busca al presunto líder mexicano del Cártel Jalisco Nueva Generación por una estafa de USD 350 millones contra 6.000 estadounidenses",
-   "resumen": "Las autoridades federales colocaron a Julio César Montero Pinzón entre los diez fugitivos más buscados del país. El Departamento de Justicia ofrece USD 10 millones a quien brinde información para localizarlo",
-   "fecha": "2026-12-18T14:45:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/abuelita-postrada-otras-historias-pacientes-atendidos-mediante-telemedicina-santa-cruz_1797605045",
-   "titulo": "Una abuelita postrada y otras historias de pacientes atendidos mediante Telemedicina en Santa Cruz",
-   "resumen": "El servicio gratuito de la Gobernación ya alcanza un tercio de las atenciones de un hospital de tercer nivel, según 'JP' Velasco, quien compartió tres casos de pacientes que lo conmovieron.",
-   "fecha": "2026-12-18T14:44:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/grande-vulneracion-independencia-judicial-jueza-anez-defiende-audiencia_1797604917",
-   "titulo": "\"Es la más grande vulneración a la independencia judicial\": la jueza Áñez se defiende en su audiencia",
-   "resumen": "(VIDEO) Carla Lorena Áñez, hizo uso de la palabra en la audiencia de acción de libertad a la que se enfrenta en el Tribunal Tercero de Sentencia Penal, luego de interponer el recurso tras activarse una orden de aprehensión en su contra por presuntamente cometer prevaricato",
-   "fecha": "2026-12-18T14:41:57+00:00",
-   "medio": "El Deber"
   }
  ]
 }
