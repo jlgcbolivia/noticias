@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:55:12.596834+00:00",
+ "actualizado": "2026-12-20T18:54:07.107571+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,90 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/espera-la-cautelar-exconcejal-de-san-matias-es-acusado-de-vinculos-con-el-crimen-organizado-y-sicariato-IC25633092",
+   "titulo": "Espera la cautelar: Exconcejal de San Matías es acusado de vínculos con el crimen organizado y sicariato",
+   "resumen": "Juanito Vargas Pesoa fue capturado cuando intentaba huir por la parte trasera de su casa; la Policía lo señala por un caso de asesinato y presuntos nexos con...",
+   "fecha": "2026-12-20T18:54:07.107571+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/boda-ano-potosi-queda-marcada-denuncia-millonario-robo/202612201449421000769.html",
+   "titulo": "‘La boda del año’ en Potosí queda marcada por denuncia de millonario robo",
+   "resumen": "Mientras los festejos con artistas nacionales e internacionales se desarrollaban en el campo ferial de Cantumarca en Potosí, la Policía activaba el Plan Z tras recibir la denuncia de un millonario robo en el domicilio de Maguiver Ch. S., el novio...",
+   "fecha": "2026-12-20T18:49:42+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-juez-suspendio-la-demanda-contra-la-empresa-de-elon-musk-por-imagenes-sexuales-falsas-creadas-con-grok/",
+   "titulo": "Un juez suspendió la demanda contra la empresa de Elon Musk por imágenes sexuales falsas creadas con Grok",
+   "resumen": "El expediente continuará en pausa hasta enero, mientras ambas partes negocian acuerdo reservado que podría cerrar el caso sin determinar responsabilidades legales sobre material digital",
+   "fecha": "2026-12-20T18:46:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/diputada-requena-observa-que-la-ley-de-financiamiento-clim%C3%A1tico-fue-aprobada-sin",
+   "titulo": "Diputada Requena observa que la Ley de Financiamiento Climático fue aprobada 'sin transparencia' y 'a la mala'",
+   "resumen": "La diputada de la alianza Unidad, Cecilia Requena, observó que la Ley de Financiamiento Climático y Medio Ambiente, recientemente sancionada por la Asamblea Legislativa, carece de transparencia y fue aprobada sin tomar en cuenta propuestas de modificación. La norma está a la espera de la promulgación del presidente Rodrigo Paz. Durante la semana, el presidente del Senado, Diego Ávila, ponderó la importancia de esta ley y afirmó que \"Permitirá…",
+   "fecha": "2026-12-20T18:44:13+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/vence-plazo-pago-aguinaldo-ocurre-si-no-recibio_1797791599",
+   "titulo": "Vence el plazo para el pago del aguinaldo; ¿qué ocurre si no lo recibió?",
+   "resumen": "La normativa laboral establece que el aguinaldo debe entregarse íntegramente en dinero y no puede estar sujeto a embargos, retenciones, compensaciones ni descuentos de ninguna naturaleza.",
+   "fecha": "2026-12-20T18:33:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/cardenal-paraguay-pide-solidaridad-unidad-ayudar-afectados-inundaciones_1797791582",
+   "titulo": "El Cardenal de Paraguay pide solidaridad y unidad para ayudar a afectados por inundaciones",
+   "resumen": "Las inundaciones en Paraguay se extendieron este domingo al departamento de Concepción (norte), cuya capital amaneció bajo las aguas del río Paraguay, que alcanzó en esa zona una altura récord de 9,04 metros, un nivel considerado de \"desastre\" y que superó la marca histórica de 8,66 metros, registrada en 1992",
+   "fecha": "2026-12-20T18:33:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/manu-chao-actuara-fiesta-investidura-lula-brasil_1797791271",
+   "titulo": "Manu Chao actuará en la fiesta de investidura de Lula en Brasil",
+   "resumen": "Entre los artistas internacionales que han confirmado su presentación destacan Roger Waters, fundador de Pink Floyd, y el guitarrista Tom Morello, de Rage Against the Machine. En la lista de 70 artistas brasileños, figuran nombres reconocidos como Seu Jorge, Ney Matogrosso, Alceu Valença, Daniela Mercury, Liniker o Zeca Pagodinho, entre otros.",
+   "fecha": "2026-12-20T18:27:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/entre-regalos-cenas-y-festejos-12-recomendaciones-para-celebrar-la-navidad-y-ano-nuevo-sin-riesgos/",
+   "titulo": "Entre regalos, cenas y festejos: 12 recomendaciones para celebrar la Navidad y Año Nuevo sin riesgos",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Los regalos, la cena familiar y los adornos suelen ocupar buena parte de los preparativos para la Navidad y Año Nuevo, pero hay algo que no debería quedar fuera de la lista: la seguridad. Para ello, te invitamos a conocer 12 recomendaciones que ayudarán a disfrutar […] La entrada Entre regalos, cenas y festejos: 12 recomendaciones para celebrar la Navidad y Año Nuevo sin riesgos se publicó primero en ABI .",
+   "fecha": "2026-12-20T18:25:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/nueva-orden-aprehension-jueza-lorena-anez-esta-vez-trafico-influencias-consorcio_1797790358",
+   "titulo": "Nueva orden de aprehensión contra la jueza Lorena Áñez, esta vez por tráfico de influencias y consorcio",
+   "resumen": "En la audiencia cautelar desarrollada la tarde del sábado, el juez Álvaro Guzmán dispuso libertad condicionada para su colega. Al concluir la audiencia, miembros de la Felcc aprehendieron a Guzmán",
+   "fecha": "2026-12-20T18:12:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/el-senado-de-estados-unidos-avanzo-con-nuevas-restricciones-a-la-exportacion-de-chips-y-limitar-el-acceso-de-china/",
+   "titulo": "El Senado de Estados Unidos avanzó con nuevas restricciones a la exportación de chips y limitar el acceso de China",
+   "resumen": "La iniciativa llega tras el escándalo de Nvidia por presunto espionaje y desvío de semiconductores, y ahora depende de la aprobación de la Cámara de Representantes antes de que termine el año legislativo",
+   "fecha": "2026-12-20T18:03:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/%E2%80%98la-boda-del-a%C3%B1o%E2%80%99-en-potos%C3%AD-queda-marcada-por-denuncia-de-millonario-robo",
+   "titulo": "‘La boda del año’ en Potosí queda marcada por denuncia de millonario robo",
+   "resumen": "Mientras los festejos con artistas nacionales e internacionales se desarrollaban en el campo ferial de Cantumarca en Potosí, la Policía activaba el Plan Z tras recibir la denuncia de un millonario robo en el domicilio de Maguiver Ch. S., el novio del fastuoso evento. La celebración de la denominada “boda del año” tuvo un episodio insospechado lejos del escenario y los festejos. Un robo de aproximadamente 2,3 millones de bolivianos en el…",
+   "fecha": "2026-12-20T18:01:26+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/despacho-de-gestion-social-de-la-primera-dama-entrega-donaciones-a-estudiantes-con-discapacidad/",
+   "titulo": "Despacho de Gestión Social de la Primera Dama entrega donaciones a estudiantes con discapacidad",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – El Despacho de Gestión Social (Degse) de la Oficina de la Primera Dama entregó equipos tecnológicos, ropa, calzados deportivos y otros artículos al Centro de Educación Especial Genoveva Ríos de La Paz, que atiende a 45 estudiantes con discapacidad y enfrenta carencias de materiales y equipamiento. […] La entrada Despacho de Gestión Social de la Primera Dama entrega donaciones a estudiantes con…",
+   "fecha": "2026-12-20T17:58:08+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/aprehension-del-juez-que-dio-libertad-a-la-jueza-anez-refleja-la-crisis-estructural-del-organo-judicial-dice-exfiscal-herrera-DC25632661",
    "titulo": "Aprehensión del juez que dio libertad a la jueza Áñez refleja la crisis estructural del Órgano Judicial, dice exfiscal Herrera",
@@ -71,6 +155,20 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261220/emiten-nueva-orden-aprehension-contra-lorena-anez-caso-que-juez-dispuso-su",
+   "titulo": "Emiten nueva orden de aprehensión contra Lorena Áñez por el caso en el que un juez dispuso su libertad",
+   "resumen": "El Ministerio Público de Santa Cruz emitió una nueva orden de aprehensión en contra de la jueza Carla Lorena Áñez, dentro del mismo caso que se sigue contra su colega Álvaro Gutiérrez, quien en las últimas horas dispuso su libertad. El proceso fue abierto de oficio, con la “sociedad en su conjunto” como víctima, y contempla los delitos de tráfico de influencias, consorcio entre responsables del servicio de justicia y prevaricato, de acuerdo con…",
+   "fecha": "2026-12-20T17:16:56+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261220/ministerio-trabajo-confirma-feriados-nacionales-navidad-ano-nuevo",
+   "titulo": "Ministerio de Trabajo confirma feriados nacionales por Navidad y Año Nuevo",
+   "resumen": "El Ministerio de Trabajo confirmó los feriados nacionales del viernes 25 de diciembre, por Navidad, y del viernes 1 de enero de 2027, por Año Nuevo, fechas en las que se suspenderán las actividades públicas y privadas en todo el territorio nacional. Mediante el comunicado DGTHSO-0053/2026, difundido este domingo, la cartera de Estado recordó que ambas jornadas están establecidas como feriados nacionales en el marco del Decreto Supremo 2750, del…",
+   "fecha": "2026-12-20T17:11:53+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/abc-intensifica-bacheo-en-dos-tramos-de-la-ruta-hacia-el-chaco-cruceno-con-bs-75-millones/",
    "titulo": "ABC intensifica bacheo en dos tramos de la ruta hacia el chaco cruceño con Bs 7,5 millones",
    "resumen": "Santa Cruz, 20 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) intensificó los trabajos de reparación de baches en dos tramos de la carretera hacia el chaco cruceño, en Santa Cruz, con dos frentes operativos y una inversión de Bs 7,5 millones. Según información difundida por la ABC, las labores de […] La entrada ABC intensifica bacheo en dos tramos de la ruta hacia el chaco cruceño con Bs 7,5 millones se publicó…",
@@ -83,6 +181,13 @@
    "resumen": "Thomas Cetnar, excapitán de la fiscalía del condado de Essex, captó fondos de al menos 17 personas con proyecciones falsas y contratos de mentira durante casi seis años",
    "fecha": "2026-12-20T17:04:15+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261220/cinco-libros-mas-leidos-2026",
+   "titulo": "Los cinco libros más leídos en 2026",
+   "resumen": "ISABEL ALLENDE La hora antes del alba Una historia que habita en las palabras, perdura en el recuerdo y anida en el corazón. Mágica, luminosa, así es La hora antes del alba, la nueva novela de Isabel Allende. En un país oscurecido por la dictadura, Alba queda sola después de la muerte de su abuelo esperando a su primer amor sin saber si ha sobrevivido y si volverá por ella. En la gran casa familiar, que atesora la memoria de los ausentes, Alba…",
+   "fecha": "2026-12-20T17:03:13+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/emiten-nueva-orden-de-aprehension-contra-la-jueza-anez-por-consorcio-y-trafico-de-influencias-CC25631726",
@@ -211,11 +316,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261220/gobierno-aplicara-pge-2027-enero-aprobacion-alp",
+   "titulo": "Gobierno aplicará el PGE 2027 desde enero, con o sin aprobación de la ALP",
+   "resumen": "El vocero presidencial, José Luis Gálvez, aseveró que el Gobierno cumplió con los plazos establecidos para la presentación del Presupuesto General del Estado 2027 y aseveró que entrará en vigencia con o sin aprobación de la Asamblea Legislativa Plurinacional (ALP). “Los últimos días de octubre se presentó el proyecto de ley del presupuesto con sus respectivos anexos, información digital, para que fuese discutida, tratada en la comisión de la…",
+   "fecha": "2026-12-20T16:06:34+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/mujeres-amazonicas-conquistan-las-alturas-para-abrirse-paso-en-la-cosecha-de-asai/",
    "titulo": "Mujeres amazónicas conquistan las alturas para abrirse paso en la cosecha de asaí",
    "resumen": "Pando 20 de diciembre de 2026 (ABI).- A 25 metros del suelo, el tronco esbelto de la palmera se mece al compás del viento amazónico. Abajo queda el monte verde de Pando; arriba, apenas el cielo y los racimos morados de asaí. Cuando Gabriela Rodríguez subió por primera vez, tenía 15 años, acompañaba a sus […] La entrada Mujeres amazónicas conquistan las alturas para abrirse paso en la cosecha de asaí se publicó primero en ABI .",
    "fecha": "2026-12-20T16:04:00+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261220/paz-dice-que-audios-atribuidos-su-familia-causaron-mucho-dolor",
+   "titulo": "Paz dice que audios atribuidos a él y su familia “causaron mucho dolor”",
+   "resumen": "El presidente Rodrigo Paz afirmó que Fernando Cerimedo solo cumplió una “función comunicacional” para el gobierno y que si actuó de forma ilegal, deberá explicar sus actuaciones ante la justicia.El mandatario también se refirió a las acusaciones que involucran a su entorno familiar y evitó anunciar si presentará una denuncia penal contra quienes las difundieron. En una entrevista con la periodista Maggy Talavera, del programa Periodismo sin…",
+   "fecha": "2026-12-20T16:02:35+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/ibnorca-realiza-auditoria-al-hemocentro-de-la-paz-para-garantizar-sangre-segura-a-los-pacientes/",
@@ -300,6 +419,13 @@
    "resumen": "Además del presunto favorecimiento a miembros del PCC, las pesquisas contra la autoridad judicial alcanzan a su flujo migratorio, revelaron fuentes del Gobie...",
    "fecha": "2026-12-20T14:53:58.861475+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261220/ciudad-navidad-11-millones-luces-iluminan-navidad-cochabamba",
+   "titulo": "La Ciudad de la Navidad. 11 millones de luces iluminan la Navidad en Cochabamba",
+   "resumen": "Más de 11 millones de foquitos iluminan la Ciudad de la Navidad, Cochabamba, para realzar el espíritu navideño y regarle a las familias y turistas espacios llenos de color, magia e imágenes de Papá Noel y el nacimiento del niño Jesús. Además, de las luces se tienen alrededor de 28 figuras gigantes sobre los personajes de la Navidad como Papá Noel, el Grinch, muñecos de nieve, renos, trineos y el árbol más grande, de 42 metros, a lado del Cristo…",
+   "fecha": "2026-12-20T14:50:58+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/ocho-operativos-permiten-el-comiso-de-mercancia-de-contrabando-valuada-en-mas-de-bs-722-000/",
@@ -3386,132 +3512,6 @@
    "titulo": "Espinoza a Doria Medina: “Dejó de ser ministro hace más de tres décadas, no necesitamos tutores políticos”",
    "resumen": "A través de sus cuentas en las redes sociales, el exministro de Economía, Gabriel Espinoza, volvió a hacer referencia a Samuel Doria Medina – a quien asesoró en campaña de… The post Espinoza a Doria Medina: “Dejó de ser ministro hace más de tres décadas, no necesitamos tutores políticos” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-18T20:16:32+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/industriales-hoy-tenemos-aprobada-ley-inversiones-manana-tenemos-tener-pais-libre-bloqueos_1797624809",
-   "titulo": "Industriales: “Hoy tenemos aprobada la Ley de Inversiones, mañana tenemos que tener un país libre de bloqueos\"",
-   "resumen": "A su turno, el ministro Morales resaltó que el rumbo de la economía está mejorando, pues las reservas internacionales superan los $us 1.000 millones, después de haber recibido solamente 52 millones cuando empezó la gestión de Gobierno de Paz, y que el déficit fiscal se proyecta en torno al 7,5%, después de haber recibido un déficit del 12%",
-   "fecha": "2026-12-18T20:13:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/nina-la-jaguar-que-vivio-como-mascota-y-hoy-lucha-por-recuperar-su-salud/",
-   "titulo": "Nina, la jaguar que vivió como mascota y hoy lucha por recuperar su salud",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Su vida transcurrió lejos del entorno que necesita un animal silvestre. Nina, una jaguar que pasó gran parte de su existencia bajo domesticación, llegó desde Santa Cruz al Hospital Veterinario SemeVet, en La Paz, con su salud deteriorada por una alimentación inadecuada para su especie. Ahora recibe […] La entrada Nina, la jaguar que vivió como mascota y hoy lucha por recuperar su salud se publicó primero…",
-   "fecha": "2026-12-18T20:12:53+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/empresario-minero-revela-que-por-segunda-vez-ha-sufrido-estafa-en-su-cuenta-y-habla-de",
-   "titulo": "Empresario minero revela que por segunda vez ha sufrido estafa en su cuenta y habla de volver al “colchón bank”",
-   "resumen": "Desde Potosí, el empresario minero Orlando Careaga denunció que fue víctima de una segunda estafa en una cuenta bancaria. Ante esta situación, cuestionó la respuesta de las entidades bancarias y de la Autoridad de Supervisión del Sistema Financiero (ASFI) y habló de volver al “colchón bank” en lugar de depositar su dinero. “Por segunda vez he sido nuevamente estafado, porque no hay otra palabra”, manifestó Careaga, quien es conocido también por…",
-   "fecha": "2026-12-18T20:11:38+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797624131",
-   "titulo": "Cara a cara",
-   "resumen": "El trepidante ritmo para aprobar leyes acarrea imprecisiones que no pasan desapercibidas. En la Ley de Inversiones perdura el Impuesto a las Grandes Fortunas, algo que es catalogado como desincentivo para los entendidos",
-   "fecha": "2026-12-18T20:02:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/queda-libertad-hombre-estuvo-borde-ejecucion-9-veces-ee-uu_1797624089",
-   "titulo": "Queda en libertad un hombre que estuvo al borde de la ejecución 9 veces en EEUU",
-   "resumen": "Un hombre de Oklahoma que estuvo en el corredor de la muerte durante casi 30 años quedó en libertad luego de que un juez dictaminara que su condena se consideraba cumplida y le impusiera un período de libertad bajo supervisión.",
-   "fecha": "2026-12-18T20:01:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/presidente-paz-promulga-la-ley-de-inversiones-para-establecer-reglas-claras-y-seguridad-juridica/",
-   "titulo": "Presidente Paz promulga la Ley de Inversiones para establecer reglas claras y seguridad jurídica",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- El presidente Rodrigo Paz promulgó este viernes la Ley de Inversiones, que establece garantías de seguridad jurídica, protección a la propiedad privada y estabilidad contractual de hasta 30 años para atraer capital nacional y extranjero, impulsar la producción y generar empleo en Bolivia. El acto se desarrolló […] La entrada Presidente Paz promulga la Ley de Inversiones para establecer reglas claras y…",
-   "fecha": "2026-12-18T19:57:10+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/jerome-20-anos-estoy-viviendo-sonaba-nino_1797623638",
-   "titulo": "Jerome: “A los 20 años estoy viviendo lo que soñaba de niño”",
-   "resumen": "Sacrificó parte de su adolescencia y dejó la universidad para apostar por la música. Hoy tiene la mirada puesta en grandes escenarios. Jerome asegura que le gustaría colaborar con Los Kjarkas",
-   "fecha": "2026-12-18T19:53:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/el-senado-sanciona-ley-para-la-seleccion-y-designacion-del-fiscal-general/?utm_source=rss&utm_medium=rss&utm_campaign=el-senado-sanciona-ley-para-la-seleccion-y-designacion-del-fiscal-general",
-   "titulo": "El Senado sanciona ley para la selección y designación del Fiscal General",
-   "resumen": "El pleno de la Cámara de Senadores sancionó este viernes el proyecto de “Ley para la Selección y Designación de la o el Fiscal General del Estado”, tras aprobar las… The post El Senado sanciona ley para la selección y designación del Fiscal General first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T19:53:32+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/ferroviaria-oriental-duplica-la-capacidad-del-tren-expreso-oriental-a-368-pasajeros-en-la-ruta-santa-cruz-puerto-quijarro/",
-   "titulo": "Ferroviaria Oriental duplica la capacidad del Tren Expreso Oriental a 368 pasajeros en la ruta Santa Cruz-Puerto Quijarro",
-   "resumen": "Santa Cruz, 18 de diciembre de 2026 (ABI).- Ferroviaria Oriental informó que, desde este viernes, el Tren Expreso Oriental duplica su capacidad de transporte de pasajeros y ahora puede trasladar a 368 personas, con una ocupación del 100%. “Hoy estamos ampliando nuestra capacidad para atender la confianza de los habitantes de la Chiquitania y el […] La entrada Ferroviaria Oriental duplica la capacidad del Tren Expreso Oriental a 368 pasajeros en…",
-   "fecha": "2026-12-18T19:51:18+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-promulga-la-ley-de-inversiones-MB25608589",
-   "titulo": "Rodrigo Paz promulga la Ley de Inversiones",
-   "resumen": "Se trata de un nuevo marco normativo que apunta a estimular la llegada de capitales al país, el cual pasó el filtro legislativo con observaciones como la per...",
-   "fecha": "2026-12-18T19:50:21.201014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-sanciona-ley-para-elegir-al-fiscal-general-y-confirma-la-ampliacion-del-interinato-de-urioste-KB25608165",
-   "titulo": "Senado sanciona ley para elegir al Fiscal General y confirma la ampliación del interinato de Urioste",
-   "resumen": "Tras su aprobación en ambas cámaras legislativas, el proyecto de ley deberá ser remitido al Órgano Ejecutivo para su promulgación por parte del presidente Ro...",
-   "fecha": "2026-12-18T19:50:21.201014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/velasco-sobre-la-lucha-contra-el-crimen-organizado-no-podemos-solo-con-lo-que-tenemos-en-bolivia-GB25603261",
-   "titulo": "Velasco sobre la lucha contra el crimen organizado: “No podemos solo con lo que tenemos en Bolivia”",
-   "resumen": "Juan Pablo Velasco, gobernador de Santa Cruz, se encuentra en EEUU con una agenda que incluye cooperaciones económicas y de seguridad",
-   "fecha": "2026-12-18T19:50:21.201014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/diputados-sanciona-ley-que-amplia-por-seis-meses-el-alivio-tributario-y-la-remite-al-ejecutivo-para-su-promulgacion-OB25608996",
-   "titulo": "Diputados sanciona ley que amplía por seis meses el alivio tributario y la remite al Ejecutivo para su promulgación",
-   "resumen": "En horas de la mañana, la Cámara de Senadores aprobó la ampliación del programa de alivio tributario por seis meses. De esta manera, el beneficio se ampliará...",
-   "fecha": "2026-12-18T19:50:21.201014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/civico-exige-al-gobierno-reforzar-la-frontera-tras-tres-asesinatos-en-la-zona-limitrofe-con-brasil-EB25606406",
-   "titulo": "Cívico exige al Gobierno reforzar la frontera tras tres asesinatos en la zona limítrofe con Brasil",
-   "resumen": "Asimismo pidió mayor presencia militar y planteó que los ministros de Gobierno y Defensa operen desde Santa Cruz; además, reiteró su rechazo a un nuevo Estad...",
-   "fecha": "2026-12-18T19:50:21.201014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/la-revolucion-de-la-propiedad-y-conversaciones-de-salon-IF25572183",
-   "titulo": "La revolución de la propiedad y conversaciones de salón",
-   "resumen": "",
-   "fecha": "2026-12-18T19:50:21.201014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/el-asesinato-de-jkf-y-sus-indecorosas-novedades-OF25570842",
-   "titulo": "El asesinato de JKF y sus indecorosas novedades",
-   "resumen": "",
-   "fecha": "2026-12-18T19:50:21.201014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/ypfb-impulsa-nuevo-modelo-de-refinacion-que-proyecta-incrementar-en-10-000-barriles-la-produccion-en-2027/",
-   "titulo": "YPFB impulsa nuevo modelo de refinación que proyecta incrementar en 10.000 barriles la producción en 2027",
-   "resumen": "Santa Cruz, 18 de diciembre de 2026 (ABI).- YPFB Refinación S.A., subsidiaria de YPFB Corporación, presentó este viernes en Santa Cruz una nueva iniciativa para transformar el modelo de refinación en el país, que contempla la importación de petróleo crudo para su procesamiento en las refinerías bolivianas y proyecta incrementar en 10.000 barriles adicionales la […] La entrada YPFB impulsa nuevo modelo de refinación que proyecta incrementar en…",
-   "fecha": "2026-12-18T19:43:57+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/ypfb-despacha-57-millones-de-litros-de-diesel-oil-y-garantiza-abastecimiento-en-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=ypfb-despacha-57-millones-de-litros-de-diesel-oil-y-garantiza-abastecimiento-en-bolivia",
-   "titulo": "YPFB despacha 5,7 millones de litros de diésel oil y garantiza abastecimiento en Bolivia",
-   "resumen": "En los últimos días, Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) despachó un volumen promedio de 5,7 millones de litros diarios de Diésel Oil al mercado interno, situación que, según la institución,… The post YPFB despacha 5,7 millones de litros de diésel oil y garantiza abastecimiento en Bolivia first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T19:43:21+00:00",
    "medio": "Oxígeno"
   }
  ]
