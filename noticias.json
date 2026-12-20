@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T09:42:41.554544+00:00",
+ "actualizado": "2026-12-20T10:40:13.122916+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/me-estoy-ahogando-hallaron-muerta-en-un-estanque-a-la-mujer-que-desaparecio-en-florida-dias-despues-de-escribirle-a-su-familia/",
+   "titulo": "\"Me estoy ahogando\": hallaron muerta en un estanque a la mujer que desapareció en Florida días después de escribirle a su familia",
+   "resumen": "La víctima tenía el equipaje listo para un crucero familiar; las inundaciones en Sanford habrían vuelto indistinguibles los caminos y los estanques",
+   "fecha": "2026-12-20T10:22:39+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/20/resultados-de-powerball-todos-los-numeros-ganadores-del-19-de-diciembre-del-2026/",
    "titulo": "Resultados de Powerball: todos los números ganadores del 19 de diciembre del 2026",
@@ -3504,13 +3511,6 @@
    "url": "https://unitel.bo/noticias/economia/el-senado-sanciona-el-credito-del-bid-por-us-500-millones-el-gobierno-dice-que-es-para-reforzar-las-reservas-DB25603123",
    "titulo": "El Senado sanciona el crédito del BID por $us 500 millones; el Gobierno dice que es para reforzar las reservas",
    "resumen": "“Este financiamiento viene a apoyar el programa de estabilización del Gobierno, a reforzar lo que son las reservas internacionales”, indicó el viceministro d...",
-   "fecha": "2026-12-18T15:44:25.064350+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/jueza-carla-lorena-anez-aguarda-su-audiencia-cautelar-este-viernes-tras-negarsele-la-accion-de-libertad-IB25603913",
-   "titulo": "Jueza Carla Lorena Añez aguarda su audiencia cautelar este viernes tras negársele la acción de libertad",
-   "resumen": "La magistrada es investigada por presunto prevaricato e incumplimiento de deberes tras liberar a cuatro brasileños vinculados al PCC; su defensa insiste en q...",
    "fecha": "2026-12-18T15:44:25.064350+00:00",
    "medio": "Unitel"
   }
