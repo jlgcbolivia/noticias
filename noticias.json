@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:54:07.107571+00:00",
+ "actualizado": "2026-12-20T19:44:53.122193+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/federacion-latinoamericana-de-magistrados-denuncia-grave-amenaza-a-la-independencia-judicial-en-bolivia-GC25633445",
+   "titulo": "Federación Latinoamericana de Magistrados denuncia “grave amenaza” a la independencia judicial en Bolivia",
+   "resumen": "El organismo internacional condenó la aprehensión de la jueza Carla Lorena Áñez y del juez Álvaro Gutiérrez; pidió esclarecer los hechos y llamó a la CIDH y ...",
+   "fecha": "2026-12-20T19:44:53.122193+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-policia-cierra-accesos-a-potosi-por-el-robo-millonario-en-la-casa-de-maguiver-choque-CC25634035",
+   "titulo": "La Policía cierra accesos a Potosí por el robo millonario en la casa de Maguiver Choque",
+   "resumen": "La Policía activó un operativo y desplegó efectivos en las trancas de salida potosina tras la denuncia del robo de Bs 3 millones en el domicilio de Maguiver ...",
+   "fecha": "2026-12-20T19:44:53.122193+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/video-asi-disfrutan-de-su-boda-maguiver-choque-y-maria-sullca-con-artistas-nacionales-e-internacionales-FC25633987",
+   "titulo": "Video: Así disfrutan de su boda Maguiver Choque y María Sullca con artistas nacionales e internacionales",
+   "resumen": "A través de transmisiones en vivo en las redes sociales la pareja muestra el espectáculo que acompaña su matrimonio",
+   "fecha": "2026-12-20T19:44:53.122193+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-y-tuto-polemizan-sobre-alianzas-con-doria-medina-y-la-busqueda-de-un-cogobierno/?utm_source=rss&utm_medium=rss&utm_campaign=paz-y-tuto-polemizan-sobre-alianzas-con-doria-medina-y-la-busqueda-de-un-cogobierno",
+   "titulo": "Paz y Tuto polemizan sobre alianzas con Doria Medina y la búsqueda de un “cogobierno”",
+   "resumen": "El presidente Rodrigo Paz y el líder de la principal fuerza de oposición, Jorge Tuto Quiroga- quien perdió en segunda vuelta en las elecciones del 2025- protagonizaron una polémica respecto… The post Paz y Tuto polemizan sobre alianzas con Doria Medina y la búsqueda de un “cogobierno” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-20T19:35:41+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/bolivia-presentara-una-representacion-ante-la-rae-por-modificacion-del-termino-diablada/",
+   "titulo": "Bolivia presentará una representación ante la RAE por modificación del término “diablada”",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Bolivia presentará una representación formal y urgente ante la Real Academia Española (RAE) por la reciente modificación del término “diablada” en su diccionario, informó este sábado el Ministerio de Relaciones Exteriores, que anunció el seguimiento del caso a través de su misión diplomática en España. Mediante […] La entrada Bolivia presentará una representación ante la RAE por modificación del término…",
+   "fecha": "2026-12-20T19:28:32+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/arsenal-vence-manchester-united-hunde-ultimo-lugar-premier-league_1797793736",
+   "titulo": "Arsenal vence al Manchester United y lo hunde al último lugar de la Premier League",
+   "resumen": "El equipo de Mauricio Pochettino sufrió su quinta derrota en los últimos seis partidos y atraviesa uno de sus peores momentos históricos, al ocupar el último lugar del campeonato en plena época navideña.",
+   "fecha": "2026-12-20T19:08:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/ministerio-de-trabajo-confirma-feriados-nacionales-por-navidad-y-ano-nuevo/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-trabajo-confirma-feriados-nacionales-por-navidad-y-ano-nuevo",
+   "titulo": "Ministerio de Trabajo confirma feriados nacionales por Navidad y Año Nuevo",
+   "resumen": "El Ministerio de Trabajo confirmó los feriados nacionales del viernes 25 de diciembre, por Navidad, y del viernes 1 de enero de 2027, por Año Nuevo, fechas en las que… The post Ministerio de Trabajo confirma feriados nacionales por Navidad y Año Nuevo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-20T19:06:08+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/america-latina-caribe-mas-48-millones-personas-han-migrado/202612201458141000771.html",
+   "titulo": "América Latina y el Caribe: más de 48 millones de personas han migrado",
+   "resumen": "Más de 48 millones de personas nacidas en América Latina y el Caribe vivían fuera de su país de nacimiento en 2024, tres veces más que en 1990. De esos 48 millones de latinoamericanos el 56,8 por ciento residía en América del Norte, el 29 por...",
+   "fecha": "2026-12-20T18:58:14+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/espera-la-cautelar-exconcejal-de-san-matias-es-acusado-de-vinculos-con-el-crimen-organizado-y-sicariato-IC25633092",
    "titulo": "Espera la cautelar: Exconcejal de San Matías es acusado de vínculos con el crimen organizado y sicariato",
@@ -3456,62 +3512,6 @@
    "titulo": "Paz promulga la Ley de Inversiones y dice es un “sueño hecho realidad”",
    "resumen": "El presidente del Estado, Rodrigo Paz, promulgó, la tarde de este viernes, la Ley de Inversiones y afirmó que es un “sueño hecho realidad del comienzo de la derrota del… The post Paz promulga la Ley de Inversiones y dice es un “sueño hecho realidad” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-18T20:25:58+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-viernes-18-de-diciembre-de-2026%f0%9f%94%b4/",
-   "titulo": "🔴 EN VIVO: Viernes 18 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Viernes 18 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-18T20:24:53+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://abi.bo/industria-farmaceutica-saluda-promulgacion-de-la-ley-de-inversiones-y-afirma-que-fortalecera-el-sector-nacional/",
-   "titulo": "Industria farmacéutica saluda promulgación de la Ley de Inversiones y afirma que fortalecerá el sector nacional",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– La Cámara de la Industria Farmacéutica Boliviana (CIFABOL) saludó la promulgación de la Ley de Inversiones y afirmó que la norma fortalecerá la seguridad jurídica, promoverá la inversión nacional e impulsará el desarrollo de la industria farmacéutica boliviana. A través de un comunicado, la entidad señaló que […] La entrada Industria farmacéutica saluda promulgación de la Ley de Inversiones y afirma que…",
-   "fecha": "2026-12-18T20:20:59+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pando/policia-vincula-narcotrafico-tres-asesinatos-registrados-santa-cruz-pando_1797625249",
-   "titulo": "Policía vincula al narcotráfico los tres asesinatos registrados en Santa Cruz y Pando",
-   "resumen": "Los crímenes se registraron en San Matías y San Ignacio de Velasco, en Santa Cruz, y en Cobija, departamento de Pando. Los tres casos ocurrieron durante la noche del jueves",
-   "fecha": "2026-12-18T20:20:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261218/senado-sanciona-ley-designar-fiscal-general",
-   "titulo": "Senado sanciona la ley para designar Fiscal General",
-   "resumen": "El pleno de la Cámara de Senadores sancionó este viernes la “Ley para la Selección y Designación de la o el Fiscal General del Estado”, tras aprobar las modificaciones incorporadas por la Cámara de Diputados, y la envió al Órgano Ejecutivo para su promulgación. La ley establece procedimientos, requisitos, plazos y criterios de evaluación para garantizar una selección de postulantes a Fiscal General basada en méritos, transparencia, igualdad de…",
-   "fecha": "2026-12-18T20:17:26+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/cidob-defiende-leyes-financiamiento-climatico-bonos-carbono-niega-impliquen-embargo-territorio_1797625031",
-   "titulo": "Cidob defiende las leyes de financiamiento climático y bonos de carbono y niega que impliquen un “embargo del territorio”",
-   "resumen": "El presidente de la Cidob pidió que la organización participe en la reglamentación de ambas normas para garantizar la inclusión de los pueblos indígenas. Además, cuestionó a ambientalistas, ONG y sectores que rechazaron las iniciativas",
-   "fecha": "2026-12-18T20:17:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-ataque-informatico-robo-registros-salariales-y-bancarios-de-389450-trabajadores-de-deloitte/",
-   "titulo": "Un ataque informático robó registros salariales y bancarios de 389.450 trabajadores de Deloitte",
-   "resumen": "La empresa tardó casi tres meses en notificar a los afectados y aún no identificó al responsable; es el tercer incidente de ciberseguridad confirmado que enfrenta la firma en menos de una década",
-   "fecha": "2026-12-18T20:17:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/sucre-recibe-el-certificado-oficial-de-la-unesco-que-reconoce-la-festividad-de-guadalupe-como-patrimonio-de-la-humanidad/",
-   "titulo": "Sucre recibe el certificado oficial de la Unesco que reconoce la festividad de Guadalupe como Patrimonio de la Humanidad",
-   "resumen": "Sucre, 18 de diciembre de 2026 (ABI).- Cada septiembre, las calles de Sucre vibran con música, danzas, coplas y plegarias en quechua durante la festividad de la Virgen de Guadalupe, una tradición que desde 1601 congrega a generaciones de devotos y bailarines. Esa expresión viva de fe e identidad chuquisaqueña cuenta ahora con su respaldo […] La entrada Sucre recibe el certificado oficial de la Unesco que reconoce la festividad de Guadalupe como…",
-   "fecha": "2026-12-18T20:16:54+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/espinoza-a-doria-medina-dejo-de-ser-ministro-hace-mas-de-tres-decadas-no-necesitamos-tutores-politicos/?utm_source=rss&utm_medium=rss&utm_campaign=espinoza-a-doria-medina-dejo-de-ser-ministro-hace-mas-de-tres-decadas-no-necesitamos-tutores-politicos",
-   "titulo": "Espinoza a Doria Medina: “Dejó de ser ministro hace más de tres décadas, no necesitamos tutores políticos”",
-   "resumen": "A través de sus cuentas en las redes sociales, el exministro de Economía, Gabriel Espinoza, volvió a hacer referencia a Samuel Doria Medina – a quien asesoró en campaña de… The post Espinoza a Doria Medina: “Dejó de ser ministro hace más de tres décadas, no necesitamos tutores políticos” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T20:16:32+00:00",
    "medio": "Oxígeno"
   }
  ]
