@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T01:52:15.177190+00:00",
+ "actualizado": "2026-12-20T02:47:19.642888+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -22,6 +22,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.opinion.com.bo/policial/dictan-detencion-preventiva-sacerdote-delito-estupro-san-borja/202612192151221000757.html",
+   "titulo": "Dictan detención preventiva para un sacerdote por el delito de estupro en San Borja",
+   "resumen": "El Juzgado de Instrucción Penal de San Borja determinó 60 días de detención preventiva en el penal de Mocoví, en Trinidad, Beni, para un sacerdote de 47 años por el delito de estupro con agravante contra una adolescente de 16 años. La denuncia...",
+   "fecha": "2026-12-20T01:51:22+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/inspeccion-tecnica-vehicular-vence-domingo-policia-aun-evalua-posible-ampliacion/202612192145381000755.html",
    "titulo": "La inspección técnica vehicular vence este domingo y la Policía aún evalúa una posible ampliación",
    "resumen": "Los conductores tienen hasta este domingo 20 de diciembre para cumplir con la inspección técnica vehicular (ITV) 2026 sin exponerse a una multa de Bs 100. Ante la proximidad del vencimiento, la Policía amplió el horario de atención en los puntos...",
@@ -29,11 +36,25 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/espiritu-navideno-inunda-concejo-municipal-feria-artesanias_1797731130",
+   "titulo": "El espíritu navideño inunda el Concejo Municipal con una feria de artesanías",
+   "resumen": "Diversas actividades culturales y artísticas acompañaron la feria impulsada por los concejales. El alcalde Manuel Saavedra también visitó los diversos stands",
+   "fecha": "2026-12-20T01:45:30+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/sucre-investigan-a-dos-personas-por-acopio-de-mas-de-8-000-litros-de-gasolina-con-destino-a-potosi/",
    "titulo": "Sucre: investigan a dos personas por acopio de más de 8.000 litros de gasolina con destino a Potosí",
    "resumen": "Chuquisaca, 19 de diciembre de 2026 (ABI). – El Ministerio Público activó una investigación en contra de Edgar F. R. y Wilder C. C., quienes tenían en su poder 8.600 litros de gasolina, transportados en un camión y con presunto destino al norte de Potosí. Los antecedentes señalan que el 17 de diciembre, durante un […] La entrada Sucre: investigan a dos personas por acopio de más de 8.000 litros de gasolina con destino a Potosí se publicó primero…",
    "fecha": "2026-12-20T01:41:14+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/abc-preve-invertir-bs-5-millones-conservacion-carretera-santa-cruz-abapo_1797730751",
+   "titulo": "ABC prevé invertir Bs 5 millones en la conservación de la carretera Santa Cruz-Abapó",
+   "resumen": "El proyecto abarca más de 129 kilómetros y forma parte del Programa Multigestión de Conservación Vial 2027-2028, que está en proceso de licitación. La estatal también reportó trabajos de emergencia en sectores críticos como Tarumá y la quebrada Agua Salada.",
+   "fecha": "2026-12-20T01:39:11+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/aprehenden-juez-que-dispuso-libertad-colega-carla-anez/202612192137561000753.html",
@@ -3492,27 +3513,6 @@
    "resumen": "(VIDEO) Carla Lorena Áñez, hizo uso de la palabra en la audiencia de acción de libertad a la que se enfrenta en el Tribunal Tercero de Sentencia Penal, luego de interponer el recurso tras activarse una orden de aprehensión en su contra por presuntamente cometer prevaricato",
    "fecha": "2026-12-18T14:41:57+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/reino-unido-autoridades-alertan-numero-precedentes-ciberataques_1797604419",
-   "titulo": "Reino Unido: las autoridades alertan sobre un número sin precedentes de ciberataques",
-   "resumen": "Supermercados, ministerios, consultorios médicos: los ciberataques se multiplican en el Reino Unido, facilitados por los avances de la inteligencia artificial (IA).",
-   "fecha": "2026-12-18T14:33:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/vamos-tener-nuestras-propias-reglas-santa-cruz-sierra-acerca-tener-carta-organica_1797604043",
-   "titulo": "\"Vamos a tener nuestras propias reglas\": Santa Cruz de la Sierra se acerca a tener su Carta Orgánica",
-   "resumen": "El Concejo Municipal de la capital cruceña prevé aprobar la próxima semana el documento que busca definir las reglas propias de la ciudad. Luego deberá pasar por el Tribunal Constitucional y un referéndum.",
-   "fecha": "2026-12-18T14:27:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-dice-que-no-hay-planes-inmediatos-de-un-nuevo-estado-de-excepcion-pero-advierte-no-permitira-los-bloqueos/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-dice-que-no-hay-planes-inmediatos-de-un-nuevo-estado-de-excepcion-pero-advierte-no-permitira-los-bloqueos",
-   "titulo": "Gobierno dice que no hay “planes inmediatos” de un nuevo Estado de Excepción, pero advierte no permitirá los bloqueos",
-   "resumen": "El vocero presidencial, José Luis Gálvez, aseveró que el Gobierno tiene “planes inmediatos” de dictar un nuevo Estado de Excepción; sin embargo, advirtió que usará todas las “herramientas” a su… The post Gobierno dice que no hay “planes inmediatos” de un nuevo Estado de Excepción, pero advierte no permitirá los bloqueos first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T14:24:23+00:00",
-   "medio": "Oxígeno"
   }
  ]
 }
