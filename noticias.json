@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:56:10.629623+00:00",
+ "actualizado": "2026-12-20T13:58:02.681349+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,111 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/san-matias-agentes-de-la-policia-ejecutan-allanamientos-en-busca-de-los-sicarios-y-aprehenden-a-un-exconcejal-KD25625870",
+   "titulo": "San Matías: Agentes de la Policía ejecutan allanamientos en busca de los sicarios y aprehenden a un exconcejal",
+   "resumen": "Los grupos de Inteligencia de la Policía ejecutan intensos operativos en diferentes zonas de esa región fronteriza entre Bolivia y Brasil, en busca de los au...",
+   "fecha": "2026-12-20T13:58:02.681349+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/habra-fin-de-semana-largo-en-navidad-y-ano-nuevo-el-gobierno-se-pronuncia-sobre-los-feriados-CC25630244",
+   "titulo": "¿Habrá fin de semana largo en Navidad y Año Nuevo? El Gobierno se pronuncia sobre los feriados",
+   "resumen": "La Dirección General de Trabajo, Higiene y Seguridad Ocupacional del Ministerio de Trabajo publicó un comunicado en el que confirma los feriados de fin de añ...",
+   "fecha": "2026-12-20T13:58:02.681349+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-magia-de-la-navidad-ilumino-la-casa-de-la-cultura-de-santa-cruz-con-un-espectaculo-de-mapping-PC25630285",
+   "titulo": "La magia de la Navidad iluminó la Casa de la Cultura de Santa Cruz con un espectáculo de mapping",
+   "resumen": "Familias disfrutaron de una noche llena de luces, colores y animaciones proyectadas sobre la fachada de la Casa de la Cultura",
+   "fecha": "2026-12-20T13:58:02.681349+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/la-salida-del-dt-de-liga-de-quito-puede-favorecer-la-permanencia-de-gabriel-villamil-DD25626324",
+   "titulo": "La salida del DT de Liga de Quito puede favorecer la permanencia de Gabriel Villamil",
+   "resumen": "La renuncia del entrenador argentino Gustavo Álvarez a Liga de Quito abre una leve posibilidad de que el boliviano Gabriel Villamil permanezca en el equipo ecuatoriano, aunque esa opción dependerá de las decisiones que tome la dirigencia. Desde la llegada de Álvarez, el técnico no tomó en cuenta al ...",
+   "fecha": "2026-12-20T13:58:02.681349+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/la-gobernadora-de-nueva-york-vuelve-a-vetar-el-proyecto-de-ley-para-sumar-conductores-en-los-trenes-del-metro/",
+   "titulo": "La gobernadora de Nueva York vuelve a vetar el proyecto de ley para sumar conductores en los trenes del metro",
+   "resumen": "La iniciativa, aprobada por ambas cámaras estatales, buscaba preservar dotaciones de dos empleados en las formaciones, pero Kathy Hochul prioriza la flexibilidad tecnológica y la negociación colectiva con el sindicato",
+   "fecha": "2026-12-20T13:51:14+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/el-anta-el-gigante-silencioso-que-trabaja-como-jardinero-del-bosque/",
+   "titulo": "El anta, el gigante silencioso que trabaja como jardinero del bosque",
+   "resumen": "Pando, 20 de diciembre de 2026 (ABI).- Con un cuerpo robusto, paso sigiloso y una trompa corta moldeada para explorar la vegetación, el anta recorre los montes bolivianos y cumple una misión casi invisible: renovar el ecosistema a cada paso. Por esa labor vital, el Servicio Nacional de Áreas Protegidas (Sernap) lo bautiza como el […] La entrada El anta, el gigante silencioso que trabaja como jardinero del bosque se publicó primero en ABI .",
+   "fecha": "2026-12-20T13:41:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/potosi-boda-ano-roban-bs-4-millones-novio_1797773982",
+   "titulo": "Potosí: durante la boda del año, roban Bs 4 millones al novio",
+   "resumen": "Pocas horas después del inicio de la boda del año, el novio denunció un robo en su domicilio. Dijo a la Policía que se sustrajeron Bs 4 millones. Se investiga el hecho... mientras siguen los festejos",
+   "fecha": "2026-12-20T13:39:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/explosion-restaurante-centro-oruro-deja-menos-dos-heridos_1797773944",
+   "titulo": "Explosión en un restaurante del centro de Oruro deja al menos dos heridos",
+   "resumen": "De forma preliminar, se conoce que el estallido ocurrió aproximadamente a las 07:45 y habría sido causado por una garrafa de gas",
+   "fecha": "2026-12-20T13:39:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/river-conquisto-trofeo-campeones-goleada-belgrano_1797772445",
+   "titulo": "River conquistó el Trofeo de Campeones con una goleada ante Belgrano",
+   "resumen": "El equipo dirigido por Leonardo Ponzio sumó su tercera corona en este certamen y cerró el 2026 con dos títulos en apenas una semana.",
+   "fecha": "2026-12-20T13:14:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/afirman-que-existe-brecha-lectura-escolar-entre-departamentos/202612200912531000759.html",
+   "titulo": "Afirman que existe una brecha en la lectura escolar entre departamentos",
+   "resumen": "Un niño de tercero de primaria en La Paz u Oruro lee mucho mejor que uno en Pando, Beni o Potosí. Así lo refleja un nuevo mapa elaborado por los pedagogos Ruth Lilian Paniagua Ortega y Celier Rodas, con apoyo de Inteligencia Artificial, que...",
+   "fecha": "2026-12-20T13:12:53+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/abb-deportivo-mineros-ponen-punto-final-temporada-2026_1797771928",
+   "titulo": "ABB y Deportivo Mineros ponen punto final a la temporada 2026",
+   "resumen": "El equipo paceño llega con una ventaja de tres goles tras imponerse por 4-1 en la ida. La revancha se jugará desde las 15:00 en Villa Ingenio y definirá al último integrante de la División Profesional 2027.",
+   "fecha": "2026-12-20T13:05:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/soat-atendio-casi-25-mil-accidentados-bolivia-mantiene-precios-2027/202612200902191000696.html",
+   "titulo": "SOAT atendió a casi 25 mil accidentados en Bolivia; mantiene sus precios para 2027",
+   "resumen": "En Cochabamba fueron atendidas cerca de 4.100 personas. Según Univida, se destinó alrededor de Bs 124 millones entre gastos y reservas por siniestros de enero a noviembre de este año.",
+   "fecha": "2026-12-20T13:02:19+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/detectan-plaguicidas-820-veces-encima-limite-referencia-alimentos/202612200901031000699.html",
+   "titulo": "Detectan plaguicidas hasta 820 veces por encima del límite de referencia en alimentos",
+   "resumen": "Apio, tomate y lechuga presentan mayor cantidad, de acuerdo con el análisis realizado en la región metropolitana Kanata, en Cochabamba.",
+   "fecha": "2026-12-20T13:01:03+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/sacerdote-es-enviado-carcel-embarazo-adolescente-san-borja/202612200857251000749.html",
+   "titulo": "Sacerdote es enviado a la cárcel tras embarazo de una adolescente en San Borja",
+   "resumen": "El sacerdote, de 47 años, es investigado por estupro en el municipio de San Borja y deberá cumplir 60 días de detención preventiva en el penal de Mocoví.",
+   "fecha": "2026-12-20T12:57:25+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/monsenor-leigue-espera-navidad-esperanza-nuevo-ano-mejor-este-nos-va_1797771245",
+   "titulo": "Monseñor Leigue espera una Navidad de esperanza \"y un nuevo año mejor que este que se nos va\"",
+   "resumen": "La Iglesia celebra el cuarto domingo de Adviento y alista la celebración de Navidad en un ambiente de fe y esperanza. El arzobispo de Santa Cruz enfatizó en el sentido familiar de la festividad",
+   "fecha": "2026-12-20T12:54:05+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/20/estados-unidos-designa-al-maniac-murder-cult-como-organizacion-terrorista-tras-vincularlo-a-un-tiroteo-escolar-y-un-complot-con-caramelos-envenenados/",
    "titulo": "Estados Unidos designa al \"Maniac Murder Cult\" como organización terrorista tras vincularlo a un tiroteo escolar y un complot con caramelos envenenados",
    "resumen": "El Departamento de Estado aplicó una doble sanción al grupo neonazi, que opera principalmente en internet y recluta menores para cometer actos de violencia",
@@ -26,6 +131,13 @@
    "titulo": "Cancillería activa gestiones ante la RAE para defender el origen boliviano de la Diablada",
    "resumen": "La RAE modificó la definición de la danza y ahora la presenta como típica de Bolivia, Chile y Perú. La versión que reconocía el origen boliviano de la diablada estuvo vigente por más de 30 años.",
    "fecha": "2026-12-20T12:32:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/desaparicion-agatha-christie-volvio-mayor-misterio-escritora-britanica_1797768648",
+   "titulo": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
+   "resumen": "La desaparición de la novelista dominó los titulares en diciembre de 1926. El diario The Daily News publicó fotografías alteradas para mostrar cómo podría verse disfrazada.",
+   "fecha": "2026-12-20T12:10:48+00:00",
    "medio": "El Deber"
   },
   {
@@ -761,6 +873,13 @@
    "titulo": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027",
    "resumen": "Varios medicamentos que se fabrican en el país fueron adquiridos de proveedores de India por la Central de Abastecimiento de Salud (CEASS) en 2025 y 2026. La CIFABOL advierte que esta tendencia debilita a la producción de la industria nacional",
    "fecha": "2026-12-19T22:21:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/roxana-rio-verdadero-sentido-navidad-mantenernos-unidos_1797718346",
+   "titulo": "Roxana del Río: “El verdadero sentido de la Navidad es mantenernos unidos”",
+   "resumen": "Roxana del Río revela cómo se viven las fiestas en su hogar, recuerda los momentos más especiales de 2026 y comparte sus deseos para el nuevo año.",
+   "fecha": "2026-12-19T22:12:26+00:00",
    "medio": "El Deber"
   },
   {
@@ -3394,125 +3513,6 @@
    "resumen": "“Se amplia hasta el 30 de junio de 2027 el plazo para la regularización de las deudas tributarias de la Ley 1733”, se lee en el artículo 2 del documento que ...",
    "fecha": "2026-12-18T17:42:43.170179+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/gobierno-promulga-ley-mi-bolivia-lechera-con-un-fondo-inicial-de-bs-77-millones/",
-   "titulo": "Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Con un fondo inicial de Bs 77 millones, el Gobierno promulgó la Ley Mi Bolivia Lechera, que busca fortalecer la producción nacional, impulsar el consumo de leche y sus derivados y mejorar la alimentación de la población boliviana. “Si ustedes (productores) empiezan a transformar el sector lechero, […] La entrada Gobierno promulga Ley Mi Bolivia Lechera con un fondo inicial de Bs 77 millones se publicó…",
-   "fecha": "2026-12-18T17:40:59+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/es-una-nueva-era-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras/?utm_source=rss&utm_medium=rss&utm_campaign=es-una-nueva-era-gobierno-destaca-devolucion-de-vehiculos-a-chile-y-proyecta-trabajo-conjunto-en-fronteras",
-   "titulo": "“Es una nueva era”: Gobierno destaca devolución de vehículos a Chile y proyecta trabajo conjunto en fronteras",
-   "resumen": "En el marco del fortalecimiento de las relaciones bilaterales y la cooperación en materia de seguridad, los ministros de Defensa y de Gobierno, Ernesto Justiniano Urenda y Marco Antonio Oviedo,… The post “Es una nueva era”: Gobierno destaca devolución de vehículos a Chile y proyecta trabajo conjunto en fronteras first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T17:39:55+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/quienes-alexander-granko-arteaga-ivan-hernandez-dala-militares-venezolanos-acusados-crimenes-lesa-humanidad-gobierno-maduro_1797615492",
-   "titulo": "Quiénes son Alexander Granko Arteaga e Iván Hernández Dala, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
-   "resumen": "Dos procesos judiciales distintos han colocado a Venezuela en el centro de la atención internacional.",
-   "fecha": "2026-12-18T17:38:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/paz-aplaude-legisladores-que-%E2%80%9Cvotan-por-el-pa%C3%ADs%E2%80%9D-y-cuestiona-jefes-pol%C3%ADticos-que-ordenan",
-   "titulo": "Paz aplaude a legisladores que “votan por el país” y cuestiona a jefes políticos que ordenan rechazar leyes",
-   "resumen": "El presidente Rodrigo Paz destacó a los diputados y senadores que respaldan proyectos de ley por encima de las instrucciones partidarias y cuestionó a los jefes políticos que ordenarían rechazar iniciativas. “Ya hay parlamentarios, diputados, senadores que ya están votando por el país más que por el partido político y eso merece un fuerte aplauso desde el Ejecutivo. Porque a algunitos sus jefes le dicen: ‘No, votá todo no.\" Pero hay algunos que…",
-   "fecha": "2026-12-18T17:34:02+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/incautan-m%C3%A1s-de-4-toneladas-de-marihuana-en-estado-natural",
-   "titulo": "Incautan más de 4 toneladas de marihuana en estado natural",
-   "resumen": "Las fuerzas del orden incautaron 42 toneladas de marihuana en estado natural durante un operativo ejecutado el jueves en la localidad de Lagunillas, en la provincia Rafael Bustillos, del departamento de Potosí. En conferencia de prensa, el Gobierno y la Policía presentaron los resultados de la intervención, que permitió identificar, destruir e incinerar 82 viveros de diferentes dimensiones destinados al cultivo de marihuana. El ministro de…",
-   "fecha": "2026-12-18T17:27:09+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/incautan-m%C3%A1s-de-42-toneladas-de-marihuana-en-estado-natural",
-   "titulo": "Incautan más de 42 toneladas de marihuana en estado natural",
-   "resumen": "Las fuerzas del orden incautaron 42 toneladas de marihuana en estado natural durante un operativo ejecutado el jueves en la localidad de Lagunillas, en la provincia Rafael Bustillos, del departamento de Potosí. En conferencia de prensa, el Gobierno y la Policía presentaron los resultados de la intervención, que permitió identificar, destruir e incinerar 82 viveros de diferentes dimensiones destinados al cultivo de marihuana. El ministro de…",
-   "fecha": "2026-12-18T17:27:09+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senado-aprueba-credito-bid-us-500-millones-que-apunta-reforzar-reservas-internacionales/202612181326221000679.html",
-   "titulo": "Senado aprueba crédito del BID por $us 500 millones que apunta a reforzar las reservas internacionales",
-   "resumen": "La Cámara de Senadores aprobó este viernes un crédito del Banco Interamericano de Desarrollo (BID) por $us 500 millones, destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal de Bolivia. El proyecto de ley que autoriza el...",
-   "fecha": "2026-12-18T17:26:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ypfb-calcula-necesita-us-350-millones-importar-crudo_1797614021",
-   "titulo": "YPFB calcula que necesita $us 350 millones para importar crudo",
-   "resumen": "El gerente de la estatal, Jorge Paniagua, señaló que los recursos permitirán financiar la compra de los primeros 10.000 barriles adicionales. La empresa prevé acudir inicialmente a la banca nacional y luego buscar la autosostenibilidad del negocio",
-   "fecha": "2026-12-18T17:13:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/festejo-navideno-para-las-ninas-y-los-ninos-de-la-instituto-boliviano-de-la-ceguera/",
-   "titulo": "Festejo Navideño para las niñas y los niños de la Instituto Boliviano de la Ceguera",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- La magia de la Navidad llegó al Instituto Boliviano de la Ceguera a través de su Dirección Departamental en La Paz, se llevó adelante un hermoso festejo navideño para las niñas y los niños, de la institución. Fotos Jorge Mamani Fotos Jorge Mamani La entrada Festejo Navideño para las niñas y los niños de la Instituto Boliviano de la Ceguera se publicó primero en ABI .",
-   "fecha": "2026-12-18T17:10:44+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/fuerzas-armadas-reciben-200-trajes-de-proteccion-de-estados-unidos-para-operaciones-de-apoyo-interno/",
-   "titulo": "Fuerzas Armadas reciben 200 trajes de protección de Estados Unidos para operaciones de apoyo interno",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Las Fuerzas Armadas de Bolivia recibieron 200 equipos de protección donados por el Gobierno de Estados Unidos, mediante la Oficina de Asuntos Internacionales de Narcóticos y Aplicación de la Ley (INL), los cuales serán destinados al personal de las Policías Militares del Ejército y la Armada Boliviana. […] La entrada Fuerzas Armadas reciben 200 trajes de protección de Estados Unidos para operaciones de…",
-   "fecha": "2026-12-18T17:06:12+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/las-6-conclusiones-de-la-audiencia-de-howard-lutnick-en-el-senado-de-estados-unidos-por-los-chips-de-nvidia-desviados-a-china/",
-   "titulo": "Las 6 conclusiones de la audiencia de Howard Lutnick en el Senado de Estados Unidos por los chips de Nvidia desviados a China",
-   "resumen": "Tres horas de interrogatorio bipartidista dejaron al descubierto tensiones internas en la administración Trump sobre quién tiene la responsabilidad de proteger la tecnología estadounidense",
-   "fecha": "2026-12-18T17:03:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/caida-produccion-crudo-deja-ociosa-60-capacidad-refinerias_1797612305",
-   "titulo": "La caída en la producción de crudo deja ociosa más del 60% de la capacidad de las refinerías",
-   "resumen": "Las plantas procesaron 24.067 barriles diarios entre enero y julio de 2026, frente a una capacidad de diseño conjunta de 63.750 barriles. La empresa busca compensar la menor disponibilidad de materia prima con importaciones de petróleo.",
-   "fecha": "2026-12-18T16:45:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/operativo-antidroga-en-lagunillas-destruyen-82-viveros-con-42-toneladas-de-marihuana-y-estiman-dano-de-us-7-millones/",
-   "titulo": "Operativo antidroga en Lagunillas: destruyen 82 viveros con 42 toneladas de marihuana y estiman daño de $us 7 millones",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Tras un trabajo de inteligencia, la Fuerza Especial de Lucha Contra el Narcotráfico (Felcn) realizó un operativo en la localidad de Lagunillas, en el departamento de Potosí, con un resultado “récord” de una incautación de 42 toneladas de marihuana que se encontraban en 82 viveros. “Esto ha […] La entrada Operativo antidroga en Lagunillas: destruyen 82 viveros con 42 toneladas de marihuana y estiman daño de…",
-   "fecha": "2026-12-18T16:45:01+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tension-en-la-paz-los-maestros-marchan-en-el-primer-dia-sin-el-estado-de-excepcion-DB25605464",
-   "titulo": "Tensión en La Paz: Los maestros marchan en el primer día sin el Estado de excepción",
-   "resumen": "Un reforzado contingente policial sigue de cerca la movilización mientras se escucha la detonación de petardos y arengas contra la administración de Rodrigo ...",
-   "fecha": "2026-12-18T16:44:51.656385+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/alcaldia-crucena-clausura-locales-que-no-contaban-con-permisos-hubo-personas-arrestadas-BB25604577",
-   "titulo": "Alcaldía cruceña clausura locales que no contaban con permisos, hubo personas arrestadas",
-   "resumen": "El personal municipal realizó operativos en la zona del Plan Tres Mil, hubo intervenciones en varios negocios",
-   "fecha": "2026-12-18T16:44:51.656385+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/inundaciones-por-el-nino-desplazan-un-pueblo-casi-entero-en-paraguay-DB25605204",
-   "titulo": "Inundaciones por El Niño desplazan un pueblo casi entero en Paraguay",
-   "resumen": "Paraguay enfrenta una doble emergencia climática. A las inundaciones por el desborde de los ríos se sumó un temporal que dejó más de una decena de muertos",
-   "fecha": "2026-12-18T16:44:51.656385+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ley-inversiones-tardara-tres-anos-mostrar-resultados-concretos-bolivia_1797612192",
-   "titulo": "La Ley de Inversiones tardaría hasta tres años en mostrar resultados concretos en Bolivia, según viceministro",
-   "resumen": "El Gobierno prevé que las primeras señales de llegada de capitales se perciban en seis a ocho meses.",
-   "fecha": "2026-12-18T16:43:12+00:00",
-   "medio": "El Deber"
   }
  ]
 }
