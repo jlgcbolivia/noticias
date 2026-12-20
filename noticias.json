@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T14:53:58.861475+00:00",
+ "actualizado": "2026-12-20T15:44:16.655151+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,69 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/llegan-a-la-cautelar-los-ocho-aprehendidos-por-el-caso-de-la-frustrada-liberacion-de-pablo-escobar-de-goias-AC25631023",
+   "titulo": "Llegan a la cautelar los ocho aprehendidos por el caso de la frustrada liberación de Pablo Escobar de Goiás",
+   "resumen": "Este grupo de personas fue aprehendido durante un allanamiento ejecutado en un inmueble de la zona del Plan Tres Mil la madrugada del viernes 18 de diciembre",
+   "fecha": "2026-12-20T15:44:16.655151+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/alarma-en-el-centro-de-oruro-explosion-en-un-local-de-comida-deja-al-menos-dos-heridos-LC25630821",
+   "titulo": "Alarma en el centro de Oruro: Explosión en un local de comida deja al menos dos heridos",
+   "resumen": "Efectivos de Bomberos y la Policía llegaron al lugar para auxiliar a las personas afectadas y acordonar la zona para evitar riesgos en transeúntes y vehículo...",
+   "fecha": "2026-12-20T15:44:16.655151+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-como-estara-el-clima-este-domingo-MC25630804",
+   "titulo": "Santa Cruz: ¿Cómo estará el clima este domingo?",
+   "resumen": "El Senamhi pronostica una jornada con cielos poco nubosos por la mañana y la noche, mientras que por la tarde se prevé mayor nubosidad",
+   "fecha": "2026-12-20T15:44:16.655151+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/leon-xiv-esperanzado-por-las-breves-treguas-anunciadas-entre-ucrania-y-rusia-BC25631330",
+   "titulo": "León XIV, esperanzado por las breves treguas anunciadas entre Ucrania y Rusia",
+   "resumen": "“Rezo para que esta tregua pueda abrir la puerta a un alto el fuego definitivo, y a un diálogo que conduzca a una paz justa y duradera”, añadió el pontífice ...",
+   "fecha": "2026-12-20T15:44:16.655151+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/defensa-civil-coordina-acciones-con-chuma-y-ayata-ante-afectaciones-por-eventos-adversos/",
+   "titulo": "Defensa Civil coordina acciones con Chuma y Ayata ante afectaciones por eventos adversos",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – El Viceministerio de Defensa Civil coordinó acciones con los gobiernos municipales de Chuma y Ayata, en La Paz, para atender las afectaciones ocasionadas por riadas, deslizamientos, inundaciones, granizadas y lluvias intensas en ambas regiones. La intervención estuvo a cargo del jefe operativo de Defensa Civil La […] La entrada Defensa Civil coordina acciones con Chuma y Ayata ante afectaciones por…",
+   "fecha": "2026-12-20T15:14:05+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/grupo-iberoamericano-magistrados-denuncia-criminalizacion-jueces-bolivia/202612201109151000763.html",
+   "titulo": "Grupo Iberoamericano de Magistrados denuncia criminalización de jueces en Bolivia",
+   "resumen": "El Grupo Iberoamericano de la Unión Internacional de Magistrados (UIM) expresó su enérgico rechazo a la aprehensión de la jueza Carla Áñez y manifestó su profunda preocupación por la detención del juez Álvaro Gutiérrez, al advertir una tendencia...",
+   "fecha": "2026-12-20T15:09:15+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/trabajo-dispone-horario-continuo-24-31-diciembre-fiestas-fin-ano/202612201105521000761.html",
+   "titulo": "Trabajo dispone horario continuo para el 24 y 31 de diciembre por las fiestas de fin de año",
+   "resumen": "El Ministerio de Trabajo dispuso horario continuo de 08:00 a 14:00 para los días jueves 24 y 31 de diciembre en la Administración Pública, en el marco de las celebraciones de Navidad y Año Nuevo. En el sector privado, la aplicación de esta...",
+   "fecha": "2026-12-20T15:05:52+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-hombre-de-florida-amenazo-en-facebook-con-matar-a-musulmanes-le-incautaron-nueve-armas-y-salio-bajo-fianza-con-tobillera/",
+   "titulo": "Un hombre de Florida amenazó en Facebook con matar a musulmanes, le incautaron nueve armas y salió bajo fianza con tobillera",
+   "resumen": "Derek Cray, de 56 años, admitió haber escrito los mensajes y enfrenta un cargo por intimidación. El juez le impuso un dispositivo GPS, prohibición de internet y restricción sobre cuatro centros islámicos",
+   "fecha": "2026-12-20T15:04:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/trabajo-dispone-horario-continuo-para-el-24-y-31-de-diciembre-por-las-fiestas-de-fin-de-a%C3%B1o",
+   "titulo": "Trabajo dispone horario continuo para el 24 y 31 de diciembre por las fiestas de fin de año",
+   "resumen": "El Ministerio de Trabajo dispuso horario continuo de 08:00 a 14:00 para los días jueves 24 y 31 de diciembre en la Administración Pública, en el marco de las celebraciones de Navidad y Año Nuevo. En el sector privado, la aplicación de esta medida deberá acordarse entre empleadores y trabajadores. Mediante un comunicado, la Dirección General de Trabajo informó que los viernes 25 de diciembre de 2026 y 1 de enero de 2027 son feriados nacionales,…",
+   "fecha": "2026-12-20T15:01:28+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/la-jueza-anez-viajo-a-colombia-recientemente-el-gobierno-investiga-el-flujo-migratorio-LD25629640",
    "titulo": "La jueza Áñez viajó a Colombia recientemente; el Gobierno investiga el flujo migratorio",
    "resumen": "Además del presunto favorecimiento a miembros del PCC, las pesquisas contra la autoridad judicial alcanzan a su flujo migratorio, revelaron fuentes del Gobie...",
@@ -27,6 +90,13 @@
    "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Ocho operativos ejecutados en cinco departamentos permitieron el comiso de mercancía valorada en aproximadamente Bs 722.660 y con un peso estimado de 26,07 toneladas, informó este domingo la Aduana Nacional. Los controles físico-documentales se desarrollaron en rutas estratégicas de Santa Cruz, Tarija, Cochabamba, Potosí y Oruro, […] La entrada Ocho operativos permiten el comiso de mercancía de…",
    "fecha": "2026-12-20T14:48:53+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/la-defensa-de-tyler-robinson-denuncia-que-faltan-fragmentos-de-la-bala-que-mato-a-charlie-kirk-y-pide-suspender-los-analisis-del-fbi/",
+   "titulo": "La defensa de Tyler Robinson denuncia que faltan fragmentos de la bala que mató a Charlie Kirk y pide suspender los análisis del FBI",
+   "resumen": "La autopsia documentó siete piezas; la ATF recibió cinco. La agencia federal tampoco pudo explicar qué pasó con las que faltan",
+   "fecha": "2026-12-20T14:48:52+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/deportes/oriente-pedraza-enoumba-ventura_1797776914",
@@ -55,6 +125,13 @@
    "resumen": "Rescatistas de Nueva York promueven la reubicación de felinos salvajes en establos mientras la sobrepoblación supera con creces la capacidad de adopción disponible en el país",
    "fecha": "2026-12-20T14:04:45+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/jp-morgan-magnate-encerro-toda-noche-banqueros-poderosos-nueva-york-salvar-wall-street_1797775454",
+   "titulo": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
+   "resumen": "Morgan los hizo entrar a todos en su biblioteca y les dijo que encontraran una solución, mientras él se retiraba a su despacho privado",
+   "fecha": "2026-12-20T14:04:14+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/ministerio-de-trabajo-confirma-feriados-nacionales-por-navidad-y-ano-nuevo/",
@@ -3436,83 +3513,6 @@
    "resumen": "Papá Noeles, renos, elfos, cascanueces, Reyes Magos y hasta el Grinch serán parte de la actividad que comenzará hoy, a las 18:30, en inmediaciones del Cementerio General y concluirá en la plaza 6 de Agosto.",
    "fecha": "2026-12-18T18:31:43+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/recetar-comunidad-investigacion-colombia-bolivia-que-salud-mental-toca-puerta-centros-barrio/202612181430181000681.html",
-   "titulo": "¿Recetar comunidad? La investigación de Colombia y Bolivia con el que la salud mental toca la puerta de los centros de barrio",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} El estudio, que ya realiza pruebas pilotos -de un método colombiano- en dos centros de primer nivel de Santa Cruz de la Sierra, es impulsado por el Centro NIHR LatAm, que en Bolivia tiene como pieza clave a la Universidad Franz Tamayo (Unifranz) y en Colombia a la Pontificia Universidad Javeriana.",
-   "fecha": "2026-12-18T18:30:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tres-barrios-san-jose-chiquitos-seran-beneficiados-nueva-obra-pavimento_1797618601",
-   "titulo": "Tres barrios de San José de Chiquitos serán beneficiados con una nueva obra de pavimento",
-   "resumen": "La Alcaldía firmó un contrato por Bs 2,3 millones para ejecutar 605 metros de pavimento rígido en la zona oeste. Los trabajos comenzarán la próxima semana y beneficiarán a tres barrios.",
-   "fecha": "2026-12-18T18:30:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/dos-ministros-kast-estuvieron-esta-semana-bolivia-agenda-energia-seguridad_1797618569",
-   "titulo": "Dos ministros de Kast estuvieron esta semana en Bolivia con una agenda de energía y seguridad",
-   "resumen": "Ximena Rincón visitó Santa Cruz y Martín Arrau llegó a La Paz. Bolivia y Chile llevan 48 años sin embajadores y preparan el viaje de Rodrigo Paz a Santiago, previsto para abril de 2027.",
-   "fecha": "2026-12-18T18:29:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/calendario-confirmado-bolivianos-libertadores-sudamericana-2027_1797618516",
-   "titulo": "Calendario confirmado para los bolivianos en la Libertadores y Sudamericana 2027",
-   "resumen": "Los cruces entre equipos bolivianos ya tienen fechas y horarios definidos para sus partidos de ida y vuelta en las fases preliminares de los torneos internacionales. Real Potosí también conoce cuándo debutará en la Libertadores y cuándo disputará la revancha en Perú.",
-   "fecha": "2026-12-18T18:28:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261218/incautan-mas-42-toneladas-marihuana-estado-natural",
-   "titulo": "Incautan más de 42 toneladas de marihuana en estado natural",
-   "resumen": "Las fuerzas del orden incautaron 42 toneladas de marihuana en estado natural durante un operativo ejecutado el jueves en la localidad de Lagunillas, en la provincia Rafael Bustillos, del departamento de Potosí. En conferencia de prensa, el Gobierno y la Policía presentaron los resultados de la intervención, que permitió identificar, destruir e incinerar 82 viveros de diferentes dimensiones destinados al cultivo de marihuana. El ministro de…",
-   "fecha": "2026-12-18T18:27:36+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/san-jose-chiquitos-inaugura-moderno-parque-infantil-calistenia-wifi-gratuito_1797618171",
-   "titulo": "San José de Chiquitos inaugura moderno parque infantil y de calistenia con wifi gratuito",
-   "resumen": "El espacio estuvo durante años abandonado y a oscuras. Ahora cuenta con iluminación, baños públicos, gimnasio de calistenia y Wi-Fi gratuito para las familias.",
-   "fecha": "2026-12-18T18:24:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-exmaestro-de-florida-llega-a-39-cargos-por-imagenes-de-abuso-infantil-generadas-con-inteligencia-artificial/",
-   "titulo": "Un exmaestro de Florida llega a 39 cargos por imágenes de abuso infantil generadas con inteligencia artificial",
-   "resumen": "Los detectives identificaron dos víctimas menores en los dispositivos del acusado y ampliaron la imputación dos veces en una semana",
-   "fecha": "2026-12-18T18:18:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/gobierno-promulga-ley-bolivia-lechera-fondo-inicial-bs-77-5-millones_1797617760",
-   "titulo": "Gobierno promulga la Ley Mi Bolivia Lechera con un fondo inicial de Bs 77,5 millones",
-   "resumen": "El ministro de Producción Sostenible, Medio Ambiente y Agua, Óscar Mario Justiniano, afirmó que Bolivia debe pasar a liderar la producción de leche y el incremento de la producción debe estar acompañado de mejoras genética",
-   "fecha": "2026-12-18T18:16:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/bolivia-entrega-39-vehiculos-recuperados-a-chile-y-proyecta-agenda-de-seguridad-para-2027/",
-   "titulo": "Bolivia entrega 39 vehículos recuperados a Chile y proyecta agenda de seguridad para 2027",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- El gobierno boliviano entregó este viernes 39 vehículos recuperados al Gobierno de Chile en un acto desarrollado en instalaciones de la Academia Nacional de Policías (Anapol), como parte de los resultados de la cooperación bilateral en materia de seguridad. El ministro de Gobierno, Marco Antonio Oviedo, resaltó […] La entrada Bolivia entrega 39 vehículos recuperados a Chile y proyecta agenda de seguridad…",
-   "fecha": "2026-12-18T18:05:06+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/camara-de-senadores-sanciona-credito-de-us-500-millones-del-bid/",
-   "titulo": "Cámara de Senadores sanciona crédito de $us 500 millones del BID",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El pleno de la Cámara de Senadores sancionó este viernes el proyecto de ley que aprueba un contrato de préstamo de hasta $us 500 millones con el Banco Interamericano de Desarrollo (BID), destinado al Programa de Apoyo a la Estabilidad Macroeconómica y Fiscal de Bolivia. La […] La entrada Cámara de Senadores sanciona crédito de $us 500 millones del BID se publicó primero en ABI .",
-   "fecha": "2026-12-18T18:02:52+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/condenan-a-mas-de-49-anos-de-prision-al-conductor-que-mato-a-una-familia-en-un-choque-a-132-kmh/",
-   "titulo": "Condenan a más de 49 años de prisión al conductor que mató a una familia en un choque a 132 km/h",
-   "resumen": "El jurado lo halló culpable de asesinato en segundo grado y aplicó una agravante; entre las víctimas hay un niño de 8 años y su abogado anunció que apelará",
-   "fecha": "2026-12-18T18:02:08+00:00",
-   "medio": "Infobae"
   }
  ]
 }
