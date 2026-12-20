@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:00:24.318192+00:00",
+ "actualizado": "2026-12-20T17:55:12.596834+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,76 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/aprehension-del-juez-que-dio-libertad-a-la-jueza-anez-refleja-la-crisis-estructural-del-organo-judicial-dice-exfiscal-herrera-DC25632661",
+   "titulo": "Aprehensión del juez que dio libertad a la jueza Áñez refleja la crisis estructural del Órgano Judicial, dice exfiscal Herrera",
+   "resumen": "William Herrera, exfiscal y analista, cuestionó que se aprehenda al juez que liberó a la jueza Carla Lorena Áñez, y pidió evaluar a los jueces bajo la carrer...",
+   "fecha": "2026-12-20T17:55:12.596834+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/monsenor-rene-leigue-llama-a-dejar-el-egoismo-y-vivir-una-navidad-de-reconciliacion-GC25631241",
+   "titulo": "Monseñor René Leigue llama a dejar el egoísmo y vivir una Navidad de reconciliación",
+   "resumen": "El arzobispo invitó a reflexionar sobre las necesidades de los demás, dejar de lado la comodidad personal y preparar el corazón para recibir la Navidad con a...",
+   "fecha": "2026-12-20T17:55:12.596834+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-diaspora-politica-y-civil-boliviana-el-gran-tema-a-abordar-el-2027-IF25578202",
+   "titulo": "La diáspora política y civil boliviana, el gran tema a abordar el 2027",
+   "resumen": "",
+   "fecha": "2026-12-20T17:55:12.596834+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/potosi-roban-al-menos-bs-4-millones-de-la-casa-de-un-novio-mientras-celebraba-su-boda/",
+   "titulo": "Potosí: roban al menos Bs 4 millones de la casa de un novio mientras celebraba su boda",
+   "resumen": "Potosí, 20 de diciembre de 2026 (ABI). – Mientras Maguiver Choque Serrano celebraba el primero de los cuatro días de su matrimonio con María Sullca Mamani, en la ciudad de Potosí, delincuentes sustrajeron al menos Bs 4 millones de su domicilio. El hecho ocurrió en horas de la noche, cuando los ladrones ingresaron al inmueble […] La entrada Potosí: roban al menos Bs 4 millones de la casa de un novio mientras celebraba su boda se publicó primero…",
+   "fecha": "2026-12-20T17:52:16+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/orlando-seguira-preso-sin-fianza-el-joven-acusado-de-matar-a-un-padre-puertorriqueno-en-un-garaje/",
+   "titulo": "Orlando: seguirá preso sin fianza el joven acusado de matar a un padre puertorriqueño en un garaje",
+   "resumen": "La decisión judicial llegó tras una audiencia donde la defensa invocó la ley Stand Your Ground y los investigadores cuestionaron la versión de legítima defensa presentada",
+   "fecha": "2026-12-20T17:39:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/reportan-explosion-local-comida-rapida-ciudad-oruro/202612201328321000767.html",
+   "titulo": "Reportan la explosión de un local de comida rápida en la ciudad de Oruro",
+   "resumen": "Un local de comida rápida sufrió una explosión este domingo en la calle Pagador, entre Adolfo Mier y Junín, de la ciudad de Oruro. Debido a este hecho, se reportó preliminarmente que al menos dos personas resultaron heridas. La onda expansiva...",
+   "fecha": "2026-12-20T17:28:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/abogado-denuncia-nueva-orden-aprehension-jueza-carla-anez-trafico-influencias-consorcio/202612201325421000765.html",
+   "titulo": "Abogado denuncia nueva orden de aprehensión contra la jueza Carla Áñez por tráfico de influencias y consorcio",
+   "resumen": "El abogado Jorge Valda, defensa legal de la jueza Carla Lorena Áñez, denunció que la Fiscalía emitió una nueva orden de aprehensión contra su defendida por los presuntos delitos de tráfico de influencias y consorcio entre responsables del...",
+   "fecha": "2026-12-20T17:25:42+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/entretenimiento/2026/12/20/niall-horan-cancelo-cinco-conciertos-de-su-gira-por-estados-unidos-y-genero-preocupacion-entre-sus-fanaticos/",
+   "titulo": "Niall Horan canceló cinco conciertos de su gira por Estados Unidos y generó preocupación entre sus fanáticos",
+   "resumen": "El cantante británico no precisó el motivo y aseguró que mantendrá la mayoría de las funciones previstas, entre ellas la de apertura en Minnesota el 17 de marzo",
+   "fecha": "2026-12-20T17:23:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/abc-intensifica-bacheo-en-dos-tramos-de-la-ruta-hacia-el-chaco-cruceno-con-bs-75-millones/",
+   "titulo": "ABC intensifica bacheo en dos tramos de la ruta hacia el chaco cruceño con Bs 7,5 millones",
+   "resumen": "Santa Cruz, 20 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) intensificó los trabajos de reparación de baches en dos tramos de la carretera hacia el chaco cruceño, en Santa Cruz, con dos frentes operativos y una inversión de Bs 7,5 millones. Según información difundida por la ABC, las labores de […] La entrada ABC intensifica bacheo en dos tramos de la ruta hacia el chaco cruceño con Bs 7,5 millones se publicó…",
+   "fecha": "2026-12-20T17:08:35+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-exfuncionario-judicial-prometio-mochilas-antibalas-para-proteger-ninos-de-tiroteos-y-fue-acusado-de-estafar-usd-1-millon-a-sus-inversores/",
+   "titulo": "Un exfuncionario judicial prometió mochilas antibalas para proteger niños de tiroteos y fue acusado de estafar USD 1 millón a sus inversores",
+   "resumen": "Thomas Cetnar, excapitán de la fiscalía del condado de Essex, captó fondos de al menos 17 personas con proyecciones falsas y contratos de mentira durante casi seis años",
+   "fecha": "2026-12-20T17:04:15+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/emiten-nueva-orden-de-aprehension-contra-la-jueza-anez-por-consorcio-y-trafico-de-influencias-CC25631726",
    "titulo": "Emiten nueva orden de aprehensión contra la jueza Áñez por consorcio y tráfico de influencias",
@@ -268,7 +338,7 @@
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/caso-asalto-clinica-esta-tarde-sera-audiencia-cautelar-8-detenidos_1797776132",
-   "titulo": "Caso asalto a Clínica: esta tarde será la audiencia cautelar contra 8 detenidos",
+   "titulo": "Caso asalto a Clínica: inicia la audiencia cautelar contra 8 detenidos",
    "resumen": "Seis ciudadanos brasileños y dos bolivianos definirán su situación jurídica en la audiencia cautelar. Fueron aprehendidos en un operativo del viernes. Están acusados de organización criminal, tráfico de armas y atentado",
    "fecha": "2026-12-20T14:15:32+00:00",
    "medio": "El Deber"
@@ -3443,76 +3513,6 @@
    "resumen": "En los últimos días, Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) despachó un volumen promedio de 5,7 millones de litros diarios de Diésel Oil al mercado interno, situación que, según la institución,… The post YPFB despacha 5,7 millones de litros de diésel oil y garantiza abastecimiento en Bolivia first appeared on Oxígeno Digital .",
    "fecha": "2026-12-18T19:43:21+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/tras-el-escandalo-de-nvidia-estados-unidos-sumo-a-la-filial-indonesia-de-megaspeed-a-su-lista-negra-comercial/",
-   "titulo": "Tras el escándalo de Nvidia, Estados Unidos sumó a la filial indonesia de Megaspeed a su lista negra comercial",
-   "resumen": "La decisión impide a la compañía recibir tecnología avanzada estadounidense y se produce mientras autoridades de Washington y Singapur investigan presunto contrabando de semiconductores Nvidia hacia China, comprados por la empresa",
-   "fecha": "2026-12-18T19:30:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/fin-ciclo-emperador-baldivieso-deja-aurora-soria-suena-fuerte-regresar/202612181526211000694.html",
-   "titulo": "Fin de ciclo para el ‘Emperador’: Baldivieso deja Aurora y Soria suena fuerte para regresar",
-   "resumen": "Tras varios días de incertidumbre y especulaciones en el entorno del club, la dirigencia de Aurora oficializó este viernes la salida de Julio César Baldivieso y de todo su cuerpo técnico. La decisión se concretó precisamente en el día del...",
-   "fecha": "2026-12-18T19:26:21+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/el-rapero-de-island-boys-acumulo-dos-arrestos-en-tres-dias-en-miami-por-drogas-y-un-choque-sin-nunca-haber-tenido-licencia/",
-   "titulo": "El rapero de Island Boys acumuló dos arrestos en tres días en Miami por drogas y un choque sin nunca haber tenido licencia",
-   "resumen": "Flyysoulja, del dúo viral de TikTok, fue detenido el lunes con cocaína y Xanax en su camioneta y volvió a ser arrestado el miércoles al protagonizar una colisión mientras manejaba sin credencial",
-   "fecha": "2026-12-18T19:22:05+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/experiencia-laboral-comienza-antes-titulo-estudiantes-que-construyen-futuro-profesional-universidad/202612181516361000692.html",
-   "titulo": "La experiencia laboral comienza antes del título: estudiantes que construyen su futuro profesional en la universidad",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Esta experiencia permite que los futuros profesionales no solo acumulen conocimientos teóricos, sino que aprendan a resolver problemas, trabajar con otras personas y aplicar lo aprendido en situaciones concretas.",
-   "fecha": "2026-12-18T19:16:36+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/sucre-entregan-semillas-y-abono-a-productores-del-distrito-7-para-recuperar-cultivos-afectados-por-granizadas/",
-   "titulo": "Sucre: Entregan semillas y abono a productores del Distrito 7 para recuperar cultivos afectados por granizadas",
-   "resumen": "Chuquisaca, 18 de diciembre de 2026 (ABI).- La Alcaldía de Sucre, mediante la Subalcaldía del Distrito 7, entregó semillas de papaya, semillas de tomate y abono foliar a familias productoras de las comunidades La Angostura, La Compuerta y Vilcalata, con el propósito de contribuir a la recuperación de sus cultivos afectados por los cambios climáticos […] La entrada Sucre: Entregan semillas y abono a productores del Distrito 7 para recuperar…",
-   "fecha": "2026-12-18T19:16:09+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/senado-sanciona-ley-para-la-seleccion-y-designacion-del-fiscal-general/",
-   "titulo": "Senado sanciona ley para la selección y designación del Fiscal General",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El pleno de la Cámara de Senadores sancionó este viernes el proyecto de “Ley para la Selección y Designación de la o el Fiscal General del Estado”, tras aprobar las modificaciones incorporadas por la Cámara de Diputados, y lo remitió al Órgano Ejecutivo para su promulgación. […] La entrada Senado sanciona ley para la selección y designación del Fiscal General se publicó primero en ABI .",
-   "fecha": "2026-12-18T19:13:18+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/el-bcb-insta-a-confiar-en-billetes-de-la-serie-b-e-intensificara-campana-de-socializacion/?utm_source=rss&utm_medium=rss&utm_campaign=el-bcb-insta-a-confiar-en-billetes-de-la-serie-b-e-intensificara-campana-de-socializacion",
-   "titulo": "El BCB insta a confiar en billetes de la serie B e intensificará campaña de socialización",
-   "resumen": "El Banco Central de Bolivia (BCB) instó a la población a no rechazar los billetes de la serie B y confiar en su validez, ya que se encuentran en circulación,… The post El BCB insta a confiar en billetes de la serie B e intensificará campaña de socialización first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T19:12:29+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/arrestan-a-un-hombre-acusado-de-matar-a-su-madre-y-vivir-cuatro-dias-junto-a-su-cuerpo/",
-   "titulo": "Arrestan a un hombre acusado de matar a su madre y vivir cuatro días junto a su cuerpo",
-   "resumen": "Los detectives dicen que limpió la escena y usó la tarjeta bancaria de la víctima para comprar licor, y que en 2022 la policía ya había visto heridas en ella",
-   "fecha": "2026-12-18T19:10:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/bolivia-impulsa-acciones-conjuntas-de-seguridad-bajo-el-escudo-de-las-americas/",
-   "titulo": "Bolivia impulsa acciones conjuntas de seguridad bajo el Escudo de las Américas",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).- Mediante una mayor participación coordinada de las Fuerzas Armadas y la Policía Boliviana en iniciativas de cooperación regional contra las amenazas transnacionales, Bolivia busca avanzar hacia acciones conjuntas de seguridad en el marco del Escudo de las Américas. El ministro de Defensa, Ernesto Justiniano Urenda, informó que […] La entrada Bolivia impulsa acciones conjuntas de seguridad bajo el Escudo de…",
-   "fecha": "2026-12-18T19:08:04+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/suman-23-aprehendidos-vinculados-rescate-frustrado-lider-criminal-junior-almeida_1797620770",
-   "titulo": "Suman a 23 los aprehendidos vinculados al rescate frustrado del líder criminal Junior de Almeida",
-   "resumen": "Seis brasileños y un boliviano, son los últimos sujetos capturados en Santa Cruz, sindicados de formar parte del grupo armado que irrumpió una clínica en busca de rescatar al líder criminal denominado 'Pablo Escobar de Goiás'",
-   "fecha": "2026-12-18T19:06:10+00:00",
-   "medio": "El Deber"
   }
  ]
 }
