@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T03:47:46.558983+00:00",
+ "actualizado": "2026-12-20T04:47:54.205615+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/resultados-de-powerball-todos-los-numeros-ganadores-del-19-de-diciembre-del-2026/",
+   "titulo": "Resultados de Powerball: todos los números ganadores del 19 de diciembre del 2026",
+   "resumen": "Esta lotería estadounidense lleva a cabo tres sorteos a la semana, los lunes, miércoles y sábados, en los que puedes ganar varios millones de dólares",
+   "fecha": "2026-12-20T04:16:08+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://eju.tv/2026/12/el-adios-a-luis-landriscina-poeta-del-humor-y-heroe-de-la-literatura-oral-argentina/",
    "titulo": "El adiós a Luis Landriscina, poeta del humor y héroe de la literatura oral argentina",
@@ -3504,13 +3511,6 @@
    "url": "https://unitel.bo/noticias/economia/viceministro-dice-que-primeros-pasos-de-la-ley-de-inversiones-se-veran-en-seis-meses-y-los-resultados-en-dos-o-tres-anos-KB25601568",
    "titulo": "Viceministro dice que primeros pasos de la Ley de Inversiones se verán en seis meses y los resultados, en dos o tres años",
    "resumen": "El viceministro del Tesoro y Crédito Público, Óscar Navarro, remarcó que la norma busca recuperar la confianza de los inversionistas nacionales, quienes, seg...",
-   "fecha": "2026-12-18T14:53:52.687496+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/un-terremoto-de-magnitud-72-sacude-la-costa-norte-de-japon-AB25602604",
-   "titulo": "Un terremoto de magnitud 7,2 sacude la costa norte de Japón",
-   "resumen": "El sismo se produjo a unos 40 kilómetros de profundidad frente a la costa este de Hokkaido",
    "fecha": "2026-12-18T14:53:52.687496+00:00",
    "medio": "Unitel"
   }
