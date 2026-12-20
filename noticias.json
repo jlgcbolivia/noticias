@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:53:23.116489+00:00",
+ "actualizado": "2026-12-20T22:52:39.931087+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/estoy-metiendo-a-la-carcel-a-todo-el-mundo-dijo-rodrigo-paz-y-luego-aclaro-que-se-referia-al-respaldo-a-la-justicia-EC25635742",
+   "titulo": "“Estoy metiendo a la cárcel a todo el mundo”, dijo Rodrigo Paz y luego aclaró que se refería al respaldo a la Justicia",
+   "resumen": "El presidente Rodrigo Paz señala que brinda respaldo al sistema judicial “para que tome las decisiones que tiene que tomar”",
+   "fecha": "2026-12-20T22:52:39.931087+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/dictan-detencion-preventiva-para-brasilenos-acusados-del-ataque-armado-que-busco-liberar-a-pablo-escobar-de-goias-FC25635880",
+   "titulo": "Dictan detención preventiva para brasileños acusados del ataque armado que buscó liberar a ‘Pablo Escobar de Goiás’",
+   "resumen": "Los aprehendidos fueron capturados tras un operativo realizado en la zona del Plan Tres Mil. La audiencia cautelar fue este domingo en la ciudad de Santa Cru...",
+   "fecha": "2026-12-20T22:52:39.931087+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/atletico-madrid-reacciona-y-se-impone-a-celta-de-vigo-en-condicion-de-visitante-JC25633831",
+   "titulo": "Atlético Madrid reacciona y se impone a Celta de Vigo en condición de visitante",
+   "resumen": "Descolgado en la carrera por el título, el Atlético Madrid rompió su dinámica negativa en LaLiga al ganar 0-2 de visita ante el Celta de Vigo este domingo en la jornada 17. El Atlético (38 puntos) cortó una racha de tres partidos sin victoria en el torneo y se mantiene a 13 puntos del líder FC Barce...",
+   "fecha": "2026-12-20T22:52:39.931087+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/arizona-pedira-la-pena-de-muerte-para-el-hombre-acusado-de-matar-a-una-joven-tras-su-primera-cita-y-enterrarla-en-el-desierto/",
+   "titulo": "Arizona pedirá la pena de muerte para el hombre acusado de matar a una joven tras su primera cita y enterrarla en el desierto",
+   "resumen": "Domonic Rodolico, de 24 años, estaba en libertad a prueba por un delito anterior cuando desapareció Arianna Jones, madre de 21 años cuyo cuerpo hallaron enterrado cerca del lago Pleasant",
+   "fecha": "2026-12-20T22:29:25+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/santa-cruz-justicia-dicta-detencion-preventiva-para-ocho-nuevos-implicados-en-el-ataque-armado-a-una-clinica/",
+   "titulo": "Santa Cruz: Justicia dicta detención preventiva para ocho nuevos implicados en el ataque armado a una clínica",
+   "resumen": "Santa Cruz, 20 de diciembre de 2026 (ABI). – La Justicia determinó este domingo la detención preventiva para seis ciudadanos brasileños y dos bolivianos, acusados de participar en el ataque a la Clínica Las Américas de la capital cruceña, con la presunta intención de rescatar a Junior de Almeida. De acuerdo con la resolución judicial, […] La entrada Santa Cruz: Justicia dicta detención preventiva para ocho nuevos implicados en el ataque armado a…",
+   "fecha": "2026-12-20T22:28:13+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/justicia-dispone-prision-preventiva-siete-aprehendidos-vinculados-rescate-frustrado-junior-trindade_1797804852",
+   "titulo": "Justicia dispone prisión preventiva para siete aprehendidos vinculados al rescate frustrado de Junior Trindade",
+   "resumen": "El juez dispuso 180 días de detención preventiva en diversos penales del país. Se trata de seis ciudadanos brasileños y una mujer boliviana",
+   "fecha": "2026-12-20T22:14:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/a-dias-de-concluir-2026-gobierno-destaca-cambios-economicos-recuperacion-institucional-y-apertura-al-mundo/",
+   "titulo": "A días de concluir 2026, Gobierno destaca cambios económicos, recuperación institucional y apertura al mundo",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – El control de la inflación, la normalización del abastecimiento de combustibles y alimentos, el incremento del salario mínimo nacional y la apertura de Bolivia a nuevos acuerdos internacionales forman parte de los resultados que el Gobierno destaca a pocos días de cerrar 2026, un año que […] La entrada A días de concluir 2026, Gobierno destaca cambios económicos, recuperación institucional y apertura al…",
+   "fecha": "2026-12-20T22:06:39+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/mbappe-lidera-goleada-real-madrid-cerrar-ano_1797804103",
+   "titulo": "Mbappé lidera la goleada del Real Madrid para cerrar el año",
+   "resumen": "Con un doblete del francés y otra aparición goleadora de Jude Bellingham, el conjunto blanco se impuso por 0-3 al Deportivo. Courtois también fue clave con varias intervenciones para mantener su arco en cero.",
+   "fecha": "2026-12-20T22:01:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/atalanta-sigue-perder-napoles-ganar_1797803844",
+   "titulo": "Atalanta sigue sin perder y Nápoles, sin ganar",
+   "resumen": "",
+   "fecha": "2026-12-20T21:57:24+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/tuto-quiroga-asi-empezo-evo-morales-cuando-no-le-gustaba-un-fallo-mandaba-a-dinamitar-KC25635197",
    "titulo": "Tuto Quiroga: “Así empezó Evo Morales, cuando no le gustaba un fallo mandaba a dinamitar”",
@@ -57,11 +120,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/20/siete-de-cada-10-estadounidenses-temen-una-crisis-grave-por-la-ia-en-el-proximo-ano/",
+   "titulo": "Siete de cada 10 estadounidenses temen una crisis grave por la IA en el próximo año",
+   "resumen": "Dos de cada tres reclaman más control federal, pero la inteligencia artificial es prioridad para solo el 6% en la agenda del Congreso, según el sondeo de Post-Ipsos",
+   "fecha": "2026-12-20T21:53:23+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/vocero-es-posible-constitucionalizar-lo-central-de-la-ley-de-inversiones-est%C3%A1-en-agenda",
    "titulo": "Vocero: Es posible constitucionalizar lo central de la Ley de Inversiones, está en agenda",
    "resumen": "El Gobierno tiene en agenda la modificación parcial de la Constitución Política del Estado para incorporar en ella aspectos centrales de la Ley de Inversiones, como ser la prohibición de expropiación o nacionalización de la propiedad privada de los inversionistas, ya sean nacionales o extranjeros, según hizo conocer el vocero presidencial, José Luis Galves. En entrevista con el programa La Mañana en Directo de Erbol, Galves señaló que uno de los…",
    "fecha": "2026-12-20T21:51:20+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/potosi-policia-activa-plan-z-robo-bs-2-millones-boda-ano_1797803203",
+   "titulo": "Potosí: Policía activa Plan Z tras robo de más de Bs 2 millones en la 'boda del año'",
+   "resumen": "La víctima denunció que delincuentes violentaron su domicilio y sustrajeron el dinero cuando no se encontraba nadie en el lugar.",
+   "fecha": "2026-12-20T21:46:43+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/gente/uno-de-cada-dos-ni%C3%B1os-en-bolivia-apenas-alcanza-el-nivel-b%C3%A1sico-de-comprensi%C3%B3n-lectora",
@@ -786,8 +863,8 @@
   },
   {
    "url": "https://eldeber.com.bo/pais/potosi-boda-ano-roban-bs-4-millones-novio_1797773982",
-   "titulo": "Potosí: durante la boda del año, roban Bs 4 millones al novio",
-   "resumen": "Pocas horas después del inicio de la boda del año, el novio denunció un robo en su domicilio. Dijo a la Policía que se sustrajeron Bs 4 millones. Se investiga el hecho... mientras siguen los festejos",
+   "titulo": "Potosí: durante la boda del año, roban más de Bs 2 millones al novio",
+   "resumen": "Pocas horas después del inicio de la boda del año, el novio denunció un robo en su domicilio. Dijo a la Policía que se sustrajeron Bs 2,8 millones. Se investiga el hecho... mientras siguen los festejos",
    "fecha": "2026-12-20T13:39:42+00:00",
    "medio": "El Deber"
   },
@@ -3436,83 +3513,6 @@
    "resumen": "En un comunicado difundido en las últimas horas, se denuncia que el Ministerio de Trabajo habría dispuesto desvinculaciones laborales dentro de la propia institución tras la posesión del nuevo ministro,… The post Denuncian despidos en el Ministerio de Trabajo; Camacho justifica que requiere “gente de confianza” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-18T22:09:25+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797631365",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T22:04:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797631104",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T21:59:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/dengue-advierten-santa-cruz-podria-repetir-epidemia-similar-2023-si-no-toman-acciones-inmediatas_1797631014",
-   "titulo": "Dengue: advierten que Santa Cruz podría repetir una epidemia similar a la del 2023 si no se toman acciones inmediatas",
-   "resumen": "Los datos revelan que existe un repunte de casos sospechosos de dengue en todos los distritos de la ciudad y más de 9 mil casos de Chikunguña.",
-   "fecha": "2026-12-18T21:56:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797630570",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T21:50:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/rechazan-el-proyecto-de-t%C3%BAnel-vial-trav%C3%A9s-de-la-serran%C3%ADa-del-cerro-san-pedro-en",
-   "titulo": "Rechazan el proyecto de túnel vial a través de la serranía del cerro San Pedro en Cochabamba",
-   "resumen": "Vladimir Ledezma - Agencia de Noticias Ambientales Un artículo intitulado “El corazón verde en riesgo: ¿Qué perdemos si perforamos la Serranía de San Pedro?” producido por la coordinación de la Liga de Defensa del Medio Ambiente de la capital del valle (Lidema) de Cochabamba hace referencia al rechazo de la ciudadanía cochabambina al proyecto que pretende abrir un túnel vial a través de la serranía del cerro San Pedro, en el que subraya los…",
-   "fecha": "2026-12-18T21:49:46+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/eeuu-entrega-equipos-de-proteccion-a-la-policia-militar-de-bolivia-para-garantizar-la-estabilidad-interna/?utm_source=rss&utm_medium=rss&utm_campaign=eeuu-entrega-equipos-de-proteccion-a-la-policia-militar-de-bolivia-para-garantizar-la-estabilidad-interna",
-   "titulo": "EEUU entrega “equipos de protección” a la Policía Militar de Bolivia para “garantizar la estabilidad interna”",
-   "resumen": "Estados Unidos entregó 200 sets de equipos de protección a la Policía Militar de Bolivia para “garantizar la estabilidad interna y proteger los derechos humanos”. A través de su cuenta… The post EEUU entrega “equipos de protección” a la Policía Militar de Bolivia para “garantizar la estabilidad interna” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-18T21:49:16+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/condenan-luigi-mangione-35-anos-prision-asesinato-director-mayor-aseguradora-salud-ee-uu_1797630522",
-   "titulo": "Condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de la mayor aseguradora de salud de EEUU",
-   "resumen": "Mangione mató a Thompson frente a un hotel en Nueva York el 4 de diciembre de 2024. La policía lo arrestó 6 días después en Pensilvania, después de una intensa búsqueda a nivel nacional.",
-   "fecha": "2026-12-18T21:48:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-hay-sectores-empresariales-que-quieren-venir-y-estaban-a-la-expectativa-de-la-ley-de-inversiones-KA25610921",
-   "titulo": "Paz: “Hay sectores empresariales que quieren venir y estaban a la expectativa de la Ley de Inversiones”",
-   "resumen": "Al promulgar la nueva legislación, el mandatario señaló que los empresarios extranjeros incluso le hablaron de montos y sectores para dinamizar la economía, ...",
-   "fecha": "2026-12-18T21:42:41.432475+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-presidente-de-la-cni-pide-un-pais-libre-bloqueos-tras-la-promulgacion-de-la-ley-de-inversiones-EA25611360",
-   "titulo": "El presidente de la CNI pide un “país libre bloqueos” tras la promulgación de la Ley de Inversiones",
-   "resumen": "Gonzalo Morales, presidente de la Cámara Nacional de Industrias, brindó su discurso en el acto de promulgación de la Ley de Inversiones y pidió que los bloqu...",
-   "fecha": "2026-12-18T21:42:41.432475+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/ministro-de-economia-estima-cerrar-el-ano-con-75-de-deficit-fiscal-menos-de-lo-proyectado-en-el-pge-reformulado-IA25610293",
-   "titulo": "Ministro de Economía estima cerrar el año con 7,5% de déficit fiscal, menos de lo proyectado en el PGE reformulado",
-   "resumen": "El ministro Christian Morales señaló que las políticas y ajustes impulsados en el gobierno de Rodrigo Paz permitieron mejorar las cifras de la economía boliv...",
-   "fecha": "2026-12-18T21:42:41.432475+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/senado-sesiono-en-reserva-para-tratar-la-designacion-del-embajador-de-bolivia-en-alemania-AA25610451",
-   "titulo": "Senado sesionó en reserva para tratar la designación del embajador de Bolivia en Alemania",
-   "resumen": "La sesión reservada se instaló este viernes con la presencia de los senadores habilitados y sin acceso a los medios de comunicación, para tratar la designaci...",
-   "fecha": "2026-12-18T21:42:41.432475+00:00",
-   "medio": "Unitel"
   }
  ]
 }
