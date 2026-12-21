@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T07:29:31.243463+00:00",
+ "actualizado": "2026-12-21T09:07:24.934365+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -134,6 +134,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/periodistas-deber-reciben-distinciones_1797817808",
+   "titulo": "Periodistas de EL DEBER reciben distinciones",
+   "resumen": "Gina Mendía es finalista en periodismo económico y Linda González figura entre las ‘Voces que inspiran’",
+   "fecha": "2026-12-21T01:50:08+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/amplian-plazo-para-la-inspeccion-tecnica-vehicular-y-fijan-la-fecha-para-aplicar-multas-DC25637712",
    "titulo": "Amplían plazo para la Inspección Técnica Vehicular y fijan la fecha para aplicar multas",
    "resumen": "Estaba previsto que este domingo concluya el plazo para realizar la Inspección Técnica Vehicular; sin embargo, la Policía amplió el plazo",
@@ -162,11 +169,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/vecinos-convierten-calles-paseos-viven-navidad-rezos-nino-jesus_1797815906",
+   "titulo": "Vecinos convierten calles paseos y viven la Navidad con rezos al Niño Jesús",
+   "resumen": "Una veintena de familias de la calle Celedonio Figueroa mantiene la tradición de rezar la novena al Niño Dios. Llenan de luces y colores sus fachadas para alegrar a los pequeños. La calle Boquerón también se transforma en un paseo navideño",
+   "fecha": "2026-12-21T01:18:26+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/bolivia-suecia-acuerdan-fortalecer-cooperacion-cierre-embajada-residente/202612202114021000781.html",
    "titulo": "Bolivia y Suecia acuerdan fortalecer la cooperación tras el cierre de la embajada residente",
    "resumen": "El canciller Héctor Huanca recibió en visita protocolar a la embajadora de Suecia en Bolivia, Johanna Teague, en un encuentro marcado por el cierre definitivo de la misión diplomática residente del país europeo y la proyección de una nueva etapa...",
    "fecha": "2026-12-21T01:14:02+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/crece-demanda-paneles-solares-reducen-95-costo-electrico_1797815477",
+   "titulo": "Crece demanda de paneles solares que reducen 95% del costo eléctrico",
+   "resumen": "El incremento de instalaciones fotovoltaicas en hogares responde a la búsqueda de ahorro frente a la incertidumbre energética. Instaladoras reportan un aumento de proyectos y alistan inversiones en parques solares privados",
+   "fecha": "2026-12-21T01:11:17+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/vocero-es-posible-constitucionalizar-central-ley-inversiones-agenda/202612202110261000779.html",
@@ -204,10 +225,31 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/pais/brasil-aliado-clave-urupabol-consolidar-integracion-regional_1797813618",
+   "titulo": "Brasil es aliado clave de Urupabol para consolidar la integración regional",
+   "resumen": "El ministro brasileño de Transporte calificó de prioridad la interconexión férrea entre Corumbá y Puerto Quijarro, para consolidar el Corredor Bioceánico",
+   "fecha": "2026-12-21T00:40:18+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/paola-aguirre-comparte-festejo-navideno-ninos-pedro-lorenzo-cotoca_1797813273",
    "titulo": "Paola Aguirre comparte el festejo navideño con niños de Pedro Lorenzo y Cotoca",
    "resumen": "La vicegobernadora, Paola Aguirre, promovió el festejo navideño en dos encuentros con niños tanto en Pedro Lorenzo como en la comunidad Los Tajibos (Cotoca). Las sonrisas de los infantes y las madres de familia marcaron la jornada.",
    "fecha": "2026-12-21T00:34:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/fabiane-moreno-deja-chaplin-dedicarse-marca-personal_1797813214",
+   "titulo": "Fabiane Moreno deja Chaplin para dedicarse a su marca personal",
+   "resumen": "Fabiane Moreno habla de su salida de Chaplin, los sacrificios que implicó combinar el teatro con sus estudios y su relación con Corona",
+   "fecha": "2026-12-21T00:33:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/solidaridad-prioridades-geronima-vaca-reina-crucenidad-2026_1797812581",
+   "titulo": "La solidaridad es una de sus prioridades de Gerónima Vaca, Reina de la Cruceñidad 2026",
+   "resumen": "La iniciativa busca darle un significado especial a la corona, convirtiéndola en un símbolo de compromiso con la promoción cultural, la labor social y la preservación de las raíces cruceñas",
+   "fecha": "2026-12-21T00:23:01+00:00",
    "medio": "El Deber"
   },
   {
@@ -279,6 +321,13 @@
    "resumen": "En medio de los cuestionamientos por la aprehensión de jueces en Santa Cruz, el Ministerio Público difundió un pronunciamiento en el que sostiene que la independencia judicial debe estar acompañada de transparencia, rendición de cuentas y responsabilidad efectiva, sin privilegios. La institución considera que es necesario auditar el patrimonio y la integridad de jueces y fiscales a escala nacional, investigar fortunas injustificadas y examinar…",
    "fecha": "2026-12-20T23:34:59+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/inmoralidad-ley-348_1797809434",
+   "titulo": "La inmoralidad de la Ley 348",
+   "resumen": "",
+   "fecha": "2026-12-20T23:30:34+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/bolivia-y-suecia-acuerdan-fortalecer-la-cooperacion-tras-el-cierre-de-la-embajada-residente/",
@@ -358,10 +407,38 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/deuda-social-no-puede-esperar_1797805092",
+   "titulo": "Una deuda social que ya no puede esperar",
+   "resumen": "",
+   "fecha": "2026-12-20T22:18:12+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/justicia-dispone-prision-preventiva-siete-aprehendidos-vinculados-rescate-frustrado-junior-trindade_1797804852",
    "titulo": "Justicia dispone prisión preventiva para siete aprehendidos vinculados al rescate frustrado de Junior Trindade",
    "resumen": "El juez dispuso 180 días de detención preventiva en diversos penales del país. Se trata de seis ciudadanos brasileños y una mujer boliviana",
    "fecha": "2026-12-20T22:14:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1797804819",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-20T22:13:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/2026-ano-turbulencia-politica_1797804538",
+   "titulo": "El 2026: un año de turbulencia política",
+   "resumen": "",
+   "fecha": "2026-12-20T22:08:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/bolivia-cifras-desnudan-crisis_1797804401",
+   "titulo": "Bolivia, las cifras que desnudan la crisis",
+   "resumen": "",
+   "fecha": "2026-12-20T22:06:41+00:00",
    "medio": "El Deber"
   },
   {
@@ -372,6 +449,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/constitucion-economica-1_1797804182",
+   "titulo": "La Constitución económica (1)",
+   "resumen": "",
+   "fecha": "2026-12-20T22:03:02+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/mbappe-lidera-goleada-real-madrid-cerrar-ano_1797804103",
    "titulo": "Mbappé lidera la goleada del Real Madrid para cerrar el año",
    "resumen": "Con un doblete del francés y otra aparición goleadora de Jude Bellingham, el conjunto blanco se impuso por 0-3 al Deportivo. Courtois también fue clave con varias intervenciones para mantener su arco en cero.",
@@ -379,10 +463,24 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/discurso-federalista-centralismo-via-reforma-constitucional_1797804014",
+   "titulo": "¿Del discurso federalista al centralismo vía reforma constitucional?",
+   "resumen": "",
+   "fecha": "2026-12-20T22:00:14+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/atalanta-sigue-perder-napoles-ganar_1797803844",
    "titulo": "Atalanta sigue sin perder y Nápoles, sin ganar",
    "resumen": "",
    "fecha": "2026-12-20T21:57:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/descubrimiento-tierras-raras-minerales-criticos-tarija_1797803732",
+   "titulo": "Descubrimiento de tierras raras y minerales críticos en Tarija",
+   "resumen": "",
+   "fecha": "2026-12-20T21:55:32+00:00",
    "medio": "El Deber"
   },
   {
@@ -3415,104 +3513,6 @@
    "resumen": "La Lazio ejerció de líder en su visita al Frosinone, al que venció 6 a 2 para reforzar su primera plaza en la Serie A, este viernes en la apertura de la 16ª jornada del campeonato italiano. Gracias a este triunfo, el equipo romano se distancia con cinco puntos de ventaja sobre el segundo, el Inter d...",
    "fecha": "2026-12-19T01:02:03.169289+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/seguira-en-liga-de-quito-gabriel-villamil-revela-que-su-prioridad-es-continuar-en-el-exterior-KA25613458",
-   "titulo": "¿Seguirá en Liga de Quito? Gabriel Villamil revela que su prioridad es continuar en el exterior",
-   "resumen": "Gabriel Villamil, mediocampista de Liga Deportiva Universitaria de Quito, confesó este viernes que su idea es seguir en el fútbol del exterior, aunque algún club boliviano buscaría su regreso. “La verdad que no es mi idea volver al país; quiero aprovechar estos años, con la experiencia que he agarra...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-jurado-declaro-culpable-por-fraude-electronico-al-soldado-que-aposto-por-la-captura-de-maduro-y-lo-absolvio-de-otros-cargos/",
-   "titulo": "Un jurado declaró culpable por fraude electrónico al soldado que apostó por la captura de Maduro y lo absolvió de otros cargos",
-   "resumen": "El sargento de primera clase Gannon Ken Van Dyke obtuvo más de USD 400.000 tras participar en la operación para arrestar al entonces presidente venezolano",
-   "fecha": "2026-12-19T01:00:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/dos-guacamayos-fueron-rescatados-oruro-recuperan-bioparque/202612182100181000707.html",
-   "titulo": "Dos guacamayos fueron rescatados en Oruro y se recuperan en el Bioparque",
-   "resumen": "Dos guacamayos fueron rescatados en Oruro y, desde la noche del miércoles, se encuentran en proceso de recuperación en el Bioparque Municipal, para luego ser liberados en su hábitat natural, en el oriente boliviano. Efectivos de la Fuerza...",
-   "fecha": "2026-12-19T01:00:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/alto-rompe-record-temperatura-224-centigrados/202612182055201000705.html",
-   "titulo": "El Alto rompe récord de temperatura con 22,4° centígrados",
-   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que la ciudad de El Alto rompió un récord histórico de calor, con 22,4 grados centígrados, este pasado jueves, 17 de diciembre. Además, se ha roto un récord en...",
-   "fecha": "2026-12-19T00:55:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/denuncian-despidos-ministerio-trabajo-camacho-explica-que-requiere-entorno-confianza/202612182049411000703.html",
-   "titulo": "Denuncian despidos en el Ministerio de Trabajo; Camacho explica que requiere “entorno de confianza”",
-   "resumen": "Funcionarios del Ministerio de Trabajo denunciaron desvinculaciones laborales en esa cartera de Estado y lamentaron que se haga en época de Navidad. En tanto, el recientemente posesionado ministro Pablo Camacho justificó los cambios al señalar...",
-   "fecha": "2026-12-19T00:49:41+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/la-cob-anuncia-ampliado-nacional-por-la-falta-de-repuestas-del-gobierno-y-en-rechazo-a-modificar-la-constitucion/?utm_source=rss&utm_medium=rss&utm_campaign=la-cob-anuncia-ampliado-nacional-por-la-falta-de-repuestas-del-gobierno-y-en-rechazo-a-modificar-la-constitucion",
-   "titulo": "La COB anuncia ampliado nacional por la falta de repuestas del Gobierno y en rechazo a modificar la Constitución",
-   "resumen": "El secretario ejecutivo de la Central Obrera Boliviana (COB), Mario Argollo, informó que en una reunión ampliada se determinó convocar a un cabildo nacional para “tomar decisiones” ante la falta… The post La COB anuncia ampliado nacional por la falta de repuestas del Gobierno y en rechazo a modificar la Constitución first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-19T00:49:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/audiencia-jueza-anez-sera-este-sabado-fiscalia-pedira-detencion-palmasola_1797641214",
-   "titulo": "Audiencia de jueza Áñez será este sábado y la Fiscalía pedirá su detención en Palmasola",
-   "resumen": "La audiencia cautelar fue fijada para este sábado a las 09:00 en el Palacio de Justicia de Santa Cruz. La Fiscalía Anticorrupción sostiene que existen declaraciones testificales e indicios que respaldan la imputación por prevaricato e incumplimiento de deberes",
-   "fecha": "2026-12-19T00:46:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/dos-guacamayos-fueron-rescatados-en-oruro-y-se-recuperan-en-el-bioparque/",
-   "titulo": "Dos guacamayos fueron rescatados en Oruro y se recuperan en el Bioparque",
-   "resumen": "Oruro, 18 de diciembre de 2026 (ABI). – Dos guacamayos fueron rescatados en Oruro y, desde la noche del miércoles, se encuentran en proceso de recuperación en el Bioparque Municipal, para luego ser liberados en su hábitat natural, en el oriente boliviano. Efectivos de la Fuerza Especial Contra Delitos Ambientales (FELCDA) fueron los encargados de […] La entrada Dos guacamayos fueron rescatados en Oruro y se recuperan en el Bioparque se publicó…",
-   "fecha": "2026-12-19T00:46:26+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-modifica-decreto-fijacion-precio-diesel/202612182045561000701.html",
-   "titulo": "Gobierno modifica el decreto de fijación del precio del diésel",
-   "resumen": "El Gobierno promulgó el Decreto Supremo 5792, que modifica el DS 5716 y habilita al Ente Regulador a actualizar los componentes de la estructura de costos de importación que determinan el precio regulado del diésel. A diferencia de un precio...",
-   "fecha": "2026-12-19T00:45:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/american-airlines-es-la-unica-aerolinea-de-eeuu-en-el-top-10-mundial-de-puntualidad-y-atencion-al-pasajero-y-se-consolida-como-la-mejor-del-pais/",
-   "titulo": "American Airlines es la única aerolínea de EE.UU. en el top 10 mundial de puntualidad y atención al pasajero y se consolida como la mejor del país",
-   "resumen": "El AirHelp Score 2026 evaluó 118 compañías con datos de 26 millones de vuelos y encuestas en 68 países, y la aerolínea texana superó a Delta, Hawaiian y United con una puntuación total de 7,20 sobre 10",
-   "fecha": "2026-12-19T00:36:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-modifica-el-decreto-de-fijaci%C3%B3n-del-precio-del-di%C3%A9sel",
-   "titulo": "Gobierno modifica el decreto de fijación del precio del diésel",
-   "resumen": "El Gobierno promulgó el Decreto Supremo 5792, que modifica el DS 5716 y habilita al Ente Regulador a actualizar los componentes de la estructura de costos de importación que determinan el precio regulado del diésel. A diferencia de un precio congelado, el mecanismo mantiene la variación del precio del combustible en función del mercado internacional. El DS 5716 establece una banda de ajuste de más o menos 5% respecto al precio referencial: si la…",
-   "fecha": "2026-12-19T00:28:49+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel",
-   "titulo": "Gobierno modifica el Decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
-   "resumen": "El Gobierno aprobó el Decreto Supremo 5792, que modifica el Decreto Supremo 5716 e incorpora un mecanismo para actualizar los componentes de la estructura de costos del precio regulado del… The post Gobierno modifica el Decreto 5716 e incorpora mecanismo para actualizar el precio del diésel first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-19T00:27:03+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tierra-no-espera-futuro-no-construye-excusas-frases-productores-personajes-ano_1797639915",
-   "titulo": "Bajo la premisa de que \"el futuro no se construye con excusas\", los productores recibieron el galardón del Personaje del Año",
-   "resumen": "La ceremonia que tuvo lugar en el Hotel Novotel reunió a autoridades y representantes del sector productivo.",
-   "fecha": "2026-12-19T00:25:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/consejo-contra-la-trata-y-trafico-de-personas-avanza-en-estrategia-de-prevencion-y-sensibilizacion/",
-   "titulo": "Consejo contra la Trata y Tráfico de Personas avanza en estrategia de prevención y sensibilización",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El Consejo Plurinacional contra la Trata y Tráfico de Personas, presidido por la viceministra Jessica Echeverría, avanzó este viernes en la construcción de una estrategia comunicacional de alcance nacional para fortalecer la prevención, sensibilización y el acceso a información sobre las diferentes modalidades de estos delitos. […] La entrada Consejo contra la Trata y Tráfico de Personas avanza en…",
-   "fecha": "2026-12-19T00:22:00+00:00",
-   "medio": "ABI"
   }
  ]
 }
