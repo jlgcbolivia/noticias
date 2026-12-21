@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T03:59:04.255548+00:00",
+ "actualizado": "2026-12-21T05:04:39.077886+00:00",
  "estado": {
   "Los Tiempos": 20,
-  "Opinión": 20,
+  "Opinión": 0,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
@@ -34,6 +34,13 @@
    "resumen": "Trabajadores de la empresa Trébol suspendieron el servicio desde el viernes 18 de diciembre por reclamos de pagos pendientes. El alcalde Eliser Roca advirtió...",
    "fecha": "2026-12-21T03:59:04.255548+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/spacex-intentara-lanzar-starship-este-lunes-tras-una-fuga-de-combustible-que-obligo-a-abortar-el-vuelo-de-prueba-en-texas/",
+   "titulo": "SpaceX intentará lanzar Starship este lunes tras una fuga de combustible que obligó a abortar el vuelo de prueba en Texas",
+   "resumen": "La ventana de lanzamiento tendrá una duración de 75 minutos y se abrirá a la misma hora prevista para el intento anterior, las 15:00 hora local",
+   "fecha": "2026-12-21T03:59:02+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://oxigeno.bo/policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular/?utm_source=rss&utm_medium=rss&utm_campaign=policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular",
@@ -3506,13 +3513,6 @@
    "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El Ministerio de Salud y Deportes, la Universidad Mayor de San Andrés (UMSA), la Organización Panamericana de la Salud (OPS/OMS) y el Programa Mundial de Alimentos (PMA) coordinan la instalación de una nueva planta de oxígeno medicinal en predios de esa casa de estudios superiores, que se […] La entrada La Paz contará con una nueva planta de oxígeno medicinal que prevé entrar en funcionamiento en 2027 se…",
    "fecha": "2026-12-19T00:07:18+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/especialista-advierte-que-el-modelo-extractivista-profundiza-la-presi%C3%B3n-sobre-los",
-   "titulo": "Especialista advierte que el modelo extractivista profundiza la presión sobre los territorios indígenas y el medio ambiente",
-   "resumen": "Sumando Voces La falta de una política ambiental clara y la continuidad de un modelo de desarrollo basado en actividades extractivas profundizan los riesgos para los territorios indígenas, los recursos naturales y la seguridad alimentaria en Bolivia, advirtió Fernando Canedo, expresidente del Movimiento Agroecológico Boliviano, durante el último programa de 2026 de Sumando Voces en Directo.",
-   "fecha": "2026-12-19T00:06:30+00:00",
-   "medio": "Erbol"
   }
  ]
 }
