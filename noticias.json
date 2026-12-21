@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T21:48:40.920268+00:00",
+ "actualizado": "2026-12-21T22:47:53.534848+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,181 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/a-dias-de-nochebuena-familias-buscan-regalos-y-hacen-cuentas-para-la-cena-navidena-FE25656322",
+   "titulo": "A días de Nochebuena, familias buscan regalos y hacen cuentas para la cena navideña",
+   "resumen": "Las familias de Santa Cruz y La Paz intensifican sus compras navideñas entre la ilusión de regalar algo a los más pequeños y la preocupación por el increment...",
+   "fecha": "2026-12-21T22:47:53.534848+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/atencion-rige-alerta-por-temperaturas-de-hasta-42-c-en-santa-cruz-tarija-y-chuquisaca-BE25657060",
+   "titulo": "¡Atención! Rige alerta por temperaturas de hasta 42 °C en Santa Cruz, Tarija y Chuquisaca",
+   "resumen": "En el caso de Santa Cruz, también rige una alerta naranja por vientos fuertes entre 60 y 90 km/hora",
+   "fecha": "2026-12-21T22:47:53.534848+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/incendio-en-un-centro-de-reciclaje-en-la-paz-deja-un-vehiculo-y-una-motocicleta-quemados-BE25656711",
+   "titulo": "Incendio en un centro de reciclaje en La Paz deja un vehículo y una motocicleta quemados",
+   "resumen": "El director nacional de Bomberos, Mauricio Pérez, informó que las llamas consumieron material reciclable, un vehículo y una motocicleta",
+   "fecha": "2026-12-21T22:47:53.534848+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/tras-mantenimiento-boa-reincorpora-un-avion-boeing-737-800-a-su-flota-para-rutas-nacionales-BE25657042",
+   "titulo": "Tras mantenimiento, BoA reincorpora un avión Boeing 737-800 a su flota para rutas nacionales",
+   "resumen": "Se repararon los tanques de combustible y hace una semana llegaron los motores, lo cual permitió recuperar la aeronave, de acuerdo con el reporte de Obras Pú...",
+   "fecha": "2026-12-21T22:47:53.534848+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/consejo-de-seguridad-propone-a-catherine-pollard-como-secretaria-general-interina-de-onu-ME25656749",
+   "titulo": "Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de ONU",
+   "resumen": "Los miembros del Consejo de Seguridad acordaron el pasado viernes explorar la vía de un mandato interino ante la falta de consenso para elegir a un secretari...",
+   "fecha": "2026-12-21T22:47:53.534848+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-promulga-ley-que-garantiza-el-pago-de-prediarios-y-bono-de-vacunacion-con-recursos-del-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-ley-que-garantiza-el-pago-de-prediarios-y-bono-de-vacunacion-con-recursos-del-gobierno",
+   "titulo": "Paz promulga ley que garantiza el pago de prediarios y bono de vacunación con recursos del Gobierno",
+   "resumen": "El presidente Rodrigo Paz promulgó la Ley Nº 1807, que garantiza que el Gobierno central asuma el pago del bono de vacunación y los prediarios, además de los gastos de… The post Paz promulga ley que garantiza el pago de prediarios y bono de vacunación con recursos del Gobierno first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T22:42:27+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/una-falsa-abogada-de-inmigracion-es-acusada-de-estafar-a-mas-de-190-clientes-en-su-mayoria-cubanos/",
+   "titulo": "Una falsa abogada de inmigración es acusada de estafar a más de 190 clientes, en su mayoría cubanos",
+   "resumen": "Más de 190 personas se quejaron ante agencias federales y estatales; arrestada en República Dominicana, enfrenta hasta 20 años por cada cargo de fraude",
+   "fecha": "2026-12-21T22:41:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/rodrigo-banegas-habla-guabira-desafio-oriente-sueno-pendiente-verde_1797892818",
+   "titulo": "Rodrigo Banegas habla de Guabirá, el desafío ante Oriente y su sueño pendiente con la Verde",
+   "resumen": "En entrevista con Última Jugada de DIEZ, el arquero repasó su etapa en The Strongest, explicó los motivos de su llegada al conjunto azucarero y manifestó su sueño de ser titular en la selección boliviana.",
+   "fecha": "2026-12-21T22:40:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/crisis-inedita-onu-ausencia-acuerdo-politico-consejo-seguridad-nombro-secretaria-general-interina/202612211837291000831.html",
+   "titulo": "Crisis inédita en la ONU: ante la ausencia de un acuerdo político, el Consejo de Seguridad nombró a una Secretaria General interina",
+   "resumen": "EEUU, China, Rusia, Francia y Reino Unido fracasaron en la designación del sucesor de Guterres, y decidieron investir a Catherine Pollard como secretaria general provisoria hasta fin febrero.",
+   "fecha": "2026-12-21T22:37:29+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/investigan-concubino-victima-feminicidio-yacuiba_1797892350",
+   "titulo": "Investigan al concubino de una víctima de feminicidio en Yacuiba",
+   "resumen": "El hecho se produjo el domingo y es el cuarto caso registrado en el departamento de Tarija, a lo largo del 2026",
+   "fecha": "2026-12-21T22:32:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/el-congreso-de-estados-unidos-aprobo-nuevas-restricciones-a-la-exportacion-de-chips-para-limitar-el-acceso-de-china/",
+   "titulo": "El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips para limitar el acceso de China",
+   "resumen": "La iniciativa establece controles para impedir que semiconductores avanzados lleguen a territorio chino por vías indirectas, amplía la supervisión parlamentaria sobre las licencias comerciales y podría afectar a empresas de países aliados de Washington, especialmente en Europa",
+   "fecha": "2026-12-21T22:31:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/cochabamba/aprehenden-mujer-acusada-matar-concubino-discusion_1797892297",
+   "titulo": "Aprehenden a una mujer acusada de matar a su concubino durante una discusión",
+   "resumen": "La Policía investiga el caso como homicidio y señaló que sería el tercer hecho de similares características registrado en el último mes en la ciudad de Cochabamba",
+   "fecha": "2026-12-21T22:31:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/boda-ano-afirman-que-mineros-que-tienen-us-100-millones-piden-que-paguen-mas-impuestos/202612211826551000829.html",
+   "titulo": "\"Boda del año\": Afirman que hay mineros que tienen $us 100 millones y piden que paguen más impuestos",
+   "resumen": "El exdiriegnte de la COB Jaime Solares explicó que el crecimiento de la actividad aurífera y los ingresos que genera pueden traducirse en mayores recursos para el país y estimó que actualmente la contribución de los mineros llega alrededor del 10%.",
+   "fecha": "2026-12-21T22:26:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/boa-incorpora-boeing-737-800-flota-rutas-nacionales_1797891765",
+   "titulo": "BoA incorpora un Boeing 737-800 a su flota para rutas nacionales",
+   "resumen": "La aeronave fue recuperada luego de cumplir trabajos de mantenimiento que incluyeron la reparación de los tanques de combustible. Además, la llegada de sus motores, hace una semana, permitió avanzar en su puesta a punto para retomar las operaciones",
+   "fecha": "2026-12-21T22:22:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/paz-promulga-ley-que-garantiza-el-pago-de-prediarios-y-bono-de-vacunacion-con-recursos-del-gobierno-central/",
+   "titulo": "Paz promulga ley que garantiza el pago de prediarios y bono de vacunación con recursos del Gobierno central",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– El presidente Rodrigo Paz Pereira promulgó la Ley Nº 1807, que garantiza que el Gobierno central asuma el pago del bono de vacunación y los prediarios, además de los gastos de funcionamiento del Régimen Penitenciario, liberando a las gobernaciones de una carga financiera que limitaba sus recursos […] La entrada Paz promulga ley que garantiza el pago de prediarios y bono de vacunación con recursos del…",
+   "fecha": "2026-12-21T22:22:22+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/dos-innovaciones-bolivianas-abren-camino-mineria-mercurio_1797891560",
+   "titulo": "Dos innovaciones bolivianas abren camino hacia una minería sin mercurio",
+   "resumen": "La propuesta no se queda en el aprovechamiento de esta sustancia natural",
+   "fecha": "2026-12-21T22:19:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/perfilan-consejo-supremo-que-reuna-mando-militar-policial/202612211819161000827.html",
+   "titulo": "Perfilan un Consejo Supremo que reúna el mando militar y policial",
+   "resumen": "El Ministro de Defensa explicó que la propuesta apunta a constituir un organismo de nivel superior que permita dictar políticas, coordinar acciones, tanto en el ámbito interno como en el internacional.",
+   "fecha": "2026-12-21T22:19:16+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/diputada-bilbao-sale-en-defensa-de-paz-basta-de-hablar-de-cosas-que-ha-dicho-agrandan-cosas-pequenas/?utm_source=rss&utm_medium=rss&utm_campaign=diputada-bilbao-sale-en-defensa-de-paz-basta-de-hablar-de-cosas-que-ha-dicho-agrandan-cosas-pequenas",
+   "titulo": "Diputada Bilbao sale en defensa de Paz: “Basta de hablar de cosas que ha dicho, agrandan cosas pequeñas”",
+   "resumen": "La diputada suplente del Partido Demócrata Cristiano (PDC), Claudia Bilbao -investigada por presunto reparto de cargos en la AISEM- salió en defensa del presidente Rodrigo Paz y las críticas que… The post Diputada Bilbao sale en defensa de Paz: “Basta de hablar de cosas que ha dicho, agrandan cosas pequeñas” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T22:16:26+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/declaran-culpable-al-autor-de-la-masacre-racista-de-buffalo-ahora-podria-recibir-la-pena-de-muerte/",
+   "titulo": "Declaran culpable al autor de la masacre racista de Buffalo: ahora podría recibir la pena de muerte",
+   "resumen": "Payton Gendron fue hallado responsable de los 27 cargos tras una deliberación de hora y media; ya cumple cadena perpetua por la condena estatal",
+   "fecha": "2026-12-21T22:15:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/encuentro-de-periodistas-sobre-derechos-de-pueblos-ind%C3%ADgenas-advierten-aumento-de",
+   "titulo": "Encuentro de periodistas sobre Derechos de Pueblos Indígenas: Advierten aumento de tensiones por el control territorial y recursos naturales",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Durante el encuentro denominado “Periodismo sobre Derechos de Pueblos Indígenas y Territoriales y extractivismos”, realizado en la ciudad de Santa Cruz, se alertó sobre el aumento de tensiones por el control territorial y los recursos naturales en lo local, en un contexto internacional de mayor demanda por minerales denominados “críticos” donde China juega un rol predominante.",
+   "fecha": "2026-12-21T22:14:35+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/fiscalia-revela-que-exconcejal-aprehendido-en-san-matias-seria-el-jefe-de-sucursales-del-pcc-en-bolivia/",
+   "titulo": "Fiscalía revela que exconcejal aprehendido en San Matías sería el jefe de sucursales del PCC en Bolivia",
+   "resumen": "Santa Cruz, 21 de diciembre de 2026 (ABI).– La fiscal departamental de Santa Cruz, Rosemary Barrientos, informó este lunes sobre la aprehensión del exconcejal Juanito Vargas Pessoa en el municipio de San Matías y detalló que este sería el líder de las sucursales del Primer Comando Capital (PCC) en Bolivia. “Se ha logrado la aprehensión […] La entrada Fiscalía revela que exconcejal aprehendido en San Matías sería el jefe de sucursales del PCC en…",
+   "fecha": "2026-12-21T22:06:32+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/envian-24-toneladas-alimentos-1-629-familias-afectadas-sequia-chaco-cruceno_1797890351",
+   "titulo": "Envían 24 toneladas de alimentos a 1.629 familias afectadas por sequía en el chaco cruceño",
+   "resumen": "La dotación incluye aceite, harina, azúcar y fideos, con una provisión estimada de 15 kilos de alimentos por familia",
+   "fecha": "2026-12-21T21:59:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gestora-pago-bono-pepe-ii-llega-352-beneficiarios-habilitados/202612211757361000825.html",
+   "titulo": "Gestora: pago del Bono PEPE II llega al 35,2% de los beneficiarios habilitados",
+   "resumen": "El pago del programa Extraordinario de Protección y Equidad (PEPE) II llegó al 35,2% de los beneficiarios habilitados hasta este mes, informó la Gestora Pública de la Seguridad Social de Largo Plazo. La empresa explicó que, al 18 de diciembre...",
+   "fecha": "2026-12-21T21:57:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/un-medico-murio-decapitado-al-chocar-su-tesla-contra-un-camion-su-viuda-acusa-al-sistema-autopilot/",
+   "titulo": "Un médico murió decapitado al chocar su Tesla contra un camión: su viuda acusa al sistema Autopilot",
+   "resumen": "La demanda sostiene que el vehículo no frenó ante ese remolque atravesado en una ruta rural de Illinois y responsabiliza parcialmente a la compañía",
+   "fecha": "2026-12-21T21:55:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/queda-casa-ruben-cordano-continuara-defendiendo-arco-aurora/202612211749101000824.html",
+   "titulo": "¡Se queda en casa! Rubén Cordano continuará defendiendo el arco de Aurora",
+   "resumen": "Aurora aseguró una pieza fundamental en su columna vertebral de cara a la próxima temporada: el guardameta Rubén Cordano continuará defendiendo la portería del «Equipo del Pueblo», consolidándose como uno de los referentes del plantel celeste en...",
+   "fecha": "2026-12-21T21:49:10+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/pge-2027-entrara-en-vigencia-por-fuerza-de-ley-desde-el-1-de-enero-senala-viceministro-EE25654550",
    "titulo": "PGE 2027 entrará en vigencia por “fuerza de ley” desde el 1 de enero, señala viceministro",
@@ -41,6 +216,20 @@
    "resumen": "La anterior semana, la Cámara de Diputados determinó devolver a la Comisión de Planificación, Política Económica y Finanzas el proyecto de ley del PGE 2027",
    "fecha": "2026-12-21T21:48:40.920268+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/wall-street-extiende-su-repunte-por-cuarta-sesion-consecutiva-pese-a-la-debilidad-de-los-semiconductores/",
+   "titulo": "Wall Street extiende su repunte por cuarta sesión consecutiva pese a la debilidad de los semiconductores",
+   "resumen": "El S&P 500 avanzó un 0,7% hasta 7.349,16 puntos, mientras el Dow Jones y el Nasdaq registraron incrementos del 0,5% en una semana reducida por las fiestas navideñas y con avances sectoriales generalizados",
+   "fecha": "2026-12-21T21:48:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ley-inversiones-plantea-estabilidad-30-anos-proyectos-privados_1797889458",
+   "titulo": "Ley de Inversiones plantea estabilidad de hasta 30 años para proyectos privados",
+   "resumen": "La norma permite que los contratos reconozcan estabilidad sobre incentivos y condiciones específicas pactadas con el Estado. Sin embargo, excluye materias como las normas laborales, ambientales y penales, y no impide que las autoridades ejerzan sus facultades regulatorias.",
+   "fecha": "2026-12-21T21:44:18+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/econom%C3%ADa/ypfb-cumple-90-a%C3%B1os-y-anuncia-la-digitalizaci%C3%B3n-de-su-cadena-hidrocarbur%C3%ADfera-para-2027",
@@ -3324,195 +3513,6 @@
    "resumen": "Los dispositivos tecnológicos tienen la capacidad de escuchar y gestionar la información que reciben. Las empresas cuentan con un detallado diario de actividades de sus usuarios",
    "fecha": "2026-12-20T00:42:18+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/estudiantes-desafian-aptitudes-robotica-tinku-bots-2026-bolivia_1797727276",
-   "titulo": "Estudiantes desafían sus aptitudes en robótica en el 'Tinku Bots 2026' en Bolivia",
-   "resumen": "El cuarto encuentro de robótica, organizado por el Instituto de Investigaciones Mecánicas y Electromecánicas (IIME) de la universidad estatal Mayor de San Andrés (UMSA), estuvo marcado por la innovación y creatividad en la fabricación de robots",
-   "fecha": "2026-12-20T00:41:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/barrios-pintudos-premia-recuperacion-espacios-publicos_1797727201",
-   "titulo": "‘Barrios Pintudos’ premia la recuperación de espacios públicos",
-   "resumen": "Cuatro vecindarios fueron reconocidos en las categorías Áreas Verdes, Aceras, Mascotas y Jóvenes Comunicadores. El concurso también busca fortalecer la organización vecinal y el liderazgo",
-   "fecha": "2026-12-20T00:40:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/la-primera-dama-justifica-el-despacho-de-gestion-social-es-para-mejorar-la-calidad-de-vida-de-la-poblacion/?utm_source=rss&utm_medium=rss&utm_campaign=la-primera-dama-justifica-el-despacho-de-gestion-social-es-para-mejorar-la-calidad-de-vida-de-la-poblacion",
-   "titulo": "La Primera Dama justifica el Despacho de Gestión Social: “Es para mejorar la calidad de vida de la población”",
-   "resumen": "La primera dama, María Elena ‘Bibi’ Urquidi, justificó el trabajo que se realiza en el Despacho de la Gestión Social – instancia que está bajo su liderazgo- y aseguró que… The post La Primera Dama justifica el Despacho de Gestión Social: “Es para mejorar la calidad de vida de la población” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-20T00:39:08+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/agua-oruro-pastizales-alquilados-asi-vive-san-agustin-punaca-contaminacion-minera/202612192025231000748.html",
-   "titulo": "Agua de Oruro y pastizales alquilados, así vive San Agustín de Puñaca por la contaminación minera",
-   "resumen": "Los habitantes de este ayllu deben trasladar agua desde la ciudad de Oruro para beber y alquilar terrenos en comunidades vecinas para alimentar a sus animales.",
-   "fecha": "2026-12-20T00:25:23+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/crecida-rio-mamore-pone-riesgo-carretera-san-ignacio-moxos-puerto-varador_1797726022",
-   "titulo": "Crecida del río Mamoré pone en riesgo la carretera San Ignacio de Moxos-Puerto Varador",
-   "resumen": "La ABC movilizó maquinaria pesada para contener el avance del agua y proteger la plataforma vial en el sector de Villa Isora, en Beni. Los trabajos de emergencia buscan evitar daños en la carretera y mantener la circulación.",
-   "fecha": "2026-12-20T00:20:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/desenlace-dramatico-ultima-jornada-mayores-sorpresas-ano-resumen-temporada-division-profesional/202612192018501000746.html",
-   "titulo": "Un desenlace dramático en la última jornada y las mayores sorpresas del año: resumen de la temporada de la División profesional",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} Tras su regreso a la División Profesional de Bolivia, los Realistas regresaron imparables, convirtiéndose en una de las mayores sorpresas de la temporada.",
-   "fecha": "2026-12-20T00:18:50+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/canales-presentan-danos-revestimiento-limpieza-tiene-avance-80_1797725382",
-   "titulo": "Canales presentan daños en el revestimiento y la limpieza tiene un avance del 80%",
-   "resumen": "De los 350 kilómetros que tiene la red de canales revestidos, 280 ya fueron limpiados. Vecinos piden acelerar las tareas y que lleguen a los desagües que aún no fueron intervenidos. Hay infraestructura que están con las losas levantadas",
-   "fecha": "2026-12-20T00:09:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/de-9-to-5-a-los-vengadores-cuales-son-las-25-peliculas-que-ingresan-al-registro-nacional-de-cine-de-estados-unidos/",
-   "titulo": "De ‘9 to 5’ a ‘Los Vengadores’: cuáles son las 25 películas que ingresan al Registro Nacional de Cine de Estados Unidos",
-   "resumen": "La selección reúne producciones realizadas entre 1906 y 2012 y eleva a 950 los títulos preservados por su valor cultural, histórico o estético",
-   "fecha": "2026-12-20T00:07:06+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/dictan-detencion-preventiva-para-un-sacerdote-por-el-delito-de-estupro-en-san-borja/",
-   "titulo": "Dictan detención preventiva para un sacerdote por el delito de estupro en San Borja",
-   "resumen": "Beni, 19 de diciembre de 2026 (ABI). – El Juzgado de Instrucción Penal de San Borja determinó 60 días de detención preventiva en el penal de Mocoví, en Trinidad, Beni, para un sacerdote de 47 años por el delito de estupro con agravante contra una adolescente de 16 años. La denuncia fue presentada por la […] La entrada Dictan detención preventiva para un sacerdote por el delito de estupro en San Borja se publicó primero en ABI .",
-   "fecha": "2026-12-20T00:04:44+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/carretera-santa-cruz-abapo-preve-una-inversion-de-bs-5-millones-para-su-conservacion/",
-   "titulo": "Carretera Santa Cruz–Abapó prevé una inversión de Bs 5 millones para su conservación",
-   "resumen": "Santa Cruz, 19 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) prevé invertir Bs 5 millones en la conservación del tramo Santa Cruz–Abapó, de más de 129 kilómetros, como parte del Programa Multigestión de Conservación Vial 2027-2028, que actualmente se encuentra en proceso de licitación. La información fue presentada este sábado […] La entrada Carretera Santa Cruz–Abapó prevé una inversión de Bs 5 millones para su…",
-   "fecha": "2026-12-20T00:01:57+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/decomisan-mas-250-litros-gasolina-comercializados-autorizacion-san-julian/202612192000181000744.html",
-   "titulo": "Decomisan más de 250 litros de gasolina comercializados sin autorización en San Julián",
-   "resumen": "Más de 250 litros de gasolina que eran comercializados sin autorización fueron decomisados durante un operativo de control en el municipio de San Julián, Santa Cruz, informó este sábado la Agencia Nacional de Hidrocarburos (ANH). El operativo...",
-   "fecha": "2026-12-20T00:00:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobernacion-paz-traslada-jaguar-anemia-severa-senda-verde/202612191957481000742.html",
-   "titulo": "Gobernación de La Paz traslada a una jaguar con anemia severa a Senda Verde",
-   "resumen": "Una jaguar hembra prejuvenil, procedente de Santa Cruz y con un diagnóstico de anemia severa, fue trasladada por la Gobernación de La Paz al Centro de Custodia de Fauna Silvestre Senda Verde, en el municipio de Coroico, donde continuará su...",
-   "fecha": "2026-12-19T23:57:48+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/juez-rechaza-unificar-casos-jhonny-fernandez_1797724568",
-   "titulo": "Juez rechaza unificar casos contra Jhonny Fernández",
-   "resumen": "El pedido de la defensa fue derivado a otra autoridad judicial. Enfrenta dos causas por legitimación de ganancias ilícitas",
-   "fecha": "2026-12-19T23:56:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/aprehenden-brasileno-integrante-organizacion-balas-cara-cochabamba/202612191955391000740.html",
-   "titulo": "Aprehenden a brasileño integrante de la organización “Balas na Cara” en Cochabamba",
-   "resumen": "El ciudadano brasileño Márcio Guilherme Frutuoso da Silva fue aprehendido en Cochabamba, ya que contaba con antecedentes ligados a siete homicidios, tenía una sentencia de 30 años de prisión y formaría parte de la organización delictiva “Balas na...",
-   "fecha": "2026-12-19T23:55:39+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-descarta-pensar-reeleccion-cuestiona-opositores-que-apuntan-elecciones/202612191952431000738.html",
-   "titulo": "Paz descarta pensar en la reelección y cuestiona a opositores que ya apuntan a las elecciones",
-   "resumen": "“¿Presidente, usted no está pensando en la reelección?”. “No, no, no. Ahorita, con la sacudida, cuesta esto pues. También a uno le duelen las costillas; son hartos golpes que uno recibe”, respondió el presidente Rodrigo Paz a la pregunta de la...",
-   "fecha": "2026-12-19T23:52:43+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/abc-ejecuta-trabajos-de-emergencia-para-proteger-carretera-ante-crecida-del-rio-mamore-en-beni/",
-   "titulo": "ABC ejecuta trabajos de emergencia para proteger carretera ante crecida del río Mamoré en Beni",
-   "resumen": "Trinidad, 19 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) ejecuta trabajos de emergencia en el sector de Villa Isora, en el tramo San Ignacio de Moxos–Puerto Varador, en Beni, ante el incremento repentino del caudal del río Mamoré, con el objetivo de proteger la plataforma vial y mantener la transitabilidad. […] La entrada ABC ejecuta trabajos de emergencia para proteger carretera ante crecida del río Mamoré en…",
-   "fecha": "2026-12-19T23:46:13+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/estados-unidos-destruyo-otra-embarcacion-narco-en-el-pacifico-tres-personas-sobrevivieron-al-ataque/",
-   "titulo": "Estados Unidos destruyó otra embarcación narco en el Pacífico: tres personas sobrevivieron al ataque",
-   "resumen": "Los criminales fueron rescatados por un buque comercial y luego trasladados a una nave de la Guardia Costera norteamericana para ser enviados a Colombia",
-   "fecha": "2026-12-19T23:43:04+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-viernes-18-de-diciembre-de-2026%f0%9f%94%b4-2/",
-   "titulo": "🔴 EN VIVO: Viernes 18 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Viernes 18 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera",
-   "fecha": "2026-12-19T23:37:22+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/defensa-de-anez-denuncia-abuso-tras-la-aprehension-del-juez-que-la-libero-se-intimida-a-toda-la-judicatura-FD25624735",
-   "titulo": "Defensa de Áñez denuncia “abuso” tras la aprehensión del juez que la liberó: “Se intimida a toda la judicatura”",
-   "resumen": "El abogado Jorge Valda confirmó que la jueza Carla Lorena Áñez enfrentará el proceso en libertad, pero advirtió que detener al juez Álvaro Gutiérrez por “res...",
-   "fecha": "2026-12-19T23:36:53.625937+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/educacion-denuncia-agresiones-de-dirigentes-del-magisterio-y-suspende-mesas-de-calificacion-de-meritos-CD25624701",
-   "titulo": "Educación denuncia “agresiones” de dirigentes del Magisterio y suspende mesas de calificación de méritos",
-   "resumen": "El Magisterio urbano se movilizó el viernes en La Paz y en otros puntos del país y desde ese escenario denunciaron una supuesta “actitud prepotente e ilegal”...",
-   "fecha": "2026-12-19T23:36:53.625937+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/el-crimen-organizado-avanza-bolivia-no-puede-esperar-ED25622024",
-   "titulo": "El crimen organizado avanza: Bolivia no puede esperar",
-   "resumen": "",
-   "fecha": "2026-12-19T23:36:53.625937+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-jueves-17-de-diciembre-de-2026%f0%9f%94%b4-2/",
-   "titulo": "🔴 EN VIVO: Jueves 17 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Jueves 17 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera",
-   "fecha": "2026-12-19T23:36:24+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://otrokanal.com/videos/edicion-especial-en-otro-kanal-7/",
-   "titulo": "¡EDICIÓN ESPECIAL EN OTRO KANAL!",
-   "resumen": "¡EDICIÓN ESPECIAL EN OTRO KANAL! EVALUACIÓN DEL 2026: EL CAMBIO QUE NO FUE Este jueves 17 de diciembre, reunimos al equipo de periodistas y analistas de Otro Kanal en un programa conjunto de cierre para hacer el balance definitivo de lo que marcó a Bolivia este 2026: las promesas, los giros pendientes y lo que realmente dejó el año. ✳️ NOS ACOMPAÑAN EN VIVO: ✅ Eduardo Pando Solares ✅ Andrés Gómez Vela ✅ Shirley Gutierrez ✅ Mery Vaca ✅ Raúl…",
-   "fecha": "2026-12-19T23:35:41+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-miercoles-16-de-diciembre-de-2026%f0%9f%94%b4-2/",
-   "titulo": "🔴 EN VIVO: Miércoles 16 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Miércoles 16 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera",
-   "fecha": "2026-12-19T23:34:13+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-martes-15-de-diciembre-de-2026%f0%9f%94%b4-3/",
-   "titulo": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Martes 15 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera",
-   "fecha": "2026-12-19T23:33:33+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://otrokanal.com/videos/encontrados-con-gonzalo-rivera-i-lunes-14-de-diciembre-de-2026/",
-   "titulo": "Encontrados con Gonzalo Rivera I Lunes 14 de Diciembre de 2026",
-   "resumen": "🔴 EN VIVO: Lunes 14 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera",
-   "fecha": "2026-12-19T23:32:27+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-viermes-11-de-diciembre-de-2026%f0%9f%94%b4-2/",
-   "titulo": "🔴 EN VIVO: Viermes 11 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Viermes 11 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera",
-   "fecha": "2026-12-19T23:31:38+00:00",
-   "medio": "Otro Kanal"
   }
  ]
 }
