@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T10:58:30.026583+00:00",
+ "actualizado": "2026-12-21T11:53:03.335230+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,48 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/defensa-de-anez-dice-que-el-nuevo-caso-en-su-contra-se-basa-solo-en-fotos-y-niega-consorcio-de-jueces-GF25641135",
+   "titulo": "Defensa de Áñez dice que el nuevo caso en su contra se basa solo en fotos y niega consorcio de jueces",
+   "resumen": "Carla Lorena Áñez fue liberada el sábado con medidas sustitutivas en un primer caso en el que es investigada por supuestamente favorecer a cuatro extranjeros...",
+   "fecha": "2026-12-21T11:53:03.335230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/calor-intenso-o-lluvia-asi-estara-el-clima-para-nochebuena-y-navidad-BF25641312",
+   "titulo": "¿Calor intenso o lluvia? Así estará el clima para Nochebuena y Navidad",
+   "resumen": "El jueves es Nochebuena y muchos se preparan para recibir la Navidad en familia por lo que conocer las condiciones del clima se vuelve algo relevante para la...",
+   "fecha": "2026-12-21T11:53:03.335230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/terminal-de-cochabamba-registra-una-alta-demanda-de-pasajes-por-fiestas-de-fin-de-ano-BF25641404",
+   "titulo": "Terminal de Cochabamba registra una alta demanda de pasajes por fiestas de fin de año",
+   "resumen": "Las salidas interdepartamentales aumentaron 70 % este fin de semana, con mayor demanda hacia La Paz, Santa Cruz y Potosí (Salar de Uyuni)",
+   "fecha": "2026-12-21T11:53:03.335230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/conductor-resulta-herido-tras-impactar-su-moto-contra-un-vehiculo-que-se-presume-hizo-un-giro-indebido-KF25641748",
+   "titulo": "Conductor resulta herido tras impactar su moto contra un vehículo que se presume hizo un giro indebido",
+   "resumen": "El hecho ocurrió en pleno segundo anillo de la capital cruceña, una mujer que conducía un motorizado particular se vio involucrada en el accidente que dejó u...",
+   "fecha": "2026-12-21T11:53:03.335230+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/falla-electrica-y-silencio-de-radio-lo-que-revelo-canada-sobre-el-accidente-del-avion-sanitario-que-cayo-cerca-de-nantucket/",
+   "titulo": "Falla eléctrica y silencio de radio: lo que reveló Canadá sobre el accidente del avión sanitario que cayó cerca de Nantucket",
+   "resumen": "La TSB publicó la actualización más completa del caso desde que el vuelo HTT104 desapareció el 3 de octubre con seis ocupantes a bordo durante una evacuación médica desde Bermudas",
+   "fecha": "2026-12-21T11:48:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/suecia-cierra-embajada-bolivia-busca-mantener-cooperacion-2027_1797853529",
+   "titulo": "Suecia cierra su embajada en Bolivia, pero busca mantener la cooperación hasta 2027",
+   "resumen": "La representación sueca funcionará desde Lima, mientras tanto Bolivia como Suecia expresaron su voluntad de continuar proyectos ambientales, comerciales y energéticos.",
+   "fecha": "2026-12-21T11:46:06+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/mundo/senado-de-eeuu-aprueba-mas-restricciones-a-exportaciones-de-chips-tras-escandalo-de-nvidia-AF25641001",
    "titulo": "Senado de EEUU aprueba más restricciones a exportaciones de chips tras escándalo de Nvidia",
    "resumen": "Las medidas buscan frenar la llegada de chips avanzados de IA a China, en medio de una investigación del Congreso sobre los controles de exportación del gobi...",
@@ -23,7 +65,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/21/alegatos-finales-en-el-juicio-federal-contra-el-autor-de-la-masacre-racista-de-buffalo-el-jurado-podria-sentenciarlo-a-muerte/",
-   "titulo": "Alegatos finales en el juicio federal contra el autor de la masacre racista de Buffalo: el jurado podría sentenciarlo a muerte",
+   "titulo": "Comienzan los alegatos finales en el juicio federal contra el autor de la masacre racista de Buffalo: el jurado podría sentenciarlo a muerte",
    "resumen": "Payton Gendron tenía 18 años cuando abrió fuego contra 13 personas en un supermercado del oeste de Nueva York; tres sobrevivieron",
    "fecha": "2026-12-21T10:57:13+00:00",
    "medio": "Infobae"
@@ -3471,48 +3513,6 @@
    "resumen": "En la segunda jornada de trabajo en La Paz, autoridades de Bolivia y Chile abordaron propuestas estratégicas para fortalecer el control vehicular, reforzar la seguridad fronteriza y consolidar mecanismos de cooperación contra el crimen organizado...",
    "fecha": "2026-12-19T01:11:17+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/bcb-reforzara-campana-mercados-transporte-garantizar-aceptacion-billetes-serie-b_1797642426",
-   "titulo": "BCB reforzará campaña en mercados y transporte para garantizar la aceptación de billetes de la serie B",
-   "resumen": "El titular del BCB exhortó a las comerciantes y gremialistas a aceptar los billetes de la serie B y confiar en su validez, ante las dudas que persisten en algunos sectores por el temor a tener dificultades para utilizarlos o cambiarlos en las entidades financieras.",
-   "fecha": "2026-12-19T01:07:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/que-va-diciembre-fiscalia-cochabamba-recibio-72-denuncias-vaciado-cuentas/202612182104541000709.html",
-   "titulo": "En lo que va de diciembre, Fiscalía de Cochabamba recibió 72 denuncias por vaciado de cuentas",
-   "resumen": "Entre el 1 y el 16 de diciembre, la Unidad de Análisis del Ministerio Público de Cochabamba recibió 72 denuncias por el delito de apropiación indebida de fondos financieros, relacionadas con el vaciado de cuentas bancarias. Con estos nuevos...",
-   "fecha": "2026-12-19T01:04:54+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/condenan-prision-7-bomberos-funcionarios-forestales-incendios-dejaron-130-muertos-chile-2024_1797642192",
-   "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile",
-   "resumen": "Un tribunal chileno condenó este viernes a siete exbomberos y funcionarios forestales a entre 20 y 38 años de prisión por provocar incendios masivos que causaron la muerte de 138 personas en febrero de 2024.",
-   "fecha": "2026-12-19T01:03:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-presidente-de-la-cni-pide-un-pais-libre-de-bloqueos-tras-la-promulgacion-de-la-ley-de-inversiones-EA25611360",
-   "titulo": "El presidente de la CNI pide un “país libre de bloqueos” tras la promulgación de la Ley de Inversiones",
-   "resumen": "Gonzalo Morales, presidente de la Cámara Nacional de Industrias, brindó su discurso en el acto de promulgación de la Ley de Inversiones y pidió que los bloqu...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-pide-90-dias-de-detencion-preventiva-para-jueza-anez-la-audiencia-sera-este-sabado-HA25614210",
-   "titulo": "Fiscalía pide 90 días de detención preventiva para jueza Áñez; la audiencia será este sábado",
-   "resumen": "La jueza Carla Lorena Áñez es investigada por presunto prevaricato y será sentada frente a un juez cautelar este sábado a las 9:00. Su defensa sostiene que a...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/el-ch-uta-busca-convertirse-en-patrimonio-de-la-humanidad-con-miras-al-carnaval-2027-DA25614124",
-   "titulo": "El Ch’uta busca convertirse en Patrimonio de la Humanidad con miras al Carnaval 2027",
-   "resumen": "El alcalde César Dockweiler anunció que se alistan gestiones para impulsar la declaratoria del personaje emblemático del Carnaval paceño, que ya cuenta con r...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
   }
  ]
 }
