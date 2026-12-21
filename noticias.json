@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:10:52.182698+00:00",
+ "actualizado": "2026-12-21T14:58:59.151316+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,97 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/gobernador-velasco-anuncia-un-centro-integral-de-neurodesarrollo-infantil-para-santa-cruz-FF25645365",
+   "titulo": "Gobernador Velasco anuncia un Centro Integral de Neurodesarrollo Infantil para Santa Cruz",
+   "resumen": "El gobernador cruceño señaló que el proyecto se venía trabajando en silencio desde hace meses y que ahora ya están las condiciones para poder anunciarlo",
+   "fecha": "2026-12-21T14:58:59.151316+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/lara-reformas-la-constituci%C3%B3n-s%C3%AD-tienen-que-haber-para-atraer-inversi%C3%B3n-pero-no-para",
+   "titulo": "Lara: Reformas a la Constitución sí tienen que haber para atraer inversión, pero no para regalar recursos",
+   "resumen": "El vicepresidente Edmand Lara afirmó este lunes que Bolivia necesita reformas a la Constitución Política del Estado (CPE) para atraer inversiones y fortalecer los derechos de los ciudadanos, pero rechazó que los cambios constitucionales sean utilizados para “regalar” los recursos naturales o afectar el medio ambiente. “Reformas a la Constitución sí tienen que haber para atraer inversión, para mejorar la promoción de derechos de los ciudadanos,…",
+   "fecha": "2026-12-21T14:53:25+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/policia-cochabamba-realizara-hoy-gran-caravana-navidena/202612211053181000793.html",
+   "titulo": "Policía de Cochabamba realizará hoy su Gran Caravana Navideña",
+   "resumen": "La actividad comenzará este lunes a las 18:00 en la avenida Heroínas y calle Baptista y recorrerá el centro de la ciudad hasta llegar a la plaza de las Banderas.",
+   "fecha": "2026-12-21T14:53:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/el-gobierno-ratifica-que-el-presupuesto-2027-entrara-en-vigencia-mediante-decreto-el-1-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-ratifica-que-el-presupuesto-2027-entrara-en-vigencia-mediante-decreto-el-1-de-enero",
+   "titulo": "El Gobierno ratifica que el Presupuesto 2027 entrará en vigencia mediante Decreto el 1 de enero",
+   "resumen": "El Gobierno, a través del viceministro de Tesoro y Crédito Público, Oscar Navarro, ratificó que el Presupuesto General del Estado 2027 entrará en vigencia mediante Decreto el 1 de enero,… The post El Gobierno ratifica que el Presupuesto 2027 entrará en vigencia mediante Decreto el 1 de enero first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T14:44:24+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/regalo-navidad-jp-velasco-santa-cruz-tendra-centro-especializado-ninos-autismo_1797863705",
+   "titulo": "El regalo de Navidad de 'JP' Velasco: Santa Cruz tendrá un centro especializado para niños con autismo",
+   "resumen": "El establecimiento atenderá a niños de 0 a 14 años con neurodivergencias, tendrá salas sensoriales inteligentes y ofrecerá hasta 1.400 sesiones terapéuticas al mes.",
+   "fecha": "2026-12-21T14:35:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/roberto-martinez-nuevo-seleccionador-estados-unidos-2030_1797863695",
+   "titulo": "Roberto Martínez, nuevo seleccionador de Estados Unidos hasta 2030",
+   "resumen": "El entrenador español asumirá el mando del combinado estadounidense con un contrato que se extenderá hasta el Mundial 2030. Martínez llega tras dirigir a Portugal en la última Copa del Mundo.",
+   "fecha": "2026-12-21T14:34:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/un-postre-quemado-dio-origen-al-paneton/",
+   "titulo": "¿Un postre quemado dio origen al panetón?",
+   "resumen": "La Paz, 21 diciembre de 2026 (ABI).- ¿Un postre quemado terminó por dar origen a uno de los dulces más tradicionales de la Navidad? Entre leyendas, registros históricos y antiguas recetas, el panetón recorrió generaciones y fronteras hasta llegar a Bolivia y conquistar un lugar en las celebraciones de fin de año. Pese a su […] La entrada ¿Un postre quemado dio origen al panetón? se publicó primero en ABI .",
+   "fecha": "2026-12-21T14:30:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/trabajadores-de-aseo-urbano-en-el-alto-levantan-paro-y-retoman-el-recojo-de-residuos/",
+   "titulo": "Trabajadores de aseo urbano en El Alto levantan paro y retoman el recojo de residuos",
+   "resumen": "El Alto, 21 de diciembre de 2026 (ABI). – Trabajadores de aseo urbano de la empresa Trébol en El Alto levantaron el paro indefinido que iniciaron hace cuatro días y reanudaron este lunes el recojo de residuos que se encontraban desparramados en vías del municipio. “Ya se están articulando con el trabajo operativo de Trébol, […] La entrada Trabajadores de aseo urbano en El Alto levantan paro y retoman el recojo de residuos se publicó primero en…",
+   "fecha": "2026-12-21T14:26:07+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/suspenden-hasta-nuevo-aviso-el-tren-expreso-oriental-por-emergencia-en-la-via/",
+   "titulo": "Suspenden hasta nuevo aviso el Tren Expreso Oriental por emergencia en la vía",
+   "resumen": "Santa Cruz, 21 de diciembre de 2026 (ABI). – Ferroviaria Oriental S.A. informó que suspendió hasta nuevo aviso el servicio del Tren Expreso Oriental, en la ruta Puerto Quijarro-Santa Cruz, desde este domingo por una emergencia en la vía férrea. “Ferroviaria Oriental S.A. informa que, debido a una situación de emergencia en la vía férrea, […] La entrada Suspenden hasta nuevo aviso el Tren Expreso Oriental por emergencia en la vía se publicó…",
+   "fecha": "2026-12-21T14:25:47+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/la-paz-estrena-mapa-sanitario-en-tiempo-real-ubica-hospitales-orienta-sobre-servicios-y-alerta-sobre-brotes/",
+   "titulo": "La Paz estrena mapa sanitario en tiempo real: ubica hospitales, orienta sobre servicios y alerta sobre brotes",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – El Gobierno Autónomo Departamental de La Paz y el Servicio Departamental de Salud (Sedes) habilitaron un observatorio en línea que georreferencia en tiempo real a todos los establecimientos médicos de primer, segundo y tercer nivel paceños; orienta sobre servicios por zonas y alerta sobre posibles brotes […] La entrada La Paz estrena mapa sanitario en tiempo real: ubica hospitales, orienta sobre servicios…",
+   "fecha": "2026-12-21T14:21:25+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jueza-revoco-libertad-brasilenos-vinculados-pcc-luego-ser-procesada-favorecer-criminales_1797862669",
+   "titulo": "Jueza revocó la libertad de los brasileños vinculados al PCC luego de ser procesada por favorecer a los criminales",
+   "resumen": "El fallo que benefició a 4 brasileños detenidos con armas y que llevó a que una juez sea investigada, fue modificado, luego de que la magistrada que los favoreció, fue llevada a una audiencia tras ser denunciada por la Fiscalía Superior de Anticorrupción",
+   "fecha": "2026-12-21T14:17:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-sobre-los-dichos-de-paz-el-pez-muere-por-su-propia-boca-la-justicia-ha-sido-tomada-por-el-presidente/?utm_source=rss&utm_medium=rss&utm_campaign=lara-sobre-los-dichos-de-paz-el-pez-muere-por-su-propia-boca-la-justicia-ha-sido-tomada-por-el-presidente",
+   "titulo": "Lara sobre los dichos de Paz: El pez muere por su propia boca, la justicia ha sido tomada por el Presidente",
+   "resumen": "El vicepresidente del Estado, Edmand Lara, se refirió a los polémicos dichos del presidente Rodrigo Paz sobre la justicia y afirmó que “el pez muere por su propia boca”. El… The post Lara sobre los dichos de Paz: El pez muere por su propia boca, la justicia ha sido tomada por el Presidente first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T14:17:34+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://otrokanal.com/videos/verdades-convencionales-por-otro-kanal/",
+   "titulo": "Verdades Convencionales por Otro Kanal",
+   "resumen": "🟡 ¡En vivo ahora en Verdades Convencionales por Otro Kanal! BOLIVIA 2026: ¿CAMBIO O CONTINUISMO? Eduardo Pando conversa con el economista Ramiro Cavero para analizar el rumbo económico y político de Bolivia en 2026 y debatir si el escenario actual apunta a un cambio real o a la continuidad de viejas dinámicas. 🎙️ ENTREVISTA: ➡️ RAMIRO CAVERO, Economista ➡️ EDUARDO PANDO, Economista 📡 Sigue toda nuestra programación en vivo por las redes de Otro…",
+   "fecha": "2026-12-21T14:11:15+00:00",
+   "medio": "Otro Kanal"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/tome-nota-el-dolar-oficial-se-cotiza-en-bs-1174-este-lunes-MF25644338",
    "titulo": "Tome nota: El dólar oficial se cotiza en Bs 11,74 este lunes",
@@ -3422,97 +3513,6 @@
    "resumen": "Tres jueces resolverán la suerte de tres médicos, dos enfermeros y un psicólogo que atendieron al astro del fútbol las dos semanas previas a su fallecimiento",
    "fecha": "2026-12-19T12:52:36.112739+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261219/gobierno-perfila-enero-analisis-tripartito-al-posible-incremento-salarial",
-   "titulo": "Gobierno perfila en enero análisis tripartito al posible incremento salarial",
-   "resumen": "El Gobierno podría comenzar en enero el análisis de un posible incremento salarial. A diferencia de gestiones anteriores, el debate podría desarrollarse con la participación de los trabajadores y el empresariado privado. El ministro de Economía y Finanzas Públicas, Christian Morales, consideró que el tema amerita ser evaluado de manera tripartita para evitar inconvenientes o desacuerdos. “(El incremento salarial) es un tema que tenemos que ir…",
-   "fecha": "2026-12-19T12:40:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/hombre-de-florida-es-arrestado-tras-amenazar-en-telegram-con-un-tiroteo-contra-judios-y-afroamericanos/",
-   "titulo": "Hombre de Florida es arrestado tras amenazar en Telegram con un tiroteo contra judíos y afroamericanos",
-   "resumen": "Detectives de San Petersburgo hallaron en su casa el rifle AK fotografiado en las publicaciones y munición en vivo; el acusado confesó que planeaba atacar en los próximos cuatro a seis meses",
-   "fecha": "2026-12-19T12:39:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/luigi-mangione-admitio-que-un-pensamiento-maligno-lo-llevo-a-matar-al-ceo-de-unitedhealthcare/",
-   "titulo": "Luigi Mangione admitió que un “pensamiento maligno” lo llevó a matar al CEO de UnitedHealthcare",
-   "resumen": "El acusado descartó su declaración preparada y habló de forma improvisada ante la jueza Margaret Garnett, que lo condenó a 35 años y cinco meses de prisión federal por el asesinato de Brian Thompson",
-   "fecha": "2026-12-19T12:14:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/la-ntsb-votara-en-2027-la-causa-del-accidente-del-vuelo-de-ups-en-louisville/",
-   "titulo": "La NTSB votará en 2027 la causa del accidente del vuelo de UPS en Louisville",
-   "resumen": "El organismo estadounidense definirá los hallazgos, la causa probable y las recomendaciones de seguridad por el choque del carguero que dejó 15 muertos tras despegar rumbo a Hawái",
-   "fecha": "2026-12-19T12:11:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/fueron-aniquilados-selk-nam-tierra-fuego-lucha-descendientes-chile-reconociera-todavia-existen_1797682084",
-   "titulo": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
-   "resumen": "Los lobos marinos nadan junto al ferri mientras cruzamos el mar hacia un paraje azotado por el viento, de arbustos en tonos verde apagado y ámbar, donde enormes lagos reflejan como espejos las nubes en la inmensidad del cielo.",
-   "fecha": "2026-12-19T12:08:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/dolar-flexible-baja-noveno-dia-consecutivo-cotiza-bs-11-74_1797682062",
-   "titulo": "El dólar flexible baja por noveno día consecutivo y se cotiza en Bs 11,74",
-   "resumen": "La cotización desciende desde el 9 de diciembre y acumula una caída de Bs 0,36.",
-   "fecha": "2026-12-19T12:07:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-amanece-lluvias-mantendran-chubascos-cielos-nublados-fin-semana_1797681670",
-   "titulo": "Santa Cruz amanece con lluvias y se mantendrán los chubascos y cielos nublados durante el fin de semana",
-   "resumen": "Según el pronóstico, este sábado el clima estará inestable, las ráfagas de vientos alcanzarán los 70 kilómetros por hora y con temperaturas entre los 24°C y 30°C",
-   "fecha": "2026-12-19T12:01:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261219/gobierno-modifica-decreto-5716-e-incorpora-mecanismo-actualizar-precio",
-   "titulo": "Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
-   "resumen": "El Gobierno aprobó el Decreto Supremo 5792, que modifica el Decreto Supremo 5716 e incorpora un mecanismo para actualizar los componentes de la estructura de costos del precio regulado del Diésel Oíl, cuando se registren variaciones en sus valores. De acuerdo con el decreto, publicado en la GacetaOficial, la modificación faculta al Ente Regulador a ajustar estos componentes, relacionados con la importación, transporte, almacenamiento y otros…",
-   "fecha": "2026-12-19T11:38:43+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/california-se-convierte-en-el-primer-estado-en-prohibir-la-fabricacion-e-instalacion-de-mesadas-de-cuarzo-por-riesgo-de-silicosis/",
-   "titulo": "California se convierte en el primer estado en prohibir la fabricación e instalación de mesadas de cuarzo por riesgo de silicosis",
-   "resumen": "La Junta de Salud Ocupacional votó por unanimidad vetar el cuarzo con sílice cristalina: 715 trabajadores enfermos y 41 muertos, casi todos hombres latinos sin cobertura médica ni representación sindical",
-   "fecha": "2026-12-19T11:30:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/suman-23-aprehendidos-intento-liberar-junior-almeida/202612190727351000715.html",
-   "titulo": "Suman 23 los aprehendidos tras el intento de liberar a Junior de Almeida",
-   "resumen": "Mediante los operativos efectuados por la Policía, hasta el momento se logró la aprehensión de 23 personas vinculadas al intento de liberar al brasileño Engri Junior de Almeida Maia, alias “Pablo Escobar de Goiás”. “Al momento, 23 personas ya...",
-   "fecha": "2026-12-19T11:27:35+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-perfila-enero-analisis-tripartito-posible-incremento-salarial/202612190721461000713.html",
-   "titulo": "Gobierno perfila en enero análisis tripartito al posible incremento salarial",
-   "resumen": "El Gobierno podría comenzar en enero el análisis de un posible incremento salarial. A diferencia de gestiones anteriores, el debate podría desarrollarse con la participación de los trabajadores y el empresariado privado. El ministro de...",
-   "fecha": "2026-12-19T11:21:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/que-quiera-apostar-patria-vayase-pais-dice-paz-promulgar-ley-inversiones/202612190717571000712.html",
-   "titulo": "“El que no quiera apostar a la patria, váyase del país”, dice Paz tras promulgar la Ley de Inversiones",
-   "resumen": "El presidente Rodrigo Paz cuestionó este viernes 18 de diciembre a quienes no confían en el futuro del país y critican las propuestas de su Gobierno, luego de promulgar la Ley de Inversiones en un acto realizado en Palacio de Gobierno. “Es la...",
-   "fecha": "2026-12-19T11:17:57+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/cenicienta-vida-real-chica-pobre-gales-convirtio-princesa-nordica_1797677954",
-   "titulo": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
-   "resumen": "Una noche de 1943, cuando Lilian tenía 27 años y estaba con unos amigos en un exclusivo bar de cócteles, sintió que alguien la estaba mirando y, según cuenta en su biografía, le preguntó al gerente del lugar quién era el apuesto desconocido. \"Es su alteza real el príncipe Bertil de Suecia\", le informó",
-   "fecha": "2026-12-19T10:59:14+00:00",
-   "medio": "El Deber"
   }
  ]
 }
