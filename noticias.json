@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T01:34:56.679706+00:00",
+ "actualizado": "2026-12-21T02:58:00.896241+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/era-empleada-del-gobierno-tuto-cuestiona-la-designacion-de-norka-diaz-como-fiscal-superior-anticorrupcion-GC25638493",
+   "titulo": "“Era empleada del Gobierno”: Tuto cuestiona la designación de Norka Díaz como fiscal superior anticorrupción",
+   "resumen": "“Cuando uno pone en instituciones independientes a alguien como esta persona (...) que era empleada del Gobierno y después va a la Fiscalía, eso es Juan Lanc...",
+   "fecha": "2026-12-21T02:58:00.896241+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/un-ensamble-de-la-filarmonica-de-santa-cruz-de-la-sierra-se-presento-en-el-barrio-las-palmas-HC25638258",
+   "titulo": "Un ensamble de la Filarmónica de Santa Cruz de la Sierra se presentó en el barrio Las Palmas",
+   "resumen": "Varias familias llegaron hasta la plaza principal del barrio Las Palmas para participar de esta presentación",
+   "fecha": "2026-12-21T02:58:00.896241+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/policia-amplia-7-febrero-2027-plazo-inspeccion-tecnica-vehicular/202612202207551000785.html",
+   "titulo": "Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular",
+   "resumen": "La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por incumplir esta obligación comenzarán a aplicarse desde el lunes 8...",
+   "fecha": "2026-12-21T02:07:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fiscal-general-afirma-independencia-judicial-no-debe-proteger-juez-corrupto_1797818475",
+   "titulo": "Fiscal General afirma que la independencia judicial no debe proteger “al juez corrupto”",
+   "resumen": "El mensaje del Ministerio Público que dirige José Armando Urioste se da ante la ola de críticas hacia las actuaciones por las recientes aprehensiones de jueces en Santa Cruz",
+   "fecha": "2026-12-21T02:01:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/carlos-tevez-despide-futbol-noche-colmada-estrellas_1797818471",
+   "titulo": "Carlos Tevez se despide del fútbol en una noche colmada de estrellas",
+   "resumen": "Carlos Tevez oficializó este domingo su despedida del fútbol en un colmado de figuras internacionales encabezadas por Lionel Messi, el exportero italiano Gianluigi Buffon y el exinternacional Sergio 'Kun' Agüero ante una multitud que colmo las gradas del estadio 'La Bombonera' de Buenos Aires.",
+   "fecha": "2026-12-21T02:01:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/salud-activa-vigilancia-confirmar-dos-casos-sublinaje-covid-19-pais/202612202158521000783.html",
+   "titulo": "Salud activa vigilancia tras confirmar dos casos del sublinaje de Covid-19 en el país",
+   "resumen": "Dos casos de sublinaje de Covid-19, PJ.2.1, descendiente de Ómicron, fueron detectados en Santa Cruz y Chuquisaca. Ante este panorama, el Ministerio de Salud y Deportes activó el seguimiento de los casos y vigilancia epidemiológica. Según la...",
+   "fecha": "2026-12-21T01:58:52+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/amplian-plazo-para-la-inspeccion-tecnica-vehicular-y-fijan-la-fecha-para-aplicar-multas-DC25637712",
    "titulo": "Amplían plazo para la Inspección Técnica Vehicular y fijan la fecha para aplicar multas",
@@ -3471,48 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-18T23:37:27+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797636853",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T23:34:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-socavon-por-la-rotura-de-una-tuberia-obligo-a-evacuar-cuatro-edificios-en-brooklyn/",
-   "titulo": "Un socavón por la rotura de una tubería obligó a evacuar cuatro edificios en Brooklyn",
-   "resumen": "La emergencia interrumpió el servicio de metro, dejó inmuebles sin agua, gas y electricidad y mantendrá cerrada una intersección de Sunset Park durante el fin de semana",
-   "fecha": "2026-12-18T23:31:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/gobierno-modifica-decreto-5716-habilita-ajustes-precio-diesel-depender-variacion-internacional_1797636672",
-   "titulo": "Gobierno modifica el Decreto 5716 y habilita ajustes al precio del diésel sin depender de la variación internacional",
-   "resumen": "El Decreto Supremo 5792, publicado este viernes en la Gaceta Oficial, permite al ente regulador actualizar el precio del carburante cuando varíen los costos de importación. La norma surge tras el acuerdo con los transportistas, aunque no establece expresamente el precio de Bs 17,90 por litro.",
-   "fecha": "2026-12-18T23:31:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pando/asesinado-pando-joven-20-anos-antecedentes-penales_1797636644",
-   "titulo": "Asesinado en Pando es un joven de 20 años con antecedentes penales",
-   "resumen": "La víctima fue identificada este martes y murió tras recibir dos disparos, según la autopsia. La Policía informó que el joven tenía antecedentes penales",
-   "fecha": "2026-12-18T23:30:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/autoridades-de-bolivia-y-chile-analizan-propuestas-para-fortalecer-el-control-vehicular-y-fronterizo/",
-   "titulo": "Autoridades de Bolivia y Chile analizan propuestas para fortalecer el control vehicular y fronterizo",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – En la segunda jornada de trabajo en La Paz, autoridades de Bolivia y Chile abordaron propuestas estratégicas para fortalecer el control vehicular, reforzar la seguridad fronteriza y consolidar mecanismos de cooperación contra el crimen organizado transnacional. La reunión bilateral entre el ministro de Gobierno, Marco Antonio […] La entrada Autoridades de Bolivia y Chile analizan propuestas para…",
-   "fecha": "2026-12-18T23:27:10+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/un-tesla-cybercab-sin-conductor-invadio-el-beachwalk-de-miami-beach-y-un-ciclista-lo-detuvo-con-su-bicicleta/",
-   "titulo": "Un Tesla Cybercab sin conductor invadió el Beachwalk de Miami Beach y un ciclista lo detuvo con su bicicleta",
-   "resumen": "El vehículo autónomo avanzó a 24 kilómetros por hora por una zona exclusiva para peatones antes de que un testigo lo bloqueara; la policía exige a la empresa restringir el área en su software",
-   "fecha": "2026-12-18T23:21:43+00:00",
-   "medio": "Infobae"
   }
  ]
 }
