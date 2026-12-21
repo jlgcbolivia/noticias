@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T22:47:53.534848+00:00",
+ "actualizado": "2026-12-21T23:42:20.975169+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,66 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/cochabamba-concluye-licitacion-del-tunel-de-la-integracion-y-el-proceso-pasa-al-concejo-municipal-PE25657855",
+   "titulo": "Cochabamba: Concluye licitación del Túnel de la Integración y el proceso pasa al Concejo Municipal",
+   "resumen": "Según el reporte del Ejecutivo municipal, ya hay una firma adjudicada y debe pasar el filtro del Concejo para posteriormente proceder con la firma del contra...",
+   "fecha": "2026-12-21T23:42:20.975169+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/basura-rebalsa-de-las-calles-de-el-alto-en-el-cuarto-dia-del-paro-de-trabajadores-de-aseo-urbano-JE25657952",
+   "titulo": "Basura rebalsa de las calles de El Alto en el cuarto día del paro de trabajadores de aseo urbano",
+   "resumen": "La medida de presión de los trabajadores de aseo urbano provocó la acumulación de residuos en las calles y avenidas. La Alcaldía activó un plan de contingenc...",
+   "fecha": "2026-12-21T23:42:20.975169+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/beni-abc-contiene-riesgo-de-erosion-del-rio-maniqui-ante-crecidas/",
+   "titulo": "Beni: ABC contiene riesgo de erosión del río Maniquí ante crecidas",
+   "resumen": "Beni, 21 de diciembre de 2026 (ABI).– Ante el riesgo de erosión hídrica y posibles desvíos del cauce del río Maniquí, la Administradora Boliviana de Carreteras (ABC) informó este lunes que continúa con la ejecución de obras de emergencia para proteger la plataforma vial en el sector de Arenales, tramo Yucumo-San Borja, en el departamento […] La entrada Beni: ABC contiene riesgo de erosión del río Maniquí ante crecidas se publicó primero en ABI .",
+   "fecha": "2026-12-21T23:35:57+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/unops-trabaja-con-el-gobierno-en-proyectos-para-modernizar-carceles-y-fortalecer-la-seguridad-policial/",
+   "titulo": "UNOPS trabaja con el Gobierno en proyectos para modernizar cárceles y fortalecer la seguridad policial",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La Oficina de las Naciones Unidas de Servicios para Proyectos (UNOPS) trabaja con el Gobierno boliviano en la elaboración de proyectos para modernizar la infraestructura penitenciaria y mejorar el equipamiento de la Policía Boliviana, informó el director de la Oficina Multipaís de UNOPS para la Región Andina, […] La entrada UNOPS trabaja con el Gobierno en proyectos para modernizar cárceles y fortalecer la…",
+   "fecha": "2026-12-21T23:29:41+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/acusan-a-12-presuntos-integrantes-del-tren-de-aragua-por-robos-de-relojes-de-lujo-y-trafico-sexual-en-estados-unidos/",
+   "titulo": "Acusan a 12 presuntos integrantes del Tren de Aragua por robos de relojes de lujo y tráfico sexual en Estados Unidos",
+   "resumen": "Un fiscal federal de Nueva York presentó 43 cargos que incluyen tráfico sexual y de armas; diez de los imputados están bajo custodia y dos siguen prófugos",
+   "fecha": "2026-12-21T23:23:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/potosi-cuatro-buzos-armada-suman-operativo-encontrar-elias_1797894948",
+   "titulo": "Potosí: cuatro buzos de la Armada se suman al operativo para encontrar a Elías",
+   "resumen": "A 20 días de lo ocurrido, las tareas se reforzaron con la incorporación de cuatro efectivos especializados en buceo de la Armada Boliviana",
+   "fecha": "2026-12-21T23:15:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/mi-teleferico-supera-su-record-historico-al-transportar-mas-de-97-millones-de-pasajeros-en-2026/",
+   "titulo": "Mi Teleférico supera su récord histórico al transportar más de 97 millones de pasajeros en 2026",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La empresa estatal Mi Teleférico superó los 97 millones de pasajeros transportados en 2026 y batió su récord histórico de afluencia de usuarios, al alcanzar los 97.395.626 pasajeros hasta el domingo 20 de diciembre, informó la institución. La cifra supera el registro de 2019, cuando el sistema […] La entrada Mi Teleférico supera su récord histórico al transportar más de 97 millones de pasajeros en 2026 se…",
+   "fecha": "2026-12-21T23:04:59+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/hay-mineros-us-100-millones-exdirigente-cob-pide-elevar-aportes-sector-40_1797894257",
+   "titulo": "“Hay mineros con más de $us 100 millones”: exdirigente de la COB pide elevar aportes del sector hasta el 40%",
+   "resumen": "Jaime Solares afirmó que algunos cooperativistas mineros acumulan patrimonios superiores a los $us 100 millones y cuestionó que su contribución al Estado ronde el 10%",
+   "fecha": "2026-12-21T23:04:17+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/a-dias-de-nochebuena-familias-buscan-regalos-y-hacen-cuentas-para-la-cena-navidena-FE25656322",
    "titulo": "A días de Nochebuena, familias buscan regalos y hacen cuentas para la cena navideña",
@@ -50,6 +106,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://abi.bo/20-dias-de-busqueda-cuatro-buzos-de-la-armada-se-suman-al-operativo-para-encontrar-a-elias-en-potosi/",
+   "titulo": "20 días de búsqueda: cuatro buzos de la Armada se suman al operativo para encontrar a Elías en Potosí",
+   "resumen": "Potosí, 21 de diciembre de 2026 (ABI).– La Gobernación de Potosí informó este lunes que continúan sin pausa los operativos de búsqueda de Elías Flores, el niño de 9 años que fue arrastrado por la crecida de las aguas tras las intensas lluvias en el municipio de Puna. A 20 días de lo ocurrido, las […] La entrada 20 días de búsqueda: cuatro buzos de la Armada se suman al operativo para encontrar a Elías en Potosí se publicó primero en ABI .",
+   "fecha": "2026-12-21T22:47:49+00:00",
+   "medio": "ABI"
+  },
+  {
    "url": "https://oxigeno.bo/paz-promulga-ley-que-garantiza-el-pago-de-prediarios-y-bono-de-vacunacion-con-recursos-del-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-ley-que-garantiza-el-pago-de-prediarios-y-bono-de-vacunacion-con-recursos-del-gobierno",
    "titulo": "Paz promulga ley que garantiza el pago de prediarios y bono de vacunación con recursos del Gobierno",
    "resumen": "El presidente Rodrigo Paz promulgó la Ley Nº 1807, que garantiza que el Gobierno central asuma el pago del bono de vacunación y los prediarios, además de los gastos de… The post Paz promulga ley que garantiza el pago de prediarios y bono de vacunación con recursos del Gobierno first appeared on Oxígeno Digital .",
@@ -62,6 +125,13 @@
    "resumen": "Más de 190 personas se quejaron ante agencias federales y estatales; arrestada en República Dominicana, enfrenta hasta 20 años por cada cargo de fraude",
    "fecha": "2026-12-21T22:41:55+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/empresarios-privados-elegiran-representantes-agencia-boliviana-inversiones_1797892884",
+   "titulo": "Empresarios privados elegirán a sus representantes ante la Agencia Boliviana de Inversiones",
+   "resumen": "La Confederación de Empresarios Privados de Bolivia (CEPB) fue incorporado en esta nueva instancia que estará conformada por siete directores: cinco designados por el Órgano Ejecutivo y dos representantes del sector privado",
+   "fecha": "2026-12-21T22:41:24+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/rodrigo-banegas-habla-guabira-desafio-oriente-sueno-pendiente-verde_1797892818",
@@ -3443,76 +3513,6 @@
    "resumen": "El embajador de EEUU ante la ONU y próximo vocero de la Casa Blanca, Mike Waltz, justificó una posible acción de Estados Unidos al citar el operativo de ener...",
    "fecha": "2026-12-20T01:00:31.989147+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/eeuu-avala-vender-armas-israel-6-000-millones-dolares-antes-visita-eisenkot_1797728417",
-   "titulo": "EEUU avala vender armas a Israel por 6.000 millones de dólares antes de visita de Eisenkot",
-   "resumen": "La transacción, notificada el viernes de manera formal al Congreso por el Departamento de Estado, contempla transferir bombas de 2.000 libras (más de 900 kilogramos) y grandes ojivas a Israel, además de armas letales a los Emiratos Árabes Unidos, expuso Hakeem Jeffries, líder de los demócratas en la Cámara baja, en un pronunciamiento",
-   "fecha": "2026-12-20T01:00:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/conforman-comision-abogados-defender-juez-gutierrez-anuncian-accion-libertad_1797728356",
-   "titulo": "Conforman comisión de abogados para defender al juez Gutiérrez y anuncian acción de libertad",
-   "resumen": "Ese equipo jurídico buscará la liberación de la autoridad judicial, aprehendida tras emitir una resolución de medidas cautelares. La defensa cuestiona el procedimiento y advierte una vulneración de la independencia judicial.",
-   "fecha": "2026-12-20T00:59:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/santa-cruz-juez-libera-a-su-colega-que-favorecio-a-brasilenos-miembros-del-pcc-y-es-aprehendido/?utm_source=rss&utm_medium=rss&utm_campaign=santa-cruz-juez-libera-a-su-colega-que-favorecio-a-brasilenos-miembros-del-pcc-y-es-aprehendido",
-   "titulo": "Santa Cruz: Juez libera a su colega que favoreció a brasileños miembros del PCC y es aprehendido",
-   "resumen": "La Justicia en Santa Cruz dispuso medidas sustitutivas para la jueza Carla Lorena Áñez dentro del proceso que enfrenta por ordenar la libertad de cuatro ciudadanos brasileños integrantes del Primer… The post Santa Cruz: Juez libera a su colega que favoreció a brasileños miembros del PCC y es aprehendido first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-20T00:55:35+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/ecuador-gestiona-ayuda-internacional-afectados-nino-deja-74-fallecidos_1797728135",
-   "titulo": "Ecuador gestiona ayuda internacional para afectados por El Niño, que deja 74 fallecidos",
-   "resumen": "La UE apoya con un millón de euros (1.067.350 dólares al cambio actual) para agua potable, saneamiento e higiene, mientras que India aporta diez millones de tabletas de cloro y equipos contra incendios forestales",
-   "fecha": "2026-12-20T00:55:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/la-inspeccion-tecnica-vehicular-vence-este-domingo-y-la-policia-aun-evalua-una-posible-ampliacion/",
-   "titulo": "La inspección técnica vehicular vence este domingo y la Policía aún evalúa una posible ampliación",
-   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – Los conductores tienen hasta este domingo 20 de diciembre para cumplir con la inspección técnica vehicular (ITV) 2026 sin exponerse a una multa de Bs 100. Ante la proximidad del vencimiento, la Policía amplió el horario de atención en los puntos habilitados del país. En La […] La entrada La inspección técnica vehicular vence este domingo y la Policía aún evalúa una posible ampliación se publicó primero en…",
-   "fecha": "2026-12-20T00:54:03+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/brigadas-rescate-continuan-busqueda-desaparecidos-deslizamiento-sur-peru_1797727876",
-   "titulo": "Brigadas de rescate continúan búsqueda de desaparecidos tras deslizamiento en sur de Perú",
-   "resumen": "El Instituto Nacional de Defensa Civil (Indeci) informó este sábado en un comunicado que las labores son realizadas por unidades especializadas, entre ellas 31 efectivos USAR (de búsqueda y rescate urbano) del Ejército y 17 USAR de la Marina de Guerra del Perú",
-   "fecha": "2026-12-20T00:51:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/aprehenden-a-una-mujer-que-pretendia-llevar-18-matracas-de-quirquincho-a-italia/",
-   "titulo": "Aprehenden a una mujer que pretendía llevar 18 matracas de quirquincho a Italia",
-   "resumen": "Cochabamba, 19 de diciembre de 2026 (ABI). – Una mujer de 71 años fue aprehendida este sábado en el Aeropuerto Internacional Jorge Wilstermann de Cochabamba cuando pretendía viajar a Milán, Italia, con 18 matracas de quirquincho. El caso fue atendido por efectivos de la Fuerza Especial de Lucha Contra Delitos Ambientales (FELCDA) durante la revisión […] La entrada Aprehenden a una mujer que pretendía llevar 18 matracas de quirquincho a Italia se…",
-   "fecha": "2026-12-20T00:50:45+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/clockwork-orange-cumple-55-anos-peliculas-polemicas-influyentes-cine_1797727797",
-   "titulo": "‘A Clockwork Orange’ cumple 55 años como una de las películas más polémicas e influyentes del cine",
-   "resumen": "La obra de Stanley Kubrick desafió la censura y abrió un debate sobre la violencia, la libertad individual y los límites del poder estatal que permanece vigente",
-   "fecha": "2026-12-20T00:49:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/aplazan-segunda-vez-lanzamiento-satelite-europeo-mejorara-pronostico-climatico_1797727624",
-   "titulo": "Aplazan por segunda vez lanzamiento del satélite europeo que mejorará pronóstico climático",
-   "resumen": "El satélite debía despegar este domingo desde el puerto espacial europeo en la Guayana Francesa a bordo del Ariane 6 a las 21.36 hora local (00.36 GMT), después de haber sido aplazado el primer intento de lanzamiento el viernes",
-   "fecha": "2026-12-20T00:47:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/enjambre-horrores-cotidianos-esta-pulsera-ia-escucho-conversaciones-privadas-semanas_1797727338",
-   "titulo": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
-   "resumen": "Los dispositivos tecnológicos tienen la capacidad de escuchar y gestionar la información que reciben. Las empresas cuentan con un detallado diario de actividades de sus usuarios",
-   "fecha": "2026-12-20T00:42:18+00:00",
-   "medio": "El Deber"
   }
  ]
 }
