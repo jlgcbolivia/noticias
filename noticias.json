@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T06:03:40.803332+00:00",
+ "actualizado": "2026-12-21T07:29:31.243463+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/",
+   "titulo": "La Cámara de Representantes de EEUU busca aprobar un paquete de nuevas restricciones a las exportaciones de chips avanzados de Nvidia",
+   "resumen": "Las medidas, cuya votación está prevista para este lunes, cuentan con respaldo bipartidista y buscan frenar la llegada de chips avanzados de IA a China, en medio de una investigación del Congreso sobre los controles de exportación del gobierno de Trump y del escándalo que involucra al CEO de la compañía, Jensen Huang",
+   "fecha": "2026-12-21T06:15:56+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/la-rebaja-del-diesel-no-llega-a-los-mercados-los-alimentos-siguen-caros-dicen-comerciantes-EC25638279",
    "titulo": "La rebaja del diésel no llega a los mercados: Los alimentos siguen caros, dicen comerciantes",
@@ -174,6 +181,13 @@
    "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por incumplir esta obligación comenzarán a aplicarse desde el lunes 8 de febrero. La ampliación fue autorizada […] La entrada Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular se publicó…",
    "fecha": "2026-12-21T01:08:36+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261220/santa-cruz-justicia-dicta-detencion-preventiva-ocho-nuevos-implicados",
+   "titulo": "Santa Cruz: Justicia dicta detención preventiva para ocho nuevos implicados en el ataque armado a una clínica",
+   "resumen": "La Justicia determinó este domingo la detención preventiva para seis ciudadanos brasileños y dos bolivianos, acusados de participar en el ataque a la Clínica Las Américas de la capital cruceña, con la presunta intención de rescatar a Junior de Almeida. De acuerdo con la resolución judicial, se dispuso que deberán permanecer recluidos durante 180 días en diferentes cárceles del país, entre ellas Palmasola, Chonchocoro y El Abra.",
+   "fecha": "2026-12-21T01:02:07+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/amplian-inspeccion-tecnica-vehicular-pais-febrero-2027_1797814371",
@@ -3498,20 +3512,6 @@
    "titulo": "Consejo contra la Trata y Tráfico de Personas avanza en estrategia de prevención y sensibilización",
    "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El Consejo Plurinacional contra la Trata y Tráfico de Personas, presidido por la viceministra Jessica Echeverría, avanzó este viernes en la construcción de una estrategia comunicacional de alcance nacional para fortalecer la prevención, sensibilización y el acceso a información sobre las diferentes modalidades de estos delitos. […] La entrada Consejo contra la Trata y Tráfico de Personas avanza en…",
    "fecha": "2026-12-19T00:22:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/florida-cambia-sus-reglas-electorales-desde-enero-estas-son-las-identificaciones-que-ya-no-serviran-para-votar/",
-   "titulo": "Florida cambia sus reglas electorales desde enero: estas son las identificaciones que ya no servirán para votar",
-   "resumen": "La reforma incorpora además un sistema de verificación de ciudadanía para nuevos registrantes y quienes modifiquen sus datos, con posibilidad de ser removidos del padrón si no acreditan su estatus en el plazo previsto",
-   "fecha": "2026-12-19T00:21:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/la-paz-contara-con-una-nueva-planta-de-oxigeno-medicinal-que-preve-entrar-en-funcionamiento-en-2027/",
-   "titulo": "La Paz contará con una nueva planta de oxígeno medicinal que prevé entrar en funcionamiento en 2027",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El Ministerio de Salud y Deportes, la Universidad Mayor de San Andrés (UMSA), la Organización Panamericana de la Salud (OPS/OMS) y el Programa Mundial de Alimentos (PMA) coordinan la instalación de una nueva planta de oxígeno medicinal en predios de esa casa de estudios superiores, que se […] La entrada La Paz contará con una nueva planta de oxígeno medicinal que prevé entrar en funcionamiento en 2027 se…",
-   "fecha": "2026-12-19T00:07:18+00:00",
    "medio": "ABI"
   }
  ]
