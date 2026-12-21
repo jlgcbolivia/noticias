@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:55:26.761004+00:00",
+ "actualizado": "2026-12-21T16:54:19.656855+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,150 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 6,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tres-jueces-se-excusan-de-llevar-la-audiencia-contra-alvaro-gutierrez-senala-abogado-defensor-PF25646494",
+   "titulo": "Tres jueces se excusan de llevar la audiencia contra Álvaro Gutiérrez, señala abogado defensor",
+   "resumen": "La defensa advirtió que, si no se define la situación jurídica del magistrado en un plazo de 72 horas desde su aprehensión, corresponde su libertad",
+   "fecha": "2026-12-21T16:54:19.656855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/no-me-cierre-la-puerta-le-dice-lara-a-paz-y-advierte-que-si-no-hay-coordinacion-los-dos-podemos-irnos-NF25646579",
+   "titulo": "“No me cierre la puerta”, le dice Lara a Paz y advierte que si no hay coordinación “los dos podemos irnos”",
+   "resumen": "“La predisposición de colaborar con el presidente está, porque podemos no caernos bien los dos, pero los dos tenemos el compromiso de sacar adelante el país”...",
+   "fecha": "2026-12-21T16:54:19.656855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/sacerdote-sindicado-de-estupro-en-san-borja-llevaba-viveres-a-la-casa-de-su-victima-GF25643849",
+   "titulo": "Sacerdote sindicado de estupro en San Borja llevaba víveres a la casa de su víctima",
+   "resumen": "La denuncia fue presentada por la Defensoría de la Niñez y Adolescencia de San Borja, en coordinación con la familia de la adolescente, en contra del párroco...",
+   "fecha": "2026-12-21T16:54:19.656855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/el-golpe-no-fue-perfecto-una-camara-oculta-capto-a-los-ladrones-de-la-boda-del-ano-KF25645087",
+   "titulo": "El golpe no fue perfecto: Una cámara oculta captó a los ladrones de la “boda del año”",
+   "resumen": "Ante las nuevas evidencias, los peritos de la Policía y la Fiscalía ejecutan el “desdoblamiento” de las imágenes para identificar a las personas que perpetra...",
+   "fecha": "2026-12-21T16:54:19.656855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/investigan-muerte-de-un-mujer-que-fue-hallada-dentro-de-su-vivienda-de-la-capital-crucena-EF25646626",
+   "titulo": "Investigan muerte de un mujer que fue hallada dentro de su vivienda de la capital cruceña",
+   "resumen": "Según la información, fue un familiar de la víctima el que encontró su cuerpo por lo que alertó a la Policía. Se desconoce las circunstancias del hecho",
+   "fecha": "2026-12-21T16:54:19.656855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/alcaldia-dispone-carril-exclusivo-para-el-transporte-publico-en-la-avenida-grigota-y-refuerza-controles-por-fin-de-ano-MF25645382",
+   "titulo": "Alcaldía dispone carril exclusivo para el transporte público en la avenida Grigotá y refuerza controles por fin de año",
+   "resumen": "Tráfico y Transporte busca evitar atropellos y pide usar las cuatro paradas habilitadas entre el primer y el segundo anillo.",
+   "fecha": "2026-12-21T16:54:19.656855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/rechazan-declaraciones-de-paz-sobre-el-consumo-de-monos-y-quirquinchos",
+   "titulo": "Rechazan declaraciones de Paz sobre el consumo de monos y quirquinchos",
+   "resumen": "El vicepresidente Edmand Lara, el gobernador de Cochabamba, Leonardo Loza, y representantes del sector ambiental cuestionaron las declaraciones del presidente Rodrigo Paz, quien mencionó al mono, quirquincho y tatú entre las alternativas de consumo de alimentos disponibles en Bolivia durante la promulgación de la Ley \"Mi Bolivia Lechera\".",
+   "fecha": "2026-12-21T16:36:12+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-pide-a-paz-que-haya-incremento-salarial-el-2027-ante-la-perdida-del-valor-adquisitivo/?utm_source=rss&utm_medium=rss&utm_campaign=lara-pide-a-paz-que-haya-incremento-salarial-el-2027-ante-la-perdida-del-valor-adquisitivo",
+   "titulo": "Lara pide a Paz que haya incremento salarial el 2027 ante la pérdida del valor adquisitivo",
+   "resumen": "El vicepresidente del Estado, Edmand Lara, pidió al presidente Rodrigo Paz considerar que haya un incremento salarial 2027, debido a la pérdida del valor adquisitivo. “Tiene que haber un incremento… The post Lara pide a Paz que haya incremento salarial el 2027 ante la pérdida del valor adquisitivo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T16:31:01+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/tarija/mafias-no-podemos-ser-viables-paz-respalda-acciones-ministerio-publico_1797870627",
+   "titulo": "\"Con mafias no podemos ser viables\": Paz respalda acciones del Ministerio Público",
+   "resumen": "El presidente felicitó a José Armando Urioste por asumir la conducción del Ministerio Público y aseguró que el Ejecutivo y la Policía acompañarán las acciones contra las estructuras criminales, en medio de la polémica por la aprehensión del juez Álvaro Gutiérrez.",
+   "fecha": "2026-12-21T16:30:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/gestora-pago-del-bono-pepe-ii-llega-al-352-de-los-beneficiarios-habilitados/",
+   "titulo": "Gestora: pago del Bono PEPE II llega al 35,2% de los beneficiarios habilitados",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – El pago del programa Extraordinario de Protección y Equidad (PEPE) II llegó al 35,2% de los beneficiarios habilitados hasta este mes, informó la Gestora Pública de la Seguridad Social de Largo Plazo. La empresa explicó que, al 18 de diciembre del presente año, el Bono PEPE […] La entrada Gestora: pago del Bono PEPE II llega al 35,2% de los beneficiarios habilitados se publicó primero en ABI .",
+   "fecha": "2026-12-21T16:28:13+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/exconcejal-aprehendido-seria-jefe-sucursales-pcc-bolivia_1797870020",
+   "titulo": "Exconcejal aprehendido sería el jefe de las sucursales del PCC en Bolivia",
+   "resumen": "El investigado fue capturado en su domicilio donde se halló municiones de muy alto calibre, según confirmó la Fiscalía. El aprehendido era concejal suplente en San Matías",
+   "fecha": "2026-12-21T16:20:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/guabira-apuesta-fuerte-pelear-primeros-puestos-2027_1797869902",
+   "titulo": "Guabirá apuesta fuerte para pelear los primeros puestos en 2027",
+   "resumen": "El equipo azucarero ya sumó más de diez refuerzos y apunta a ser protagonista en la próxima temporada. La dirigencia tiene como objetivo pelear por el título y avanzar lo más lejos posible en la Copa Sudamericana.",
+   "fecha": "2026-12-21T16:18:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-32/",
+   "titulo": "TODO POR PARTES",
+   "resumen": "🎄 HOY EN TODO POR PARTES | Lunes 21 de diciembre, desde las 12:00 La Navidad tiene sus palabras, sus costumbres y también sus contradicciones. Hoy conversamos sobre aquello que cada diciembre damos por sentado. 🗣️ ENREDADOS EN LA LENGUA Con Tatiana Alvarado Teodorika, doctora en Filología. ¿Qué encierra la palabra Navidad? Un recorrido por su origen y por todo lo que fue significando con el tiempo. 💬 CONVERSACIONES DIFÍCILES Con Denisse Ampuero…",
+   "fecha": "2026-12-21T16:12:54+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/esto-sabe-centro-ninos-autismo-construira-santa-cruz_1797869473",
+   "titulo": "Esto es lo que se sabe del centro para niños con autismo que se construirá en Santa Cruz",
+   "resumen": "El centro brindará atención especializada a niños con condiciones del neurodesarrollo de hasta 14 años. El gobernador 'JP' Velasco presentó el proyecto como un “regalo para Santa Cruz” y su anuncio despertó gran expectativa en la población.",
+   "fecha": "2026-12-21T16:11:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/santa-cruz-velasco-anuncia-la-construccion-de-un-centro-publico-especializado-para-ninos-con-autismo/?utm_source=rss&utm_medium=rss&utm_campaign=santa-cruz-velasco-anuncia-la-construccion-de-un-centro-publico-especializado-para-ninos-con-autismo",
+   "titulo": "Santa Cruz: Velasco anuncia la construcción de un Centro Integral de Neurodesarrollo Infantil",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, anunció este lunes la construcción del Centro Integral de Neurodesarrollo Infantil, un espacio público especializado donde se atenderá a niños con autismo… The post Santa Cruz: Velasco anuncia la construcción de un Centro Integral de Neurodesarrollo Infantil first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T16:09:19+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-muerte-repentina-de-un-joven-multimillonario-cripto-desato-una-disputa-por-el-control-de-su-empresa-y-su-herencia/",
+   "titulo": "La muerte repentina de un joven multimillonario cripto desató una disputa por el control de su empresa y su herencia",
+   "resumen": "Sin testamento ni sucesor, Nate Allman dejó a su familia, socios e inversores enfrentados en los tribunales",
+   "fecha": "2026-12-21T16:07:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/que-buscan-empresas-jovenes-profesionales-asi-evaluan-talento-habilidades-laborales/202612211207081000801.html",
+   "titulo": "¿Qué buscan las empresas en los jóvenes profesionales? Así evalúan el talento y las habilidades laborales",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Las mallas curriculares también incorporan tecnología e inteligencia artificial de manera transversal, de modo que las competencias digitales no queden limitadas a las carreras informáticas.",
+   "fecha": "2026-12-21T16:07:08+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/alistan-simulacro-de-emergencia-sanitaria-en-el-aeropuerto-jorge-henrich-de-trinidad-para-este-martes/",
+   "titulo": "Alistan simulacro de Emergencia Sanitaria en el aeropuerto Jorge Henrich de Trinidad para este martes",
+   "resumen": "Beni, 21 de diciembre de 2026 (ABI). – Navegación Aérea y Aeropuertos Bolivianos (Naabol) informó este lunes que a las 09.00 de este martes, 22 de diciembre, se realizará el Simulacro de Emergencia Sanitaria de Importancia Nacional (Espin) en el Aeropuerto Teniente Jorge Henrich Arauz de Trinidad y la terminal aérea mantendrá sus operaciones con […] La entrada Alistan simulacro de Emergencia Sanitaria en el aeropuerto Jorge Henrich de Trinidad…",
+   "fecha": "2026-12-21T16:05:44+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/colcapirhua-trabajadores-centro-salud-canada-protestan-alcaldia-anuncia-mesa-dialogo/202612211204431000799.html",
+   "titulo": "Colcapirhua: trabajadores del Centro de Salud Canadá protestan y Alcaldía anuncia mesa de diálogo",
+   "resumen": "Desde la Municipalidad, se informó que gestionan el financiamiento de un nuevo edificio de tres pisos, con una inversión superior a los Bs 8 millones.",
+   "fecha": "2026-12-21T16:04:43+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/esta-poniendo-el-pecho-a-las-balas-paz-felicita-al-fiscal-general-interino-y-pide-expulsar-a-las-mafias-del-pais/?utm_source=rss&utm_medium=rss&utm_campaign=esta-poniendo-el-pecho-a-las-balas-paz-felicita-al-fiscal-general-interino-y-pide-expulsar-a-las-mafias-del-pais",
+   "titulo": "“Está poniendo el pecho a las balas”: Paz felicita al Fiscal General Interino y pide expulsar a las mafias del país",
+   "resumen": "En un acto desarrollado este lunes en Tarija, el presidente del Estado, Rodrigo Paz, felicitó el trabajo que realiza el fiscal general del Estado interino, Armando Urioste, y pidió trabajar… The post “Está poniendo el pecho a las balas”: Paz felicita al Fiscal General Interino y pide expulsar a las mafias del país first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T16:00:02+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/fiscalia-juez-gutierrez-debio-excusarse-para-la-audiencia-contra-anez-para-no-comprometer-la-objetividad-AF25645720",
    "titulo": "Fiscalía: Juez Gutiérrez debió excusarse para la audiencia contra Áñez “para no comprometer la objetividad”",
@@ -27,6 +167,20 @@
    "resumen": "El vocero presidencial José Luis Gálvez aseguró que el mandatario se refería a crear las condiciones para que cada institución actúe de manera correcta e ind...",
    "fecha": "2026-12-21T15:55:26.761004+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/sectores-productivos-exigen-participar-reglamentacion-ley-inversiones_1797868291",
+   "titulo": "Sectores productivos exigen participar en la reglamentación de la Ley de Inversiones",
+   "resumen": "La Cámara Nacional de Industrias (CNI) sostuvo que el decreto reglamentario debe ser preciso y no dejar espacio a susceptibilidades a los inversionistas extranjeros y nacionales",
+   "fecha": "2026-12-21T15:51:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/empresas-estatales-concentran-35-5-gasto-administracion-publica_1797868081",
+   "titulo": "Las empresas estatales concentran el 35,5% del gasto de la Administración Pública",
+   "resumen": "El proyecto del PGE 2027 contempla Bs 90.156 millones en gastos para las empresas públicas. Aunque una parte importante de sus recursos proviene de ingresos propios, el sector arrastra deudas, pérdidas y problemas de gestión que mantienen abierto el debate sobre el costo de sostener estas compañías con recursos públicos.",
+   "fecha": "2026-12-21T15:48:01+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/cran-caravana-navidena-de-la-policia-boliviana/",
@@ -489,6 +643,13 @@
    "resumen": "La Paz, 21 de diciembre de 2026 (ABI).- El suri enfrenta una compleja paradoja científica: mientras en Bolivia su conservación exige medidas urgentes, a escala internacional comparte una misma clasificación con el choique patagónico, un ave que habita en ecosistemas muy distintos. Un estudio reciente advierte que esta agrupación oculta el verdadero riesgo que atraviesan […] La entrada Urgen a proteger al suri andino como especie independiente…",
    "fecha": "2026-12-21T12:30:00+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/14-mejores-imagenes-2026_1797855821",
+   "titulo": "14 de las mejores imágenes de 2026",
+   "resumen": "Desde el operativo para sacar a Nicolás Maduro de Venezuela por parte de tropas de EE.UU. en enero hasta la victoria demócrata en las elecciones de medio término, pasando por un Mundial de fútbol, el planeta ha estado sacudido por decenas de hechos que los fotógrafos no han parado de documentar.",
+   "fecha": "2026-12-21T12:23:41+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/defensa-de-anez-dice-que-el-nuevo-caso-en-su-contra-se-basa-solo-en-fotos-y-niega-consorcio-de-jueces-GF25641135",
@@ -3352,167 +3513,6 @@
    "resumen": "La Fiscal Departamental de Cochabamba, informó que la Unidad de Análisis recibió 72 denuncias por el delito de apropiación indebida de fondos financieros, relacionadas con el vaciamiento de cuentas bancarias, entre el 1 y el 16 de diciembre de 2026. Con estos nuevos registros, la cifra asciende a 488 casos en lo que va del año. Los municipios de Cercado, Quillacollo, Sacaba y la región del Trópico concentran la mayor cantidad de denuncias.",
    "fecha": "2026-12-19T15:36:27+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-juez-anulo-la-condena-a-muerte-de-un-hombre-que-lleva-33-anos-en-el-corredor-de-la-muerte-por-el-asesinato-de-una-nina/",
-   "titulo": "Un juez anuló la condena a muerte de un hombre que lleva 33 años en el corredor de la muerte por el asesinato de una niña",
-   "resumen": "El magistrado del condado de Hamilton concluyó que la fiscalía ocultó declaraciones de testigos, informes policiales y un reporte del FBI que podría haber cambiado el veredicto de 1993",
-   "fecha": "2026-12-19T15:32:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/piloto-de-new-hampshire-afirma-estar-en-rusia-tras-dejar-una-avioneta-en-quebec/",
-   "titulo": "Piloto de New Hampshire afirma estar en Rusia tras dejar una avioneta en Quebec",
-   "resumen": "Andrew Mahn apareció en una videollamada junto al exagente John Mark Dougan, mientras el FBI aún no confirma que esté en Moscú",
-   "fecha": "2026-12-19T15:30:19+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/hallan-intacto-en-estados-unidos-un-barco-cargado-con-2000-barriles-de-polvora-hundido-en-1880-en-el-lago-superior/",
-   "titulo": "Hallan intacto en Estados Unidos un barco cargado con 2.000 barriles de pólvora hundido en 1880 en el lago Superior",
-   "resumen": "Una organización que buscaba un avión militar perdido en 1962 topó con la goleta de madera en el fondo del lago, casi 150 años después de su naufragio, con los mástiles erguidos y pintura aún visible en el casco",
-   "fecha": "2026-12-19T15:25:04+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/vocero-sobre-la-subvenci%C3%B3n-de-la-gasolina-y-el-gas-%E2%80%98podemos-estar-tranquilos-no-hay-la",
-   "titulo": "Vocero sobre la subvención de la gasolina y el gas: ‘Podemos estar tranquilos, no hay la intención de abordarlo’",
-   "resumen": "El vocero presidencial, José Luis Gálvez, aseguró que no existe una fecha ni la intención del Gobierno de abordar el retiro de la subvención a la gasolina y al gas. “Podemos decir con total y absoluta claridad que podemos estar tranquilos. Muy tranquilos”, respondió ante la consulta de medios cruceños. El vocero aseguró que el gobierno va tomando las medidas cuidando el menor impacto posible en la población, por lo que reitero, que podemos estar…",
-   "fecha": "2026-12-19T15:22:36+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/un-sistema-de-riego-de-bs-1-millon-fortalece-la-produccion-de-40-familias-de-irupana/",
-   "titulo": "Un sistema de riego de Bs 1 millón fortalece la producción de 40 familias de Irupana",
-   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – Unas 40 familias productoras de la comunidad Totoral, en el municipio paceño de Irupana, ya cuentan con un sistema de riego que mejora el acceso al agua para sus cultivos de papa, arveja, haba y hortalizas, gracias a una obra que demandó una inversión de Bs […] La entrada Un sistema de riego de Bs 1 millón fortalece la producción de 40 familias de Irupana se publicó primero en ABI .",
-   "fecha": "2026-12-19T15:02:21+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/nvidia-revelo-al-congreso-de-estados-unidos-nuevos-detalles-sobre-la-restitucion-de-jensen-huang-y-sus-charlas-con-el-equipo-de-trump/",
-   "titulo": "Nvidia reveló al Congreso de Estados Unidos nuevos detalles sobre la restitución de Jensen Huang y sus charlas con el equipo de Trump",
-   "resumen": "La compañía de procesadores envió una carta a legisladores en Washington para explicar que funcionarios federales descartaron riesgos de seguridad antes del retorno del CEO",
-   "fecha": "2026-12-19T14:52:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/marco-rubio-habilita-procesos-de-deportacion-contra-mas-de-4440-refugiados-somalies-en-eeuu/",
-   "titulo": "Marco Rubio habilitó procesos de deportación contra más de 4.440 refugiados somalíes sin Green Card en EEUU",
-   "resumen": "La determinación del secretario de Estado permite al Departamento de Seguridad Nacional avanzar contra quienes no obtuvieron la residencia permanente",
-   "fecha": "2026-12-19T14:50:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/paz-afirma-que-el-gobierno-cumplio-con-el-transporte-tras-introducir-mejoras-de-eficiencia-en-el-precio-del-diesel/",
-   "titulo": "Paz afirma que el Gobierno cumplió con el transporte tras introducir mejoras de eficiencia en el precio del diésel",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – El Gobierno cumplió con su palabra con el sector del transporte al establecer que el precio del diésel refleje las “mejoras en eficiencia” mediante la aprobación del Decreto Supremo 5792, afirmó este sábado el presidente Rodrigo Paz. “Ayer aprobamos el Decreto Supremo 5792, cumpliendo con nuestra […] La entrada Paz afirma que el Gobierno cumplió con el transporte tras introducir mejoras de eficiencia en…",
-   "fecha": "2026-12-19T14:42:34+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-dolar-se-cotiza-a-bs-1174-este-sabado-y-continua-con-su-tendencia-a-bajar-BA25618191",
-   "titulo": "El dólar se cotiza a Bs 11,74 este sábado y continúa con su tendencia a bajar",
-   "resumen": "Los datos del Banco Central informaron, a través de su página web, que la moneda estadounidense continúa bajando en nuestro país",
-   "fecha": "2026-12-19T14:41:30.369554+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/virales/en-epoca-navidena-haaland-sorprende-a-ninos-vestido-de-papa-noel-para-entregar-regalos-inolvidables-AA25617447",
-   "titulo": "En época navideña: Haaland sorprende a niños vestido de Papá Noel para entregar regalos inolvidables",
-   "resumen": "El jugador dejó por un momento el uniforme deportivo para ponerse el traje rojo de Santa Claus, repartir regalos y protagonizar emotivos encuentros con niños",
-   "fecha": "2026-12-19T14:41:30.369554+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/roger-mariaca-el-fiscal-boliviano-que-acumul%C3%B3-poder-mientras-el-narcotr%C3%A1fico-extend%C3%ADa-sus",
-   "titulo": "Roger Mariaca: el fiscal boliviano que acumuló poder mientras el narcotráfico extendía sus redes",
-   "resumen": "CONNECTAS El 23 de septiembre de 2026, Roger Mariaca, entonces fiscal general del Estado de Bolivia, recibió la Medalla al Mérito Municipal, por el servicio ciudadano profesional, una alta distinción de Santa Cruz de la Sierra, la ciudad más grande de Bolivia. Este acto público escenificaba el poder y el reconocimiento institucional que había alcanzado.",
-   "fecha": "2026-12-19T14:33:19+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/la-amazonia-beniana-recibira-us-10-millones-para-prevenir-incendios-y-recuperar-bosques/",
-   "titulo": "La amazonia beniana recibirá $us 10 millones para prevenir incendios y recuperar bosques",
-   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – La amazonia beniana contará con una inversión de hasta $us 10 millones para fortalecer la prevención de incendios forestales, recuperar ecosistemas y proteger los medios de vida de las familias de Riberalta y Guayaramerín, mediante un acuerdo de donación suscrito por el Gobierno con la Agencia […] La entrada La amazonia beniana recibirá $us 10 millones para prevenir incendios y recuperar bosques se…",
-   "fecha": "2026-12-19T14:33:09+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/frente-a-luigi-mangione-la-viuda-del-ceo-de-unitedhealthcare-dijo-que-su-familia-quedo-destrozada-y-revelo-su-ultimo-mensaje/",
-   "titulo": "Frente a Luigi Mangione, la viuda del CEO de UnitedHealthcare dijo que su familia quedó \"destrozada\" y reveló su último mensaje",
-   "resumen": "Paulette Thompson leyó su declaración entre lágrimas en el tribunal federal de Manhattan, donde el asesino de Brian Thompson recibió una condena de 35 años y cinco meses",
-   "fecha": "2026-12-19T14:33:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/soat-puede-cubrir-bs-46-mil-persona-accidentado-fallece-luego-recibir-atencion-medica/202612191024211000697.html",
-   "titulo": "SOAT puede cubrir hasta Bs 46 mil por persona si accidentado fallece luego de recibir atención médica",
-   "resumen": "El seguro contempla hasta Bs 24.000 para gastos médicos y Bs 22.000 por muerte accidental o invalidez total permanente. Las víctimas están protegidas incluso si el conductor está ebrio.",
-   "fecha": "2026-12-19T14:24:21+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/mpuestos-nacionales-actualiza-importes-tributarios-transporte-interdepartamental/202612191022361000718.html",
-   "titulo": "Impuestos Nacionales actualiza importes tributarios para el transporte interdepartamental",
-   "resumen": "El Servicio de Impuestos Nacionales (SIN) actualizó los importes del Impuesto sobre las Utilidades de las Empresas (IUE) para el transporte público interdepartamental, del Impuesto a las Salidas Aéreas al Exterior (ISAE) y de la alícuota máxima...",
-   "fecha": "2026-12-19T14:22:36+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/acpi-y-aplp-denuncian-agresiones-policiales-contra-periodistas-y-exigen-investigar",
-   "titulo": "ACPI y APLP denuncian agresiones policiales contra periodistas y exigen investigar responsabilidades",
-   "resumen": "La Asociación de Corresponsales de la Prensa Internacional (ACPI) y la Asociación de Periodistas de La Paz (APLP) denunciaron y condenaron las agresiones físicas cometidas por efectivos de la Policía Boliviana contra trabajadores de la prensa durante la cobertura de las movilizaciones de maestros rurales, registradas el viernes 18 de diciembre en la ciudad de La Paz. Según las denuncias, dos asociados de la ACPI fueron víctimas de violencia…",
-   "fecha": "2026-12-19T14:19:14+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/la-faa-evalua-dar-a-la-inteligencia-artificial-tareas-del-control-aereo/",
-   "titulo": "La FAA evalúa dar a la inteligencia artificial tareas del control aéreo",
-   "resumen": "La agencia estadounidense analiza que sistemas automatizados asuman funciones en la gestión de vuelos, aunque sostiene que los controladores humanos seguirán interviniendo y que cualquier avance dependerá de su seguridad",
-   "fecha": "2026-12-19T14:18:14+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/acusacion-formal-caso-harinas-franklin-flores-clan-rios-dos-exministros-iran-juicio/202612191015081000717.html",
-   "titulo": "Acusación formal por caso harinas: Franklin Flores, el clan Ríos y dos exministros irán a juicio",
-   "resumen": "La Fiscalía ha presentado la acusación formal por uno de los hechos de corrupción más sonados del último periodo del MAS: el caso harinas. El exdirigente panificador Rubén Ríos y familiares suyos encabezan la lista, seguidos del exgerente de...",
-   "fecha": "2026-12-19T14:15:08+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/galvez-defiende-pge-2027-asegura-gobierno-cumplio-plazos-presentacion_1797689662",
-   "titulo": "Gálvez defiende el PGE 2027 y asegura que el Gobierno cumplió los plazos de presentación",
-   "resumen": "La Asamblea Legislativa debe considerar el proyecto del Presupuesto General del Estado (PGE) dentro de los 60 días de su presentación. Si no es aprobado en ese periodo, el proyecto original presentado por el Gobierno se da por aprobado y entra en vigencia desde el 1 de enero.",
-   "fecha": "2026-12-19T14:14:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/12-anos-atrape-manos-boa-ahora-gente-todo-puerto-rico-me-pide-ayuda-cazar-serpientes_1797688920",
-   "titulo": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
-   "resumen": "Gongo tiene una afición peculiar: se ha convertido, extraoficialmente, en el cazador de serpientes de Puerto Rico",
-   "fecha": "2026-12-19T14:02:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/univida-s-amplia-agencia-santos-dumont-ambientes-renovados-atencion-personalizada_1797688885",
-   "titulo": "UNIVIDA S.A. amplía su agencia Santos Dumont con ambientes renovados y atención más personalizada",
-   "resumen": "La aseguradora amplió al doble la superficie de su agencia en Santa Cruz, incorporó una sala privada para la atención de siniestros y habilitó nuevos ambientes para clientes y trabajadores",
-   "fecha": "2026-12-19T14:01:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-fallo-judicial-prohibe-a-trump-recluir-a-migrantes-en-la-base-de-guantanamo/",
-   "titulo": "Un fallo judicial prohíbe a Trump recluir a migrantes en la base de Guantánamo",
-   "resumen": "Una jueza federal resolvió que la Casa Blanca carece de aval legal para internar a extranjeros en territorio cubano y frenó futuros traslados hacia ese enclave",
-   "fecha": "2026-12-19T13:56:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/impuestos-nacionales-actualiza-importes-tributarios-para-el-transporte-interdepartamental-y-salidas-aereas-al-exterior/",
-   "titulo": "Impuestos Nacionales actualiza importes tributarios para el transporte interdepartamental y salidas aéreas al exterior",
-   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – El Servicio de Impuestos Nacionales (SIN) actualizó los importes del Impuesto sobre las Utilidades de las Empresas (IUE) para el transporte público interdepartamental, del Impuesto a las Salidas Aéreas al Exterior (ISAE) y de la alícuota máxima del Impuesto Especial a los Hidrocarburos y sus Derivados […] La entrada Impuestos Nacionales actualiza importes tributarios para el transporte interdepartamental…",
-   "fecha": "2026-12-19T13:56:23+00:00",
-   "medio": "ABI"
   }
  ]
 }
