@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T10:06:02.075205+00:00",
+ "actualizado": "2026-12-21T10:58:30.026583+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/senado-de-eeuu-aprueba-mas-restricciones-a-exportaciones-de-chips-tras-escandalo-de-nvidia-AF25641001",
+   "titulo": "Senado de EEUU aprueba más restricciones a exportaciones de chips tras escándalo de Nvidia",
+   "resumen": "Las medidas buscan frenar la llegada de chips avanzados de IA a China, en medio de una investigación del Congreso sobre los controles de exportación del gobi...",
+   "fecha": "2026-12-21T10:58:30.026583+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/alegatos-finales-en-el-juicio-federal-contra-el-autor-de-la-masacre-racista-de-buffalo-el-jurado-podria-sentenciarlo-a-muerte/",
+   "titulo": "Alegatos finales en el juicio federal contra el autor de la masacre racista de Buffalo: el jurado podría sentenciarlo a muerte",
+   "resumen": "Payton Gendron tenía 18 años cuando abrió fuego contra 13 personas en un supermercado del oeste de Nueva York; tres sobrevivieron",
+   "fecha": "2026-12-21T10:57:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/una-empresaria-de-nueva-york-recibe-36-meses-de-carcel-por-girar-500-cheques-sin-fondos-y-dejar-a-un-banco-con-usd-19-millones-en-perdidas/",
+   "titulo": "Una empresaria de Nueva York recibe 36 meses de cárcel por girar 500 cheques sin fondos y dejar a un banco con USD 19 millones en pérdidas",
+   "resumen": "Katherine Mott-Formicola operaba 17 cuentas en dos instituciones financieras y sostuvo el esquema durante más de un año sin ser detectada",
+   "fecha": "2026-12-21T10:19:32+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/",
    "titulo": "La Cámara de Representantes de EEUU busca aprobar un paquete de nuevas restricciones a las exportaciones de chips avanzados de Nvidia",
@@ -90,6 +111,13 @@
    "resumen": "Varias familias llegaron hasta la plaza principal del barrio Las Palmas para participar de esta presentación",
    "fecha": "2026-12-21T02:58:00.896241+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/migracion-certifica-frecuentes-viajes-exterior-jueza-carla-lorena-anez_1797820809",
+   "titulo": "Migración certifica frecuentes viajes al exterior de jueza Carla Lorena Áñez",
+   "resumen": "A requerimiento de Fiscalía se certificó que registra viajes a Colombia, Panamá, Perú, Brasil y Argentina. Revelan que su exesposo tiene antecedentes por narcotráfico. La jueza estuvo casada con el hermano de John Wilson Diaz, preso en Paraguay vinculado al asesinato del fiscal Pecci",
+   "fecha": "2026-12-21T02:40:09+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eju.tv/2026/12/tcp-reclama-a-la-alp-por-dos-anos-sin-completar-magistrados/",
@@ -3483,34 +3511,6 @@
    "url": "https://unitel.bo/noticias/sociedad/el-ch-uta-busca-convertirse-en-patrimonio-de-la-humanidad-con-miras-al-carnaval-2027-DA25614124",
    "titulo": "El Ch’uta busca convertirse en Patrimonio de la Humanidad con miras al Carnaval 2027",
    "resumen": "El alcalde César Dockweiler anunció que se alistan gestiones para impulsar la declaratoria del personaje emblemático del Carnaval paceño, que ya cuenta con r...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/diputado-del-pdc-estima-que-el-nuevo-fiscal-general-sera-elegido-y-posesionado-hasta-mediados-de-febrero-de-2027-OA25613863",
-   "titulo": "Diputado del PDC estima que el nuevo Fiscal General será elegido y posesionado hasta mediados de febrero de 2027",
-   "resumen": "El diputado Manolo Rojas explicó que el proceso de selección contempla una calificación de 200 puntos, de los cuales 120 corresponden a méritos y 80 a la eva...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/mangione-condenado-a-35-anos-de-prision-por-matar-al-ejecutivo-de-aseguradora-medica-de-eeuu-BA25613772",
-   "titulo": "Mangione, condenado a 35 años de prisión por matar al ejecutivo de aseguradora médica de EEUU",
-   "resumen": "Mangione atribuyó el crimen a sus problemas crónicos de espalda y a su frustración con la industria de los seguros médicos en EEUU, cuyo funcionamiento ha si...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/luis-diaz-conduce-al-bayern-munich-a-un-triunfo-balsamico-ante-el-werder-HA25614074",
-   "titulo": "Luis Díaz conduce al Bayern Múnich a un triunfo balsámico ante el Werder",
-   "resumen": "El Bayern de Múnich se reencontró con el triunfo al superar 2-0 en casa al Werder Bremen, este viernes en el partido que abrió la 14ª jornada de la Bundesliga y que supuso el último compromiso del gigante bávaro en 2026. Después de dos derrotas consecutivas, el Bayern estaba obligado a despertar en ...",
-   "fecha": "2026-12-19T01:02:03.169289+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/la-lazio-golea-6-2-en-frosinone-y-refuerza-todavia-mas-su-liderato-GA25613885",
-   "titulo": "La Lazio golea 6-2 en Frosinone y refuerza todavía más su liderato",
-   "resumen": "La Lazio ejerció de líder en su visita al Frosinone, al que venció 6 a 2 para reforzar su primera plaza en la Serie A, este viernes en la apertura de la 16ª jornada del campeonato italiano. Gracias a este triunfo, el equipo romano se distancia con cinco puntos de ventaja sobre el segundo, el Inter d...",
    "fecha": "2026-12-19T01:02:03.169289+00:00",
    "medio": "Unitel"
   }
