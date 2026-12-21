@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T23:46:21.469285+00:00",
+ "actualizado": "2026-12-21T01:34:56.679706+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,118 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/amplian-plazo-para-la-inspeccion-tecnica-vehicular-y-fijan-la-fecha-para-aplicar-multas-DC25637712",
+   "titulo": "Amplían plazo para la Inspección Técnica Vehicular y fijan la fecha para aplicar multas",
+   "resumen": "Estaba previsto que este domingo concluya el plazo para realizar la Inspección Técnica Vehicular; sin embargo, la Policía amplió el plazo",
+   "fecha": "2026-12-21T01:34:56.679706+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tome-previsiones-pronostican-temperaturas-superiores-a-los-40-grados-en-santa-cruz-FC25636928",
+   "titulo": "Tome previsiones: pronostican temperaturas superiores a los 40 grados en Santa Cruz",
+   "resumen": "El agrometeorólogo Luis Alberto Alpire advierte que se registrarán altas temperaturas en la semana navideña. Sugiere no exponerse al sol en horarios pico e i...",
+   "fecha": "2026-12-21T01:34:56.679706+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/potosi-destruyen-82-viveros-de-marihuana-la-produccion-iba-a-ser-trasladada-a-chile-OC25637283",
+   "titulo": "Potosí: Destruyen 82 viveros de marihuana; la producción iba a ser trasladada a Chile",
+   "resumen": "El operativo se realizó en la localidad de Lagunillas, donde la Policía y las Fuerzas Armadas destruyeron los viveros con plantaciones de marihuana",
+   "fecha": "2026-12-21T01:34:56.679706+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/carlitos-tevez-dijo-adios-al-futbol-con-una-emotiva-despedida-en-la-bombonera-NC25637659",
+   "titulo": "Carlitos Tévez dijo adiós al fútbol con una emotiva despedida en La Bombonera",
+   "resumen": "El argentino Carlos Tévez tuvo un adiós soñado y emotivo para poner punto final a su carrera deportiva, llena de gloria y títulos con su partido de despedida, este domingo 20 de diciembre en la mítica Bombonera de Buenos Aires. En un duelo especial entre el equipo de leyendas de Boca Juniors y los a...",
+   "fecha": "2026-12-21T01:34:56.679706+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/bolivia-suecia-acuerdan-fortalecer-cooperacion-cierre-embajada-residente/202612202114021000781.html",
+   "titulo": "Bolivia y Suecia acuerdan fortalecer la cooperación tras el cierre de la embajada residente",
+   "resumen": "El canciller Héctor Huanca recibió en visita protocolar a la embajadora de Suecia en Bolivia, Johanna Teague, en un encuentro marcado por el cierre definitivo de la misión diplomática residente del país europeo y la proyección de una nueva etapa...",
+   "fecha": "2026-12-21T01:14:02+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/vocero-es-posible-constitucionalizar-central-ley-inversiones-agenda/202612202110261000779.html",
+   "titulo": "Vocero: Es posible constitucionalizar lo central de la Ley de Inversiones, está en agenda",
+   "resumen": "El Gobierno tiene en agenda la modificación parcial de la Constitución Política del Estado para incorporar en ella aspectos centrales de la Ley de Inversiones, como ser la prohibición de expropiación o nacionalización de la propiedad privada de...",
+   "fecha": "2026-12-21T01:10:26+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular/",
+   "titulo": "Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por incumplir esta obligación comenzarán a aplicarse desde el lunes 8 de febrero. La ampliación fue autorizada […] La entrada Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular se publicó…",
+   "fecha": "2026-12-21T01:08:36+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/amplian-inspeccion-tecnica-vehicular-pais-febrero-2027_1797814371",
+   "titulo": "Amplían la Inspección Técnica Vehicular en el país hasta febrero de 2027",
+   "resumen": "Esta jornada se observó varias filas de motorizados donde conductores aguardaban su turno para realizar dicho trámite",
+   "fecha": "2026-12-21T00:52:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/salud-activa-vigilancia-tras-confirmar-dos-casos-del-sublinaje-de-covid-19-en-el-pais/",
+   "titulo": "Salud activa vigilancia tras confirmar dos casos del sublinaje de Covid-19 en el país",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Dos casos de sublinaje de Covid-19, PJ.2.1, descendiente de Ómicron, fueron detectados en Santa Cruz y Chuquisaca. Ante este panorama, el Ministerio de Salud y Deportes activó el seguimiento de los casos y vigilancia epidemiológica. Según la Organización Mundial de la Salud (OMS), el riesgo adicional […] La entrada Salud activa vigilancia tras confirmar dos casos del sublinaje de Covid-19 en el país se…",
+   "fecha": "2026-12-21T00:43:06+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/paola-aguirre-comparte-festejo-navideno-ninos-pedro-lorenzo-cotoca_1797813273",
+   "titulo": "Paola Aguirre comparte el festejo navideño con niños de Pedro Lorenzo y Cotoca",
+   "resumen": "La vicegobernadora, Paola Aguirre, promovió el festejo navideño en dos encuentros con niños tanto en Pedro Lorenzo como en la comunidad Los Tajibos (Cotoca). Las sonrisas de los infantes y las madres de familia marcaron la jornada.",
+   "fecha": "2026-12-21T00:34:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/no-te-pagaron-el-aguinaldo-estos-son-los-pasos-para-presentar-un-reclamo/",
+   "titulo": "¿No te pagaron el aguinaldo? Estos son los pasos para presentar un reclamo",
+   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Los trabajadores que no recibieron el Aguinaldo de Navidad hasta este domingo pueden acudir al Ministerio de Trabajo para denunciar el incumplimiento y exigir el pago de este beneficio, cuyo plazo venció este 20 de diciembre, tanto para el sector público como el privado. El instructivo […] La entrada ¿No te pagaron el aguinaldo? Estos son los pasos para presentar un reclamo se publicó primero en ABI .",
+   "fecha": "2026-12-21T00:15:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/tendencias/caporales-san-simon-lleva-folklore-boliviano-desfile-navideno-hollywood/202612202009171000778.html",
+   "titulo": "Caporales San Simón lleva el folclore boliviano al desfile navideño de Hollywood",
+   "resumen": "El ritmo de los cascabeles, la fuerza de sus pasos y el colorido de sus trajes llevaron una expresión del folclore boliviano hasta Hollywood. Los Caporales San Simón Cochabamba, filial California, participaron en el tradicional desfile navideño...",
+   "fecha": "2026-12-21T00:09:17+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/calor-vuelve-protagonista-semana-navidad_1797811702",
+   "titulo": "El calor se vuelve protagonista en la semana de Navidad",
+   "resumen": "Luis Alberto Alpire proyecta un ascenso de temperaturas hasta el 25 de diciembre y anticipa lluvias para el fin de semana",
+   "fecha": "2026-12-21T00:08:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/denunciante-cuestiona-que-solo-tres-500-implicados-esten-detenidos-desfalco-fondo-indigena/202612202000301000776.html",
+   "titulo": "Denunciante cuestiona que solo tres de 500 implicados estén detenidos por el desfalco al Fondo Indígena",
+   "resumen": "El principal denunciante del caso Fondo Indígena, Rafael “Tata” Quispe, cuestionó que, después de más de una década, solo tres personas de cerca de 500 dirigentes y representantes de comunidades que habrían recibido recursos públicos en sus...",
+   "fecha": "2026-12-21T00:00:30+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/aduana-comisa-mas-bs-722000-ocho-operativos/202612201958181000775.html",
+   "titulo": "Aduana comisa más de Bs 722.000 en ocho operativos",
+   "resumen": "La Aduana Nacional ejecutó ocho operativos de control en cinco departamentos del país, en los que comisó más de 26 toneladas de mercancía extranjera sin respaldo o con irregularidades en su documentación, valorada en aproximadamente Bs...",
+   "fecha": "2026-12-20T23:58:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/autoridades-vallegrandinas-viajan-china-concretar-acuerdos-favor-sector-productivo-region_1797810907",
+   "titulo": "Autoridades vallegrandinas viajan a China para concretar acuerdos en favor del sector productivo de la región",
+   "resumen": "La delegación visitó centros de producción, plantas de tratamiento frutícola y hortalizas. Se concretaron acuerdos para la importación de maquinaria.",
+   "fecha": "2026-12-20T23:55:07+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/abogado-de-anez-denuncia-persecucion-sin-limites-y-dice-que-no-existen-las-garantias-en-los-casos-contra-jueces-BC25634849",
    "titulo": "Abogado de Áñez denuncia “persecución sin límites” y dice que “no existen las garantias” en los casos contra jueces",
@@ -3401,118 +3513,6 @@
    "resumen": "El vehículo autónomo avanzó a 24 kilómetros por hora por una zona exclusiva para peatones antes de que un testigo lo bloqueara; la policía exige a la empresa restringir el área en su software",
    "fecha": "2026-12-18T23:21:43+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797635730",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T23:15:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/silva-bolivia-tiene-oportunidad-recuperar-terreno-mercados-carbono_1797635217",
-   "titulo": "Silva: “Bolivia tiene una oportunidad de recuperar terreno en los mercados de carbono”",
-   "resumen": "Desde Fundare, de Cainco, destacan que la Ley de Financiamiento y de Bonos de Carbono establece un marco legal que no solo aborda los mercados de carbono, sino que también incorpora aspectos novedosos, como la biodiversidad y mecanismos de pago por resultados.",
-   "fecha": "2026-12-18T23:06:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/el-ch%E2%80%99uta-llegar%C3%A1-desde-coro-coro-la-paz-para-dar-inicio-las-actividades-del-carnaval",
-   "titulo": "El Ch’uta llegará desde Coro Coro a La Paz para dar inicio a las actividades del Carnaval",
-   "resumen": "El tradicional personaje del Ch’uta llegará desde el municipio de Coro Coro a la ciudad de La Paz como parte de las actividades previas al Carnaval Paceño 2027. Su arribo marcará uno de los primeros hitos de la agenda organizada por la Asociación de Comparsas del Carnaval Paceño (ACCP). El personaje llegará a través de la Línea Roja del Teleférico hasta la estación Entre Ríos, donde será recibido por representantes de la ACCP y cholitas paceñas.",
-   "fecha": "2026-12-18T23:06:49+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/no-vamos-tolerar-ningun-acto-corrupcion-urioste-defiende-investigacion-jueza-favorecio-cuatro-brasilenos_1797634335",
-   "titulo": "“No vamos a tolerar ningún acto de corrupción”, Urioste defiende investigación contra jueza que favoreció a cuatro brasileños",
-   "resumen": "José Armando Urioste sostuvo que la Fiscalía solicitó 150 días de detención preventiva para los cuatro investigados por presuntos vínculos con el PCC y que la jueza Carla Lorena Áñez los liberó sin tomar en cuenta los riesgos procesales",
-   "fecha": "2026-12-18T22:52:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/150-mujeres-en-movilidad-humana-recibir%C3%A1n-insumos-de-higiene-y-cuidado-en-regiones-fronterizas",
-   "titulo": "150 mujeres en movilidad humana recibirán insumos de higiene y cuidado en regiones fronterizas",
-   "resumen": "150 mujeres en situación de movilidad humana recibirán kits humanitarios entregados por ONU Mujeres a través de la Defensoría del Pueblo en el marco del proyecto “Redes de protección para mujeres en movilidad humana”, con el apoyo financiero del Gobierno de las Islas Baleares. Estos serán distribuidos entre las oficinas de atención defensorial ubicadas en los municipios fronterizos de Desaguadero (Bolivia–Perú) y Pisiga (Bolivia–Chile),…",
-   "fecha": "2026-12-18T22:51:02+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/cochabamba-hallan-restos-oseos-durante-trabajos-de-excavacion-de-una-obra/",
-   "titulo": "Cochabamba: hallan restos óseos durante trabajos de excavación de una obra",
-   "resumen": "Cochabamba, 18 de diciembre de 2026 (ABI).– Restos óseos humanos fueron encontrados durante trabajos de excavación y remodelación en el pasaje Ibáñez, ubicado en inmediaciones de la calle 25 de Mayo, en la ciudad de Cochabamba. El hallazgo fue realizado por un trabajador de una empresa encargada de efectuar instalaciones eléctricas, quien encontró los restos […] La entrada Cochabamba: hallan restos óseos durante trabajos de excavación de una…",
-   "fecha": "2026-12-18T22:42:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-propone-actividades-gratuitas-aprovechar-familia-fiestas-fin-ano_1797633692",
-   "titulo": "Alcaldía propone actividades gratuitas para aprovechar en familia por las fiestas de fin de año",
-   "resumen": "Las actividades se concentrarán este fin de semana con proyecciones en pantalla gigante, música, danza y color.",
-   "fecha": "2026-12-18T22:41:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/el-que-no-quiera-apostar-a-la-patria-vayase-del-pais-las-frases-de-rodrigo-paz-al-promulgar-la-ley-de-inversiones-DA25611736",
-   "titulo": "“El que no quiera apostar a la patria, váyase del país”: Las frases de Rodrigo Paz al promulgar la Ley de Inversiones",
-   "resumen": "El jefe de Estado dejó una serie de titulares al promulgar la nueva legislación que apunta a forjar una nueva relación entre el Estado y los inversores tanto...",
-   "fecha": "2026-12-18T22:41:17.039428+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/ministro-blanco-dice-que-decreto-con-modificaciones-para-el-precio-del-diesel-se-publicara-este-viernes-AA25612233",
-   "titulo": "Ministro Blanco dice que decreto con modificaciones para el precio del diésel se publicará este viernes",
-   "resumen": "Los transportistas se declararon en emergencia, a la espera de que se cumpla el compromiso acordado el 8 de diciembre",
-   "fecha": "2026-12-18T22:41:17.039428+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/eeuu-impone-sanciones-a-facilitadores-financieros-y-operadores-economicos-de-cuba-DA25612771",
-   "titulo": "EEUU impone sanciones a “facilitadores financieros y operadores económicos” de Cuba",
-   "resumen": "Cinco personas y 11 entidades relacionadas con Cuba fueron sancionadas por el gobierno de Donald Trump que las señala como responsables de la represión y de ...",
-   "fecha": "2026-12-18T22:41:17.039428+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/legisladores-de-libre-sobre-el-pge-2027-el-gobierno-va-a-buscar-aprobar-por-decreto-y-no-por-la-asamblea-BA25611415",
-   "titulo": "Legisladores de Libre sobre el PGE 2027: “El Gobierno va a buscar aprobar por decreto y no por la Asamblea”",
-   "resumen": "La devolución del proyecto del Presupuesto General del Estado (PGE) 2027 a la comisión y la falta de tratamiento en el pleno generaron cuestionamientos de le...",
-   "fecha": "2026-12-18T22:41:17.039428+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/el-rafa-nadal-open-elegido-por-la-atp-como-mejor-torneo-challenger-75-de-2026-DA25611460",
-   "titulo": "El Rafa Nadal Open, elegido por la ATP como mejor torneo Challenger 75 de 2026",
-   "resumen": "El Rafa Nadal Open by Movistar ha sido elegido por la Asociación de Tenistas Profesionales (ATP) como mejor torneo de 2026 en la categoría Challenger 75, en una temporada en la que este circuito internacional ha contado con 263 competiciones repartidas en 56 países. Los premios ATP Challenger Awards...",
-   "fecha": "2026-12-18T22:41:17.039428+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/desfile-navideno-recorrera-el-centro-de-cochabamba-con-mas-de-90-delegaciones-y-cierre-de-vias/",
-   "titulo": "Desfile Navideño recorrerá el centro de Cochabamba con más de 90 delegaciones y cierre de vías",
-   "resumen": "Cochabamba, 18 de diciembre de 2026 (ABI).– El Desfile Navideño 2026 recorrerá este viernes las principales calles del centro de Cochabamba con la participación de más de 90 delegaciones, carrozas alegóricas y personajes infantiles. La actividad está prevista para comenzar a las 19.00, mientras que el cierre de las vías del recorrido se aplicará desde […] La entrada Desfile Navideño recorrerá el centro de Cochabamba con más de 90 delegaciones y…",
-   "fecha": "2026-12-18T22:40:59+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/en-lo-que-va-de-diciembre-fiscalia-de-cochabamba-recibio-72-denuncias-por-vaciado-de-cuentas/",
-   "titulo": "En lo que va de diciembre, Fiscalía de Cochabamba recibió 72 denuncias por vaciado de cuentas",
-   "resumen": "Cochabamba, 18 de diciembre de 2026 (ABI).– Entre el 1 y el 16 de diciembre, la Unidad de Análisis del Ministerio Público de Cochabamba recibió 72 denuncias por el delito de apropiación indebida de fondos financieros, relacionadas con el vaciado de cuentas bancarias. Con estos nuevos registros, la cifra ascendió a 488 casos en lo […] La entrada En lo que va de diciembre, Fiscalía de Cochabamba recibió 72 denuncias por vaciado de cuentas se…",
-   "fecha": "2026-12-18T22:31:45+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/18/cinco-acusados-de-asesinar-a-un-joven-de-23-anos-en-florida-mientras-intentaba-escapar-del-bar-por-una-puerta-trasera-cerrada/",
-   "titulo": "Cinco acusados de asesinar a un joven de 23 años en Florida mientras intentaba escapar del bar por una puerta trasera cerrada",
-   "resumen": "Los informes de arresto del Condado de Manatee revelan amenazas dentro del Oneco Rose, un sexto hombre sin cargos y una contradicción sobre dónde murió Raquon Kelly",
-   "fecha": "2026-12-18T22:30:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797632715",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T22:25:15+00:00",
-   "medio": "El Deber"
   }
  ]
 }
