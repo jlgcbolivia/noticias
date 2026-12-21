@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:54:19.656855+00:00",
+ "actualizado": "2026-12-21T17:49:11.479855+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,150 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-se-estrella-contra-la-justicia-y-felicita-al-fiscal-interino-urioste-esta-poniendo-el-pecho-a-las-balas-PF25648430",
+   "titulo": "Paz se estrella contra la Justicia y “felicita” al fiscal interino Urioste: “Está poniendo el pecho a las balas”",
+   "resumen": "Según el presidente Rodrigo Paz, “el Ministerio Público no era para defender a los bolivianos, era para defender narcotraficantes, igualmente la Justicia”",
+   "fecha": "2026-12-21T17:49:11.479855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/trabajadores-de-aseo-en-el-alto-levantan-paro-pero-alertan-que-la-acumulacion-de-basura-es-por-falta-de-combustible-EF25647715",
+   "titulo": "Trabajadores de aseo en El Alto levantan paro, pero alertan que la acumulación de basura es por falta de combustible",
+   "resumen": "Instaron al alcalde a instalarse en una mesa de diálogo junto con la empresa para destrabar el conflicto y garantizar la continuidad del servicio",
+   "fecha": "2026-12-21T17:49:11.479855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-le-estamos-dando-duro-al-crimen-organizado-con-mafias-no-podemos-ser-viables-EF25646741",
+   "titulo": "Paz: “Le estamos dando duro al crimen organizado, con mafias no podemos ser viables”",
+   "resumen": "“Algunos me están reclamando por qué le damos tan duro”, denunció el presidente Rodrigo Paz en referencia a los operativos contra el crimen organizado",
+   "fecha": "2026-12-21T17:49:11.479855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/masterchef/quien-fue-el-mejor-equipo-que-preparo-la-cena-navidena-AC25639081",
+   "titulo": "¿Quién fue el mejor equipo que preparó la cena navideña?",
+   "resumen": "Los ganadores celebraron eufóricos al conocer el resultado.",
+   "fecha": "2026-12-21T17:49:11.479855+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-sobre-sus-dichos-de-la-justicia-el-que-quiera-entender-mal-va-a-entender-mal-respaldamos-al-sistema-judicial/?utm_source=rss&utm_medium=rss&utm_campaign=paz-sobre-sus-dichos-de-la-justicia-el-que-quiera-entender-mal-va-a-entender-mal-respaldamos-al-sistema-judicial",
+   "titulo": "Paz sobre sus dichos de la justicia: “El que quiera entender mal, va a entender mal; respaldamos al sistema judicial”",
+   "resumen": "El presidente del Estado, Rodrigo Paz, se refirió a sus polémicos dichos sobre la justicia y explicó que se refería a que desde su Gobierno, y en respaldo con la… The post Paz sobre sus dichos de la justicia: “El que quiera entender mal, va a entender mal; respaldamos al sistema judicial” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T17:45:00+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/muere-92-anos-legendario-cantante-estadounidense-frankie-valli_1797874192",
+   "titulo": "Muere a los 92 años el legendario cantante estadounidense Frankie Valli",
+   "resumen": "El artista fue mundialmente conocido por los éxitos 'Can’t Take My Eyes Off You', 'Sherry', 'Big Girls Don’t Cry' y 'Walk Like a Man', entre otros",
+   "fecha": "2026-12-21T17:29:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/puede-cambiarles-vida-otto-ritter-felicita-jp-velasco-centro-neurodesarrollo_1797874002",
+   "titulo": "“Puede cambiarles la vida”: Otto Ritter felicita a 'JP' Velasco por el centro de neurodesarrollo",
+   "resumen": "Luego de que Velasco anunciara la construcción de un Centro Integral de Neurodesarrollo Infantil para niños con autismo y otras neurodivergencias, el excandidato a la Gobernación cruceña expresó su respaldo al proyecto.",
+   "fecha": "2026-12-21T17:26:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/donald-trump-apunto-contra-los-democratas-tras-el-rechazo-en-el-senado-a-la-ley-de-defensa-dan-esperanza-a-iran/",
+   "titulo": "Donald Trump apuntó contra los demócratas tras el rechazo en el Senado a la ley de defensa: \"Dan esperanza a Irán\"",
+   "resumen": "El mandatario afirmó en Truth Social que la obstrucción causará tiempo y vidas, aunque aseguró que Estados Unidos prevalecerá y que Teherán no obtendrá armas nucleares tras la sesión nocturna",
+   "fecha": "2026-12-21T17:26:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ministerio-trabajo-admite-no-tiene-datos-pago-aguinaldo-empresas-publicas-privadas_1797873839",
+   "titulo": "Ministerio de Trabajo admite que no tiene datos sobre el pago del aguinaldo en empresas públicas y privadas",
+   "resumen": "El ministro Pablo Camacho señaló que la institución debe revisar planillas para conocer cuántas entidades cumplieron con el beneficio y cuántos trabajadores lo recibieron. Anunció un proceso de digitalización para modernizar el registro y seguimiento.",
+   "fecha": "2026-12-21T17:23:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/siete-farmacias-de-florida-pagaran-usd-113-millones-por-un-presunto-fraude-a-medicare-medicaid-y-tricare/",
+   "titulo": "Siete farmacias de Florida pagarán USD 11,3 millones por un presunto fraude a Medicare, Medicaid y TRICARE",
+   "resumen": "Las compañías alcanzaron acuerdos civiles tras acusaciones sobre sobornos ilegales destinados a conseguir recetas inválidas, informó Justicia estadounidense junto con autoridades estatales involucradas en investigación judicial",
+   "fecha": "2026-12-21T17:22:30+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/11/30/google-confirmo-que-la-gente-ya-no-busca-como-antes/",
+   "titulo": "Google confirmó que la gente ya no busca como antes",
+   "resumen": "Un documento interno muestra el próximo paso: un asistente que te conozca a fondo y haga las cosas por vos",
+   "fecha": "2026-12-21T17:18:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/destrozaron-colmena-de-abejas-en-obrajes-frente-subalcald%C3%ADa",
+   "titulo": "Destrozaron colmena de abejas en Obrajes frente a Subalcaldía",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Algunos activistas ambientales estaban en una reunión en la plaza Roma, cuando de pronto evidenciaron que estaban regados pedazos de una colmena de abejas, misma que provenía del interior del tocón de un árbol añoso. La escena se encontró frente de la subalcaldía de la zona sur, entre las calles 11 y 12 de ese barrio paceño.",
+   "fecha": "2026-12-21T17:17:55+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/choferes-dicen-estar-insatisfechos-con-la-modificacion-del-decreto-5716-porque-no-se-estabiliza-el-precio-del-diesel/?utm_source=rss&utm_medium=rss&utm_campaign=choferes-dicen-estar-insatisfechos-con-la-modificacion-del-decreto-5716-porque-no-se-estabiliza-el-precio-del-diesel",
+   "titulo": "Choferes dicen estar “insatisfechos” con la modificación del Decreto 5716 porque no se estabiliza el precio del diésel",
+   "resumen": "Víctor Tarqui, dirigente de la Confederación de Choferes de Bolivia, afirmó que su sector quedó “insatisfecho” con la modificación del Decreto 5716 debido a que no garantiza la estabilización del… The post Choferes dicen estar “insatisfechos” con la modificación del Decreto 5716 porque no se estabiliza el precio del diésel first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T17:12:11+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/diputado-critica-pge-regira-facto-cuarto-ano-consecutivo_1797873053",
+   "titulo": "Diputado critica que el PGE regirá “de facto” por cuarto año consecutivo",
+   "resumen": "El diputado José Luis Porcel cuestionó que la Asamblea Legislativa no haya concluido el tratamiento del presupuesto antes del receso de fin de año y denunció que el Gobierno dilató el debate para evitar modificaciones.",
+   "fecha": "2026-12-21T17:10:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-asegura-que-respeta-al-poder-judicial-y-pide-encarcelar-%E2%80%9Cladrones%E2%80%9D-y-%E2%80%9Cmafiosos%E2%80%9D",
+   "titulo": "Paz asegura que respeta al Poder Judicial y pide encarcelar a “ladrones” y “mafiosos”",
+   "resumen": "El presidente Rodrigo Paz se ha pronunciado sobre tras las críticas a sus declaraciones sobre la justicia. Aseguró que respeta al Poder Judicial, pero ratificó que se debe meter a la cárcel a los ladrones y mafiosos. En una entrevista con Maggy Talavera, Paz dijo el fin de semana que estaba “metiendo a la cárcel a todo el mundo”. Esas declaraciones fueron criticadas por políticos, como el diputado Carlos Alarcón, quien consideró que se insinuaba…",
+   "fecha": "2026-12-21T17:08:43+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/paz-anuncia-construccion-de-la-presa-villa-esperanza-para-mas-de-450-familias-productoras-en-san-lorenzo/",
+   "titulo": "Paz anuncia construcción de la presa Villa Esperanza para más de 450 familias productoras en San Lorenzo",
+   "resumen": "Tarija, 21 de diciembre de 2026 (ABI). – El presidente de Bolivia, Rodrigo Paz, anunció este lunes la construcción de la presa Villa Esperanza que beneficiará a más de 450 familias productoras en el municipio de San Lorenzo, ubicado en el departamento de Tarija. “Ahora, como Presidente, estamos volviendo con obras que van a transformar […] La entrada Paz anuncia construcción de la presa Villa Esperanza para más de 450 familias productoras en San…",
+   "fecha": "2026-12-21T17:05:48+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/pareja-de-michigan-condenada-por-robar-mas-de-100-identidades-y-desviar-usd-19-millones-en-ayudas-federales-por-el-covid/",
+   "titulo": "Pareja de Michigan condenada por robar más de 100 identidades y desviar USD 1,9 millones en ayudas federales por el COVID",
+   "resumen": "Michael Davis y Rachelle Pritchard enfrentan cargos de fraude electrónico, robo de identidad agravado y conspiración tras un esquema que generó pérdidas por USD 2,9 millones",
+   "fecha": "2026-12-21T17:01:24+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/seis-leyes-entran-en-vigor-en-florida-el-1-de-enero-como-afectan-a-votantes-usuarios-de-criptomonedas-y-a-quienes-pagan-tramites-publicos/",
+   "titulo": "Seis leyes entran en vigor en Florida el 1 de enero: cómo afectan a votantes, usuarios de criptomonedas y a quienes pagan trámites públicos",
+   "resumen": "Las disposiciones afectarán a municipios, promotores, firmas de activos digitales y electores, con obligaciones sobre inclusión, presupuestos, cajeros de criptomonedas y cobros electrónico",
+   "fecha": "2026-12-21T17:00:46+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/oriente-guabira-nacional-potosi-aurora-cruces-bolivianos-sudamericana-2027/202612211256561000803.html",
+   "titulo": "Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027",
+   "resumen": "Guabirá-Oriente Petrolero y Nacional Potosí-Aurora son las llaves bolivianas de la primera fase de la Copa Sudamericana 2027, sorteada este jueves en Luque (Paraguay). Los partidos de ida se jugarán del 2 al 4 de marzo y las revanchas, del 9...",
+   "fecha": "2026-12-21T16:56:56+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/trump-acuso-a-los-democratas-de-ayudar-a-iran-tras-el-fracaso-de-la-ley-anual-de-defensa/",
+   "titulo": "Trump acusó a los demócratas de ayudar a Irán tras el fracaso de la ley anual de Defensa",
+   "resumen": "Los senadores no reunieron los 60 votos necesarios para avanzar con el proyecto, trabado por una cláusula que limitaba las operaciones ofensivas contra Teherán. La tarea pasará a la nueva Cámara, que asume en enero",
+   "fecha": "2026-12-21T16:55:02+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/tres-jueces-se-excusan-de-llevar-la-audiencia-contra-alvaro-gutierrez-senala-abogado-defensor-PF25646494",
    "titulo": "Tres jueces se excusan de llevar la audiencia contra Álvaro Gutiérrez, señala abogado defensor",
@@ -55,6 +195,27 @@
    "resumen": "Tráfico y Transporte busca evitar atropellos y pide usar las cuatro paradas habilitadas entre el primer y el segundo anillo.",
    "fecha": "2026-12-21T16:54:19.656855+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/tragedia-peru-presidenta-keiko-fujimori-ausentara-encuentro-fronterizo-bolivia_1797871714",
+   "titulo": "Por tragedia en Perú, la presidenta Keiko Fujimori se ausentará del encuentro fronterizo con Bolivia",
+   "resumen": "Rodrigo Paz confirmó que la mandataria peruana no viajará a Pando tras el desastre que golpeó a Huancavelica. Sin embargo, la reunión seguirá adelante con autoridades de ambos países.",
+   "fecha": "2026-12-21T16:48:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/joaquin-monasterio-toma-riendas-real-tomayapo_1797871508",
+   "titulo": "Joaquín Monasterio toma las riendas de Real Tomayapo",
+   "resumen": "El entrenador volverá a dirigir tras su salida de Guabirá en marzo y asumirá el desafío de llevar al equipo tarijeño a los primeros puestos. Claudio Chacior y Rodrigo Figueroa lo acompañarán en el cuerpo técnico.",
+   "fecha": "2026-12-21T16:45:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/tarija/paz-apuesta-presa-villa-esperanza-ampliar-produccion-agricola-tarija_1797871446",
+   "titulo": "Paz apuesta a la presa Villa Esperanza para ampliar la producción agrícola en Tarija",
+   "resumen": "El presidente afirmó que el proyecto demandará una inversión de Bs 81 millones y permitirá garantizar agua para la producción y generar empleo en San Lorenzo. Comparó su impacto potencial con el de la represa San Jacinto en el Valle Central.",
+   "fecha": "2026-12-21T16:44:06+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/nacional/rechazan-declaraciones-de-paz-sobre-el-consumo-de-monos-y-quirquinchos",
@@ -3352,167 +3513,6 @@
    "resumen": "Los cuatro encuentros mantenidos este año entre ambos -en Pekín, Washington, Shenzhen y Miami- han servido para sentar las bases de lo que los dos Gobiernos llaman una relación de \"estabilidad estratégica\", pese a sus discrepancias en seguridad y tecnología",
    "fecha": "2026-12-19T17:10:54+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/paz-remite-al-legislativo-proyecto-de-ley-para-que-el-regimen-agropecuario-unificado-pase-a-gobernaciones/",
-   "titulo": "Paz remite al Legislativo proyecto de ley para que el Régimen Agropecuario Unificado pase a gobernaciones",
-   "resumen": "Santa Cruz, 19 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz informó este sábado que se remitió a la Asamblea Legislativa Plurinacional un proyecto de ley para que el Régimen Agropecuario Unificado (RAU) pueda pasar a dominio de las gobernaciones. En una entrevista con la periodista Maggy Talavera, en Santa Cruz de la […] La entrada Paz remite al Legislativo proyecto de ley para que el Régimen Agropecuario Unificado pase a…",
-   "fecha": "2026-12-19T17:02:49+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/bolivia-articula-acciones-para-reducir-el-uso-de-mercurio-en-la-mineria-aurifera/",
-   "titulo": "Bolivia articula acciones para reducir el uso de mercurio en la minería aurífera",
-   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – Bolivia busca reducir progresivamente el uso de mercurio en la minería aurífera artesanal y de pequeña escala mediante la coordinación entre instituciones de medio ambiente, minería y salud, además de organismos de cooperación. El Viceministerio de Medio Ambiente, Cambio Climático, Desarrollo Forestal y Biodiversidad informó que, […] La entrada Bolivia articula acciones para reducir el uso de mercurio en…",
-   "fecha": "2026-12-19T17:00:45+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/vocero-galvez-no-se-puede-empezar-el-ano-sin-presupuesto-y-la-constitucion-preve-su-aplicacion-desde-el-1-de-enero-MA25619306",
-   "titulo": "Vocero Gálvez: No se puede empezar el año sin presupuesto y la Constitución prevé su aplicación desde el 1 de enero",
-   "resumen": "El vocero presidencial aseguró que el Ejecutivo cumplió los plazos y que, si la Asamblea no aprueba el presupuesto, la Constitución prevé su “aplicación dire...",
-   "fecha": "2026-12-19T16:43:57.946983+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/es-la-respuesta-al-compromiso-asumido-con-los-transportistas-dice-vocero-sobre-modificacion-en-el-ds-5716-JA25618616",
-   "titulo": "“Es la respuesta al compromiso asumido con los transportistas”, dice vocero sobre modificación en el DS 5716",
-   "resumen": "José Luis Gálvez informó desde Santa Cruz ante cualquier movilidad en costos de transporte, almacenaje y demás, se activa el ajuste en función del informe se...",
-   "fecha": "2026-12-19T16:43:57.946983+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/farandula/angela-aguilar-y-christian-nodal-estrenan-su-primer-vlog-navideno-OA25618116",
-   "titulo": "Ángela Aguilar y Christian Nodal estrenan su primer vlog navideño",
-   "resumen": "La pareja compartió un video en su cuenta de Instagram, donde mostró cómo preparó una tradicional bebida mexicana para las fiestas de fin de año",
-   "fecha": "2026-12-19T16:43:57.946983+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/instalan-audiencia-jueza-carla-lorena-anez-3-horas-media-retraso_1797698475",
-   "titulo": "Instalan audiencia en contra de la jueza Carla Lorena Áñez con 3 horas y media de retraso",
-   "resumen": "La jueza es investigada por presunto prevaricato, resoluciones contrarias a la Constitución y otros delitos. El Ministerio Público solicita su detención preventiva por 180 días en la cárcel de Palmasola",
-   "fecha": "2026-12-19T16:41:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/este-sera-el-dia-mas-corto-del-ano-que-ocurre-durante-el-solsticio-de-invierno-y-cuando-comenzaran-a-alargarse-las-jornadas/",
-   "titulo": "Este será el día más corto del año: qué ocurre durante el solsticio de invierno y cuándo comenzarán a alargarse las jornadas",
-   "resumen": "El fenómeno astronómico marcará el inicio de la estación más fría en el hemisferio norte y dejará atrás el período de mayor oscuridad",
-   "fecha": "2026-12-19T16:41:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/como-un-fertilizante-promovido-por-el-gobierno-contamino-de-forma-permanente-los-campos-y-los-alimentos-de-estados-unidos/",
-   "titulo": "Cómo un programa del gobierno contaminó de forma permanente los campos y los alimentos de Estados Unidos",
-   "resumen": "Una investigación revela qué hay detrás de los lodos cloacales que el gobierno federal distribuyó durante décadas en tierras agrícolas de todo el país",
-   "fecha": "2026-12-19T16:40:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/guabira-sigue-sumando-refuerzos-temporada-2027_1797698202",
-   "titulo": "Guabirá sigue sumando refuerzos para la temporada 2027",
-   "resumen": "Esdras Mendoza, Diego Caballero y el brasileño Matheus Alves son parte de los movimientos del equipo montereño, que continúa reforzándose para afrontar los torneos nacionales y la Copa Sudamericana.",
-   "fecha": "2026-12-19T16:36:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/supuesto-reo-palmasola-revela-red-estafas-digitales-hice-casi-4-millones-medio/202612191231271000721.html",
-   "titulo": "Supuesto reo desde Palmasola revela red de estafas digitales: “Yo hice casi 4 millones y medio”",
-   "resumen": "Un supuesto privado de libertad del penal de Palmasola, en Santa Cruz, afirmó formar parte de una red dedicada a las estafas digitales y reveló cómo habrían operado para sustraer sumas millonarias a través de aplicaciones bancarias y cuentas de...",
-   "fecha": "2026-12-19T16:31:27+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/vocero-subvencion-gasolina-gas-podemos-estar-tranquilos-intencion-abordarlo/202612191227101000719.html",
-   "titulo": "Vocero sobre la subvención de la gasolina y el gas: ‘Podemos estar tranquilos, no hay la intención de abordarlo’",
-   "resumen": "El vocero presidencial, José Luis Gálvez, aseguró que no existe una fecha ni la intención del Gobierno de abordar el retiro de la subvención a la gasolina y al gas. “Podemos decir con total y absoluta claridad que podemos estar tranquilos. Muy...",
-   "fecha": "2026-12-19T16:27:10+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/lluvias-municipio-posterga-minga-limpieza-destruccion-criaderos-distrito-10_1797697419",
-   "titulo": "Por las lluvias, el municipio posterga la minga de limpieza y destrucción de criaderos en el Distrito 10",
-   "resumen": "Las condiciones adversas del clima, llevó a las autoridades a reprogramar la actividad, aunque la nueva fecha será definida en los próximos días. Santa Cruz registra 8.500 casos de chikungunya confirmados y 14 casos de dengue",
-   "fecha": "2026-12-19T16:23:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/cumplimos-el-compromiso-con-las-gobernaciones-paz-anuncia-promulgacion-de-ley-para-bono-de-vacunacion-y-prediarios/",
-   "titulo": "“Cumplimos el compromiso con las gobernaciones”: Paz anuncia promulgación de ley para bono de vacunación y prediarios",
-   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz anunció que promulgará la ley que autoriza la transferencia de más de Bs 211 millones a las gobernaciones para cubrir el Bono de Vacunación, los prediarios y los gastos de funcionamiento del régimen penitenciario, luego de que la Asamblea Legislativa sancionara la […] La entrada “Cumplimos el compromiso con las gobernaciones”: Paz anuncia promulgación de ley para bono de…",
-   "fecha": "2026-12-19T16:18:39+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/un-juez-concedio-fianza-de-usd-100000-al-acusado-de-la-muerte-de-una-nina-de-3-anos-en-una-guarderia-de-florida/",
-   "titulo": "Un juez concedió fianza de USD 100.000 al acusado de la muerte de una niña de 3 años en una guardería de Florida",
-   "resumen": "Kevens Oreste seguirá bajo arresto domiciliario, con restricciones de contacto con menores, mientras la justicia analiza si su conducta constituyó negligencia criminal",
-   "fecha": "2026-12-19T16:13:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/laliga-homenajea-simeone-record-historico-atletico_1797696731",
-   "titulo": "LaLiga homenajea a Simeone por su récord histórico en el Atlético",
-   "resumen": "LaLiga ha mostrado su reconocimiento al entrenador del Atlético de Madrid, el argentino Diego Pablo Simeone, por su reciente récord de victorias en esa competición.",
-   "fecha": "2026-12-19T16:12:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/tras-52-anos-identifican-a-una-victima-del-asesino-serial-gerald-stano-en-florida-su-hijo-supo-que-ella-no-lo-abandono/",
-   "titulo": "Tras 52 años, identifican a una víctima del asesino serial Gerald Stano en Florida: su hijo supo que ella no lo abandonó",
-   "resumen": "ADN de familiares y genealogía genética permitieron ponerle nombre a la mujer hallada muerta en Seminole County en 1974; sus restos vuelven ahora a casa",
-   "fecha": "2026-12-19T16:03:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/de-una-arcilla-ancestral-a-mas-de-140-productos-la-innovacion-de-una-emprendedora-de-la-umsa/",
-   "titulo": "De una arcilla ancestral a más de 140 productos: la innovación de una emprendedora de la UMSA",
-   "resumen": "La Paz, 19 de diciembre de 2026 (ABI). – La phasa, una arcilla ancestral que se comercializa en los mercados bolivianos para consumo humano, encontró nuevas aplicaciones en jabones, cremas, desodorantes y productos de medicina natural. Detrás de esta transformación está Wilma Ticona, emprendedora de la Universidad Mayor de San Andrés (UMSA), quien desarrolló más […] La entrada De una arcilla ancestral a más de 140 productos: la innovación de una…",
-   "fecha": "2026-12-19T16:00:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/brigada-crucena-busca-impulsar-eliminacion-impuesto-grandes-fortunas-febrero_1797695945",
-   "titulo": "Brigada cruceña busca impulsar la eliminación del Impuesto a las Grandes Fortunas hasta febrero",
-   "resumen": "Inicialmente la eliminación del IGF estaba contemplada como una disposición transitoria dentro del proyecto de la Ley de Inversiones, pero se retiró.",
-   "fecha": "2026-12-19T15:59:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/deporte/conmebol-prepara-cambios-hist%C3%B3ricos-para-las-eliminatorias",
-   "titulo": "CONMEBOL prepara cambios históricos para las Eliminatorias",
-   "resumen": "El tradicional formato de \"todos contra todos\", en Sudamérica tiene los días contados de cara a la Copa del Mundo 2030. La Confederación Sudamericana de Fútbol (CONMEBOL), analiza una reestructuración profunda de su proceso clasificatorio, con la creación de una Liga de Naciones Sudamericana como principal alternativa para mantener la competitividad y el atractivo comercial del continente.",
-   "fecha": "2026-12-19T15:56:41+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/convierten-en-sucre-el-primer-micro-de-transporte-publico-de-diesel-a-gnv/",
-   "titulo": "Convierten en Sucre el primer micro de transporte público de diésel a GNV",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – Un primer micro de transporte público que funcionaba con diésel fue convertido a gas natural vehicular (GNV) en Sucre por la Entidad Ejecutora de Renovación Vehicular Patria (EERV-Patria). Entre el 24 de septiembre y finales de noviembre, se convirtieron 2.182 motorizados en el país. “La transformación […] La entrada Convierten en Sucre el primer micro de transporte público de diésel a GNV se publicó…",
-   "fecha": "2026-12-19T15:51:28+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/arrestos-por-la-muerte-de-carey-vinson-tres-acusados-de-mentirle-a-la-policia-y-uno-de-ocultar-el-arma/",
-   "titulo": "Arrestos por la muerte de Carey Vinson: tres acusados de mentirle a la policía y uno de ocultar el arma",
-   "resumen": "Ninguno está acusado aún por el disparo mortal. La FDLE y el FBI revisan ahora la investigación del sheriff, que días antes había cerrado el caso por falta de pruebas",
-   "fecha": "2026-12-19T15:49:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/policias-realizan-operativos-por-diferentes-zonas-de-san-matias-en-busca-de-los-sicarios-que-asesinaron-a-tres-personas-IA25618770",
-   "titulo": "Policías realizan operativos por diferentes zonas de San Matías en busca de los sicarios que asesinaron a tres personas",
-   "resumen": "Unidades especializadas de la Policía están desplazadas por distintos sectores de este municipio cruceño en busca de los responsables de las muertes de tres ...",
-   "fecha": "2026-12-19T15:39:59.076200+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/cochabamba-registra-488-denuncias-por-apropiaci%C3%B3n-indebida-de-fondos-bancarios-72",
-   "titulo": "Cochabamba registra 488 denuncias por apropiación indebida de fondos bancarios; 72 corresponden a diciembre",
-   "resumen": "La Fiscal Departamental de Cochabamba, informó que la Unidad de Análisis recibió 72 denuncias por el delito de apropiación indebida de fondos financieros, relacionadas con el vaciamiento de cuentas bancarias, entre el 1 y el 16 de diciembre de 2026. Con estos nuevos registros, la cifra asciende a 488 casos en lo que va del año. Los municipios de Cercado, Quillacollo, Sacaba y la región del Trópico concentran la mayor cantidad de denuncias.",
-   "fecha": "2026-12-19T15:36:27+00:00",
-   "medio": "Erbol"
   }
  ]
 }
