@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T11:53:03.335230+00:00",
+ "actualizado": "2026-12-21T13:07:47.840452+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,132 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/gobierno-niega-injerencia-en-el-caso-de-los-jueces-la-justicia-debe-ser-independiente-tambien-de-las-estructuras-criminales-BF25642322",
+   "titulo": "Gobierno niega injerencia en el caso de los jueces: “La justicia debe ser independiente también de las estructuras criminales”",
+   "resumen": "El vocero presidencial aseguró que el Ejecutivo no interfirió en las aprehensiones de Áñez y Gutiérrez y que el Gobierno solo crea las condiciones para que e...",
+   "fecha": "2026-12-21T13:07:47.840452+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/meter-a-la-carcel-a-todos-galvez-dice-que-paz-se-refiere-a-dar-condiciones-a-la-justicia-y-la-fiscalia-para-que-cumplan-su-funcion-GF25643072",
+   "titulo": "“Meter a la cárcel a todos”: Gálvez dice que Paz se refiere a dar condiciones a la Justicia y la Fiscalía para que cumplan su función",
+   "resumen": "José Luis Gálvez negó que el Ejecutivo haya interferido en la aprehensión de los jueces Carla Lorena Áñez y Álvaro Gutiérrez y aseguró que el Gobierno solo c...",
+   "fecha": "2026-12-21T13:07:47.840452+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/no-te-pagaron-el-aguinaldo-se-reemplaza-por-canastones-estas-son-las-claves-para-presentar-el-reclamo-CF25643166",
+   "titulo": "¿No te pagaron el aguinaldo? ¿Se reemplaza por canastones? Estas son las claves para presentar el reclamo",
+   "resumen": "El plazo para el pago del aguinaldo feneció el 20 de diciembre. Hay sanciones estipuladas para quienes no hubieran cumplido",
+   "fecha": "2026-12-21T13:07:47.840452+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/conflicto-por-deudas-y-el-diesel-entre-la-alcaldia-y-la-empresa-de-aseo-deja-a-la-ciudad-de-el-alto-llena-de-basura-CF25641524",
+   "titulo": "Conflicto por deudas y el diésel entre la Alcaldía y la empresa de aseo deja a la ciudad de El Alto llena de basura",
+   "resumen": "Este lunes, la secretaria de Agua, Saneamiento, Gestión Ambiental y Riesgos, Nayra Flores, indicó a UNITEL que ya dialogan con la empresa y se espera la norm...",
+   "fecha": "2026-12-21T13:07:47.840452+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/el-ch-uta-marca-el-inicio-del-carnaval-paceno-2027-y-anuncia-una-agenda-llena-de-actividades-DF25643189",
+   "titulo": "El Ch’uta marca el inicio del Carnaval paceño 2027 y anuncia una agenda llena de actividades",
+   "resumen": "Con música, serpentinas y la participación de fraternidades, La Paz dio inicio a las actividades del Carnaval paceño 2027",
+   "fecha": "2026-12-21T13:07:47.840452+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/misterioso-objeto-luminoso-sorprende-en-el-cielo-boliviano-y-genera-preguntas-en-redes-sociales-GF25643674",
+   "titulo": "Misterioso objeto luminoso sorprende en el cielo boliviano y genera preguntas en redes sociales",
+   "resumen": "Internautas señalan que podría tratarse de un cohete chino, aunque su origen aún no fue confirmado",
+   "fecha": "2026-12-21T13:07:47.840452+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/insolito/insolito-un-papa-noel-navega-rodeado-de-caimanes-en-un-parque-de-reptiles-LC25633282",
+   "titulo": "¡Insólito! Un Papá Noel navega rodeado de caimanes en un parque de reptiles",
+   "resumen": "Un entrenador sorprendió a los visitantes al recorrer en una lancha en medio de caimanes sumergido en el agua",
+   "fecha": "2026-12-21T13:07:47.840452+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/florentin-estuvo-carpeta-blooming-aunque-exigencias-complicaron-todo_1797857951",
+   "titulo": "Florentín estuvo en carpeta de Blooming, aunque sus exigencias complicaron todo",
+   "resumen": "Un sector de la dirigencia celeste veía con buenos ojos la posibilidad de contratar al entrenador paraguayo, que viene de dirigir a Oriente Petrolero. Sin embargo, sus pretensiones económicas y las condiciones planteadas para firmar habrían complicado las negociaciones.",
+   "fecha": "2026-12-21T12:59:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/diaz-delantera-blooming-espera-definir-nuevo-dt-este-lunes_1797857610",
+   "titulo": "Con Díaz en la delantera, Blooming espera definir a su nuevo DT este lunes",
+   "resumen": "El entrenador argentino Cristian Díaz es el principal candidato para asumir las riendas del primer plantel celeste. Las negociaciones están avanzadas y la dirigencia espera cerrar los últimos detalles para oficializar su contratación durante esta jornada.",
+   "fecha": "2026-12-21T12:53:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/pagaron-aguinaldo-son-pasos-presentar-reclamo/202612210852421000786.html",
+   "titulo": "¿No te pagaron el aguinaldo? Estos son los pasos para presentar un reclamo",
+   "resumen": "Los trabajadores que no recibieron el Aguinaldo de Navidad hasta este domingo 20 de diciembre pueden acudir al Ministerio de Trabajo para denunciar el incumplimiento y exigir el pago de este beneficio, cuyo plazo venció este 20 de diciembre,...",
+   "fecha": "2026-12-21T12:52:42+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/sin-grabadora-de-datos-y-sin-causa-confirmada-el-abogado-de-la-familia-fallecida-en-el-learjet-de-palm-beach-prepara-una-demanda-triste-e-inaceptable/",
+   "titulo": "Sin grabadora de datos y sin causa confirmada, el abogado de la familia fallecida en el Learjet de Palm Beach prepara una demanda: \"Triste e inaceptable\"",
+   "resumen": "El avión cayó sobre una calle residencial de Florida con nueve personas a bordo, incluidos dos niños de dos y cuatro años",
+   "fecha": "2026-12-21T12:52:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/21/cuba-registro-en-2026-el-mayor-ciclo-de-protestas-de-su-historia-apagones-arrestos-y-represion-en-las-carceles/",
+   "titulo": "Cuba registró en 2026 el mayor ciclo de protestas de su historia: apagones, arrestos y represión en las cárceles",
+   "resumen": "Las manifestaciones se extendieron durante meses por al menos 10 provincias. Una investigadora de ACLED analiza cómo el Estado respondió con detenciones arbitrarias y agresiones que dejaron siete muertos en una prisión de Ciego de Ávila",
+   "fecha": "2026-12-21T12:51:39+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/detectan-sublinaje-covid-19-dos-departamentos-bolivia-sabe_1797857373",
+   "titulo": "Detectan un sublinaje de Covid-19 en dos departamentos de Bolivia: ¿qué se sabe?",
+   "resumen": "El Ministerio de Salud confirmó un caso en Santa Cruz y otro en Chuquisaca. El sublinaje desciende de Ómicron y, según la OMS, representa un riesgo adicional bajo para la salud pública.",
+   "fecha": "2026-12-21T12:49:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/arbitraje-2026-falencias-prevision_1797857002",
+   "titulo": "Arbitraje 2026 falencias en la previsión",
+   "resumen": "Juan Carlos Lugones, asesor de la Conmebol, hace un diagnóstico del trabajo de los jueces en el año que se va. Concluye que la primera responsabilidad es de la Comisión de Árbitros",
+   "fecha": "2026-12-21T12:43:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/bolivia-en-la-oea-y-en-el-contexto-regional/",
+   "titulo": "BOLIVIA EN LA OEA Y EN EL CONTEXTO REGIONAL",
+   "resumen": "🟣 Este lunes 21 de diciembre en Sin Maquillaje con Mery Vaca: BOLIVIA EN LA OEA Y EN EL CONTEXTO REGIONAL Fue un exiliado boliviano durante 17 años en EEUU. Hoy regresa a aquel país, pero como embajador de Bolivia ante la OEA. Hablaremos con Guido Añez Moscoso, expresidente de la Cámara de Diputados, exministro.... ¿Qué papel puede jugar Bolivia en el contexto regional, donde todavía persisten dictaduras como la de Nicaragua o la de Cuba? Y…",
+   "fecha": "2026-12-21T12:37:21+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/beni/candidato-alcalde-reyes-fallece-accidente-vehicular-otras-tres-personas-resultan-heridas_1797856504",
+   "titulo": "Candidato a alcalde de Reyes fallece en un accidente vehicular y otras tres personas resultan heridas",
+   "resumen": "La tragedia se registró la noche del domingo, a 10 minutos de la zona urbana de Reyes. El accidente dejó como saldo un fallecido y tres heridos",
+   "fecha": "2026-12-21T12:35:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-pide-organo-judicial-evaluar-actuacion-jueces-caso-gutierrez_1797856408",
+   "titulo": "Gobierno pide al Órgano Judicial evaluar la actuación de los jueces en el caso Gutiérrez",
+   "resumen": "El vocero presidencial sostuvo que los mecanismos internos de la Justicia deben determinar si los administradores judiciales actuaron correctamente. También pidió a fiscales y jueces acompañar la lucha contra las estructuras criminales.",
+   "fecha": "2026-12-21T12:33:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/urgen-a-proteger-al-suri-andino-como-especie-independiente-antes-de-un-dano-irreversible/",
+   "titulo": "Urgen a proteger al suri andino como especie independiente antes de un daño irreversible",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).- El suri enfrenta una compleja paradoja científica: mientras en Bolivia su conservación exige medidas urgentes, a escala internacional comparte una misma clasificación con el choique patagónico, un ave que habita en ecosistemas muy distintos. Un estudio reciente advierte que esta agrupación oculta el verdadero riesgo que atraviesan […] La entrada Urgen a proteger al suri andino como especie independiente…",
+   "fecha": "2026-12-21T12:30:00+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/defensa-de-anez-dice-que-el-nuevo-caso-en-su-contra-se-basa-solo-en-fotos-y-niega-consorcio-de-jueces-GF25641135",
    "titulo": "Defensa de Áñez dice que el nuevo caso en su contra se basa solo en fotos y niega consorcio de jueces",
@@ -52,8 +178,22 @@
   {
    "url": "https://eldeber.com.bo/pais/suecia-cierra-embajada-bolivia-busca-mantener-cooperacion-2027_1797853529",
    "titulo": "Suecia cierra su embajada en Bolivia, pero busca mantener la cooperación hasta 2027",
-   "resumen": "La representación sueca funcionará desde Lima, mientras tanto Bolivia como Suecia expresaron su voluntad de continuar proyectos ambientales, comerciales y energéticos.",
+   "resumen": "La representación sueca funcionará desde Lima, mientras tanto, Bolivia como Suecia expresaron su voluntad de continuar proyectos ambientales, comerciales y energéticos.",
    "fecha": "2026-12-21T11:46:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/diputados-potosinos-observan-falta-de-socializaci%C3%B3n-en-el-pacto-de-los-salares",
+   "titulo": "Diputados potosinos observan falta de socialización en el Pacto de los Salares",
+   "resumen": "Diputados de Potosí cuestionaron la falta de socialización y consenso en torno al denominado Pacto de los Salares, firmado por el presidente Rodrigo Paz y algunas autoridades locales este mes en la isla Incahuasi, y advirtieron que cualquier acuerdo sobre la explotación de los recursos evaporíticos debe contar con la participación de las representantes municipales, departamentales y organizaciones de la región.",
+   "fecha": "2026-12-21T11:32:02+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/familia-lleva-usando-mismo-arbol-navidad-116-anos_1797851758",
+   "titulo": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+   "resumen": "El Titanic todavía estaba en construcción cuando su familia lo compró en Jenners, una famosa tienda por departamento en Edimburgo, la capital escocesa.",
+   "fecha": "2026-12-21T11:15:58+00:00",
    "medio": "El Deber"
   },
   {
@@ -79,10 +219,17 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/",
-   "titulo": "La Cámara de Representantes de EEUU busca aprobar un paquete de nuevas restricciones a las exportaciones de chips avanzados de Nvidia",
+   "titulo": "La Cámara de Representantes de EEUU busca aprobar nuevas restricciones a las exportaciones de chips de Nvidia",
    "resumen": "Las medidas, cuya votación está prevista para este lunes, cuentan con respaldo bipartidista y buscan frenar la llegada de chips avanzados de IA a China, en medio de una investigación del Congreso sobre los controles de exportación del gobierno de Trump y del escándalo que involucra al CEO de la compañía, Jensen Huang",
    "fecha": "2026-12-21T06:15:56+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/influencers-recomiendan-viajar-burkina-faso-uno-paises-pobres-peligrosos-africa-no-cuentan_1797828478",
+   "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
+   "resumen": "En YouTube se acumulan ya horas de videos grabados en las calles de Uagadugú por Afam, Mena y otros creadores de contenido que aseguran estar gratamente sorprendidos por lo que encuentran.",
+   "fecha": "2026-12-21T04:47:58+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/sociedad/la-rebaja-del-diesel-no-llega-a-los-mercados-los-alimentos-siguen-caros-dicen-comerciantes-EC25638279",
@@ -1933,6 +2080,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-viernes-18-de-diciembre-de-2026%f0%9f%94%b4-2/",
+   "titulo": "🔴 EN VIVO: Viernes 18 de Diciembre de 2026🔴",
+   "resumen": "🔴 EN VIVO: Viernes 18 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera",
+   "fecha": "2026-12-19T23:37:22+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/defensa-de-anez-denuncia-abuso-tras-la-aprehension-del-juez-que-la-libero-se-intimida-a-toda-la-judicatura-FD25624735",
    "titulo": "Defensa de Áñez denuncia “abuso” tras la aprehensión del juez que la liberó: “Se intimida a toda la judicatura”",
    "resumen": "El abogado Jorge Valda confirmó que la jueza Carla Lorena Áñez enfrentará el proceso en libertad, pero advirtió que detener al juez Álvaro Gutiérrez por “res...",
@@ -3359,160 +3513,6 @@
    "resumen": "Como otra novedad está la inclusión de los cubanos residentes en el exterior como inversionistas extranjeros, quienes podrán beneficiarse de los tratados internacionales suscritos por Cuba en materia de inversiones y aseguró que sus derechos se \"equiparan\" a los de los connacionales residentes en la isla.",
    "fecha": "2026-12-19T02:50:24+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/cuba-sigue-apostando-por-el-dialogo-con-eeuu-pese-a-la-posibilidad-de-agresion-militar-PB25605390",
-   "titulo": "Cuba sigue apostando por el \"diálogo\" con EEUU pese a la \"posibilidad de agresión militar\"",
-   "resumen": "Varios medios estadounidenses han publicado informaciones basadas en fuentes anónimas supuestamente vinculadas a la Administración Trump, que se refieren a p...",
-   "fecha": "2026-12-19T02:50:23.791092+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/a-una-semana-de-navidad-bolivia-celebra-con-un-concierto-desfile-y-otras-actividades-AA25614675",
-   "titulo": "A una semana de Navidad, Bolivia celebra con un concierto, desfile y otras actividades",
-   "resumen": "Cientos de familias participaron este viernes en actividades navideñas en La Paz, Cochabamba y Santa Cruz, donde conciertos, desfiles y decoraciones llenaron...",
-   "fecha": "2026-12-19T02:50:23.791092+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/victimas-epstein-demandan-departamento-justicia-anulacion-veto-trump_1797648180",
-   "titulo": "Víctimas de Epstein demandan al Departamento de Justicia tras anulación del veto de Trump",
-   "resumen": "Las demandas, presentadas en tribunales federales de Nueva York y Washington, denuncian que el Departamento de Justicia divulgó documentos que permitían identificar a algunas víctimas mientras mantenía bajo reserva información sobre personas vinculadas a Epstein.",
-   "fecha": "2026-12-19T02:43:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-destruye-46-toneladas-marihuana-reporta-golpe-us-7-millones_1797647552",
-   "titulo": "Bolivia destruye más de 46 toneladas de marihuana y reporta un golpe de $us 7 millones",
-   "resumen": "El operativo permitió identificar y destruir 82 viveros de marihuana. El Gobierno calificó el resultado como un récord histórico y señaló que la intervención permitió afectar en $us 7 millones al narcotráfico",
-   "fecha": "2026-12-19T02:32:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/incremento-salarial-ministro-de-trabajo-estima-iniciar-las-negociaciones-en-enero-economia-recomienda-no-aplicar-la-medida/?utm_source=rss&utm_medium=rss&utm_campaign=incremento-salarial-ministro-de-trabajo-estima-iniciar-las-negociaciones-en-enero-economia-recomienda-no-aplicar-la-medida",
-   "titulo": "Incremento salarial: Ministro de Trabajo estima iniciar las negociaciones en enero; Economía recomienda no aplicar la medida",
-   "resumen": "El ministro de Trabajo, Pablo Camacho, anunció que las negociaciones respecto al incremento salarial iniciarían en enero del 2027, tanto con los trabajadores como los empresarios para “ponernos de acuerdo… The post Incremento salarial: Ministro de Trabajo estima iniciar las negociaciones en enero; Economía recomienda no aplicar la medida first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-19T02:31:01+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/frases-sobresalientes-entrega-patuju-bronce_1797645968",
-   "titulo": "\"Cuando muchos pensaron que nos íbamos a detener, nosotros encontramos razones para seguir\", esta y otras 7 frases durante la entrega del Patujú de Bronce",
-   "resumen": "Klaus Ferking, presidente de la CAO y en representación del sector productivo, destacó en una de las líneas de su discurso que a pesar de haber sido un año difícil, los agricultores cumplieron con el país.",
-   "fecha": "2026-12-19T02:06:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/maribel-condori-periodista-de-abi-recibe-reconocimiento-en-premio-de-periodismo-economico/",
-   "titulo": "Maribel Condori, periodista de ABI, recibe reconocimiento en premio de periodismo económico",
-   "resumen": "Santa Cruz, 18 de diciembre de 2026 (ABI).– La periodista de la Agencia Boliviana de Información (ABI), Maribel Condori Monrroy, obtuvo el segundo lugar con su reportaje “El crédito después del desembolso: historias de productores que apostaron por crecer”, en la categoría “El crédito: acceso y oportunidades de desarrollo económico y social” de la sexta […] La entrada Maribel Condori, periodista de ABI, recibe reconocimiento en premio de…",
-   "fecha": "2026-12-19T02:06:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/gobierno-perfila-en-enero-analisis-tripartito-al-posible-incremento-salarial/",
-   "titulo": "Gobierno perfila en enero análisis tripartito al posible incremento salarial",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El Gobierno podría comenzar en enero el análisis de un posible incremento salarial. A diferencia de gestiones anteriores, el debate podría desarrollarse con la participación de los trabajadores y el empresariado privado. El ministro de Economía y Finanzas Públicas, Christian Morales, consideró que el tema amerita ser […] La entrada Gobierno perfila en enero análisis tripartito al posible incremento…",
-   "fecha": "2026-12-19T02:05:37+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/revilla-entrega-semillas-de-alfalfa-y-cajas-apicolas-a-municipios-de-la-paz-y-proyecta-mayor-inversion-para-2027/",
-   "titulo": "Revilla entrega semillas de alfalfa y cajas apícolas a municipios de La Paz y proyecta mayor inversión para 2027",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El gobernador de La Paz, Luis Revilla, entregó este viernes 840 cajas de producción apícola y 4.200 kilos de semillas de alfalfa destinados a ocho municipios del departamento, en beneficio de aproximadamente mil familias productoras. Durante el acto de entrega a los municipios de Ancoraimes, Chua Cocani, […] La entrada Revilla entrega semillas de alfalfa y cajas apícolas a municipios de La Paz y proyecta…",
-   "fecha": "2026-12-19T02:03:07+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/donald-trump-dijo-que-sucedera-algo-muy-trascendental-en-cuba-en-menos-de-dos-anos-van-a-caer/",
-   "titulo": "Donald Trump dijo que sucederá algo “muy trascendental” en Cuba en menos de dos años: “Van a caer”",
-   "resumen": "El mandatario estadounidense anticipó que un episodio “positivo” para los cubanos podría producirse antes de los próximos 24 meses. “No quiero seguir hablando ahora mismo de derrocar un régimen ni a nadie más, pero no tendrán más remedio que caer”, aseguró",
-   "fecha": "2026-12-19T02:00:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/ministro-estima-iniciar-las-negociaciones-por-el-incremento-salarial-a-partir-de-enero-CA25614503",
-   "titulo": "Ministro estima iniciar las negociaciones por el incremento salarial a partir de enero",
-   "resumen": "“La idea es poder conversar entre todos, trabajadores y empleadores. Este es el momento de ponernos de acuerdo y poder avanzar”, sostuvo el ministro de Traba...",
-   "fecha": "2026-12-19T01:57:56.454390+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos-HA25614434",
-   "titulo": "Trump asegura que algo “muy dramático” ocurrirá en Cuba antes de dos años",
-   "resumen": "“No quiero estar hablando de derrocar un régimen ni a nadie más en este momento, pero hay algunos que van a caer. No van a tener más opción que caer”, señaló...",
-   "fecha": "2026-12-19T01:57:56.454390+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-enfila-promulgacion-de-norma-que-permite-liberar-bs-222-millones-en-favor-de-las-gobernaciones-GA25614376",
-   "titulo": "Paz enfila promulgación de norma que permite liberar Bs 222 millones en favor de las gobernaciones",
-   "resumen": "“Cumplimos el compromiso con las gobernaciones”, sostuvo el presidente a través de sus redes sociales. “A partir de 2027, estos gastos serán responsabilidad ...",
-   "fecha": "2026-12-19T01:57:56.454390+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/siento-que-le-tenemos-un-carino-especial-por-oscar-la-confesion-de-gabriel-villamil-sobre-villegas-GA25614471",
-   "titulo": "“Siento que le tenemos un cariño especial por Óscar”, la confesión de Gabriel Villamil sobre Villegas",
-   "resumen": "Gabriel Villamil, jugador habitualmente convocado a la selección boliviana, tuvo palabras de elogio hacia el entrenador de la Verde, Óscar Villegas, quien fue criticado debido a los últimos resultados negativos después de haber estado cerca del Mundial 2026. “Es buena la relación con Óscar, hemos pa...",
-   "fecha": "2026-12-19T01:57:56.454390+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/san-ignacio-asesinato-joven-alertan-amenazas-estudiantes_1797645319",
-   "titulo": "San Ignacio: tras el asesinato de un joven, alertan sobre amenazas a estudiantes",
-   "resumen": "Una denuncia de pobladores advierte sobre presuntas amenazas dirigidas a estudiantes y el posible reclutamiento de jóvenes por organizaciones criminales en San Ignacio",
-   "fecha": "2026-12-19T01:55:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/salud-y-bienestar/cirugia-tratamiento-reduccion-peso-logra-pacientes-obesidad_1797644848",
-   "titulo": "La cirugía: el tratamiento que más reducción de peso logra en pacientes con obesidad",
-   "resumen": "Los pacientes que tuvieron una intervención de bypass gástrico redujeron su peso corporal en un 31%; los que se sometieron una gastrectomía en manga un 25%, y los que tomaron el medicamento tirzepatida un 15%.",
-   "fecha": "2026-12-19T01:49:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/segundo-desembolso-fmi-us-211-millones-llegara-bolivia-proxima-semana_1797644452",
-   "titulo": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
-   "resumen": "El presidente del BCB manifestó que estos fondos estarán destinados al fortalecimiento de las reservas internacionales y anticipó que su ingreso permitirá incrementar los activos externos",
-   "fecha": "2026-12-19T01:40:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/hijo-mayor-maradona-llega-argentina-asistir-lectura-veredicto-juicio_1797644111",
-   "titulo": "Hijo mayor de Maradona llega a Argentina para asistir a lectura del veredicto del juicio",
-   "resumen": "Tras dos meses de deliberación, el Tribunal Oral en lo Criminal (TOC) N.º 7 de San Isidro, Buenos Aires, dará a conocer el veredicto sobre seis acusados por la muerte de Maradona.",
-   "fecha": "2026-12-19T01:35:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/se-consideraba-el-moises-de-la-nueva-era-y-estafo-a-creyentes-un-pastor-fue-arrestado-por-desviar-usd-2-millones-para-pagar-su-vida-de-lujos/",
-   "titulo": "Se consideraba el “Moisés de la Nueva Era” y estafó a creyentes: un pastor fue arrestado por desviar USD 2 millones para pagar su vida de lujos",
-   "resumen": "El presunto líder religioso exigía aportes semanales a integrantes que vivían con escasos recursos, mientras el dinero terminaba en alquileres millonarios, vehículos Tesla, hoteles en Las Vegas y restaurantes caros",
-   "fecha": "2026-12-19T01:25:24+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/morales-ya-piensa-en-las-proximas-elecciones-y-llama-a-recuperar-la-patria-con-o-sin-evo/?utm_source=rss&utm_medium=rss&utm_campaign=morales-ya-piensa-en-las-proximas-elecciones-y-llama-a-recuperar-la-patria-con-o-sin-evo",
-   "titulo": "Morales ya piensa en las próximas elecciones y llama a recuperar la patria “con o sin Evo”",
-   "resumen": "El expresidente Evo Morales ya piensa en las próximas elecciones – programadas para el 2030- y llamó a sus seguidores a prepararse para “recuperar la patria” ya sea “con o… The post Morales ya piensa en las próximas elecciones y llama a recuperar la patria “con o sin Evo” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-19T01:17:53+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/magistratura-proyecta-cooperacion-con-el-pnud-para-impulsar-la-reforma-de-la-justicia/",
-   "titulo": "Magistratura proyecta cooperación con el PNUD para impulsar la reforma de la justicia",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI). – La consejera de la Magistratura, Gabriela Araoz, sostuvo este viernes una reunión con el representante residente a. i. del Programa de las Naciones Unidas para el Desarrollo (PNUD) en Bolivia, Martín Santiago Herrero, con el propósito de establecer líneas de cooperación internacional que contribuyan a impulsar […] La entrada Magistratura proyecta cooperación con el PNUD para impulsar la reforma de la…",
-   "fecha": "2026-12-19T01:15:18+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/autoridades-bolivia-chile-analizan-propuestas-fortalecer-control-vehicular-fronterizo/202612182111171000711.html",
-   "titulo": "Autoridades de Bolivia y Chile analizan propuestas para fortalecer el control vehicular y fronterizo",
-   "resumen": "En la segunda jornada de trabajo en La Paz, autoridades de Bolivia y Chile abordaron propuestas estratégicas para fortalecer el control vehicular, reforzar la seguridad fronteriza y consolidar mecanismos de cooperación contra el crimen organizado...",
-   "fecha": "2026-12-19T01:11:17+00:00",
-   "medio": "Opinión"
   }
  ]
 }
