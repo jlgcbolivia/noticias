@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T02:58:00.896241+00:00",
+ "actualizado": "2026-12-21T03:59:04.255548+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,55 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/sociedad/la-rebaja-del-diesel-no-llega-a-los-mercados-los-alimentos-siguen-caros-dicen-comerciantes-EC25638279",
+   "titulo": "La rebaja del diésel no llega a los mercados: Los alimentos siguen caros, dicen comerciantes",
+   "resumen": "Los comerciantes dicen que los precios de los productos de la canasta familiar continúan elevados pese a la reducción del diésel.",
+   "fecha": "2026-12-21T03:59:04.255548+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/suspenden-audiencia-de-accion-de-libertad-del-juez-alvaro-gutierrez-DC25637602",
+   "titulo": "Suspenden audiencia de acción de libertad del juez Álvaro Gutiérrez",
+   "resumen": "El recurso de acción de libertad fue presentado el sábado por la noche por la defensa del juez Franz Álvaro Gutiérrez; sin embargo, no se desarrolló este dom...",
+   "fecha": "2026-12-21T03:59:04.255548+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-basura-se-acumula-en-el-alto-por-la-suspension-del-servicio-de-recoleccion-desde-el-viernes-denuncian-vecinos-KC25638020",
+   "titulo": "La basura se acumula en El Alto por la suspensión del servicio de recolección desde el viernes, denuncian vecinos",
+   "resumen": "Trabajadores de la empresa Trébol suspendieron el servicio desde el viernes 18 de diciembre por reclamos de pagos pendientes. El alcalde Eliser Roca advirtió...",
+   "fecha": "2026-12-21T03:59:04.255548+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular/?utm_source=rss&utm_medium=rss&utm_campaign=policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular",
+   "titulo": "Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular",
+   "resumen": "La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por… The post Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T03:34:21+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eju.tv/2026/12/imputan-por-tres-delitos-a-juez-que-libero-a-lorena-anez-y-piden-su-detencion-preventiva-por-180-dias/",
+   "titulo": "Imputan por tres delitos a juez que liberó a Lorena Áñez y piden su detención preventiva por 180 días",
+   "resumen": "",
+   "fecha": "2026-12-21T03:24:54+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/imputan-tres-delitos-juez-libero-lorena-anez-piden-detencion-preventiva-180-dias_1797822583",
+   "titulo": "Imputan por tres delitos a juez que liberó a Lorena Áñez y piden su detención preventiva por 180 días",
+   "resumen": "El juez Álvaro Gutiérrez comparecerá este lunes en una audiencia de medidas cautelares mientras que su defensa califica este proceso de \"irrisorio\".",
+   "fecha": "2026-12-21T03:09:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/suman-85-los-fallecidos-por-lluvias-causadas-por-el-nino-en-ecuador/",
+   "titulo": "Suman 85 los fallecidos por lluvias causadas por El Niño en Ecuador",
+   "resumen": "",
+   "fecha": "2026-12-21T03:02:29+00:00",
+   "medio": "eju.tv"
+  },
+  {
    "url": "https://unitel.bo/noticias/politica/era-empleada-del-gobierno-tuto-cuestiona-la-designacion-de-norka-diaz-como-fiscal-superior-anticorrupcion-GC25638493",
    "titulo": "“Era empleada del Gobierno”: Tuto cuestiona la designación de Norka Díaz como fiscal superior anticorrupción",
    "resumen": "“Cuando uno pone en instituciones independientes a alguien como esta persona (...) que era empleada del Gobierno y después va a la Fiscalía, eso es Juan Lanc...",
@@ -29,11 +78,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eju.tv/2026/12/tcp-reclama-a-la-alp-por-dos-anos-sin-completar-magistrados/",
+   "titulo": "TCP reclama a la ALP por dos años sin completar magistrados",
+   "resumen": "",
+   "fecha": "2026-12-21T02:32:19+00:00",
+   "medio": "eju.tv"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/policia-amplia-7-febrero-2027-plazo-inspeccion-tecnica-vehicular/202612202207551000785.html",
    "titulo": "Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular",
    "resumen": "La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por incumplir esta obligación comenzarán a aplicarse desde el lunes 8...",
    "fecha": "2026-12-21T02:07:55+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eju.tv/2026/12/ministro-zamora-senala-que-primeros-meses-de-2027-se-definira-el-futuro-de-boa/",
+   "titulo": "Ministro Zamora señala que primeros meses de 2027 se definirá el futuro de BoA",
+   "resumen": "",
+   "fecha": "2026-12-21T02:07:15+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/fiscal-general-afirma-independencia-judicial-no-debe-proteger-juez-corrupto_1797818475",
@@ -3450,69 +3513,6 @@
    "resumen": "Sumando Voces La falta de una política ambiental clara y la continuidad de un modelo de desarrollo basado en actividades extractivas profundizan los riesgos para los territorios indígenas, los recursos naturales y la seguridad alimentaria en Bolivia, advirtió Fernando Canedo, expresidente del Movimiento Agroecológico Boliviano, durante el último programa de 2026 de Sumando Voces en Directo.",
    "fecha": "2026-12-19T00:06:30+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/trump-dijo-que-se-reunira-con-kim-jong-un-en-2027-y-amenazo-con-retirar-tropas-estadounidenses-de-corea-del-sur/",
-   "titulo": "Trump dijo que se reunirá con Kim Jong-un en 2027 y analiza retirar tropas estadounidenses de Corea del Sur",
-   "resumen": "El mandatario estadounidense afirmó en Mar-a-Lago que el eventual encuentro sería el primero entre ambos líderes en más de siete años, tras tres citas durante su primer mandato, incluida la de 2019 en zona desmilitarizada",
-   "fecha": "2026-12-19T00:01:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/empleada-de-usps-en-hialeah-se-entrega-a-la-policia-tras-viralizarse-el-video-de-su-ataque-a-un-cliente/",
-   "titulo": "Empleada de USPS en Hialeah se entrega a la policía tras viralizarse el video de su ataque a un cliente",
-   "resumen": "Una cartera del servicio postal fue arrestada y compareció ante la corte después de que imágenes filmadas dentro de la sucursal mostraran cómo le arrebató documentos legales a un usuario, lo empujó y lo amenazó con un dispensador de cinta",
-   "fecha": "2026-12-19T00:00:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/gobierno-modifica-el-decreto-5716-e-incorpora-mecanismo-para-actualizar-el-precio-del-diesel/",
-   "titulo": "Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del diésel",
-   "resumen": "La Paz, 18 de diciembre de 2026 (ABI).– El Gobierno aprobó el Decreto Supremo 5792, que modifica el Decreto Supremo 5716 e incorpora un mecanismo para actualizar los componentes de la estructura de costos del precio regulado del Diésel Oíl, cuando se registren variaciones en sus valores.De acuerdo con el decreto, publicado en la GacetaOficial, […] La entrada Gobierno modifica el decreto 5716 e incorpora mecanismo para actualizar el precio del…",
-   "fecha": "2026-12-18T23:50:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797637193",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T23:39:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/gobierno-anade-un-parrafo-al-decreto-5716-y-habilita-la-revision-de-costos-para-actualizar-el-precio-del-diesel-KA25613382",
-   "titulo": "Gobierno añade un párrafo al Decreto 5716 y habilita la revisión de costos para actualizar el precio del diésel",
-   "resumen": "Con el nuevo decreto 5792 resulta necesario que la actualización del precio del diésel considere la eficiencia en los costos logísticos y financieros de impo...",
-   "fecha": "2026-12-18T23:39:04.408120+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-asi-estaran-las-temperaturas-este-penultimo-fin-de-semana-del-2026-FA25612979",
-   "titulo": "Santa Cruz: Así estarán las temperaturas este penúltimo fin de semana del 2026",
-   "resumen": "Las familias aprovechan para hacer compras navideñas, pasar tiempo en familia y viajar a sus regiones de origen y el especialista en meteorología Luis Albert...",
-   "fecha": "2026-12-18T23:39:04.408120+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/bolivia-entrega-a-chile-39-vehiculos-reportados-como-robados-MA25612916",
-   "titulo": "Bolivia entrega a Chile 39 vehículos reportados como robados",
-   "resumen": "La entrega de los autos se ejecutó como resultado del trabajo coordinado entre las policías de ambos países para “combatir el robo de vehículos y el crimen o...",
-   "fecha": "2026-12-18T23:39:04.408120+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/aurora-confirma-la-salida-de-baldivieso-y-soria-suena-como-su-reemplazo-AA25612570",
-   "titulo": "Aurora confirma la salida de Baldivieso y Soria suena como su reemplazo",
-   "resumen": "La dirigencia de Aurora oficializó la salida de Julio César Baldivieso a través de sus cuentas oficiales. Mauricio Soria suena como posible entrenador del Equipo del Pueblo, aunque aún se espera la confirmación de ambas partes. Baldivieso llegó al cuadro celeste a mediados de este año, aunque no fue...",
-   "fecha": "2026-12-18T23:39:04.408120+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1797637047",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-18T23:37:27+00:00",
-   "medio": "El Deber"
   }
  ]
 }
