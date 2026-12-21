@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T17:49:11.479855+00:00",
+ "actualizado": "2026-12-21T18:55:48.237614+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,97 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/alarma-en-el-sur-de-la-paz-incendio-en-un-centro-de-reciclaje-pone-en-riesgo-a-los-vecinos-HE25651701",
+   "titulo": "Alarma en el sur de La Paz: Incendio en un centro de reciclaje pone en riesgo a los vecinos",
+   "resumen": "Según los reportes preliminares, una fuga de gas provocó el fuego en un almacén de reciclaje que opera en el lugar. Debido a esta situación, personal de Yaci...",
+   "fecha": "2026-12-21T18:55:48.237614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/mujer-es-aprehendida-acusada-de-apunalar-y-provocar-la-muerte-de-su-pareja-EE25651476",
+   "titulo": "Mujer es aprehendida acusada de apuñalar y provocar la muerte de su pareja",
+   "resumen": "El hecho se registró en la ciudad de Cochabamba, en circunstancias que aún se desconocen, sin embargo, se reportó una presunta discusión que acabó en tragedi...",
+   "fecha": "2026-12-21T18:55:48.237614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/detectan-a-motociclista-lanzando-droga-al-penal-de-el-abra-custodios-impiden-que-el-paquete-ingrese-JF25649145",
+   "titulo": "Detectan a motociclista lanzando droga al penal de El Abra; custodios impiden que el paquete ingrese",
+   "resumen": "Según el reporte policial, desde una de las torres de vigilancia se observó cuando un desconocido lanzó un objeto hacia el interior del penal y luego se dio ...",
+   "fecha": "2026-12-21T18:55:48.237614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/expulsan-del-pais-a-brasileno-miembro-de-la-organizacion-criminal-os-balas-na-cara-FE25650342",
+   "titulo": "Expulsan del país a brasileño miembro de la organización criminal ´Os Balas na Cara´",
+   "resumen": "El sujeto había sido capturado el pasado viernes en la ciudad de Cochabamba junto a su pareja, con quien residía en esa capital y quien también fue expulsada...",
+   "fecha": "2026-12-21T18:55:48.237614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/la-alianza-libre-dice-que-hay-una-bancada-proplata-de-rodrigo-paz-y-publica-listas-de-legisladores/?utm_source=rss&utm_medium=rss&utm_campaign=la-alianza-libre-dice-que-hay-una-bancada-proplata-de-rodrigo-paz-y-publica-listas-de-legisladores",
+   "titulo": "La Alianza Libre dice que hay una “bancada ‘proplata’ de Rodrigo Paz” y publica listas de legisladores",
+   "resumen": "A través de su página oficial en el Facebook, la Alianza Libre – principal fuerza opositora en el Legislativo- acusó a parte de sus legisladores de conformar la “bancada ‘proplata’… The post La Alianza Libre dice que hay una “bancada ‘proplata’ de Rodrigo Paz” y publica listas de legisladores first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T18:40:30+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/incendio-almacen-reciclaje-alarma-vecinos-alto-seguencoma-fuga-gas_1797878125",
+   "titulo": "Incendio en almacén de reciclaje alarma a vecinos de Alto Següencoma por una fuga de gas",
+   "resumen": "El fuego generó una densa columna de humo negro y amenazó viviendas y edificios cercanos. Bomberos, la Policía y personal de YPFB se movilizaron para controlar la emergencia.",
+   "fecha": "2026-12-21T18:35:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-responde-criticas-lanza-mensaje-contundente-ladrones-mafiosos-deben-ir-carcel/202612211432401000806.html",
+   "titulo": "“Los mafiosos deben ir presos”: Paz responde a las críticas y asegura que respeta la justicia",
+   "resumen": "Tras la polémica por sus declaraciones sobre la justicia, el presidente aseguró que respeta al Órgano Judicial, cuestionó el desempeño del sistema en anteriores gestiones y anunció una reforma judicial para 2027.",
+   "fecha": "2026-12-21T18:32:40+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/ministerio-de-gobierno-la-independencia-judicial-no-puede-usarse-como-mecanismo-de-impunidad-para-actos-de-prevaricato/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-gobierno-la-independencia-judicial-no-puede-usarse-como-mecanismo-de-impunidad-para-actos-de-prevaricato",
+   "titulo": "Ministerio de Gobierno: “La independencia judicial no puede usarse como mecanismo de impunidad para actos de prevaricato”",
+   "resumen": "A través de un comunicado, el Ministerio de Gobierno rechazó las denuncias de presunta injerencia en la justicia; sin embargo, aseveró que “la independencia judicial no puede usarse como mecanismo… The post Ministerio de Gobierno: “La independencia judicial no puede usarse como mecanismo de impunidad para actos de prevaricato” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-21T18:22:11+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ministerio-defensa-concluye-informe-estado-excepcion-prepara-evaluacion-gobierno_1797876622",
+   "titulo": "Ministerio de Defensa concluye informe sobre el estado de excepción y prepara evaluación con el Gobierno",
+   "resumen": "El documento será unificado con el del Ministerio de Gobierno para presentar un balance sobre los 180 días de esta medida en el país. En enero se analizará si corresponde un nuevo estado de excepción.",
+   "fecha": "2026-12-21T18:10:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/rechazan-declaraciones-paz-consumo-fauna-silvestre/202612211407451000805.html",
+   "titulo": "Rechazan declaraciones de Paz sobre consumo de monos y quirquinchos",
+   "resumen": "El vicepresidente Edmand Lara, el gobernador de Cochabamba, Leonardo Loza, y otras voces cuestionaron al presidente Rodrigo Paz por mencionar al mono, quirquincho y tatú entre las alternativas alimentarias del país, durante la promulgación de la...",
+   "fecha": "2026-12-21T18:07:45+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/anulan-la-cadena-perpetua-de-una-madre-de-florida-condenada-por-la-muerte-de-su-hijo-de-18-meses-y-ordenan-un-nuevo-juicio/",
+   "titulo": "Anulan la cadena perpetua de una madre de Florida condenada por la muerte de su hijo de 18 meses y ordenan un nuevo juicio",
+   "resumen": "Los jueces concluyeron que la defensa no pudo preguntar al exmarido, testigo clave, por una posible razón de rencor; una audiencia sobre mociones estaba fijada para el 21 de diciembre",
+   "fecha": "2026-12-21T18:01:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/paz-da-inicio-a-la-construccion-de-la-presa-villa-esperanza-en-tarija/",
+   "titulo": "Paz da inicio a la construcción de la Presa Villa Esperanza en Tarija",
+   "resumen": "Tarija, 21 de diciembre de 2026 (ABI).– El presidente del Estado Plurinacional de Bolivia, Rodrigo Paz Pereira, dio inicio este lunes a la construcción de la Presa Villa Esperanza, en la comunidad La Calama, municipio de San Lorenzo, departamento de Tarija, una obra estratégica para fortalecer la seguridad hídrica y la producción agrícola de la […] La entrada Paz da inicio a la construcción de la Presa Villa Esperanza en Tarija se publicó…",
+   "fecha": "2026-12-21T17:57:05+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/primer-ministro-groenlandia-revela-elaboraron-plan-si-ee-uu-capturaba-maduro_1797875686",
+   "titulo": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
+   "resumen": "El primer ministro de Groenlandia reveló que se tomaron medidas preventivas ante la posibilidad de que fuera capturado por fuerzas militares estadounidenses durante una disputa en torno a la isla",
+   "fecha": "2026-12-21T17:54:46+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/paz-se-estrella-contra-la-justicia-y-felicita-al-fiscal-interino-urioste-esta-poniendo-el-pecho-a-las-balas-PF25648430",
    "titulo": "Paz se estrella contra la Justicia y “felicita” al fiscal interino Urioste: “Está poniendo el pecho a las balas”",
@@ -50,6 +141,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261221/bienes-declarados-bs-468-mil-viajes-colombia-dos-procesos-rodean-jueza",
+   "titulo": "Bienes declarados por Bs 468 mil, viajes a Colombia y dos procesos rodean a la jueza Áñez",
+   "resumen": "Carla Lorena Áñez Méndez, juez de Instrucción Penal, Anticorrupción y Contra la Violencia hacia las Mujeres N.º 2 de Santa Cruz, se encuentra en el ojo púbico por sus últimos fallos judiciales, procesos penales en su contra, vínculos y los constantes viajes a Colombia. En el extracto de la declaración jurada de bienes y rentas, en la Contraloría General del Estado, Áñez declaró en total 3 bienes. En bienes activos reporta 468.000,00; rentas…",
+   "fecha": "2026-12-21T17:34:35+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/cultura-y-entretenimiento/muere-92-anos-legendario-cantante-estadounidense-frankie-valli_1797874192",
    "titulo": "Muere a los 92 años el legendario cantante estadounidense Frankie Valli",
    "resumen": "El artista fue mundialmente conocido por los éxitos 'Can’t Take My Eyes Off You', 'Sherry', 'Big Girls Don’t Cry' y 'Walk Like a Man', entre otros",
@@ -69,6 +167,13 @@
    "resumen": "El mandatario afirmó en Truth Social que la obstrucción causará tiempo y vidas, aunque aseguró que Estados Unidos prevalecerá y que Teherán no obtendrá armas nucleares tras la sesión nocturna",
    "fecha": "2026-12-21T17:26:06+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261221/nos-unimos-salvar-al-pais-dos-podemos-irnos-llamado-lara-paz",
+   "titulo": "“O nos unimos para salvar al país o los dos podemos irnos”: el llamado de Lara a Paz",
+   "resumen": "El vicepresidente Edmand Lara pidió al presidente Rodrigo Paz que no le cierre las puertas a sus iniciativas para “sacar adelante al país” al asegurar que, recientemente, le envió una carta para informarle que tenía un proveedor directo de combustible y que había inversionistas dispuestos a pagar la deuda con Trafigura, de más de 500 millones de dólares por ocho meses de deuda. En declaraciones brindadas este lunes ante la prensa, Lara sostuvo…",
+   "fecha": "2026-12-21T17:24:35+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/economia/ministerio-trabajo-admite-no-tiene-datos-pago-aguinaldo-empresas-publicas-privadas_1797873839",
@@ -204,6 +309,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/openai-desactiva-modelo-ia-debia-optimizar-chips-acabo-organizando-boda-virtual_1797871628",
+   "titulo": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
+   "resumen": "OpenAI ha detenido un experimento después de que los agentes que creó mostraran comportamientos inesperados como la construcción de un mundo virtual para celebrar una boda colectiva, a la que incluso invitaron a un empleado de la empresa",
+   "fecha": "2026-12-21T16:47:08+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/joaquin-monasterio-toma-riendas-real-tomayapo_1797871508",
    "titulo": "Joaquín Monasterio toma las riendas de Real Tomayapo",
    "resumen": "El entrenador volverá a dirigir tras su salida de Guabirá en marzo y asumirá el desafío de llevar al equipo tarijeño a los primeros puestos. Claudio Chacior y Rodrigo Figueroa lo acompañarán en el cuerpo técnico.",
@@ -309,6 +421,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261221/embajada-suecia-anuncia-su-cierre-definitivo-bolivia",
+   "titulo": "Embajada de Suecia anuncia su cierre definitivo en Bolivia",
+   "resumen": "La embajada de Suecia anunció el cierre definitivo de esa cartera diplomática en Bolivia y anunciaron una nueva etapa de relacionamiento. “Agradezco por toda esa cooperación que ustedes nos han brindado como país. Como usted misma dice, esto continúa; seguimos en el relacionamiento como países hermanos”, dijo el canciller de Bolivia, Héctor Huanca.",
+   "fecha": "2026-12-21T16:02:29+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://oxigeno.bo/esta-poniendo-el-pecho-a-las-balas-paz-felicita-al-fiscal-general-interino-y-pide-expulsar-a-las-mafias-del-pais/?utm_source=rss&utm_medium=rss&utm_campaign=esta-poniendo-el-pecho-a-las-balas-paz-felicita-al-fiscal-general-interino-y-pide-expulsar-a-las-mafias-del-pais",
    "titulo": "“Está poniendo el pecho a las balas”: Paz felicita al Fiscal General Interino y pide expulsar a las mafias del país",
    "resumen": "En un acto desarrollado este lunes en Tarija, el presidente del Estado, Rodrigo Paz, felicitó el trabajo que realiza el fiscal general del Estado interino, Armando Urioste, y pidió trabajar… The post “Está poniendo el pecho a las balas”: Paz felicita al Fiscal General Interino y pide expulsar a las mafias del país first appeared on Oxígeno Digital .",
@@ -344,6 +463,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261221/se-come-mono-vayase-del-pais-tres-declaraciones-polemicas-paz",
+   "titulo": "De \"se come mono\" a \"váyase del país\": Las tres declaraciones polémicas de Paz",
+   "resumen": "El presidente Rodrigo Paz tuvo en los últimos días tres polémicas declaraciones públicas que generaron repercusión y causaron distintas reacciones en el ámbito político nacional. \"SE COME MONO PUES\" Una de ellas la realizó el 18 de diciembre, durante un acto en el que hablaba sobre soberanía alimentaria y la importación de alimentos en el país. El presidente Rodrigo Paz generó debate tras mencionar el consumo de animales silvestres, entre ellos…",
+   "fecha": "2026-12-21T15:45:39+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/cran-caravana-navidena-de-la-policia-boliviana/",
    "titulo": "Cran caravana Navideña de la Policía Boliviana",
    "resumen": "La Paz, 21 de diciembre de 2026 (ABI).–El Comando Departamental de la Policía de La Paz lleva adelante una caravana navideña que recorre distintas calles y avenidas de la ciudad, efectivos de diferentes unidades policiales participan en esta iniciativa destinada a agasajar a los niños y compartir con ellos la alegría de las fiestas de […] La entrada Cran caravana Navideña de la Policía Boliviana se publicó primero en ABI .",
@@ -356,6 +482,13 @@
    "resumen": "El actor, que falleció la semana pasada (17 de diciembre) pero cuyo fallecimiento se conoció este fin de semana, fue un habitual de la saga 'Alien'",
    "fecha": "2026-12-21T15:38:09+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261221/lara-reformas-constitucion-si-tienen-que-haber-atraer-inversion-pero-no",
+   "titulo": "Lara: “Reformas a la Constitución sí tienen que haber para atraer inversión, pero no para regalar recursos”",
+   "resumen": "El vicepresidente Edmand Lara afirmó este lunes que Bolivia necesita reformas a la Constitución Política del Estado (CPE) para atraer inversiones y fortalecer los derechos de los ciudadanos, pero rechazó que los cambios constitucionales sean utilizados para \"regalar\" los recursos naturales o afectar el medio ambiente. \"Reformas a la Constitución sí tienen que haber para atraer inversión, para mejorar la promoción de derechos de los ciudadanos,…",
+   "fecha": "2026-12-21T15:36:20+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/v_1797867060",
@@ -384,6 +517,13 @@
    "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – En la última década, Bolivia importó un valor de $us 37 millones en artículos navideños siendo China el principal proveedor, según el reporte del Instituto Boliviano de Comercio Exterior (IBCE). “Durante el período 2016-2025, las importaciones bolivianas de artículos navideños totalizaron 37 millones de dólares”, indica […] La entrada Bolivia importó $us 37 millones en artículos navideños durante la…",
    "fecha": "2026-12-21T15:24:37+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261221/gobierno-niega-injerencia-caso-jueces",
+   "titulo": "Gobierno niega injerencia en el caso de los jueces",
+   "resumen": "El vocero presidencial, José Luis Gálvez, negó que el Gobierno haya intervenido en la aprehensión de los jueces Carla Lorena Áñez y Álvaro Gutiérrez, acusados de prevaricato y consorcio entre jueces y abogados. ¿Hubo injerencia? “Definitivamente, no”, remarcó. “Lo que estamos viviendo es una verdadera democracia donde respetamos la independencia de los poderes. El Ejecutivo no ha interferido en esto, es un tema que le corresponde al Ministerio…",
+   "fecha": "2026-12-21T15:22:12+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://otrokanal.com/videos/hablemos-del-pais-18/",
@@ -517,6 +657,13 @@
    "resumen": "El vicepresidente del Estado, Edmand Lara, se refirió a los polémicos dichos del presidente Rodrigo Paz sobre la justicia y afirmó que “el pez muere por su propia boca”. El… The post Lara sobre los dichos de Paz: El pez muere por su propia boca, la justicia ha sido tomada por el Presidente first appeared on Oxígeno Digital .",
    "fecha": "2026-12-21T14:17:34+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261221/impuestos-actualiza-importes-tributarios-facilita-planificacion",
+   "titulo": "Impuestos actualiza importes tributarios y facilita la planificación de los contribuyentes",
+   "resumen": "El Servicio de Impuestos Nacionales (SIN) dio a conocer los importes actualizados del Impuesto sobre las Utilidades de las Empresas (IUE) para el transporte público interdepartamental, del Impuesto a las Salidas Aéreas al Exterior (ISAE) y de la alícuota máxima del Impuesto Especial a los Hidrocarburos y sus Derivados (IEHD), brindando certeza y previsibilidad a los contribuyentes para la planificación y el cumplimiento de sus obligaciones…",
+   "fecha": "2026-12-21T14:15:18+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://otrokanal.com/videos/verdades-convencionales-por-otro-kanal/",
@@ -729,11 +876,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261221/proyecto-aprendamos-leer-fortalece-comprension-lectora-21-unidades",
+   "titulo": "Proyecto “Aprendamos a Leer” fortalece la comprensión lectora en 21 unidades educativas de Cochabamba",
+   "resumen": "La Fundación Food for the Hungry (FH) promueve el proyecto Aprendamos a Leer (LLR), que fortalece la comprensión lectora en 21 unidades educativas de Cochabamba: nueve en el municipio de Arbieto y 12 en el municipio de Cercado (distritos 8 y 9). La iniciativa beneficia a aproximadamente 3.333 estudiantes de primaria. El proyecto trabaja con 175 docentes, especialmente de primero a tercero de primaria, que incorporan estrategias didácticas para…",
+   "fecha": "2026-12-21T12:59:45+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/florentin-estuvo-carpeta-blooming-aunque-exigencias-complicaron-todo_1797857951",
    "titulo": "Florentín estuvo en carpeta de Blooming, aunque sus exigencias complicaron todo",
    "resumen": "Un sector de la dirigencia celeste veía con buenos ojos la posibilidad de contratar al entrenador paraguayo, que viene de dirigir a Oriente Petrolero. Sin embargo, sus pretensiones económicas y las condiciones planteadas para firmar habrían complicado las negociaciones.",
    "fecha": "2026-12-21T12:59:11+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261221/2026-bolivia-puede-batir-record-exportaciones-us-14-mil-millones",
+   "titulo": "2026: Bolivia puede batir el récord de exportaciones con $us 14 mil millones",
+   "resumen": "Las exportaciones bolivianas entre enero y octubre de esta gestión se aproximan a los 12 mil millones de dólares y si se mantiene la tendencia hasta fin de año se podría llegar aproximadamente a 14 mil millones de dólares, que sería el nivel más alto que se registre en toda la historia nacional. Solo en 2022, el país logró acercarse este nivel. Los industriales aseguran que si se les ofrece las condiciones y propuestas que presentaron al…",
+   "fecha": "2026-12-21T12:56:58+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/diaz-delantera-blooming-espera-definir-nuevo-dt-este-lunes_1797857610",
@@ -762,6 +923,13 @@
    "resumen": "Las manifestaciones se extendieron durante meses por al menos 10 provincias. Una investigadora de ACLED analiza cómo el Estado respondió con detenciones arbitrarias y agresiones que dejaron siete muertos en una prisión de Ciego de Ávila",
    "fecha": "2026-12-21T12:51:39+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261221/sociedad-magistrados-alerta-que-esta-riesgo-independencia-judicial",
+   "titulo": "La Sociedad de Magistrados alerta que está en riesgo la independencia judicial",
+   "resumen": "La Asociación de Magistrados de Bolivia (Amabol) y las nueve asociaciones departamentales de jueces y magistrados emitieron un “pronunciamiento público de emergencia” para rechazar la aprehensión de dos jueces en Santa Cruz. Declararon a la judicatura boliviana en “estado de emergencia y alerta máxima”, y advirtieron que el hecho “pone en riesgo la independencia judicial de toda Bolivia”.",
+   "fecha": "2026-12-21T12:51:28+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/detectan-sublinaje-covid-19-dos-departamentos-bolivia-sabe_1797857373",
@@ -3345,174 +3513,6 @@
    "resumen": "El nuevo informe de los CDC muestra cambios en las principales causas de mortalidad y diferencias entre hombres, mujeres y distintos grupos de población",
    "fecha": "2026-12-19T19:01:58+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/sucre-celebra-reconocimiento-guadalupe-busca-llevar-chuntunqui-unesco_1797706529",
-   "titulo": "Sucre celebra el reconocimiento de Guadalupe y busca llevar el Chuntunqui ante la Unesco",
-   "resumen": "El certificado físico que reconoce a la festividad de la Virgen de Guadalupe fue entregado a las autoridades locales este 17 de diciembre, la candidatura del Chuntunqui comenzará a tomar forma con la preparación de su expediente durante 2027.",
-   "fecha": "2026-12-19T18:55:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261219/paz-remite-asamblea-proyecto-ley-que-regimen-agropecuario-unificado",
-   "titulo": "Paz remite a la Asamblea el proyecto de ley para que el Régimen Agropecuario Unificado pase a gobernaciones",
-   "resumen": "El presidente Rodrigo Paz informó este sábado que se remitió a la Asamblea Legislativa Plurinacional un proyecto de ley para que el Régimen Agropecuario Unificado (RAU) pueda pasar a dominio de las gobernaciones. En una entrevista con la periodista Maggy Talavera, en Santa Cruz de la Sierra, el mandatario señaló que la propuesta fue aprobada en gabinete ministerial y el 18 de diciembre fue remitida al Legislativo. “Hemos mandado el proyecto de…",
-   "fecha": "2026-12-19T18:54:07+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/la-jueza-anez-se-enfrenta-a-la-justicia-este-sabado-en-una-audiencia-que-inicio-con-retrasos-AD25620660",
-   "titulo": "La jueza Áñez se enfrenta a la Justicia este sábado en una audiencia que inició con retrasos",
-   "resumen": "La autoridad jurisdiccional es investigada acusada por los presuntos delitos de prevaricato e incumplimiento de deberes",
-   "fecha": "2026-12-19T18:47:24.055599+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-plazo-para-cumplir-la-inspeccion-tecnica-vehicular-sin-multas-termina-el-domingo-se-ampliara-ID25621191",
-   "titulo": "El plazo para cumplir la Inspección técnica vehicular sin multas termina el domingo, ¿se ampliará?",
-   "resumen": "A un día del vencimiento, conductores hacen largas filas en los puntos de inspección y la Policía advierte que quienes no cumplan pagarán Bs 100 de multa",
-   "fecha": "2026-12-19T18:47:24.055599+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/bolivia-entrega-a-la-policia-de-brasil-a-un-ciudadano-buscado-por-trafico-de-drogas-AD25620451",
-   "titulo": "Bolivia entrega a la Policía de Brasil a un ciudadano buscado por tráfico de drogas",
-   "resumen": "Este ciudadano brasileño contaba con una orden de captura de su país. La entrega a la Policía de Brasil se realizó este sábado",
-   "fecha": "2026-12-19T18:47:24.055599+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/cae-en-cochabamba-un-pesado-criminal-brasileno-de-la-banda-balanacara-es-acusado-de-siete-asesinatos-AD25620606",
-   "titulo": "Cae en Cochabamba un pesado criminal brasileño de la banda Balanacara; es acusado de siete asesinatos",
-   "resumen": "El sujeto, de 23 años de edad, se escondía en Bolivia bajo el nombre falso de Jesús Silva Ribeiro",
-   "fecha": "2026-12-19T18:47:24.055599+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/cuatro-alertas-vigentes-por-lluvias-y-posibles-desbordes-afectaran-a-varias-regiones-del-pais-IA25617197",
-   "titulo": "Cuatro alertas vigentes por lluvias y posibles desbordes afectarán a varias regiones del país",
-   "resumen": "El Senamhi activó alertas de prioridad naranja, roja y amarilla, ante el pronóstico de vientos de hasta 90 kilómetros por hora y el incremento progresivo y r...",
-   "fecha": "2026-12-19T18:47:24.055599+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/camuflan-12-6-kilos-cocaina-figuras-porcelana-enviarlas-espana_1797706028",
-   "titulo": "Camuflan 12,6 kilos de cocaína en figuras de porcelana para enviarlas a España",
-   "resumen": "El cargamento, que pretendía llegar hasta las Islas Canarias (España), representa una afectación económica estimada en 22.680 dólares",
-   "fecha": "2026-12-19T18:47:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/arcilla-ancestral-mas-140-productos-innovacion-emprendedora-umsa/202612191438001000734.html",
-   "titulo": "De una arcilla ancestral a más de 140 productos: la innovación de una emprendedora de la UMSA",
-   "resumen": "La phasa, una arcilla ancestral que se comercializa en los mercados bolivianos para consumo humano, encontró nuevas aplicaciones en jabones, cremas, desodorantes y productos de medicina natural. Detrás de esta transformación está Wilma Ticona,...",
-   "fecha": "2026-12-19T18:38:00+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/olfato-xaomi-frustra-envio-cocaina-oculta-artesanias-destino-islas-canarias/202612191430071000731.html",
-   "titulo": "El olfato de 'Xaomi' frustra envío de cocaína oculta en artesanías con destino a las Islas Canarias",
-   "resumen": "12, 600 kilos de clorhidrato de cocaína fueron detectados por el olfato del can antidrogas “Xaomi”. La sustancia controlada estaba camuflada en dos cajas con artesanías de porcelana fina y tenían como destino las Islas Canarias, en España,...",
-   "fecha": "2026-12-19T18:30:07+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/declararon-apto-para-ser-juzgado-al-acusado-de-apunalar-a-una-mujer-en-una-libreria-mientras-compraba-regalos-de-navidad/",
-   "titulo": "Declararon apto para ser juzgado al acusado de apuñalar a una mujer en una librería mientras compraba regalos de Navidad",
-   "resumen": "El juez Donald Hafele resolvió que Antonio Moore, de 41 años, comprende los cargos y puede colaborar con su defensa en el caso por la muerte de Rita Loncharich en Florida",
-   "fecha": "2026-12-19T18:27:25+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/el-olfato-de-xaomi-frustra-env%C3%ADo-de-coca%C3%ADna-oculta-en-artesan%C3%ADas-con-destino-las-islas",
-   "titulo": "El olfato de 'Xaomi' frustra envío de cocaína oculta en artesanías con destino a las Islas Canarias",
-   "resumen": "12, 600 kilos de clorhidrato de cocaína fueron detectados por el olfato del can antidrogas “Xaomi”. La sustancia controlada estaba camuflada en dos cajas con artesanías de porcelana fina y tenían como destino las Islas Canarias, en España, informó el director general de la Fuerza Especial de Lucha Contra el Narcotráfico (FELCN), coronel Marcelo Acuña. El jefe policial explicó que, por las características de los objetos, la sustancia no podía ser…",
-   "fecha": "2026-12-19T18:23:08+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ufologo-boliviano-afirma-cia-investigo-lago-titicaca_1797703425",
-   "titulo": "Ufólogo boliviano afirma que la CIA investigó en el lago Titicaca",
-   "resumen": "Según Javier Cordero, la CIA estudió unas supuestas bases de la civilización de los seres azules según se recoge en un archivo desclasificado de experimentos de visión remota de esa entidad estadounidense",
-   "fecha": "2026-12-19T18:03:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/tarija/tarija-asambleista-insto-revocar-incremento-salarial_1797703173",
-   "titulo": "Tarija: Asambleísta instó a revocar el incremento salarial",
-   "resumen": "El asambleísta Mario Cavero exhortó a la directiva y a sus colegas asambleístas a convocar a una sesión de emergencia donde se pueda dar marcha atrás con la decisión de aprobar la ley de incremento salarial",
-   "fecha": "2026-12-19T17:59:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-instruye-reforzar-controles-extranjeros-todos-puntos-ingreso-pais/202612191342001000729.html",
-   "titulo": "Gobierno instruye reforzar controles a extranjeros en todos los puntos de ingreso al país",
-   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, instruyó a la Dirección General de Migración (DIGEMIG) realizar controles exhaustivos a los ciudadanos extranjeros que ingresen al país, ante el incremento de hechos delictivos presuntamente...",
-   "fecha": "2026-12-19T17:42:00+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/revilla-entrega-semillas-alfalfa-cajas-apicolas-municipios-paz-proyecta-mayor-inversion-2027/202612191337351000727.html",
-   "titulo": "Revilla entrega semillas de alfalfa y cajas apícolas a municipios de La Paz y proyecta mayor inversión para 2027",
-   "resumen": "El gobernador de La Paz, Luis Revilla, entregó este viernes 840 cajas de producción apícola y 4.200 kilos de semillas de alfalfa destinados a ocho municipios del departamento, en beneficio de aproximadamente mil familias productoras. Durante...",
-   "fecha": "2026-12-19T17:37:35+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/hombre-muere-atropellado-por-un-vehiculo-cuando-intentaba-cruzar-la-autopista-la-paz-el-alto-DA25619965",
-   "titulo": "Hombre muere atropellado por un vehículo cuando intentaba cruzar la Autopista La Paz – El Alto",
-   "resumen": "El hecho se registró durante las primeras horas de este sábado, aparentemente, el conductor no vio a la víctima por la mala iluminación y terminó arrollándol...",
-   "fecha": "2026-12-19T17:37:17.308445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/farandula/luis-vega-sorprendio-al-cantar-chica-vacilona-junto-d-hermanos-PA25619161",
-   "titulo": "Luis Vega sorprendió al cantar ‘Chica Vacilona’ junto D’Hermanos",
-   "resumen": "El artista compartió escenario con Dat Polo y Hazel durante un evento benéfico en el Teatro al Aire Libre de La Paz",
-   "fecha": "2026-12-19T17:37:17.308445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/19/viajar-en-avion-desde-eeuu-estos-juguetes-no-podran-pasar-el-control-de-seguridad-si-superan-los-100-mililitros/",
-   "titulo": "Viajar en avión desde EEUU: estos juguetes no podrán pasar el control de seguridad si superan los 100 mililitros",
-   "resumen": "La medida alcanza a los artículos infantiles que contienen gel o líquido y establece condiciones específicas para transportarlos dentro de la cabina",
-   "fecha": "2026-12-19T17:32:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/convierten-sucre-primer-micro-transporte-publico-diesel-gnv/202612191331571000725.html",
-   "titulo": "Convierten en Sucre el primer micro de transporte público de diésel a GNV",
-   "resumen": "Un primer micro de transporte público que funcionaba con diésel fue convertido a gas natural vehicular (GNV) en Sucre por la Entidad Ejecutora de Renovación Vehicular Patria (EERV-Patria). Entre el 24 de septiembre y finales de noviembre, se...",
-   "fecha": "2026-12-19T17:31:57+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/bolivia-articula-acciones-reducir-uso-mercurio-mineria-aurifera/202612191328171000723.html",
-   "titulo": "Bolivia articula acciones para reducir el uso de mercurio en la minería aurífera",
-   "resumen": "Bolivia busca reducir progresivamente el uso de mercurio en la minería aurífera artesanal y de pequeña escala mediante la coordinación entre instituciones de medio ambiente, minería y salud, además de organismos de cooperación. El...",
-   "fecha": "2026-12-19T17:28:17+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/la-ue-denuncia-los-ataques-contra-buques-en-el-mar-negro-rusia-no-piensa-parar-la-guerra",
-   "titulo": "La UE denuncia los ataques contra buques en el mar Negro: \"Rusia no piensa parar la guerra\"",
-   "resumen": "EUROPA PRESS Los Estados miembros de la Unión Europea, así como las instituciones comunitarias, han denunciado este sábado los ataques rusos contra buques mercantes en el mar Negro, en aguas rumanas, como una prueba de que el Kremlin \"no tiene intención de poner fin a su guerra\". La Alta Representante de la Unión Europea, Kaja Kallas, ha señalado en un mensaje en rede sociales que este episodio deja a las claras las intenciones de Moscú.",
-   "fecha": "2026-12-19T17:28:08+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/gobierno-instruye-reforzar-controles-extranjeros-en-todos-los-puntos-de-ingreso-al-pa%C3%ADs",
-   "titulo": "Gobierno instruye reforzar controles a extranjeros en todos los puntos de ingreso al país",
-   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, instruyó a la Dirección General de Migración (DIGEMIG) realizar controles exhaustivos a los ciudadanos extranjeros que ingresen al país, ante el incremento de hechos delictivos presuntamente vinculados a personas de otras nacionalidades.",
-   "fecha": "2026-12-19T17:19:05+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/ee-uu-china-ano-treguas-cumbres-no-frenan-creciente-rivalidad-global_1797700254",
-   "titulo": "EE.UU. y China, un año de treguas y cumbres que no frenan su creciente rivalidad global",
-   "resumen": "Los cuatro encuentros mantenidos este año entre ambos -en Pekín, Washington, Shenzhen y Miami- han servido para sentar las bases de lo que los dos Gobiernos llaman una relación de \"estabilidad estratégica\", pese a sus discrepancias en seguridad y tecnología",
-   "fecha": "2026-12-19T17:10:54+00:00",
-   "medio": "El Deber"
   }
  ]
 }
