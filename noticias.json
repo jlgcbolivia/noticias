@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:45:50.489725+00:00",
+ "actualizado": "2026-12-22T23:43:33.601583+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,101 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/beni-inauguran-puente-que-une-a-las-regiones-de-baures-y-huacaraje-NG25678599",
+   "titulo": "Beni: Inauguran puente que une a las regiones de Baures y Huacaraje",
+   "resumen": "Esta obra fortalecerá el comercio de la región, evitando el paso a través del río Blanco como se acostumbraba anteriormente, de acuerdo con el reporte del Mi...",
+   "fecha": "2026-12-22T23:43:33.601583+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-anuncia-ejercicios-militares-cerca-de-cuba-en-pleno-aumento-de-tension-bilateral-IG25678536",
+   "titulo": "EEUU anuncia ejercicios militares cerca de Cuba en pleno aumento de tensión bilateral",
+   "resumen": "La base de Guantánamo se encuentra en un territorio que está en manos estadounidenses desde 1898, aunque el gobierno cubano exige su devolución",
+   "fecha": "2026-12-22T23:43:33.601583+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-ciberataque-expuso-datos-de-quienes-pidieron-desempleo-en-kansas-que-deben-hacer-los-afectados/",
+   "titulo": "Un ciberataque expuso datos de quienes pidieron desempleo en Kansas: qué deben hacer los afectados",
+   "resumen": "El organismo estatal habilitó vías alternativas, permitirá presentar solicitudes atrasadas y ofrecerá monitoreo para proteger identidad, cuentas bancarias y beneficios",
+   "fecha": "2026-12-22T23:37:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/cod-oruro-alerta-que-se-est%C3%A1-desaprovechando-la-cotizaci%C3%B3n-de-los-minerales",
+   "titulo": "COD-Oruro alerta que se está desaprovechando la cotización de los minerales",
+   "resumen": "El secretario ejecutivo de la Central Obrera Departamental (COD) de Oruro, David Villca, cuestionó la falta de políticas mineras del Gobierno nacional y advirtió que Bolivia está desaprovechando el actual contexto favorable de los precios internacionales de los minerales, que podría contribuir a la recuperación de la economía del país. “No lo están sabiendo aprovechar, porque como nunca la cotización de los minerales está elevada, y esto se…",
+   "fecha": "2026-12-22T23:37:26+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-en-democracia-nadie-puede-utilizar-el-poder-para-imponer-silencio-a-la-prensa/?utm_source=rss&utm_medium=rss&utm_campaign=lara-en-democracia-nadie-puede-utilizar-el-poder-para-imponer-silencio-a-la-prensa",
+   "titulo": "Lara: “En democracia, nadie puede utilizar el poder para imponer silencio a la prensa”",
+   "resumen": "A través de un comunicado, el vicepresidente del Estado, Edmand Lara, cuestionó que Diego Andrés Justiniano, hermano del ministro Oscar Justiniano, haya iniciado acciones judiciales en contra de tres medios… The post Lara: “En democracia, nadie puede utilizar el poder para imponer silencio a la prensa” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T23:30:12+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/inauguran-el-primer-instituto-tecnologico-en-palca-y-viceministro-santamaria-compromete-equipamiento/",
+   "titulo": "Inauguran el primer instituto tecnológico en Palca y viceministro Santamaría compromete equipamiento",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El viceministro de Gestión Legislativa y Coordinación con Organizaciones Sociales, Wilson Santamaría, participó este martes en la inauguración del primer Instituto Superior de Estudios en el municipio de Palca y comprometió equipamiento para el funcionamiento de esa infraestructura educativa. Se trata del proyecto “Construcción del Módulo BTH […] La entrada Inauguran el primer instituto tecnológico en…",
+   "fecha": "2026-12-22T23:26:43+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/gobierno-y-fuerzas-armadas-alistan-operativo-aereo-para-rescatar-a-35-mineros-atrapados-en-el-norte-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-y-fuerzas-armadas-alistan-operativo-aereo-para-rescatar-a-35-mineros-atrapados-en-el-norte-de-la-paz",
+   "titulo": "Gobierno y Fuerzas Armadas alistan operativo aéreo para rescatar a 35 mineros atrapados en el norte de La Paz",
+   "resumen": "El Gobierno nacional, a través del Ministerio de Defensa y las Fuerzas Armadas, alista un operativo aéreo para rescatar a 35 mineros que permanecen atrapados en el interior de una… The post Gobierno y Fuerzas Armadas alistan operativo aéreo para rescatar a 35 mineros atrapados en el norte de La Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T23:18:50+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/alcaldia-de-la-paz-anuncia-estudio-para-reducir-costos-e-incrementar-ingresos-por-el-pumakatari/",
+   "titulo": "Alcaldía de La Paz anuncia estudio para reducir costos e incrementar ingresos por el PumaKatari",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz (GAMLP) anunció este martes la realización de un estudio para reducir los costos operativos e incrementar los ingresos del servicio de transporte municipal PumaKatari a partir de 2027. “Para el próximo año ya hemos encargado un estudio para incrementar ingresos, […] La entrada Alcaldía de La Paz anuncia estudio para reducir costos e incrementar ingresos por el…",
+   "fecha": "2026-12-22T23:15:05+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/ponzio-seguira-entrenador-river-plate-finales-2028_1797980958",
+   "titulo": "Ponzio seguirá como entrenador de River Plate hasta finales de 2028",
+   "resumen": "El exfutbolista y entrenador argentino Leonardo Ponzio firmó este martes contrato para continuar como técnico del River Plate hasta el 31 diciembre de 2028, informó el club 'millonario'.",
+   "fecha": "2026-12-22T23:09:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/ambientalistas-de-la-paz-presentaron-dos-propuestas-de-conservaci%C3%B3n-de-%C3%A1reas",
+   "titulo": "Ambientalistas de La Paz presentaron dos propuestas de conservación de áreas protegidas ante el gobierno municipal",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Hampaturi Vivo y Bolognia Vivo 2030 son las dos propuestas que fueron presentadas por la plataforma de Áreas Protegidas y Ecosistemas Estratégicos ante la Alcaldía de La Paz y dirigidas a su ejecutivo, César Dockweiler, con el objeto de que sean incluidas en el Plan Autonómico de Desarrollo (PAD 2026-30).",
+   "fecha": "2026-12-22T23:03:05+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/lazio-vence-inter-conquista-supercopa-italia-siete-anos-titulos_1797980508",
+   "titulo": "Lazio vence al Inter y conquista la Supercopa de Italia tras siete años sin títulos",
+   "resumen": "Con un doblete de Gustav Isaksen, el conjunto dirigido por Gennaro Gattuso se impuso por 2-1 en San Siro y levantó su sexta Supercopa.",
+   "fecha": "2026-12-22T23:01:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/sorata-35-personas-siguen-atrapadas-mina-esperan-operativo-rescate_1797980281",
+   "titulo": "Sorata: 35 personas siguen atrapadas en una mina y esperan un operativo de rescate",
+   "resumen": "Las autoridades informaron que los trabajadores continúan con vida y anunciaron un operativo aéreo para llegar hasta el lugar y ejecutar las tareas de rescate",
+   "fecha": "2026-12-22T22:58:01+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/la-gobernadora-de-nueva-york-indulto-a-50-cent-por-dos-condenas-de-drogas-de-hace-32-anos/",
+   "titulo": "La gobernadora de Nueva York indultó al rapero 50 Cent por dos condenas de drogas de hace 32 años",
+   "resumen": "Curtis Jackson, quien tenía 19 al recibir las sentencias no violentas, agradeció la resolución estatal y sostuvo que las restricciones afectaban sus viajes, emprendimientos y labores filantrópicas en el extranjero",
+   "fecha": "2026-12-22T22:55:19+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/estan-con-vida-activan-rescate-y-movilizan-helicoptero-para-auxiliar-a-mineros-en-sorata-HG25677110",
    "titulo": "“Están con vida”: activan rescate y movilizan helicóptero para auxiliar a mineros en Sorata",
@@ -27,6 +118,20 @@
    "resumen": "La Policía inició de oficio la investigación del asalto registrado a plena luz del día en Cochabamba y pide que la víctima se apersone a declarar",
    "fecha": "2026-12-22T22:45:50.489725+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/despejan-alameda-cuarto-anillo-doble-via-guardia_1797979518",
+   "titulo": "Despejan la alameda del cuarto anillo y la doble vía a La Guardia",
+   "resumen": "El operativo fue realizado por funcionarios de la Alcaldía, en respuesta a las denuncias hechas por los vecinos de la zona, ante la obstrucción de este espacio público y el peligro que representa para el lugar.",
+   "fecha": "2026-12-22T22:45:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/los-cdc-advierten-que-una-cepa-distinta-de-viruela-simica-ya-se-transmite-dentro-de-estados-unidos/",
+   "titulo": "Los CDC advierten que una cepa distinta de viruela símica ya se transmite dentro de Estados Unidos",
+   "resumen": "La agencia confirmó 300 contagios del clade Ib entre junio y diciembre de 2026, la mayoría sin vínculo con viajes al exterior, aunque los especialistas señalan que el peligro para la población sigue siendo reducido",
+   "fecha": "2026-12-22T22:44:17+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/gobierno-y-fuerzas-armadas-alistan-operativo-aereo-para-rescatar-a-35-mineros-atrapados-en-el-norte-de-la-paz/",
@@ -3408,111 +3513,6 @@
    "resumen": "Instaron al alcalde a instalarse en una mesa de diálogo junto con la empresa para destrabar el conflicto y garantizar la continuidad del servicio",
    "fecha": "2026-12-21T17:49:11.479855+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-le-estamos-dando-duro-al-crimen-organizado-con-mafias-no-podemos-ser-viables-EF25646741",
-   "titulo": "Paz: “Le estamos dando duro al crimen organizado, con mafias no podemos ser viables”",
-   "resumen": "“Algunos me están reclamando por qué le damos tan duro”, denunció el presidente Rodrigo Paz en referencia a los operativos contra el crimen organizado",
-   "fecha": "2026-12-21T17:49:11.479855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/masterchef/quien-fue-el-mejor-equipo-que-preparo-la-cena-navidena-AC25639081",
-   "titulo": "¿Quién fue el mejor equipo que preparó la cena navideña?",
-   "resumen": "Los ganadores celebraron eufóricos al conocer el resultado.",
-   "fecha": "2026-12-21T17:49:11.479855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-sobre-sus-dichos-de-la-justicia-el-que-quiera-entender-mal-va-a-entender-mal-respaldamos-al-sistema-judicial/?utm_source=rss&utm_medium=rss&utm_campaign=paz-sobre-sus-dichos-de-la-justicia-el-que-quiera-entender-mal-va-a-entender-mal-respaldamos-al-sistema-judicial",
-   "titulo": "Paz sobre sus dichos de la justicia: “El que quiera entender mal, va a entender mal; respaldamos al sistema judicial”",
-   "resumen": "El presidente del Estado, Rodrigo Paz, se refirió a sus polémicos dichos sobre la justicia y explicó que se refería a que desde su Gobierno, y en respaldo con la… The post Paz sobre sus dichos de la justicia: “El que quiera entender mal, va a entender mal; respaldamos al sistema judicial” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T17:45:00+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261221/bienes-declarados-bs-468-mil-viajes-colombia-dos-procesos-rodean-jueza",
-   "titulo": "Bienes declarados por Bs 468 mil, viajes a Colombia y dos procesos rodean a la jueza Áñez",
-   "resumen": "Carla Lorena Áñez Méndez, juez de Instrucción Penal, Anticorrupción y Contra la Violencia hacia las Mujeres N.º 2 de Santa Cruz, se encuentra en el ojo púbico por sus últimos fallos judiciales, procesos penales en su contra, vínculos y los constantes viajes a Colombia. En el extracto de la declaración jurada de bienes y rentas, en la Contraloría General del Estado, Áñez declaró en total 3 bienes. En bienes activos reporta 468.000,00; rentas…",
-   "fecha": "2026-12-21T17:34:35+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/muere-92-anos-legendario-cantante-estadounidense-frankie-valli_1797874192",
-   "titulo": "Muere a los 92 años el legendario cantante estadounidense Frankie Valli",
-   "resumen": "El artista fue mundialmente conocido por los éxitos 'Can’t Take My Eyes Off You', 'Sherry', 'Big Girls Don’t Cry' y 'Walk Like a Man', entre otros",
-   "fecha": "2026-12-21T17:29:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/puede-cambiarles-vida-otto-ritter-felicita-jp-velasco-centro-neurodesarrollo_1797874002",
-   "titulo": "“Puede cambiarles la vida”: Otto Ritter felicita a 'JP' Velasco por el centro de neurodesarrollo",
-   "resumen": "Luego de que Velasco anunciara la construcción de un Centro Integral de Neurodesarrollo Infantil para niños con autismo y otras neurodivergencias, el excandidato a la Gobernación cruceña expresó su respaldo al proyecto.",
-   "fecha": "2026-12-21T17:26:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/donald-trump-apunto-contra-los-democratas-tras-el-rechazo-en-el-senado-a-la-ley-de-defensa-dan-esperanza-a-iran/",
-   "titulo": "Donald Trump apuntó contra los demócratas tras el rechazo en el Senado a la ley de defensa: \"Dan esperanza a Irán\"",
-   "resumen": "El mandatario afirmó en Truth Social que la obstrucción causará tiempo y vidas, aunque aseguró que Estados Unidos prevalecerá y que Teherán no obtendrá armas nucleares tras la sesión nocturna",
-   "fecha": "2026-12-21T17:26:06+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261221/nos-unimos-salvar-al-pais-dos-podemos-irnos-llamado-lara-paz",
-   "titulo": "“O nos unimos para salvar al país o los dos podemos irnos”: el llamado de Lara a Paz",
-   "resumen": "El vicepresidente Edmand Lara pidió al presidente Rodrigo Paz que no le cierre las puertas a sus iniciativas para “sacar adelante al país” al asegurar que, recientemente, le envió una carta para informarle que tenía un proveedor directo de combustible y que había inversionistas dispuestos a pagar la deuda con Trafigura, de más de 500 millones de dólares por ocho meses de deuda. En declaraciones brindadas este lunes ante la prensa, Lara sostuvo…",
-   "fecha": "2026-12-21T17:24:35+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ministerio-trabajo-admite-no-tiene-datos-pago-aguinaldo-empresas-publicas-privadas_1797873839",
-   "titulo": "Ministerio de Trabajo admite que no tiene datos sobre el pago del aguinaldo en empresas privadas",
-   "resumen": "El ministro Pablo Camacho señaló que la institución debe revisar planillas para conocer cuántas empresas cumplieron con el beneficio y cuántos trabajadores lo recibieron. Anunció un proceso de digitalización para modernizar el registro y seguimiento.",
-   "fecha": "2026-12-21T17:23:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/siete-farmacias-de-florida-pagaran-usd-113-millones-por-un-presunto-fraude-a-medicare-medicaid-y-tricare/",
-   "titulo": "Siete farmacias de Florida pagarán USD 11,3 millones por un presunto fraude a Medicare, Medicaid y TRICARE",
-   "resumen": "Las compañías alcanzaron acuerdos civiles tras acusaciones sobre sobornos ilegales destinados a conseguir recetas inválidas, informó Justicia estadounidense junto con autoridades estatales involucradas en investigación judicial",
-   "fecha": "2026-12-21T17:22:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/11/30/google-confirmo-que-la-gente-ya-no-busca-como-antes/",
-   "titulo": "Google confirmó que la gente ya no busca como antes",
-   "resumen": "Un documento interno muestra el próximo paso: un asistente que te conozca a fondo y haga las cosas por vos",
-   "fecha": "2026-12-21T17:18:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/destrozaron-colmena-de-abejas-en-obrajes-frente-subalcald%C3%ADa",
-   "titulo": "Destrozaron colmena de abejas en Obrajes frente a Subalcaldía",
-   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Algunos activistas ambientales estaban en una reunión en la plaza Roma, cuando de pronto evidenciaron que estaban regados pedazos de una colmena de abejas, misma que provenía del interior del tocón de un árbol añoso. La escena se encontró frente de la subalcaldía de la zona sur, entre las calles 11 y 12 de ese barrio paceño.",
-   "fecha": "2026-12-21T17:17:55+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/choferes-dicen-estar-insatisfechos-con-la-modificacion-del-decreto-5716-porque-no-se-estabiliza-el-precio-del-diesel/?utm_source=rss&utm_medium=rss&utm_campaign=choferes-dicen-estar-insatisfechos-con-la-modificacion-del-decreto-5716-porque-no-se-estabiliza-el-precio-del-diesel",
-   "titulo": "Choferes dicen estar “insatisfechos” con la modificación del Decreto 5716 porque no se estabiliza el precio del diésel",
-   "resumen": "Víctor Tarqui, dirigente de la Confederación de Choferes de Bolivia, afirmó que su sector quedó “insatisfecho” con la modificación del Decreto 5716 debido a que no garantiza la estabilización del… The post Choferes dicen estar “insatisfechos” con la modificación del Decreto 5716 porque no se estabiliza el precio del diésel first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T17:12:11+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/diputado-critica-pge-regira-facto-cuarto-ano-consecutivo_1797873053",
-   "titulo": "Diputado critica que el PGE regirá “de facto” por cuarto año consecutivo",
-   "resumen": "El diputado José Luis Porcel cuestionó que la Asamblea Legislativa no haya concluido el tratamiento del presupuesto antes del receso de fin de año y denunció que el Gobierno dilató el debate para evitar modificaciones.",
-   "fecha": "2026-12-21T17:10:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/paz-asegura-que-respeta-al-poder-judicial-y-pide-encarcelar-%E2%80%9Cladrones%E2%80%9D-y-%E2%80%9Cmafiosos%E2%80%9D",
-   "titulo": "Paz asegura que respeta al Poder Judicial y pide encarcelar a “ladrones” y “mafiosos”",
-   "resumen": "El presidente Rodrigo Paz se ha pronunciado sobre tras las críticas a sus declaraciones sobre la justicia. Aseguró que respeta al Poder Judicial, pero ratificó que se debe meter a la cárcel a los ladrones y mafiosos. En una entrevista con Maggy Talavera, Paz dijo el fin de semana que estaba “metiendo a la cárcel a todo el mundo”. Esas declaraciones fueron criticadas por políticos, como el diputado Carlos Alarcón, quien consideró que se insinuaba…",
-   "fecha": "2026-12-21T17:08:43+00:00",
-   "medio": "Erbol"
   }
  ]
 }
