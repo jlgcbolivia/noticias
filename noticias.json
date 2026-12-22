@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:55:01.555883+00:00",
+ "actualizado": "2026-12-22T16:56:49.732779+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,202 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/jueza-anez-no-se-presenta-a-declarar-ante-la-fiscalia-y-se-anticipa-que-puede-ser-destituida-KH25669056",
+   "titulo": "Jueza Áñez no se presenta a declarar ante la Fiscalía y se anticipa que puede ser destituida",
+   "resumen": "Tras ser liberada en una audiencia cautelar, Carla Lorena Áñez ahora enfrenta un nuevo proceso por presunto consorcio y tráfico de influencias",
+   "fecha": "2026-12-22T16:56:49.732779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-hallan-vehiculo-que-se-sospecha-fue-usado-en-el-robo-a-un-cajero-automatico-AG25670426",
+   "titulo": "Santa Cruz: Hallan vehículo que se sospecha fue usado en el robo a un cajero automático",
+   "resumen": "Efectivos de la Felcc y Diprove precintaron el motorizado tras el atraco registrado la noche del lunes en la avenida Santos Dumont de la capital cruceña. En ...",
+   "fecha": "2026-12-22T16:56:49.732779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/habilitan-prerregistro-digital-para-permisos-de-viaje-de-ninos-y-adolescentes-DH25667949",
+   "titulo": "Habilitan prerregistro digital para permisos de viaje de niños y adolescentes",
+   "resumen": "La Defensoría de la Niñez informó que padres o tutores pueden cargar datos y documentos en línea para agilizar el trámite y acudir con un código a la impresi...",
+   "fecha": "2026-12-22T16:56:49.732779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tdj-garantiza-independencia-judicial-y-deja-en-manos-de-la-fiscalia-la-investigacion-contra-anez-y-gutierrez-OH25668754",
+   "titulo": "TDJ garantiza independencia judicial y deja en manos de la Fiscalía la investigación contra Áñez y Gutiérrez",
+   "resumen": "Según la autoridad, ambos jueces fueron alcanzados por investigaciones fiscales vinculadas a resoluciones emitidas en distintos procesos",
+   "fecha": "2026-12-22T16:56:49.732779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/detectan-tres-casos-de-coronavirus-mers-incluido-uno-mortal-en-china-segun-la-oms-PG25670186",
+   "titulo": "Detectan tres casos de coronavirus MERS, incluido uno mortal, en China, según la OMS",
+   "resumen": "Se informó que los tres pacientes tienen más de 50 años en el momento en que se detectó el contagio",
+   "fecha": "2026-12-22T16:56:49.732779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/los-seis-acusados-por-la-muerte-de-maradona-condenados-a-penas-de-entre-3-y-10-anos-en-argentina-JH25669536",
+   "titulo": "Los seis acusados por la muerte de Maradona condenados a penas de entre 3 y 10 años en Argentina",
+   "resumen": "Los tres médicos fueron hallados culpables de homicidio simple con dolo eventual, por actuar a sabiendas de que podían ocasionar la muerte del astro del fútb...",
+   "fecha": "2026-12-22T16:56:49.732779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/quien-es-manuel-rocha-el-exembajador-de-estados-unidos-que-espio-para-cuba-durante-40-anos-y-acepto-renunciar-a-su-ciudadania/",
+   "titulo": "Quién es Manuel Rocha, el exembajador de Estados Unidos que espió para Cuba durante 40 años y aceptó renunciar a su ciudadanía",
+   "resumen": "Un tribunal federal en Miami selló el caso más prolongado de infiltración extranjera en la historia del servicio exterior norteamericano. Detrás del fallo, una historia de cuatro décadas que los servicios de inteligencia de EE.UU. tardaron demasiado en descifrar",
+   "fecha": "2026-12-22T16:54:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/unifranz-ux-evolucion-experiencia-digital-integral-universidad/202612221252331000858.html",
+   "titulo": "UNIFRANZ UX+: la evolución de la experiencia digital integral en la universidad",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} A diferencia de una plataforma académica tradicional, concentrada en funciones como consultar contenidos, entregar tareas o revisar información, UX+ reúne distintas dimensiones de la vida universitaria.",
+   "fecha": "2026-12-22T16:52:33+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-empresa-de-los-angeles-pagara-usd-525-millones-tras-anos-de-fraude-en-inscripciones-sobornos-y-facturacion-falsa-a-medicare/",
+   "titulo": "Una empresa de Los Ángeles pagará USD 525 millones tras años de fraude en inscripciones, sobornos y facturación falsa a Medicare",
+   "resumen": "El mayor acuerdo bajo la Ley de Reclamos Falsos contra un proveedor de cuidado de heridas cierra un caso en el que la compañía ocultó condenas penales, pagó a clínicos y facturó como atención médica servicios que nunca supervisó un médico",
+   "fecha": "2026-12-22T16:44:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/deslizamiento-bloquea-la-via-locotal-villa-tunari-maquinaria-de-la-abc-trabaja-en-la-zona/",
+   "titulo": "Deslizamiento bloquea la vía Locotal–Villa Tunari; maquinaria de la ABC trabaja en la zona",
+   "resumen": "Cochabamba, 22 de diciembre de 2026 (ABI). – Debido a un derrumbe, la Administradora Boliviana de Carreteras (ABC) informó que se cortó la transitabilidad en el tramo Locotal – Villa Tunari. De acuerdo con el reporte de la entidad, el deslizamiento ocurrió en el sector de San Jacinto, en el departamento de Cochabamba.Ante esta situación, […] La entrada Deslizamiento bloquea la vía Locotal–Villa Tunari; maquinaria de la ABC trabaja en la zona se…",
+   "fecha": "2026-12-22T16:39:23+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/denuncian-sistema-sorteos-judiciales-habria-sido-manipulado-beneficiar-ciertos-jueces_1797957505",
+   "titulo": "Denuncian que el sistema de sorteos judiciales habría sido manipulado para beneficiar a ciertos jueces",
+   "resumen": "Una abogada habría tenido acceso al sistema informático y lo habría paralizado para favorecer a determinados administradores de justicia, según denunció la magistrada titular del Tribunal Supremo de Justicia de Bolivia.",
+   "fecha": "2026-12-22T16:38:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/evismo-presenta-denuncia-penal-por-los-cortes-de-energ%C3%ADa-en-el-tr%C3%B3pico",
+   "titulo": "Evismo presenta denuncia penal por los cortes de energía en el Trópico",
+   "resumen": "Evo Morales y autoridades del Trópico de Cochabamba presentaron este martes una denuncia penal contra Fernando Cerimedo y funcionarios del área de energía, debido a los cortes de electricidad que consideraron intencionales en esa región. La información fue proporcionada por el dirigente David Veizaga, quien se trasladó a Sucre para formalizar la denuncia.",
+   "fecha": "2026-12-22T16:37:59+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-reconoce-interes-patricio-rodriguez_1797957063",
+   "titulo": "Blooming reconoce su interés por Patricio Rodríguez",
+   "resumen": "La dirigencia celeste comenzó a trabajar en el armado del plantel para 2027 y tiene al mediocampista argentino entre sus prioridades. Fabricio Franzhek, secretario general del club, confirmó a DIEZ que existe interés en contar con sus servicios, aunque reconoció que sus pretensiones económicas son elevadas.",
+   "fecha": "2026-12-22T16:31:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pando/bolivia-apunta-conectar-peru-brasil-traves-nuevo-corredor-comercial_1797957049",
+   "titulo": "Bolivia apunta a conectar Perú y Brasil a través de un nuevo corredor comercial",
+   "resumen": "El Ministro de la Presidencia afirmó que la carretera Extrema-Cobija ya cuenta con financiamiento y que permitirá vincular los mercados de Pando y Beni con Brasil y los puertos peruanos.",
+   "fecha": "2026-12-22T16:30:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/diesel-calcula-precio-cambia-nuevo-decreto_1797956672",
+   "titulo": "Diésel: ¿cómo se calcula el precio y qué cambia con el nuevo decreto?",
+   "resumen": "El Decreto Supremo 5792 permite actualizar siete componentes de la estructura de costos del combustible cuando registren variaciones. La fórmula mantiene como referencia una cotización internacional publicada en Houston, pero incorpora una vía adicional para modificar el precio por cambios en costos de importación y logística.",
+   "fecha": "2026-12-22T16:24:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-policia-de-florida-fue-arrestado-por-vender-peptidos-por-discord-y-lavar-dinero-en-tiktok-shop/",
+   "titulo": "Un policía de Florida fue arrestado por vender péptidos por Discord y lavar dinero en TikTok Shop",
+   "resumen": "Thomas Joseph Seponski Jr., agente del condado de Marion desde agosto de 2024, quedó detenido sin fianza el 21 de diciembre y enfrenta decenas de imputaciones por comercialización no autorizada de fármacos",
+   "fecha": "2026-12-22T16:23:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-33/",
+   "titulo": "TODO POR PARTES",
+   "resumen": "🔭 HOY EN TODO POR PARTES | Martes 22 de diciembre, desde las 12:00 🌎 ¿Por qué, mientras Bolivia recibe el verano, medio planeta empieza el invierno? En \"Un grano en el universo\", nuestro segmento de astronomía, viajamos de los solsticios y equinoccios a los templos que las antiguas civilizaciones alinearon con el sol. Y seguimos más lejos: hasta Saturno y Urano, donde las estaciones pueden durar décadas. Una invitación a mirar el cielo y…",
+   "fecha": "2026-12-22T16:21:23+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://abi.bo/tab-traslada-83-vacas-lecheras-de-alta-genetica-con-exito-desde-chile-hasta-panama-en-vuelo-de-carga/",
+   "titulo": "TAB traslada 83 vacas lecheras de alta genética con éxito desde Chile hasta Panamá en vuelo de carga",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Transportes Aéreos Bolivianos (TAB) informó que concretó, exitosamente, el transporte aéreo de 83 vacas lecheras de alta genética, con un peso aproximado de 49.000 kilogramos, desde Santiago de Chile hasta la ciudad de Panamá. “Por las características de la carga, esta operación demandó una planificación especializada […] La entrada TAB traslada 83 vacas lecheras de alta genética con éxito desde Chile…",
+   "fecha": "2026-12-22T16:20:42+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/promulgan-ley-que-aprueba-credito-de-us-500-millones-del-banco-mundial-para-sostenibilidad-fiscal/",
+   "titulo": "Promulgan ley que aprueba crédito de $us 500 millones del Banco Mundial para sostenibilidad fiscal",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz promulgó la Ley 1809, normativa que viabiliza un crédito internacional por $us 500 millones destinados al respaldo económico y fiscal del país. De acuerdo con el Artículo Único de la disposición publicada en la Gaceta Oficial de Bolivia, la norma aprueba el […] La entrada Promulgan ley que aprueba crédito de $us 500 millones del Banco Mundial para sostenibilidad fiscal se publicó…",
+   "fecha": "2026-12-22T16:20:05+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/condenan-seis-profesionales-salud-muerte-maradona_1797956246",
+   "titulo": "Condenan a seis profesionales de la salud por la muerte de Maradona",
+   "resumen": "El médico de cabecera Leopoldo Luque recibió 10 años de prisión por homicidio simple con dolo eventual. Otros cinco integrantes del equipo médico también fueron sentenciados por su responsabilidad en el fallecimiento del astro argentino.",
+   "fecha": "2026-12-22T16:17:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/edwin-callapino-propone-cambiar-2-ascensos-directos-dos-descensos-directos-2027/202612221214231000855.html",
+   "titulo": "Edwin Callapino propone cambiar a 2 ascensos directos y dos descensos directos para el 2027",
+   "resumen": "¿Quién sale favorecido? El vicepresidente de la Federación Boliviana de Fútbol (FBF) y titular de la División Aficionados, Edwin Callapino, anunció que impulsará una importante reforma en el sistema de competencia para la temporada 2027: suprimir...",
+   "fecha": "2026-12-22T16:14:23+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/jaime-soliz-jueces-clan-amigos_1797956034",
+   "titulo": "Jaime Soliz: “Los jueces son un clan de amigos”",
+   "resumen": "Cinco jueces se excusaron de definir la situación de su colega Álvaro Gutiérrez. Soliz pidió revisar la elección de magistrados y confirmó que se postulará a fiscal general.",
+   "fecha": "2026-12-22T16:13:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/riada-y-mazamorra-golpean-a-irupana-en-medio-de-emergencias-en-la-paz/",
+   "titulo": "Riada y mazamorra golpean a Irupana en medio de emergencias en La Paz",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Tras una fuerte riada, el municipio de Irupana, en los Yungas del departamento de La Paz, se vio afectado con una mazamorra que llegó hasta su plaza. De acuerdo con el reporte de Radio Panorama Yungas, el hecho ocurrió la madrugada de este martes, producto de […] La entrada Riada y mazamorra golpean a Irupana en medio de emergencias en La Paz se publicó primero en ABI .",
+   "fecha": "2026-12-22T16:09:49+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/magistrada-revela-manipulaci%C3%B3n-del-sistema-de-sorteo-de-causas-para-favorecer-ciertos",
+   "titulo": "Magistrada revela manipulación del sistema de sorteo de causas para favorecer a ciertos jueces",
+   "resumen": "La magistrada del Tribunal Supremo de Justicia (TSJ), Mirian Rosell, denunció una presunta manipulación del Sistema Informático de Gestión de Causas (SIGC) para direccionar procesos hacia determinados jueces y otorgarles supuestos privilegios en la asignación de causas. La denuncia surge en medio de los cuestionamientos sobre el manejo de procesos vinculados al crimen organizado en Santa Cruz. “Una abogada manejaba el sistema informático.",
+   "fecha": "2026-12-22T16:08:39+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/martins-no-se-olvida-del-repechaje-y-asegura-que-si-era-convocado-bolivia-clasificaba-al-mundial/?utm_source=rss&utm_medium=rss&utm_campaign=martins-no-se-olvida-del-repechaje-y-asegura-que-si-era-convocado-bolivia-clasificaba-al-mundial",
+   "titulo": "Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial",
+   "resumen": "El goleador histórico de la Selección boliviana de fútbol, Marcelo Martins, no se olvida del repechaje al Mundial y reiteró que si era convocado a las series que se jugaron… The post Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T16:05:06+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/inundaciones-en-los-municipio-del-norte-de-la-paz/",
+   "titulo": "Inundaciones en los Municipio del norte de La Paz",
+   "resumen": "La Paz, 22 de diciembre 2026 (ABI). –Ante las emergencias reportadas por las intensas precipitaciones en el norte del departamento de La Paz, el Viceministerio de Defensa Civil activó acciones de coordinación y respuesta para atender a las familias afectadas por el desborde del río Merque, en el municipio de Mapiri, y las inundaciones registradas […] La entrada Inundaciones en los Municipio del norte de La Paz se publicó primero en ABI .",
+   "fecha": "2026-12-22T16:04:04+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/la-navidad-se-encarece-en-estados-unidos-por-vuelos-hoteles-juguetes-y-alimentos/",
+   "titulo": "La Navidad se encarece en Estados Unidos por vuelos, hoteles, juguetes y alimentos",
+   "resumen": "Los pasajes nacionales promedian USD 452 y los precios de regalos y comidas aumentaron, aunque se prevé un gasto récord durante las fiestas de 2026",
+   "fecha": "2026-12-22T16:03:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/inundaciones-norte-paz-dejan-fallecido-desaparecidos-familias-evacuadas/202612221201321000853.html",
+   "titulo": "Inundaciones en el norte de La Paz dejan un fallecido, desaparecidos y familias evacuadas",
+   "resumen": "La crecida de los ríos provocó inundaciones en Mapiri y Tipuani, afectó viviendas y causó el colapso de un puente. Defensa Civil coordina la atención de las familias damnificadas.",
+   "fecha": "2026-12-22T16:01:32+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/jueza-anez-no-se-presenta-a-declarar-ante-la-fiscalia-por-el-caso-de-consorcio-y-trafico-de-influencias-en-su-contra-KH25669056",
    "titulo": "Jueza Áñez no se presenta a declarar ante la Fiscalía por el caso de consorcio y tráfico de influencias en su contra",
@@ -78,11 +274,32 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/consejo-magistratura-advierte-sanciones-posibles-destituciones-jueces-anez-gutierrez_1797954529",
+   "titulo": "Consejo de la Magistratura advierte con sanciones y posibles destituciones a los jueces Áñez y Gutiérrez",
+   "resumen": "Manuel Baptista explicó que tres faltas graves pueden derivar en un proceso por falta gravísima y eventualmente en la destitución de los administradores de justicia.",
+   "fecha": "2026-12-22T15:48:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/fmi-realiza-segundo-desembolso-us-207-2-millones-bcb-divisas-aumentan-us-1-232-3-millones_1797954526",
+   "titulo": "FMI realiza segundo desembolso de $us 207,2 millones al BCB y las divisas aumentan en $us 1.232,3 millones",
+   "resumen": "De acuerdo al Banco Central de Bolivia, al 21 de diciembre de 2026, las Reservas Internacionales (RI), incluyendo el oro, llegan a $us 4.126,1 millones, un nivel que, según la identidad fortalece la estabilidad de la economía nacional",
+   "fecha": "2026-12-22T15:48:46+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://oxigeno.bo/organo-judicial-advierte-que-la-independencia-judicial-no-implica-impunidad-para-jueces-y-niega-presiones/?utm_source=rss&utm_medium=rss&utm_campaign=organo-judicial-advierte-que-la-independencia-judicial-no-implica-impunidad-para-jueces-y-niega-presiones",
    "titulo": "Órgano Judicial advierte que la independencia judicial no implica impunidad para jueces y niega presiones",
    "resumen": "Las principales autoridades del Órgano Judicial se pronunciaron este martes respecto a la independencia judicial y los últimos casos de aprehensiones a jueces por sus respectivas sentencias judiciales en casos… The post Órgano Judicial advierte que la independencia judicial no implica impunidad para jueces y niega presiones first appeared on Oxígeno Digital .",
    "fecha": "2026-12-22T15:46:57+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/fundacion-milenio-falta-credito-mercados-burocracia-frena-crecimiento-pequenas-empresas_1797954405",
+   "titulo": "Fundación Milenio: falta de crédito, mercados y burocracia frena el crecimiento de las pequeñas empresas",
+   "resumen": "Henry Oporto, presidente de la organización advierte que gran parte de las unidades productivas permanece estancada en la informalidad y propone nueve reformas para facilitar su acceso a clientes, financiamiento y trámites. El estudio también identifica avances en el desempeño de empresas que operan en Bolivia.",
+   "fecha": "2026-12-22T15:46:45+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/detuvieron-al-bibliotecario-de-la-universidad-brown-por-33-cargos-de-delitos-sexuales-contra-una-nina-en-florida/",
@@ -106,6 +323,20 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/la-paz/paz-rompio-record-calor-15-anos-redes-paj_1797953717",
+   "titulo": "La Paz rompió un récord de calor de 15 años y en las redes ya es ‘La Paj’",
+   "resumen": "Los 28,4 °C del 22 de noviembre superaron en siete grados el promedio de las máximas del mes en el centro paceño. El pasado fin de semana el termómetro volvió a subir hasta los 27,2 °C.",
+   "fecha": "2026-12-22T15:35:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/club-salchichas-paz-busca-llenar-pancitas-perritos-callejeros-esta-navidad_1797953698",
+   "titulo": "Club Salchichas La Paz busca llenar pancitas de perritos callejeros esta Navidad",
+   "resumen": "Voluntarios impulsan por cuarto año la campaña “Unidos por una pancita llena”, que el 27 de diciembre llevará comida a los peluditos en situación de calle. Reciben donaciones de arroz, menudencias, croquetas y verduras.",
+   "fecha": "2026-12-22T15:34:58+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/fmi-desembolsa-us-2072-millones-bolivia-segundo-pago-bcb/202612221131391000849.html",
    "titulo": "FMI desembolsa $us 207,2 millones a Bolivia: segundo pago al BCB",
    "resumen": "El Banco Central de Bolivia (BCB) informó que este lunes recibió un segundo desembolso del Fondo Monetario Internacional (FMI) por $us 207,2 millones, correspondiente al primer tramo del préstamo otorgado en el marco del Servicio Ampliado de ese...",
@@ -125,6 +356,13 @@
    "resumen": "El esquema usó identidades falsas y redes sociales para distribuir narcóticos; en total, nueve personas enfrentan condena por el caso",
    "fecha": "2026-12-22T15:24:09+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/negociado-favores-chats-evidencian-jueces-anez-gutierrez-definian-detenciones-desprecintados_1797952956",
+   "titulo": "\"Negociados y favores\": chats evidencian que los jueces Áñez y Gutiérrez definían detenciones y desprecintados",
+   "resumen": "Los resultados del informe forense de los celulares de los jueces Carla Lorena Áñez y Álvaro Gutiérrez dan cuenta de su cercanía y que influían en casos en favor de sus \"amistades\"",
+   "fecha": "2026-12-22T15:22:36+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/avengers-doomsday-hace-historia-en-los-cines-todos-los-records-que-consiguio-en-su-estreno/",
@@ -237,6 +475,13 @@
    "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – El Banco Central de Bolivia (BCB) informó que este lunes recibió un segundo desembolso del Fondo Monetario Internacional (FMI) por $us 207,2 millones, correspondiente al primer tramo del préstamo otorgado en el marco del Servicio Ampliado de ese organismo internacional. “Este desembolso permite que las Reservas […] La entrada BCB recibe segundo desembolso del FMI por $us 207, 2 millones se publicó primero…",
    "fecha": "2026-12-22T14:46:39+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/autoridades-judiciales-sorprenden-juguetes-cientos-ninos-cotoca_1797950696",
+   "titulo": "Autoridades judiciales sorprenden con juguetes a cientos de niños en Cotoca",
+   "resumen": "La magistrada Miriam Rosell y la presidenta del Tribunal Departamental de Justicia, Gladis Alba, visitaron el barrio Rinconcito Mapaizo para compartir regalos con las familias.",
+   "fecha": "2026-12-22T14:44:56+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/paz-promulga-tres-leyes-que-aprueban-us-845-millones-en-creditos-internacionales/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-tres-leyes-que-aprueban-us-845-millones-en-creditos-internacionales",
@@ -3268,251 +3513,6 @@
    "resumen": "El juez Álvaro Gutiérrez comparecerá este lunes en una audiencia de medidas cautelares mientras que su defensa califica este proceso de \"irrisorio\".",
    "fecha": "2026-12-21T03:09:43+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/suman-85-los-fallecidos-por-lluvias-causadas-por-el-nino-en-ecuador/",
-   "titulo": "Suman 85 los fallecidos por lluvias causadas por El Niño en Ecuador",
-   "resumen": "",
-   "fecha": "2026-12-21T03:02:29+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/era-empleada-del-gobierno-tuto-cuestiona-la-designacion-de-norka-diaz-como-fiscal-superior-anticorrupcion-GC25638493",
-   "titulo": "“Era empleada del Gobierno”: Tuto cuestiona la designación de Norka Díaz como fiscal superior anticorrupción",
-   "resumen": "“Cuando uno pone en instituciones independientes a alguien como esta persona (...) que era empleada del Gobierno y después va a la Fiscalía, eso es Juan Lanc...",
-   "fecha": "2026-12-21T02:58:00.896241+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/un-ensamble-de-la-filarmonica-de-santa-cruz-de-la-sierra-se-presento-en-el-barrio-las-palmas-HC25638258",
-   "titulo": "Un ensamble de la Filarmónica de Santa Cruz de la Sierra se presentó en el barrio Las Palmas",
-   "resumen": "Varias familias llegaron hasta la plaza principal del barrio Las Palmas para participar de esta presentación",
-   "fecha": "2026-12-21T02:58:00.896241+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/migracion-certifica-frecuentes-viajes-exterior-jueza-carla-lorena-anez_1797820809",
-   "titulo": "Migración certifica frecuentes viajes al exterior de jueza Carla Lorena Áñez",
-   "resumen": "A requerimiento de Fiscalía se certificó que registra viajes a Colombia, Panamá, Perú, Brasil y Argentina. Revelan que su exesposo tiene antecedentes por narcotráfico. La jueza estuvo casada con el hermano de John Wilson Díaz, preso en Paraguay vinculado al asesinato del fiscal Pecci",
-   "fecha": "2026-12-21T02:40:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/tcp-reclama-a-la-alp-por-dos-anos-sin-completar-magistrados/",
-   "titulo": "TCP reclama a la ALP por dos años sin completar magistrados",
-   "resumen": "",
-   "fecha": "2026-12-21T02:32:19+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/policia-amplia-7-febrero-2027-plazo-inspeccion-tecnica-vehicular/202612202207551000785.html",
-   "titulo": "Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular",
-   "resumen": "La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por incumplir esta obligación comenzarán a aplicarse desde el lunes 8...",
-   "fecha": "2026-12-21T02:07:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eju.tv/2026/12/ministro-zamora-senala-que-primeros-meses-de-2027-se-definira-el-futuro-de-boa/",
-   "titulo": "Ministro Zamora señala que primeros meses de 2027 se definirá el futuro de BoA",
-   "resumen": "",
-   "fecha": "2026-12-21T02:07:15+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/fiscal-general-afirma-independencia-judicial-no-debe-proteger-juez-corrupto_1797818475",
-   "titulo": "Fiscal General afirma que la independencia judicial no debe proteger “al juez corrupto”",
-   "resumen": "El mensaje del Ministerio Público que dirige José Armando Urioste se da ante la ola de críticas hacia las actuaciones por las recientes aprehensiones de jueces en Santa Cruz",
-   "fecha": "2026-12-21T02:01:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/carlos-tevez-despide-futbol-noche-colmada-estrellas_1797818471",
-   "titulo": "Carlos Tevez se despide del fútbol en una noche colmada de estrellas",
-   "resumen": "Carlos Tevez oficializó este domingo su despedida del fútbol en un colmado de figuras internacionales encabezadas por Lionel Messi, el exportero italiano Gianluigi Buffon y el exinternacional Sergio 'Kun' Agüero ante una multitud que colmo las gradas del estadio 'La Bombonera' de Buenos Aires.",
-   "fecha": "2026-12-21T02:01:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/salud-activa-vigilancia-confirmar-dos-casos-sublinaje-covid-19-pais/202612202158521000783.html",
-   "titulo": "Salud activa vigilancia tras confirmar dos casos del sublinaje de Covid-19 en el país",
-   "resumen": "Dos casos de sublinaje de Covid-19, PJ.2.1, descendiente de Ómicron, fueron detectados en Santa Cruz y Chuquisaca. Ante este panorama, el Ministerio de Salud y Deportes activó el seguimiento de los casos y vigilancia epidemiológica. Según la...",
-   "fecha": "2026-12-21T01:58:52+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/periodistas-deber-reciben-distinciones_1797817808",
-   "titulo": "Periodistas de EL DEBER reciben distinciones",
-   "resumen": "Gina Mendía es finalista en periodismo económico y Linda González figura entre las ‘Voces que inspiran’",
-   "fecha": "2026-12-21T01:50:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/amplian-plazo-para-la-inspeccion-tecnica-vehicular-y-fijan-la-fecha-para-aplicar-multas-DC25637712",
-   "titulo": "Amplían plazo para la Inspección Técnica Vehicular y fijan la fecha para aplicar multas",
-   "resumen": "Estaba previsto que este domingo concluya el plazo para realizar la Inspección Técnica Vehicular; sin embargo, la Policía amplió el plazo",
-   "fecha": "2026-12-21T01:34:56.679706+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tome-previsiones-pronostican-temperaturas-superiores-a-los-40-grados-en-santa-cruz-FC25636928",
-   "titulo": "Tome previsiones: pronostican temperaturas superiores a los 40 grados en Santa Cruz",
-   "resumen": "El agrometeorólogo Luis Alberto Alpire advierte que se registrarán altas temperaturas en la semana navideña. Sugiere no exponerse al sol en horarios pico e i...",
-   "fecha": "2026-12-21T01:34:56.679706+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/potosi-destruyen-82-viveros-de-marihuana-la-produccion-iba-a-ser-trasladada-a-chile-OC25637283",
-   "titulo": "Potosí: Destruyen 82 viveros de marihuana; la producción iba a ser trasladada a Chile",
-   "resumen": "El operativo se realizó en la localidad de Lagunillas, donde la Policía y las Fuerzas Armadas destruyeron los viveros con plantaciones de marihuana",
-   "fecha": "2026-12-21T01:34:56.679706+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/carlitos-tevez-dijo-adios-al-futbol-con-una-emotiva-despedida-en-la-bombonera-NC25637659",
-   "titulo": "Carlitos Tévez dijo adiós al fútbol con una emotiva despedida en La Bombonera",
-   "resumen": "El argentino Carlos Tévez tuvo un adiós soñado y emotivo para poner punto final a su carrera deportiva, llena de gloria y títulos con su partido de despedida, este domingo 20 de diciembre en la mítica Bombonera de Buenos Aires. En un duelo especial entre el equipo de leyendas de Boca Juniors y los a...",
-   "fecha": "2026-12-21T01:34:56.679706+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/vecinos-convierten-calles-paseos-viven-navidad-rezos-nino-jesus_1797815906",
-   "titulo": "Vecinos convierten calles paseos y viven la Navidad con rezos al Niño Jesús",
-   "resumen": "Una veintena de familias de la calle Celedonio Figueroa mantiene la tradición de rezar la novena al Niño Dios. Llenan de luces y colores sus fachadas para alegrar a los pequeños. La calle Boquerón también se transforma en un paseo navideño",
-   "fecha": "2026-12-21T01:18:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/bolivia-suecia-acuerdan-fortalecer-cooperacion-cierre-embajada-residente/202612202114021000781.html",
-   "titulo": "Bolivia y Suecia acuerdan fortalecer la cooperación tras el cierre de la embajada residente",
-   "resumen": "El canciller Héctor Huanca recibió en visita protocolar a la embajadora de Suecia en Bolivia, Johanna Teague, en un encuentro marcado por el cierre definitivo de la misión diplomática residente del país europeo y la proyección de una nueva etapa...",
-   "fecha": "2026-12-21T01:14:02+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/crece-demanda-paneles-solares-reducen-95-costo-electrico_1797815477",
-   "titulo": "Crece demanda de paneles solares que reducen 95% del costo eléctrico",
-   "resumen": "El incremento de instalaciones fotovoltaicas en hogares responde a la búsqueda de ahorro frente a la incertidumbre energética. Instaladoras reportan un aumento de proyectos y alistan inversiones en parques solares privados",
-   "fecha": "2026-12-21T01:11:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/vocero-es-posible-constitucionalizar-central-ley-inversiones-agenda/202612202110261000779.html",
-   "titulo": "Vocero: Es posible constitucionalizar lo central de la Ley de Inversiones, está en agenda",
-   "resumen": "El Gobierno tiene en agenda la modificación parcial de la Constitución Política del Estado para incorporar en ella aspectos centrales de la Ley de Inversiones, como ser la prohibición de expropiación o nacionalización de la propiedad privada de...",
-   "fecha": "2026-12-21T01:10:26+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular/",
-   "titulo": "Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular",
-   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por incumplir esta obligación comenzarán a aplicarse desde el lunes 8 de febrero. La ampliación fue autorizada […] La entrada Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular se publicó…",
-   "fecha": "2026-12-21T01:08:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261220/santa-cruz-justicia-dicta-detencion-preventiva-ocho-nuevos-implicados",
-   "titulo": "Santa Cruz: Justicia dicta detención preventiva para ocho nuevos implicados en el ataque armado a una clínica",
-   "resumen": "La Justicia determinó este domingo la detención preventiva para seis ciudadanos brasileños y dos bolivianos, acusados de participar en el ataque a la Clínica Las Américas de la capital cruceña, con la presunta intención de rescatar a Junior de Almeida. De acuerdo con la resolución judicial, se dispuso que deberán permanecer recluidos durante 180 días en diferentes cárceles del país, entre ellas Palmasola, Chonchocoro y El Abra.",
-   "fecha": "2026-12-21T01:02:07+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/amplian-inspeccion-tecnica-vehicular-pais-febrero-2027_1797814371",
-   "titulo": "Amplían la Inspección Técnica Vehicular en el país hasta febrero de 2027",
-   "resumen": "Esta jornada se observó varias filas de motorizados donde conductores aguardaban su turno para realizar dicho trámite",
-   "fecha": "2026-12-21T00:52:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/salud-activa-vigilancia-tras-confirmar-dos-casos-del-sublinaje-de-covid-19-en-el-pais/",
-   "titulo": "Salud activa vigilancia tras confirmar dos casos del sublinaje de Covid-19 en el país",
-   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Dos casos de sublinaje de Covid-19, PJ.2.1, descendiente de Ómicron, fueron detectados en Santa Cruz y Chuquisaca. Ante este panorama, el Ministerio de Salud y Deportes activó el seguimiento de los casos y vigilancia epidemiológica. Según la Organización Mundial de la Salud (OMS), el riesgo adicional […] La entrada Salud activa vigilancia tras confirmar dos casos del sublinaje de Covid-19 en el país se…",
-   "fecha": "2026-12-21T00:43:06+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/brasil-aliado-clave-urupabol-consolidar-integracion-regional_1797813618",
-   "titulo": "Brasil es aliado clave de Urupabol para consolidar la integración regional",
-   "resumen": "El ministro brasileño de Transporte calificó de prioridad la interconexión férrea entre Corumbá y Puerto Quijarro, para consolidar el Corredor Bioceánico",
-   "fecha": "2026-12-21T00:40:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/paola-aguirre-comparte-festejo-navideno-ninos-pedro-lorenzo-cotoca_1797813273",
-   "titulo": "Paola Aguirre comparte el festejo navideño con niños de Pedro Lorenzo y Cotoca",
-   "resumen": "La vicegobernadora, Paola Aguirre, promovió el festejo navideño en dos encuentros con niños tanto en Pedro Lorenzo como en la comunidad Los Tajibos (Cotoca). Las sonrisas de los infantes y las madres de familia marcaron la jornada.",
-   "fecha": "2026-12-21T00:34:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/fabiane-moreno-deja-chaplin-dedicarse-marca-personal_1797813214",
-   "titulo": "Fabiane Moreno deja Chaplin para dedicarse a su marca personal",
-   "resumen": "Fabiane Moreno habla de su salida de Chaplin, los sacrificios que implicó combinar el teatro con sus estudios y su relación con Corona",
-   "fecha": "2026-12-21T00:33:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/solidaridad-prioridades-geronima-vaca-reina-crucenidad-2026_1797812581",
-   "titulo": "La solidaridad es una de sus prioridades de Gerónima Vaca, Reina de la Cruceñidad 2026",
-   "resumen": "La iniciativa busca darle un significado especial a la corona, convirtiéndola en un símbolo de compromiso con la promoción cultural, la labor social y la preservación de las raíces cruceñas",
-   "fecha": "2026-12-21T00:23:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/no-te-pagaron-el-aguinaldo-estos-son-los-pasos-para-presentar-un-reclamo/",
-   "titulo": "¿No te pagaron el aguinaldo? Estos son los pasos para presentar un reclamo",
-   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – Los trabajadores que no recibieron el Aguinaldo de Navidad hasta este domingo pueden acudir al Ministerio de Trabajo para denunciar el incumplimiento y exigir el pago de este beneficio, cuyo plazo venció este 20 de diciembre, tanto para el sector público como el privado. El instructivo […] La entrada ¿No te pagaron el aguinaldo? Estos son los pasos para presentar un reclamo se publicó primero en ABI .",
-   "fecha": "2026-12-21T00:15:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/tendencias/caporales-san-simon-lleva-folklore-boliviano-desfile-navideno-hollywood/202612202009171000778.html",
-   "titulo": "Caporales San Simón lleva el folclore boliviano al desfile navideño de Hollywood",
-   "resumen": "El ritmo de los cascabeles, la fuerza de sus pasos y el colorido de sus trajes llevaron una expresión del folclore boliviano hasta Hollywood. Los Caporales San Simón Cochabamba, filial California, participaron en el tradicional desfile navideño...",
-   "fecha": "2026-12-21T00:09:17+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/calor-vuelve-protagonista-semana-navidad_1797811702",
-   "titulo": "El calor se vuelve protagonista en la semana de Navidad",
-   "resumen": "Luis Alberto Alpire proyecta un ascenso de temperaturas hasta el 25 de diciembre y anticipa lluvias para el fin de semana",
-   "fecha": "2026-12-21T00:08:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/denunciante-cuestiona-que-solo-tres-500-implicados-esten-detenidos-desfalco-fondo-indigena/202612202000301000776.html",
-   "titulo": "Denunciante cuestiona que solo tres de 500 implicados estén detenidos por el desfalco al Fondo Indígena",
-   "resumen": "El principal denunciante del caso Fondo Indígena, Rafael “Tata” Quispe, cuestionó que, después de más de una década, solo tres personas de cerca de 500 dirigentes y representantes de comunidades que habrían recibido recursos públicos en sus...",
-   "fecha": "2026-12-21T00:00:30+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/aduana-comisa-mas-bs-722000-ocho-operativos/202612201958181000775.html",
-   "titulo": "Aduana comisa más de Bs 722.000 en ocho operativos",
-   "resumen": "La Aduana Nacional ejecutó ocho operativos de control en cinco departamentos del país, en los que comisó más de 26 toneladas de mercancía extranjera sin respaldo o con irregularidades en su documentación, valorada en aproximadamente Bs...",
-   "fecha": "2026-12-20T23:58:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/autoridades-vallegrandinas-viajan-china-concretar-acuerdos-favor-sector-productivo-region_1797810907",
-   "titulo": "Autoridades vallegrandinas viajan a China para concretar acuerdos en favor del sector productivo de la región",
-   "resumen": "La delegación visitó centros de producción, plantas de tratamiento frutícola y hortalizas. Se concretaron acuerdos para la importación de maquinaria.",
-   "fecha": "2026-12-20T23:55:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/abogado-de-anez-denuncia-persecucion-sin-limites-y-dice-que-no-existen-las-garantias-en-los-casos-contra-jueces-BC25634849",
-   "titulo": "Abogado de Áñez denuncia “persecución sin límites” y dice que “no existen las garantias” en los casos contra jueces",
-   "resumen": "La defensa sostiene que la única base del nuevo proceso es una captura de pantalla del grupo de la Asociación de Magistrados y que Áñez se presentó voluntari...",
-   "fecha": "2026-12-20T23:46:21.469285+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/me-duele-de-corazon-dejar-a-vini-en-el-banquillo-dice-mourinho-tras-victoria-del-madrid-GC25637265",
-   "titulo": "“Me duele de corazón dejar a Vini en el banquillo”, dice Mourinho tras victoria del Madrid",
-   "resumen": "José Mourinho, entrenador del Real Madrid, confesó este domingo, tras la goleada frente al Deportivo (0-3) en Riazor, que le “duele de corazón” dejar al brasileño Vinicius Junior en el banquillo. “Es una decisión extraordinariamente difícil para mí dejar a uno de los mejores jugadores del mundo en e...",
-   "fecha": "2026-12-20T23:46:21.469285+00:00",
-   "medio": "Unitel"
   }
  ]
 }
