@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T11:50:49.214610+00:00",
+ "actualizado": "2026-12-22T13:03:23.429533+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,167 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/encuentran-celulares-herramientas-y-armas-blancas-durante-requisa-en-palmasola-JH25666528",
+   "titulo": "Encuentran celulares, herramientas y armas blancas durante requisa en Palmasola",
+   "resumen": "La intervención policial se realizó este martes como parte de los operativos de la Policía para brindar seguridad en estas fiestas de fin de año",
+   "fecha": "2026-12-22T13:03:23.429533+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-reactiva-investigacion-contra-exprocurador-wilfredo-chavez-por-presunto-dano-economico-de-bs-54-millones-DH25665464",
+   "titulo": "Fiscalía reactiva investigación contra exprocurador Wilfredo Chávez por presunto daño económico de Bs 5,4 millones",
+   "resumen": "Así lo informó la Procuraduría General del Estado (PGE) el lunes; anunció que pedirá la anotación de los bienes del exfuncionario y actual abogado del evismo...",
+   "fecha": "2026-12-22T13:03:23.429533+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/el-alcalde-de-el-alto-descarta-incremento-por-el-diesel-a-trebol-y-anuncia-sanciones-por-la-crisis-de-la-basura-IH25665872",
+   "titulo": "El alcalde de El Alto descarta incremento por el diésel a Trébol y anuncia sanciones por la crisis de la basura",
+   "resumen": "El alcalde alteño Eliser Roca explicó que el fondo del conflicto está vinculado al pedido de la empresa Trébol de un incremento en el pago del servicio por e...",
+   "fecha": "2026-12-22T13:03:23.429533+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/por-que-san-matias-es-tan-apetecida-por-las-organizaciones-criminales-esto-responde-un-exdirector-de-la-felcc-BH25666205",
+   "titulo": "¿Por qué San Matías es tan apetecida por las organizaciones criminales? Esto responde un exdirector de la Felcc",
+   "resumen": "Rubén Barrientos recordó que antes el gran problema era Puerto Suárez, y que su índice delictivo bajó, aunque “la violencia no desapareció”, sino que se desp...",
+   "fecha": "2026-12-22T13:03:23.429533+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/altas-temperaturas-en-cochabamba-piden-protegerse-de-golpes-de-calor-y-los-rayos-del-sol-BH25665307",
+   "titulo": "Altas temperaturas en Cochabamba: piden protegerse de golpes de calor y los rayos del sol",
+   "resumen": "Voluntarios de rescate y especialistas recomiendan hidratación constante, sombra y atención médica ante casos severos, con especial cuidado en grupos vulnera...",
+   "fecha": "2026-12-22T13:03:23.429533+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/farandula/se-viene-la-boda-luisito-comunica-y-ary-tenorio-anuncian-su-compromiso-AH25665665",
+   "titulo": "¡Se viene la boda! Luisito Comunica y Ary Tenorio anuncian su compromiso",
+   "resumen": "El reconocido youtuber mexicano y la influencer venezolana sorprendieron a sus seguidores al compartir románticas fotos donde presumieron su compromiso",
+   "fecha": "2026-12-22T13:03:23.429533+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-promulga-tres-leyes-que-aprueban-us-845-millones-en-cr%C3%A9ditos-internacionales",
+   "titulo": "Gobierno promulga tres leyes que aprueban $us 845 millones en créditos internacionales",
+   "resumen": "El Gobierno promulgó tres leyes que aprueban créditos externos por un total de hasta $us 845 millones, provenientes del Banco Mundial, el Banco Interamericano de Desarrollo (BID) y la Corporación Andina de Fomento (CAF), destinados a financiar programas de sostenibilidad fiscal, crecimiento económico y obras de infraestructura vial. Las normas autorizan la contratación de préstamos por hasta $us 500 millones del Banco Mundial, $us 250 millones…",
+   "fecha": "2026-12-22T13:00:20+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/pato-rodriguez-orbita-oriente-petrolero_1797944151",
+   "titulo": "¿Pato Rodríguez en la órbita de Oriente Petrolero?",
+   "resumen": "El atacante argentino, nacionalizado boliviano, anunció que no continuará en Bolívar y despertó el interés de varios clubes. Desde la dirigencia albiverde reconocieron que están interesados en sus servicios y que tenían prevista una reunión con el futbolista.",
+   "fecha": "2026-12-22T12:55:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-nabil-nacif-prioridad_1797944051",
+   "titulo": "En Oriente Petrolero, Nabil Nacif es prioridad",
+   "resumen": "El joven delantero jugará en enero el Sudamericano Sub-20 con la selección nacional y estará una temporada más en el refinero. El ‘Pato’ Rodríguez es otra opción para refuerzo en 2027",
+   "fecha": "2026-12-22T12:54:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/varias-demandas-marcho-control-social-guarayos_1797943276",
+   "titulo": "Por varias demandas marchó el Control social en Guarayos",
+   "resumen": "",
+   "fecha": "2026-12-22T12:41:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/calor-42-c-luego-lluvia-clima-santa-cruz-tendra-cambio-brusco-sabado_1797943193",
+   "titulo": "¿Calor de hasta 42 °C y luego lluvia? El clima en Santa Cruz tendrá un cambio brusco desde el sábado",
+   "resumen": "Las temperaturas llegarán a 36 °C en la capital cruceña y hasta 42 °C en la Chiquitania. Las precipitaciones llegarán desde la noche del sábado.",
+   "fecha": "2026-12-22T12:39:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/tribunal-de-oruro-admite-denuncia-por-incumplimiento-de-sentencia-sobre-contaminaci%C3%B3n",
+   "titulo": "Tribunal de Oruro admite denuncia por incumplimiento de sentencia sobre contaminación minera en Puñaca",
+   "resumen": "Sumando Voces La Sala Constitucional Segunda del Tribunal Departamental de Justicia de Oruro declaró «ha lugar» el recurso de queja presentado por autoridades del Ayllu San Agustín de Puñaca, del municipio de Poopó, contra el Ministerio de Medio Ambiente y Agua por el incumplimiento de una sentencia constitucional que ordenó realizar un estudio sobre la calidad del agua, en el marco de las denuncias de contaminación minera que afectan a esta…",
+   "fecha": "2026-12-22T12:38:53+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/viscarra-tiene-ofertas-esta-punto-tomar-decision_1797943005",
+   "titulo": "Viscarra tiene ofertas y está a punto de tomar una decisión",
+   "resumen": "El arquero de la selección boliviana se encuentra sin equipo desde mediados de 2026. En contacto con DIEZ, aseguró que está cerca de tomar una decisión sobre su próximo destino, aunque prefirió no revelar los clubes con los que negocia.",
+   "fecha": "2026-12-22T12:36:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/asociacion-de-diplomaticos-elige-nueva-directiva-y-anuncia-agenda-de-trabajo-con-cancilleria/",
+   "titulo": "Asociación de diplomáticos elige nueva directiva y anuncia agenda de trabajo con Cancillería",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– La Asociación de Profesionales Egresados de la Academia Diplomática Boliviana (APEADB) eligió a Patricia Sanjinés Álvarez como presidenta de su nueva directiva para la gestión 2026-2028 y anunció que solicitará una reunión con el ministro de Relaciones Exteriores para plantear una agenda de trabajo conjunta. La fórmula […] La entrada Asociación de diplomáticos elige nueva directiva y anuncia agenda de…",
+   "fecha": "2026-12-22T12:35:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-eligio-cristian-diaz-espera-oficializar-contratacion_1797942858",
+   "titulo": "Blooming eligió a Cristian Díaz y espera oficializar su contratación",
+   "resumen": "La dirigencia de la academia cruceña y el entrenador argentino tienen encaminada su vinculación. Solo resta la firma del contrato para que el club anuncie oficialmente su llegada. Patricio Toranzo formará parte de su cuerpo técnico.",
+   "fecha": "2026-12-22T12:34:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/dinero/banca-define-ruta-comun-enfrentar-efectos-crisis-climatica_1797942494",
+   "titulo": "La banca define una ruta común para enfrentar los efectos de la crisis climática",
+   "resumen": "22 de las 24 entidades financieras del país suscribieron el primer Protocolo Verde de Bolivia, que busca incorporar los riesgos climáticos en las decisiones de crédito",
+   "fecha": "2026-12-22T12:28:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/desborde-del-r%C3%ADo-merke-destruye-puente-y-arrastra-veh%C3%ADculos-en-mapiri",
+   "titulo": "Desborde del río Merke destruye puente y arrastra vehículos en Mapiri",
+   "resumen": "Nueva Presencia Las intensas lluvias provocaron la crecida y el desborde del río Merke, en el municipio de Mapiri, provincia Larecaja. La riada destruyó el puente que conecta con Santa Rosa, arrastró vehículos y afectó a familias de la zona. El Gobierno activó la coordinación con Defensa Civil y movilizó personal militar y rescatistas para atender la emergencia. Las fuertes precipitaciones registradas en el norte del departamento de La Paz…",
+   "fecha": "2026-12-22T12:25:24+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/dinero/urupabol-admite-inversion-privada-clave-hidrovia_1797941858",
+   "titulo": "Urupabol admite que la inversión privada es clave para la hidrovía",
+   "resumen": "Santa Cruz será sede del foro empresarial de los tres países en marzo de 2027. Dos meses más de navegación permitirá a Bolivia exportar $us 200 millones",
+   "fecha": "2026-12-22T12:17:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/revelan-que-empresas-chinas-entrenan-su-ia-con-chips-de-nvidia-desde-centros-de-datos-en-estados-unidos/",
+   "titulo": "Revelan que empresas chinas entrenan su IA con chips de Nvidia desde centros de datos en Estados Unidos",
+   "resumen": "Tencent, Alibaba y ByteDance alquilaron capacidad de cómputo en instalaciones de California y Virginia para acceder a semiconductores avanzados cuya exportación a China está prohibida",
+   "fecha": "2026-12-22T12:16:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-mujer-aplastada-por-una-perforadora-en-brickell-demando-a-la-constructora-dice-que-la-maquina-no-tenia-soportes/",
+   "titulo": "Una mujer aplastada por una perforadora en Brickell demandó a la constructora: dice que la máquina no tenía soportes",
+   "resumen": "La conductora reclama más de USD 50.000 tras el derrumbe de una máquina de 100 toneladas junto a la futura sede global de Citadel en Miami",
+   "fecha": "2026-12-22T12:11:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/tecno/2026/12/22/el-servicio-postal-de-eeuu-investiga-un-ciberataque-tras-el-reclamo-de-un-grupo-que-dice-haber-robado-sus-bases-de-datos/",
+   "titulo": "El Servicio Postal de EEUU investiga un ciberataque tras el reclamo de un grupo que dice haber robado sus bases de datos",
+   "resumen": "El grupo The Cabal afirma tener información de empleados y 5.700 contraseñas sin cifrar; la agencia no confirma el robo y asegura que el servicio funciona con normalidad",
+   "fecha": "2026-12-22T12:11:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/dinero/cadena-hidrocarburos-experiencia-regional-ha-sido-positiva-trabajar-sector-empresarial_1797941446",
+   "titulo": "Cadena de hidrocarburos: la experiencia regional ha sido positiva al trabajar con el sector empresarial",
+   "resumen": "Brasil, Argentina y Colombia ofrecen experiencias de participación privada en la cadena de hidrocarburos",
+   "fecha": "2026-12-22T12:10:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/cuanto-cuesta-dolar-bolivia-este-martes-22-diciembre-cotizacion-sigue-cayendo_1797940632",
+   "titulo": "¿Cuánto cuesta el dólar en Bolivia este martes 22 de diciembre? La cotización sigue cayendo",
+   "resumen": "El tipo de cambio oficial bajó 20 centavos en diez días y este martes registró un nuevo retroceso de tres centavos, según el BCB.",
+   "fecha": "2026-12-22T11:57:12+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/los-cancilleres-de-bolivia-y-peru-abren-este-martes-el-paso-fronterizo-extrema-san-lorenzo-en-pando-MF25649476",
    "titulo": "Los cancilleres de Bolivia y Perú abren este martes el paso fronterizo Extrema - San Lorenzo en Pando",
@@ -61,6 +222,13 @@
    "titulo": "YPFB Refinación cambia su modelo de negocio y pasa del combustible al crudo",
    "resumen": "Brasil, Argentina y Colombia ofrecen experiencias de participación privada en la cadena de hidrocarburos. La sostenibilidad dependerá del acceso al crédito",
    "fecha": "2026-12-22T11:47:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/gobierno-promulga-tres-leyes-creditos-us-845-millones-bolivia_1797939840",
+   "titulo": "Gobierno promulga tres leyes de créditos por $us 845 millones para Bolivia",
+   "resumen": "Los recursos provienen de la CAF, el Banco Mundial y el BID. Dos operaciones están destinadas al financiamiento de políticas de sostenibilidad fiscal y crecimiento económico, mientras que la tercera financiará obras complementarias en la carretera Santa Bárbara-Caranavi.",
+   "fecha": "2026-12-22T11:44:00+00:00",
    "medio": "El Deber"
   },
   {
@@ -142,7 +310,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/exembajador-de-eeuu-que-espio-para-cuba-acepto-perder-su-ciudadania-estadounidense/",
-   "titulo": "Exembajador de EEUU que espió para Cuba aceptó perder su ciudadanía estadounidense",
+   "titulo": "El ex embajador de EEUU que espió para Cuba aceptó perder su ciudadanía estadounidense",
    "resumen": "Victor Manuel Rocha, condenado a 15 años de prisión federal, consintió la desnaturalización pero rectificó ante la justicia cuándo comenzó su relación clandestina con La Habana",
    "fecha": "2026-12-22T10:48:53+00:00",
    "medio": "Infobae"
@@ -152,6 +320,20 @@
    "titulo": "Crece el pedido de sectores para trabajar en la normativa de la Ley de Inversiones",
    "resumen": "Desde la Cámara Nacional de Industrias (CNI) y la Cámara Agropecuaria del Oriente (CAO) ven necesario participar en la reglamentación ya que los inversionistas buscan seguridad jurídica y mecanismos de arbitraje internacional",
    "fecha": "2026-12-22T10:46:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/mostrador/mostrador/20261222/medicina-univalle-mejor-eleccion-su-formacion-academica-practica",
+   "titulo": "Medicina en UNIVALLE, la mejor elección por su formación académica, práctica y experiencia hospitalaria",
+   "resumen": "La carrera de Medina de la Universidad del Valle (UNIVALLE) es la mejor elección para estudiar por su excelente formación académica, la práctica clínica y su experiencia hospitalaria con 65 centros habilitados para acompañar la enseña de la salud. La carrera de Medicina de UNIVALLE cuenta con su tercera reacreditación en el sistema del Mercado Común de Sur (Mercosur), un reconocimiento que respalda el cumplimiento de estándares de calidad en la…",
+   "fecha": "2026-12-22T10:42:16+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/navidad-japon-donde-nochebuena-parece-san-valentin_1797936045",
+   "titulo": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
+   "resumen": "Cientos de árboles envueltos en luces iluminan los concurridos distritos comerciales. Las tiendas llenan sus estantes con regalos de edición limitada y ofrecen envoltorios rojos y verdes.",
+   "fecha": "2026-12-22T10:40:45+00:00",
    "medio": "El Deber"
   },
   {
@@ -3331,188 +3513,6 @@
    "resumen": "El Ministerio de Trabajo confirmó los feriados nacionales del viernes 25 de diciembre, por Navidad, y del viernes 1 de enero de 2027, por Año Nuevo, fechas en las que se suspenderán las actividades públicas y privadas en todo el territorio nacional. Mediante el comunicado DGTHSO-0053/2026, difundido este domingo, la cartera de Estado recordó que ambas jornadas están establecidas como feriados nacionales en el marco del Decreto Supremo 2750, del…",
    "fecha": "2026-12-20T17:11:53+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/abc-intensifica-bacheo-en-dos-tramos-de-la-ruta-hacia-el-chaco-cruceno-con-bs-75-millones/",
-   "titulo": "ABC intensifica bacheo en dos tramos de la ruta hacia el chaco cruceño con Bs 7,5 millones",
-   "resumen": "Santa Cruz, 20 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) intensificó los trabajos de reparación de baches en dos tramos de la carretera hacia el chaco cruceño, en Santa Cruz, con dos frentes operativos y una inversión de Bs 7,5 millones. Según información difundida por la ABC, las labores de […] La entrada ABC intensifica bacheo en dos tramos de la ruta hacia el chaco cruceño con Bs 7,5 millones se publicó…",
-   "fecha": "2026-12-20T17:08:35+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-exfuncionario-judicial-prometio-mochilas-antibalas-para-proteger-ninos-de-tiroteos-y-fue-acusado-de-estafar-usd-1-millon-a-sus-inversores/",
-   "titulo": "Un exfuncionario judicial prometió mochilas antibalas para proteger niños de tiroteos y fue acusado de estafar USD 1 millón a sus inversores",
-   "resumen": "Thomas Cetnar, excapitán de la fiscalía del condado de Essex, captó fondos de al menos 17 personas con proyecciones falsas y contratos de mentira durante casi seis años",
-   "fecha": "2026-12-20T17:04:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261220/cinco-libros-mas-leidos-2026",
-   "titulo": "Los cinco libros más leídos en 2026",
-   "resumen": "ISABEL ALLENDE La hora antes del alba Una historia que habita en las palabras, perdura en el recuerdo y anida en el corazón. Mágica, luminosa, así es La hora antes del alba, la nueva novela de Isabel Allende. En un país oscurecido por la dictadura, Alba queda sola después de la muerte de su abuelo esperando a su primer amor sin saber si ha sobrevivido y si volverá por ella. En la gran casa familiar, que atesora la memoria de los ausentes, Alba…",
-   "fecha": "2026-12-20T17:03:13+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/emiten-nueva-orden-de-aprehension-contra-la-jueza-anez-por-consorcio-y-trafico-de-influencias-CC25631726",
-   "titulo": "Emiten nueva orden de aprehensión contra la jueza Áñez por consorcio y tráfico de influencias",
-   "resumen": "La magistrada fue liberada el sábado con medidas sustitutivas en el caso PCC, pero ahora enfrenta un segundo proceso; su defensa afirma que la nueva acusació...",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/tuto-duda-del-compromiso-del-gobierno-para-eliminar-el-igf-y-dice-que-la-ley-de-inversiones-de-algo-va-a-servir-BC25631891",
-   "titulo": "Tuto duda del compromiso del Gobierno para eliminar el IGF y dice que la Ley de Inversiones “de algo va a servir”",
-   "resumen": "El también expresidente del país cuestionó al oficialismo por rechazar la propuesta normativa que presentó su fuerza en el debate del Legislativo, en la cual...",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/delincuentes-roban-cerca-de-bs-3-millones-de-la-casa-de-maguiver-choque-mientras-se-desarrollaba-la-boda-del-ano-JC25631822",
-   "titulo": "Delincuentes roban cerca de Bs 3 millones de la casa de Maguiver Choque mientras se desarrollaba la ‘boda del año’",
-   "resumen": "La boda de Maguiver Choque y María Sullca se hizo viral por los reportó la sustracción de cuatro millones de bolivianos de su domicilio",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/despues-de-mas-de-tres-decadas-suecia-cierra-su-embajada-en-la-paz-pero-no-sus-puertas-a-bolivia-afirma-teague-FD25623677",
-   "titulo": "“Después de más de tres décadas, Suecia cierra su embajada en La Paz, pero no sus puertas a Bolivia”, afirma Teague",
-   "resumen": "Esta semana, la diplomática sueca Johanna Christina Teague, sostuvo una reunión con el canciller boliviano Héctor Huanca para evaluar el cierre de la Embajad...",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/evo-acusa-a-andronico-y-a-excolaboradores-de-reunirse-en-la-embajada-de-eeuu-y-cuestiona-su-condicion-de-nueva-izquierda-AC25631515",
-   "titulo": "Evo acusa a Andrónico y a excolaboradores de reunirse en la Embajada de EEUU y cuestiona su condición de “nueva izquierda”",
-   "resumen": "El expresidente afirmó que Héctor Arce, Diego Pari, Sebastián Michel y Andrónico Rodríguez se reunieron en la sede diplomática y cuestionó: “Si fueras de izq...",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/las-inundaciones-por-desborde-de-rios-se-extienden-en-paraguay-y-dejan-ya-25-muertos-KC25631874",
-   "titulo": "Las inundaciones por desborde de ríos se extienden en Paraguay y dejan ya 25 muertos",
-   "resumen": "Este domingo, el río marcó 8,26 metros en la capital paraguaya, donde unas 55.905 personas permanecen en 152 albergues a causa de las inundaciones de los bar...",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/senado-de-eeuu-renueva-programa-que-permite-vigilar-extranjeros-con-fines-de-inteligencia-HC25631677",
-   "titulo": "Senado de EEUU renueva programa que permite vigilar extranjeros con fines de inteligencia",
-   "resumen": "Luego de que la promulgue el presidente Donald Trump, la autorización del programa estará vigente hasta el 17 de junio de 2027. El programa es criticado por ...",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/river-plate-golea-a-belgrano-y-conquista-el-trofeo-de-campeones-de-argentina-OD25626181",
-   "titulo": "River Plate golea a Belgrano y conquista el Trofeo de Campeones de Argentina",
-   "resumen": "Tras ganar hace una semana el torneo Clausura, River Plate conquistó este sábado un nuevo título en el fútbol argentino: goleó 4-0 a Belgrano y ganó el Trofeo de Campeones. Goles de Sebastián Driussi (32’), Thiago Almada (53’), Gonzalo Montiel (61’) y Ángel Correa (76’) le dieron la holgada victoria...",
-   "fecha": "2026-12-20T17:00:24.318192+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/los-cines-de-nueva-jersey-pronto-podrian-vender-alcohol-bajo-una-nueva-ley/",
-   "titulo": "Los cines de Nueva Jersey pronto podrían vender alcohol bajo una nueva ley",
-   "resumen": "El proyecto recibió media sanción en la Asamblea y permitiría a ciertas salas lucrativas ofrecer bebidas antes y durante las proyecciones, mediante una habilitación de la autoridad estatal competente",
-   "fecha": "2026-12-20T16:49:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/trump-anuncio-que-desclasificara-un-informe-sobre-un-presunto-fraude-e-injerencia-en-las-elecciones-legislativas-de-eeuu/",
-   "titulo": "Trump anunció que desclasificará un informe sobre un presunto fraude e injerencia en las elecciones legislativas de EEUU",
-   "resumen": "El presidente sostuvo que el reporte contiene conclusiones “exhaustivas y de gran precisión”, aunque no adelantó la fecha en que será divulgado ni profundizó sobre los hallazgos de la evaluación",
-   "fecha": "2026-12-20T16:43:58+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/am%C3%A9rica-latina-y-el-caribe-m%C3%A1s-de-48-millones-de-personas-han-migrado",
-   "titulo": "América Latina y el Caribe: más de 48 millones de personas han migrado",
-   "resumen": "Más de 48 millones de personas nacidas en América Latina y el Caribe vivían fuera de su país de nacimiento en 2024, tres veces más que en 1990. De esos 48 millones de latinoamericanos el 56,8 por ciento residía en América del Norte, el 29 por ciento, unos 14 millones de personas, en otro país de América Latina y el Caribe, el 12 por ciento en Europa y el 1,5por ciento en otras regiones del mundo.",
-   "fecha": "2026-12-20T16:37:16+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/lula-llama-crear-bloque-fuerte-suramerica-defender-intereses_1797783968",
-   "titulo": "Lula llama a crear un \"bloque fuerte\" en Suramérica para defender sus intereses",
-   "resumen": "Para el presidente de Brasil, los países de la región solo van a conseguir algún beneficio haciéndose respetar y trabajando con seriedad, y no \"lamiendo las botas de otro presidente\"",
-   "fecha": "2026-12-20T16:26:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tuto-continuismo-marca-primeros-14-meses-gobierno-paz_1797783882",
-   "titulo": "Tuto: el continuismo del MAS marca los primeros 14 meses del Gobierno de Paz",
-   "resumen": "Entre sus cuestionamientos figuran la continuidad del estatismo y el centralismo, el aumento del gasto corriente, la baja inversión pública y la debilidad institucional.",
-   "fecha": "2026-12-20T16:24:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/timothee-chalamet-pide-medidas-seguridad-ia-no-queremos-morir-todos_1797783771",
-   "titulo": "Timothée Chalamet pide \"medidas de seguridad\" en la IA: \"No queremos morir todos\"",
-   "resumen": "Las palabras del actor tienen lugar después de que el pasado septiembre el investigador Jacob Coxon dejara su puesto en Anthropic y acusara a esta empresa y a OpenAI de embarcarse en una carrera hacia una IA superinteligente con capacidad incluso para acabar con la humanidad",
-   "fecha": "2026-12-20T16:22:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/en-sus-90-anos-ypfb-llega-con-gas-domiciliario-a-241-poblaciones-de-bolivia/",
-   "titulo": "En sus 90 años, YPFB llega con gas domiciliario a 241 poblaciones de Bolivia",
-   "resumen": "Sucre, 20 de diciembre de 2026 (ABI). – Al conmemorar sus noventa años de vida institucional en Bolivia, Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) destacó este domingo que consolida su rol social y lleva gas domiciliario a 241 poblaciones de Bolivia. Entre los años 2002 y 2026, la estatal petrolera construyó 1.422.616 instalaciones internas de gas […] La entrada En sus 90 años, YPFB llega con gas domiciliario a 241 poblaciones de…",
-   "fecha": "2026-12-20T16:20:31+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/abogado-denuncia-nueva-orden-de-aprehensi%C3%B3n-contra-la-jueza-carla-%C3%A1%C3%B1ez-por-tr%C3%A1fico-de",
-   "titulo": "Abogado denuncia nueva orden de aprehensión contra la jueza Carla Áñez por tráfico de influencias y consorcio",
-   "resumen": "El abogado Jorge Valda, defensa legal de la jueza Carla Lorena Áñez, denunció que la Fiscalía emitió una nueva orden de aprehensión contra su defendida por los presuntos delitos de tráfico de influencias y consorcio entre responsables del servicio de justicia, en una investigación abierta de oficio el mismo 19 de diciembre, pocas horas después de que otro juez dispusiera que la magistrada enfrente en libertad el primer proceso en su contra.",
-   "fecha": "2026-12-20T16:14:40+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-exconcejal-de-nueva-jersey-fue-condenado-a-10-anos-por-perdonar-deudas-de-apuestas-a-cambio-de-donaciones/",
-   "titulo": "Un exconcejal de Nueva Jersey fue condenado a 10 años por perdonar deudas de apuestas a cambio de donaciones",
-   "resumen": "Anand Shah manejó más de USD 900.000 para una red clandestina de póquer ligada a la mafia Lucchese y deberá cumplir el 85% de su pena antes de pedir libertad condicional",
-   "fecha": "2026-12-20T16:11:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/brooklyn-despidio-a-jacky-liang-el-funeral-del-chef-chino-asesinado-en-el-metro-se-convirtio-en-una-exigencia-de-justicia/",
-   "titulo": "Brooklyn despidió a \"Jacky\" Liang: el funeral del chef chino asesinado en el metro se convirtió en una exigencia de justicia",
-   "resumen": "El alcalde Mamdani y la gobernadora Hochul encabezaron una ceremonia que derivó en reclamos por la seguridad en el transporte y el endurecimiento de las leyes para menores",
-   "fecha": "2026-12-20T16:07:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261220/gobierno-aplicara-pge-2027-enero-aprobacion-alp",
-   "titulo": "Gobierno aplicará el PGE 2027 desde enero, con o sin aprobación de la ALP",
-   "resumen": "El vocero presidencial, José Luis Gálvez, aseveró que el Gobierno cumplió con los plazos establecidos para la presentación del Presupuesto General del Estado 2027 y aseveró que entrará en vigencia con o sin aprobación de la Asamblea Legislativa Plurinacional (ALP). “Los últimos días de octubre se presentó el proyecto de ley del presupuesto con sus respectivos anexos, información digital, para que fuese discutida, tratada en la comisión de la…",
-   "fecha": "2026-12-20T16:06:34+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/mujeres-amazonicas-conquistan-las-alturas-para-abrirse-paso-en-la-cosecha-de-asai/",
-   "titulo": "Mujeres amazónicas conquistan las alturas para abrirse paso en la cosecha de asaí",
-   "resumen": "Pando 20 de diciembre de 2026 (ABI).- A 25 metros del suelo, el tronco esbelto de la palmera se mece al compás del viento amazónico. Abajo queda el monte verde de Pando; arriba, apenas el cielo y los racimos morados de asaí. Cuando Gabriela Rodríguez subió por primera vez, tenía 15 años, acompañaba a sus […] La entrada Mujeres amazónicas conquistan las alturas para abrirse paso en la cosecha de asaí se publicó primero en ABI .",
-   "fecha": "2026-12-20T16:04:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261220/paz-dice-que-audios-atribuidos-su-familia-causaron-mucho-dolor",
-   "titulo": "Paz dice que audios atribuidos a él y su familia “causaron mucho dolor”",
-   "resumen": "El presidente Rodrigo Paz afirmó que Fernando Cerimedo solo cumplió una “función comunicacional” para el gobierno y que si actuó de forma ilegal, deberá explicar sus actuaciones ante la justicia.El mandatario también se refirió a las acusaciones que involucran a su entorno familiar y evitó anunciar si presentará una denuncia penal contra quienes las difundieron. En una entrevista con la periodista Maggy Talavera, del programa Periodismo sin…",
-   "fecha": "2026-12-20T16:02:35+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/ibnorca-realiza-auditoria-al-hemocentro-de-la-paz-para-garantizar-sangre-segura-a-los-pacientes/",
-   "titulo": "Ibnorca realiza auditoria al Hemocentro de La Paz para garantizar sangre segura a los pacientes",
-   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – El Hemocentro Banco de Sangre de referencia del departamento de La Paz fue sometido a una auditoría del Instituto Boliviano de Normalización y Calidad (Ibnorca) para verificar que la sangre y sus componentes cumplan con los estándares de calidad y seguridad antes de llegar a los […] La entrada Ibnorca realiza auditoria al Hemocentro de La Paz para garantizar sangre segura a los pacientes se publicó…",
-   "fecha": "2026-12-20T15:59:57+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/emiten-nueva-orden-de-aprehension-contra-lorena-anez-por-el-caso-en-el-que-un-juez-dispuso-su-libertad/",
-   "titulo": "Emiten nueva orden de aprehensión contra Lorena Áñez por el caso en el que un juez dispuso su libertad",
-   "resumen": "Santa Cruz, 20 de diciembre de 2026 (ABI). – El Ministerio Público de Santa Cruz emitió una nueva orden de aprehensión en contra de la jueza Carla Lorena Áñez, dentro del mismo caso que se sigue contra su colega Álvaro Gutiérrez, quien en las últimas horas dispuso su libertad. El proceso fue abierto de oficio, […] La entrada Emiten nueva orden de aprehensión contra Lorena Áñez por el caso en el que un juez dispuso su libertad se publicó primero…",
-   "fecha": "2026-12-20T15:53:25+00:00",
-   "medio": "ABI"
   }
  ]
 }
