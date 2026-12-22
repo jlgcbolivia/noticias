@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T20:52:05.486317+00:00",
+ "actualizado": "2026-12-22T21:44:45.377383+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,125 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/emergencia-por-riadas-en-la-paz-gobierno-reporta-seis-muertos-y-activa-la-ayuda-internacional-DG25676335",
+   "titulo": "Emergencia por riadas en La Paz: Gobierno reporta seis muertos y activa la ayuda internacional",
+   "resumen": "El viceministro de Defensa Civil también confirmó que hay más de 30 mineros afectados por el temporal, advirtiendo dificultades para acceder a algunos sector...",
+   "fecha": "2026-12-22T21:44:45.377383+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/magistrada-acusa-a-abogada-de-manipular-el-sorteo-de-causas-para-favorecer-a-jueces-OG25674749",
+   "titulo": "Magistrada acusa a abogada de manipular el sorteo de causas para favorecer a jueces",
+   "resumen": "“Una abogada manejaba el sistema informático, lo paralizaba y llevaba (causas) a ciertos jueces con preferencia y privilegio”, manifestó Mirian Rosell",
+   "fecha": "2026-12-22T21:44:45.377383+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/despliegan-brigada-de-rescate-en-sorata-tras-riada-que-dejo-familias-afectadas-NG25676139",
+   "titulo": "Despliegan brigada de rescate en Sorata tras riada que dejó familias afectadas",
+   "resumen": "El alcalde de Sorata informó este martes que más de 30 personas están atrapadas en un centro minero tras la riada registrada la madrugada de este martes",
+   "fecha": "2026-12-22T21:44:45.377383+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/las-acciones-tecnologicas-cayeron-en-wall-street-tras-la-aprobacion-de-controles-a-las-exportaciones-de-chips/",
+   "titulo": "Las acciones tecnológicas cayeron en Wall Street tras la aprobación de controles a las exportaciones de chips",
+   "resumen": "El Nasdaq perdió un 1,1% y el S&P 500 cedió un 0,4%, al interrumpir sus rachas positivas luego de que la Cámara baja avalara la iniciativa dirigida contra China en Washington",
+   "fecha": "2026-12-22T21:40:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/justicia-falla-favor-san-jose-ordena-restablecer-bs-70-pasaje-interprovincial_1797975435",
+   "titulo": "La justicia falla a favor de San José y ordena restablecer en Bs 70 el pasaje interprovincial",
+   "resumen": "El conflicto por el incremento unilateral del pasaje de Bs 70 a Bs 90 escaló en pocas semanas desde el anuncio sindical y la suspensión de salidas en la Terminal Diego de Mendoza hasta la intervención municipal y el pulso legal",
+   "fecha": "2026-12-22T21:37:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/la-paz-alcaldia-busca-poner-publicidad-en-los-pumakatari-y-las-paradas-para-no-subir-la-tarifa-de-los-buses-municipales/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-alcaldia-busca-poner-publicidad-en-los-pumakatari-y-las-paradas-para-no-subir-la-tarifa-de-los-buses-municipales",
+   "titulo": "La Paz: Alcaldía busca poner publicidad en los Pumakatari y las paradas para no subir la tarifa de los buses municipales",
+   "resumen": "El alcalde de La Paz, César Dockweiler, informó que, por el momento, se descarta subir la tarifa de los pasajes de los buses Pumakatari y Chikititi y anunció que se… The post La Paz: Alcaldía busca poner publicidad en los Pumakatari y las paradas para no subir la tarifa de los buses municipales first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T21:37:15+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-nueva-norma-restringe-cuatro-creditos-fiscales-reembolsables-para-determinados-inmigrantes-en-estados-unidos/",
+   "titulo": "Una nueva norma restringe los reembolsos de cuatro créditos fiscales para determinados inmigrantes en Estados Unidos",
+   "resumen": "El Departamento del Tesoro y el Servicio de Impuestos Internos (IRS) aplicarán la disposición al ejercicio 2026, por lo que los contribuyentes alcanzados podrían observar modificaciones en las devoluciones al presentar sus declaraciones tributarias durante 2027",
+   "fecha": "2026-12-22T21:33:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/intendencia-municipal-certificara-puestos-de-venta-de-carne-de-cerdo-y-anuncia-controles/",
+   "titulo": "Intendencia Municipal certificará puestos de venta de carne de cerdo y anuncia controles",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz, a través de la Unidad de Intendencia Municipal, informó este lunes que impulsa la certificación de puestos de venta y establecimientos dedicados a la comercialización de carne de cerdo, con el objetivo de garantizar su inocuidad para proteger la salud […] La entrada Intendencia Municipal certificará puestos de venta de carne de cerdo y anuncia controles se publicó…",
+   "fecha": "2026-12-22T21:28:36+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/inicia-plan-pavimentacion-san-jose-chiquitos_1797974887",
+   "titulo": "Se inicia el plan de pavimentación en San José de Chiquitos",
+   "resumen": "El proyecto, que fue adjudicado a la empresa Codas y Asociados, cuenta con un plazo de ejecución de 120 días calendario a partir de la firma, aunque los cortes iniciales ya comenzaron en el entorno de la Escuela de Música (Orquesta Municipal) y el Centro San Francisco de Asís",
+   "fecha": "2026-12-22T21:28:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/alcalde-de-sorata-confirma-dos-fallecidos-y-mas-de-30-mineros-atrapados-tras-riada/",
+   "titulo": "Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El alcalde de Sorata, Eustaquio Huayta, informó este martes que una riada en la región dejó dos personas fallecidas en la comunidad Joya y al menos 36 cooperativistas mineros atrapados tras un derrumbe en la comunidad de San Lorenzo de Luriacani. “Hay dos fallecidos y están buscando […] La entrada Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada se publicó primero en ABI .",
+   "fecha": "2026-12-22T21:24:17+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/registran-seis-fallecidos-y-m%C3%A1s-de-450-familias-afectadas-por-las-riadas",
+   "titulo": "Registran seis fallecidos y más de 450 familias afectadas por las riadas",
+   "resumen": "Seis personas fallecidas, más de 450 familias afectadas, además de personas desaparecidas,es el saldo preliminar de las inundaciones y riadas que golpean a municipios del norte del departamento de La Paz, principalmente Tipuani, Mapiri y Sorata, informaron autoridades este martes. El viceministro de Defensa Civil, Roberto Rivero, precisó que, además de las víctimas fatales, 10 familias fueron evacuadas en Mapiri y se reportó la afectación de al…",
+   "fecha": "2026-12-22T21:19:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/modulo-fronterizo-extrema-san-lorenzo-impulsara-el-comercio-y-facilitara-operaciones-aduaneras-entre-bolivia-y-peru/",
+   "titulo": "Módulo fronterizo Extrema–San Lorenzo impulsará el comercio y facilitará operaciones aduaneras entre Bolivia y Perú",
+   "resumen": "Pando, 22 de diciembre de 2026 (ABI). – La facilitación del comercio, la simplificación de los trámites aduaneros y la generación de nuevas oportunidades económicas para las poblaciones fronterizas son algunos de los principales beneficios que traerá la puesta en funcionamiento del Módulo Temporal Fronterizo (MTF) Extrema–San Lorenzo. “La habilitación de este Módulo Temporal Fronterizo […] La entrada Módulo fronterizo Extrema–San Lorenzo…",
+   "fecha": "2026-12-22T21:19:24+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/ford-enfrenta-demandas-en-un-tribunal-federal-por-la-muerte-de-dos-universitarios-intoxicados-en-un-bronco-sport/",
+   "titulo": "Ford enfrenta demandas en un tribunal federal por la muerte de dos universitarios intoxicados en un Bronco Sport",
+   "resumen": "Las familias acusan a la automotriz de conocer el defecto del convertidor catalítico desde 2023 sin advertir a los propietarios; la empresa ya suma al menos siete acciones legales por el retiro masivo de diciembre",
+   "fecha": "2026-12-22T21:07:46+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/tiempo-intervencion-var-redujo-cerca-40-fbf_1797973640",
+   "titulo": "El tiempo de intervención del VAR se redujo cerca de un 40%, según la FBF",
+   "resumen": "El organismo federativo presentó un balance de las últimas cinco temporadas y reportó 48 errores no corregidos durante 2026.",
+   "fecha": "2026-12-22T21:07:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/trump-anuncio-la-compra-de-la-sede-de-la-cruz-roja-en-washington-para-ampliar-la-casa-blanca/",
+   "titulo": "Trump anunció la compra de la sede de la Cruz Roja en Washington para ampliar la Casa Blanca",
+   "resumen": "El contrato incorpora al complejo de la Casa Blanca un predio de tres edificios frente a la residencia presidencial, cuya transferencia fue confirmada por la Administración de Servicios Generales y cerrará en 90 días",
+   "fecha": "2026-12-22T21:05:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/chuquisaca-indemnizan-bs-4-4-millones-productores-afectados-fenomenos-climaticos_1797973004",
+   "titulo": "Chuquisaca: indemnizan con Bs 4,4 millones a productores afectados por los fenómenos climáticos",
+   "resumen": "La entrega de las compensaciones contó con la participación del viceministro de Desarrollo Agropecuario y Agroforestal, Karel Rivero, y del director general ejecutivo del INSA, Juan Pablo Coimbra",
+   "fecha": "2026-12-22T20:56:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/54-2-cigarrillos-decomisados-haber-ingresado-contrabando-provienen-paraguay_1797972844",
+   "titulo": "El 54,2% de los cigarrillos decomisados por haber ingresado por contrabando provienen de Paraguay",
+   "resumen": "La Aduana Nacional incautó más de 14,5 millones de unidades entre enero y octubre de 2026. Las mercancías ingresan principalmente por rutas secundarias de la frontera sur y son trasladadas en vehículos particulares y de transporte público.",
+   "fecha": "2026-12-22T20:54:04+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/fijan-para-este-miercoles-la-audiencia-cautelar-de-gutierrez-el-caso-retorna-al-juzgado-sexto-segun-abogado-IG25675409",
    "titulo": "Fijan para este miércoles la audiencia cautelar de Gutiérrez: el caso retorna al Juzgado Sexto, según abogado",
@@ -57,6 +176,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.opinion.com.bo/deportes/justicia-diego-dictan-condenas-10-anos-medicos-que-dejaron-morir-maradona/202612221650041000876.html",
+   "titulo": "Justicia para ´El Diego´: Dictan condenas de hasta 10 años a médicos que dejaron morir a Maradona",
+   "resumen": "A más de seis años de la trágica muerte del máximo ídolo del fútbol argentino, la Justicia confirmó que el astro no recibió los cuidados mínimos en sus últimas horas. Este martes 22 de diciembre, el tribunal de San Isidro declaró culpables por...",
+   "fecha": "2026-12-22T20:50:04+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://oxigeno.bo/bolivia-y-peru-habilitan-el-paso-fronterizo-extrema-san-lorenzo-y-anuncian-la-carretera-extrema-cobija/?utm_source=rss&utm_medium=rss&utm_campaign=bolivia-y-peru-habilitan-el-paso-fronterizo-extrema-san-lorenzo-y-anuncian-la-carretera-extrema-cobija",
    "titulo": "Bolivia y Perú habilitan el paso fronterizo Extrema – San Lorenzo y anuncian la carretera Extrema – Cobija",
    "resumen": "Con la inauguración de un módulo temporal, autoridades de los gobiernos de Bolivia y Perú habilitaron este martes el paso fronterizo Extrema – San Lorenzo, en Pando, y anunciaron la… The post Bolivia y Perú habilitan el paso fronterizo Extrema – San Lorenzo y anuncian la carretera Extrema – Cobija first appeared on Oxígeno Digital .",
@@ -80,7 +206,7 @@
   {
    "url": "https://eldeber.com.bo/santa-cruz/juez-alvaro-gutierrez-tiene-fecha-audiencia-fiscalia-pide-detencion_1797971730",
    "titulo": "Juez Álvaro Gutiérrez ya tiene fecha para su audiencia; Fiscalía pide su detención",
-   "resumen": "La fecha de la audiencia se conoce, después de que cinco jueces se excusaran de atender el caso, argumentando presuntas relaciones de amistad o cercanía con el juez Álvaro Gutiérrez",
+   "resumen": "La fecha de la audiencia ya se conoce, después de que cinco jueces se excusaran de atender el caso, argumentando presuntas relaciones de amistad o cercanía con el juez Álvaro Gutiérrez",
    "fecha": "2026-12-22T20:35:30+00:00",
    "medio": "El Deber"
   },
@@ -386,6 +512,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261222/buscan-que-castana-cacao-asai-lleguen-mas-mercados-nuevo-paso",
+   "titulo": "Buscan que la castaña, el cacao y el asaí lleguen a más mercados con nuevo paso fronterizo Bolivia-Perú",
+   "resumen": "Bolivia y Perú inauguraron este martes 22 de diciembre el paso fronterizo Extrema-San Lorenzo, en el departamento de Pando, con el objetivo de fortalecer el intercambio comercial, facilitar la conexión entre ambos países y abrir nuevas oportunidades para la producción, como la castaña, el cacao y el asaí. El presidente Rodrigo Paz destacó que esta conexión permitirá proyectar a Pando como un punto estratégico para vincular a Bolivia con Perú y…",
+   "fecha": "2026-12-22T18:45:24+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/revisaran-excusas-jueces-apartaron-caso-gutierrez_1797964956",
    "titulo": "Revisarán las excusas de los jueces que se apartaron del caso Gutiérrez",
    "resumen": "El Consejo de la Magistratura advirtió que una excusa declarada ilegal puede derivar en sanción. También informó que la jueza Carla Lorena Áñez lleva cuatro días sin acudir a su despacho",
@@ -428,6 +561,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261222/80-mineria-bolivia-opera-ilegalmente-falta-licencias-registros-dificulta",
+   "titulo": "80% de la minería en Bolivia opera ilegalmente: Falta de licencias y registros dificulta fiscalizar, según experto",
+   "resumen": "El 3 de septiembre, el director de la Autoridad Jurisdiccional Administrativa Minera (AJAM), José Sanabria, informó que el 80% de la minería nacional opera al margen de la legalidad. El investigador del Centro de Estudios para el Desarrollo Laboral y Agrario (CEDLA) Alfredo Zaconeta señaló que la falta de licencias, titularidad de áreas y registros, además de las asociaciones con capitales privados, dificulta identificar y fiscalizar las…",
+   "fecha": "2026-12-22T18:28:14+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/peru-ve-paso-fronterizo-extrema-san-lorenzo-inicio-nueva-etapa-integracion-bolivia_1797963381",
    "titulo": "Perú ve el paso fronterizo Extrema-San Lorenzo como el inicio de una nueva etapa de integración con Bolivia",
    "resumen": "El canciller planteó profundizar la cooperación en otros pasos fronterizos, como Desaguadero y Colpa-Tacna, y destacó que ese módulo permitirá ampliar las oportunidades comerciales. También recordó que su país facilitó el tránsito de cisternas de combustible hacia territorio boliviano durante la crisis de abastecimiento.",
@@ -447,6 +587,13 @@
    "resumen": "Oruro, 22 de diciembre de 2026 (ABI).- El plástico y otros residuos continúan asfixiando al lago Uru Uru, en Oruro, pese a cinco años de campañas para retirar la basura de sus orillas. Ante la persistencia de la contaminación, activistas ambientales plantean restaurar el lago desde la raíz, con educación ambiental y plantación de totoras […] La entrada Tras cinco años de campañas de limpieza, activistas piden restaurar el lago Uru Uru desde la…",
    "fecha": "2026-12-22T18:09:00+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/murillo-se-zafa-treintena-procesos-mantiene-cinco-activos-su-abogado",
+   "titulo": "Murillo se zafa de una treintena de procesos y mantiene cinco activos, según su abogado",
+   "resumen": "El exministro de Gobierno, Arturo Murillo, logró desvincularse de alrededor de 30 procesos penales de los más de 35 que se iniciaron en su contra y actualmente enfrenta cinco causas judiciales, dos de ellas con sentencia no ejecutoriada, informó su abogado defensor, Giovanni Machicao. El jurista explicó que varios de los procesos fueron rechazados o concluyeron con sobreseimiento debido a que no contaban con suficientes elementos jurídicos para…",
+   "fecha": "2026-12-22T18:07:06+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/inauguran-el-modulo-temporal-fronterizo-extrema-san-lorenzo/",
@@ -503,6 +650,13 @@
    "resumen": "La decisión unánime del directorio, tomada el 17 de diciembre de 2026, también incluyó a periodistas y figuras públicas de varios países americanos, según el comunicado difundido por el instituto",
    "fecha": "2026-12-22T17:37:55+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/jueza-anez-no-se-presenta-declarar-delito-consorcio-trafico",
+   "titulo": "Jueza Añez no se presenta a declarar por el delito de consorcio y tráfico de influencias",
+   "resumen": "La jueza Carla Lorena Añez no se presentó a declarar por el delito de consorcio y tráfico de influencias, prevista este martes en la Fiscalía Anticorrupción de Santa Cruz. El 19 de diciembre, la Fiscalía cruceña emitió una nueva orden de aprehensión por tráfico de influencias y consorcio, en el caso que también involucra al juez Álvaro Gutiérrez. La jueza fue aprehendida el pasado 17 de diciembre por presunto prevaricato e incumplimiento de…",
+   "fecha": "2026-12-22T17:29:58+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-hombre-prendio-fuego-a-la-camioneta-con-su-hijo-dentro-recibio-cadena-perpetua-mas-155-anos-de-carcel/",
@@ -629,6 +783,13 @@
    "resumen": "El vehículo fue abandonado en la zona de la Villa Primero de Mayo, donde los vecinos vieron el momento cuando los antisociales dejaron la movilidad y huyeron en otro. La Policía busca a los sujetos que robaron no solo dinero, sino también la movilidad",
    "fecha": "2026-12-22T16:51:17+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol-int/20261222/justicia-argentina-condeno-todos-acusados-muerte-maradona",
+   "titulo": "La Justicia argentina condeno a todos los acusados por la muerte de Maradona",
+   "resumen": "A seis años de su muerte, la Justicia puso fin al capítulo más doloroso y controversial de la historia de Diego Armando Maradona. Este martes, ante la mirada de sus cinco hijos, sus hermanas, los seis imputados y el resto del mundo, los jueces del Tribunal Oral en lo Criminal N°7 de San Isidro dieron a conocer el veredicto del juicio donde se juzgaron las responsabilidades de los médicos que lo atendieron en sus últimos días.",
+   "fecha": "2026-12-22T16:48:46+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-empresa-de-los-angeles-pagara-usd-525-millones-tras-anos-de-fraude-en-inscripciones-sobornos-y-facturacion-falsa-a-medicare/",
@@ -874,6 +1035,13 @@
    "resumen": "Micah David Saxton, académico con doctorado en teología, quedó arrestado en Rhode Island y trasladado a Putnam County, donde enfrenta acusaciones que incluyen abuso agravado, material obsceno y manipulación online",
    "fecha": "2026-12-22T15:45:46+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261222/fmi-desembolsa-bolivia-us-2072-millones-reservas-liquidas-suben-us-1232",
+   "titulo": "FMI desembolsa a Bolivia $us 207,2 millones y las reservas líquidas suben a $us 1.232 millones",
+   "resumen": "El Banco Central de Bolivia informó que este lunes 21 de diciembre de 2026 recibió el segundo desembolso del Fondo Monetario Internacional (FMI) del financiamiento global de $us 1.900 millones, según un reporte de Unitel. Se trata de un depósito de $us 207,2 millones, “correspondiente al primer tramo del préstamo otorgado en el marco del Servicio Ampliado de ese organismo internacional”, con lo cual las reservas líquidas suben a $us 1.232…",
+   "fecha": "2026-12-22T15:41:04+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/reportan-un-muerto-y-desaparecidos-por-las-inundaciones-en-el-norte-de-la-paz/",
@@ -3345,174 +3513,6 @@
    "resumen": "El investigado fue capturado en su domicilio donde se halló municiones de muy alto calibre, según confirmó la Fiscalía. El aprehendido era concejal suplente en San Matías",
    "fecha": "2026-12-21T16:20:20+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/guabira-apuesta-fuerte-pelear-primeros-puestos-2027_1797869902",
-   "titulo": "Guabirá apuesta fuerte para pelear los primeros puestos en 2027",
-   "resumen": "El equipo azucarero ya sumó más de diez refuerzos y apunta a ser protagonista en la próxima temporada. La dirigencia tiene como objetivo pelear por el título y avanzar lo más lejos posible en la Copa Sudamericana.",
-   "fecha": "2026-12-21T16:18:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/todo-por-partes-32/",
-   "titulo": "TODO POR PARTES",
-   "resumen": "🎄 HOY EN TODO POR PARTES | Lunes 21 de diciembre, desde las 12:00 La Navidad tiene sus palabras, sus costumbres y también sus contradicciones. Hoy conversamos sobre aquello que cada diciembre damos por sentado. 🗣️ ENREDADOS EN LA LENGUA Con Tatiana Alvarado Teodorika, doctora en Filología. ¿Qué encierra la palabra Navidad? Un recorrido por su origen y por todo lo que fue significando con el tiempo. 💬 CONVERSACIONES DIFÍCILES Con Denisse Ampuero…",
-   "fecha": "2026-12-21T16:12:54+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/esto-sabe-centro-ninos-autismo-construira-santa-cruz_1797869473",
-   "titulo": "Esto es lo que se sabe del centro para niños con autismo que se construirá en Santa Cruz",
-   "resumen": "El centro brindará atención especializada a niños con condiciones del neurodesarrollo de hasta 14 años. El gobernador 'JP' Velasco presentó el proyecto como un “regalo para Santa Cruz” y su anuncio despertó gran expectativa en la población.",
-   "fecha": "2026-12-21T16:11:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/santa-cruz-velasco-anuncia-la-construccion-de-un-centro-publico-especializado-para-ninos-con-autismo/?utm_source=rss&utm_medium=rss&utm_campaign=santa-cruz-velasco-anuncia-la-construccion-de-un-centro-publico-especializado-para-ninos-con-autismo",
-   "titulo": "Santa Cruz: Velasco anuncia la construcción de un Centro Integral de Neurodesarrollo Infantil",
-   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, anunció este lunes la construcción del Centro Integral de Neurodesarrollo Infantil, un espacio público especializado donde se atenderá a niños con autismo… The post Santa Cruz: Velasco anuncia la construcción de un Centro Integral de Neurodesarrollo Infantil first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T16:09:19+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-muerte-repentina-de-un-joven-multimillonario-cripto-desato-una-disputa-por-el-control-de-su-empresa-y-su-herencia/",
-   "titulo": "La muerte repentina de un joven multimillonario cripto desató una disputa por el control de su empresa y su herencia",
-   "resumen": "Sin testamento ni sucesor, Nate Allman dejó a su familia, socios e inversores enfrentados en los tribunales",
-   "fecha": "2026-12-21T16:07:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/que-buscan-empresas-jovenes-profesionales-asi-evaluan-talento-habilidades-laborales/202612211207081000801.html",
-   "titulo": "¿Qué buscan las empresas en los jóvenes profesionales? Así evalúan el talento y las habilidades laborales",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Las mallas curriculares también incorporan tecnología e inteligencia artificial de manera transversal, de modo que las competencias digitales no queden limitadas a las carreras informáticas.",
-   "fecha": "2026-12-21T16:07:08+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/alistan-simulacro-de-emergencia-sanitaria-en-el-aeropuerto-jorge-henrich-de-trinidad-para-este-martes/",
-   "titulo": "Alistan simulacro de Emergencia Sanitaria en el aeropuerto Jorge Henrich de Trinidad para este martes",
-   "resumen": "Beni, 21 de diciembre de 2026 (ABI). – Navegación Aérea y Aeropuertos Bolivianos (Naabol) informó este lunes que a las 09.00 de este martes, 22 de diciembre, se realizará el Simulacro de Emergencia Sanitaria de Importancia Nacional (Espin) en el Aeropuerto Teniente Jorge Henrich Arauz de Trinidad y la terminal aérea mantendrá sus operaciones con […] La entrada Alistan simulacro de Emergencia Sanitaria en el aeropuerto Jorge Henrich de Trinidad…",
-   "fecha": "2026-12-21T16:05:44+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/colcapirhua-trabajadores-centro-salud-canada-protestan-alcaldia-anuncia-mesa-dialogo/202612211204431000799.html",
-   "titulo": "Colcapirhua: trabajadores del Centro de Salud Canadá protestan y Alcaldía anuncia mesa de diálogo",
-   "resumen": "Desde la Municipalidad, se informó que gestionan el financiamiento de un nuevo edificio de tres pisos, con una inversión superior a los Bs 8 millones.",
-   "fecha": "2026-12-21T16:04:43+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261221/embajada-suecia-anuncia-su-cierre-definitivo-bolivia",
-   "titulo": "Embajada de Suecia anuncia su cierre definitivo en Bolivia",
-   "resumen": "La embajada de Suecia anunció el cierre definitivo de esa cartera diplomática en Bolivia y anunciaron una nueva etapa de relacionamiento. “Agradezco por toda esa cooperación que ustedes nos han brindado como país. Como usted misma dice, esto continúa; seguimos en el relacionamiento como países hermanos”, dijo el canciller de Bolivia, Héctor Huanca.",
-   "fecha": "2026-12-21T16:02:29+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/esta-poniendo-el-pecho-a-las-balas-paz-felicita-al-fiscal-general-interino-y-pide-expulsar-a-las-mafias-del-pais/?utm_source=rss&utm_medium=rss&utm_campaign=esta-poniendo-el-pecho-a-las-balas-paz-felicita-al-fiscal-general-interino-y-pide-expulsar-a-las-mafias-del-pais",
-   "titulo": "“Está poniendo el pecho a las balas”: Paz felicita al Fiscal General Interino y pide expulsar a las mafias del país",
-   "resumen": "En un acto desarrollado este lunes en Tarija, el presidente del Estado, Rodrigo Paz, felicitó el trabajo que realiza el fiscal general del Estado interino, Armando Urioste, y pidió trabajar… The post “Está poniendo el pecho a las balas”: Paz felicita al Fiscal General Interino y pide expulsar a las mafias del país first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T16:00:02+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-juez-gutierrez-debio-excusarse-para-la-audiencia-contra-anez-para-no-comprometer-la-objetividad-AF25645720",
-   "titulo": "Fiscalía: Juez Gutiérrez debió excusarse para la audiencia contra Áñez “para no comprometer la objetividad”",
-   "resumen": "El juez Álvaro Gutiérrez fue aprehendido y es investigado por los presuntos delitos de consorcio de jueces y tráfico de influencias",
-   "fecha": "2026-12-21T15:55:26.761004+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/lara-que-paz-diga-que-mete-preso-a-todo-el-mundo-es-una-mala-senal-para-bolivia-GF25646123",
-   "titulo": "Lara: Que Paz diga que “mete preso a todo el mundo” es una “mala señal” para Bolivia",
-   "resumen": "El vocero presidencial José Luis Gálvez aseguró que el mandatario se refería a crear las condiciones para que cada institución actúe de manera correcta e ind...",
-   "fecha": "2026-12-21T15:55:26.761004+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/sectores-productivos-exigen-participar-reglamentacion-ley-inversiones_1797868291",
-   "titulo": "Sectores productivos exigen participar en la reglamentación de la Ley de Inversiones",
-   "resumen": "La Cámara Nacional de Industrias (CNI) sostuvo que el decreto reglamentario debe ser preciso y no dejar espacio a susceptibilidades a los inversionistas extranjeros y nacionales",
-   "fecha": "2026-12-21T15:51:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/empresas-estatales-concentran-35-5-gasto-administracion-publica_1797868081",
-   "titulo": "Las empresas estatales concentran el 35,5% del gasto de la Administración Pública",
-   "resumen": "El proyecto del PGE 2027 contempla Bs 90.156 millones en gastos para las empresas públicas. Aunque una parte importante de sus recursos proviene de ingresos propios, el sector arrastra deudas, pérdidas y problemas de gestión que mantienen abierto el debate sobre el costo de sostener estas compañías con recursos públicos.",
-   "fecha": "2026-12-21T15:48:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261221/se-come-mono-vayase-del-pais-tres-declaraciones-polemicas-paz",
-   "titulo": "De \"se come mono\" a \"váyase del país\": Las tres declaraciones polémicas de Paz",
-   "resumen": "El presidente Rodrigo Paz tuvo en los últimos días tres polémicas declaraciones públicas que generaron repercusión y causaron distintas reacciones en el ámbito político nacional. \"SE COME MONO PUES\" Una de ellas la realizó el 18 de diciembre, durante un acto en el que hablaba sobre soberanía alimentaria y la importación de alimentos en el país. El presidente Rodrigo Paz generó debate tras mencionar el consumo de animales silvestres, entre ellos…",
-   "fecha": "2026-12-21T15:45:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/cran-caravana-navidena-de-la-policia-boliviana/",
-   "titulo": "Cran caravana Navideña de la Policía Boliviana",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).–El Comando Departamental de la Policía de La Paz lleva adelante una caravana navideña que recorre distintas calles y avenidas de la ciudad, efectivos de diferentes unidades policiales participan en esta iniciativa destinada a agasajar a los niños y compartir con ellos la alegría de las fiestas de […] La entrada Cran caravana Navideña de la Policía Boliviana se publicó primero en ABI .",
-   "fecha": "2026-12-21T15:44:54+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/fallece-actor-lance-henriksen-secundario-oro-cine-ciencia-ficcion_1797867489",
-   "titulo": "Fallece el actor Lance Henriksen, secundario de oro del cine de ciencia ficción",
-   "resumen": "El actor, que falleció la semana pasada (17 de diciembre) pero cuyo fallecimiento se conoció este fin de semana, fue un habitual de la saga 'Alien'",
-   "fecha": "2026-12-21T15:38:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261221/lara-reformas-constitucion-si-tienen-que-haber-atraer-inversion-pero-no",
-   "titulo": "Lara: “Reformas a la Constitución sí tienen que haber para atraer inversión, pero no para regalar recursos”",
-   "resumen": "El vicepresidente Edmand Lara afirmó este lunes que Bolivia necesita reformas a la Constitución Política del Estado (CPE) para atraer inversiones y fortalecer los derechos de los ciudadanos, pero rechazó que los cambios constitucionales sean utilizados para \"regalar\" los recursos naturales o afectar el medio ambiente. \"Reformas a la Constitución sí tienen que haber para atraer inversión, para mejorar la promoción de derechos de los ciudadanos,…",
-   "fecha": "2026-12-21T15:36:20+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/v_1797867060",
-   "titulo": "Establecen cuatro paradas fijas y un solo carril para micros en la avenida Grigotá",
-   "resumen": "Se buscar reordenar el tráfico en la zona. El nuevo esquema reserva el carril derecho para el transporte público y libera los otros dos para vehículos particulares. Los pasajeros deberán utilizar las cuatro paradas establecidas.",
-   "fecha": "2026-12-21T15:31:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/santa-cruz-anuncia-la-construccion-de-un-centro-publico-especializado-para-ninos-con-autismo-y-trastornos-del-neurodesarrollo/",
-   "titulo": "Santa Cruz anuncia la construcción de un centro público especializado para niños con autismo",
-   "resumen": "Santa Cruz, 21 de diciembre de 2026 (ABI). – El gobernador de Santa Cruz, Juan Pablo Velasco, anunció este lunes la construcción del Centro Integral de Neurodesarrollo Infantil, un espacio público especializado donde se atenderá a niños con autismo y otras condiciones del neurodesarrollo. “Este es un proyecto en el que venimos trabajando en silencio […] La entrada Santa Cruz anuncia la construcción de un centro público especializado para niños…",
-   "fecha": "2026-12-21T15:29:29+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/estudiar-medicina-bolivia-unifranz-recibe-jovenes-familias-peru-experiencia-ux/202612211126531000797.html",
-   "titulo": "Estudiar Medicina en Bolivia: Unifranz recibe a jóvenes y familias de Perú en su experiencia UX",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Para responder a esas expectativas, la Universidad Franz Tamayo (Unifranz) desarrolla experiencias UX (Unifranz Experience), encuentros que permiten a futuros estudiantes y sus familias conocer de primera mano su propuesta académica, sus instalaciones y su modelo educativo.",
-   "fecha": "2026-12-21T15:26:53+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/bolivia-importo-us-37-millones-en-articulos-navidenos-durante-la-ultima-decada/",
-   "titulo": "Bolivia importó $us 37 millones en artículos navideños durante la última década",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – En la última década, Bolivia importó un valor de $us 37 millones en artículos navideños siendo China el principal proveedor, según el reporte del Instituto Boliviano de Comercio Exterior (IBCE). “Durante el período 2016-2025, las importaciones bolivianas de artículos navideños totalizaron 37 millones de dólares”, indica […] La entrada Bolivia importó $us 37 millones en artículos navideños durante la…",
-   "fecha": "2026-12-21T15:24:37+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261221/gobierno-niega-injerencia-caso-jueces",
-   "titulo": "Gobierno niega injerencia en el caso de los jueces",
-   "resumen": "El vocero presidencial, José Luis Gálvez, negó que el Gobierno haya intervenido en la aprehensión de los jueces Carla Lorena Áñez y Álvaro Gutiérrez, acusados de prevaricato y consorcio entre jueces y abogados. ¿Hubo injerencia? “Definitivamente, no”, remarcó. “Lo que estamos viviendo es una verdadera democracia donde respetamos la independencia de los poderes. El Ejecutivo no ha interferido en esto, es un tema que le corresponde al Ministerio…",
-   "fecha": "2026-12-21T15:22:12+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261221/gobierno-niega-injerencia-caso-jueces",
-   "titulo": "Gobierno niega injerencia en el caso de los jueces",
-   "resumen": "El vocero presidencial, José Luis Gálvez, negó que el Gobierno haya intervenido en la aprehensión de los jueces Carla Lorena Áñez y Álvaro Gutiérrez, acusados de prevaricato y consorcio entre jueces y abogados. ¿Hubo injerencia? “Definitivamente, no”, remarcó. “Lo que estamos viviendo es una verdadera democracia donde respetamos la independencia de los poderes. El Ejecutivo no ha interferido en esto, es un tema que le corresponde al Ministerio…",
-   "fecha": "2026-12-21T15:22:12+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
