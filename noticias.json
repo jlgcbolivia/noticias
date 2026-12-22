@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T09:01:53.493804+00:00",
+ "actualizado": "2026-12-22T09:55:18.708158+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -932,11 +932,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/centralismo-no-protege-deja-proteger_1797883860",
+   "titulo": "El centralismo que no protege ni deja proteger",
+   "resumen": "",
+   "fecha": "2026-12-21T20:11:00+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/pge-plantea-ajustes-salariales-regiones-regula-fondos-tgn-cambia-nombre-renta-dignidad/202612211609041000811.html",
    "titulo": "PGE plantea ajustes salariales en regiones, regula fondos del TGN y cambia el nombre de la Renta Dignidad",
    "resumen": "El proyecto del Presupuesto General del Estado (PGE), que se encuentra en la Comisión de Planificación, cuenta con siete disposiciones adicionales, entre ellas, está la autorización a las Entidades Territoriales Autónomas (ETA), gobernaciones,...",
    "fecha": "2026-12-21T20:09:04+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1797883729",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-21T20:08:49+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/la-paz-controlan-incendio-en-almacen-de-reciclaje-en-alto-seguencoma/",
@@ -974,6 +988,20 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/independencia-judicial-inquisitio-generalis_1797883497",
+   "titulo": "Independencia judicial e inquisitio generalis",
+   "resumen": "",
+   "fecha": "2026-12-21T20:04:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/responsabilidad-desafios-nuevos-liderazgos_1797883362",
+   "titulo": "Responsabilidad y desafíos de los nuevos liderazgos",
+   "resumen": "",
+   "fecha": "2026-12-21T20:02:42+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/egresan-efectivos-de-garras-del-valor-y-largo-alcance-para-reforzar-la-lucha-antidroga/",
    "titulo": "Egresan efectivos de “Garras del Valor” y “Largo Alcance” para reforzar la lucha antidroga",
    "resumen": "Cochabamba, 21 de diciembre de 2026 (ABI). – En el marco del fortalecimiento de las capacidades operativas de la Policía Boliviana para combatir el narcotráfico y el crimen organizado transnacional, el ministro de Gobierno, Marco Antonio Oviedo, participó este lunes del acto de egreso del “LII Curso Internacional Avanzado Antinarcóticos Garras del Valor” y del […] La entrada Egresan efectivos de “Garras del Valor” y “Largo Alcance” para reforzar…",
@@ -988,6 +1016,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/carta-quien-tome-palabra_1797883178",
+   "titulo": "Carta a quien tome la palabra",
+   "resumen": "",
+   "fecha": "2026-12-21T19:59:38+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://oxigeno.bo/defensor-del-pueblo-estado-de-excepcion-no-soluciono-las-causas-estructurales-del-conflicto/?utm_source=rss&utm_medium=rss&utm_campaign=defensor-del-pueblo-estado-de-excepcion-no-soluciono-las-causas-estructurales-del-conflicto",
    "titulo": "Defensor del Pueblo: Estado de excepción no solucionó las causas estructurales del conflicto",
    "resumen": "El defensor del Pueblo, Pedro Callisaya, advirtió que el estado de excepción de 180 días, implementados en dos periodos y concluidos el pasado 18 de diciembre, no logró solucionar las… The post Defensor del Pueblo: Estado de excepción no solucionó las causas estructurales del conflicto first appeared on Oxígeno Digital .",
@@ -1000,6 +1035,27 @@
    "resumen": "Un incendio estructural de magnitud se registró este lunes en un predio dedicado al reciclaje de materiales, como papel y plástico, en la zona de Alto Següencoma de la ciudad de La Paz. El siniestro movilizó a efectivos de Bomberos, la Policía...",
    "fecha": "2026-12-21T19:58:04+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/democracia-ciudadana_1797883015",
+   "titulo": "La democracia ciudadana",
+   "resumen": "",
+   "fecha": "2026-12-21T19:56:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/plan-b_1797882867",
+   "titulo": "Plan B",
+   "resumen": "",
+   "fecha": "2026-12-21T19:54:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/vacaciones-abrazar-no-deslizar_1797882680",
+   "titulo": "Vacaciones para abrazar, no para deslizar",
+   "resumen": "",
+   "fecha": "2026-12-21T19:51:20+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/la-paz-con-baldes-de-agua-vecinos-ayudan-a-bomberos-a-sofocar-incendio-en-un-centro-de-reciclaje-LE25653796",
@@ -3457,62 +3513,6 @@
    "resumen": "Un gran jurado lo acusó de cuatro cargos de homicidio meses después del choque en el Canal Intracostero",
    "fecha": "2026-12-20T13:53:31+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/la-gobernadora-de-nueva-york-vuelve-a-vetar-el-proyecto-de-ley-para-sumar-conductores-en-los-trenes-del-metro/",
-   "titulo": "La gobernadora de Nueva York vuelve a vetar el proyecto de ley para sumar conductores en los trenes del metro",
-   "resumen": "La iniciativa, aprobada por ambas cámaras estatales, buscaba preservar dotaciones de dos empleados en las formaciones, pero Kathy Hochul prioriza la flexibilidad tecnológica y la negociación colectiva con el sindicato",
-   "fecha": "2026-12-20T13:51:14+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/el-anta-el-gigante-silencioso-que-trabaja-como-jardinero-del-bosque/",
-   "titulo": "El anta, el gigante silencioso que trabaja como jardinero del bosque",
-   "resumen": "Pando, 20 de diciembre de 2026 (ABI).- Con un cuerpo robusto, paso sigiloso y una trompa corta moldeada para explorar la vegetación, el anta recorre los montes bolivianos y cumple una misión casi invisible: renovar el ecosistema a cada paso. Por esa labor vital, el Servicio Nacional de Áreas Protegidas (Sernap) lo bautiza como el […] La entrada El anta, el gigante silencioso que trabaja como jardinero del bosque se publicó primero en ABI .",
-   "fecha": "2026-12-20T13:41:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/potosi-boda-ano-roban-bs-4-millones-novio_1797773982",
-   "titulo": "Potosí: durante la boda del año, roban más de Bs 2 millones al novio",
-   "resumen": "Pocas horas después del inicio de la boda del año, el novio denunció un robo en su domicilio. Dijo a la Policía que se sustrajeron Bs 2,8 millones. Se investiga el hecho... mientras siguen los festejos",
-   "fecha": "2026-12-20T13:39:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/explosion-restaurante-centro-oruro-deja-menos-dos-heridos_1797773944",
-   "titulo": "Explosión en un restaurante del centro de Oruro deja al menos dos heridos",
-   "resumen": "De forma preliminar, se conoce que el estallido ocurrió aproximadamente a las 07:45 y habría sido causado por una garrafa de gas",
-   "fecha": "2026-12-20T13:39:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/river-conquisto-trofeo-campeones-goleada-belgrano_1797772445",
-   "titulo": "River conquistó el Trofeo de Campeones con una goleada ante Belgrano",
-   "resumen": "El equipo dirigido por Leonardo Ponzio sumó su tercera corona en este certamen y cerró el 2026 con dos títulos en apenas una semana.",
-   "fecha": "2026-12-20T13:14:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/afirman-que-existe-brecha-lectura-escolar-entre-departamentos/202612200912531000759.html",
-   "titulo": "Afirman que existe una brecha en la lectura escolar entre departamentos",
-   "resumen": "Un niño de tercero de primaria en La Paz u Oruro lee mucho mejor que uno en Pando, Beni o Potosí. Así lo refleja un nuevo mapa elaborado por los pedagogos Ruth Lilian Paniagua Ortega y Celier Rodas, con apoyo de Inteligencia Artificial, que...",
-   "fecha": "2026-12-20T13:12:53+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/abb-deportivo-mineros-ponen-punto-final-temporada-2026_1797771928",
-   "titulo": "ABB y Deportivo Mineros ponen punto final a la temporada 2026",
-   "resumen": "El equipo paceño llega con una ventaja de tres goles tras imponerse por 4-1 en la ida. La revancha se jugará desde las 15:00 en Villa Ingenio y definirá al último integrante de la División Profesional 2027.",
-   "fecha": "2026-12-20T13:05:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/soat-atendio-casi-25-mil-accidentados-bolivia-mantiene-precios-2027/202612200902191000696.html",
-   "titulo": "SOAT atendió a casi 25 mil accidentados en Bolivia; mantiene sus precios para 2027",
-   "resumen": "En Cochabamba fueron atendidas cerca de 4.100 personas. Según Univida, se destinó alrededor de Bs 124 millones entre gastos y reservas por siniestros de enero a noviembre de este año.",
-   "fecha": "2026-12-20T13:02:19+00:00",
-   "medio": "Opinión"
   }
  ]
 }
