@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T02:08:32.981643+00:00",
+ "actualizado": "2026-12-22T02:57:39.467474+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,31 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/industriales-piden-al-gobierno-convocar-a-sectores-para-elaborar-la-reglamentacion-de-la-ley-de-inversiones-GH25660035",
+   "titulo": "Industriales piden al Gobierno convocar a sectores para elaborar la reglamentación de la Ley de Inversiones",
+   "resumen": "El vicepresidente de la CNI, Eduardo Iriarte, pidió que la convocatoria a los sectores involucrados se realice en las próximas semanas y no al límite del pla...",
+   "fecha": "2026-12-22T02:57:39.467474+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/quien-es-juanito-vargas-el-exconcejal-acusado-por-la-fiscalia-de-liderar-una-sucursal-del-pcc-en-bolivia-FE25659972",
+   "titulo": "¿Quién es Juanito Vargas, el exconcejal acusado por la Fiscalía de liderar una ‘sucursal’ del PCC en Bolivia?",
+   "resumen": "Juanito Vargas Pesoa, exconcejal de San Matías, fue aprehendido en las últimas horas en medio de intensos operativos contra el crimen organizado en la zona f...",
+   "fecha": "2026-12-22T02:57:39.467474+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/ximena-camacho-falt%C3%B3-48-de-90-sesiones-de-sala-plena-del-ted-de-chuquisaca-durante-los",
+   "titulo": "Ximena Camacho faltó a 48 de 90 sesiones de sala plena del TED de Chuquisaca durante los primeros ocho meses de 2025",
+   "resumen": "Iván Camacho - Periodismo Que Cuenta La actual vicepresidenta del Tribunal Supremo Electoral (TSE), Ximena Camacho Goyzueta, faltó a 48 de las 90 sesiones de Sala Plena del Tribunal Electoral Departamental (TED) de Chuquisaca realizadas entre enero y agosto de 2025, cuando ejercía como vocal. Asistió a 42 reuniones, según un informe oficial al que accedió el Periodismo Que Cuenta mediante documentación obtenida a través de una petición de…",
+   "fecha": "2026-12-22T02:35:00+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/fiscalia-advierte-trato-de-extrema-familiaridad-y-favorecimiento-procesal-entre-jueces-anez-y-gutierrez-KE25659517",
    "titulo": "Fiscalía advierte “trato de extrema familiaridad” y “favorecimiento procesal” entre jueces Añez y Gutiérrez",
@@ -3492,27 +3513,6 @@
    "resumen": "La Asociación de Magistrados de Bolivia (Amabol) calificó la aprehensión de los dos jueces en Santa Cruz como grave y manifestó “su más enérgico rechazo a toda forma de persecución, intimidación, represalia o instrumentalización del poder punitivo del Estado contra quienes ejercen la función jurisdiccional”. En ese marco, anunció denuncias ante organismos internacionales, según Unitel.",
    "fecha": "2026-12-20T11:48:22+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/nunca-habia-visto-nada-igual-25-anos-informando-ciberseguridad-artex-herramienta-ia-esta-potenciando-hackeos-masivos_1797767268",
-   "titulo": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
-   "resumen": "Artex parece ser la primera herramienta con la que ese riesgo hipotético se ha convertido en realidad. Permite a usuarios con poca experiencia convertir un chatbot en un hacker capaz de realizar ciberataques automatizados con escasa supervisión humana",
-   "fecha": "2026-12-20T11:47:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/jueces-detenidos-asociacion-de-magistrados-exige-independencia-judicial-y-anuncia-denuncia-en-la-cidh-y-la-onu-ED25627300",
-   "titulo": "Jueces detenidos: Asociación de Magistrados exige independencia judicial y anuncia denuncia en la CIDH y la ONU",
-   "resumen": "El juez Álvaro Gutiérrez fue aprehendido este sábado, al término de la audiencia cautelar en la que dispuso la libertad con medidas sustitutivas de la jueza ...",
-   "fecha": "2026-12-20T11:39:48.461968+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/chuquisaca/sucre-87-agrupaciones-pusieron-color-alegria-desfile-navideno_1797766419",
-   "titulo": "Sucre: 87 agrupaciones pusieron color y alegría al desfile navideño",
-   "resumen": "Sucre vivió una jornada de encuentro familiar en la que la creatividad, la cultura y las tradiciones se unieron para celebrar la Navidad, llenando las calles de ilusión, emoción y sonrisas",
-   "fecha": "2026-12-20T11:33:39+00:00",
-   "medio": "El Deber"
   }
  ]
 }
