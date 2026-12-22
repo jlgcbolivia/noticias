@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T19:55:19.874874+00:00",
+ "actualizado": "2026-12-22T20:52:05.486317+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,185 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fijan-para-este-miercoles-la-audiencia-cautelar-de-gutierrez-el-caso-retorna-al-juzgado-sexto-segun-abogado-IG25675409",
+   "titulo": "Fijan para este miércoles la audiencia cautelar de Gutiérrez: el caso retorna al Juzgado Sexto, según abogado",
+   "resumen": "Después de que cinco jueces se excusaran, el abogado Jerjes Justiniano señaló que se declaró ilegal la excusa del primer juez, quien convocó a audiencia para...",
+   "fecha": "2026-12-22T20:52:05.486317+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/hay-mineros-con-fortunas-millonarias-exdirigente-de-la-cob-observa-bajos-aportes-y-plantea-elevar-la-tributacion-MG25674697",
+   "titulo": "“Hay mineros con fortunas millonarias”: Exdirigente de la COB observa bajos aportes y plantea elevar la tributación",
+   "resumen": "“El Gobierno debe exigirles que den por lo menos del 25 al 30%, Para que eso entre al Tesoro General de la Nación”, señaló el exdirigente de la COB, Jaime So...",
+   "fecha": "2026-12-22T20:52:05.486317+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/cancilleres-de-bolivia-y-peru-inauguran-el-paso-fronterizo-extrema-san-lorenzo-NG25675686",
+   "titulo": "Cancilleres de Bolivia y Perú inauguran el paso fronterizo Extrema - San Lorenzo",
+   "resumen": "La instalación se sitúa en la localidad de Extrema, en la región de Pando, y conecta con San Lorenzo, una población peruana en el departamento de Madre de Di...",
+   "fecha": "2026-12-22T20:52:05.486317+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/el-alto-comerciantes-denuncian-perjuicios-en-sus-ventas-por-la-acumulacion-de-basura-en-las-calles-DG25674766",
+   "titulo": "El Alto: Comerciantes denuncian perjuicios en sus ventas por la acumulación de basura en las calles",
+   "resumen": "La acumulación de basura en calles y avenidas de la urbe alteña genera malos olores y preocupación entre los comerciantes y familias",
+   "fecha": "2026-12-22T20:52:05.486317+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/defensa-de-gutierrez-cuestiona-a-magistrada-que-afirmo-que-hay-jueces-que-operan-en-una-organizacion-criminal-DG25674326",
+   "titulo": "Defensa de Gutiérrez cuestiona a magistrada que afirmó que “hay jueces” que operan en “una organización criminal”",
+   "resumen": "El sábado 19 de diciembre, el juez Álvaro Gutiérrez fue aprehendido al final de la audiencia cautelar en la que dispuso la libertad con medidas sustitutivas ...",
+   "fecha": "2026-12-22T20:52:05.486317+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/fifa-aplicara-nuevas-normas-sobre-estabilidad-contractual-desde-el-1-de-enero-2027-MG25674967",
+   "titulo": "FIFA aplicará nuevas normas sobre estabilidad contractual desde el 1 de enero 2027",
+   "resumen": "La FIFA publicó este martes una guía detallada sobre la nueva reglamentación del sistema mundial de traspasos, que entrará en vigor el 1 de enero de 2027, que incluyen cambios en las normas que rigen la estabilidad contractual y el cálculo de la indemnización por incumplimiento de contrato. Las enmi...",
+   "fecha": "2026-12-22T20:52:05.486317+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/bolivia-y-peru-habilitan-el-paso-fronterizo-extrema-san-lorenzo-y-anuncian-la-carretera-extrema-cobija/?utm_source=rss&utm_medium=rss&utm_campaign=bolivia-y-peru-habilitan-el-paso-fronterizo-extrema-san-lorenzo-y-anuncian-la-carretera-extrema-cobija",
+   "titulo": "Bolivia y Perú habilitan el paso fronterizo Extrema – San Lorenzo y anuncian la carretera Extrema – Cobija",
+   "resumen": "Con la inauguración de un módulo temporal, autoridades de los gobiernos de Bolivia y Perú habilitaron este martes el paso fronterizo Extrema – San Lorenzo, en Pando, y anunciaron la… The post Bolivia y Perú habilitan el paso fronterizo Extrema – San Lorenzo y anuncian la carretera Extrema – Cobija first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T20:49:28+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://oxigeno.bo/la-cob-cuestiona-el-presupuesto-para-la-oficina-de-la-primera-dama-y-el-avion-presidencial-anuncia-analisis-en-ampliado/?utm_source=rss&utm_medium=rss&utm_campaign=la-cob-cuestiona-el-presupuesto-para-la-oficina-de-la-primera-dama-y-el-avion-presidencial-anuncia-analisis-en-ampliado",
+   "titulo": "La COB cuestiona el presupuesto para la Oficina de la Primera Dama y el avión presidencial; anuncia análisis en ampliado",
+   "resumen": "La Central Obrera Boliviana (COB) anunció que realizará un análisis profundo” del Presupuesto General del Estado 2027 en un ampliado y cuestionó los recursos que se destinarán, por ejemplo, a… The post La COB cuestiona el presupuesto para la Oficina de la Primera Dama y el avión presidencial; anuncia análisis en ampliado first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T20:44:52+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/la-ftc-demando-a-roblox-y-a-su-director-ejecutivo-por-riesgos-para-menores/",
+   "titulo": "La FTC demandó a Roblox y a su director ejecutivo por exponer a menores a riesgos y engañar a las familias",
+   "resumen": "El organismo federal, junto con Pensilvania y Utah, pidió que el caso sea resuelto por un jurado y reclamó sanciones, restitución y otras compensaciones",
+   "fecha": "2026-12-22T20:40:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/juez-alvaro-gutierrez-tiene-fecha-audiencia-fiscalia-pide-detencion_1797971730",
+   "titulo": "Juez Álvaro Gutiérrez ya tiene fecha para su audiencia; Fiscalía pide su detención",
+   "resumen": "La fecha de la audiencia se conoce, después de que cinco jueces se excusaran de atender el caso, argumentando presuntas relaciones de amistad o cercanía con el juez Álvaro Gutiérrez",
+   "fecha": "2026-12-22T20:35:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/nueva-york-llega-a-501-casos-de-sarampion-mientras-el-brote-nacional-cobra-su-peor-nivel-en-tres-decadas/",
+   "titulo": "Nueva York llega a 501 casos de sarampión mientras el brote nacional cobra su peor nivel en tres décadas",
+   "resumen": "El estado sumó 52 contagios en una semana y ya registra 56 hospitalizaciones y dos muertes, en un año en que la enfermedad cobró 22 vidas en todo el país",
+   "fecha": "2026-12-22T20:33:24+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/ley-departamental-en-chuquisaca-busca-prevenir-embarazo-adolescente-cancer-de-cuello-uterino-e-its/",
+   "titulo": "Ley departamental en Chuquisaca busca prevenir embarazo adolescente, cáncer de cuello uterino e ITS",
+   "resumen": "Chuquisaca, 22 de diciembre de 2026 (ABI). – Con el compromiso de proteger la salud y el bienestar de las nuevas generaciones, el gobernador de Chuquisaca, Luis Ayllon, promulgó la Ley Departamental N.º 645/2026 de Triple Protección para la Salud Integral. Se trata de una normativa que busca prevenir tres problemáticas que afectan a adolescentes […] La entrada Ley departamental en Chuquisaca busca prevenir embarazo adolescente, cáncer de cuello…",
+   "fecha": "2026-12-22T20:31:32+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/mazamorra-arrastra-vehiculos-carretera-peru-deja-23-fallecidos/202612221631181000875.html",
+   "titulo": "Mazamorra alcanza a varios vehículos en Puno y deja 23 muertos",
+   "resumen": "El deslizamiento ocurrió en la vía Interoceánica, en la región de Puno, y alcanzó a dos buses que viajaban de Puerto Maldonado a Juliaca. También se reportaron heridos.",
+   "fecha": "2026-12-22T20:31:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/seguro-del-agro-indemniza-con-bs-44-millones-a-productores-de-chuquisaca-afectados-por-los-fenomenos-climaticos/",
+   "titulo": "Seguro del agro indemniza con Bs 4,4 millones a productores de Chuquisaca afectados por los fenómenos climáticos",
+   "resumen": "Chuquisaca, 22 de diciembre de 2026 (ABI). – El Instituto del Seguro Agrario (INSA) indemnizó con Bs 4,4 millones a pequeños productores del departamento de Chuquisaca, cuyos cultivos fueron afectados por los fenómenos climáticos. “El INSA llegó al municipio de Villa Vaca Guzmán en el departamento de Chuquisaca para la entrega de indemnizaciones del Seguro […] La entrada Seguro del agro indemniza con Bs 4,4 millones a productores de Chuquisaca…",
+   "fecha": "2026-12-22T20:31:16+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/beni-paz-entrega-el-puente-rio-blanco-y-beneficia-a-mas-de-6-747-habitantes-de-baures-y-huacaraje/",
+   "titulo": "Beni: Paz entrega el puente Río Blanco y beneficia a más de 6.747 habitantes de Baures y Huacaraje",
+   "resumen": "Beni, 22 de diciembre de 2026 (ABI). – En el departamento del Beni, el presidente Rodrigo Paz Pereira entregó este martes el puente vehicular Río Blanco, que conecta a los municipios de Baures y Huacaraje. Con una inversión superior a Bs 8,9 millones, esta obra beneficiará a 6.747 habitantes, tiene una longitud de 105,06 metros […] La entrada Beni: Paz entrega el puente Río Blanco y beneficia a más de 6.747 habitantes de Baures y Huacaraje se…",
+   "fecha": "2026-12-22T20:29:48+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/six-flags-no-informo-a-california-al-menos-nueve-lesiones-graves-vinculadas-a-su-montana-rusa-x2/",
+   "titulo": "Six Flags no informó a California al menos nueve lesiones graves vinculadas a su montaña rusa X2",
+   "resumen": "La investigación de CNN detectó hemorragias cerebrales, operaciones y una amputación entre pasajeros cuyos casos habrían llegado incompletos ante los reguladores estatales de seguridad correspondientes",
+   "fecha": "2026-12-22T20:27:30+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cultura/carnaval-paceno-llega-ch-uta-pepino-alista-agenda-enero/202612221624581000873.html",
+   "titulo": "Carnaval Paceño: llega el Ch’uta y el Pepino alista su agenda de enero",
+   "resumen": "La llegada del personaje no es una actividad aislada, sino parte de un calendario que se extiende hasta marzo de 2027 y que busca mantener viva la tradición carnavalera durante varios meses.",
+   "fecha": "2026-12-22T20:24:58+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-martes-22-de-diciembre-de-2026%f0%9f%94%b4/",
+   "titulo": "🔴 EN VIVO: Martes 22 de Diciembre de 2026🔴",
+   "resumen": "🔴 EN VIVO: Martes 22 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
+   "fecha": "2026-12-22T20:24:30+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://abi.bo/fiscalia-reafirma-respeto-a-la-independencia-judicial-y-pide-que-se-ejerza-con-transparencia/",
+   "titulo": "Fiscalía reafirma respeto a la independencia judicial y pide que se ejerza con transparencia",
+   "resumen": "Sucre, 22 de diciembre de 2026 (ABI). – En medio de los procesos que se siguen a dos jueces de Santa Cruz de la Sierra por presuntas irregularidades en sus resoluciones, la Fiscalía General del Estado ratificó este martes su respeto a la independencia judicial y sostuvo que este principio debe ejercerse con transparencia. “El […] La entrada Fiscalía reafirma respeto a la independencia judicial y pide que se ejerza con transparencia se publicó…",
+   "fecha": "2026-12-22T20:22:51+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/matias-abisab-deja-blooming-convierte-nuevo-refuerzo-always-ready_1797970388",
+   "titulo": "Matías Abisab deja Blooming y se convierte en nuevo refuerzo de Always Ready",
+   "resumen": "El uruguayo puso fin a su etapa en el conjunto cruceño y afrontará un nuevo desafío con el equipo paceño, que disputará la fase de grupos de la Copa Libertadores.",
+   "fecha": "2026-12-22T20:13:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/riadas-norte-paceno-dejan-dos-fallecidos-desaparecido-36-mineros-atrapados-centenar-familias-afectadas_1797970356",
+   "titulo": "Riadas en el norte paceño dejan dos fallecidos, un desaparecido, 36 mineros atrapados y más de un centenar de familias afectadas",
+   "resumen": "Las intensas lluvias de las últimas horas provocaron la crecida de los ríos en Mapiri, donde el agua se llevó el puente Merke y dejó a varias familias aisladas. También se registraron inundaciones en Tipuani, donde el agua llegó hasta el centro del poblado, además de dificultades en Guanay, La Asunta y Sorata.",
+   "fecha": "2026-12-22T20:12:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/envian-palmasola-60-dias-exconcejal-san-matias-vinculado-pcc_1797970051",
+   "titulo": "Envían a Palmasola por 60 días a exconcejal de San Matías vinculado al PCC",
+   "resumen": "La fiscal departamental de Santa Cruz, Rose María Barrientos, afirmó que el exconcejal detenido sería responsable de dirigir estructuras del PCC en provincias fronterizas",
+   "fecha": "2026-12-22T20:07:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/brigada-parlamentaria-cochabamba-prioriza-hospital-oncologico-diputada-cuestiona-salud/202612221606331000871.html",
+   "titulo": "Brigada Parlamentaria de Cochabamba prioriza el hospital Oncológico y diputada cuestiona a Salud",
+   "resumen": "Claudia Flores observó falta de respuestas del Ministerio de Salud a distintas demandas, entre esas, pasajes solidarios, despidos de médicos y asignación ítems. La Brigada Parlamentaria también incluye el distribuidor vehicular de Pacata entre sus prioridades regionales.",
+   "fecha": "2026-12-22T20:06:33+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/paz-inaugura-el-puente-vehicular-rio-blanco-en-baures/",
+   "titulo": "Paz inaugura el puente vehicular Río Blanco en Baures",
+   "resumen": "Beni, 22 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz Pereira entregó este martes el puente vehicular Río Blanco, en el municipio beniano de Baures, una obra clave para fortalecer la conectividad vial y el desarrollo productivo de la región. Fotos Oficina del Presiente Fotos. Oficina del Presidente La entrada Paz inaugura el puente vehicular Río Blanco en Baures se publicó primero en ABI .",
+   "fecha": "2026-12-22T20:06:25+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/el-oceano-frente-a-california-alcanza-temperaturas-record-y-eleva-el-riesgo-de-tormentas-inundaciones-y-fuertes-vientos/",
+   "titulo": "El océano frente a California alcanza temperaturas récord y eleva el riesgo de tormentas, inundaciones y fuertes vientos",
+   "resumen": "Las aguas costeras registran anomalías térmicas, con valores máximos, 5,6 grados; aportan humedad adicional; podrían intensificar precipitaciones, oleaje, ráfagas durante días decembrinos urbanos costeros",
+   "fecha": "2026-12-22T20:03:15+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/piden-indagar-el-circulo-cercano-de-la-jueza-anez-por-supuestos-nexos-con-el-narcotrafico-GG25674288",
    "titulo": "Piden indagar el círculo cercano de la jueza Áñez por supuestos nexos con el narcotráfico",
@@ -27,6 +202,13 @@
    "resumen": "Un tribunal argentino condenó este martes a penas que van de tres a diez de cárcel a los seis profesionales de la salud juzgados por la muerte de Diego Maradona en 2020. El principal acusado, el neurocirujano Leopoldo Luque, de 45 años, entonces médico de confianza de Maradona, fue condenado a 10 añ...",
    "fecha": "2026-12-22T19:55:19.874874+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/la-justicia-de-texas-rechazo-aplicar-sus-leyes-antifraude-al-caso-tylenol-y-el-autismo/",
+   "titulo": "La justicia de Texas rechazó aplicar sus leyes antifraude al caso Tylenol y el autismo",
+   "resumen": "El Tribunal de Apelaciones del Décimo Quinto Distrito falló a favor de Johnson & Johnson y Kenvue, en una causa impulsada por el fiscal general Ken Paxton que acusaba a los fabricantes de ocultar un riesgo para los niños",
+   "fecha": "2026-12-22T19:52:17+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/paraguay-concentra-el-542-de-los-comisos-de-cigarrillos-de-contrabando-en-bolivia/",
@@ -337,6 +519,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/anglo-american-hace-donde-opera-america-latina-minera-contamino-principal-rio-santiago-chile_1797959825",
+   "titulo": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
+   "resumen": "En alerta sanitaria y emergencia agrícola. Así se encuentra Chile después de que grandes cantidades de manganeso, cobre, arsénico, hierro, plomo y otros minerales contaminantes acabaran en el río Mapocho, el principal curso de agua de Santiago, la capital del país",
+   "fecha": "2026-12-22T17:17:05+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/aplp-rechaza-acci%C3%B3n-judicial-contra-tres-medios-y-advierte-riesgo-de-amedrentamiento",
    "titulo": "APLP rechaza acción judicial contra tres medios y advierte riesgo de amedrentamiento",
    "resumen": "La Asociación de Periodistas de La Paz (APLP) rechazó la acción de protección de privacidad presentada por el empresario Diego Andrés Justiniano, hermano del ministro de Desarrollo Productivo, Óscar Mario Justiniano, contra los medios de comunicación Brújula Digital, Agencia de Noticias Fides (ANF) y Correo del Sur, y advirtió que el proceso representa un riesgo de amedrentamiento al periodismo.",
@@ -496,6 +685,13 @@
    "resumen": "Thomas Joseph Seponski Jr., agente del condado de Marion desde agosto de 2024, quedó detenido sin fianza el 21 de diciembre y enfrenta decenas de imputaciones por comercialización no autorizada de fármacos",
    "fecha": "2026-12-22T16:23:37+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/condenan-largas-penas-prision-6-miembros-equipo-medico-maradona-muerte-astro-argentino-2020_1797956590",
+   "titulo": "Condenan a largas penas de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino en 2020",
+   "resumen": "Un tribunal argentino condenó este martes a seis profesionales de la salud por su rol en la muerte del astro del fútbol argentino ​​Diego Armando Maradona, quien falleció en 2020 a los 60 años",
+   "fecha": "2026-12-22T16:23:10+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://otrokanal.com/videos/todo-por-partes-33/",
@@ -701,6 +897,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/invasion-estadounidense-cuba-seria-invitacion-desastre-le-dice-bbc-uno-senadores-democratas-destacados_1797953701",
+   "titulo": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC uno de los senadores demócratas más destacados",
+   "resumen": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada, lo cual supondría un costo muy elevado para los contribuyentes estadounidenses",
+   "fecha": "2026-12-22T15:35:01+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/la-paz/club-salchichas-paz-busca-llenar-pancitas-perritos-callejeros-esta-navidad_1797953698",
    "titulo": "Club Salchichas La Paz busca llenar pancitas de perritos callejeros esta Navidad",
    "resumen": "Voluntarios impulsan por cuarto año la campaña “Unidos por una pancita llena”, que el 27 de diciembre llevará comida a los peluditos en situación de calle. Reciben donaciones de arroz, menudencias, croquetas y verduras.",
@@ -783,6 +986,13 @@
    "resumen": "La administración Zohran Mamdani abrió al público casi 700.000 registros sobre los atentados de 2001, en un portal que ya superó los 11 millones de visitas",
    "fecha": "2026-12-22T15:04:25+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/panaderos-extranjeros-aprendieron-pan-mexico-pais-maiz_1797951724",
+   "titulo": "Lo que los panaderos extranjeros aprendieron del pan en México, el país del maíz",
+   "resumen": "Desde diciembre, mucho antes del 6 de enero, Día de Reyes, los mexicanos ya están comiendo rosca de Reyes",
+   "fecha": "2026-12-22T15:02:04+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/el-evismo-pide-no-irse-de-bolivia-y-asegura-que-el-pueblo-volvera-a-autogobernarse-con-su-lider-evo-morales/?utm_source=rss&utm_medium=rss&utm_campaign=el-evismo-pide-no-irse-de-bolivia-y-asegura-que-el-pueblo-volvera-a-autogobernarse-con-su-lider-evo-morales",
@@ -1156,6 +1366,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/escandalo-nvidia-congreso-ee-uu-aprueba-restricciones-exportacion-chips-ia-china-amenaza-represalias_1797944687",
+   "titulo": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
+   "resumen": "Tras el escándalo de Nvidia, el Congreso de Estados Unidos ha aprobado nuevas leyes para restringir la venta en el extranjero de los chips de IA más avanzados del país",
+   "fecha": "2026-12-22T13:04:47+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.lostiempos.com/doble-click/cine/20261222/bola-negra-pelicula-del-ano-que-se-ha-convertido-fenomeno-social",
    "titulo": "La bola negra, la película del año que se ha convertido en un fenómeno social",
    "resumen": "Los Javis (Javier Ambrossi y Javier Calvo) están teniendo el mejor año de su carrera gracias al éxito de La bola negra. Con los Óscar como objetivo, los directores ya han comenzado la temporada de premios tras una larga gira promocional, que muy posiblemente continuará en 2027, pero ya en casa, en España, han pasado por los Forqué ganando el galardón a mejor largometraje de ficción.",
@@ -1426,6 +1643,13 @@
    "titulo": "YPFB Refinación cambia su modelo de negocio y pasa del combustible al crudo",
    "resumen": "Brasil, Argentina y Colombia ofrecen experiencias de participación privada en la cadena de hidrocarburos. La sostenibilidad dependerá del acceso al crédito",
    "fecha": "2026-12-22T11:47:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/polemica-prestigiosa-universidad-stanford-alumno-acusado-violacion-le-permitio-regresar-campus_1797939890",
+   "titulo": "La polémica en la prestigiosa Universidad de Stanford por el alumno acusado de violación al que se le permitió regresar al campus",
+   "resumen": "Los estudiantes de la Universidad de Stanford nunca olvidan la primera vez que llegan a su prestigioso campus en Silicon Valley, en el norte de California",
+   "fecha": "2026-12-22T11:44:50+00:00",
    "medio": "El Deber"
   },
   {
@@ -3289,230 +3513,6 @@
    "resumen": "El vocero presidencial, José Luis Gálvez, negó que el Gobierno haya intervenido en la aprehensión de los jueces Carla Lorena Áñez y Álvaro Gutiérrez, acusados de prevaricato y consorcio entre jueces y abogados. ¿Hubo injerencia? “Definitivamente, no”, remarcó. “Lo que estamos viviendo es una verdadera democracia donde respetamos la independencia de los poderes. El Ejecutivo no ha interferido en esto, es un tema que le corresponde al Ministerio…",
    "fecha": "2026-12-21T15:22:12+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://otrokanal.com/videos/hablemos-del-pais-18/",
-   "titulo": "HABLEMOS DEL PAÍS",
-   "resumen": "REPRÍS Otro Kanal - Emisión lunes 21 de diciembre, 2026.",
-   "fecha": "2026-12-21T15:20:21+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/madre-dos-ninos-muere-atropellada-conductor-estado-ebriedad-sucre/202612211116561000795.html",
-   "titulo": "Madre de dos niños muere atropellada por un conductor en estado de ebriedad en Sucre",
-   "resumen": "Zulma Yucra León, de 34 años, perdió la vida cuando esperaba transporte público en el barrio Patacón. Otras dos personas resultaron heridas. El conductor dio positivo a la prueba de alcoholemia y es investigado por el Ministerio Público.",
-   "fecha": "2026-12-21T15:16:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/excusa-otro-juez-llevar-cautelar-colega-alvaro-gutierrez_1797865929",
-   "titulo": "Se excusa otro juez de llevar la cautelar de su colega Álvaro Gutiérrez",
-   "resumen": "El caso radicó ante otro juzgador y ya recorre tres juzgados. De continuar las excusas puede pasar a otro departamento",
-   "fecha": "2026-12-21T15:13:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/defensor-dice-estado-excepcion-freno-bloqueos-conflictividad-aumento_1797865435",
-   "titulo": "Defensor dice que el estado de excepción frenó los bloqueos, pero la conflictividad aumentó",
-   "resumen": "El monitoreo presentado por Pedro Callisaya también contabiliza 185 personas arrestadas o aprehendidas, de las cuales 18 tienen detención preventiva.",
-   "fecha": "2026-12-21T15:03:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/un-sospechoso-de-homicidio-escapo-de-un-hospital-de-atlanta-disfrazado-de-enfermero-y-fue-recapturado-39-horas-despues-en-el-mismo-lugar/",
-   "titulo": "Un sospechoso de homicidio escapó de un hospital de Atlanta disfrazado de enfermero y fue recapturado 39 horas después en el mismo lugar",
-   "resumen": "La fuga dejó al descubierto una falla en los protocolos de custodia policial del Condado de DeKalb",
-   "fecha": "2026-12-21T15:02:33+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobernador-velasco-anuncia-un-centro-integral-de-neurodesarrollo-infantil-para-santa-cruz-FF25645365",
-   "titulo": "Gobernador Velasco anuncia un Centro Integral de Neurodesarrollo Infantil para Santa Cruz",
-   "resumen": "El gobernador cruceño señaló que el proyecto se venía trabajando en silencio desde hace meses y que ahora ya están las condiciones para poder anunciarlo",
-   "fecha": "2026-12-21T14:58:59.151316+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/investigan-muerte-mujer-presunto-feminicidio-barrio-santa-lucia_1797864942",
-   "titulo": "Investigan la muerte de una mujer como presunto feminicidio en el barrio Santa Lucía",
-   "resumen": "El hecho se registró en la zona Este, en Santa Cruz. El cuerpo de la víctima fue trasladado a la morgue",
-   "fecha": "2026-12-21T14:55:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/lara-reformas-la-constituci%C3%B3n-s%C3%AD-tienen-que-haber-para-atraer-inversi%C3%B3n-pero-no-para",
-   "titulo": "Lara: Reformas a la Constitución sí tienen que haber para atraer inversión, pero no para regalar recursos",
-   "resumen": "El vicepresidente Edmand Lara afirmó este lunes que Bolivia necesita reformas a la Constitución Política del Estado (CPE) para atraer inversiones y fortalecer los derechos de los ciudadanos, pero rechazó que los cambios constitucionales sean utilizados para “regalar” los recursos naturales o afectar el medio ambiente. “Reformas a la Constitución sí tienen que haber para atraer inversión, para mejorar la promoción de derechos de los ciudadanos,…",
-   "fecha": "2026-12-21T14:53:25+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/policia-cochabamba-realizara-hoy-gran-caravana-navidena/202612211053181000793.html",
-   "titulo": "Policía de Cochabamba realizará hoy su Gran Caravana Navideña",
-   "resumen": "La actividad comenzará este lunes a las 18:00 en la avenida Heroínas y calle Baptista y recorrerá el centro de la ciudad hasta llegar a la plaza de las Banderas.",
-   "fecha": "2026-12-21T14:53:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/el-gobierno-ratifica-que-el-presupuesto-2027-entrara-en-vigencia-mediante-decreto-el-1-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-ratifica-que-el-presupuesto-2027-entrara-en-vigencia-mediante-decreto-el-1-de-enero",
-   "titulo": "El Gobierno ratifica que el Presupuesto 2027 entrará en vigencia mediante Decreto el 1 de enero",
-   "resumen": "El Gobierno, a través del viceministro de Tesoro y Crédito Público, Oscar Navarro, ratificó que el Presupuesto General del Estado 2027 entrará en vigencia mediante Decreto el 1 de enero,… The post El Gobierno ratifica que el Presupuesto 2027 entrará en vigencia mediante Decreto el 1 de enero first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T14:44:24+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/funcionara-subasta-energias-renovables-impulsa-gobierno_1797863983",
-   "titulo": "¿Cómo funcionará la subasta de energías renovables que impulsa el Gobierno?",
-   "resumen": "El Decreto Supremo 5795 establece un mecanismo para que empresas públicas y privadas compitan por contratos de suministro eléctrico de al menos 15 años. La iniciativa contempla proyectos solares, eólicos, biomasa y otras fuentes renovables.",
-   "fecha": "2026-12-21T14:39:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/regalo-navidad-jp-velasco-santa-cruz-tendra-centro-especializado-ninos-autismo_1797863705",
-   "titulo": "El regalo de Navidad de 'JP' Velasco: Santa Cruz tendrá un centro especializado para niños con autismo",
-   "resumen": "El establecimiento atenderá a niños de 0 a 14 años con neurodivergencias, tendrá salas sensoriales inteligentes y ofrecerá hasta 1.400 sesiones terapéuticas al mes.",
-   "fecha": "2026-12-21T14:35:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/roberto-martinez-nuevo-seleccionador-estados-unidos-2030_1797863695",
-   "titulo": "Roberto Martínez, nuevo seleccionador de Estados Unidos hasta 2030",
-   "resumen": "El entrenador español asumirá el mando del combinado estadounidense con un contrato que se extenderá hasta el Mundial 2030. Martínez llega tras dirigir a Portugal en la última Copa del Mundo.",
-   "fecha": "2026-12-21T14:34:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/un-postre-quemado-dio-origen-al-paneton/",
-   "titulo": "¿Un postre quemado dio origen al panetón?",
-   "resumen": "La Paz, 21 diciembre de 2026 (ABI).- ¿Un postre quemado terminó por dar origen a uno de los dulces más tradicionales de la Navidad? Entre leyendas, registros históricos y antiguas recetas, el panetón recorrió generaciones y fronteras hasta llegar a Bolivia y conquistar un lugar en las celebraciones de fin de año. Pese a su […] La entrada ¿Un postre quemado dio origen al panetón? se publicó primero en ABI .",
-   "fecha": "2026-12-21T14:30:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/trabajadores-de-aseo-urbano-en-el-alto-levantan-paro-y-retoman-el-recojo-de-residuos/",
-   "titulo": "Trabajadores de aseo urbano en El Alto levantan paro y retoman el recojo de residuos",
-   "resumen": "El Alto, 21 de diciembre de 2026 (ABI). – Trabajadores de aseo urbano de la empresa Trébol en El Alto levantaron el paro indefinido que iniciaron hace cuatro días y reanudaron este lunes el recojo de residuos que se encontraban desparramados en vías del municipio. “Ya se están articulando con el trabajo operativo de Trébol, […] La entrada Trabajadores de aseo urbano en El Alto levantan paro y retoman el recojo de residuos se publicó primero en…",
-   "fecha": "2026-12-21T14:26:07+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/suspenden-hasta-nuevo-aviso-el-tren-expreso-oriental-por-emergencia-en-la-via/",
-   "titulo": "Suspenden hasta nuevo aviso el Tren Expreso Oriental por emergencia en la vía",
-   "resumen": "Santa Cruz, 21 de diciembre de 2026 (ABI). – Ferroviaria Oriental S.A. informó que suspendió hasta nuevo aviso el servicio del Tren Expreso Oriental, en la ruta Puerto Quijarro-Santa Cruz, desde este domingo por una emergencia en la vía férrea. “Ferroviaria Oriental S.A. informa que, debido a una situación de emergencia en la vía férrea, […] La entrada Suspenden hasta nuevo aviso el Tren Expreso Oriental por emergencia en la vía se publicó…",
-   "fecha": "2026-12-21T14:25:47+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/la-paz-estrena-mapa-sanitario-en-tiempo-real-ubica-hospitales-orienta-sobre-servicios-y-alerta-sobre-brotes/",
-   "titulo": "La Paz estrena mapa sanitario en tiempo real: ubica hospitales, orienta sobre servicios y alerta sobre brotes",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – El Gobierno Autónomo Departamental de La Paz y el Servicio Departamental de Salud (Sedes) habilitaron un observatorio en línea que georreferencia en tiempo real a todos los establecimientos médicos de primer, segundo y tercer nivel paceños; orienta sobre servicios por zonas y alerta sobre posibles brotes […] La entrada La Paz estrena mapa sanitario en tiempo real: ubica hospitales, orienta sobre servicios…",
-   "fecha": "2026-12-21T14:21:25+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jueza-revoco-libertad-brasilenos-vinculados-pcc-luego-ser-procesada-favorecer-criminales_1797862669",
-   "titulo": "Jueza revocó la libertad de los brasileños vinculados al PCC luego de ser procesada por favorecer a los criminales",
-   "resumen": "El fallo que benefició a 4 brasileños detenidos con armas y que llevó a que una juez sea investigada, fue modificado, luego de que la magistrada que los favoreció fue llevada a una audiencia, tras ser denunciada por la Fiscalía Superior de Anticorrupción",
-   "fecha": "2026-12-21T14:17:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/lara-sobre-los-dichos-de-paz-el-pez-muere-por-su-propia-boca-la-justicia-ha-sido-tomada-por-el-presidente/?utm_source=rss&utm_medium=rss&utm_campaign=lara-sobre-los-dichos-de-paz-el-pez-muere-por-su-propia-boca-la-justicia-ha-sido-tomada-por-el-presidente",
-   "titulo": "Lara sobre los dichos de Paz: El pez muere por su propia boca, la justicia ha sido tomada por el Presidente",
-   "resumen": "El vicepresidente del Estado, Edmand Lara, se refirió a los polémicos dichos del presidente Rodrigo Paz sobre la justicia y afirmó que “el pez muere por su propia boca”. El… The post Lara sobre los dichos de Paz: El pez muere por su propia boca, la justicia ha sido tomada por el Presidente first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T14:17:34+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261221/impuestos-actualiza-importes-tributarios-facilita-planificacion",
-   "titulo": "Impuestos actualiza importes tributarios y facilita la planificación de los contribuyentes",
-   "resumen": "El Servicio de Impuestos Nacionales (SIN) dio a conocer los importes actualizados del Impuesto sobre las Utilidades de las Empresas (IUE) para el transporte público interdepartamental, del Impuesto a las Salidas Aéreas al Exterior (ISAE) y de la alícuota máxima del Impuesto Especial a los Hidrocarburos y sus Derivados (IEHD), brindando certeza y previsibilidad a los contribuyentes para la planificación y el cumplimiento de sus obligaciones…",
-   "fecha": "2026-12-21T14:15:18+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://otrokanal.com/videos/verdades-convencionales-por-otro-kanal/",
-   "titulo": "Verdades Convencionales por Otro Kanal",
-   "resumen": "🟡 ¡En vivo ahora en Verdades Convencionales por Otro Kanal! BOLIVIA 2026: ¿CAMBIO O CONTINUISMO? Eduardo Pando conversa con el economista Ramiro Cavero para analizar el rumbo económico y político de Bolivia en 2026 y debatir si el escenario actual apunta a un cambio real o a la continuidad de viejas dinámicas. 🎙️ ENTREVISTA: ➡️ RAMIRO CAVERO, Economista ➡️ EDUARDO PANDO, Economista 📡 Sigue toda nuestra programación en vivo por las redes de Otro…",
-   "fecha": "2026-12-21T14:11:15+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/tome-nota-el-dolar-oficial-se-cotiza-en-bs-1174-este-lunes-MF25644338",
-   "titulo": "Tome nota: El dólar oficial se cotiza en Bs 11,74 este lunes",
-   "resumen": "La divisa bajó un centavo si se compara con el registro del viernes, cuando se cifró en Bs 11,75",
-   "fecha": "2026-12-21T14:10:52.182698+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/salud/salud-en-cochabamba-en-vilo-vence-el-contrato-de-540-consultores-y-aun-no-llegan-los-items-prometidos-KF25643900",
-   "titulo": "Salud en Cochabamba en vilo: vence el contrato de 540 consultores y aún no llegan los ítems prometidos",
-   "resumen": "Para evitar cierres, la Alcaldía retirará contratos del primer nivel y priorizará ítems ministeriales, pese a que el 23 de diciembre se prevé inaugurar la am...",
-   "fecha": "2026-12-21T14:10:52.182698+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/galvez-antes-faltaba-decision-ahora-el-gobierno-va-de-frente-contra-el-crimen-y-no-vamos-a-retroceder-AF25642424",
-   "titulo": "Gálvez: Antes faltaba decisión, ahora el Gobierno va de frente contra el crimen y “no vamos a retroceder”",
-   "resumen": "El vocero presidencial sostuvo que la postura del Ejecutivo es regirse por la ley y mantener su decisión sin retroceder, esperando que fiscales y jueces cump...",
-   "fecha": "2026-12-21T14:10:52.182698+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/sube-el-precio-de-las-frutas-en-mercados-el-kilo-de-uva-se-vende-a-bs-30-LF25643923",
-   "titulo": "Sube el precio de las frutas en mercados, el kilo de uva se vende a Bs 30",
-   "resumen": "Las frutas también han sufrido un alza en sus costos a poco días de la celebración de las fiestas de fin de año, afectando así las ventas en los centros de a...",
-   "fecha": "2026-12-21T14:10:52.182698+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/los-caporales-llevaron-el-folklore-boliviano-al-desfile-navideno-de-hollywood-GF25644424",
-   "titulo": "Los caporales llevaron el folklore boliviano al desfile navideño de Hollywood",
-   "resumen": "Bolivia estuvo presente en el desfile navideño de Los Ángeles junto a los Caporales San Simón, quienes brillaron al ritmo de esta tradicional danza",
-   "fecha": "2026-12-21T14:10:52.182698+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/documentos-del-ted-de-chuquisaca-registran-32-d%C3%ADas-de-vacaciones-y-25-permisos-de-ximena",
-   "titulo": "Documentos del TED de Chuquisaca registran 32 días de vacaciones y 25 permisos de Ximena Camacho en 2025",
-   "resumen": "Iván Ramos - Periodismo que Cuenta Ximena Camacho Goyzueta, entonces vocal del Tribunal Electoral Departamental (TED) de Chuquisaca y actualmente vicepresidenta del Tribunal Supremo Electoral (TSE), registró 32 días hábiles de vacaciones durante la gestión 2025, según documentos oficiales a los que accedió el Periodismo Que Cuenta. El expediente, de 87 páginas, también consigna 25 eventos relacionados con permisos personales, salidas para…",
-   "fecha": "2026-12-21T14:10:26+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/emapa-advierte-que-buscara-penas-maximas-para-exministros-y-extrabajadores-por-el-caso-harinas/?utm_source=rss&utm_medium=rss&utm_campaign=emapa-advierte-que-buscara-penas-maximas-para-exministros-y-extrabajadores-por-el-caso-harinas",
-   "titulo": "Emapa advierte que buscará penas máximas para exministros y extrabajadores por el “Caso Harinas”",
-   "resumen": "En su calidad de víctima y querellante por el “Caso harinas”, la Empresa de Apoyo a la Producción de Alimentos (Emapa) buscará que se impongan las penas máximas previstas por… The post Emapa advierte que buscará penas máximas para exministros y extrabajadores por el “Caso Harinas” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T14:07:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/una-mujer-se-entrego-voluntariamente-casi-40-anos-despues-de-que-hallaran-el-cuerpo-de-su-recien-nacida-en-un-contenedor-enfrenta-cargos-de-asesinato/",
-   "titulo": "Una mujer se entregó voluntariamente casi 40 años después de que hallaran el cuerpo de su recién nacida en un contenedor: enfrenta cargos de asesinato",
-   "resumen": "Un análisis genético de la tumba exhumada de la bebé condujo a la sospechosa, que quedó en libertad bajo fianza de USD 25.000 y aceptó ser trasladada a Virginia",
-   "fecha": "2026-12-21T14:03:59+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/asi-quedo-mapa-division-profesional-2027_1797861250",
-   "titulo": "Así quedó el mapa de la División Profesional 2027",
-   "resumen": "Con la permanencia de ABB y el ascenso de San Juan, quedaron definidos los 16 equipos que competirán en la máxima categoría del fútbol boliviano. Santa Cruz y La Paz serán los departamentos con mayor representación, con cuatro clubes cada uno.",
-   "fecha": "2026-12-21T13:54:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/emapa-buscara-penas-maximas-exministros-exgerente-exdirigente-panificador-caso-harinas/202612210953251000791.html",
-   "titulo": "Emapa buscará penas máximas para exministros, exgerente y exdirigente panificador por el “Caso Harinas”",
-   "resumen": "Emapa busca las máximas penas contra siete acusados por presuntas irregularidades en la venta de harina subvencionada, contratos millonarios y falta de controles en la gestión de anteriores autoridades de la estatal.",
-   "fecha": "2026-12-21T13:53:25+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/arbitros-presion-agresiones-reclamos-marcaron-cierre-2026_1797860963",
-   "titulo": "Árbitros bajo presión: agresiones y reclamos que marcaron el cierre de 2026",
-   "resumen": "Los jueces de los partidos suelen llevarse golpes y agresiones porque se les atribuye parte de la responsabilidad del fracaso de los equipos de fútbol en los finales de temporada",
-   "fecha": "2026-12-21T13:49:36+00:00",
-   "medio": "El Deber"
   }
  ]
 }
