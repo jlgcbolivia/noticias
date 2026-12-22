@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:44:45.377383+00:00",
+ "actualizado": "2026-12-22T22:45:50.489725+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,146 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/estan-con-vida-activan-rescate-y-movilizan-helicoptero-para-auxiliar-a-mineros-en-sorata-HG25677110",
+   "titulo": "“Están con vida”: activan rescate y movilizan helicóptero para auxiliar a mineros en Sorata",
+   "resumen": "El Viceministerio de Defensa Civil desplegó un equipo de rescate en Sorata y puso a disposición un helicóptero para atender las emergencias. Las inundaciones...",
+   "fecha": "2026-12-22T22:45:50.489725+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/video-fingieron-una-falla-en-su-auto-para-asaltar-a-una-mujer-en-plena-calle-BG25677868",
+   "titulo": "Video: Fingieron una falla en su auto para asaltar a una mujer en plena calle",
+   "resumen": "La Policía inició de oficio la investigación del asalto registrado a plena luz del día en Cochabamba y pide que la víctima se apersone a declarar",
+   "fecha": "2026-12-22T22:45:50.489725+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/gobierno-y-fuerzas-armadas-alistan-operativo-aereo-para-rescatar-a-35-mineros-atrapados-en-el-norte-de-la-paz/",
+   "titulo": "Gobierno y Fuerzas Armadas alistan operativo aéreo para rescatar a 35 mineros atrapados en el norte de La Paz",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – El Gobierno nacional, a través del Ministerio de Defensa y las Fuerzas Armadas, alista un operativo aéreo para rescatar a 35 mineros que permanecen atrapados en el interior de una mina, cerca de Mapiri, en el norte de La Paz, cuya salida quedó bloqueada por el […] La entrada Gobierno y Fuerzas Armadas alistan operativo aéreo para rescatar a 35 mineros atrapados en el norte de La Paz se publicó primero en…",
+   "fecha": "2026-12-22T22:37:49+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/riada-paz-deja-seis-muertos-alrededor-60-desaparecidos-35-mineros-atrapados/202612221826021000880.html",
+   "titulo": "Riada en La Paz deja seis muertos, alrededor de 60 desaparecidos y 35 mineros atrapados",
+   "resumen": "Las Fuerzas Armadas desplegaron equipos especializados de rescate en el norte de La Paz, donde el desborde de un río bloqueó la salida de una mina. Los trabajadores se refugiaron en las partes más elevadas de la explotación minera.",
+   "fecha": "2026-12-22T22:26:02+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/bolivia-pais-menos-dinero-recibio-premios-conmebol-2026_1797978208",
+   "titulo": "Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026",
+   "resumen": "El fútbol boliviano percibió $us 12.430.000 y quedó en el último lugar de la distribución de premios, encabezada por Brasil y Argentina, según los datos publicados por la Conmebol.",
+   "fecha": "2026-12-22T22:23:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/la-defensoria-asociaciones-de-prensa-y-lideres-politicos-rechazan-que-hermano-de-ministro-inicie-acciones-contra-medios-de-comunicacion/?utm_source=rss&utm_medium=rss&utm_campaign=la-defensoria-asociaciones-de-prensa-y-lideres-politicos-rechazan-que-hermano-de-ministro-inicie-acciones-contra-medios-de-comunicacion",
+   "titulo": "La Defensoría, asociaciones de prensa y líderes políticos rechazan que hermano de Ministro inicie acciones contra medios de comunicación",
+   "resumen": "La Defensoría del Pueblo, la Asociación de Periodistas de La Paz (APLP) y los líderes de oposición como Jorge Tuto Quiroga y Samuel Doria Medina expresaron su rechazo a la… The post La Defensoría, asociaciones de prensa y líderes políticos rechazan que hermano de Ministro inicie acciones contra medios de comunicación first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T22:22:56+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/magistratura-inicia-fiscalizacion-juzgados-santa-cruz-procesos-anez-gutierrez_1797978014",
+   "titulo": "Magistratura inicia fiscalización a juzgados de Santa Cruz tras procesos contra Áñez y Gutiérrez",
+   "resumen": "La fiscalización del Consejo de la Magistratura a juzgados de Santa Cruz se da en medio de las investigaciones que involucran a las autoridades jurisdiccionales como Carla Lorena Áñez y Franz Álvaro Gutiérrez",
+   "fecha": "2026-12-22T22:20:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/delegacion-boliviana-participo-en-la-sesion-del-comite-de-seguridad-maritima-de-la-omi/",
+   "titulo": "Delegación boliviana participó en la sesión del Comité de Seguridad Marítima de la OMI",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – La delegación del Estado Plurinacional de Bolivia, perteneciente al Registro Internacional Boliviano de Buques (RIBB), dependiente del Ministerio de Defensa, participó en el 112º periodo de sesiones del Comité de Seguridad Marítima de la Organización Marítima Internacional (OMI), realizado en Londres, Inglaterra, del 14 al 18 […] La entrada Delegación boliviana participó en la sesión del Comité de…",
+   "fecha": "2026-12-22T22:20:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/defensor%C3%ADa-y-pol%C3%ADticos-expresan-preocupaci%C3%B3n-por-demanda-contra-tres-medios-y-exigen",
+   "titulo": "Defensoría y políticos expresan preocupación por demanda contra tres medios y exigen garantías para la prensa",
+   "resumen": "La Defensoría del Pueblo, el vicepresidente Edmand Lara, el expresidente Jorge Tuto Quiroga, legisladores y representantes políticos expresaron su preocupación y solidaridad con Brújula Digital, Agencia de Noticias Fides (ANF) y Correo del Sur, ante la acción judicial presentada contra los tres medios por Diego Justiniano, hermano del ministro Óscar Mario Justiniano.",
+   "fecha": "2026-12-22T22:19:39+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/alarc%C3%B3n-afirma-que-tuto-y-el-gobierno-son-%E2%80%9Cdesertores%E2%80%9D-de-la-reforma-constitucional",
+   "titulo": "Alarcón afirma que Tuto y el Gobierno son “desertores” de la reforma constitucional",
+   "resumen": "El diputado Carlos Alarcón (Unidad) acusó al expresidente Jorge Tuto Quiroga y al Gobierno de haber “desertado” de la intención reformar la Constitución Política del Estado, debido a actitudes recientes de ambos que apuntarían a postergar o evitar cambiar la Carta Magna. Si bien tanto el Gobierno como Tuto Quiroga se pronunciaron a favor de reformar la Constitución para atraer inversiones, el expresidente fustigó la propuesta que promueven el…",
+   "fecha": "2026-12-22T22:11:34+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/magistratura-activa-fiscalizaciones-en-santa-cruz-sobre-las-actuaciones-de-jueces-y-personal-administrativo/",
+   "titulo": "Magistratura activa fiscalizaciones en Santa Cruz sobre las actuaciones de jueces y personal administrativo",
+   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI). – Comisiones nacionales de control y fiscalización del Consejo de la Magistratura fueron desplegadas en el departamento de Santa Cruz para realizar labores de inspección, verificación y relevamiento de información sobre las actuaciones de autoridades judiciales y servidores públicos de la representación distrital de la propia institución. […] La entrada Magistratura activa fiscalizaciones en Santa Cruz…",
+   "fecha": "2026-12-22T22:06:03+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/sp-rebajo-la-calificacion-de-nvidia-por-fallas-de-gestion-tras-el-escandalo-de-jensen-huang/",
+   "titulo": "S&P rebajó la calificación de Nvidia por fallas de gestión tras el escándalo de Jensen Huang",
+   "resumen": "La agencia dejó la perspectiva en negativa y advirtió que otra baja depende de las investigaciones por posibles violaciones a los controles de exportación de chips",
+   "fecha": "2026-12-22T22:04:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/avasallamientos-diputados-hallan-viviendas-destruidas-plantaciones-ilegales-coca-yapacani_1797977024",
+   "titulo": "Avasallamientos: diputados hallan viviendas destruidas y plantaciones ilegales de coca en Yapacaní",
+   "resumen": "Según las denuncias, grupos de avasalladores pretenden despojar de sus tierras a familias dedicadas a la producción agrícola legal de limón, plátano y papaya",
+   "fecha": "2026-12-22T22:03:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/declaran-ilegal-excusa-juez-cabrera-caso-alvaro-gutierrez_1797976922",
+   "titulo": "Declaran ilegal la excusa del juez Cabrera en el caso de Álvaro Gutiérrez",
+   "resumen": "La audiencia cautelar se realizará este miércoles a las 9:00. La defensa retiró dos acciones de libertad y la Fiscalía pide 180 días de detención preventiva en Palmasola.",
+   "fecha": "2026-12-22T22:02:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/riadas-dejan-seis-fallecidos-mas-de-450-familias-afectadas-y-35-mineros-atrapados-en-el-norte-de-la-paz/",
+   "titulo": "Riadas dejan seis fallecidos, más de 450 familias afectadas y 35 mineros atrapados en el norte de La Paz",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– Las intensas lluvias, crecidas de ríos y riadas en el norte del departamento de La Paz dejaron seis personas fallecidas, más de 450 familias afectadas, daños en infraestructura y 35 cooperativistas mineros atrapados en el interior de una mina, informó este martes el viceministro de Defensa Civil, […] La entrada Riadas dejan seis fallecidos, más de 450 familias afectadas y 35 mineros atrapados en el norte…",
+   "fecha": "2026-12-22T22:00:45+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/vinicius-me-duele-no-van-conseguir-hundirme-voy-seguir-jugando-bailando_1797976334",
+   "titulo": "Vinícius: “Me duele, pero no van a conseguir hundirme. Voy a seguir jugando y bailando”",
+   "resumen": "El delantero brasileño recordó los episodios de racismo que sufrió, repasó su trayectoria en el Real Madrid y aseguró que seguirá disfrutando del fútbol pese a los insultos y las críticas.",
+   "fecha": "2026-12-22T21:52:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jacu-sola-error-registro-palabra-habla-camba-diccionario-rae_1797976152",
+   "titulo": "‘Jacú’ con una sola u, el error en el registro de la palabra 'de habla camba' en el diccionario de la RAE",
+   "resumen": "De acuerdo a los expertos en el tema, la modificación de esta palabra en el impreso del diccionario tomará 10 años; mientras que en lo digital, dos años aproximadamente.",
+   "fecha": "2026-12-22T21:49:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/anpb-advierte-que-judicializacion-trabajo-prensa-es-amenaza-democracia/202612221748101000878.html",
+   "titulo": "ANPB advierte que la judicialización al trabajo de la prensa es una amenaza a la democracia",
+   "resumen": "Diego Andrés Justiniano promueve una acción judicial mediante la cual se pretende, entre otros aspectos, modificar titulares y contenidos informativos, retirar publicaciones e intervenir archivos periodísticos.",
+   "fecha": "2026-12-22T21:48:10+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/riadas-paz-confirman-seis-fallecidos-gobierno-activa-operativo-aereo_1797976002",
+   "titulo": "Riadas en La Paz: confirman seis fallecidos y gobierno activa operativo aéreo",
+   "resumen": "El primer reporte oficial da cuenta de más de 450 familias damnificadas, seis personas fallecidas y 35 personas atrapadas en una mina, cuya salida quedó bloqueada por el agua y los escombros",
+   "fecha": "2026-12-22T21:46:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/alcalde-de-sorata-confirma-dos-fallecidos-y-mas-de-30-mineros-atrapados-tras-riada/?utm_source=rss&utm_medium=rss&utm_campaign=alcalde-de-sorata-confirma-dos-fallecidos-y-mas-de-30-mineros-atrapados-tras-riada",
+   "titulo": "Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada",
+   "resumen": "El alcalde de Sorata, Eustaquio Huayta, informó este martes que una riada en la región dejó dos personas fallecidas en la comunidad Joya y al menos 36 cooperativistas mineros atrapados… The post Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T21:45:18+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/emergencia-por-riadas-en-la-paz-gobierno-reporta-seis-muertos-y-activa-la-ayuda-internacional-DG25676335",
    "titulo": "Emergencia por riadas en La Paz: Gobierno reporta seis muertos y activa la ayuda internacional",
@@ -62,6 +202,13 @@
    "resumen": "El Departamento del Tesoro y el Servicio de Impuestos Internos (IRS) aplicarán la disposición al ejercicio 2026, por lo que los contribuyentes alcanzados podrían observar modificaciones en las devoluciones al presentar sus declaraciones tributarias durante 2027",
    "fecha": "2026-12-22T21:33:28+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/menos-48-muertos-dos-deslizamientos-tierra-menos-semana-fuertes-lluvias-peru_1797974994",
+   "titulo": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
+   "resumen": "Al menos 23 personas murieron y decenas resultaron heridas después de que un deslizamiento de tierra sepultara varios vehículos en una carretera de la región montañosa de los Andes peruanos la noche de este lunes, según informó un funcionario del gobierno",
+   "fecha": "2026-12-22T21:29:54+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/intendencia-municipal-certificara-puestos-de-venta-de-carne-de-cerdo-y-anuncia-controles/",
@@ -3366,153 +3513,6 @@
    "resumen": "El presidente Rodrigo Paz se ha pronunciado sobre tras las críticas a sus declaraciones sobre la justicia. Aseguró que respeta al Poder Judicial, pero ratificó que se debe meter a la cárcel a los ladrones y mafiosos. En una entrevista con Maggy Talavera, Paz dijo el fin de semana que estaba “metiendo a la cárcel a todo el mundo”. Esas declaraciones fueron criticadas por políticos, como el diputado Carlos Alarcón, quien consideró que se insinuaba…",
    "fecha": "2026-12-21T17:08:43+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/paz-anuncia-construccion-de-la-presa-villa-esperanza-para-mas-de-450-familias-productoras-en-san-lorenzo/",
-   "titulo": "Paz anuncia construcción de la presa Villa Esperanza para más de 450 familias productoras en San Lorenzo",
-   "resumen": "Tarija, 21 de diciembre de 2026 (ABI). – El presidente de Bolivia, Rodrigo Paz, anunció este lunes la construcción de la presa Villa Esperanza que beneficiará a más de 450 familias productoras en el municipio de San Lorenzo, ubicado en el departamento de Tarija. “Ahora, como Presidente, estamos volviendo con obras que van a transformar […] La entrada Paz anuncia construcción de la presa Villa Esperanza para más de 450 familias productoras en San…",
-   "fecha": "2026-12-21T17:05:48+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/pareja-de-michigan-condenada-por-robar-mas-de-100-identidades-y-desviar-usd-19-millones-en-ayudas-federales-por-el-covid/",
-   "titulo": "Pareja de Michigan condenada por robar más de 100 identidades y desviar USD 1,9 millones en ayudas federales por el COVID",
-   "resumen": "Michael Davis y Rachelle Pritchard enfrentan cargos de fraude electrónico, robo de identidad agravado y conspiración tras un esquema que generó pérdidas por USD 2,9 millones",
-   "fecha": "2026-12-21T17:01:24+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/seis-leyes-entran-en-vigor-en-florida-el-1-de-enero-como-afectan-a-votantes-usuarios-de-criptomonedas-y-a-quienes-pagan-tramites-publicos/",
-   "titulo": "Seis leyes entran en vigor en Florida el 1 de enero: cómo afectan a votantes, usuarios de criptomonedas y a quienes pagan trámites públicos",
-   "resumen": "Las disposiciones afectarán a municipios, promotores, firmas de activos digitales y electores, con obligaciones sobre inclusión, presupuestos, cajeros de criptomonedas y cobros electrónico",
-   "fecha": "2026-12-21T17:00:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/oriente-guabira-nacional-potosi-aurora-cruces-bolivianos-sudamericana-2027/202612211256561000803.html",
-   "titulo": "Oriente-Guabirá y Nacional Potosí-Aurora, los cruces bolivianos en la Sudamericana 2027",
-   "resumen": "Guabirá-Oriente Petrolero y Nacional Potosí-Aurora son las llaves bolivianas de la primera fase de la Copa Sudamericana 2027, sorteada este jueves en Luque (Paraguay). Los partidos de ida se jugarán del 2 al 4 de marzo y las revanchas, del 9...",
-   "fecha": "2026-12-21T16:56:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/trump-acuso-a-los-democratas-de-ayudar-a-iran-tras-el-fracaso-de-la-ley-anual-de-defensa/",
-   "titulo": "Trump acusó a los demócratas de ayudar a Irán tras el fracaso de la ley anual de Defensa",
-   "resumen": "Los senadores no reunieron los 60 votos necesarios para avanzar con el proyecto, trabado por una cláusula que limitaba las operaciones ofensivas contra Teherán. La tarea pasará a la nueva Cámara, que asume en enero",
-   "fecha": "2026-12-21T16:55:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tres-jueces-se-excusan-de-llevar-la-audiencia-contra-alvaro-gutierrez-senala-abogado-defensor-PF25646494",
-   "titulo": "Tres jueces se excusan de llevar la audiencia contra Álvaro Gutiérrez, señala abogado defensor",
-   "resumen": "La defensa advirtió que, si no se define la situación jurídica del magistrado en un plazo de 72 horas desde su aprehensión, corresponde su libertad",
-   "fecha": "2026-12-21T16:54:19.656855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/no-me-cierre-la-puerta-le-dice-lara-a-paz-y-advierte-que-si-no-hay-coordinacion-los-dos-podemos-irnos-NF25646579",
-   "titulo": "“No me cierre la puerta”, le dice Lara a Paz y advierte que si no hay coordinación “los dos podemos irnos”",
-   "resumen": "“La predisposición de colaborar con el presidente está, porque podemos no caernos bien los dos, pero los dos tenemos el compromiso de sacar adelante el país”...",
-   "fecha": "2026-12-21T16:54:19.656855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sacerdote-sindicado-de-estupro-en-san-borja-llevaba-viveres-a-la-casa-de-su-victima-GF25643849",
-   "titulo": "Sacerdote sindicado de estupro en San Borja llevaba víveres a la casa de su víctima",
-   "resumen": "La denuncia fue presentada por la Defensoría de la Niñez y Adolescencia de San Borja, en coordinación con la familia de la adolescente, en contra del párroco...",
-   "fecha": "2026-12-21T16:54:19.656855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/el-golpe-no-fue-perfecto-una-camara-oculta-capto-a-los-ladrones-de-la-boda-del-ano-KF25645087",
-   "titulo": "El golpe no fue perfecto: Una cámara oculta captó a los ladrones de la “boda del año”",
-   "resumen": "Ante las nuevas evidencias, los peritos de la Policía y la Fiscalía ejecutan el “desdoblamiento” de las imágenes para identificar a las personas que perpetra...",
-   "fecha": "2026-12-21T16:54:19.656855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/investigan-muerte-de-un-mujer-que-fue-hallada-dentro-de-su-vivienda-de-la-capital-crucena-EF25646626",
-   "titulo": "Investigan muerte de un mujer que fue hallada dentro de su vivienda de la capital cruceña",
-   "resumen": "Según la información, fue un familiar de la víctima el que encontró su cuerpo por lo que alertó a la Policía. Se desconoce las circunstancias del hecho",
-   "fecha": "2026-12-21T16:54:19.656855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/alcaldia-dispone-carril-exclusivo-para-el-transporte-publico-en-la-avenida-grigota-y-refuerza-controles-por-fin-de-ano-MF25645382",
-   "titulo": "Alcaldía dispone carril exclusivo para el transporte público en la avenida Grigotá y refuerza controles por fin de año",
-   "resumen": "Tráfico y Transporte busca evitar atropellos y pide usar las cuatro paradas habilitadas entre el primer y el segundo anillo.",
-   "fecha": "2026-12-21T16:54:19.656855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tragedia-peru-presidenta-keiko-fujimori-ausentara-encuentro-fronterizo-bolivia_1797871714",
-   "titulo": "Por tragedia en Perú, la presidenta Keiko Fujimori se ausentará del encuentro fronterizo con Bolivia",
-   "resumen": "Rodrigo Paz confirmó que la mandataria peruana no viajará a Pando tras el desastre que golpeó a Huancavelica. Sin embargo, la reunión seguirá adelante con autoridades de ambos países.",
-   "fecha": "2026-12-21T16:48:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/openai-desactiva-modelo-ia-debia-optimizar-chips-acabo-organizando-boda-virtual_1797871628",
-   "titulo": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
-   "resumen": "OpenAI ha detenido un experimento después de que los agentes que creó mostraran comportamientos inesperados como la construcción de un mundo virtual para celebrar una boda colectiva, a la que incluso invitaron a un empleado de la empresa",
-   "fecha": "2026-12-21T16:47:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/joaquin-monasterio-toma-riendas-real-tomayapo_1797871508",
-   "titulo": "Joaquín Monasterio toma las riendas de Real Tomayapo",
-   "resumen": "El entrenador volverá a dirigir tras su salida de Guabirá en marzo y asumirá el desafío de llevar al equipo tarijeño a los primeros puestos. Claudio Chacior y Rodrigo Figueroa lo acompañarán en el cuerpo técnico.",
-   "fecha": "2026-12-21T16:45:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/tarija/paz-apuesta-presa-villa-esperanza-ampliar-produccion-agricola-tarija_1797871446",
-   "titulo": "Paz apuesta a la presa Villa Esperanza para ampliar la producción agrícola en Tarija",
-   "resumen": "El presidente afirmó que el proyecto demandará una inversión de Bs 81 millones y permitirá garantizar agua para la producción y generar empleo en San Lorenzo. Comparó su impacto potencial con el de la represa San Jacinto en el Valle Central.",
-   "fecha": "2026-12-21T16:44:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/rechazan-declaraciones-de-paz-sobre-el-consumo-de-monos-y-quirquinchos",
-   "titulo": "Rechazan declaraciones de Paz sobre el consumo de monos y quirquinchos",
-   "resumen": "El vicepresidente Edmand Lara, el gobernador de Cochabamba, Leonardo Loza, y representantes del sector ambiental cuestionaron las declaraciones del presidente Rodrigo Paz, quien mencionó al mono, quirquincho y tatú entre las alternativas de consumo de alimentos disponibles en Bolivia durante la promulgación de la Ley \"Mi Bolivia Lechera\".",
-   "fecha": "2026-12-21T16:36:12+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/lara-pide-a-paz-que-haya-incremento-salarial-el-2027-ante-la-perdida-del-valor-adquisitivo/?utm_source=rss&utm_medium=rss&utm_campaign=lara-pide-a-paz-que-haya-incremento-salarial-el-2027-ante-la-perdida-del-valor-adquisitivo",
-   "titulo": "Lara pide a Paz que haya incremento salarial el 2027 ante la pérdida del valor adquisitivo",
-   "resumen": "El vicepresidente del Estado, Edmand Lara, pidió al presidente Rodrigo Paz considerar que haya un incremento salarial 2027, debido a la pérdida del valor adquisitivo. “Tiene que haber un incremento… The post Lara pide a Paz que haya incremento salarial el 2027 ante la pérdida del valor adquisitivo first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T16:31:01+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/tarija/mafias-no-podemos-ser-viables-paz-respalda-acciones-ministerio-publico_1797870627",
-   "titulo": "\"Con mafias no podemos ser viables\": Paz respalda acciones del Ministerio Público",
-   "resumen": "El presidente felicitó a José Armando Urioste por asumir la conducción del Ministerio Público y aseguró que el Ejecutivo y la Policía acompañarán las acciones contra las estructuras criminales, en medio de la polémica por la aprehensión del juez Álvaro Gutiérrez.",
-   "fecha": "2026-12-21T16:30:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gestora-pago-del-bono-pepe-ii-llega-al-352-de-los-beneficiarios-habilitados/",
-   "titulo": "Gestora: pago del Bono PEPE II llega al 35,2% de los beneficiarios habilitados",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – El pago del programa Extraordinario de Protección y Equidad (PEPE) II llegó al 35,2% de los beneficiarios habilitados hasta este mes, informó la Gestora Pública de la Seguridad Social de Largo Plazo. La empresa explicó que, al 18 de diciembre del presente año, el Bono PEPE […] La entrada Gestora: pago del Bono PEPE II llega al 35,2% de los beneficiarios habilitados se publicó primero en ABI .",
-   "fecha": "2026-12-21T16:28:13+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/pge-2027-si-asamblea-no-aprueba-60-dias-proyecto-gobierno-dara-aprobado_1797870132",
-   "titulo": "PGE 2027: si la Asamblea no lo aprueba en 60 días, el proyecto del Gobierno se dará por aprobado",
-   "resumen": "La Constitución fija un plazo de 60 días para que el Legislativo considere el PGE, contado desde su recepción, el 11 de noviembre. Diputados devolvió el proyecto a comisión y el receso parlamentario plantea dudas sobre qué ocurrirá si el trámite no concluye a tiempo.",
-   "fecha": "2026-12-21T16:22:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/exconcejal-aprehendido-seria-jefe-sucursales-pcc-bolivia_1797870020",
-   "titulo": "Exconcejal aprehendido sería el jefe de las sucursales del PCC en Bolivia",
-   "resumen": "El investigado fue capturado en su domicilio donde se halló municiones de muy alto calibre, según confirmó la Fiscalía. El aprehendido era concejal suplente en San Matías",
-   "fecha": "2026-12-21T16:20:20+00:00",
-   "medio": "El Deber"
   }
  ]
 }
