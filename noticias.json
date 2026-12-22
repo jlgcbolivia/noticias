@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T16:56:49.732779+00:00",
+ "actualizado": "2026-12-22T17:50:33.264084+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,73 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-fiscalia-dice-que-el-caso-de-la-gasolina-basura-esta-en-etapa-preliminar-y-anuncia-citacion-para-akly-HG25670601",
+   "titulo": "La Fiscalía dice que el caso de la “gasolina basura” está en etapa preliminar y anuncia citación para Akly",
+   "resumen": "Para la diputada de la alianza Libre, Lissa Claros, denunciante de este caso, “lamentablemente, hay una complicidad silenciosa que lo que pretende hacer todo...",
+   "fecha": "2026-12-22T17:50:33.264084+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/habilitan-la-ruta-nueva-cochabamba-santa-cruz-tras-deslizamiento-que-impedia-la-circulacion-NG25672618",
+   "titulo": "Habilitan la ruta nueva Cochabamba – Santa Cruz tras deslizamiento que impedía la circulación",
+   "resumen": "El derrumbe se produjo en el tramo Locotal – Villa Tunari a consecuencia de las constantes lluvias que caen en la región del trópico. Personal de la ABC trab...",
+   "fecha": "2026-12-22T17:50:33.264084+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/el-interamerican-institute-for-democracy-anuncio-a-los-ganadores-de-los-premios-a-la-libertad-y-democracia-2026/",
+   "titulo": "El Interamerican Institute for Democracy anunció a los ganadores de los Premios a la Libertad y Democracia 2026",
+   "resumen": "La decisión unánime del directorio, tomada el 17 de diciembre de 2026, también incluyó a periodistas y figuras públicas de varios países americanos, según el comunicado difundido por el instituto",
+   "fecha": "2026-12-22T17:37:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-hombre-prendio-fuego-a-la-camioneta-con-su-hijo-dentro-recibio-cadena-perpetua-mas-155-anos-de-carcel/",
+   "titulo": "Un hombre prendió fuego a la camioneta con su hijo dentro: recibió cadena perpetua más 155 años de cárcel",
+   "resumen": "El niño sobrevivió con quemaduras en el 92% del cuerpo y perdió una mano; el juez Harvey Wasserman le dijo al condenado que morirá en prisión",
+   "fecha": "2026-12-22T17:26:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/aplp-rechaza-acci%C3%B3n-judicial-contra-tres-medios-y-advierte-riesgo-de-amedrentamiento",
+   "titulo": "APLP rechaza acción judicial contra tres medios y advierte riesgo de amedrentamiento",
+   "resumen": "La Asociación de Periodistas de La Paz (APLP) rechazó la acción de protección de privacidad presentada por el empresario Diego Andrés Justiniano, hermano del ministro de Desarrollo Productivo, Óscar Mario Justiniano, contra los medios de comunicación Brújula Digital, Agencia de Noticias Fides (ANF) y Correo del Sur, y advirtió que el proceso representa un riesgo de amedrentamiento al periodismo.",
+   "fecha": "2026-12-22T17:15:38+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/martins-considera-mejor-que-falcao-cavani-palermo-nivel-selecciones-solo-pone-encima-suarez/202612221310551000861.html",
+   "titulo": "Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones",
+   "resumen": "El goleador histórico de la Selección Boliviana, Marcelo Moreno Martins, protagonizó un viral reto futbolístico que desató todo tipo de reacciones en el continente. Durante la dinámica, el Flecheiro debía quedarse en silencio hasta escuchar el...",
+   "fecha": "2026-12-22T17:10:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/autoridades-judiciales-defienden-jueces-probos-y-afirman-que-la-independencia-no-implica",
+   "titulo": "Autoridades judiciales defienden a jueces probos y afirman que la independencia no implica impunidad",
+   "resumen": "En medio de las investigaciones contra los jueces Carla Lorena Áñez y Álvaro Gutiérrez, autoridades del Órgano Judicial defendieron a los administradores de justicia que actúan con honestidad y señalaron que la independencia judicial no puede ser utilizada para encubrir irregularidades. “Un juez no debe tener miedo a cumplir la ley y que ninguno se sienta con el poder tampoco para poder incumplir. (...) Sí reconocemos y garantizamos la…",
+   "fecha": "2026-12-22T17:06:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/que-demuestra-que-estudiante-sabe-hacer-trabajo-antes-graduarse/202612221305181000860.html",
+   "titulo": "¿Qué demuestra que un estudiante sabe hacer su trabajo antes de graduarse?",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} La preparación profesional no se mide únicamente por lo que una persona recuerda, sino también por lo que puede hacer con lo aprendido. Un estudiante de Medicina, por ejemplo, necesita integrar conocimientos científicos, razonamiento clínico y comunicación con los pacientes.",
+   "fecha": "2026-12-22T17:05:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/murillo-se-zafa-de-una-treintena-de-procesos-y-mantiene-cinco-activos-seg%C3%BAn-su-abogado",
+   "titulo": "Murillo se zafa de una treintena de procesos y mantiene cinco activos, según su abogado",
+   "resumen": "El exministro de Gobierno, Arturo Murillo, logró desvincularse de alrededor de 30 procesos penales de los más de 35 que se iniciaron en su contra y actualmente enfrenta cinco causas judiciales, dos de ellas con sentencia no ejecutoriada, informó su abogado defensor, Giovanni Machicao. El jurista explicó que varios de los procesos fueron rechazados o concluyeron con sobreseimiento debido a que no contaban con suficientes elementos jurídicos para…",
+   "fecha": "2026-12-22T17:02:40+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/jueza-anez-no-se-presenta-a-declarar-ante-la-fiscalia-y-se-anticipa-que-puede-ser-destituida-KH25669056",
    "titulo": "Jueza Áñez no se presenta a declarar ante la Fiscalía y se anticipa que puede ser destituida",
@@ -69,6 +132,13 @@
    "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} A diferencia de una plataforma académica tradicional, concentrada en funciones como consultar contenidos, entregar tareas o revisar información, UX+ reúne distintas dimensiones de la vida universitaria.",
    "fecha": "2026-12-22T16:52:33+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/robaron-vehiculo-luego-vaciar-cajero-automatico-vagoneta-fue-hallada-abandonada-villa_1797958277",
+   "titulo": "Robaron un vehículo para luego vaciar un cajero automático: la vagoneta fue hallada abandonada en la Villa",
+   "resumen": "El vehículo fue abandonado en la zona de la Villa Primero de Mayo, donde los vecinos vieron el momento cuando los antisociales dejaron la movilidad y huyeron en otro. La Policía busca a los sujetos que robaron no solo dinero, sino también la movilidad",
+   "fecha": "2026-12-22T16:51:17+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-empresa-de-los-angeles-pagara-usd-525-millones-tras-anos-de-fraude-en-inscripciones-sobornos-y-facturacion-falsa-a-medicare/",
@@ -325,7 +395,7 @@
   {
    "url": "https://eldeber.com.bo/la-paz/paz-rompio-record-calor-15-anos-redes-paj_1797953717",
    "titulo": "La Paz rompió un récord de calor de 15 años y en las redes ya es ‘La Paj’",
-   "resumen": "Los 28,4 °C del 22 de noviembre superaron en siete grados el promedio de las máximas del mes en el centro paceño. El pasado fin de semana el termómetro volvió a subir hasta los 27,2 °C.",
+   "resumen": "Los 28,4 °C del 22 de diciembre superaron en siete grados el promedio de las máximas del mes en el centro paceño. El pasado fin de semana el termómetro volvió a subir hasta los 27,2 °C.",
    "fecha": "2026-12-22T15:35:17+00:00",
    "medio": "El Deber"
   },
@@ -3443,76 +3513,6 @@
    "resumen": "Payton Gendron tenía 18 años cuando abrió fuego contra 13 personas en un supermercado del oeste de Nueva York; tres sobrevivieron",
    "fecha": "2026-12-21T10:57:13+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/una-empresaria-de-nueva-york-recibe-36-meses-de-carcel-por-girar-500-cheques-sin-fondos-y-dejar-a-un-banco-con-usd-19-millones-en-perdidas/",
-   "titulo": "Una empresaria de Nueva York recibe 36 meses de cárcel por girar 500 cheques sin fondos y dejar a un banco con USD 19 millones en pérdidas",
-   "resumen": "Katherine Mott-Formicola operaba 17 cuentas en dos instituciones financieras y sostuvo el esquema durante más de un año sin ser detectada",
-   "fecha": "2026-12-21T10:19:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/",
-   "titulo": "La Cámara de Representantes de EEUU busca aprobar nuevas restricciones a las exportaciones de chips de Nvidia",
-   "resumen": "Las medidas, cuya votación está prevista para este lunes, cuentan con respaldo bipartidista y buscan frenar la llegada de chips avanzados de IA a China, en medio de una investigación del Congreso sobre los controles de exportación del gobierno de Trump y del escándalo que involucra al CEO de la compañía, Jensen Huang",
-   "fecha": "2026-12-21T06:15:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/influencers-recomiendan-viajar-burkina-faso-uno-paises-pobres-peligrosos-africa-no-cuentan_1797828478",
-   "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
-   "resumen": "En YouTube se acumulan ya horas de videos grabados en las calles de Uagadugú por Afam, Mena y otros creadores de contenido que aseguran estar gratamente sorprendidos por lo que encuentran.",
-   "fecha": "2026-12-21T04:47:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-rebaja-del-diesel-no-llega-a-los-mercados-los-alimentos-siguen-caros-dicen-comerciantes-EC25638279",
-   "titulo": "La rebaja del diésel no llega a los mercados: Los alimentos siguen caros, dicen comerciantes",
-   "resumen": "Los comerciantes dicen que los precios de los productos de la canasta familiar continúan elevados pese a la reducción del diésel.",
-   "fecha": "2026-12-21T03:59:04.255548+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/suspenden-audiencia-de-accion-de-libertad-del-juez-alvaro-gutierrez-DC25637602",
-   "titulo": "Suspenden audiencia de acción de libertad del juez Álvaro Gutiérrez",
-   "resumen": "El recurso de acción de libertad fue presentado el sábado por la noche por la defensa del juez Franz Álvaro Gutiérrez; sin embargo, no se desarrolló este dom...",
-   "fecha": "2026-12-21T03:59:04.255548+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-basura-se-acumula-en-el-alto-por-la-suspension-del-servicio-de-recoleccion-desde-el-viernes-denuncian-vecinos-KC25638020",
-   "titulo": "La basura se acumula en El Alto por la suspensión del servicio de recolección desde el viernes, denuncian vecinos",
-   "resumen": "Trabajadores de la empresa Trébol suspendieron el servicio desde el viernes 18 de diciembre por reclamos de pagos pendientes. El alcalde Eliser Roca advirtió...",
-   "fecha": "2026-12-21T03:59:04.255548+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/spacex-intentara-lanzar-starship-este-lunes-tras-una-fuga-de-combustible-que-obligo-a-abortar-el-vuelo-de-prueba-en-texas/",
-   "titulo": "SpaceX intentará lanzar Starship este lunes tras una fuga de combustible que obligó a abortar el vuelo de prueba en Texas",
-   "resumen": "La ventana de lanzamiento tendrá una duración de 75 minutos y se abrirá a la misma hora prevista para el intento anterior, las 15:00 hora local",
-   "fecha": "2026-12-21T03:59:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular/?utm_source=rss&utm_medium=rss&utm_campaign=policia-amplia-hasta-el-7-de-febrero-de-2027-el-plazo-para-la-inspeccion-tecnica-vehicular",
-   "titulo": "Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular",
-   "resumen": "La Policía Boliviana amplió hasta el domingo 7 de febrero de 2027 el plazo para cumplir con la Inspección Técnica Vehicular (ITV) correspondiente a la gestión 2026. Las multas por… The post Policía amplía hasta el 7 de febrero de 2027 el plazo para la inspección técnica vehicular first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T03:34:21+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eju.tv/2026/12/imputan-por-tres-delitos-a-juez-que-libero-a-lorena-anez-y-piden-su-detencion-preventiva-por-180-dias/",
-   "titulo": "Imputan por tres delitos a juez que liberó a Lorena Áñez y piden su detención preventiva por 180 días",
-   "resumen": "",
-   "fecha": "2026-12-21T03:24:54+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/imputan-tres-delitos-juez-libero-lorena-anez-piden-detencion-preventiva-180-dias_1797822583",
-   "titulo": "Imputan por tres delitos a juez que liberó a Lorena Áñez y piden su detención preventiva por 180 días",
-   "resumen": "El juez Álvaro Gutiérrez comparecerá este lunes en una audiencia de medidas cautelares mientras que su defensa califica este proceso de \"irrisorio\".",
-   "fecha": "2026-12-21T03:09:43+00:00",
-   "medio": "El Deber"
   }
  ]
 }
