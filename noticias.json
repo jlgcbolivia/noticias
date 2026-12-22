@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T09:55:18.708158+00:00",
+ "actualizado": "2026-12-22T10:53:13.638825+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/exdirigente-de-la-cob-plantea-que-mineros-cooperativistas-aporten-hasta-30-al-estado-algunos-tienen-mas-de-us-100-millones-DH25664766",
+   "titulo": "Exdirigente de la COB plantea que mineros cooperativistas aporten hasta 30% al Estado: “Algunos tienen más de $us 100 millones”",
+   "resumen": "Jaime Solares, expresidente de la COB, cuestiona que las cooperativas aporten solo $us 60 millones pese al ‘boom’ del oro y pide que la contribución suba del...",
+   "fecha": "2026-12-22T10:53:13.638825+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/china-amenaza-con-responder-a-las-nuevas-restricciones-de-eeuu-a-la-exportacion-de-chips-DH25664722",
+   "titulo": "China amenaza con responder a las nuevas restricciones de EEUU a la exportación de chips",
+   "resumen": "Las declaraciones surgen luego de que los legisladores estadounidenses aprobaran un texto que endurece los controles a la exportación de chips, claves para e...",
+   "fecha": "2026-12-22T10:53:13.638825+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/exembajador-de-eeuu-que-espio-para-cuba-acepto-perder-su-ciudadania-estadounidense/",
+   "titulo": "Exembajador de EEUU que espió para Cuba aceptó perder su ciudadanía estadounidense",
+   "resumen": "Victor Manuel Rocha, condenado a 15 años de prisión federal, consintió la desnaturalización pero rectificó ante la justicia cuándo comenzó su relación clandestina con La Habana",
+   "fecha": "2026-12-22T10:48:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/crece-pedido-sectores-trabajar-normativa-ley-inversiones_1797936387",
+   "titulo": "Crece el pedido de sectores para trabajar en la normativa de la Ley de Inversiones",
+   "resumen": "Desde la Cámara Nacional de Industrias (CNI) y la Cámara Agropecuaria del Oriente (CAO) ven necesario participar en la reglamentación ya que los inversionistas buscan seguridad jurídica y mecanismos de arbitraje internacional",
+   "fecha": "2026-12-22T10:46:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-tendra-centro-ninos-autismo_1797936042",
+   "titulo": "Santa Cruz tendrá un centro para niños con autismo",
+   "resumen": "El proyecto es impulsado por el gobernador ‘JP’ Velasco. La obra estará lista antes de finalizar 2027",
+   "fecha": "2026-12-22T10:40:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/dolor-intenso-garganta-cansancio-dos-sintomas-nueva-variante-covid_1797935821",
+   "titulo": "Dolor intenso de garganta y cansancio, los dos síntomas de la nueva variante del covid",
+   "resumen": "El Sedes registró 32 nuevos casos de la enfermedad en el departamento cruceño. El Ministerio de Salud confirmó que el sublinaje PJ.2.1 ya circula en el país. Recomiendan reforzar las medidas de prevención por las fiestas de fin de año",
+   "fecha": "2026-12-22T10:37:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/extraditan-desde-mexico-a-ruben-fregoso-acusado-de-asesinar-a-su-pareja-en-los-angeles-y-huir-con-su-hija-de-5-anos/",
+   "titulo": "Extraditan desde México a Rubén Fregoso, acusado de asesinar a su pareja en Los Ángeles y huir con su hija de 5 años",
+   "resumen": "Autoridades del LAPD, el FBI y el Servicio de Marshals de Estados Unidos coordinaron la captura; la pequeña regresó sana y salva a su familia en California",
+   "fecha": "2026-12-22T10:37:09+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/descontrol-apodera-zonas-aledanas-ferias-mercados-ciudad_1797935418",
+   "titulo": "Descontrol se apodera de zonas aledañas a ferias y mercados de la ciudad",
+   "resumen": "El abuso de los ambulantes llega a copar calles y avenidas, como ocurre en la zona de la Feria Barrio Lindo, donde han cortado una de las vías de la av. Cumavi. Vecinos y conductores sufren por las trancaderas y se quejan por el escaso control",
+   "fecha": "2026-12-22T10:30:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/fraude-a-medicaid-en-nueva-jersey-el-dueno-de-una-farmacia-admitio-haber-fabricado-recetas-falsas-durante-cinco-anos-y-debera-pagar-usd-12-millones/",
+   "titulo": "Fraude a Medicaid en Nueva Jersey: el dueño de una farmacia admitió haber fabricado recetas falsas durante cinco años y deberá pagar USD 12 millones",
+   "resumen": "Charles Bree suministraba medicamentos a residencias de adultos mayores; las recetas que presentaba al cobro jamás habían sido autorizadas por ningún médico",
+   "fecha": "2026-12-22T10:09:46+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/resultados-loteria-powerball-numeros-ganadores-del-lunes-21-de-diciembre-de-2026/",
    "titulo": "Resultados Lotería Powerball: números ganadores del lunes 21 de diciembre de 2026",
@@ -3450,69 +3513,6 @@
    "resumen": "Oruro, 20 de diciembre de 2026 (ABI). – Un local de comida rápida sufrió una explosión este domingo en la calle Pagador, entre Adolfo Mier y Junín, de la ciudad de Oruro. Debido a este hecho, se reportó preliminarmente que al menos dos personas resultaron heridas. La onda expansiva destruyó gran parte del establecimiento y […] La entrada Reportan la explosión de un local de comida rápida en la ciudad de Oruro se publicó primero en ABI .",
    "fecha": "2026-12-20T14:18:15+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/caso-asalto-clinica-esta-tarde-sera-audiencia-cautelar-8-detenidos_1797776132",
-   "titulo": "Caso asalto a Clínica: inicia la audiencia cautelar contra 8 detenidos",
-   "resumen": "Seis ciudadanos brasileños y dos bolivianos definirán su situación jurídica en la audiencia cautelar. Fueron aprehendidos en un operativo del viernes. Están acusados de organización criminal, tráfico de armas y atentado",
-   "fecha": "2026-12-20T14:15:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/la-crisis-de-gatos-callejeros-en-estados-unidos-crece-y-los-graneros-se-abren-como-refugio-alternativo/",
-   "titulo": "La crisis de gatos callejeros en Estados Unidos crece y los graneros se abren como refugio alternativo",
-   "resumen": "Rescatistas de Nueva York promueven la reubicación de felinos salvajes en establos mientras la sobrepoblación supera con creces la capacidad de adopción disponible en el país",
-   "fecha": "2026-12-20T14:04:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/jp-morgan-magnate-encerro-toda-noche-banqueros-poderosos-nueva-york-salvar-wall-street_1797775454",
-   "titulo": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
-   "resumen": "Morgan los hizo entrar a todos en su biblioteca y les dijo que encontraran una solución, mientras él se retiraba a su despacho privado",
-   "fecha": "2026-12-20T14:04:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/ministerio-de-trabajo-confirma-feriados-nacionales-por-navidad-y-ano-nuevo/",
-   "titulo": "Ministerio de Trabajo confirma feriados nacionales por Navidad y Año Nuevo",
-   "resumen": "La Paz, 20 de diciembre de 2026 (ABI).– El Ministerio de Trabajo confirmó los feriados nacionales del viernes 25 de diciembre, por Navidad, y del viernes 1 de enero de 2027, por Año Nuevo, fechas en las que se suspenderán las actividades públicas y privadas en todo el territorio nacional. Mediante el comunicado DGTHSO-0053/2026, difundido […] La entrada Ministerio de Trabajo confirma feriados nacionales por Navidad y Año Nuevo se publicó primero…",
-   "fecha": "2026-12-20T14:01:28+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/san-matias-agentes-de-la-policia-ejecutan-allanamientos-en-busca-de-los-sicarios-y-aprehenden-a-un-exconcejal-KD25625870",
-   "titulo": "San Matías: Agentes de la Policía ejecutan allanamientos en busca de los sicarios y aprehenden a un exconcejal",
-   "resumen": "Los grupos de Inteligencia de la Policía ejecutan intensos operativos en diferentes zonas de esa región fronteriza entre Bolivia y Brasil, en busca de los au...",
-   "fecha": "2026-12-20T13:58:02.681349+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/habra-fin-de-semana-largo-en-navidad-y-ano-nuevo-el-gobierno-se-pronuncia-sobre-los-feriados-CC25630244",
-   "titulo": "¿Habrá fin de semana largo en Navidad y Año Nuevo? El Gobierno se pronuncia sobre los feriados",
-   "resumen": "La Dirección General de Trabajo, Higiene y Seguridad Ocupacional del Ministerio de Trabajo publicó un comunicado en el que confirma los feriados de fin de añ...",
-   "fecha": "2026-12-20T13:58:02.681349+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-magia-de-la-navidad-ilumino-la-casa-de-la-cultura-de-santa-cruz-con-un-espectaculo-de-mapping-PC25630285",
-   "titulo": "La magia de la Navidad iluminó la Casa de la Cultura de Santa Cruz con un espectáculo de mapping",
-   "resumen": "Familias disfrutaron de una noche llena de luces, colores y animaciones proyectadas sobre la fachada de la Casa de la Cultura",
-   "fecha": "2026-12-20T13:58:02.681349+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/la-salida-del-dt-de-liga-de-quito-puede-favorecer-la-permanencia-de-gabriel-villamil-DD25626324",
-   "titulo": "La salida del DT de Liga de Quito puede favorecer la permanencia de Gabriel Villamil",
-   "resumen": "La renuncia del entrenador argentino Gustavo Álvarez a Liga de Quito abre una leve posibilidad de que el boliviano Gabriel Villamil permanezca en el equipo ecuatoriano, aunque esa opción dependerá de las decisiones que tome la dirigencia. Desde la llegada de Álvarez, el técnico no tomó en cuenta al ...",
-   "fecha": "2026-12-20T13:58:02.681349+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-abuelo-de-nueva-jersey-fue-imputado-por-la-muerte-de-sus-dos-nietos-en-un-accidente-de-lancha-mientras-conducia-ebrio/",
-   "titulo": "Un abuelo de Nueva Jersey fue imputado por la muerte de sus dos nietos en un accidente de lancha mientras conducía ebrio",
-   "resumen": "Un gran jurado lo acusó de cuatro cargos de homicidio meses después del choque en el Canal Intracostero",
-   "fecha": "2026-12-20T13:53:31+00:00",
-   "medio": "Infobae"
   }
  ]
 }
