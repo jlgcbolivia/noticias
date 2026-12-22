@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T14:58:06.991764+00:00",
+ "actualizado": "2026-12-22T15:55:01.555883+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,174 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/jueza-anez-no-se-presenta-a-declarar-ante-la-fiscalia-por-el-caso-de-consorcio-y-trafico-de-influencias-en-su-contra-KH25669056",
+   "titulo": "Jueza Áñez no se presenta a declarar ante la Fiscalía por el caso de consorcio y tráfico de influencias en su contra",
+   "resumen": "Tras ser liberada en una audiencia cautelar, Carla Lorena Áñez ahora enfrenta un nuevo proceso por presunto consorcio y tráfico de influencias",
+   "fecha": "2026-12-22T15:55:01.555883+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/magistrada-del-tsj-admite-que-hay-jueces-que-todavia-operan-en-una-organizacion-criminal-HH25668719",
+   "titulo": "Magistrada del TSJ admite que “hay jueces” que todavía operan en “una organización criminal”",
+   "resumen": "Mirian Rossel asegura que la crisis del Órgano Judicial es por “unos cuantos jueces” que supuestamente no son probos y serían herencia de la gestión de Romer...",
+   "fecha": "2026-12-22T15:55:01.555883+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/fmi-desembolsa-a-bolivia-us-2072-millones-y-las-reservas-liquidas-suben-a-us-1232-millones-destaca-el-bcb-FH25667983",
+   "titulo": "FMI desembolsa a Bolivia $us 207,2 millones y las reservas líquidas suben a $us 1.232 millones, destaca el BCB",
+   "resumen": "En total, al 21 de diciembre de 2026, las Reservas Internacionales (RI), incluyendo el oro, llegan a $us 4.126,1 millones, precisó el BCB",
+   "fecha": "2026-12-22T15:55:01.555883+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/emergencia-en-sorata-riada-se-lleva-viviendas-y-se-reportan-dos-desaparecidos-urgen-ayuda-PH25667668",
+   "titulo": "Emergencia en Sorata: Riada se lleva viviendas y se reportan dos desaparecidos; urgen ayuda",
+   "resumen": "Dos hombres fueron reportados como desaparecidos, se presume que con mineros. Una brigada de búsqueda y auxilio se desplaza a la zona, explicó el director na...",
+   "fecha": "2026-12-22T15:55:01.555883+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/envian-a-la-carcel-a-exconcejal-vinculado-con-sicariatos-y-organizacion-criminal-en-san-matias-JH25668670",
+   "titulo": "Envían a la cárcel a exconcejal vinculado con sicariatos y organización criminal en San Matías",
+   "resumen": "Vargas Pesoa fue aprehendido durante unos operativos realizados en el municipio fronterizo, las autoridades señalaron que estaba siendo buscado por varios de...",
+   "fecha": "2026-12-22T15:55:01.555883+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/diez-nueve-y-ocho-anos-de-prision-a-tres-principales-acusados-por-muerte-de-maradona-en-argentina-JH25669536",
+   "titulo": "Diez, nueve y ocho años de prisión a tres principales acusados por muerte de Maradona en Argentina",
+   "resumen": "Los tres médicos fueron hallados culpables de homicidio simple con dolo eventual, por actuar a sabiendas de que podían ocasionar la muerte del astro del fútb...",
+   "fecha": "2026-12-22T15:55:01.555883+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/responsabilidad-y-desafios-de-los-nuevos-liderazgos-GH25666891",
+   "titulo": "Responsabilidad y desafíos de los nuevos liderazgos",
+   "resumen": "",
+   "fecha": "2026-12-22T15:55:01.555883+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/pavo-jamon-o-costilla-de-res-cuanto-cuesta-aproximadamente-cada-opcion-para-la-cena-de-navidad-en-eeuu/",
+   "titulo": "Pavo, jamón o costilla de res: cuánto cuesta aproximadamente cada opción para la cena de Navidad en EEUU",
+   "resumen": "Un estudio de la Universidad Estatal de Ohio comparó el presupuesto necesario para servir un menú familiar de ocho personas con distintas proteínas",
+   "fecha": "2026-12-22T15:52:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/turbion-golpea-mapiri-destruye-puente-merke-deja-municipio-aislado-afecta-10-familias/202612221148571000851.html",
+   "titulo": "Turbión golpea Mapiri: destruye el puente Merke, deja al municipio aislado y afecta a 10 familias",
+   "resumen": "Al menos 10 familias sufrieron el ingreso de lodo a sus viviendas y varias comunidades quedaron sin acceso por carretera tras el colapso del puente.",
+   "fecha": "2026-12-22T15:48:57+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/organo-judicial-advierte-que-la-independencia-judicial-no-implica-impunidad-para-jueces-y-niega-presiones/?utm_source=rss&utm_medium=rss&utm_campaign=organo-judicial-advierte-que-la-independencia-judicial-no-implica-impunidad-para-jueces-y-niega-presiones",
+   "titulo": "Órgano Judicial advierte que la independencia judicial no implica impunidad para jueces y niega presiones",
+   "resumen": "Las principales autoridades del Órgano Judicial se pronunciaron este martes respecto a la independencia judicial y los últimos casos de aprehensiones a jueces por sus respectivas sentencias judiciales en casos… The post Órgano Judicial advierte que la independencia judicial no implica impunidad para jueces y niega presiones first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T15:46:57+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/detuvieron-al-bibliotecario-de-la-universidad-brown-por-33-cargos-de-delitos-sexuales-contra-una-nina-en-florida/",
+   "titulo": "Detuvieron al bibliotecario de la Universidad Brown por 33 cargos de delitos sexuales contra una niña en Florida",
+   "resumen": "Micah David Saxton, académico con doctorado en teología, quedó arrestado en Rhode Island y trasladado a Putnam County, donde enfrenta acusaciones que incluyen abuso agravado, material obsceno y manipulación online",
+   "fecha": "2026-12-22T15:45:46+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/reportan-un-muerto-y-desaparecidos-por-las-inundaciones-en-el-norte-de-la-paz/",
+   "titulo": "Reportan un muerto y desaparecidos por las inundaciones en el norte de La Paz",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Las intensas precipitaciones en el norte del departamento de La Paz, entre la noche del lunes y la madrugada de este martes dejaron el primer fallecido y personas desaparecidas. “De acuerdo con el testimonio de algunos pobladores, ya encontraron un cadáver y hay personas desaparecidas”, reportó […] La entrada Reportan un muerto y desaparecidos por las inundaciones en el norte de La Paz se publicó primero…",
+   "fecha": "2026-12-22T15:38:21+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/sorata-en-emergencia-riada-arrastra-puentes-y-deja-a-pobladores-incomunicados/",
+   "titulo": "Sorata en emergencia: riada arrastra puentes y deja a pobladores incomunicados",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Una dirigente del municipio Sorata, del departamento de La Paz, reportó este martes que producto de una riada la noche del lunes que se llevó puentes, dañó antenas, entre otros, la zona se encuentra incomunicada, con personas desaparecidas y atrapadas. “En el sector anoche ha pasado […] La entrada Sorata en emergencia: riada arrastra puentes y deja a pobladores incomunicados se publicó primero en ABI .",
+   "fecha": "2026-12-22T15:37:50+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/fmi-desembolsa-us-2072-millones-bolivia-segundo-pago-bcb/202612221131391000849.html",
+   "titulo": "FMI desembolsa $us 207,2 millones a Bolivia: segundo pago al BCB",
+   "resumen": "El Banco Central de Bolivia (BCB) informó que este lunes recibió un segundo desembolso del Fondo Monetario Internacional (FMI) por $us 207,2 millones, correspondiente al primer tramo del préstamo otorgado en el marco del Servicio Ampliado de ese...",
+   "fecha": "2026-12-22T15:31:39+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/amenazas-barras-tiquipaya-f-c-refuerza-seguridad-presentar-pipo-gimenez/202612221131091000847.html",
+   "titulo": "Ante amenazas de barras, Tiquipaya F.C. refuerza seguridad para presentar a «Pipo» Giménez",
+   "resumen": "El Club Deportivo Tiquipaya F.C. emitió este martes 22 de diciembre un contundente comunicado oficial en el que expresa su «más enérgico rechazo y repudio» ante los hostigamientos y amenazas directas que ha recibido su flamante refuerzo, el...",
+   "fecha": "2026-12-22T15:31:09+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-medico-de-virginia-condenado-a-dos-anos-y-medio-de-prision-por-liderar-una-red-de-trafico-de-opioides-con-recetas-falsas/",
+   "titulo": "Un médico de Virginia condenado a dos años y medio de prisión por liderar una red de tráfico de opioides con recetas falsas",
+   "resumen": "El esquema usó identidades falsas y redes sociales para distribuir narcóticos; en total, nueve personas enfrentan condena por el caso",
+   "fecha": "2026-12-22T15:24:09+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/avengers-doomsday-hace-historia-en-los-cines-todos-los-records-que-consiguio-en-su-estreno/",
+   "titulo": "“Avengers: Doomsday” hace historia en los cines: estos son los récords que consiguió en su estreno",
+   "resumen": "La producción de Marvel Studios superó los USD 977 millones a escala global y desplazó marcas que permanecían vigentes desde el lanzamiento de Endgame",
+   "fecha": "2026-12-22T15:20:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/presidente-paz-promulga-ley-que-aprueba-credito-de-us-95-millones-para-la-carretera-santa-barbara-caranavi/",
+   "titulo": "Presidente Paz promulga ley que aprueba crédito de $us 95 millones para la carretera Santa Bárbara–Caranavi",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – El presidente del Estado, Rodrigo Paz, promulgó este lunes la Ley 1808, norma aprueba un contrato de préstamo internacional destinado al financiamiento de obras viales en el norte del departamento de La Paz, específicamente para la construcción de la carretera Santa Bárbara–Caranavi. Según el documento publicado […] La entrada Presidente Paz promulga ley que aprueba crédito de $us 95 millones para la…",
+   "fecha": "2026-12-22T15:16:42+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pando/bolivia-peru-inauguran-paso-fronterizo-extrema-san-lorenzo-impulsar-comercio_1797952385",
+   "titulo": "Bolivia y Perú inauguran paso fronterizo Extrema-San Lorenzo para impulsar el comercio",
+   "resumen": "La nueva infraestructura, ubicada en Pando, facilitará el tránsito de personas y mercancías entre ambos países y abrirá una conexión comercial con la región peruana de Madre de Dios.",
+   "fecha": "2026-12-22T15:13:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/la-sec-acuso-a-una-firma-de-nueva-jersey-de-cobrar-usd-68-millones-ocultos-a-tres-fondos-de-inversion/",
+   "titulo": "La SEC acusó a una firma de Nueva Jersey de cobrar USD 68 millones ocultos a tres fondos de inversión",
+   "resumen": "La demanda sostiene que parte de los recargos cobrados por la corredora Broad Street volvió a los gestores mediante fichas de casino, criptomonedas, artículos coleccionables y entradas a eventos",
+   "fecha": "2026-12-22T15:09:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/el-bcb-recibe-segundo-desembolso-del-fmi-por-us-207-2-millones/?utm_source=rss&utm_medium=rss&utm_campaign=el-bcb-recibe-segundo-desembolso-del-fmi-por-us-207-2-millones",
+   "titulo": "El BCB recibe segundo desembolso del FMI por $us 207, 2 millones",
+   "resumen": "El Banco Central de Bolivia (BCB) informó que este lunes recibió un segundo desembolso del Fondo Monetario Internacional (FMI) por $us 207,2 millones, correspondiente al primer tramo del préstamo otorgado… The post El BCB recibe segundo desembolso del FMI por $us 207, 2 millones first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T15:06:46+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/bolivia-crecera-apenas-0-2-2026-proyeccion-baja-america-latina_1797951945",
+   "titulo": "Bolivia crecerá apenas 0,2% en 2026, la proyección más baja de América Latina",
+   "resumen": "Cepal prevé que el PIB boliviano apenas aumentará un 0,6% en 2027, frente al 2,4% que crecería América Latina y el Caribe. El economista Fernando Romero advierte que el país continuará entre los de peor desempeño regional",
+   "fecha": "2026-12-22T15:05:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/nueva-york-publica-91000-documentos-ineditos-del-11-s-que-muestran-como-los-informes-internos-de-la-ciudad-ignoraron-la-calidad-del-aire/",
+   "titulo": "Nueva York publica 91.000 documentos inéditos del 11-S que muestran cómo los informes internos de la ciudad ignoraron la calidad del aire",
+   "resumen": "La administración Zohran Mamdani abrió al público casi 700.000 registros sobre los atentados de 2001, en un portal que ya superó los 11 millones de visitas",
+   "fecha": "2026-12-22T15:04:25+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/el-evismo-pide-no-irse-de-bolivia-y-asegura-que-el-pueblo-volvera-a-autogobernarse-con-su-lider-evo-morales/?utm_source=rss&utm_medium=rss&utm_campaign=el-evismo-pide-no-irse-de-bolivia-y-asegura-que-el-pueblo-volvera-a-autogobernarse-con-su-lider-evo-morales",
+   "titulo": "El evismo pide no irse de Bolivia y asegura que el pueblo volverá a autogobernarse “con su líder, Evo Morales”",
+   "resumen": "El evismo, en un pronunciamiento emitido en las últimas horas, pidió a la población no irse de Bolivia y aseguró que el pueblo volverá a autogobernarse a la cabeza de… The post El evismo pide no irse de Bolivia y asegura que el pueblo volverá a autogobernarse “con su líder, Evo Morales” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T14:59:22+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/consejo-de-la-magistratura-investigara-el-proceso-y-las-excusas-de-los-jueces-en-los-casos-anez-y-gutierrez-EH25668279",
    "titulo": "Consejo de la Magistratura investigará el proceso y las excusas de los jueces en los casos Áñez y Gutiérrez",
@@ -43,11 +211,25 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/deportes/santa-cruz-tiene-todo-listo-recibir-final-sudamericana_1797951227",
+   "titulo": "Santa Cruz tiene todo listo para recibir la final de la Sudamericana",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, habló en el programa Influyentes sobre los trabajos realizados en el estadio y la inversión de Bs 50 millones del Gobierno nacional. La final está prevista para el 20 de noviembre de 2027 y solo resta la reconfirmación oficial de la Conmebol.",
+   "fecha": "2026-12-22T14:53:47+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/",
-   "titulo": "Wall Street abrió a la baja por los chips: Nvidia cede casi 5% tras la ley que endurece la venta de tecnología de IA a China",
+   "titulo": "Wall Street cotiza a la baja por los chips: Nvidia cede tras la ley que endurece la venta de tecnología de IA a China",
    "resumen": "Las acciones de fabricantes de semiconductores y de equipos para producirlos retrocedieron de forma generalizada, en un mercado que ya dudaba de la rentabilidad de la inteligencia artificial",
    "fecha": "2026-12-22T14:52:09+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/encontro-requisa-sorpresa-palmasola_1797951082",
+   "titulo": "¿Qué se encontró en la requisa sorpresa en Palmasola?",
+   "resumen": "Van a implementar la digitalización de los registros, lo que permitirá conocer la frecuencia con la que las personas acuden al establecimiento carcelario y así llevar un seguimiento de las visitas.",
+   "fecha": "2026-12-22T14:51:22+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/bcb-recibe-segundo-desembolso-del-fmi-por-us-207-2-millones/",
@@ -85,6 +267,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/pais/rocha-exbembajador-bolivia-espio-cuba-acepta-perder-ciudadania-eeuu_1797949797",
+   "titulo": "Rocha, el ex embajador en Bolivia que espió para Cuba, acepta perder la ciudadanía de EEUU",
+   "resumen": "El exdiplomático, condenado a 15 años de prisión, sostiene ahora que empezó a trabajar para La Habana en 1979 tras ser contactado en Chile. En 2002, Evo Morales lo llamó su “mejor jefe de campaña”.",
+   "fecha": "2026-12-22T14:29:57+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/feria-navidena-se-instala-en-la-terminal-metropolitana-de-el-alto-con-mas-de-500-productores/",
    "titulo": "Feria navideña se instala en la Terminal Metropolitana de El Alto con más de 500 productores",
    "resumen": "El Alto, 22 de diciembre de 2026 (ABI). – Con la oferta de más de 500 productores, una Feria Mañanera Navideña ofrece variedad de productos nacionales en ambientes de la Terminal Metropolitana de El Alto. “Más de 500 productores alteños participan en la Feria Mañanera Navideña, una iniciativa gestionada por el Gobierno Municipal de El […] La entrada Feria navideña se instala en la Terminal Metropolitana de El Alto con más de 500 productores se…",
@@ -97,6 +286,20 @@
    "resumen": "El empresario Diego Andrés Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, presentó una Acción de Protección de Privacidad contra tres medios de comunicación bolivianos y sus responsables,… The post Hermano de ministro Oscar Mario Justiniano presenta acción contra tres medios y exige eliminar publicaciones first appeared on Oxígeno Digital .",
    "fecha": "2026-12-22T14:29:40+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hacer-trabajo-autoridad-no-logro-obligacion-jp-velasco-evalua-gestion_1797949750",
+   "titulo": "“Hacer el trabajo de una autoridad no es un logro, es una obligación”: JP Velasco evalúa su gestión",
+   "resumen": "El gobernador cruceño destacó la reducción del déficit fiscal, más de 200 pozos de agua y 180 kilómetros de carreteras asegurados. Además, anuncia que la salud será la prioridad del próximo año.",
+   "fecha": "2026-12-22T14:29:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ley-inversiones-empresas-deberan-generar-empleo-formal-acceder-incentivos-fiscales_1797949707",
+   "titulo": "Ley de Inversiones: empresas deberán generar empleo formal para acceder a incentivos fiscales",
+   "resumen": "La norma contempla beneficios como créditos tributarios al IUE, depreciación acelerada y facilidades para importar maquinaria. El acceso estará condicionado al cumplimiento de compromisos de inversión, generación de empleo y transferencia tecnológica.",
+   "fecha": "2026-12-22T14:28:27+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/gobierno-moviliza-a-las-ffaa-y-defensa-civil-coordina-asistencia-para-afectados-por-las-inundaciones-en-mapiri-y-tipuani/",
@@ -3309,209 +3512,6 @@
    "titulo": "“Me duele de corazón dejar a Vini en el banquillo”, dice Mourinho tras victoria del Madrid",
    "resumen": "José Mourinho, entrenador del Real Madrid, confesó este domingo, tras la goleada frente al Deportivo (0-3) en Riazor, que le “duele de corazón” dejar al brasileño Vinicius Junior en el banquillo. “Es una decisión extraordinariamente difícil para mí dejar a uno de los mejores jugadores del mundo en e...",
    "fecha": "2026-12-20T23:46:21.469285+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/napoli-empata-con-atalanta-y-el-tecnico-allegri-camina-sobre-la-cuerda-floja-OC25636811",
-   "titulo": "Napoli empata con Atalanta y el técnico Allegri camina sobre la cuerda floja",
-   "resumen": "El Napoli llegó a ir por delante en dos ocasiones, pero tuvo que contentarse con un empate 2-2 ante el Atalanta, este domingo en el cierre de la jornada 16 de la Serie A, y su entrenador Massimiliano Allegri queda en peligro. ¿Aprovechará el conjunto napolitano el parón navideño para hacer un relevo...",
-   "fecha": "2026-12-20T23:46:21.469285+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-la-independencia-judicial-no-debe-proteger-jueces-corruptos",
-   "titulo": "Fiscalía: La independencia judicial no debe proteger a jueces corruptos",
-   "resumen": "En medio de los cuestionamientos por la aprehensión de jueces en Santa Cruz, el Ministerio Público difundió un pronunciamiento en el que sostiene que la independencia judicial debe estar acompañada de transparencia, rendición de cuentas y responsabilidad efectiva, sin privilegios. La institución considera que es necesario auditar el patrimonio y la integridad de jueces y fiscales a escala nacional, investigar fortunas injustificadas y examinar…",
-   "fecha": "2026-12-20T23:34:59+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/inmoralidad-ley-348_1797809434",
-   "titulo": "La inmoralidad de la Ley 348",
-   "resumen": "",
-   "fecha": "2026-12-20T23:30:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/bolivia-y-suecia-acuerdan-fortalecer-la-cooperacion-tras-el-cierre-de-la-embajada-residente/",
-   "titulo": "Bolivia y Suecia acuerdan fortalecer la cooperación tras el cierre de la embajada residente",
-   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – El canciller Héctor Huanca recibió en visita protocolar a la embajadora de Suecia en Bolivia, Johanna Teague, en un encuentro marcado por el cierre definitivo de la misión diplomática residente del país europeo y la proyección de una nueva etapa de relacionamiento mediante una representación concurrente […] La entrada Bolivia y Suecia acuerdan fortalecer la cooperación tras el cierre de la embajada…",
-   "fecha": "2026-12-20T23:21:28+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/los-dodgers-y-los-giants-ya-no-podran-usar-gorras-ni-uniformes-especiales-durante-el-pride-night/",
-   "titulo": "Los Dodgers y los Giants ya no podrán usar gorras ni uniformes especiales durante el Pride Night",
-   "resumen": "La MLB eliminó las excepciones que permitían a ambos clubes modificar su indumentaria en esas jornadas, aunque las celebraciones y actividades con la comunidad LGBTQ+ continuarán",
-   "fecha": "2026-12-20T23:21:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/detienen-exconcejal-san-matias-presuntos-vinculos-sicariato-crimen-organizado_1797808027",
-   "titulo": "Detienen a exconcejal de San Matías por presuntos vínculos con sicariato y crimen organizado",
-   "resumen": "El comandante departamental de la Policía, coronel Edson Fernández, informó que el hombre fue conducido hasta la capital cruceña por razones de seguridad a la espera de su audiencia de medidas cautelares",
-   "fecha": "2026-12-20T23:07:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/caporales-san-simon-lleva-el-folklore-boliviano-al-desfile-navideno-de-hollywood/",
-   "titulo": "Caporales San Simón lleva el folklore boliviano al desfile navideño de Hollywood",
-   "resumen": "Hollywood, 20 de diciembre de 2026 (ABI). – El ritmo de los cascabeles, la fuerza de sus pasos y el colorido de sus trajes llevaron una expresión del folklore boliviano hasta Hollywood. Los Caporales San Simón Cochabamba, filial California, participaron en el tradicional desfile navideño de Los Ángeles, Estados Unidos, donde representaron a Bolivia. La […] La entrada Caporales San Simón lleva el folklore boliviano al desfile navideño de…",
-   "fecha": "2026-12-20T23:01:18+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/nueva-york-aprobo-una-ley-que-obliga-a-las-redes-sociales-a-responder-en-72-horas-las-ordenes-de-registro/",
-   "titulo": "Nueva York aprobó una ley que obliga a las redes sociales a responder en 72 horas las órdenes de registro",
-   "resumen": "La gobernadora Kathy Hochul firmó la norma, que contempla sanciones económicas para las plataformas que incumplan el plazo. La muerte de un adolescente por intoxicación con fentanilo impulsó la iniciativa",
-   "fecha": "2026-12-20T22:59:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/estoy-metiendo-a-la-carcel-a-todo-el-mundo-dijo-rodrigo-paz-y-luego-aclaro-que-se-referia-al-respaldo-a-la-justicia-EC25635742",
-   "titulo": "“Estoy metiendo a la cárcel a todo el mundo”, dijo Rodrigo Paz y luego aclaró que se refería al respaldo a la Justicia",
-   "resumen": "El presidente Rodrigo Paz señala que brinda respaldo al sistema judicial “para que tome las decisiones que tiene que tomar”",
-   "fecha": "2026-12-20T22:52:39.931087+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/dictan-detencion-preventiva-para-brasilenos-acusados-del-ataque-armado-que-busco-liberar-a-pablo-escobar-de-goias-FC25635880",
-   "titulo": "Dictan detención preventiva para brasileños acusados del ataque armado que buscó liberar a ‘Pablo Escobar de Goiás’",
-   "resumen": "Los aprehendidos fueron capturados tras un operativo realizado en la zona del Plan Tres Mil. La audiencia cautelar fue este domingo en la ciudad de Santa Cru...",
-   "fecha": "2026-12-20T22:52:39.931087+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/atletico-madrid-reacciona-y-se-impone-a-celta-de-vigo-en-condicion-de-visitante-JC25633831",
-   "titulo": "Atlético Madrid reacciona y se impone a Celta de Vigo en condición de visitante",
-   "resumen": "Descolgado en la carrera por el título, el Atlético Madrid rompió su dinámica negativa en LaLiga al ganar 0-2 de visita ante el Celta de Vigo este domingo en la jornada 17. El Atlético (38 puntos) cortó una racha de tres partidos sin victoria en el torneo y se mantiene a 13 puntos del líder FC Barce...",
-   "fecha": "2026-12-20T22:52:39.931087+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ano-busqueda-aparecio-bolivia-joven-argentina-era-buscada-padres_1797806183",
-   "titulo": "Tras un año de búsqueda, apareció en Bolivia la joven argentina que era buscada por sus padres",
-   "resumen": "La joven fue encontrada tras presentarse voluntariamente en una estación policial. Había anunciado que se iría a conocer el mundo. Su familia la buscaba desde Córdoba",
-   "fecha": "2026-12-20T22:36:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/arizona-pedira-la-pena-de-muerte-para-el-hombre-acusado-de-matar-a-una-joven-tras-su-primera-cita-y-enterrarla-en-el-desierto/",
-   "titulo": "Arizona pedirá la pena de muerte para el hombre acusado de matar a una joven tras su primera cita y enterrarla en el desierto",
-   "resumen": "Domonic Rodolico, de 24 años, estaba en libertad a prueba por un delito anterior cuando desapareció Arianna Jones, madre de 21 años cuyo cuerpo hallaron enterrado cerca del lago Pleasant",
-   "fecha": "2026-12-20T22:29:25+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/santa-cruz-justicia-dicta-detencion-preventiva-para-ocho-nuevos-implicados-en-el-ataque-armado-a-una-clinica/",
-   "titulo": "Santa Cruz: Justicia dicta detención preventiva para ocho nuevos implicados en el ataque armado a una clínica",
-   "resumen": "Santa Cruz, 20 de diciembre de 2026 (ABI). – La Justicia determinó este domingo la detención preventiva para seis ciudadanos brasileños y dos bolivianos, acusados de participar en el ataque a la Clínica Las Américas de la capital cruceña, con la presunta intención de rescatar a Junior de Almeida. De acuerdo con la resolución judicial, […] La entrada Santa Cruz: Justicia dicta detención preventiva para ocho nuevos implicados en el ataque armado a…",
-   "fecha": "2026-12-20T22:28:13+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/deuda-social-no-puede-esperar_1797805092",
-   "titulo": "Una deuda social que ya no puede esperar",
-   "resumen": "",
-   "fecha": "2026-12-20T22:18:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/justicia-dispone-prision-preventiva-siete-aprehendidos-vinculados-rescate-frustrado-junior-trindade_1797804852",
-   "titulo": "Justicia dispone prisión preventiva para siete aprehendidos vinculados al rescate frustrado de Junior Trindade",
-   "resumen": "El juez dispuso 180 días de detención preventiva en diversos penales del país. Se trata de seis ciudadanos brasileños y una mujer boliviana",
-   "fecha": "2026-12-20T22:14:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797804819",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-20T22:13:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/2026-ano-turbulencia-politica_1797804538",
-   "titulo": "El 2026: un año de turbulencia política",
-   "resumen": "",
-   "fecha": "2026-12-20T22:08:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/bolivia-cifras-desnudan-crisis_1797804401",
-   "titulo": "Bolivia, las cifras que desnudan la crisis",
-   "resumen": "",
-   "fecha": "2026-12-20T22:06:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/a-dias-de-concluir-2026-gobierno-destaca-cambios-economicos-recuperacion-institucional-y-apertura-al-mundo/",
-   "titulo": "A días de concluir 2026, Gobierno destaca cambios económicos, recuperación institucional y apertura al mundo",
-   "resumen": "La Paz, 20 de diciembre de 2026 (ABI). – El control de la inflación, la normalización del abastecimiento de combustibles y alimentos, el incremento del salario mínimo nacional y la apertura de Bolivia a nuevos acuerdos internacionales forman parte de los resultados que el Gobierno destaca a pocos días de cerrar 2026, un año que […] La entrada A días de concluir 2026, Gobierno destaca cambios económicos, recuperación institucional y apertura al…",
-   "fecha": "2026-12-20T22:06:39+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/constitucion-economica-1_1797804182",
-   "titulo": "La Constitución económica (1)",
-   "resumen": "",
-   "fecha": "2026-12-20T22:03:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/mbappe-lidera-goleada-real-madrid-cerrar-ano_1797804103",
-   "titulo": "Mbappé lidera la goleada del Real Madrid para cerrar el año",
-   "resumen": "Con un doblete del francés y otra aparición goleadora de Jude Bellingham, el conjunto blanco se impuso por 0-3 al Deportivo. Courtois también fue clave con varias intervenciones para mantener su arco en cero.",
-   "fecha": "2026-12-20T22:01:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/discurso-federalista-centralismo-via-reforma-constitucional_1797804014",
-   "titulo": "¿Del discurso federalista al centralismo vía reforma constitucional?",
-   "resumen": "",
-   "fecha": "2026-12-20T22:00:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/atalanta-sigue-perder-napoles-ganar_1797803844",
-   "titulo": "Atalanta sigue sin perder y Nápoles, sin ganar",
-   "resumen": "",
-   "fecha": "2026-12-20T21:57:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/descubrimiento-tierras-raras-minerales-criticos-tarija_1797803732",
-   "titulo": "Descubrimiento de tierras raras y minerales críticos en Tarija",
-   "resumen": "",
-   "fecha": "2026-12-20T21:55:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/tuto-quiroga-asi-empezo-evo-morales-cuando-no-le-gustaba-un-fallo-mandaba-a-dinamitar-KC25635197",
-   "titulo": "Tuto Quiroga: “Así empezó Evo Morales, cuando no le gustaba un fallo mandaba a dinamitar”",
-   "resumen": "“No se arregla una justicia podrida con un gobierno, un fiscal o el comandante de la Policía decidiendo qué juez va preso”, señala Tuto Quiroga, al referirse...",
-   "fecha": "2026-12-20T21:53:23.116489+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/evo-morales-sobre-rodrigo-paz-el-que-tiene-que-irse-es-el-a-la-carcel-OC25634596",
-   "titulo": "Evo Morales sobre Rodrigo Paz: “El que tiene que irse es él, a la cárcel”",
-   "resumen": "El líder de los cocaleros del trópico fue crítico con las declaraciones de Rodrigo Paz cuando promulgó la Ley de Inversiones",
-   "fecha": "2026-12-20T21:53:23.116489+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/bolivia-reclama-a-la-real-academia-espanola-por-incluir-a-la-diablada-como-danza-tipica-de-peru-y-chile-HC25633040",
-   "titulo": "Bolivia reclama a la Real Academia Española por incluir a la diablada como “danza típica” de Perú y Chile",
-   "resumen": "La Cancillería precisó que en el reclamo se recordará a la RAE “que en su edición de 1994 está consignaba el origen boliviano de la danza -con epicentro en e...",
-   "fecha": "2026-12-20T21:53:23.116489+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sacerdote-de-47-anos-es-acusado-de-estupro-contra-una-adolescente-en-beni-LC25634935",
-   "titulo": "Sacerdote de 47 años es acusado de estupro contra una adolescente en Beni",
-   "resumen": "La Justicia dispuso la detención preventiva de un sacerdote de 47 años en la cárcel de Mocoví, en Trinidad, mientras se desarrolla la investigación por la de...",
-   "fecha": "2026-12-20T21:53:23.116489+00:00",
    "medio": "Unitel"
   }
  ]
