@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T03:56:02.790073+00:00",
+ "actualizado": "2026-12-22T04:57:17.388863+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,17 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/resultados-loteria-powerball-numeros-ganadores-del-lunes-21-de-diciembre-de-2026/",
+   "titulo": "Resultados Lotería Powerball: números ganadores del lunes 21 de diciembre de 2026",
+   "resumen": "Como cada lunes, esta lotería estadounidense llevó a cabo su más reciente sorteo millonario",
+   "fecha": "2026-12-22T04:31:10+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://eju.tv/2026/12/diputados-potosinos-observan-falta-de-socializacion-en-el-pacto-de-los-salares/",
    "titulo": "Diputados potosinos observan falta de socialización en el Pacto de los Salares",
@@ -3506,13 +3513,6 @@
    "resumen": "El sacerdote, de 47 años, es investigado por estupro en el municipio de San Borja y deberá cumplir 60 días de detención preventiva en el penal de Mocoví.",
    "fecha": "2026-12-20T12:57:25+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/monsenor-leigue-espera-navidad-esperanza-nuevo-ano-mejor-este-nos-va_1797771245",
-   "titulo": "Monseñor Leigue espera una Navidad de esperanza \"y un nuevo año mejor que este que se nos va\"",
-   "resumen": "La Iglesia celebra el cuarto domingo de Adviento y alista la celebración de Navidad en un ambiente de fe y esperanza. El arzobispo de Santa Cruz enfatizó en el sentido familiar de la festividad",
-   "fecha": "2026-12-20T12:54:05+00:00",
-   "medio": "El Deber"
   }
  ]
 }
