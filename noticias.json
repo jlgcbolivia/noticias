@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T02:57:39.467474+00:00",
+ "actualizado": "2026-12-22T03:56:02.790073+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,31 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eju.tv/2026/12/diputados-potosinos-observan-falta-de-socializacion-en-el-pacto-de-los-salares/",
+   "titulo": "Diputados potosinos observan falta de socialización en el Pacto de los Salares",
+   "resumen": "",
+   "fecha": "2026-12-22T03:08:09+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-reactiva-investigaci%C3%B3n-contra-exprocurador-wilfredo-ch%C3%A1vez-por-presunto-da%C3%B1o-de",
+   "titulo": "Fiscalía reactiva investigación contra exprocurador Wilfredo Chávez por presunto daño de más de Bs 5,4 millones",
+   "resumen": "La Fiscalía Departamental de La Paz revocó la resolución de rechazo que favorecía al exprocurador Wilfredo Chávez y dispuso la continuidad de la investigación por presuntas irregularidades en 10 contratos de servicios legales, que habrían ocasionado un daño económico superior a Bs 5,4 millones, según la Procuraduría General del Estado (PGE).",
+   "fecha": "2026-12-22T03:01:30+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eju.tv/2026/12/amplio-respaldo-institucional-y-social-a-la-propuesta-de-trasladar-el-viceministerio-de-culturas-a-sucre/",
+   "titulo": "Amplio respaldo institucional y social a la propuesta de trasladar el Viceministerio de Culturas a Sucre",
+   "resumen": "",
+   "fecha": "2026-12-22T02:57:52+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/industriales-piden-al-gobierno-convocar-a-sectores-para-elaborar-la-reglamentacion-de-la-ley-de-inversiones-GH25660035",
    "titulo": "Industriales piden al Gobierno convocar a sectores para elaborar la reglamentación de la Ley de Inversiones",
@@ -27,6 +48,20 @@
    "resumen": "Juanito Vargas Pesoa, exconcejal de San Matías, fue aprehendido en las últimas horas en medio de intensos operativos contra el crimen organizado en la zona f...",
    "fecha": "2026-12-22T02:57:39.467474+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eju.tv/2026/12/pekin-pone-limites-a-la-interaccion-afectiva-entre-humanos-y-robots/",
+   "titulo": "Pekín pone límites a la interacción afectiva entre humanos y robots",
+   "resumen": "",
+   "fecha": "2026-12-22T02:53:28+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/quien-es-catherine-pollard-la-funcionaria-guyanesa-que-asumira-temporalmente-el-liderazgo-de-naciones-unidas/",
+   "titulo": "Quién es Catherine Pollard, la funcionaria guyanesa que asumirá temporalmente el liderazgo de Naciones Unidas",
+   "resumen": "",
+   "fecha": "2026-12-22T02:48:58+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://erbol.com.bo/nacional/ximena-camacho-falt%C3%B3-48-de-90-sesiones-de-sala-plena-del-ted-de-chuquisaca-durante-los",
@@ -363,6 +398,13 @@
    "resumen": "Potosí, 21 de diciembre de 2026 (ABI).– La Gobernación de Potosí informó este lunes que continúan sin pausa los operativos de búsqueda de Elías Flores, el niño de 9 años que fue arrastrado por la crecida de las aguas tras las intensas lluvias en el municipio de Puna. A 20 días de lo ocurrido, las […] La entrada 20 días de búsqueda: cuatro buzos de la Armada se suman al operativo para encontrar a Elías en Potosí se publicó primero en ABI .",
    "fecha": "2026-12-21T22:47:49+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/investigacion-hallazgo-arqueologico-continua-curso-pese-demanda-penal-investigadores_1797893218",
+   "titulo": "Investigación sobre hallazgo arqueológico continúa su curso pese a demanda penal",
+   "resumen": "La investigación en su primera etapa busca determinar con certeza la data de la antigüedad de este hallazgo.",
+   "fecha": "2026-12-21T22:46:58+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/paz-promulga-ley-que-garantiza-el-pago-de-prediarios-y-bono-de-vacunacion-con-recursos-del-gobierno/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-ley-que-garantiza-el-pago-de-prediarios-y-bono-de-vacunacion-con-recursos-del-gobierno",
@@ -3471,48 +3513,6 @@
    "resumen": "La Iglesia celebra el cuarto domingo de Adviento y alista la celebración de Navidad en un ambiente de fe y esperanza. El arzobispo de Santa Cruz enfatizó en el sentido familiar de la festividad",
    "fecha": "2026-12-20T12:54:05+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/estados-unidos-designa-al-maniac-murder-cult-como-organizacion-terrorista-tras-vincularlo-a-un-tiroteo-escolar-y-un-complot-con-caramelos-envenenados/",
-   "titulo": "Estados Unidos designa al \"Maniac Murder Cult\" como organización terrorista tras vincularlo a un tiroteo escolar y un complot con caramelos envenenados",
-   "resumen": "El Departamento de Estado aplicó una doble sanción al grupo neonazi, que opera principalmente en internet y recluta menores para cometer actos de violencia",
-   "fecha": "2026-12-20T12:39:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/cancilleria-activa-gestiones-rae-defender-origen-boliviano-diablada_1797769944",
-   "titulo": "Cancillería activa gestiones ante la RAE para defender el origen boliviano de la Diablada",
-   "resumen": "La RAE modificó la definición de la danza y ahora la presenta como típica de Bolivia, Chile y Perú. La versión que reconocía el origen boliviano de la diablada estuvo vigente por más de 30 años.",
-   "fecha": "2026-12-20T12:32:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/desaparicion-agatha-christie-volvio-mayor-misterio-escritora-britanica_1797768648",
-   "titulo": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
-   "resumen": "La desaparición de la novelista dominó los titulares en diciembre de 1926. El diario The Daily News publicó fotografías alteradas para mostrar cómo podría verse disfrazada.",
-   "fecha": "2026-12-20T12:10:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/un-exingeniero-de-xai-denuncio-que-lo-despidieron-por-advertir-sobre-riesgos-de-seguridad-con-grok/",
-   "titulo": "Un exingeniero de xAI denunció que lo despidieron por advertir sobre riesgos de seguridad con Grok",
-   "resumen": "Devin Kim sostiene que perdió su puesto en septiembre de 2025, cuando preparaba un informe interno sobre posibles usos peligrosos del chatbot de inteligencia artificial. Su testimonio figura en el caso de cuatro fiscales estatales",
-   "fecha": "2026-12-20T12:07:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/navidad-ano-nuevo-ministerio-trabajo-confirma-feriados-proyectan-dos-fines-semana-largos_1797767325",
-   "titulo": "Navidad y Año Nuevo: Ministerio de Trabajo confirma feriados y se proyectan dos fines de semana largos",
-   "resumen": "También se dispone horario continuo los días 24 y 31 de diciembre en el sector público. En el ámbito privado, la aplicación dependerá de acuerdos entre empleadores y trabajadores",
-   "fecha": "2026-12-20T11:48:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261220/asociacion-magistrados-exige-independencia-judicial-anuncia-denuncia",
-   "titulo": "Asociación de Magistrados exige independencia judicial y anuncia denuncia en la CIDH y la ONU",
-   "resumen": "La Asociación de Magistrados de Bolivia (Amabol) calificó la aprehensión de los dos jueces en Santa Cruz como grave y manifestó “su más enérgico rechazo a toda forma de persecución, intimidación, represalia o instrumentalización del poder punitivo del Estado contra quienes ejercen la función jurisdiccional”. En ese marco, anunció denuncias ante organismos internacionales, según Unitel.",
-   "fecha": "2026-12-20T11:48:22+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
