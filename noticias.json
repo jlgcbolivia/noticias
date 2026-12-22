@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T01:07:38.820568+00:00",
+ "actualizado": "2026-12-22T02:08:32.981643+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,94 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-advierte-trato-de-extrema-familiaridad-y-favorecimiento-procesal-entre-jueces-anez-y-gutierrez-KE25659517",
+   "titulo": "Fiscalía advierte “trato de extrema familiaridad” y “favorecimiento procesal” entre jueces Añez y Gutiérrez",
+   "resumen": "Las autoridades investigan los nexos entre los jueces Áñez y Gutiérrez, quien permanece en celdas policiales a la espera de su audiencia de medidas cautelare...",
+   "fecha": "2026-12-22T02:08:32.981643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/gobierno-plantea-dialogo-tripartito-con-empresarios-y-trabajadores-para-tratar-el-incremento-salarial-KE25659883",
+   "titulo": "Gobierno plantea diálogo tripartito con empresarios y trabajadores para tratar el incremento salarial",
+   "resumen": "Hace unos días, el ministro de Trabajo señaló que a partir de enero se comenzará a trabajar en la negociación del incremento salarial",
+   "fecha": "2026-12-22T02:08:32.981643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/lo-ideal-es-que-no-haya-estado-de-excepcion-justiniano-anuncia-que-en-enero-evaluaran-la-medida-LE25659570",
+   "titulo": "“Lo ideal es que no haya Estado de excepción”: Justiniano anuncia que en enero evaluarán la medida",
+   "resumen": "El ministro Ernesto Justiniano señaló que el reporte sobre la aplicación del Estado de excepción ya está concluido y será presentado al presidente Rodrigo Pa...",
+   "fecha": "2026-12-22T02:08:32.981643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/sin-fecha-ni-hora-suman-cinco-jueces-que-se-excusan-de-llevar-la-audiencia-contra-gutierrez-segun-abogado-ME25658361",
+   "titulo": "Sin fecha ni hora: Suman cinco jueces que se excusan de llevar la audiencia contra Gutiérrez, según abogado",
+   "resumen": "”Suponemos que hay una especie de temor entre los jueces”, manifestó el abogado defensor del juez Franz Álvaro Gutiérrez",
+   "fecha": "2026-12-22T02:08:32.981643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/venezuela-extradita-a-mexico-a-acusada-de-matar-a-tiros-a-su-nuera-una-exreina-de-belleza-LH25660856",
+   "titulo": "Venezuela extradita a México a acusada de matar a tiros a su nuera, una exreina de belleza",
+   "resumen": "La mujer fue detenida en Venezuela el pasado 29 de abril, dos semanas después del asesinato de Carolina Flores, de 27 años, en su departamento de Polanco, un...",
+   "fecha": "2026-12-22T02:08:32.981643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/abc-coordina-con-legisladores-y-autoridades-municipales-avances-del-corredor-rio-abajo-sacambaya-cochabamba/",
+   "titulo": "ABC coordina con legisladores y autoridades municipales avances del corredor Río Abajo–Sacambaya–Cochabamba",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La Administradora Boliviana de Carreteras (ABC) informó que sostuvo una reunión de coordinación con legisladores nacionales y autoridades municipales para avanzar en el proyecto del corredor Río Abajo–Sacambaya–Cochabamba. Con el objetivo de impulsar proyectos viales estratégicos y avanzar en la transferencia de la carretera Cairoma del Servicio […] La entrada ABC coordina con legisladores y autoridades…",
+   "fecha": "2026-12-22T02:02:06+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/reportan-que-hay-10-familias-afectadas-por-crecida-del-rio-en-mapiri-y-gobernacion-desplegara-maquinaria/",
+   "titulo": "Reportan que hay 10 familias afectadas por crecida del río en Mapiri y Gobernación desplegará maquinaria",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La Gobernación de La Paz informó este lunes que hasta el momento hay 10 familias afectadas por la crecida del río Merke, en el municipio de Mapiri, y anunció el despliegue de maquinaria pesada a la zona para realizar trabajos de emergencia. “El Sedcam de la Gobernación […] La entrada Reportan que hay 10 familias afectadas por crecida del río en Mapiri y Gobernación desplegará maquinaria se publicó primero…",
+   "fecha": "2026-12-22T01:53:24+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/fiscalia-investiga-feminicidio-en-yacuiba-el-presunto-autor-era-concubino-de-la-victima/",
+   "titulo": "Fiscalía investiga feminicidio en Yacuiba; el presunto autor era concubino de la víctima",
+   "resumen": "Tarija, 21 de diciembre de 2026 (ABI).– El Ministerio Público investiga un nuevo caso de feminicidio en la ciudad de Yacuiba, departamento de Tarija, donde una mujer de aproximadamente 42 años perdió la vida con signos de violencia. Por este hecho fue aprehendido su concubino, identificado como Leoncio G. A., de 31 años, quien se […] La entrada Fiscalía investiga feminicidio en Yacuiba; el presunto autor era concubino de la víctima se publicó…",
+   "fecha": "2026-12-22T01:53:03+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/bolivia-fortalece-su-soberania-y-abre-oportunidades-de-desarrollo-con-la-ley-de-financiamiento-climatico/",
+   "titulo": "Bolivia fortalece su soberanía y abre oportunidades de desarrollo con la Ley de Financiamiento Climático",
+   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – Bolivia avanza hacia un modelo de financiamiento climático que busca proteger su patrimonio natural, fortalecer la soberanía nacional y generar nuevas oportunidades de desarrollo, a través de la Ley Marco de Regulación y Articulación del Financiamiento Climático y de Biodiversidad, informó el Ministerio de Producción Sostenible, […] La entrada Bolivia fortalece su soberanía y abre oportunidades de…",
+   "fecha": "2026-12-22T01:34:22+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/reactivan-investigacion-wilfredo-chavez-presunto-dano-bs-5-4-millones_1797902500",
+   "titulo": "Reactivan la investigación contra Wilfredo Chávez por presunto daño de más de Bs 5,4 millones",
+   "resumen": "La Procuraduría objetó la resolución de rechazo que favorecía a Chávez y logró que fuera revocada, con el fin de que prosigan los actos investigativos del caso mediante diversas diligencias. Detalló que el 7 de abril de 2026 solicitó la reapertura del caso, petición que fue aceptada por el Ministerio Público",
+   "fecha": "2026-12-22T01:21:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/la-fiscalia-reactiva-la-investigacion-contra-wilfredo-chavez-por-irregularidades-en-firma-de-contratos/?utm_source=rss&utm_medium=rss&utm_campaign=la-fiscalia-reactiva-la-investigacion-contra-wilfredo-chavez-por-irregularidades-en-firma-de-contratos",
+   "titulo": "La Fiscalía reactiva la investigación contra Wilfredo Chávez por irregularidades en firma de contratos",
+   "resumen": "La Procuraduría General del Estado (PGE) infirmó que la Fiscalía aceptó uno de sus recursos y, en consecuencia, reactivó la investigación contra el exprocurador y actual abogado del evismo Wilfredo… The post La Fiscalía reactiva la investigación contra Wilfredo Chávez por irregularidades en firma de contratos first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-22T01:18:47+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/cinco-jueces-excusan-atender-caso-alvaro-gutierrez-audiencia-sigue-fecha_1797901980",
+   "titulo": "Cinco jueces se excusan de atender el caso de Álvaro Gutiérrez y su audiencia sigue sin fecha",
+   "resumen": "Gutiérrez fue aprehendido el sábado e imputado por tráfico de influencias, consorcio y prevaricato. La Fiscalía solicita 180 días de detención preventiva en Palmasola",
+   "fecha": "2026-12-22T01:13:00+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/revelan-chats-entre-los-jueces-alvaro-gutierrez-y-lorena-anez-y-la-fiscalia-investiga-sus-nexos-IE25658819",
    "titulo": "Revelan chats entre los jueces Álvaro Gutiérrez y Lorena Áñez y la Fiscalía investiga sus nexos",
@@ -69,6 +153,13 @@
    "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La Procuraduría General del Estado (PGE) informó este lunes que la Fiscalía Departamental de La Paz revocó una resolución de rechazo emitida a favor del exprocurador Wilfredo Chávez y reactivó la investigación en su contra por 10 contratos de servicios legales y un presunto daño económico al […] La entrada Procuraduría: Fiscalía reactiva investigación contra Wilfredo Chávez por presunto daño de más de Bs…",
    "fecha": "2026-12-22T01:02:13+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fiscalia-revela-chats-jueces-gutierrez-anez-considera-indicios-relacion-amistad_1797901320",
+   "titulo": "Fiscalía revela chats entre los jueces Gutiérrez y Áñez y los considera indicios de una relación de amistad",
+   "resumen": "La fiscal departamental, Rose María Barrientos, afirmó que existen conversaciones, fotografías y registros de encuentros entre ambos administradores de justicia. El Ministerio Público sostiene que Gutiérrez debió excusarse de atender la audiencia de su colega",
+   "fecha": "2026-12-22T01:02:00+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/seguridad/caso-de-jueces-en-santa-cruz-deriva-en-pulseta-judicial-por-la-independencia-y-los",
@@ -3422,97 +3513,6 @@
    "resumen": "Sucre vivió una jornada de encuentro familiar en la que la creatividad, la cultura y las tradiciones se unieron para celebrar la Navidad, llenando las calles de ilusión, emoción y sonrisas",
    "fecha": "2026-12-20T11:33:39+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261220/ucrania-lanza-ataque-drones-misiles-contra-puente-kerch",
-   "titulo": "Ucrania lanza ataque con drones y misiles contra el puente de Kerch",
-   "resumen": "Las Fuerzas Armadas de Ucrania atacaron la madrugada de este domingo con más de 200 drones y misiles el puente de Crimea, que une Rusia con la península ucraniana de Crimea, anexionada ilegalmente por Moscú en 2014, informaron las autoridades impuestas por el Kremlin. Esto obligó a suspender el tráfico ferroviario por segunda vez en una semana. \"El enemigo ha atacado una vez más el puente de Crimea. En total, lanzó más de 200 drones y misiles\",…",
-   "fecha": "2026-12-20T11:18:23+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-ministerio-de-trabajo-confirma-los-feriados-de-navidad-y-ano-nuevo-para-el-25-de-diciembre-y-el-1-de-enero/",
-   "titulo": "El Ministerio de Trabajo confirma los feriados de Navidad y Año Nuevo para el 25 de diciembre y el 1 de enero",
-   "resumen": "",
-   "fecha": "2026-12-20T10:42:09+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/me-estoy-ahogando-hallaron-muerta-en-un-estanque-a-la-mujer-que-desaparecio-en-florida-dias-despues-de-escribirle-a-su-familia/",
-   "titulo": "\"Me estoy ahogando\": hallaron muerta en un estanque a la mujer que desapareció en Florida días después de escribirle a su familia",
-   "resumen": "La víctima tenía el equipaje listo para un crucero familiar; las inundaciones en Sanford habrían vuelto indistinguibles los caminos y los estanques",
-   "fecha": "2026-12-20T10:22:39+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/secreto-sobrevivientes-periodista-investigo-accidente-avion-chapecoense-6-personas-salvaron-71-murieron_1797760630",
-   "titulo": "\"El secreto de los sobrevivientes\": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron",
-   "resumen": "Javier Sinay, autor del libro, muestra qué papel desempeñaron las compañías de seguros, las autoridades de varios países y una aerolínea con dificultades financieras en la cadena de acontecimientos que condujo a la tragedia",
-   "fecha": "2026-12-20T09:57:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/violencia-decenas-heridos-protestas-nuevo-gobierno-israel-convocadas-netanyahu_1797760306",
-   "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
-   "resumen": "Netanyahu, el político que más tiempo ha ocupado el cargo de primer ministro en la historia de Israel, afirmó el sábado que se trataba de una \"lucha\" por su \"hogar\". \"Lucharemos en la Knéset, en las calles y en todas partes por nuestra identidad y por nuestra propia existencia\", arengó a los manifestantes",
-   "fecha": "2026-12-20T09:51:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/abuchean-vicepresidente-eeuu-conferencia-conservadora_1797758423",
-   "titulo": "Abuchean al vicepresidente de EEUU en una conferencia conservadora",
-   "resumen": "La contundente derrota de los republicanos en las elecciones legislativas de medio mandato de noviembre en Estados Unidos ha suscitado dudas sobre si los votantes preferirían a alguien que no esté vinculado al gobierno de Trump",
-   "fecha": "2026-12-20T09:20:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/iran-prohibe-videojuego-gta-vi-violencia-desnudez_1797750660",
-   "titulo": "Irán prohíbe el videojuego GTA VI por violencia y desnudez",
-   "resumen": "La prohibición se da después de que las versiones anteriores de la franquicia también enfrentaron restricciones en Irán por su contenido. Sin embargo, podría ser difícil aplicar la prohibición dado que el juego está disponible digitalmente en tiendas en línea",
-   "fecha": "2026-12-20T07:11:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/adolescentes-vulnerables-captadas-rusia-envenenar-soldados-ucrania_1797742492",
-   "titulo": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
-   "resumen": "En octubre, un militar fue presuntamente envenenado por una joven de 16 años en Kyiv, y en Járkov un colombiano que prestaba servicio en la Guardia Nacional de Ucrania fue asesinado por dos chicas menores de edad",
-   "fecha": "2026-12-20T04:54:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/20/resultados-de-powerball-todos-los-numeros-ganadores-del-19-de-diciembre-del-2026/",
-   "titulo": "Resultados de Powerball: todos los números ganadores del 19 de diciembre del 2026",
-   "resumen": "Esta lotería estadounidense lleva a cabo tres sorteos a la semana, los lunes, miércoles y sábados, en los que puedes ganar varios millones de dólares",
-   "fecha": "2026-12-20T04:16:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eju.tv/2026/12/delincuentes-armados-atracan-a-un-delivery-y-le-roban-su-motocicleta-en-santa-cruz/",
-   "titulo": "Delincuentes armados atracan a un delivery y le roban su motocicleta en Santa Cruz",
-   "resumen": "",
-   "fecha": "2026-12-20T04:01:57+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/zapatistas-marchan-en-ciudad-de-mexico-para-denunciar-desapariciones/",
-   "titulo": "Zapatistas marchan en Ciudad de México para denunciar desapariciones",
-   "resumen": "",
-   "fecha": "2026-12-20T03:52:12+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/magistrados-de-bolivia-denunciaran-ante-la-cidh-y-la-onu-persecucion-tras-captura-de-jueces/",
-   "titulo": "Magistrados de Bolivia denunciarán ante la CIDH y la ONU “persecución” tras captura de jueces",
-   "resumen": "",
-   "fecha": "2026-12-20T03:47:31+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-adios-a-luis-landriscina-poeta-del-humor-y-heroe-de-la-literatura-oral-argentina/",
-   "titulo": "El adiós a Luis Landriscina, poeta del humor y héroe de la literatura oral argentina",
-   "resumen": "",
-   "fecha": "2026-12-20T03:40:00+00:00",
-   "medio": "eju.tv"
   }
  ]
 }
