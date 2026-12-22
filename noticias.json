@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T05:55:42.077897+00:00",
+ "actualizado": "2026-12-22T07:11:58.106260+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -20,6 +20,13 @@
    "resumen": "Como cada lunes, esta lotería estadounidense llevó a cabo su más reciente sorteo millonario",
    "fecha": "2026-12-22T04:31:10+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261221/ypfb-aspira-digitalizacion-transformarse",
+   "titulo": "YPFB aspira a la digitalización para transformarse",
+   "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) proyecta una transformación tecnológica e institucional. En el marco de la celebración sus 90 años de creación, la empresa estatal anunció que a partir de 2027 comenzará a implementar un proceso de digitalización en toda su cadena hidrocarburífera, con la incorporación de inteligencia artificial y sistemas de automatización. El presidente de YPFB, Sebastián Daroca Oller, realizó el anuncio este…",
+   "fecha": "2026-12-22T03:17:22+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eju.tv/2026/12/diputados-potosinos-observan-falta-de-socializacion-en-el-pacto-de-los-salares/",
@@ -55,6 +62,13 @@
    "resumen": "Juanito Vargas Pesoa, exconcejal de San Matías, fue aprehendido en las últimas horas en medio de intensos operativos contra el crimen organizado en la zona f...",
    "fecha": "2026-12-22T02:57:39.467474+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261221/repercusiones-del-caso-dos-jueces-amigos-santa-cruz",
+   "titulo": "Las repercusiones del caso de dos jueces amigos en Santa Cruz",
+   "resumen": "Las investigaciones contra los jueces Carla Lorena Áñez y Álvaro Gutiérrez, en Santa Cruz de la Sierra, abrieron una controversia sobre la independencia judicial, la imparcialidad de las autoridades y la eficacia de los mecanismos disciplinarios. El caso se originó por una resolución que favoreció a cuatro ciudadanos brasileños investigados por sus presuntos vínculos con el Primer Comando de la Capital (PCC).",
+   "fecha": "2026-12-22T02:54:58+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eju.tv/2026/12/pekin-pone-limites-a-la-interaccion-afectiva-entre-humanos-y-robots/",
@@ -3498,20 +3512,6 @@
    "titulo": "SOAT atendió a casi 25 mil accidentados en Bolivia; mantiene sus precios para 2027",
    "resumen": "En Cochabamba fueron atendidas cerca de 4.100 personas. Según Univida, se destinó alrededor de Bs 124 millones entre gastos y reservas por siniestros de enero a noviembre de este año.",
    "fecha": "2026-12-20T13:02:19+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/detectan-plaguicidas-820-veces-encima-limite-referencia-alimentos/202612200901031000699.html",
-   "titulo": "Detectan plaguicidas hasta 820 veces por encima del límite de referencia en alimentos",
-   "resumen": "Apio, tomate y lechuga presentan mayor cantidad, de acuerdo con el análisis realizado en la región metropolitana Kanata, en Cochabamba.",
-   "fecha": "2026-12-20T13:01:03+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/sacerdote-es-enviado-carcel-embarazo-adolescente-san-borja/202612200857251000749.html",
-   "titulo": "Sacerdote es enviado a la cárcel tras embarazo de una adolescente en San Borja",
-   "resumen": "El sacerdote, de 47 años, es investigado por estupro en el municipio de San Borja y deberá cumplir 60 días de detención preventiva en el penal de Mocoví.",
-   "fecha": "2026-12-20T12:57:25+00:00",
    "medio": "Opinión"
   }
  ]
