@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T15:54:50.417179+00:00",
+ "actualizado": "2026-12-23T16:56:18.418109+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,178 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/incautan-en-argentina-mas-de-400-kilos-de-cocaina-en-una-aeronave-proveniente-de-bolivia-hay-cinco-detenidos-CI25696613",
+   "titulo": "Incautan en Argentina más de 400 kilos de cocaína en una aeronave proveniente de Bolivia; hay cinco detenidos",
+   "resumen": "Tres ciudadanos argentinos y dos bolivianos fueron capturados por la Policía durante un operativo en una localidad de Córdoba",
+   "fecha": "2026-12-23T16:56:18.418109+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/sospechoso-del-feminicidio-de-giovanna-sigue-profugo-y-la-policia-esta-movilizada-HI25696045",
+   "titulo": "Sospechoso del feminicidio de Giovanna sigue prófugo y la Policía está movilizada",
+   "resumen": "La mujer de 31 años fue encontrada sin vida cerca de un garaje en el trópico de Cochabamba, mientras que su pareja aún no ha sido localizada",
+   "fecha": "2026-12-23T16:56:18.418109+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-hace-referencia-al-caso-zuniga-y-advierte-que-hoy-se-busca-dar-golpes-a-traves-de-las-redes-sociales/?utm_source=rss&utm_medium=rss&utm_campaign=paz-hace-referencia-al-caso-zuniga-y-advierte-que-hoy-se-busca-dar-golpes-a-traves-de-las-redes-sociales",
+   "titulo": "Paz hace referencia al caso Zúñiga y advierte que hoy se busca dar “golpes” a través de las redes sociales",
+   "resumen": "El presidente del Estado, Rodrigo Paz, alertó este miércoles que se busca dar “golpes” a la democracia y “desequilibrar” a su Gobierno a través de las redes sociales. En un… The post Paz hace referencia al caso Zúñiga y advierte que hoy se busca dar “golpes” a través de las redes sociales first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T16:50:52+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/consejo-division-profesional-reunira-este-miercoles-forma-virtual_1798044378",
+   "titulo": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual",
+   "resumen": "La reunión fue convocada para las 19:00 y tendrá como principal objetivo analizar y definir el formato de los torneos del fútbol boliviano para la temporada 2027. También se abordarán los espacios de trabajo de la selección boliviana y una posible modificación en el sistema de ascensos y descensos.",
+   "fecha": "2026-12-23T16:46:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/comunicados/comunicado_1798043244",
+   "titulo": "COMUNICADO",
+   "resumen": "",
+   "fecha": "2026-12-23T16:40:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-denuncia-nuevas-formas-golpe-estado-apunta-redes-sociales_1798044005",
+   "titulo": "Paz denuncia nuevas formas de golpe de Estado y apunta a las redes sociales",
+   "resumen": "El Presidente sostuvo que existen movimientos que buscan frenar la gestión gubernamental y acusó a quienes tienen recursos económicos de pagar campañas digitales para atacar a autoridades.",
+   "fecha": "2026-12-23T16:40:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-tribunal-de-inteligencia-de-estados-unidos-determino-que-el-fbi-violo-las-reglas-del-programa-federal-de-vigilancia/",
+   "titulo": "Un tribunal de inteligencia de Estados Unidos determinó que el FBI violó las reglas del programa federal de vigilancia",
+   "resumen": "La resolución judicial, desclasificada este lunes por la Oficina del Director de Inteligencia Nacional, concluye que el buró federal usó de forma indebida el sistema de intercepción de comunicaciones de extranjeros sin orden judicial",
+   "fecha": "2026-12-23T16:38:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/caen-dos-bolivianos-megaoperativo-incauto-481-kilos-droga-arsenal-armas-argentina_1798043711",
+   "titulo": "Caen dos bolivianos en megaoperativo que incautó 481 kg de droga y armas en Argentina",
+   "resumen": "Los agentes antidroga de la Policía argentina realizaron el seguimiento a la organización de traficantes, durante seis meses. Los narcotraficantes respondieron con disparos y se produjo un enfrentamiento; uno de los dos bolivianos detenidos fue herido de bala, pero se encuentra fuera de peligro",
+   "fecha": "2026-12-23T16:35:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/nuevo-feminicidio-en-cochabamba-eleva-a-90-los-casos-en-bolivia-buscan-al-concubino-de-la-victima/",
+   "titulo": "Nuevo feminicidio en Cochabamba eleva a 90 los casos en Bolivia; buscan al concubino de la víctima",
+   "resumen": "Cochabamba, 23 de diciembre de 2026 (ABI). – El fiscal departamental de Cochabamba, Eddy Ordóñez, informó que se registró un nuevo caso de feminicidio en este departamento en el que una mujer de 31 años fue encontrada sin vida en el puente Urucuta, ubicado en la localidad de Valle Sacta, del municipio de Puerto Villarroel. […] La entrada Nuevo feminicidio en Cochabamba eleva a 90 los casos en Bolivia; buscan al concubino de la víctima se publicó…",
+   "fecha": "2026-12-23T16:34:31+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/gobierno-y-municipios-crucenos-sellan-acuerdos-para-ejecutar-82-proyectos-de-enlosetado-por-bs-242-millones/",
+   "titulo": "Gobierno y municipios cruceños sellan acuerdos para ejecutar 82 proyectos de enlosetado por Bs 242 millones",
+   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – A través del proyecto Losetas Patria, el Gobierno nacional y más de 50 municipios de Santa Cruz firmaron este miércoles acuerdos para ejecutar 82 proyectos de enlosetado por Bs 242 millones. “Ustedes hoy están recibiendo 82 proyectos que valen casi 242 millones de bolivianos”, afirmó el […] La entrada Gobierno y municipios cruceños sellan acuerdos para ejecutar 82 proyectos de enlosetado por Bs 242…",
+   "fecha": "2026-12-23T16:32:30+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/paz-participa-en-la-entrega-de-convenios-del-programa-losetas-patria-en-santa-cruz/",
+   "titulo": "Paz participa en la entrega de convenios del programa Losetas Patria en Santa Cruz",
+   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz participa en el acto de firma y entrega de convenios del Programa Nacional de Emergencias para la Generación de Empleo, Fase II BOL-38, denominado Losetas Patria, en el departamento de Santa Cruz. La actividad reúne a autoridades nacionales para formalizar acuerdos destinados […] La entrada Paz participa en la entrega de convenios del programa Losetas Patria en Santa Cruz se…",
+   "fecha": "2026-12-23T16:32:07+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/llega-no-blooming-aclara-situacion-patricio-rodriguez_1798043366",
+   "titulo": "¿Llega o no? Blooming aclara la situación de Patricio Rodríguez",
+   "resumen": "La dirigencia celeste confirmó a DIEZ que no existe ningún acuerdo con el futbolista argentino para la temporada 2027. Aunque reconoció que es un jugador del agrado del club, su elevado costo económico dificulta las negociaciones.",
+   "fecha": "2026-12-23T16:29:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/condenan-con-prision-perpetua-a-un-hombre-que-mato-a-cuatro-jovenes-en-minnesota/",
+   "titulo": "Condenan con prisión perpetua a un hombre que mató a cuatro jóvenes en Minnesota",
+   "resumen": "El tribunal del condado de Hennepin impuso meses adicionales por el ataque contra una quinta joven, después de que un jurado lo declarara responsable de los 21 cargos presentados por la fiscalía",
+   "fecha": "2026-12-23T16:25:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/picana-churrasco-lechon-sabores-marcan-navidad-mesas-bolivianas_1798043013",
+   "titulo": "¿Picana, churrasco o lechón?: los sabores que marcan la Navidad en las mesas bolivianas",
+   "resumen": "Las costumbres cambian de una región a otra, pero la comida sigue siendo protagonista de Nochebuena. La gastronomía navideña combina recetas heredadas con nuevos sabores que llegan a las mesas familiares.",
+   "fecha": "2026-12-23T16:23:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/gianni-infantino-saluda-always-ready-coronarse-bicampeon-futbol-boliviano/202612231222161000894.html",
+   "titulo": "Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano",
+   "resumen": "El presidente de la FIFA, Gianni Infantino, envió un mensaje oficial de felicitación al Club Always Ready tras conquistar el título de la División Profesional de Bolivia 2026 y sellar su bicampeonato nacional. A través de sus plataformas...",
+   "fecha": "2026-12-23T16:22:16+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/tres-presos-de-kentucky-rescataron-a-una-abuela-y-sus-dos-nietos-de-una-casa-en-llamas/",
+   "titulo": "Tres presos de Kentucky rescataron a una abuela y sus dos nietos de una casa en llamas",
+   "resumen": "Los detenidos del Centro de Detención del Condado de Logan se dirigían a una asignación de reciclaje cuando divisaron el humo y actuaron antes de que llegaran los bomberos",
+   "fecha": "2026-12-23T16:19:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-34/",
+   "titulo": "Todo Por Partes",
+   "resumen": "📚 ¡Hoy en Todo Por Partes! En nuestro segmento 3600 Letras y Signos, conversamos con el escritor David Caicedo sobre literatura, escritura y las historias que merecen ser contadas. 🔴 ¡Acompáñanos en vivo! #TodoPorPartes #3600LetrasYSignos #DavidCaicedo #Literatura #Cultura",
+   "fecha": "2026-12-23T16:14:14+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/argentina-secuestran-casi-media-toneladas-droga-avioneta-proveniente-bolivia_1798042412",
+   "titulo": "En Argentina secuestran casi media toneladas de droga en una avioneta proveniente de Bolivia",
+   "resumen": "La avioneta proveniente de Bolivia fue interceptada en la localidad de Piquillín, en Córdoba. Cinco personas fueron detenidas",
+   "fecha": "2026-12-23T16:13:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-emitio-una-alerta-sanitaria-por-la-transmision-de-una-nueva-variante-de-la-viruela-del-mono/",
+   "titulo": "Estados Unidos emitió una alerta sanitaria por la transmisión de una nueva variante de la viruela del mono",
+   "resumen": "Los Centros para el Control y la Prevención de Enfermedades (CDC) confirmaron más de 360 casos del clado Ib de mpox en 31 estados desde noviembre de 2024",
+   "fecha": "2026-12-23T16:12:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/sorata-defensa-preve-rescatar-este-miercoles-a-los-trabajadores-mineros-atrapados/?utm_source=rss&utm_medium=rss&utm_campaign=sorata-defensa-preve-rescatar-este-miercoles-a-los-trabajadores-mineros-atrapados",
+   "titulo": "Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, prevé rescatar este mismo miércoles a los 30 trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, del departamento… The post Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T16:09:56+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-plantea-identificar-reconvertir-obras-publicas-califica-elefantes-azules_1798042139",
+   "titulo": "Paz plantea identificar y reconvertir obras públicas que califica como “elefantes azules”",
+   "resumen": "El Gobierno anunció en julio un inventario nacional de infraestructuras sin uso. Una investigación reciente identificó 25 proyectos abandonados o con funcionamiento irregular en cinco departamentos, con inversiones cercanas a 3.000 millones de bolivianos.",
+   "fecha": "2026-12-23T16:08:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-advierte-sobre-nuevas-formas-de-golpe-y-apunta-al-uso-de-redes-sociales-contra-su",
+   "titulo": "Paz advierte sobre nuevas formas de golpe y apunta al uso de redes sociales contra su Gobierno",
+   "resumen": "El presidente Rodrigo Paz advirtió sobre nuevas formas de intentar dar golpes y desequilibrar a su Gobierno, entre ellas el uso de redes sociales, que, según afirmó, pueden utilizarse para pagar la difusión de mensajes contra autoridades y gestiones gubernamentales. “Antes, en su momento, fueron Zúñigas y la justicia se encargó de que nunca más, y espero que así sea. Y tenemos que defender todos que una tanqueta entre a la plaza Murillo. Hay…",
+   "fecha": "2026-12-23T16:08:58+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/mas-de-la-mitad-de-los-que-usan-chatbots-en-estados-unidos-ya-contrata-menos-profesionales-o-paga-menos-servicios/",
+   "titulo": "Más de la mitad de los que usan chatbots en Estados Unidos ya contrata menos profesionales o paga menos servicios",
+   "resumen": "Casi dos de cada tres no pagan de su bolsillo el asistente que más usan. Y el recorte empieza por las finanzas y los trámites",
+   "fecha": "2026-12-23T16:03:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/tres-expresidentes-repudian-accion-judicial-del-hermano-del-ministro-justiniano-contra-medios-paz-guarda-silencio/?utm_source=rss&utm_medium=rss&utm_campaign=tres-expresidentes-repudian-accion-judicial-del-hermano-del-ministro-justiniano-contra-medios-paz-guarda-silencio",
+   "titulo": "Tres expresidentes repudian acción judicial del hermano del ministro Justiniano contra medios; Paz guarda silencio",
+   "resumen": "Tres expresidentes del Estado repudiaron la acción judicial iniciada por Diego Andrés Justiniano, hermano del ministro Oscar Justiniano, en contra de tres medios de comunicación, y advirtieron riesgos contra la… The post Tres expresidentes repudian acción judicial del hermano del ministro Justiniano contra medios; Paz guarda silencio first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T15:58:17+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/operativo-de-rescate-en-marcha-retiran-el-agua-y-el-lodo-del-tunel-para-sacar-a-los-mas-de-30-mineros-atrapados-en-sorata-OI25693739",
    "titulo": "Operativo de rescate en marcha: retiran el agua y el lodo del túnel para sacar a los más de 30 mineros atrapados en Sorata",
@@ -57,6 +225,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/policia-colecta-datos-vehiculo-secuestraron-mujer-montero-continua-busqueda-victima_1798040872",
+   "titulo": "La Policía colecta datos del vehículo utilizado en secuestro de una mujer en Montero",
+   "resumen": "El supuesto secuestro se registró la noche del martes, en la localidad de Guabirá, municipio de Montero. Cuatro sujetos armados y encapuchados fueron captados por cámaras cometiendo el hecho",
+   "fecha": "2026-12-23T15:47:52+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-indice-de-inflacion-preferido-por-la-reserva-federal-alcanzo-el-38-en-noviembre-su-nivel-mas-alto-en-tres-anos/",
    "titulo": "El índice de inflación preferido por la Reserva Federal alcanzó el 3,8% en noviembre, su nivel más alto en tres años",
    "resumen": "Los aranceles, la tensión en Medio Oriente y el auge de la inteligencia artificial sostienen una escalada de precios que acumula más del 30% desde antes de la pandemia",
@@ -69,6 +244,13 @@
    "resumen": "La administración de Abelardo de la Espriella reforzó la búsqueda de los jefes guerrilleros con mayor influencia, mientras procura establecer la ubicación de quienes permanecen o habrían permanecido fuera de Colombia.",
    "fecha": "2026-12-23T15:39:51+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/blanco-asegura-proyecto-ley-hidrocarburos-esta-listo-envio-asamblea_1798040356",
+   "titulo": "Blanco asegura que el proyecto de Ley de Hidrocarburos está listo para su envío a la Asamblea",
+   "resumen": "Desde YPFB señalaron que, con una nueva Ley de Hidrocarburos, como condición para atraer inversiones, la estatal concentrará sus esfuerzos en la exploración para recuperar las reservas de gas natural",
+   "fecha": "2026-12-23T15:39:16+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/abc-lanza-licitacion-por-bs-199-millones-para-el-estudio-de-preinversion-del-corredor-caranavi-quiquibey/",
@@ -97,6 +279,13 @@
    "resumen": "La agencia federal activó sus protocolos de respuesta tras detectar actividad sospechosa y aseguró que el incidente fue contenido, mientras analiza el reclamo de robo de información atribuido a The Cabal",
    "fecha": "2026-12-23T15:34:52+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/meses-paralizacion-inauguran-pavimento-barrio-san-jose-chiquitos_1798040002",
+   "titulo": "Tras meses de paralización, inauguran pavimento en un barrio de San José de Chiquitos",
+   "resumen": "La obra comprende más de 200 metros lineales en Villa 13 de Mayo y requirió una inversión adicional de Bs 130.000 para su conclusión.",
+   "fecha": "2026-12-23T15:33:22+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/sorata-defensa-preve-rescatar-este-miercoles-a-los-trabajadores-mineros-atrapados/",
@@ -223,6 +412,13 @@
    "resumen": "El hecho se suscitó en la zona sur de la capital cruceña, donde antisociales utilizaron un cable metálico para llevarse el dinero almacenado",
    "fecha": "2026-12-23T14:59:12.061528+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/argentina-prohibe-juguetes-chinos-riesgos-salud-infantil_1798037924",
+   "titulo": "Argentina prohibe juguetes chinos por riesgos para la salud infantil",
+   "resumen": "Las pruebas detectaron concentraciones de ftalatos superiores al doble del límite permitido. Estas sustancias, utilizadas para dar flexibilidad a los plásticos, están restringidas por el Ministerio de Salud debido a los posibles riesgos para la salud infantil.",
+   "fecha": "2026-12-23T14:58:44+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/una-bomba-ya-opera-en-la-mina-san-lorenzo-de-sorata-y-defensa-preve-instalar-mas-equipos-para-el-rescate/",
@@ -3317,202 +3513,6 @@
    "resumen": "Sus hijos menores testificaron en la audiencia y describieron privación de alimentos, golpes y trabajos forzados bajo el calor extremo",
    "fecha": "2026-12-22T13:11:47+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/delincuentes-violentan-cajero-automatico-roban-dinero-mientras-eran-grabados-ocultas-vecinos_1797945078",
-   "titulo": "Delincuentes violentan un cajero automático y roban el dinero mientras eran grabados a ocultas por vecinos",
-   "resumen": "(VIDEO) El hecho se registró en un cajero ubicado entre tercer y cuarto anillo de la avenida Santos Dumont, al Sur de la capital cruceña. Al menos dos delincuentes cometieron el robo",
-   "fecha": "2026-12-22T13:11:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/escandalo-nvidia-congreso-ee-uu-aprueba-restricciones-exportacion-chips-ia-china-amenaza-represalias_1797944687",
-   "titulo": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
-   "resumen": "Tras el escándalo de Nvidia, el Congreso de Estados Unidos ha aprobado nuevas leyes para restringir la venta en el extranjero de los chips de IA más avanzados del país",
-   "fecha": "2026-12-22T13:04:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cine/20261222/bola-negra-pelicula-del-ano-que-se-ha-convertido-fenomeno-social",
-   "titulo": "La bola negra, la película del año que se ha convertido en un fenómeno social",
-   "resumen": "Los Javis (Javier Ambrossi y Javier Calvo) están teniendo el mejor año de su carrera gracias al éxito de La bola negra. Con los Óscar como objetivo, los directores ya han comenzado la temporada de premios tras una larga gira promocional, que muy posiblemente continuará en 2027, pero ya en casa, en España, han pasado por los Forqué ganando el galardón a mejor largometraje de ficción.",
-   "fecha": "2026-12-22T13:04:32+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/encuentran-celulares-herramientas-y-armas-blancas-durante-requisa-en-palmasola-JH25666528",
-   "titulo": "Encuentran celulares, herramientas y armas blancas durante requisa en Palmasola",
-   "resumen": "La intervención policial se realizó este martes como parte de los operativos de la Policía para brindar seguridad en estas fiestas de fin de año",
-   "fecha": "2026-12-22T13:03:23.429533+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-reactiva-investigacion-contra-exprocurador-wilfredo-chavez-por-presunto-dano-economico-de-bs-54-millones-DH25665464",
-   "titulo": "Fiscalía reactiva investigación contra exprocurador Wilfredo Chávez por presunto daño económico de Bs 5,4 millones",
-   "resumen": "Así lo informó la Procuraduría General del Estado (PGE) el lunes; anunció que pedirá la anotación de los bienes del exfuncionario y actual abogado del evismo...",
-   "fecha": "2026-12-22T13:03:23.429533+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/el-alcalde-de-el-alto-descarta-incremento-por-el-diesel-a-trebol-y-anuncia-sanciones-por-la-crisis-de-la-basura-IH25665872",
-   "titulo": "El alcalde de El Alto descarta incremento por el diésel a Trébol y anuncia sanciones por la crisis de la basura",
-   "resumen": "El alcalde alteño Eliser Roca explicó que el fondo del conflicto está vinculado al pedido de la empresa Trébol de un incremento en el pago del servicio por e...",
-   "fecha": "2026-12-22T13:03:23.429533+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/por-que-san-matias-es-tan-apetecida-por-las-organizaciones-criminales-esto-responde-un-exdirector-de-la-felcc-BH25666205",
-   "titulo": "¿Por qué San Matías es tan apetecida por las organizaciones criminales? Esto responde un exdirector de la Felcc",
-   "resumen": "Rubén Barrientos recordó que antes el gran problema era Puerto Suárez, y que su índice delictivo bajó, aunque “la violencia no desapareció”, sino que se desp...",
-   "fecha": "2026-12-22T13:03:23.429533+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/altas-temperaturas-en-cochabamba-piden-protegerse-de-golpes-de-calor-y-los-rayos-del-sol-BH25665307",
-   "titulo": "Altas temperaturas en Cochabamba: piden protegerse de golpes de calor y los rayos del sol",
-   "resumen": "Voluntarios de rescate y especialistas recomiendan hidratación constante, sombra y atención médica ante casos severos, con especial cuidado en grupos vulnera...",
-   "fecha": "2026-12-22T13:03:23.429533+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/farandula/se-viene-la-boda-luisito-comunica-y-ary-tenorio-anuncian-su-compromiso-AH25665665",
-   "titulo": "¡Se viene la boda! Luisito Comunica y Ary Tenorio anuncian su compromiso",
-   "resumen": "El reconocido youtuber mexicano y la influencer venezolana sorprendieron a sus seguidores al compartir románticas fotos donde presumieron su compromiso",
-   "fecha": "2026-12-22T13:03:23.429533+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261222/que-se-come-navidad-america-del-sur-algunos-platos-tradicionales",
-   "titulo": "Qué se come en Navidad en América del Sur: algunos platos tradicionales",
-   "resumen": "Desde guisos de cocción lenta hasta panes dulces, sopas y frituras, figuran en la de recetas tradicionales que reúnen herencias europeas, africanas y originarias en las mesas de fin de año. Las fiestas de Navidad y Año Nuevo en América del Sur llegan en pleno verano, una particularidad que convive con tradiciones culinarias heredadas de Europa, África y las culturas originarias del continente.",
-   "fecha": "2026-12-22T13:02:26+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-promulga-tres-leyes-que-aprueban-us-845-millones-en-cr%C3%A9ditos-internacionales",
-   "titulo": "Gobierno promulga tres leyes que aprueban $us 845 millones en créditos internacionales",
-   "resumen": "El Gobierno promulgó tres leyes que aprueban créditos externos por un total de hasta $us 845 millones, provenientes del Banco Mundial, el Banco Interamericano de Desarrollo (BID) y la Corporación Andina de Fomento (CAF), destinados a financiar programas de sostenibilidad fiscal, crecimiento económico y obras de infraestructura vial. Las normas autorizan la contratación de préstamos por hasta $us 500 millones del Banco Mundial, $us 250 millones…",
-   "fecha": "2026-12-22T13:00:20+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/pato-rodriguez-orbita-oriente-petrolero_1797944151",
-   "titulo": "¿Pato Rodríguez en la órbita de Oriente Petrolero?",
-   "resumen": "El atacante argentino, nacionalizado boliviano, anunció que no continuará en Bolívar y despertó el interés de varios clubes. Desde la dirigencia albiverde reconocieron que están interesados en sus servicios y que tenían prevista una reunión con el futbolista.",
-   "fecha": "2026-12-22T12:55:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261222/guabira-anuncia-al-mundialista-silva-refuerzos-pelear-titulo-2027",
-   "titulo": "Guabirá anuncia al mundialista Silva entre los refuerzos para pelear por el título en 2027",
-   "resumen": "Con el objetivo de ser protagonista en 2027, tanto en los torneos de la División Profesional y la Copa Sudamericana, el club Guabirá mueve intensamente el mercado de contrataciones. Hasta ayer, los dirigentes ya aseguraron a 10 refuerzos, entre quienes se destaca el zaguero uruguayo Gastón Silva, de 32 años, quien participó en la Copa Mundial Rusia 2018.",
-   "fecha": "2026-12-22T12:55:33+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-nabil-nacif-prioridad_1797944051",
-   "titulo": "En Oriente Petrolero, Nabil Nacif es prioridad",
-   "resumen": "El joven delantero jugará en enero el Sudamericano Sub-20 con la selección nacional y estará una temporada más en el refinero. El ‘Pato’ Rodríguez es otra opción para refuerzo en 2027",
-   "fecha": "2026-12-22T12:54:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261222/bolivia-registra-superavit-comercial-us-2300-millones-3-anos-saldos",
-   "titulo": "Bolivia registra un superávit comercial de $us 2.300 millones tras 3 años de saldos negativos",
-   "resumen": "Después de tres años de saldos negativos, Bolivia registró este 2026 hasta octubre un superávit comercial de más de 2.300 millones de dólares en su balanza comercial, según informó el Instituto Boliviano de Comercio Exterior (IBCE). En los primeros diez meses del año, las exportaciones alcanzaron los 11.733 millones de dólares, frente a importaciones por 9.414 millones, según datos del Instituto Nacional de Estadística procesados por el IBCE.",
-   "fecha": "2026-12-22T12:53:05+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261222/comteco-convoca-elecciones-denuncia-gastos-exdirectivos",
-   "titulo": "Comteco convoca a elecciones y denuncia gastos de exdirectivos",
-   "resumen": "La Cooperativa de Telecomunicaciones Cochabamba (Comteco) irá a elecciones en un plazo de 90 días para renovar los consejos de Administración y Vigilancia. La nueva representación legal transitoria, conformada por Jorge Antonio Buitrago y Carola Torrico, anunció este proceso y una revisión de la gestión anterior tras asumir funciones en cumplimiento de la Sentencia Constitucional 1185/2026-S3. Buitrago explicó que la sentencia reconoce a ambos…",
-   "fecha": "2026-12-22T12:49:51+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261222/espiritu-navideno-belen-caravana",
-   "titulo": "Espíritu Navideño Belén y una caravana",
-   "resumen": "Más de 60 actores recrearon anoche en el teatro del Seminario San José el nacimiento de Jesús en un humilde pesebre, donde fue adorado por los pastores y los Reyes Magos, como una forma de preparación de las personas para la Navidad, el próximo 25 de diciembre. La escenificación además contó con un decorado realista con establos y ovejas. La puesta en escena, que recrea pasajes del Nacimiento de Jesús, se presenta en siete escenarios, donde los…",
-   "fecha": "2026-12-22T12:47:18+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/fiscalia-vincula-exconcejal-san-matias-facciones-del-pcc",
-   "titulo": "La Fiscalía vincula a un exconcejal de San Matías con facciones del PCC",
-   "resumen": "La fiscal departamental de Santa Cruz Rose María Barrientos declaró que Juanito Vargas, exconcejal de San Matías, sería el principal responsable en Bolivia de organizaciones criminales vinculadas al Primer Comando Capital (PCC), con presencia en las provincias fronterizas con Brasil, según reporte de Brújula Digital. El sindicado fue aprehendido el domingo durante una serie de operativos desplegados por la Policía en esa región.",
-   "fecha": "2026-12-22T12:43:20+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/varias-demandas-marcho-control-social-guarayos_1797943276",
-   "titulo": "Por varias demandas marchó el Control social en Guarayos",
-   "resumen": "",
-   "fecha": "2026-12-22T12:41:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261222/declaracion-paz-ejecutivo-dice-que-respeta-independencia-poderes",
-   "titulo": "Tras declaración de Paz, Ejecutivo dice que respeta independencia de poderes",
-   "resumen": "El Ministerio de Gobierno, el vocero presidencial y el propio presidente del Estado, Rodrigo Paz, ratificaron ayer que el Órgano Ejecutivo respeta plenamente la independencia de poderes y rechaza “cualquier insinuación de injerencia en las decisiones de la administración de justicia”. Las aclaraciones del Gobierno vienen a propósito del comunicado de la Asociación de Magistrados de Bolivia (Amabol) que el fin de semana alertó sobre el riesgo de…",
-   "fecha": "2026-12-22T12:40:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/calor-42-c-luego-lluvia-clima-santa-cruz-tendra-cambio-brusco-sabado_1797943193",
-   "titulo": "¿Calor de hasta 42 °C y luego lluvia? El clima en Santa Cruz tendrá un cambio brusco desde el sábado",
-   "resumen": "Las temperaturas llegarán a 36 °C en la capital cruceña y hasta 42 °C en la Chiquitania. Las precipitaciones llegarán desde la noche del sábado.",
-   "fecha": "2026-12-22T12:39:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/tribunal-de-oruro-admite-denuncia-por-incumplimiento-de-sentencia-sobre-contaminaci%C3%B3n",
-   "titulo": "Tribunal de Oruro admite denuncia por incumplimiento de sentencia sobre contaminación minera en Puñaca",
-   "resumen": "Sumando Voces La Sala Constitucional Segunda del Tribunal Departamental de Justicia de Oruro declaró «ha lugar» el recurso de queja presentado por autoridades del Ayllu San Agustín de Puñaca, del municipio de Poopó, contra el Ministerio de Medio Ambiente y Agua por el incumplimiento de una sentencia constitucional que ordenó realizar un estudio sobre la calidad del agua, en el marco de las denuncias de contaminación minera que afectan a esta…",
-   "fecha": "2026-12-22T12:38:53+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261222/asamblea-va-receso-gobierno-dice-que-pge-regira-enero",
-   "titulo": "La Asamblea va a receso y Gobierno dice que el PGE regirá desde enero",
-   "resumen": "El gobierno anunció que el Presupuesto General del Estado (PGE) 2027 comenzará a regir el 1 de enero, pese a que la Asamblea Legislativa Plurinacional no concluyó su tratamiento. El proyecto fue devuelto a comisión en Diputados y el legislativo ingresó en receso hasta el 4 de enero, escenario que, según el viceministro del Tesoro Óscar Navarro, impedirá continuar el debate durante los próximos días, según reporte de Brújula Digital.…",
-   "fecha": "2026-12-22T12:38:32+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/viscarra-tiene-ofertas-esta-punto-tomar-decision_1797943005",
-   "titulo": "Viscarra tiene ofertas y está a punto de tomar una decisión",
-   "resumen": "El arquero de la selección boliviana se encuentra sin equipo desde mediados de 2026. En contacto con DIEZ, aseguró que está cerca de tomar una decisión sobre su próximo destino, aunque prefirió no revelar los clubes con los que negocia.",
-   "fecha": "2026-12-22T12:36:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/asociacion-de-diplomaticos-elige-nueva-directiva-y-anuncia-agenda-de-trabajo-con-cancilleria/",
-   "titulo": "Asociación de diplomáticos elige nueva directiva y anuncia agenda de trabajo con Cancillería",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– La Asociación de Profesionales Egresados de la Academia Diplomática Boliviana (APEADB) eligió a Patricia Sanjinés Álvarez como presidenta de su nueva directiva para la gestión 2026-2028 y anunció que solicitará una reunión con el ministro de Relaciones Exteriores para plantear una agenda de trabajo conjunta. La fórmula […] La entrada Asociación de diplomáticos elige nueva directiva y anuncia agenda de…",
-   "fecha": "2026-12-22T12:35:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-eligio-cristian-diaz-espera-oficializar-contratacion_1797942858",
-   "titulo": "Blooming eligió a Cristian Díaz y espera oficializar su contratación",
-   "resumen": "La dirigencia de la academia cruceña y el entrenador argentino tienen encaminada su vinculación. Solo resta la firma del contrato para que el club anuncie oficialmente su llegada. Patricio Toranzo formará parte de su cuerpo técnico.",
-   "fecha": "2026-12-22T12:34:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/dinero/banca-define-ruta-comun-enfrentar-efectos-crisis-climatica_1797942494",
-   "titulo": "La banca define una ruta común para enfrentar los efectos de la crisis climática",
-   "resumen": "22 de las 24 entidades financieras del país suscribieron el primer Protocolo Verde de Bolivia, que busca incorporar los riesgos climáticos en las decisiones de crédito",
-   "fecha": "2026-12-22T12:28:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/desborde-del-r%C3%ADo-merke-destruye-puente-y-arrastra-veh%C3%ADculos-en-mapiri",
-   "titulo": "Desborde del río Merke destruye puente y arrastra vehículos en Mapiri",
-   "resumen": "Nueva Presencia Las intensas lluvias provocaron la crecida y el desborde del río Merke, en el municipio de Mapiri, provincia Larecaja. La riada destruyó el puente que conecta con Santa Rosa, arrastró vehículos y afectó a familias de la zona. El Gobierno activó la coordinación con Defensa Civil y movilizó personal militar y rescatistas para atender la emergencia. Las fuertes precipitaciones registradas en el norte del departamento de La Paz…",
-   "fecha": "2026-12-22T12:25:24+00:00",
-   "medio": "Erbol"
   }
  ]
 }
