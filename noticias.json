@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T04:58:20.229650+00:00",
+ "actualizado": "2026-12-23T05:54:59.230077+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,31 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/trump-dijo-que-apoyaria-una-intervencion-de-israel-en-gaza-contra-hamas-si-el-grupo-terrorista-no-entrega-las-armas/",
+   "titulo": "Trump dijo que apoyaría una intervención de Israel en Gaza contra Hamas si el grupo terrorista no entrega las armas",
+   "resumen": "",
+   "fecha": "2026-12-23T05:35:43+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/trump-nombro-a-jarrod-agen-su-asesor-de-politica-energetica-como-nuevo-director-de-comunicacion-de-la-casa-blanca/",
+   "titulo": "Trump nombró a Jarrod Agen, su asesor de política energética, como nuevo director de Comunicación de la Casa Blanca",
+   "resumen": "El asesor energético sustituirá a Steven Cheung, quien deja el cargo después de más de diez años de trabajo junto al mandatario y de ejercer como portavoz en la campaña de 2024",
+   "fecha": "2026-12-23T05:27:56+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/como-estados-unidos-endurece-los-controles-para-limitar-el-acceso-de-china-a-los-chips-avanzados-de-ia/",
+   "titulo": "Cómo Estados Unidos endurece los controles para limitar el acceso de China a los chips avanzados de IA",
+   "resumen": "El Congreso estadounidense aprobó por unanimidad un paquete de tres leyes que amplía las restricciones a las exportaciones de semiconductores y equipos de fabricación, en medio de la competencia tecnológica con Beijing y tras el escándalo de contrabando de chips de Nvidia",
+   "fecha": "2026-12-23T04:59:19+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-anuncio-un-acuerdo-con-brasil-para-reconocer-mutuamente-a-sus-embajadores/",
    "titulo": "Estados Unidos anunció un acuerdo con Brasil para reconocer mutuamente a sus embajadores",
@@ -3492,27 +3513,6 @@
    "resumen": "Para este martes se tiene prevista la inauguración del paso fronterizo Extrema -San Lorenzo, con la presencia de los cancilleres de ambos países",
    "fecha": "2026-12-21T20:49:41.326032+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/salud/asi-sera-el-centro-para-ninos-con-autismo-que-velasco-proyecta-inaugurar-en-2027-PE25653963",
-   "titulo": "Así será el centro para niños con autismo que Velasco proyecta inaugurar en 2027",
-   "resumen": "El centro será construido en el cuarto anillo y avenida Alemana, en la capital cruceña, y prestará atención especializada a niños de 0 a 14 años, proyectando...",
-   "fecha": "2026-12-21T20:49:41.326032+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/fifa-castiga-con-quita-de-24-puntos-a-boyaca-chico-por-amanos-de-partidos-DE25655204",
-   "titulo": "FIFA castiga con quita de 24 puntos a Boyacá Chicó por amaños de partidos",
-   "resumen": "El club colombiano Boyacá Chicó recibió este lunes una dura sanción de parte de la Federación Internacional de Fútbol (FIFA), que incluyó la penalización con un total de 24 puntos y una multa de 50.000 dólares por amaño de partidos. El club, que jugará en 2027 en la segunda categoría de su país, ver...",
-   "fecha": "2026-12-21T20:49:41.326032+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/policia-moviliza-al-100-de-sus-efectivos-para-controles-de-fin-de-ano-en-el-pais/",
-   "titulo": "Policía moviliza al 100% de sus efectivos para controles de fin de año en el país",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– El subcomandante general de la Policía Boliviana, general Roger Roca Saavedra, informó este lunes que el 100% de los efectivos policiales están desplegados en todo el país para realizar controles durante las fiestas de fin de año. “Está toda la Policía, el 100% de la Policía, trabajando […] La entrada Policía moviliza al 100% de sus efectivos para controles de fin de año en el país se publicó primero en…",
-   "fecha": "2026-12-21T20:45:49+00:00",
-   "medio": "ABI"
   }
  ]
 }
