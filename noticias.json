@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:56:18.418109+00:00",
+ "actualizado": "2026-12-23T17:51:57.544611+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,90 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/aprehenden-a-la-jueza-carla-lorena-anez-tras-presentarse-en-la-fiscalia-GI25693757",
+   "titulo": "Aprehenden a la jueza Carla Lorena Añez tras presentarse en la Fiscalía",
+   "resumen": "Se la investiga por los delitos de prevaricato, tráfico de influencias y consorcio, por supuestamente favorecer a brasileños vinculados al Primer Comando de ...",
+   "fecha": "2026-12-23T17:51:57.544611+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/minero-grabo-un-video-antes-de-la-riada-en-sorata-tengo-miedo-de-este-lado-CI25697115",
+   "titulo": "Minero grabó un video antes de la riada en Sorata: “Tengo miedo de este lado”",
+   "resumen": "Grupos de rescate realizan labores para sacar con vida a los más de 30 mineros que quedaron atrapados tras la riada que se produjo en esta zona del norte pac...",
+   "fecha": "2026-12-23T17:51:57.544611+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/atrapados-en-sorata-el-helicoptero-lleva-comida-caliente-a-luriacani-brigadas-parten-de-la-paz-con-vituallas-JI25695783",
+   "titulo": "Atrapados en Sorata: El helicóptero lleva comida caliente a Luriacani; brigadas parten de La Paz con vituallas",
+   "resumen": "Las brigadas se desplazan con una serie de enseres pese a las dificultades que se presentan en las carreteras afectadas por las lluvias.",
+   "fecha": "2026-12-23T17:51:57.544611+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/senamhi-emite-alertas-por-temperaturas-de-hasta-42-c-en-tres-departamentos-EI25693722",
+   "titulo": "Senamhi emite alertas por temperaturas de hasta 42 °C en tres departamentos",
+   "resumen": "Las alertas estarán vigentes hasta el 25 y 26 de diciembre, estas anticipan altas temperaturas y ráfagas de viento de hasta 90 km/h",
+   "fecha": "2026-12-23T17:51:57.544611+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/se-hara-auditoria-ante-denuncia-de-manipulacion-en-el-sorteo-de-casos-anuncia-el-presidente-del-consejo-de-la-magistratura-GI25693063",
+   "titulo": "Se hará auditoría ante denuncia de manipulación en el sorteo de casos, anuncia el presidente del Consejo de la Magistratura",
+   "resumen": "Asimismo señaló que primero buscarán dejar sin efecto el convenio suscrito con el Tribunal Supremo o pedirán los ajustes correspondientes para evitar cualqui...",
+   "fecha": "2026-12-23T17:51:57.544611+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/paraguay-decreta-catastrofe-climatica-por-inundaciones-con-balance-de-24-fallecidos-EI25698792",
+   "titulo": "Paraguay decreta “catástrofe climática” por inundaciones con balance de 24 fallecidos",
+   "resumen": "“La situación es crítica y nos exige dar un paso más”, indicó el presidente de Paraguay, Pedro Alliana, quien señaló que las FFAA se desplegarán para colabor...",
+   "fecha": "2026-12-23T17:51:57.544611+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-vuelo-de-united-que-iba-de-amsterdam-a-houston-solto-combustible-sobre-el-atlantico-y-aterrizo-en-irlanda-por-una-falla-mecanica/",
+   "titulo": "Un vuelo de United que iba de Ámsterdam a Houston soltó combustible sobre el Atlántico y aterrizó en Irlanda por una falla mecánica",
+   "resumen": "El Boeing 767 desvió su ruta tras dos horas, llegó sin incidentes a Dublín con 208 ocupantes y canceló el servicio previsto hacia Texas para la jornada posterior",
+   "fecha": "2026-12-23T17:42:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/vuelven-aprehender-jueza-carla-lorena-anez-fiscalia-santa-cruz_1798047256",
+   "titulo": "Vuelven a aprehender a la jueza Carla Lorena Áñez en la Fiscalía de Santa Cruz",
+   "resumen": "La autoridad judicial debe ante la comisión de fiscales anticorrupción. El juez Álvaro Gutiérrez, quien le concedió la libertad el pasado sábado, también está aprehendido y enfrenta una audiencia cautelar.",
+   "fecha": "2026-12-23T17:34:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/bolivia-mundo-formar-abogados-capaces-entender-leyes-otros-paises/202612231322231000899.html",
+   "titulo": "De Bolivia al mundo para formar abogados capaces de entender las leyes de otros países",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Su experiencia le permitió comparar enfoques, compartir con estudiantes de otras nacionalidades y salir de su zona de confort.",
+   "fecha": "2026-12-23T17:22:23+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/tim-estudiantes-desarrollan-robot-inteligencia-artificial-innovar-atencion-cliente-restaurantes/202612231315391000897.html",
+   "titulo": "Tim: estudiantes desarrollan un robot con inteligencia artificial para innovar la atención al cliente en restaurantes",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} El prototipo fue presentado el 27 de noviembre durante Humanoides y Hamburguesas: Tecno Gastronomía Experience, una actividad realizada en Unifranz La Paz que reunió a estudiantes de Ingeniería de Sistemas e Innovación Digital y Gastronomía y Artes Culinarias.",
+   "fecha": "2026-12-23T17:15:39+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-escena-poscreditos-de-avengers-doomsday-tambien-llegara-a-las-pantallas-estandar-de-los-cines/",
+   "titulo": "La escena poscréditos de “Avengers: Doomsday” también llegará a las pantallas estándar de los cines",
+   "resumen": "La compañía tomó la decisión después de reservar el contenido adicional para las salas premium Infinity Vision durante el fin de semana de estreno",
+   "fecha": "2026-12-23T17:15:30+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/jaime-cornejo-denuncia-que-jair-reinoso-intenta-llevarse-jugadores-aurora/202612231306011000895.html",
+   "titulo": "Jaime Cornejo denuncia que Jair Reinoso intenta llevarse jugadores de Aurora",
+   "resumen": "El presidente del Club Aurora, Jaime Cornejo, expresó su profunda molestia contra el exdelantero y actual representante de futbolistas, Jair Reinoso, a quien acusó directamente de intentar desarmar el plantel celeste mediante la captación de sus...",
+   "fecha": "2026-12-23T17:06:01+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://unitel.bo/noticias/mundo/incautan-en-argentina-mas-de-400-kilos-de-cocaina-en-una-aeronave-proveniente-de-bolivia-hay-cinco-detenidos-CI25696613",
    "titulo": "Incautan en Argentina más de 400 kilos de cocaína en una aeronave proveniente de Bolivia; hay cinco detenidos",
    "resumen": "Tres ciudadanos argentinos y dos bolivianos fueron capturados por la Policía durante un operativo en una localidad de Córdoba",
@@ -29,6 +113,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/compras-carne-cerdo-navidad-esto-debes-revisar-antes-llevarla-casa_1798044736",
+   "titulo": "¿Compras carne de cerdo para Navidad? Esto debes revisar antes de llevarla a casa",
+   "resumen": "La Alcaldía de la capital cruceña intensificó los controles en la Nueva Ramada para verificar el sello sanitario, la procedencia y la conservación de la carne.",
+   "fecha": "2026-12-23T16:52:16+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://oxigeno.bo/paz-hace-referencia-al-caso-zuniga-y-advierte-que-hoy-se-busca-dar-golpes-a-traves-de-las-redes-sociales/?utm_source=rss&utm_medium=rss&utm_campaign=paz-hace-referencia-al-caso-zuniga-y-advierte-que-hoy-se-busca-dar-golpes-a-traves-de-las-redes-sociales",
    "titulo": "Paz hace referencia al caso Zúñiga y advierte que hoy se busca dar “golpes” a través de las redes sociales",
    "resumen": "El presidente del Estado, Rodrigo Paz, alertó este miércoles que se busca dar “golpes” a la democracia y “desequilibrar” a su Gobierno a través de las redes sociales. En un… The post Paz hace referencia al caso Zúñiga y advierte que hoy se busca dar “golpes” a través de las redes sociales first appeared on Oxígeno Digital .",
@@ -36,10 +127,24 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/million-dollar-baby-otras-5-peliculas-emblematicas-clint-eastwood_1798044569",
+   "titulo": "\"Million Dollar Baby\" y otras 5 películas emblemáticas de Clint Eastwood",
+   "resumen": "Con la muerte de Clint Eastwood, este martes, a los 96 años, la industria del cine ha perdido a una de sus grandes figuras",
+   "fecha": "2026-12-23T16:49:29+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/consejo-division-profesional-reunira-este-miercoles-forma-virtual_1798044378",
    "titulo": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual",
    "resumen": "La reunión fue convocada para las 19:00 y tendrá como principal objetivo analizar y definir el formato de los torneos del fútbol boliviano para la temporada 2027. También se abordarán los espacios de trabajo de la selección boliviana y una posible modificación en el sistema de ascensos y descensos.",
    "fecha": "2026-12-23T16:46:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-suma-gilbert-alvarez-temporada-2027_1798044059",
+   "titulo": "Blooming suma a Gilbert Álvarez para la temporada 2027",
+   "resumen": "El delantero estampó su firma este miércoles por la mañana y se convirtió en nuevo refuerzo de la Academia cruceña para la temporada 2027. Llega procedente de Independiente, después de haber vestido la camiseta de Oriente Petrolero",
+   "fecha": "2026-12-23T16:40:59+00:00",
    "medio": "El Deber"
   },
   {
@@ -155,6 +260,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/confirman-contacto-mineros-atrapados-sorata-fab-lleva-equipos-bombeo",
+   "titulo": "Confirman contacto con mineros atrapados en Sorata y la FAB lleva equipos de bombeo para evacuar el agua",
+   "resumen": "El operativo para rescatar a más de 30 trabajadores mineros atrapados en la mina San Lorenzo, en la comunidad de Uriakani, municipio de Sorata, se intensifica con el apoyo de un helicóptero de la Fuerza Aérea Boliviana (FAB), que ya se encuentra en la zona de emergencia y trasladará una bomba para evacuar el agua acumulada en el interior del socavón.",
+   "fecha": "2026-12-23T16:09:37+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/paz-plantea-identificar-reconvertir-obras-publicas-califica-elefantes-azules_1798042139",
    "titulo": "Paz plantea identificar y reconvertir obras públicas que califica como “elefantes azules”",
    "resumen": "El Gobierno anunció en julio un inventario nacional de infraestructuras sin uso. Una investigación reciente identificó 25 proyectos abandonados o con funcionamiento irregular en cinco departamentos, con inversiones cercanas a 3.000 millones de bolivianos.",
@@ -174,6 +286,13 @@
    "resumen": "Casi dos de cada tres no pagan de su bolsillo el asistente que más usan. Y el recorte empieza por las finanzas y los trámites",
    "fecha": "2026-12-23T16:03:03+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/sorata-defensa-preve-rescatar-este-miercoles-trabajadores-mineros",
+   "titulo": "Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, prevé rescatar este mismo miércoles a los 30 trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, del departamento de La Paz, tras las riadas provocadas por las intensas lluvias. \"Acabamos de hablar personalmente con la gente que está en la mina, hemos mandado un mensaje de aliento, que aguante, que aguantemos por Bolivia, por nuestra patria, que tengan fuerza y…",
+   "fecha": "2026-12-23T16:02:53+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://oxigeno.bo/tres-expresidentes-repudian-accion-judicial-del-hermano-del-ministro-justiniano-contra-medios-paz-guarda-silencio/?utm_source=rss&utm_medium=rss&utm_campaign=tres-expresidentes-repudian-accion-judicial-del-hermano-del-ministro-justiniano-contra-medios-paz-guarda-silencio",
@@ -237,6 +356,13 @@
    "resumen": "Los aranceles, la tensión en Medio Oriente y el auge de la inteligencia artificial sostienen una escalada de precios que acumula más del 30% desde antes de la pandemia",
    "fecha": "2026-12-23T15:44:13+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/son-horas-dificiles-granizos-riadas-azotan-cinco-municipios-dejan-700",
+   "titulo": "\"Son horas difíciles\": Granizos y riadas azotan a cinco municipios y dejan 700 familias damnificadas",
+   "resumen": "El gobernador de La Paz, Luis Revilla, informó este miércoles que hay al menos 700 familias damnificadas en cinco municipios por las lluvias, granizada e inundaciones que se suscitaron al norte del departamento de La Paz. \"Estamos viviendo horas difíciles en nuestro departamento, particularmente en el norte de La Paz (...) Estamos hablando de cerca de 700 familias que han quedado damnificadas de distinta manera\", afirmó la autoridad en…",
+   "fecha": "2026-12-23T15:40:29+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/mundo/jefes-eln-estarian-buscando-refugiarse-nicaragua-presion-estados-unidos-cuba-venezuela/202612231139511000893.html",
@@ -491,6 +617,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/mineros-siguen-atrapados-vida-sorata",
+   "titulo": "Mineros siguen atrapados “con vida” en Sorata",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, informó que el Gobierno refuerza las operaciones de rescate con más de 180 efectivos y rescatistas movilizados para llegar hasta los trabajadores atrapados en el interior de la mina. Indicó que se logró establecer comunicación con los mineros, quienes reciben aire mediante una manga de ventilación que continúa operativa. Los reportes preliminares señalan que serían entre 33 y 34 trabajadores.",
+   "fecha": "2026-12-23T14:32:51+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/personal-del-sbra-b-de-la-armada-boliviana-se-traslado-desde-la-paz-hasta-mapiri-para-apoyar-en-tareas-de-rescate/",
    "titulo": "Personal del (SBRA B) de la armada boliviana se trasladó desde La Paz hasta Mapiri para apoyar en tareas de rescate",
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) se trasladó desde la ciudad de La Paz hasta el municipio de Mapiri para brindar apoyo en las tareas de búsqueda y rescate, ante la emergencia provocada por el desborde de ríos y los […] La entrada Personal del (SBRA B) de la armada boliviana se trasladó desde La Paz hasta Mapiri para apoyar en tareas de rescate se publicó primero…",
@@ -545,6 +678,13 @@
    "resumen": "James Roberts y Gregory Davis recibieron penas de 11 y 14 años de prisión respectivamente por un esquema que captó fondos de víctimas en Estados Unidos, Canadá y el Reino Unido. La restitución ordenada asciende a USD 9,4 millones",
    "fecha": "2026-12-23T14:13:55+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/diputada-diana-romero-lleva-mil-juguetes-ninos-chulumani",
+   "titulo": "Diputada Diana Romero lleva mil juguetes para los niños de Chulumani",
+   "resumen": "La diputada Diana Romero llegó ayer al municipio de Chulumani, en La Paz, con mil juguetes destinados a los niños y niñas, en el marco de las actividades de celebración de la Navidad en Bolivia. Esta iniciativa busca llevar alegría y momentos de felicidad a los más pequeños del municipio mediante la entrega de presentes navideños. Asimismo, se anunció que la legisladora también visitará el municipio de Irupana, donde realizará una actividad…",
+   "fecha": "2026-12-23T14:13:33+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://erbol.com.bo/gente/entregan-medalla-%E2%80%98%E2%80%99orgullo-llallague%C3%B1o%E2%80%99%E2%80%99-al-oblato-roberto-durette-y-radio-pio-xii-de-siglo-xx",
@@ -687,6 +827,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/sorata-paz-dice-que-prioridad-es-salvar-vidas-rescatar-mineros",
+   "titulo": "Sorata: Paz dice que la prioridad es salvar vidas y rescatar a los mineros atrapados en la mina",
+   "resumen": "El presidente Rodrigo Paz, a través de una publicación en su cuenta de X, indicó que la prioridad es salvar vidas y rescatar a los 34 trabajadores mineros que permanecen atrapados al interior de una mina en el municipio de Sorata, en el norte de La Paz, tras las riadas que afectaron a varias poblaciones de la región. \"Nuestra prioridad es salvar vidas y rescatar a los 34 trabajadores mineros que permanecen atrapados en una mina del municipio de…",
+   "fecha": "2026-12-23T13:21:28+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/el-alto-entrega-este-miercoles-24-315-juguetes-para-la-navidad-de-los-ninos/",
    "titulo": "El Alto entrega este miércoles 24.315 juguetes para la Navidad de los niños",
    "resumen": "El Alto, 23 de diciembre de 2026 (ABI). – La campaña navideña “Por la Ch’iti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este miércoles de manera simultánea en las 14 subalcaldías de la ciudad de El Alto, a partir de las 10.00. La campaña fue organizada por […] La entrada El Alto entrega este miércoles 24.315 juguetes para la Navidad de los niños se publicó primero en ABI .",
@@ -820,6 +967,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/sube-siete-fallecidos-inundaciones-norte-paz-informa-defensa",
+   "titulo": "Sube a siete los fallecidos por las inundaciones en el norte de La Paz, informa Defensa",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, informó este martes que los fallecidos por las inundaciones, riadas y deslizamientos en el norte de La Paz subieron a siete. \"Acabamos de recibir la información de que se ha encontrado una persona más fallecida, tendríamos siete personas fallecidas\", dijo Justiniano. Asimismo, dijo que, en conjunto con otros ministerios, están activando el Centro de Operaciones de Emergencia Nacional (COEN), para…",
+   "fecha": "2026-12-23T12:50:47+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/oriente-deudas-renovaciones-jugadores-esperan-acuerdo_1798030148",
    "titulo": "Oriente, entre deudas y renovaciones: los jugadores esperan un acuerdo",
    "resumen": "La dirigencia encabezada por Ronald Raldes todavía no brinda certezas sobre el futuro del plantel refinero. Los futbolistas que tienen predisposición para continuar esperan cobrar al menos un salario antes de las fiestas de fin de año y acordar un plan de pagos por los cuatro meses adeudados.",
@@ -848,11 +1002,39 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cine/20261223/avengers-doomsday-se-convierte-segundo-mejor-estreno-historia",
+   "titulo": "Avengers: Doomsday se convierte en el segundo mejor estreno de la historia",
+   "resumen": "Avengers: Doomsday, la esperada superproducción de Marvel Studios dirigida por los hermanos Russo, debutó a lo grande en los cines de todo el mundo y recaudó 975 millones de dólares durante su primer fin de semana en cartelera. Con esa marca, la película se posicionó como la segunda con mayor recaudación histórica en un fin de semana de estreno a nivel global, quedando solo por detrás de Avengers: Endgame.",
+   "fecha": "2026-12-23T12:44:39+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-intensifica-su-actividad-militar-cerca-de-cuba-y-crece-la-tension-con-la-habana-en-torno-a-guantanamo/",
    "titulo": "Estados Unidos intensifica su actividad militar cerca de Cuba y crece la tensión con La Habana en torno a Guantánamo",
    "resumen": "Washington despliega marines y fuerzas especiales en el Caribe mientras el Pentágono evalúa posibles ataques a arsenales cubanos y Díaz-Canel advierte que cualquier invasión enfrentará condiciones \"infernales\"",
    "fecha": "2026-12-23T12:42:40+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol-int/20261223/justicia-argentina-condena-seis-medicos-enfermeros-homicidio-maradona",
+   "titulo": "La Justicia argentina condena a seis médicos y enfermeros por el “homicidio” de Maradona",
+   "resumen": "Por unanimidad los tres jueces que presidieron la causa por la muerte de Diego Armando Maradona condenaron ayer al neurólogo Leopoldo Luque a 10 años de prisión y a la psiquiatra Agustina Cosachov a nueve. Los magistrados Alberto Gaig, Alberto Ortolani y Pablo Rolón presentaron en la sala del Tribunal Oral en lo Criminal No. 7 de San Isidro su pronunciamiento, que consta de 220 páginas, que define la situación judicial de los seis profesionales…",
+   "fecha": "2026-12-23T12:41:43+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261223/bolivia-recibe-banco-central-segundo-desembolso-del-fmi-us-207-2",
+   "titulo": "Bolivia recibe vía Banco Central el segundo desembolso del FMI por $us 207, 2 millones",
+   "resumen": "El Banco Central de Bolivia (BCB) informó que recibió un segundo desembolso del Fondo Monetario Internacional (FMI) por $us 207,2 millones, correspondiente al primer tramo del préstamo otorgado en el marco del Servicio Ampliado de ese organismo internacional. “Este desembolso permite que las Reservas Internacionales (RI) en divisas lleguen a $us 1.232,3 millones, un nivel récord, considerando que en noviembre de 2025 esas Reservas se encontraban…",
+   "fecha": "2026-12-23T12:39:46+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261223/duenos-que-vendieron-vehiculos-podran-transferir-deuda-impositiva-al",
+   "titulo": "Dueños que vendieron vehículos podrán transferir deuda impositiva al poseedor",
+   "resumen": "La Alcaldía de Cochabamba emitió el Decreto Municipal 546 que permite que los propietarios que vendieron sus vehículos en el pasado, pero no consolidaron la transferencia con el pago del impuesto del motorizado puedan transferir la deuda impositiva al poseedor a través del Registro Municipal de Transferencias No Consolidadas (Remutra) y evitar las medidas coactivas y el congelamiento de sus cuentas bancarias.",
+   "fecha": "2026-12-23T12:38:01+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/leon-xiv-celebra-segunda-navidad-pontifice-dos-meses-despues-operacion_1798029321",
@@ -862,6 +1044,20 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261223/concejo-aprueba-contrato-tunel-serrania-san-pedro",
+   "titulo": "El Concejo aprueba el contrato para el túnel en la serranía de San Pedro",
+   "resumen": "El Concejo Municipal de Cochabamba aprobó ayer, con siete votos a favor y dos en contra, la suscripción del contrato para la construcción del Corredor Vial Ecológico Metropolitano de la Integración, conocido como Túnel de la Integración. La autorización permitirá que el Ejecutivo municipal firme el contrato con la empresa adjudicada en los próximos días. El presidente del Concejo, Mauricio Noya, informó que el contrato fue revisado previamente…",
+   "fecha": "2026-12-23T12:35:36+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/lluvias-sorata-tipuani-dejan-seis-muertos-850-familias-damnificadas",
+   "titulo": "Lluvias en Sorata y Tipuani dejan seis muertos y 850 familias damnificadas",
+   "resumen": "“Son seis fallecidos por las riadas de ayer (lunes), se reportaron dos cuerpos y ahora ya son cuatro más que se han encontrado”, informó ayer el viceministro de Defensa Civil, Roberto Rivero, quien explicó que las emergencias se deben al avance de las mazamorras y los movimientos de tierra registrados en las partes altas de los ríos. Además, 35 mineros están atrapados en una mina , se estima que 850 familias están damnificadas y 60 personas…",
+   "fecha": "2026-12-23T12:31:55+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/jp-velasco-pide-descentralizaci%C3%B3n-econ%C3%B3mica-para-prevenir-desastres-y-as%C3%AD-no-depender-de-la",
    "titulo": "JP Velasco pide descentralización económica para prevenir desastres y así no depender de la burocracia centralizada",
    "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, criticó el modelo centralista para afrontar las emergencias y planteó una mayor descentralización económica y coparticipación tributaria para que las gobernaciones dispongan de recursos destinados a la prevención de desastres naturales. El pronunciamiento se da en medio de la emergencia provocada por las riadas en Sorata, al norte de La Paz.",
@@ -869,11 +1065,25 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/fiscalia-desconoce-paradero-anez-cinco-jueces-se-excusan-gutierrez",
+   "titulo": "Fiscalía desconoce paradero de Áñez y cinco jueces se excusan por Gutiérrez",
+   "resumen": "La coordinadora departamental de la Fiscalía, Ana Luisa Heredia, confirmó que la jueza Carla Lorena Áñez Méndez continúa prófuga de la justicia y que cuenta con una notificación de sello rojo desde el inicio de las investigaciones. Sin embargo, indicó que desconoce su paradero y si todavía permanece en el país, según reporte de Red Uno. En tanto, cinco jueces ya se excusaron de atender el caso del juez Álvaro Gutiérrez, quien fue aprehendido…",
+   "fecha": "2026-12-23T12:29:26+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/uscis-cierra-todos-sus-centros-de-biometria-el-24-de-diciembre-y-reprogramara-las-citas-automaticamente/",
    "titulo": "USCIS cierra todos sus centros de biometría el 24 de diciembre y reprogramará las citas automáticamente",
    "resumen": "La medida alcanza a las citas de huellas, fotografías y firmas en todo Estados Unidos, mientras las oficinas de campo y de asilo permanecen abiertas, de acuerdo con la agencia federal",
    "fecha": "2026-12-23T12:10:44+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/familia-denuncia-secuestro-mujer-montero-ser-interceptada-cuatro",
+   "titulo": "Familia denuncia el secuestro de una mujer en Montero tras ser interceptada por cuatro sujetos armados",
+   "resumen": "Familiares de una mujer en Montero denunciaron que fue secuestrada por al menos cuatro sujetos armados y encapuchados, quienes descendieron de una vagoneta de color negro, la intimidaron y la obligaron a subir por la fuerza antes de escapar con rumbo desconocido. El hecho ocurrió alrededor de las 19:00, en las inmediaciones de Guabirá, en Santa Cruz y quedó registrado en cámaras de seguridad. En las imágenes se observa a los agresores…",
+   "fecha": "2026-12-23T12:06:12+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/riadas-gobierno-reporta-siete-fallecidos-30-desaparecidos-norte-paz_1798027492",
@@ -3302,216 +3512,6 @@
    "titulo": "Autoridades federales de Estados Unidos detectaron fraude en 16 empresas que emplean a estudiantes extranjeros bajo el programa STEM OPT",
    "resumen": "HSI y USCIS auditaron casi 700 formularios de verificación laboral tras visitas sorpresivas en Virginia, Maryland y Washington D.C., donde la mayoría de los trabajadores no estaba presente",
    "fecha": "2026-12-22T14:23:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/abdul-el-sayed-el-primer-senador-musulman-de-la-historia-de-estados-unidos-jurara-sobre-el-coran-mas-antiguo-de-michigan/",
-   "titulo": "Abdul El-Sayed, el primer senador musulmán de la historia de Estados Unidos, jurará sobre el Corán más antiguo de Míchigan",
-   "resumen": "El ejemplar perteneció a un pastor presbiteriano del siglo XIX y llegó a la región cuando Detroit era apenas una aldea",
-   "fecha": "2026-12-22T14:19:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/bolivia-registra-88-feminicidios-2026-siete-mas-que-todo-2025/202612221019201000840.html",
-   "titulo": "Bolivia registra 88 feminicidios y supera los casos de todo 2025",
-   "resumen": "Entre el 1 de enero y el 21 de diciembre de este año se reportaron 88 casos, frente a los 81 registrados durante toda la gestión 2025. El feminicidio más reciente ocurrió en Yacuiba y dejó a tres niños en la orfandad.",
-   "fecha": "2026-12-22T14:19:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/vecinos-alpacoma-dan-tregua-enero-insisten-cierre-definitivo-botadero_1797949065",
-   "titulo": "Vecinos de Alpacoma dan tregua hasta enero, pero insisten en el cierre definitivo del botadero",
-   "resumen": "Los vecinos del Distrito 6 de Alpacoma, en la ciudad de La Paz, denunciaron que aún no recibieron una convocatoria para dialogar con el alcalde de La Paz, César Dockweiler, y advirtieron que no descartan bloqueos, ni acciones judiciales si sus demandas no son atendidas.",
-   "fecha": "2026-12-22T14:17:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-gran-jurado-amplio-a-cinco-los-cargos-contra-dos-hombres-de-indiana-por-un-ponzi-de-usd-600-millones/",
-   "titulo": "Un gran jurado amplió a cinco los cargos contra dos hombres de Indiana por un Ponzi de USD 600 millones",
-   "resumen": "La fiscalía de Nueva York sostiene que los cofundadores de Backward Hat Capital captaron fondos de más de 2.000 inversionistas con rendimientos ficticios y desviaron más de USD 170 millones",
-   "fecha": "2026-12-22T14:13:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/paz-promulga-leyes-que-dan-luz-verde-a-tres-creditos-de-us-845-millones-dos-de-ellos-para-la-sostenibilidad-fiscal-AH25667326",
-   "titulo": "Paz promulga leyes que dan luz verde a tres créditos de $us 845 millones, dos de ellos para la “sostenibilidad fiscal”",
-   "resumen": "Del total de los créditos externos, $us 95 millones son para la reconstrucción de la carretera hacia Caranavi, en el trópico de La Paz, mientras que el reman...",
-   "fecha": "2026-12-22T14:08:35.551596+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/gobernacion-crucena-centro-de-neurodesarrollo-infantil-se-construira-en-el-primer-trimestre-de-2027-y-abrira-a-finales-de-ese-ano-JH25666593",
-   "titulo": "Gobernación cruceña: Centro de Neurodesarrollo Infantil se construirá en el primer trimestre de 2027 y abrirá a finales de ese año",
-   "resumen": "La inversión prevista para este centro será de 2 millones de dólares. Estará ubicado en el cuarto anillo y avenida Alemania, detrás del Centro de Operaciones...",
-   "fecha": "2026-12-22T14:08:35.551596+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/claros-sobre-la-gasolina-basura-hay-una-complicidad-silenciosa-para-que-este-caso-quede-en-la-impunidad-IH25666709",
-   "titulo": "Claros sobre la gasolina basura: “hay una complicidad silenciosa para que este caso quede en la impunidad”",
-   "resumen": "La diputada de la alianza Libre, Lissa Claros, denunció que el plazo máximo de 180 días de investigación se “ha sobrepasado” y “hasta hoy no existen resultad...",
-   "fecha": "2026-12-22T14:08:35.551596+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/virales/marvel-los-dejo-con-hambre-esperaban-el-post-creditos-de-avengers-doomsday-pero-los-del-cine-tenian-otros-planes-EH25666570",
-   "titulo": "¡Marvel los dejó con hambre! Esperaban el post créditos de Avengers: Doomsday pero los del cine tenían otros planes",
-   "resumen": "Los espectadores que permanecieron hasta el final de los créditos se llevaron una inesperada sorpresa en algunas salas de cine en Perú",
-   "fecha": "2026-12-22T14:08:35.551596+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/uscis-cambia-las-direcciones-postales-del-formulario-i-131-para-documentos-de-viaje-de-refugiados-y-asilados/",
-   "titulo": "USCIS cambia las direcciones postales del formulario I-131 para documentos de viaje de refugiados y asilados",
-   "resumen": "El Servicio de Ciudadanía e Inmigración actualizó los tres centros de envío según el estado de residencia, con un período de gracia que vence el 15 de enero de 2027",
-   "fecha": "2026-12-22T14:05:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/frontera-bolivia-peru-habilitaran-modulo-temporal-extrema-pando/202612220954221000839.html",
-   "titulo": "Frontera Bolivia–Perú: habilitarán módulo temporal en Extrema, Pando",
-   "resumen": "Este martes 22 de diciembre, el canciller de Bolivia, Héctor Huanca, y el ministro de la Presidencia, Fernando Aramayo, participarán junto a autoridades peruanas en la inauguración del Módulo Temporal Fronterizo en Extrema, Pando. Por Perú...",
-   "fecha": "2026-12-22T13:54:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/2027-tiene-ser-ano-salud-jp-velasco-anuncia-prioridades-santa-cruz_1797947595",
-   "titulo": "\"2027 tiene que ser el año de la salud\": 'JP' Velasco anuncia sus prioridades para Santa Cruz",
-   "resumen": "Tras anunciar la construcción de un centro especializado para niños con autismo y otras condiciones del neurodesarrollo, el gobernador de Santa Cruz adelantó que fortalecer el sistema de salud será la principal prioridad de su gestión en 2027.",
-   "fecha": "2026-12-22T13:53:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/banco-union-impulsa-el-crecimiento-de-startups-bolivianas-que-apuestan-por-la-innovacion-tecnologica/",
-   "titulo": "Banco Unión impulsa el crecimiento de startups bolivianas que apuestan por la innovación tecnológica",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Cuatro startups bolivianas que desarrollan soluciones tecnológicas innovadoras fueron reconocidas en el Demo Day de Incuba Unión Tecnológico 3.0, realizado el viernes pasado en el auditorio de Banco Unión. Los emprendimientos Biorenacer, Cartatuil, Solid y Agroescudo destacaron por sus propuestas orientadas a responder a necesidades concretas […] La entrada Banco Unión impulsa el crecimiento de startups…",
-   "fecha": "2026-12-22T13:50:03+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-asegura-que-no-habra-sorpresas-y-no-se-definio-plazos-para-levantar-la-subvencion-de-la-gasolina/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-asegura-que-no-habra-sorpresas-y-no-se-definio-plazos-para-levantar-la-subvencion-de-la-gasolina",
-   "titulo": "Gobierno asegura que “no habrá sorpresas” y no se definió plazos para levantar la subvención de la gasolina",
-   "resumen": "El Gobierno, a través del viceministro del Tesoro y Crédito Público de Bolivia, Oscar Navarro, aseguró que “no habrá sorpresas” de fin de año respecto al precio de la gasolina… The post Gobierno asegura que “no habrá sorpresas” y no se definió plazos para levantar la subvención de la gasolina first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T13:49:06+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/inundaciones-golpean-nuevamente-mapiri-dejan-menos-10-familias-afectadas_1797946854",
-   "titulo": "Inundaciones golpean nuevamente a Mapiri y dejan al menos 10 familias afectadas",
-   "resumen": "Las aguas alcanzaron aproximadamente la mitad de las viviendas afectadas, situación que obligó a trasladar a las familias a la zona 6 del municipio, con el propósito de resguardar su integridad física.",
-   "fecha": "2026-12-22T13:42:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/crecida-rio-afecta-10-familias-mapiri-gobernacion-enviara-maquinaria/202612220940531000837.html",
-   "titulo": "Crecida de río afecta a 10 familias en Mapiri; Gobernación enviará maquinaria",
-   "resumen": "La Gobernación de La Paz informó este lunes que hasta el momento hay 10 familias afectadas por la crecida del río Merke, en el municipio de Mapiri, y anunció el despliegue de maquinaria pesada a la zona para realizar trabajos de emergencia....",
-   "fecha": "2026-12-22T13:40:53+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261222/gobierno-promulga-tres-leyes-que-aprueban-us-845-millones-creditos",
-   "titulo": "Gobierno promulga tres leyes que aprueban $us 845 millones en créditos internacionales",
-   "resumen": "El Gobierno promulgó tres leyes que aprueban créditos externos por un total de hasta $us 845 millones, provenientes del Banco Mundial, el Banco Interamericano de Desarrollo (BID) y la Corporación Andina de Fomento (CAF), destinados a financiar programas de sostenibilidad fiscal, crecimiento económico y obras de infraestructura vial. Las normas autorizan la contratación de préstamos por hasta $us 500 millones del Banco Mundial, $us 250 millones…",
-   "fecha": "2026-12-22T13:38:18+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/mi-teleferico-supera-su-record-historico-al-transportar-mas-de-97-millones-de-pasajeros-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mi-teleferico-supera-su-record-historico-al-transportar-mas-de-97-millones-de-pasajeros-en-2026",
-   "titulo": "Mi Teleférico supera su récord histórico al transportar más de 97 millones de pasajeros en 2026",
-   "resumen": "La empresa estatal Mi Teleférico superó los 97 millones de pasajeros transportados en 2026 y batió su récord histórico de afluencia de usuarios, al alcanzar los 97.395.626 pasajeros hasta el… The post Mi Teleférico supera su récord histórico al transportar más de 97 millones de pasajeros en 2026 first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T13:37:36+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/eeuu-incauta-48-dominios-web-vinculados-a-un-presunto-fraude-de-inversion-con-criptomonedas/",
-   "titulo": "EEUU incauta 48 dominios web vinculados a un presunto fraude de inversión con criptomonedas",
-   "resumen": "Las autoridades federales identificaron dos plataformas que ofrecían ganancias mediante operaciones financieras y un sistema de reclutamiento de participantes",
-   "fecha": "2026-12-22T13:36:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/investigan-feminicidio-yacuiba-presunto-autor-era-concubino-victima/202612220934151000835.html",
-   "titulo": "Investigan feminicidio en Yacuiba; el presunto autor era concubino de la víctima",
-   "resumen": "El Ministerio Público investiga un nuevo caso de feminicidio en la ciudad de Yacuiba, departamento de Tarija, donde una mujer de aproximadamente 42 años perdió la vida con signos de violencia. Por este hecho fue aprehendido su concubino,...",
-   "fecha": "2026-12-22T13:34:15+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/neymar-renueva-santos-diciembre-2027_1797946410",
-   "titulo": "Neymar renueva con el Santos hasta diciembre de 2027",
-   "resumen": "Neymar, exjugador del FC Barcelona y del París Saint-Germain (PSG), renovó su contrato con el Santos hasta el 31 de diciembre de 2027, informó este lunes el club brasileño.",
-   "fecha": "2026-12-22T13:33:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/el-carnaval-paceno-arranca-el-chuta-ya-llego-y-en-enero-comienza-la-agenda-del-pepino/",
-   "titulo": "El Carnaval Paceño arranca: el Ch’uta ya llegó y en enero comienza la agenda del Pepino",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – El Carnaval Paceño 2027 ya comenzó a tomar las calles. El pasado viernes 18 de diciembre, el Ch’uta llegó desde el municipio de Coro Coro a la ciudad de La Paz a través de la Línea Roja de Mi Teleférico, hasta la estación Entre Ríos, donde […] La entrada El Carnaval Paceño arranca: el Ch’uta ya llegó y en enero comienza la agenda del Pepino se publicó primero en ABI .",
-   "fecha": "2026-12-22T13:32:54+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/todo-listo-para-habilitar-el-modulo-fronterizo-extrema-san-lorenzo-en-pando/",
-   "titulo": "Todo listo para habilitar el módulo fronterizo Extrema – San Lorenzo en Pando",
-   "resumen": "Pando, 22 de diciembre de 2026 (ABI). – A horas de la inauguración del módulo temporal en el paso fronterizo Extrema-San Lorenzo, el ministro de Relaciones Exteriores, Héctor Huanca, informó que está todo listo para iniciar el trabajo en una moderna instalación en la que funcionarán varias oficinas. “Es instrucción de ellos (los presidentes de […] La entrada Todo listo para habilitar el módulo fronterizo Extrema – San Lorenzo en Pando se publicó…",
-   "fecha": "2026-12-22T13:32:28+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/fiscalia-reactiva-caso-wilfredo-chavez-presunto-dano-bs-54-millones/202612220924061000834.html",
-   "titulo": "Fiscalía reactiva caso contra Wilfredo Chávez por presunto daño de Bs 5,4 millones",
-   "resumen": "La Procuraduría General del Estado (PGE) informó que la Fiscalía Departamental de La Paz revocó el rechazo que favorecía al exprocurador Wilfredo Chávez y reactivó la investigación en su contra por 10 contratos de servicios legales y un...",
-   "fecha": "2026-12-22T13:24:06+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/san-juan-fc-concreta-dos-nuevos-refuerzos_1797945684",
-   "titulo": "San Juan FC concreta a dos nuevos refuerzos",
-   "resumen": "El equipo que logró el ascenso comienza a reforzarse con miras a su estreno en la máxima categoría del fútbol boliviano, incorporando experiencia y juventud a su plantel.",
-   "fecha": "2026-12-22T13:24:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-promulga-tres-leyes-que-habilitan-creditos-us-845-millones/202612220918261000833.html",
-   "titulo": "Gobierno promulga tres leyes que habilitan créditos por $us 845 millones",
-   "resumen": "El Gobierno promulgó tres leyes que autorizan créditos externos por hasta $us 845 millones para programas de sostenibilidad fiscal, crecimiento económico e infraestructura vial. Los préstamos provienen del Banco Mundial (hasta $us 500...",
-   "fecha": "2026-12-22T13:18:26+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/fiscalia-reactiva-investigacion-contra-wilfredo-chavez-irregularidades",
-   "titulo": "La Fiscalía reactiva la investigación contra Wilfredo Chávez por irregularidades en firma de contratos",
-   "resumen": "La Procuraduría General del Estado (PGE) infirmó que la Fiscalía aceptó uno de sus recursos y, en consecuencia, reactivó la investigación contra el exprocurador y actual abogado del evismo Wilfredo Chávez, por irregularidades en la firma de contratos durante su gestión. Según informó la Procuraduría, el pasado 7 de abril solicitó la reapertura del caso y el recurso fue aceptado por la Fiscalía.",
-   "fecha": "2026-12-22T13:17:22+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/despidos-legales-bolivia-no-mito_1797945440",
-   "titulo": "Los despidos legales en Bolivia no son un mito",
-   "resumen": "Un abogado y docente de Derecho Laboral, un expediente de cerca de 400 fojas y dos pronunciamientos de la justicia constitucional. Un caso reciente de Gumucio Litigation Corporate pone en perspectiva uno de los mayores temores del empresariado boliviano",
-   "fecha": "2026-12-22T13:17:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/indirecto-podria-desaparecer-futbol-boliviano-2027_1797945349",
-   "titulo": "El indirecto podría desaparecer del fútbol boliviano desde 2027",
-   "resumen": "La División Amateur de la FBF pretende eliminar el descenso indirecto y establecer dos ascensos y dos descensos directos. Edwin Callapino, vicepresidente de la Federación, confirmó que la propuesta deberá ser coordinada con la División Profesional antes de tomar una decisión.",
-   "fecha": "2026-12-22T13:15:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/despiden-a-un-obstetra-en-nueva-york-por-recetar-farmacos-a-46-embarazadas-sin-advertirles-el-riesgo-para-sus-bebes/",
-   "titulo": "Despiden a un obstetra en Nueva York por recetar fármacos a 46 embarazadas sin advertirles el riesgo para sus bebés",
-   "resumen": "El ginecólogo Daniel Martingano fue separado del Hospital Episcopal St. John's tras una inspección estatal que halló prescripciones de medicamentos sin justificación médica documentada. Entre las pacientes afectadas había una adolescente de 14 años",
-   "fecha": "2026-12-22T13:13:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/utah-le-nego-la-libertad-condicional-a-ruby-franke-la-youtuber-condenada-por-abuso-infantil-agravado-contra-sus-hijos-seguira-presa-al-menos-hasta-2032/",
-   "titulo": "Utah le negó la libertad condicional a Ruby Franke, la youtuber condenada por abuso infantil agravado contra sus hijos: seguirá presa al menos hasta 2032",
-   "resumen": "Sus hijos menores testificaron en la audiencia y describieron privación de alimentos, golpes y trabajos forzados bajo el calor extremo",
-   "fecha": "2026-12-22T13:11:47+00:00",
    "medio": "Infobae"
   }
  ]
