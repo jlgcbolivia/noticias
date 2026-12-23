@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:51:55.372369+00:00",
+ "actualizado": "2026-12-23T20:49:52.873538+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,143 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/mineros-atrapados-viceministro-senala-que-la-extraccion-de-agua-de-la-mina-entro-en-su-etapa-final-NA25704090",
+   "titulo": "Mineros atrapados: Viceministro señala que la extracción de agua de la mina entró en su etapa final",
+   "resumen": "Por su parte, el ministro de Defensa, Ernesto Justiniano, informó que llegaron al lugar cuatro buzos con todos sus equipos, además de bidones de 60 litros de...",
+   "fecha": "2026-12-23T20:49:52.873538+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/estan-en-un-lugar-donde-no-ha-llegado-el-agua-dice-revilla-sobre-los-mas-de-30-mineros-atrapados-en-sorata-DA25703660",
+   "titulo": "“Están en un lugar donde no ha llegado el agua”, dice Revilla sobre los más de 30 mineros atrapados en Sorata",
+   "resumen": "Más de 30 mineros quedaron atrapados en un centro aurífero de Sorata debido a una riada, pero permanecen en un sector donde no llegó el agua, informó el gobe...",
+   "fecha": "2026-12-23T20:49:52.873538+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/policia-realiza-operativos-en-el-norte-integrado-en-busca-de-la-mujer-secuestrada-en-montero-FA25704010",
+   "titulo": "Policía realiza operativos en el Norte Integrado en busca de la mujer secuestrada en Montero",
+   "resumen": "El hecho ocurrió alrededor de las 19:00 de este martes en las inmediaciones de Guabirá, en Santa Cruz y quedó registrado en cámaras de seguridad",
+   "fecha": "2026-12-23T20:49:52.873538+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/florentino-perez-felicita-por-navidad-el-madrid-es-una-familia-que-trasciende-fronteras-PA25702863",
+   "titulo": "Florentino Pérez felicita por Navidad: “El Madrid es una familia que trasciende fronteras”",
+   "resumen": "Florentino Pérez, presidente del Real Madrid, felicitó la Navidad en nombre del club blanco y manifestó sus mejores deseos para los madridistas, destacando en un vídeo que “el Real Madrid es una gran familia que trasciende fronteras y generaciones”. “El Real Madrid es una gran familia que trasciende...",
+   "fecha": "2026-12-23T20:49:52.873538+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/no-es-guerra-contra-la-libertad-de-expresion-abogado-de-justiniano-justifica-la-accion-judicial-de-contra-medios-de-prensa/?utm_source=rss&utm_medium=rss&utm_campaign=no-es-guerra-contra-la-libertad-de-expresion-abogado-de-justiniano-justifica-la-accion-judicial-de-contra-medios-de-prensa",
+   "titulo": "“No es guerra contra la libertad de expresión”: Abogado de Justiniano justifica la acción judicial de contra medios de prensa",
+   "resumen": "En el inicio de la audiencia por la denuncia presentada por Diego Andrés Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, en contra de tres medios de comunicación,… The post “No es guerra contra la libertad de expresión”: Abogado de Justiniano justifica la acción judicial de contra medios de prensa first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T20:43:55+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/tormenta-navidena-en-nueva-york-las-autoridades-piden-adelantar-viajes-y-limitar-los-desplazamientos/",
+   "titulo": "Tormenta navideña en Nueva York: las autoridades piden adelantar viajes y limitar los desplazamientos",
+   "resumen": "El sistema meteorológico combinará lluvias intensas, inundaciones, ráfagas de hasta 105 kilómetros por hora y nevadas lacustres desde este miércoles por la tarde en distintas regiones del estado",
+   "fecha": "2026-12-23T20:39:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/gobierno-cumple-con-las-regiones-y-transfiere-mas-de-bs-211-millones-a-las-gobernaciones/",
+   "titulo": "Gobierno cumple con las regiones y transfiere más de Bs 211 millones a las gobernaciones",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– El Ministerio de Economía y Finanzas Públicas (MEFP), a través del Tesoro General de la Nación (TGN), efectuó este martes la transferencia de Bs 211.062.184 a los nueve gobiernos autónomos departamentales del país. La transferencia se concretó en cumplimiento de los compromisos asumidos por el Gobierno del […] La entrada Gobierno cumple con las regiones y transfiere más de Bs 211 millones a las…",
+   "fecha": "2026-12-23T20:35:25+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/pando-proyecta-mas-comercio-y-oportunidades-economicas-con-la-apertura-del-paso-fronterizo-extrema-san-lorenzo/",
+   "titulo": "Pando proyecta más comercio y oportunidades económicas con la apertura del paso fronterizo Extrema – San Lorenzo",
+   "resumen": "Pando, 23 de diciembre de 2026 (ABI). – La gobernadora de Pando, Gabriela De Paiva, proyectó más comercio y oportunidades económicas para el departamento con la inauguración del paso fronterizo Extrema – San Lorenzo, entre Bolivia y Perú. “Desde Pando, queremos que esta conexión fronteriza se traduzca en más movimiento económico, comercio y bienestar para […] La entrada Pando proyecta más comercio y oportunidades económicas con la apertura del…",
+   "fecha": "2026-12-23T20:31:20+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-miercoles-23-de-diciembre-de-2026%f0%9f%94%b4/",
+   "titulo": "🔴 EN VIVO: Miércoles 23 de diciembre de 2026🔴",
+   "resumen": "🔴 EN VIVO: Miércoles 23 de diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
+   "fecha": "2026-12-23T20:26:11+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/acusan-a-la-exadministradora-de-una-tribu-de-alaska-de-robar-mas-de-usd-1-millon-en-fondos-federales-incluida-ayuda-por-covid/",
+   "titulo": "Acusan a la exadministradora de una tribu de Alaska de robar más de USD 1 millón en fondos federales, incluida ayuda por covid",
+   "resumen": "La fiscalía sostiene que falsificó documentos, desvió cheques y gastó el dinero en una multipropiedad de Disney; también envió una amenaza a un funcionario tribal",
+   "fecha": "2026-12-23T20:25:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/transportistas-ven-con-optimismo-la-habilitacion-del-paso-fronterizo-extrema-san-lorenzo-y-proyectan-ampliar-sus-rutas/",
+   "titulo": "Transportistas ven con optimismo la habilitación del paso fronterizo Extrema – San Lorenzo y proyectan ampliar sus rutas",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El secretario general del Sindicato de Transportes 18 de Mayo de Cobija, Francisco Méndez, expresó el optimismo de este sector por la habilitación del paso fronterizo Extrema – San Lorenzo e informó que se proyecta ampliar sus rutas. “Como Sindicato de Transporte 18 de Mayo, nosotros […] La entrada Transportistas ven con optimismo la habilitación del paso fronterizo Extrema – San Lorenzo y proyectan…",
+   "fecha": "2026-12-23T20:24:14+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/bruno-savio-vuelve-futbol-boliviano-vestir-camiseta-always-ready_1798057178",
+   "titulo": "Bruno Sávio vuelve al fútbol boliviano para vestir la camiseta de Always Ready",
+   "resumen": "El brasileño, con pasado en Bolívar, llega procedente de Goiás y se convierte en la segunda incorporación del conjunto alteño para la temporada 2027.",
+   "fecha": "2026-12-23T20:19:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fenomeno-nino-no-dara-tregua-marzo-2027_1798057013",
+   "titulo": "El fenómeno de El Niño no dará tregua hasta marzo del 2027",
+   "resumen": "Advierten que altas temperaturas, lluvias sectorizadas, riesgo de sequía e incendios forestales, es el panorama que se avizora para Santa Cruz en los primeros meses del próximo año",
+   "fecha": "2026-12-23T20:16:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/sorata-cuatro-buzos-llegan-equipos-insumos-reforzar-rescate-mineros-atrapados_1798056778",
+   "titulo": "Sorata: cuatro buzos llegan con equipos e insumos para reforzar el rescate de mineros atrapados",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó el arribo del personal y los suministros. “Ya llegaron cuatro buzos con todos sus equipos, un par de bidones de 60 litros de diésel y algunos víveres también”, detalló",
+   "fecha": "2026-12-23T20:12:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/la-att-emite-recomendaciones-para-evitar-estafas-digitales-en-las-fiestas-de-fin-de-ano/?utm_source=rss&utm_medium=rss&utm_campaign=la-att-emite-recomendaciones-para-evitar-estafas-digitales-en-las-fiestas-de-fin-de-ano",
+   "titulo": "La ATT emite recomendaciones para evitar estafas digitales en las fiestas de fin de año",
+   "resumen": "Para evitar caer en ofertas digitales engañosas, la Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) pide precaución antes de hacer clic, responder mensajes o compartir datos personales.… The post La ATT emite recomendaciones para evitar estafas digitales en las fiestas de fin de año first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T20:05:37+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/sinchi-wayra-env%C3%ADa-dos-bombas-de-agua-para-apoyar-el-rescate-de-los-mineros-atrapados-en",
+   "titulo": "Sinchi Wayra envía dos bombas de agua para apoyar el rescate de los mineros atrapados en Sorata",
+   "resumen": "El Grupo Minero Sinchi Wayra envió dos bombas de agua sumergibles para apoyar el rescate de los mineros atrapados en la comunidad San Lorenzo de Luriacani, en el municipio de Sorata, al norte del departamento de La Paz. Los equipos partieron hacia el lugar del siniestro desde las operaciones de la empresa en Mina Bolívar, en el departamento de Oruro. La emergencia comenzó el lunes, cuando la crecida de un río inundó la mina. Según el alcalde de…",
+   "fecha": "2026-12-23T20:03:45+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/santa-cruz-aprehenden-nuevamente-a-la-jueza-carla-lorena-anez/",
+   "titulo": "Santa Cruz: aprehenden nuevamente a la jueza Carla Lorena Áñez",
+   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – La jueza Carla Lorena Áñez fue nuevamente aprehendida este miércoles luego de presentarse en la Fiscalía de Santa Cruz dentro del proceso que enfrenta por prevaricato, resoluciones contrarias a la Constitución y a las leyes, y tráfico de influencias. “Una vez más me estoy presentando”, afirmó […] La entrada Santa Cruz: aprehenden nuevamente a la jueza Carla Lorena Áñez se publicó primero en ABI .",
+   "fecha": "2026-12-23T20:00:44+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/familiares-mujer-secuestrada-montero-declaran-felcc-mientras-intensifica-busqueda_1798055879",
+   "titulo": "Familiares de mujer secuestrada en Montero declaran ante la Felcc, mientras se intensifica la búsqueda",
+   "resumen": "La Policía activó el Plan Z y desplegó controles en carreteras y caminos secundarios del Norte Integrado, desde Montero hasta Yapacaní",
+   "fecha": "2026-12-23T19:57:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/gobierno-entrega-herramientas-e-implementos-de-proteccion-a-municipios-afectados-en-el-norte-de-la-paz/",
+   "titulo": "Gobierno entrega herramientas e implementos de protección a municipios afectados en el norte de La Paz",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Gobierno nacional, a través del Viceministerio de Defensa Civil, realizó la entrega de herramientas de trabajo e implementos de protección a los municipios de Sorata, Tipuani y Mapiri, en el departamento de La Paz, afectados por las lluvias y crecida de ríos. La dotación está […] La entrada Gobierno entrega herramientas e implementos de protección a municipios afectados en el norte de La Paz se publicó…",
+   "fecha": "2026-12-23T19:56:24+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/paz-promulga-ley-de-financiamiento-climatico-y-dice-que-hay-un-mar-para-captar-recursos-BA25703112",
    "titulo": "Paz promulga Ley de Financiamiento Climático y dice que hay un “mar” para captar recursos",
@@ -43,6 +176,20 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/pais/paz-69-municipios-44-recibiran-recursos-afrontar-eventualidades-climaticas_1798055403",
+   "titulo": "La Paz: de 69 municipios, 44 recibirán recursos para afrontar las eventualidades climáticas",
+   "resumen": "La Gobernación de La Paz asignó Bs 900 mil a todos los gobiernos municipales del departamento para situaciones de emergencias",
+   "fecha": "2026-12-23T19:50:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/entrega-de-convenios-del-programa-losetas-patria-a-los-municipios-crucenos/",
+   "titulo": "Entrega de convenios del programa Losetas Patria a los Municipios Cruceños",
+   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – Entrega de los convenios de Losetas Patria para 82 proyectos en 54 municipios cruceños, por más de Bs 242 millones, con financiamiento de FONPLATA y ejecución del FPS. Mejoraremos calles, avenidas y accesos a hospitales y unidades educativas, y cada obra generará trabajo. Fotos Oficina del […] La entrada Entrega de convenios del programa Losetas Patria a los Municipios Cruceños se publicó primero en…",
+   "fecha": "2026-12-23T19:49:36+00:00",
+   "medio": "ABI"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/aprehenden-jueza-carla-anez-caso-consorcio-trafico-influencias/202612231547301000910.html",
    "titulo": "Aprehenden a jueza Carla Añez por el caso de consorcio y tráfico de influencias",
    "resumen": "La jueza fue detenida cuando se presentó ante la Fiscalía Departamental de Santa Cruz. La investigación también involucra al juez Álvaro Gutiérrez y está relacionada con presuntas irregularidades en procesos judiciales.",
@@ -59,7 +206,7 @@
   {
    "url": "https://abi.bo/abc-garantiza-circulacion-en-los-yungas-y-recomienda-conducir-con-precaucion/",
    "titulo": "ABC garantiza circulación en los Yungas y recomienda conducir con precaución",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Ante las precipitaciones pluviales de la temporada, la Administradora Boliviana de Carreteras (ABC) informó este miércoles que ejecuta trabajos en la Red Vial Fundamental (RVF) que conectan con los Yungas del departamento de La Paz. Recomendó a los usuarios conducir con precaución. En el tramo Unduavi […] La entrada ABC garantiza circulación en los Yungas y recomienda conducir con precaución se publicó…",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Ante las precipitaciones pluviales de la temporada, la Administradora Boliviana de Carreteras (ABC) informó este miércoles que ejecuta trabajos en la Red Vial Fundamental (RVF) que conectan con los Yungas del departamento de La Paz y recomendó a los usuarios conducir con precaución. En el tramo […] La entrada ABC garantiza circulación en los Yungas y recomienda conducir con precaución se publicó primero…",
    "fecha": "2026-12-23T19:40:01+00:00",
    "medio": "ABI"
   },
@@ -111,6 +258,13 @@
    "resumen": "Dos fallos federales presionan a Washington para habilitar el programa migratorio, mientras el Noveno Circuito evalúa una suspensión solicitada por el gobierno con plazos ajustados",
    "fecha": "2026-12-23T19:17:48+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/8-dias-cerrar-ano-bolivia-registra-90-casos-feminicidio_1798053453",
+   "titulo": "A 8 días de cerrar el año, Bolivia registra 90 casos de feminicidio",
+   "resumen": "Los dos últimos casos se registraron en los departamentos de La Paz y Cochabamba. Las víctimas son mujeres de 31 y 49 años. Cuatro departamentos concentran la mayoría de los casos",
+   "fecha": "2026-12-23T19:17:33+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/pidio-usd-300000-a-su-exabogado-de-miami-bajo-amenaza-de-difundir-imagenes-sexuales-falsas-creadas-con-inteligencia-artificial/",
@@ -993,6 +1147,13 @@
    "resumen": "Jaime Dunn, el economista que fue inhabilitado para participar de las elecciones generales del 2025 y encara un proyecto de cara al 2030, analizó al Gobierno de Rodrigo Paz y… The post Dunn sobre Paz: Ha sido ‘antimasista’ en la campaña, hoy da continuidad a las políticas de MAS first appeared on Oxígeno Digital .",
    "fecha": "2026-12-23T14:06:24+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/guerra-todo-pueblo-cuba-ha-preparado-decadas-operacion-militar-ee-uu_1798034730",
+   "titulo": "\"La guerra de todo el pueblo\": cómo Cuba se ha preparado durante décadas para una operación militar de EE.UU.",
+   "resumen": "Recuerdo la primera vez que me vestí de militar. Me lo instruyeron en una escuela primaria de La Habana, Cuba, para participar en una acampada estudiantil de carácter ideológico",
+   "fecha": "2026-12-23T14:05:30+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/feminicidio-paz-hombre-53-anos-aprehendido-victimar-esposa_1798034698",
@@ -3352,167 +3513,6 @@
    "resumen": "Cinco jueces se excusaron de definir la situación de su colega Álvaro Gutiérrez. Soliz pidió revisar la elección de magistrados y confirmó que se postulará a fiscal general.",
    "fecha": "2026-12-22T16:13:54+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/riada-y-mazamorra-golpean-a-irupana-en-medio-de-emergencias-en-la-paz/",
-   "titulo": "Riada y mazamorra golpean a Irupana en medio de emergencias en La Paz",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Tras una fuerte riada, el municipio de Irupana, en los Yungas del departamento de La Paz, se vio afectado con una mazamorra que llegó hasta su plaza. De acuerdo con el reporte de Radio Panorama Yungas, el hecho ocurrió la madrugada de este martes, producto de […] La entrada Riada y mazamorra golpean a Irupana en medio de emergencias en La Paz se publicó primero en ABI .",
-   "fecha": "2026-12-22T16:09:49+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/magistrada-revela-manipulaci%C3%B3n-del-sistema-de-sorteo-de-causas-para-favorecer-ciertos",
-   "titulo": "Magistrada revela manipulación del sistema de sorteo de causas para favorecer a ciertos jueces",
-   "resumen": "La magistrada del Tribunal Supremo de Justicia (TSJ), Mirian Rosell, denunció una presunta manipulación del Sistema Informático de Gestión de Causas (SIGC) para direccionar procesos hacia determinados jueces y otorgarles supuestos privilegios en la asignación de causas. La denuncia surge en medio de los cuestionamientos sobre el manejo de procesos vinculados al crimen organizado en Santa Cruz. “Una abogada manejaba el sistema informático.",
-   "fecha": "2026-12-22T16:08:39+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/martins-no-se-olvida-del-repechaje-y-asegura-que-si-era-convocado-bolivia-clasificaba-al-mundial/?utm_source=rss&utm_medium=rss&utm_campaign=martins-no-se-olvida-del-repechaje-y-asegura-que-si-era-convocado-bolivia-clasificaba-al-mundial",
-   "titulo": "Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial",
-   "resumen": "El goleador histórico de la Selección boliviana de fútbol, Marcelo Martins, no se olvida del repechaje al Mundial y reiteró que si era convocado a las series que se jugaron… The post Martins no se olvida del repechaje y asegura que si era convocado Bolivia clasificaba al Mundial first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T16:05:06+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/inundaciones-en-los-municipio-del-norte-de-la-paz/",
-   "titulo": "Inundaciones en los Municipio del norte de La Paz",
-   "resumen": "La Paz, 22 de diciembre 2026 (ABI). –Ante las emergencias reportadas por las intensas precipitaciones en el norte del departamento de La Paz, el Viceministerio de Defensa Civil activó acciones de coordinación y respuesta para atender a las familias afectadas por el desborde del río Merque, en el municipio de Mapiri, y las inundaciones registradas […] La entrada Inundaciones en los Municipio del norte de La Paz se publicó primero en ABI .",
-   "fecha": "2026-12-22T16:04:04+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/la-navidad-se-encarece-en-estados-unidos-por-vuelos-hoteles-juguetes-y-alimentos/",
-   "titulo": "La Navidad se encarece en Estados Unidos por vuelos, hoteles, juguetes y alimentos",
-   "resumen": "Los pasajes nacionales promedian USD 452 y los precios de regalos y comidas aumentaron, aunque se prevé un gasto récord durante las fiestas de 2026",
-   "fecha": "2026-12-22T16:03:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/inundaciones-norte-paz-dejan-fallecido-desaparecidos-familias-evacuadas/202612221201321000853.html",
-   "titulo": "Inundaciones en el norte de La Paz dejan un fallecido, desaparecidos y familias evacuadas",
-   "resumen": "La crecida de los ríos provocó inundaciones en Mapiri y Tipuani, afectó viviendas y causó el colapso de un puente. Defensa Civil coordina la atención de las familias damnificadas.",
-   "fecha": "2026-12-22T16:01:32+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/jueza-anez-no-se-presenta-a-declarar-ante-la-fiscalia-por-el-caso-de-consorcio-y-trafico-de-influencias-en-su-contra-KH25669056",
-   "titulo": "Jueza Áñez no se presenta a declarar ante la Fiscalía por el caso de consorcio y tráfico de influencias en su contra",
-   "resumen": "Tras ser liberada en una audiencia cautelar, Carla Lorena Áñez ahora enfrenta un nuevo proceso por presunto consorcio y tráfico de influencias",
-   "fecha": "2026-12-22T15:55:01.555883+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/magistrada-del-tsj-admite-que-hay-jueces-que-todavia-operan-en-una-organizacion-criminal-HH25668719",
-   "titulo": "Magistrada del TSJ admite que “hay jueces” que todavía operan en “una organización criminal”",
-   "resumen": "Mirian Rossel asegura que la crisis del Órgano Judicial es por “unos cuantos jueces” que supuestamente no son probos y serían herencia de la gestión de Romer...",
-   "fecha": "2026-12-22T15:55:01.555883+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/fmi-desembolsa-a-bolivia-us-2072-millones-y-las-reservas-liquidas-suben-a-us-1232-millones-destaca-el-bcb-FH25667983",
-   "titulo": "FMI desembolsa a Bolivia $us 207,2 millones y las reservas líquidas suben a $us 1.232 millones, destaca el BCB",
-   "resumen": "En total, al 21 de diciembre de 2026, las Reservas Internacionales (RI), incluyendo el oro, llegan a $us 4.126,1 millones, precisó el BCB",
-   "fecha": "2026-12-22T15:55:01.555883+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/emergencia-en-sorata-riada-se-lleva-viviendas-y-se-reportan-dos-desaparecidos-urgen-ayuda-PH25667668",
-   "titulo": "Emergencia en Sorata: Riada se lleva viviendas y se reportan dos desaparecidos; urgen ayuda",
-   "resumen": "Dos hombres fueron reportados como desaparecidos, se presume que con mineros. Una brigada de búsqueda y auxilio se desplaza a la zona, explicó el director na...",
-   "fecha": "2026-12-22T15:55:01.555883+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/envian-a-la-carcel-a-exconcejal-vinculado-con-sicariatos-y-organizacion-criminal-en-san-matias-JH25668670",
-   "titulo": "Envían a la cárcel a exconcejal vinculado con sicariatos y organización criminal en San Matías",
-   "resumen": "Vargas Pesoa fue aprehendido durante unos operativos realizados en el municipio fronterizo, las autoridades señalaron que estaba siendo buscado por varios de...",
-   "fecha": "2026-12-22T15:55:01.555883+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/diez-nueve-y-ocho-anos-de-prision-a-tres-principales-acusados-por-muerte-de-maradona-en-argentina-JH25669536",
-   "titulo": "Diez, nueve y ocho años de prisión a tres principales acusados por muerte de Maradona en Argentina",
-   "resumen": "Los tres médicos fueron hallados culpables de homicidio simple con dolo eventual, por actuar a sabiendas de que podían ocasionar la muerte del astro del fútb...",
-   "fecha": "2026-12-22T15:55:01.555883+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/responsabilidad-y-desafios-de-los-nuevos-liderazgos-GH25666891",
-   "titulo": "Responsabilidad y desafíos de los nuevos liderazgos",
-   "resumen": "",
-   "fecha": "2026-12-22T15:55:01.555883+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/pavo-jamon-o-costilla-de-res-cuanto-cuesta-aproximadamente-cada-opcion-para-la-cena-de-navidad-en-eeuu/",
-   "titulo": "Pavo, jamón o costilla de res: cuánto cuesta aproximadamente cada opción para la cena de Navidad en EEUU",
-   "resumen": "Un estudio de la Universidad Estatal de Ohio comparó el presupuesto necesario para servir un menú familiar de ocho personas con distintas proteínas",
-   "fecha": "2026-12-22T15:52:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/turbion-golpea-mapiri-destruye-puente-merke-deja-municipio-aislado-afecta-10-familias/202612221148571000851.html",
-   "titulo": "Turbión golpea Mapiri: destruye el puente Merke, deja al municipio aislado y afecta a 10 familias",
-   "resumen": "Al menos 10 familias sufrieron el ingreso de lodo a sus viviendas y varias comunidades quedaron sin acceso por carretera tras el colapso del puente.",
-   "fecha": "2026-12-22T15:48:57+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/consejo-magistratura-advierte-sanciones-posibles-destituciones-jueces-anez-gutierrez_1797954529",
-   "titulo": "Consejo de la Magistratura advierte con sanciones y posibles destituciones a los jueces Áñez y Gutiérrez",
-   "resumen": "Manuel Baptista explicó que tres faltas graves pueden derivar en un proceso por falta gravísima y eventualmente en la destitución de los administradores de justicia.",
-   "fecha": "2026-12-22T15:48:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/fmi-realiza-segundo-desembolso-us-207-2-millones-bcb-divisas-aumentan-us-1-232-3-millones_1797954526",
-   "titulo": "FMI realiza segundo desembolso de $us 207,2 millones al BCB y las divisas aumentan en $us 1.232,3 millones",
-   "resumen": "De acuerdo al Banco Central de Bolivia, al 21 de diciembre de 2026, las Reservas Internacionales (RI), incluyendo el oro, llegan a $us 4.126,1 millones, un nivel que, según la identidad fortalece la estabilidad de la economía nacional",
-   "fecha": "2026-12-22T15:48:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/organo-judicial-advierte-que-la-independencia-judicial-no-implica-impunidad-para-jueces-y-niega-presiones/?utm_source=rss&utm_medium=rss&utm_campaign=organo-judicial-advierte-que-la-independencia-judicial-no-implica-impunidad-para-jueces-y-niega-presiones",
-   "titulo": "Órgano Judicial advierte que la independencia judicial no implica impunidad para jueces y niega presiones",
-   "resumen": "Las principales autoridades del Órgano Judicial se pronunciaron este martes respecto a la independencia judicial y los últimos casos de aprehensiones a jueces por sus respectivas sentencias judiciales en casos… The post Órgano Judicial advierte que la independencia judicial no implica impunidad para jueces y niega presiones first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T15:46:57+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/fundacion-milenio-falta-credito-mercados-burocracia-frena-crecimiento-pequenas-empresas_1797954405",
-   "titulo": "Fundación Milenio: falta de crédito, mercados y burocracia frena el crecimiento de las pequeñas empresas",
-   "resumen": "Henry Oporto, presidente de la organización advierte que gran parte de las unidades productivas permanece estancada en la informalidad y propone nueve reformas para facilitar su acceso a clientes, financiamiento y trámites. El estudio también identifica avances en el desempeño de empresas que operan en Bolivia.",
-   "fecha": "2026-12-22T15:46:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/detuvieron-al-bibliotecario-de-la-universidad-brown-por-33-cargos-de-delitos-sexuales-contra-una-nina-en-florida/",
-   "titulo": "Detuvieron al bibliotecario de la Universidad Brown por 33 cargos de delitos sexuales contra una niña en Florida",
-   "resumen": "Micah David Saxton, académico con doctorado en teología, quedó arrestado en Rhode Island y trasladado a Putnam County, donde enfrenta acusaciones que incluyen abuso agravado, material obsceno y manipulación online",
-   "fecha": "2026-12-22T15:45:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261222/fmi-desembolsa-bolivia-us-2072-millones-reservas-liquidas-suben-us-1232",
-   "titulo": "FMI desembolsa a Bolivia $us 207,2 millones y las reservas líquidas suben a $us 1.232 millones",
-   "resumen": "El Banco Central de Bolivia informó que este lunes 21 de diciembre de 2026 recibió el segundo desembolso del Fondo Monetario Internacional (FMI) del financiamiento global de $us 1.900 millones, según un reporte de Unitel. Se trata de un depósito de $us 207,2 millones, “correspondiente al primer tramo del préstamo otorgado en el marco del Servicio Ampliado de ese organismo internacional”, con lo cual las reservas líquidas suben a $us 1.232…",
-   "fecha": "2026-12-22T15:41:04+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/reportan-un-muerto-y-desaparecidos-por-las-inundaciones-en-el-norte-de-la-paz/",
-   "titulo": "Reportan un muerto y desaparecidos por las inundaciones en el norte de La Paz",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Las intensas precipitaciones en el norte del departamento de La Paz, entre la noche del lunes y la madrugada de este martes dejaron el primer fallecido y personas desaparecidas. “De acuerdo con el testimonio de algunos pobladores, ya encontraron un cadáver y hay personas desaparecidas”, reportó […] La entrada Reportan un muerto y desaparecidos por las inundaciones en el norte de La Paz se publicó primero…",
-   "fecha": "2026-12-22T15:38:21+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/sorata-en-emergencia-riada-arrastra-puentes-y-deja-a-pobladores-incomunicados/",
-   "titulo": "Sorata en emergencia: riada arrastra puentes y deja a pobladores incomunicados",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Una dirigente del municipio Sorata, del departamento de La Paz, reportó este martes que producto de una riada la noche del lunes que se llevó puentes, dañó antenas, entre otros, la zona se encuentra incomunicada, con personas desaparecidas y atrapadas. “En el sector anoche ha pasado […] La entrada Sorata en emergencia: riada arrastra puentes y deja a pobladores incomunicados se publicó primero en ABI .",
-   "fecha": "2026-12-22T15:37:50+00:00",
-   "medio": "ABI"
   }
  ]
 }
