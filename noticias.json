@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:45:57.918687+00:00",
+ "actualizado": "2026-12-23T22:47:21.905442+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,164 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/departamento-de-justicia-de-eeuu-se-reunio-con-el-gobierno-de-bolivia-para-abordar-cuatro-ejes-clave-FA25706535",
+   "titulo": "Departamento de Justicia de EEUU se reunió con el Gobierno de Bolivia para abordar cuatro ejes clave",
+   "resumen": "Según el reporte, el encuentro se da por primera vez en más de una década y contó con la participación de los viceministros bolivianos Peter Maldonado y Dori...",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/dictan-60-dias-de-detencion-preventiva-para-el-juez-franz-alvaro-gutierrez-KA25707085",
+   "titulo": "Dictan 60 días de detención preventiva para el juez Franz Álvaro Gutiérrez",
+   "resumen": "El juez es investigado por los presuntos delitos de prevaricato, consorcio de jueces y tráfico de influencias",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/estamos-desesperados-familiares-aguardan-el-rescate-de-los-mineros-atrapados-en-sorata-LA25706683",
+   "titulo": "“Estamos desesperados”: familiares aguardan el rescate de los mineros atrapados en Sorata",
+   "resumen": "Familiares esperan noticias de sus seres queridos, quienes quedaron atrapados tras una riada en el centro minero de Sorata. Entre lágrimas y desesperación, p...",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/50-50-gobierno-reporta-el-desembolso-bs-211-millones-a-las-gobernaciones-AA25707160",
+   "titulo": "50-50: Gobierno reporta el desembolso Bs 211 millones a las gobernaciones",
+   "resumen": "Tras la promulgación de la Ley de Transferencia Excepcional de Recursos, el Ministerio de Economía informó que se efectuó la transferencia por concepto de de...",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/juez-gutierrez-es-trasladado-a-una-clinica-tras-descompensarse-al-conocer-su-detencion-preventiva-DA25707361",
+   "titulo": "Juez Gutiérrez es trasladado a una clínica tras descompensarse al conocer su detención preventiva",
+   "resumen": "Tras una audiencia de medidas cautelares, la autoridad jurisdiccional determinó la detención preventiva por 60 días para el juez Gutiérrez",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/policia-reporta-el-rescate-de-ocho-cuerpos-arrastrados-por-rio-en-sorata-tras-inundaciones-en-norte-paceno-DA25706665",
+   "titulo": "Policía reporta el rescate de ocho cuerpos arrastrados por río en Sorata tras inundaciones en norte paceño",
+   "resumen": "En tanto, la Policía prioriza el rescate de los más de 30 trabajadores atrapados en una mina a causa de la riada",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/combustibles-ypfb-proyecta-dos-plantas-con-capacidad-total-de-200-millones-de-litros-para-santa-cruz-y-la-paz-MA25705696",
+   "titulo": "Combustibles: YPFB proyecta dos plantas con capacidad total de 200 millones de litros para Santa Cruz y La Paz",
+   "resumen": "El presidente de la petrolera estatal anunció un nuevo modelo de reactivación de las refinerías y también la instalación de 16 laboratorios para fortalecer e...",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/fiscalia-mexicana-da-marcha-atras-tras-polemica-por-detener-a-escritor-de-libros-de-vampiros-IA25707690",
+   "titulo": "Fiscalía mexicana da marcha atrás tras polémica por detener a escritor de libros de vampiros",
+   "resumen": "Sergio Jesús Rodríguez Méndez fue acusado de apología del delito por una novela que presuntamente inspiró un feminicidio",
+   "fecha": "2026-12-23T22:47:21.905442+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/dirigente-obrero-pide-subir-el-salario-m%C3%ADnimo-m%C3%A1s-de-bs-8000",
+   "titulo": "Dirigente obrero pide subir el salario mínimo a más de Bs 8.000",
+   "resumen": "El dirigente de la Central Obrera Departamental (COD) de La Paz, Cecilio Gonzales, planteó que el salario mínimo nacional debería superar los 8.000 bolivianos, debido al incremento de los precios de los productos de primera necesidad y la pérdida del poder adquisitivo de los trabajadores. Gonzales sostuvo que el costo de la canasta familiar se ha elevado considerablemente y que los ingresos actuales ya no permiten a las familias cubrir sus…",
+   "fecha": "2026-12-23T22:46:43+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/viceministros-de-gobierno-estan-en-eeuu-y-el-evismo-teme-se-busque-aprehenden-a-evo-antes-de-fin-de-ano/?utm_source=rss&utm_medium=rss&utm_campaign=viceministros-de-gobierno-estan-en-eeuu-y-el-evismo-teme-se-busque-aprehenden-a-evo-antes-de-fin-de-ano",
+   "titulo": "Viceministros de Gobierno están en EEUU y el evismo teme se busque aprehenden a Evo antes de fin de año",
+   "resumen": "Los viceministros de Régimen Interior y de Lucha Integral Contra el Narcotráfico, Peter Maldonado y Dorian Badani, respectivamente, se encuentran en Estados Unidos y sostuvieron una reunión con la División… The post Viceministros de Gobierno están en EEUU y el evismo teme se busque aprehenden a Evo antes de fin de año first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T22:40:01+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-juez-de-florida-mantuvo-la-fecha-del-nuevo-juicio-contra-el-rapero-ynw-melly-y-rechazo-dejarlo-en-libertad/",
+   "titulo": "Un juez de Florida mantuvo la fecha del nuevo juicio contra el rapero YNW Melly y rechazó dejarlo en libertad",
+   "resumen": "Audiencia continuará 6 enero pese a recurso fiscal sobre evidencias digitales excluidas; artista permanece detenido tras casi ocho años, sin condena ni resolución definitiva alguna",
+   "fecha": "2026-12-23T22:39:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/dictan-60-dias-de-detencion-preventiva-en-palmasola-para-el-juez-alvaro-gutierrez/",
+   "titulo": "Dictan 60 días de detención preventiva en Palmasola para el juez Álvaro Gutiérrez",
+   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI).– El Juzgado Sexto de Instrucción Penal y Anticorrupción de Santa Cruz ordenó este miércoles la detención preventiva del juez Álvaro Gutiérrez en la cárcel de Palmasola por el lapso de 60 días dentro de un proceso por los delitos de tráfico de influencias, consorcio y prevaricato. Momentos […] La entrada Dictan 60 días de detención preventiva en Palmasola para el juez Álvaro Gutiérrez se publicó primero…",
+   "fecha": "2026-12-23T22:36:38+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/cristiano-ronaldo-conquista-supercopa-arabia-queda-ocho-goles-1-000_1798065111",
+   "titulo": "Cristiano Ronaldo conquista la Supercopa de Arabia y queda a ocho goles de los 1.000",
+   "resumen": "El portugués marcó de penal en la victoria de Al Nassr por 3-1 ante Al Ahli y alcanzó los 992 tantos en su carrera profesional.",
+   "fecha": "2026-12-23T22:31:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/viceministro-maldonado-reune-departamento-justicia-eeuu_1798065027",
+   "titulo": "El viceministro Maldonado se reúne con el Departamento de Justicia de EEUU",
+   "resumen": "La División Penal recibió en la sede central del Departamento de Justicia a una delegación de alto nivel del Ministerio del Interior de Bolivia",
+   "fecha": "2026-12-23T22:30:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-a-aramayo-la-prensa-no-esta-para-aplaudir-al-gobierno-ni-para-encubrir-sus-errores/?utm_source=rss&utm_medium=rss&utm_campaign=lara-a-aramayo-la-prensa-no-esta-para-aplaudir-al-gobierno-ni-para-encubrir-sus-errores",
+   "titulo": "Lara a Aramayo: “La prensa no está para aplaudir al Gobierno ni para encubrir sus errores”",
+   "resumen": "A través de un comunicado difundido en las cuentas de la Vicepresidencia, el vicepresidente del Estado, Edmand Lara, mandó un mensaje directo al ministro de la Presidencia, Fernando Aramayo, y… The post Lara a Aramayo: “La prensa no está para aplaudir al Gobierno ni para encubrir sus errores” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T22:17:23+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-corte-suprema-de-florida-confirmo-las-dos-condenas-a-muerte-de-peter-avsenew-por-el-doble-crimen-en-wilton-manors/",
+   "titulo": "La Corte Suprema de Florida confirmó las dos condenas a muerte de Peter Avsenew por el doble crimen en Wilton Manors",
+   "resumen": "El tribunal rechazó los once argumentos que el asesino presentó para anular los veredictos y ratificó las penas impuestas en diciembre de 2023",
+   "fecha": "2026-12-23T22:16:32+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-defensa-de-lindsay-clancy-busca-impedir-una-nueva-evaluacion-psiquiatrica-antes-del-juicio/",
+   "titulo": "La defensa de Lindsay Clancy busca impedir una nueva evaluación psiquiátrica antes del juicio",
+   "resumen": "El abogado Kevin Reddington sostiene que tres peritos estatales ya examinaron a la acusada durante varios días y que no existen cambios de circunstancias que justifiquen un nuevo contacto personal",
+   "fecha": "2026-12-23T22:11:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/la-paz-buzos-ingresan-a-la-mina-en-sorata-para-rescatar-a-los-mineros-atrapados/",
+   "titulo": "La Paz: Buzos ingresan a la mina en Sorata para rescatar a los mineros atrapados",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– Cuatro buzos de la Armada Boliviana ingresaron la tarde de este miércoles al interior de la mina en Sorata, ubicado en el norte de La Paz, para participar en el rescate de al menos 34 mineros atrapados. El equipo está integrado por el comandante en jefe de […] La entrada La Paz: Buzos ingresan a la mina en Sorata para rescatar a los mineros atrapados se publicó primero en ABI .",
+   "fecha": "2026-12-23T22:08:57+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/tesla-entrego-su-primer-cybercab-a-un-cliente-privado-mientras-estados-unidos-investiga-si-el-robotaxi-cumple-las-normas-de-seguridad/",
+   "titulo": "Tesla entregó su primer Cybercab a un cliente privado mientras Estados Unidos investiga si el robotaxi cumple las normas de seguridad",
+   "resumen": "La operación marca la expansión comercial de la compañía fuera de su flota propia, aunque los dueños solo podrán circular por zonas autorizadas, bajo condiciones específicas",
+   "fecha": "2026-12-23T21:56:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/cuatro-buzos-descienden-buscar-mineros-atapados",
+   "titulo": "Cuatro buzos descienden a buscar a los mineros atapados",
+   "resumen": "Cuatro buzos de la Armada Boliviana ingresaron al interior de la mina en Sorata para participar en el rescate de al menos 34 mineros atrapados, informa una nota de prensa del Ministerio de Defensa. El equipo está encabezado por el comandante en jefe de las Fuerzas Armadas, vicealmirante Ernesto Adalid Alfaro Palma. Antes de ingresar, el jefe militar instruyó a los buzos avanzar siguiendo la guía y la manguera de suministro de aire, debido a que…",
+   "fecha": "2026-12-23T21:55:35+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/karla-i-proclamada-reina-carnaval-montero_1798062765",
+   "titulo": "Karla I es proclamada como reina del Carnaval de Montero",
+   "resumen": "La comparsa Fastidiosos, coronadores del Carnaval de Montero, fueron los encargados de presentar a la nueva Reina en el centro de eventos Bora Bora",
+   "fecha": "2026-12-23T21:52:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/juez-alvaro-gutierrez-desmaya-conocer-fue-enviado-palmasola_1798062478",
+   "titulo": "Juez Álvaro Gutiérrez se desmaya tras conocer que fue enviado a Palmasola",
+   "resumen": "Durante la audiencia, el juez ejerció su defensa material durante aproximadamente 20 minutos y calificó de “absolutamente político” el proceso en su contra",
+   "fecha": "2026-12-23T21:47:58+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/buzos-ingresan-al-centro-minero-de-sorata-para-rescatar-a-mas-de-30-trabajadores-atrapados-BA25705361",
    "titulo": "Buzos ingresan al centro minero de Sorata para rescatar a más de 30 trabajadores atrapados",
@@ -64,11 +218,46 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/para-ellas/antes-comilona-disfrutemos-fiestas-culpa_1798061705",
+   "titulo": "Antes de la comilona: ¡disfrutemos las fiestas sin culpa!",
+   "resumen": "Diciembre es uno de los meses más esperados del año. Llegan las reuniones familiares, los encuentros con amigos, las cenas, los brindis y esas comidas especiales que forman parte de nuestras tradiciones.",
+   "fecha": "2026-12-23T21:35:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/estara-clima-nochebuena-navidad_1798061330",
+   "titulo": "¿Cómo estará el clima para la Nochebuena y la Navidad?",
+   "resumen": "Las altas temperaturas se mantendrán en la ciudad capital y el resto del departamento. Se prevé sensaciones térmicas de hasta 41°C",
+   "fecha": "2026-12-23T21:28:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/sugerencia-nochebuena-sour-frutos-rojos_1798061205",
+   "titulo": "Sugerencia para Nochebuena: sour de frutos rojos",
+   "resumen": "Esta producción culinaria del chef Fernando Catalán, junto al equipo de Gastronomía de la UDI, trae recetas de platos tradicionales y los clásicos dulces para cerrar la noche más esperada disfrutando la cercanía familiar",
+   "fecha": "2026-12-23T21:26:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/paz-promulga-ley-financiamiento-climatico",
+   "titulo": "Paz promulga la Ley de Financiamiento Climático",
+   "resumen": "El presidente Rodrigo Paz promulgó, este miércoles en Santa Cruz de la Sierra, la Ley Marco de Regulación y Articulación del Financiamiento Climático y de Biodiversidad, y aseguró que la adhesión a esta normativa es voluntaria. “Nadie está obligado a participar. La decisión es libre y así debe mantenerse”, escribió el mandatario en su cuenta de la red social X, donde informó sobre la promulgación efectuada en la sede de la Confederación de…",
+   "fecha": "2026-12-23T21:23:34+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/todo-politico-juez-alvaro-gutierrez-cuestiona-proceso-audiencia-cautelar_1798060941",
    "titulo": "“Todo es político”, juez Álvaro Gutiérrez cuestiona el proceso en su audiencia cautelar",
    "resumen": "El Ministerio Público solicitó 180 días de detención preventiva en la cárcel de Palmasola, mientras que su abogado defensor, Jerjes Justiniano Atala, pidió que se disponga su libertad",
    "fecha": "2026-12-23T21:22:21+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/presidente-paz-pide-unidad-nacional-mientras-continua-rescate-34-mineros",
+   "titulo": "Presidente Paz pide unidad nacional mientras continúa el rescate a 34 mineros en Sorata",
+   "resumen": "El presidente Rodrigo Paz Pereira envió este miércoles un mensaje de solidaridad y aliento a los 34 trabajadores que permanecen atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, así como a las familias afectadas por los desastres naturales en el norte del departamento de La Paz.",
+   "fecha": "2026-12-23T21:14:16+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/paz-promulga-la-ley-de-regulacion-y-articulacion-del-financiamiento-climatico-y-de-biodiversidad/",
@@ -141,6 +330,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261223/hay-54-muertos-avalancha-lodo-puno-peru",
+   "titulo": "Hay 54 muertos por avalancha de lodo en Puno, Perú",
+   "resumen": "La cifra de muertes por la avalancha de lodo y piedras en una carretera de Puno, sureste del Perú, subió a 54, en un desastre ocasionado por intensas lluvias vinculadas al fenómeno climático de El Niño, según un nuevo balance de autoridades este miércoles, después de que ayer se cifrara inicialmente en 23 el número de víctimas mortales. En la mañana se elevó la cifra a 34. El jefe del Centro de Operaciones de Emergencia Regional (COER) de Puno,…",
+   "fecha": "2026-12-23T20:47:05+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://oxigeno.bo/no-es-guerra-contra-la-libertad-de-expresion-abogado-de-justiniano-justifica-la-accion-judicial-de-contra-medios-de-prensa/?utm_source=rss&utm_medium=rss&utm_campaign=no-es-guerra-contra-la-libertad-de-expresion-abogado-de-justiniano-justifica-la-accion-judicial-de-contra-medios-de-prensa",
    "titulo": "“No es guerra contra la libertad de expresión”: Abogado de Justiniano justifica la acción judicial de contra medios de prensa",
    "resumen": "En el inicio de la audiencia por la denuncia presentada por Diego Andrés Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, en contra de tres medios de comunicación,… The post “No es guerra contra la libertad de expresión”: Abogado de Justiniano justifica la acción judicial de contra medios de prensa first appeared on Oxígeno Digital .",
@@ -160,6 +356,13 @@
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– El Ministerio de Economía y Finanzas Públicas (MEFP), a través del Tesoro General de la Nación (TGN), efectuó este martes la transferencia de Bs 211.062.184 a los nueve gobiernos autónomos departamentales del país. La transferencia se concretó en cumplimiento de los compromisos asumidos por el Gobierno del […] La entrada Gobierno cumple con las regiones y transfiere más de Bs 211 millones a las…",
    "fecha": "2026-12-23T20:35:25+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/regalo-hermoso-saber-alguien-penso-vos_1798057953",
+   "titulo": "El regalo más hermoso es saber que alguien pensó en vos",
+   "resumen": "Hay presentes que se quedan para siempre en el corazón. Esta Navidad celebremos la maravillosa capacidad que tenemos de hacer sentir amado a alguien",
+   "fecha": "2026-12-23T20:32:33+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/pando-proyecta-mas-comercio-y-oportunidades-economicas-con-la-apertura-del-paso-fronterizo-extrema-san-lorenzo/",
@@ -208,6 +411,13 @@
    "titulo": "Sorata: buzos ingresan a la mina para rescatar a más de 30 trabajadores atrapados",
    "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó el arribo del personal y los suministros. “Ya llegaron cuatro buzos con todos sus equipos, un par de bidones de 60 litros de diésel y algunos víveres también”, detalló",
    "fecha": "2026-12-23T20:12:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/manos-creativas-llenan-magia-navidad_1798056373",
+   "titulo": "Manos creativas que llenan de magia la Navidad",
+   "resumen": "La creatividad y el entusiasmo por las manualidades impulsan a dos emprendedoras, que encontraron en los detalles hechos a mano una oportunidad para compartir su talento y generar ingresos",
+   "fecha": "2026-12-23T20:06:13+00:00",
    "medio": "El Deber"
   },
   {
@@ -456,6 +666,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cine/20261223/ultimo-mito-hollywood-10-peliculas-imprescindibles-entender-legado-clint",
+   "titulo": "El último mito de Hollywood: 10 películas imprescindibles para entender el legado de Clint Eastwood",
+   "resumen": "Tras su fallecimiento a los 96 años, repasamos una filmografía irrepetible. De pistolero taciturno en el desierto de Almería a cineasta crepuscular premiado por la Academia, estas diez obras resumen más de seis décadas de historia del cine. Pocas figuras en la historia de Hollywood han logrado transitar con tanta naturalidad, y autoridad, entre el estatus de estrella de masas y el de autor respetado por la crítica. Clint Eastwood (1930–2026) no…",
+   "fecha": "2026-12-23T18:37:06+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/nueva-jersey-declara-el-estado-de-emergencia-por-tormentas-previstas-durante-la-vispera-de-navidad/",
    "titulo": "Nueva Jersey declara el estado de emergencia por tormentas previstas durante la víspera de Navidad",
    "resumen": "La medida entra en vigor a las 22:00 del 23 de diciembre y habilita evacuaciones, cambios en la circulación y el uso de recursos estatales ante el pronóstico de lluvias, vientos e inundaciones",
@@ -482,6 +699,13 @@
    "resumen": "El ministro de Producción Sostenible, Oscar Mario Justiniano, a través de sus cuentas en las redes sociales, intentó justificar la acción judicial iniciada por su hermano en contra de tres… The post Ministro busca justificar la acción judicial de su hermano contra tres medios con tendencioso recorte de declaraciones first appeared on Oxígeno Digital .",
    "fecha": "2026-12-23T18:04:20+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/ministro-aramayo-captura-evo-tiene-que-hacerse-se-hara",
+   "titulo": "Ministro Aramayo sobre la captura de Evo: \"Tiene que hacerse y se hará\"",
+   "resumen": "Fernando Aramayo, ministro de la Presidencia, ratificó que el se buscará ejecutar la orden de aprehensión contra el expresidente Evo Morales. La autoridad afirmó que se realizaron varios análisis sobre las circunstancias en las que se podría llevar adelante la acción y sostuvo que se hará con “responsabilidad”.",
+   "fecha": "2026-12-23T17:59:27+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/aprehenden-a-la-jueza-carla-lorena-anez-tras-presentarse-en-la-fiscalia-GI25693757",
@@ -526,6 +750,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/santa-cruz-aprehenden-jueza-carla-anez-luego-presentarse-fiscalia",
+   "titulo": "Santa Cruz: aprehenden a la jueza Carla Añez luego de presentarse en la Fiscalía",
+   "resumen": "Este miércoles, la jueza Carla Añez fue aprehendida cuando se presentaba ante la Fiscalía Departamental de Santa Cruz, informó la fiscal Rose María Barrientos. Añez no se presentó este martes a declarar por el delito de consorcio y tráfico de influencias en la Fiscalía Anticorrupción de Santa Cruz. El 19 de diciembre, la Fiscalía cruceña emitió una nueva orden de aprehensión por tráfico de influencias y consorcio, en el caso que también…",
+   "fecha": "2026-12-23T17:51:42+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-vuelo-de-united-que-iba-de-amsterdam-a-houston-solto-combustible-sobre-el-atlantico-y-aterrizo-en-irlanda-por-una-falla-mecanica/",
    "titulo": "Un vuelo de United que iba de Ámsterdam a Houston soltó combustible sobre el Atlántico y aterrizó en Irlanda por una falla mecánica",
    "resumen": "El Boeing 767 desvió su ruta tras dos horas, llegó sin incidentes a Dublín con 208 ocupantes y canceló el servicio previsto hacia Texas para la jornada posterior",
@@ -538,6 +769,13 @@
    "resumen": "El acto contó con la participación de los representantes de la CIDOB y autoridades nacionales. Lino Illimuri, presidente de esta instancia, pidió que sean parte de la construcción del marco normativo",
    "fecha": "2026-12-23T17:40:50+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/aguanten-aguanten-ya-estamos-ahi-cerca-ministro-justiniano-se-comunica",
+   "titulo": "\"Aguanten, aguanten, ya estamos ahí cerca\": Ministro Justiniano se comunica con mineros atrapados",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, se comunica con los mineros atrapados dentro de la mina San Lorenzo de Luriacani, en Sorata, y les pide que aguanten, que ya los rescatarán. \"Aguanten, aguanten, que ya estamos ahí cerca. Fuerza, fuerza por Bolivia, por la patria\", dijo Justiniano por la tubería que llega a los mineros. Los más de 30 mineros llevan más de 30 horas bajo tierra, sin acceso a agua ni alimentos. Algunos presentan debilidad…",
+   "fecha": "2026-12-23T17:40:24+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/rutas-estan-transitables-santa-cruz-viajar-feriado-navidad_1798047445",
@@ -3275,244 +3513,6 @@
    "resumen": "El 3 de septiembre, el director de la Autoridad Jurisdiccional Administrativa Minera (AJAM), José Sanabria, informó que el 80% de la minería nacional opera al margen de la legalidad. El investigador del Centro de Estudios para el Desarrollo Laboral y Agrario (CEDLA) Alfredo Zaconeta señaló que la falta de licencias, titularidad de áreas y registros, además de las asociaciones con capitales privados, dificulta identificar y fiscalizar las…",
    "fecha": "2026-12-22T18:28:14+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/peru-ve-paso-fronterizo-extrema-san-lorenzo-inicio-nueva-etapa-integracion-bolivia_1797963381",
-   "titulo": "Perú ve el paso fronterizo Extrema-San Lorenzo como el inicio de una nueva etapa de integración con Bolivia",
-   "resumen": "El canciller planteó profundizar la cooperación en otros pasos fronterizos, como Desaguadero y Colpa-Tacna, y destacó que ese módulo permitirá ampliar las oportunidades comerciales. También recordó que su país facilitó el tránsito de cisternas de combustible hacia territorio boliviano durante la crisis de abastecimiento.",
-   "fecha": "2026-12-22T18:16:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/tenis-cruceno-reconocio-figuras-destacadas-temporada-2026_1797963363",
-   "titulo": "El tenis cruceño reconoció a sus figuras más destacadas de la temporada 2026",
-   "resumen": "Un total de 36 deportistas fueron distinguidos por sus actuaciones a nivel departamental, nacional e internacional. La ceremonia se realizó el lunes en el Club de Tenis Santa Cruz, en un acto organizado por la Asociación Departamental de Tenis, con el respaldo de la Federación Boliviana de Tenis.",
-   "fecha": "2026-12-22T18:16:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/tras-cinco-anos-de-campanas-de-limpieza-activistas-piden-restaurar-el-lago-uru-uru-desde-la-raiz/",
-   "titulo": "Tras cinco años de campañas de limpieza, activistas piden restaurar el lago Uru Uru desde la raíz",
-   "resumen": "Oruro, 22 de diciembre de 2026 (ABI).- El plástico y otros residuos continúan asfixiando al lago Uru Uru, en Oruro, pese a cinco años de campañas para retirar la basura de sus orillas. Ante la persistencia de la contaminación, activistas ambientales plantean restaurar el lago desde la raíz, con educación ambiental y plantación de totoras […] La entrada Tras cinco años de campañas de limpieza, activistas piden restaurar el lago Uru Uru desde la…",
-   "fecha": "2026-12-22T18:09:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/murillo-se-zafa-treintena-procesos-mantiene-cinco-activos-su-abogado",
-   "titulo": "Murillo se zafa de una treintena de procesos y mantiene cinco activos, según su abogado",
-   "resumen": "El exministro de Gobierno, Arturo Murillo, logró desvincularse de alrededor de 30 procesos penales de los más de 35 que se iniciaron en su contra y actualmente enfrenta cinco causas judiciales, dos de ellas con sentencia no ejecutoriada, informó su abogado defensor, Giovanni Machicao. El jurista explicó que varios de los procesos fueron rechazados o concluyeron con sobreseimiento debido a que no contaban con suficientes elementos jurídicos para…",
-   "fecha": "2026-12-22T18:07:06+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/inauguran-el-modulo-temporal-fronterizo-extrema-san-lorenzo/",
-   "titulo": "Inauguran el Módulo Temporal Fronterizo Extrema–San Lorenzo",
-   "resumen": "Pando, 22 de diciembre de 2026 (ABI). – Inauguración y puesta en funcionamiento del Módulo Temporal Fronterizo Extrema–San Lorenzo, un paso importante para fortalecer la integración entre Bolivia y Perú y avanzar hacia la conexión del Atlántico con el Pacífico. Fotos Min Presidencia y Defensa Fotos Min Presidencia y Defensa La entrada Inauguran el Módulo Temporal Fronterizo Extrema–San Lorenzo se publicó primero en ABI .",
-   "fecha": "2026-12-22T18:00:30+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/murillo-libra-treintena-procesos-mantiene-cinco-activos-abogado/202612221357561000863.html",
-   "titulo": "Murillo se libra de una treintena de procesos y mantiene cinco activos, según su abogado",
-   "resumen": "El exministro de Gobierno, Arturo Murillo, logró desvincularse de alrededor de 30 procesos penales de los más de 35 que se iniciaron en su contra y actualmente enfrenta cinco causas judiciales, dos de ellas con sentencia no ejecutoriada, informó...",
-   "fecha": "2026-12-22T17:57:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/viajes-de-navidad-en-eeuu-podrian-complicarse-por-una-tormenta-invernal-que-zonas-estan-bajo-alerta/",
-   "titulo": "Viajes de Navidad en EEUU podrían complicarse por una tormenta invernal: qué zonas están bajo alerta",
-   "resumen": "El pronóstico contempla nevadas, precipitaciones intensas y ráfagas de viento en distintas regiones durante uno de los períodos de mayor movilidad del año",
-   "fecha": "2026-12-22T17:56:29+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/la-fiscalia-dice-que-el-caso-de-la-gasolina-basura-esta-en-etapa-preliminar-y-anuncia-citacion-para-akly-HG25670601",
-   "titulo": "La Fiscalía dice que el caso de la “gasolina basura” está en etapa preliminar y anuncia citación para Akly",
-   "resumen": "Para la diputada de la alianza Libre, Lissa Claros, denunciante de este caso, “lamentablemente, hay una complicidad silenciosa que lo que pretende hacer todo...",
-   "fecha": "2026-12-22T17:50:33.264084+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/habilitan-la-ruta-nueva-cochabamba-santa-cruz-tras-deslizamiento-que-impedia-la-circulacion-NG25672618",
-   "titulo": "Habilitan la ruta nueva Cochabamba – Santa Cruz tras deslizamiento que impedía la circulación",
-   "resumen": "El derrumbe se produjo en el tramo Locotal – Villa Tunari a consecuencia de las constantes lluvias que caen en la región del trópico. Personal de la ABC trab...",
-   "fecha": "2026-12-22T17:50:33.264084+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/el-tps-de-unos-600000-venezolanos-sigue-en-suspenso-que-resolvio-el-noveno-circuito-y-que-debe-decidir-ahora-la-corte-suprema/",
-   "titulo": "El TPS de unos 600.000 venezolanos sigue en suspenso: qué resolvió el Noveno Circuito y qué debe decidir ahora la Corte Suprema",
-   "resumen": "Una disputa judicial mantiene intactos estatus migratorio, permisos laborales; magistrados evalúan si respaldan o bloquean medida gubernamental provisional durante revisión extraordinaria pendiente sobre derechos, trámites, empleo",
-   "fecha": "2026-12-22T17:49:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/mapiri-tipuani-emergencia-inundaciones-hay-450-familias-afectadas-comunidades-aisladas_1797961396",
-   "titulo": "Mapiri y Tipuani bajo emergencia por inundaciones: hay 450 familias afectadas y comunidades aisladas",
-   "resumen": "La Paz está en emergencia. En Tipuani se reportan 450 familias damnificadas y cuatro comunidades aisladas. En Mapiri, varias familias fueron evacuadas tras el desborde del río Merke.",
-   "fecha": "2026-12-22T17:43:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/el-interamerican-institute-for-democracy-anuncio-a-los-ganadores-de-los-premios-a-la-libertad-y-democracia-2026/",
-   "titulo": "El Interamerican Institute for Democracy anunció a los ganadores de los Premios a la Libertad y Democracia 2026",
-   "resumen": "La decisión unánime del directorio, tomada el 17 de diciembre de 2026, también incluyó a periodistas y figuras públicas de varios países americanos, según el comunicado difundido por el instituto",
-   "fecha": "2026-12-22T17:37:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/jueza-anez-no-se-presenta-declarar-delito-consorcio-trafico",
-   "titulo": "Jueza Añez no se presenta a declarar por el delito de consorcio y tráfico de influencias",
-   "resumen": "La jueza Carla Lorena Añez no se presentó a declarar por el delito de consorcio y tráfico de influencias, prevista este martes en la Fiscalía Anticorrupción de Santa Cruz. El 19 de diciembre, la Fiscalía cruceña emitió una nueva orden de aprehensión por tráfico de influencias y consorcio, en el caso que también involucra al juez Álvaro Gutiérrez. La jueza fue aprehendida el pasado 17 de diciembre por presunto prevaricato e incumplimiento de…",
-   "fecha": "2026-12-22T17:29:58+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-hombre-prendio-fuego-a-la-camioneta-con-su-hijo-dentro-recibio-cadena-perpetua-mas-155-anos-de-carcel/",
-   "titulo": "Un hombre prendió fuego a la camioneta con su hijo dentro: recibió cadena perpetua más 155 años de cárcel",
-   "resumen": "El niño sobrevivió con quemaduras en el 92% del cuerpo y perdió una mano; el juez Harvey Wasserman le dijo al condenado que morirá en prisión",
-   "fecha": "2026-12-22T17:26:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jueza-carla-lorena-anez-lleva-cuatro-dias-asistir-despacho-desconoce-paradero_1797960104",
-   "titulo": "La jueza Carla Lorena Áñez lleva cuatro días sin asistir a su despacho; se desconoce su paradero",
-   "resumen": "Las autoridades del TSJ, el Consejo de la Magistratura y el Ministerio Público anunciaron acciones conjuntas frente a las investigaciones contra Carla Lorena Áñez y Álvaro Gutiérrez.",
-   "fecha": "2026-12-22T17:21:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/anglo-american-hace-donde-opera-america-latina-minera-contamino-principal-rio-santiago-chile_1797959825",
-   "titulo": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
-   "resumen": "En alerta sanitaria y emergencia agrícola. Así se encuentra Chile después de que grandes cantidades de manganeso, cobre, arsénico, hierro, plomo y otros minerales contaminantes acabaran en el río Mapocho, el principal curso de agua de Santiago, la capital del país",
-   "fecha": "2026-12-22T17:17:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/aplp-rechaza-acci%C3%B3n-judicial-contra-tres-medios-y-advierte-riesgo-de-amedrentamiento",
-   "titulo": "APLP rechaza acción judicial contra tres medios y advierte riesgo de amedrentamiento",
-   "resumen": "La Asociación de Periodistas de La Paz (APLP) rechazó la acción de protección de privacidad presentada por el empresario Diego Andrés Justiniano, hermano del ministro de Desarrollo Productivo, Óscar Mario Justiniano, contra los medios de comunicación Brújula Digital, Agencia de Noticias Fides (ANF) y Correo del Sur, y advirtió que el proceso representa un riesgo de amedrentamiento al periodismo.",
-   "fecha": "2026-12-22T17:15:38+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/martins-considera-mejor-que-falcao-cavani-palermo-nivel-selecciones-solo-pone-encima-suarez/202612221310551000861.html",
-   "titulo": "Martins se considera mejor que Falcao, Cavani y Palermo a nivel de selecciones",
-   "resumen": "El goleador histórico de la Selección Boliviana, Marcelo Moreno Martins, protagonizó un viral reto futbolístico que desató todo tipo de reacciones en el continente. Durante la dinámica, el Flecheiro debía quedarse en silencio hasta escuchar el...",
-   "fecha": "2026-12-22T17:10:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/autoridades-judiciales-defienden-jueces-probos-y-afirman-que-la-independencia-no-implica",
-   "titulo": "Autoridades judiciales defienden a jueces probos y afirman que la independencia no implica impunidad",
-   "resumen": "En medio de las investigaciones contra los jueces Carla Lorena Áñez y Álvaro Gutiérrez, autoridades del Órgano Judicial defendieron a los administradores de justicia que actúan con honestidad y señalaron que la independencia judicial no puede ser utilizada para encubrir irregularidades. “Un juez no debe tener miedo a cumplir la ley y que ninguno se sienta con el poder tampoco para poder incumplir. (...) Sí reconocemos y garantizamos la…",
-   "fecha": "2026-12-22T17:06:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/que-demuestra-que-estudiante-sabe-hacer-trabajo-antes-graduarse/202612221305181000860.html",
-   "titulo": "¿Qué demuestra que un estudiante sabe hacer su trabajo antes de graduarse?",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} La preparación profesional no se mide únicamente por lo que una persona recuerda, sino también por lo que puede hacer con lo aprendido. Un estudiante de Medicina, por ejemplo, necesita integrar conocimientos científicos, razonamiento clínico y comunicación con los pacientes.",
-   "fecha": "2026-12-22T17:05:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/rector-uagrm-pide-gobierno-elevar-10-coparticipacion-tributaria-universidades_1797959055",
-   "titulo": "Rector de la Uagrm pide al Gobierno elevar al 10% la coparticipación tributaria para las universidades",
-   "resumen": "Vargas aseguró que no existe algún país en el mundo que no salga del subdesarrollo si no se invierte en educación y en el capital humano, para proyectar a la sociedad hacia un futuro mejor.",
-   "fecha": "2026-12-22T17:04:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/murillo-se-zafa-de-una-treintena-de-procesos-y-mantiene-cinco-activos-seg%C3%BAn-su-abogado",
-   "titulo": "Murillo se zafa de una treintena de procesos y mantiene cinco activos, según su abogado",
-   "resumen": "El exministro de Gobierno, Arturo Murillo, logró desvincularse de alrededor de 30 procesos penales de los más de 35 que se iniciaron en su contra y actualmente enfrenta cinco causas judiciales, dos de ellas con sentencia no ejecutoriada, informó su abogado defensor, Giovanni Machicao. El jurista explicó que varios de los procesos fueron rechazados o concluyeron con sobreseimiento debido a que no contaban con suficientes elementos jurídicos para…",
-   "fecha": "2026-12-22T17:02:40+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/jueza-anez-no-se-presenta-a-declarar-ante-la-fiscalia-y-se-anticipa-que-puede-ser-destituida-KH25669056",
-   "titulo": "Jueza Áñez no se presenta a declarar ante la Fiscalía y se anticipa que puede ser destituida",
-   "resumen": "Tras ser liberada en una audiencia cautelar, Carla Lorena Áñez ahora enfrenta un nuevo proceso por presunto consorcio y tráfico de influencias",
-   "fecha": "2026-12-22T16:56:49.732779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-hallan-vehiculo-que-se-sospecha-fue-usado-en-el-robo-a-un-cajero-automatico-AG25670426",
-   "titulo": "Santa Cruz: Hallan vehículo que se sospecha fue usado en el robo a un cajero automático",
-   "resumen": "Efectivos de la Felcc y Diprove precintaron el motorizado tras el atraco registrado la noche del lunes en la avenida Santos Dumont de la capital cruceña. En ...",
-   "fecha": "2026-12-22T16:56:49.732779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/habilitan-prerregistro-digital-para-permisos-de-viaje-de-ninos-y-adolescentes-DH25667949",
-   "titulo": "Habilitan prerregistro digital para permisos de viaje de niños y adolescentes",
-   "resumen": "La Defensoría de la Niñez informó que padres o tutores pueden cargar datos y documentos en línea para agilizar el trámite y acudir con un código a la impresi...",
-   "fecha": "2026-12-22T16:56:49.732779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tdj-garantiza-independencia-judicial-y-deja-en-manos-de-la-fiscalia-la-investigacion-contra-anez-y-gutierrez-OH25668754",
-   "titulo": "TDJ garantiza independencia judicial y deja en manos de la Fiscalía la investigación contra Áñez y Gutiérrez",
-   "resumen": "Según la autoridad, ambos jueces fueron alcanzados por investigaciones fiscales vinculadas a resoluciones emitidas en distintos procesos",
-   "fecha": "2026-12-22T16:56:49.732779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/detectan-tres-casos-de-coronavirus-mers-incluido-uno-mortal-en-china-segun-la-oms-PG25670186",
-   "titulo": "Detectan tres casos de coronavirus MERS, incluido uno mortal, en China, según la OMS",
-   "resumen": "Se informó que los tres pacientes tienen más de 50 años en el momento en que se detectó el contagio",
-   "fecha": "2026-12-22T16:56:49.732779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/los-seis-acusados-por-la-muerte-de-maradona-condenados-a-penas-de-entre-3-y-10-anos-en-argentina-JH25669536",
-   "titulo": "Los seis acusados por la muerte de Maradona condenados a penas de entre 3 y 10 años en Argentina",
-   "resumen": "Los tres médicos fueron hallados culpables de homicidio simple con dolo eventual, por actuar a sabiendas de que podían ocasionar la muerte del astro del fútb...",
-   "fecha": "2026-12-22T16:56:49.732779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/quien-es-manuel-rocha-el-exembajador-de-estados-unidos-que-espio-para-cuba-durante-40-anos-y-acepto-renunciar-a-su-ciudadania/",
-   "titulo": "Quién es Manuel Rocha, el exembajador de Estados Unidos que espió para Cuba durante 40 años y aceptó renunciar a su ciudadanía",
-   "resumen": "Un tribunal federal en Miami selló el caso más prolongado de infiltración extranjera en la historia del servicio exterior norteamericano. Detrás del fallo, una historia de cuatro décadas que los servicios de inteligencia de EE.UU. tardaron demasiado en descifrar",
-   "fecha": "2026-12-22T16:54:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/unifranz-ux-evolucion-experiencia-digital-integral-universidad/202612221252331000858.html",
-   "titulo": "UNIFRANZ UX+: la evolución de la experiencia digital integral en la universidad",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} A diferencia de una plataforma académica tradicional, concentrada en funciones como consultar contenidos, entregar tareas o revisar información, UX+ reúne distintas dimensiones de la vida universitaria.",
-   "fecha": "2026-12-22T16:52:33+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/robaron-vehiculo-luego-vaciar-cajero-automatico-vagoneta-fue-hallada-abandonada-villa_1797958277",
-   "titulo": "Robaron un vehículo para luego vaciar un cajero automático: la vagoneta fue hallada abandonada en la Villa",
-   "resumen": "El vehículo fue abandonado en la zona de la Villa Primero de Mayo, donde los vecinos vieron el momento cuando los antisociales dejaron la movilidad y huyeron en otro. La Policía busca a los sujetos que robaron no solo dinero, sino también la movilidad",
-   "fecha": "2026-12-22T16:51:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/sorata-emergencia-riada-arrastra-puentes-deja-pobladores-incomunicados",
-   "titulo": "Sorata en emergencia: riada arrastra puentes y deja a pobladores incomunicados",
-   "resumen": "Una dirigente del municipio Sorata, del departamento de La Paz, reportó este martes que producto de una riada la noche del lunes que se llevó puentes, dañó antenas, entre otros, la zona se encuentra incomunicada, con personas desaparecidas y atrapadas.",
-   "fecha": "2026-12-22T16:49:23+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol-int/20261222/justicia-argentina-condeno-todos-acusados-muerte-maradona",
-   "titulo": "La Justicia argentina condeno a todos los acusados por la muerte de Maradona",
-   "resumen": "A seis años de su muerte, la Justicia puso fin al capítulo más doloroso y controversial de la historia de Diego Armando Maradona. Este martes, ante la mirada de sus cinco hijos, sus hermanas, los seis imputados y el resto del mundo, los jueces del Tribunal Oral en lo Criminal N°7 de San Isidro dieron a conocer el veredicto del juicio donde se juzgaron las responsabilidades de los médicos que lo atendieron en sus últimos días.",
-   "fecha": "2026-12-22T16:48:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-empresa-de-los-angeles-pagara-usd-525-millones-tras-anos-de-fraude-en-inscripciones-sobornos-y-facturacion-falsa-a-medicare/",
-   "titulo": "Una empresa de Los Ángeles pagará USD 525 millones tras años de fraude en inscripciones, sobornos y facturación falsa a Medicare",
-   "resumen": "El mayor acuerdo bajo la Ley de Reclamos Falsos contra un proveedor de cuidado de heridas cierra un caso en el que la compañía ocultó condenas penales, pagó a clínicos y facturó como atención médica servicios que nunca supervisó un médico",
-   "fecha": "2026-12-22T16:44:44+00:00",
-   "medio": "Infobae"
   }
  ]
 }
