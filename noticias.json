@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T23:43:33.601583+00:00",
+ "actualizado": "2026-12-23T01:10:42.011270+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,160 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tragedia-en-sorata-fallecieron-dos-de-los-mas-de-30-mineros-atrapados-tras-una-riada-reporta-el-alcalde-JG25678760",
+   "titulo": "Tragedia en Sorata: Fallecieron dos de los más de 30 mineros atrapados tras una riada, reporta el alcalde",
+   "resumen": "Un helicóptero fue puesto a disposición para apoyar las labores de rescate de los trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio...",
+   "fecha": "2026-12-23T01:10:42.011270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/ffaa-vias-de-comunicacion-dificultan-la-busqueda-de-personas-desaparecidas-en-el-norte-paceno-MG25679371",
+   "titulo": "FFAA: Vías de comunicación dificultan la búsqueda de personas desaparecidas en el norte paceño",
+   "resumen": "Además de estar pendiente el rescate de más de 30 mineros en Sorata, el general de Brigada y comandante de la Unidad Militar de Emergencias señaló que hay en...",
+   "fecha": "2026-12-23T01:10:42.011270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/gasolina-basura-fiscalia-enfila-citaciones-y-desde-la-camara-de-diputados-advierten-rezago-en-las-pesquisas-GJ25680655",
+   "titulo": "Gasolina basura: Fiscalía enfila citaciones y desde la Cámara de Diputados advierten rezago en las pesquisas",
+   "resumen": "“Ya han pasado muchos meses y no hay avances significativos”, sostuvo el diputado Carlos Alarcón al pedir a la Fiscalía una actuación independiente, imparcia...",
+   "fecha": "2026-12-23T01:10:42.011270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/celebran-misa-navidena-y-concierto-de-villancicos-en-el-atrio-papal-con-la-asistencia-del-alcalde-LJ25680803",
+   "titulo": "Celebran misa navideña y concierto de villancicos en el atrio papal con la asistencia del alcalde",
+   "resumen": "“Hicimos esta misa para cerrar el año y agradecerle por todo lo que nos ha dado”, manifestó el alcalde Manuel Saavedra",
+   "fecha": "2026-12-23T01:10:42.011270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tome-precauciones-estas-son-las-recomendaciones-de-la-policia-para-no-ser-victima-de-robos-IG25679089",
+   "titulo": "¡Tome precauciones! Estas son las recomendaciones de la Policía para no ser víctima de robos",
+   "resumen": "La Policía recomendó a la población tomar precauciones para evitar robos en centros comerciales, viviendas y vehículos durante las fiestas de fin de año",
+   "fecha": "2026-12-23T01:10:42.011270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/blooming-hace-oficial-la-salida-del-entrenador-argentino-cristian-paulucci-CG25679920",
+   "titulo": "Blooming hace oficial la salida del entrenador argentino Cristian Paulucci",
+   "resumen": "Oficial. Cristian Paulucci no continuará en Blooming. El club celeste dio a conocer este martes por la noche la salida del entrenador argentino, quien no pudo levantar al equipo en la División Profesional para conseguir la clasificación a un torneo internacional. “Gracias profesor Cristian Paulucci....",
+   "fecha": "2026-12-23T01:10:42.011270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/sedes-evalua-a-mas-de-3-200-universitarios-para-el-servicio-social-de-salud-rural-en-municipios-de-la-paz/",
+   "titulo": "SEDES evalúa a más de 3.200 universitarios para el Servicio Social de Salud Rural en municipios de La Paz",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Servicio Departamental de Salud (SEDES) La Paz evaluó este martes a más de 3.200 estudiantes de universidades públicas y privadas para el Servicio Social de Salud Rural Obligatorio (SSSRO), que se realizará en los 85 municipios del departamento de La Paz. La prueba permitirá asignar las […] La entrada SEDES evalúa a más de 3.200 universitarios para el Servicio Social de Salud Rural en municipios de La…",
+   "fecha": "2026-12-23T01:06:49+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-declaran-prioridad-rescate-34-mineros-atrapados-sorata_1797987771",
+   "titulo": "La Paz: declaran como prioridad el rescate de los 34 mineros atrapados en Sorata",
+   "resumen": "El presidente Rodrigo Paz remarcó que hay más de 910 familias damnificadas como resultado de las riadas registradas el norte de La Paz",
+   "fecha": "2026-12-23T01:02:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-supera-299-000-metros-lineales-canales-limpios-ciudad_1797986883",
+   "titulo": "La Alcaldía supera los 299.000 metros lineales de canales limpios en la ciudad",
+   "resumen": "En el Distrito Municipal 9 continúan los trabajos de limpieza del canal Pedro Casal, como parte de las intervenciones que se ejecutan de manera simultánea en diferentes sectores de Santa Cruz de la Sierra",
+   "fecha": "2026-12-23T00:48:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-nuevo-congreso-de-estados-unidos-citara-a-pete-hegseth-para-que-responda-preguntas-por-la-guerra-contra-iran/",
+   "titulo": "El nuevo Congreso de Estados Unidos citará a Pete Hegseth para que responda preguntas por la guerra contra Irán",
+   "resumen": "El senador demócrata Jack Reed, que asumirá la presidencia de la Comisión de Servicios Armados, convocó también al jefe del CENTCOM y a otros funcionarios del Pentágono para examinar la estrategia, los costos y las consecuencias de las operaciones",
+   "fecha": "2026-12-23T00:47:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/controles-rutas-alojamientos-vehiculos-asi-refuerzan-seguridad-ichilo-fiestas-fin-ano_1797986616",
+   "titulo": "Controles en rutas, alojamientos y vehículos, así refuerzan la seguridad en Ichilo por las fiestas de fin de año",
+   "resumen": "El comandante de la Policía de esta provincia confirmó el desplazamiento de efectivos de diferentes unidades para prevenir, vigilar y estar atentos a hechos relacionados con la actividad delincuencial.",
+   "fecha": "2026-12-23T00:43:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/potosi/fiscalia-investiga-robo-agravado-asalto-boda-ano-alista-dos-allanamientos-potosi_1797986510",
+   "titulo": "Fiscalía investiga como robo agravado el asalto a la ‘boda del año’ y alista dos allanamientos en Potosí",
+   "resumen": "El robo ocurrió durante la madrugada del domingo, en la casa de Maguiver Choque Serrano, mientras él y su esposa, María Sullca Mamani, participaban de los festejos de su boda en Potosí",
+   "fecha": "2026-12-23T00:41:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/hoy-nos-mueve-futuro-afirma-presidente-ypfb-90-aniversario-estatal-petrolera_1797985262",
+   "titulo": "“Hoy nos mueve el futuro”, afirma el presidente de YPFB, en el 90 aniversario de la estatal petrolera",
+   "resumen": "Daroca convocó a los ejecutivos, profesionales y trabajadores de las empresas subsidiarias y unidades de negocio a asumir los desafíos como parte de un mismo proyecto corporativo",
+   "fecha": "2026-12-23T00:21:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-juez-nego-un-nuevo-juicio-a-kouri-richins-condenada-a-cadena-perpetua-por-envenenar-a-su-esposo/",
+   "titulo": "Un juez negó un nuevo juicio a Kouri Richins, condenada a cadena perpetua por envenenar a su esposo",
+   "resumen": "El tribunal concluyó que la acusada no demostró errores que afectaran su derecho a un juicio justo ni fallas acumuladas que justificaran anular el veredicto",
+   "fecha": "2026-12-23T00:20:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/a-sus-90-anos-ypfb-apuesta-por-la-modernizacion-para-generar-valor-y-conectar-a-bolivia-con-el-mundo/",
+   "titulo": "A sus 90 años, YPFB apuesta por la modernización para generar valor y conectar a Bolivia con el mundo",
+   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI).- Al cumplirse 90 años de su creación, Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) mira hacia el futuro con el desafío de consolidarse como una corporación moderna, competitiva y sostenible, capaz de conectar a Bolivia con el mundo. Durante el acto conmemorativo, que contó con la participación del presidente […] La entrada A sus 90 años, YPFB apuesta por la modernización para generar valor y…",
+   "fecha": "2026-12-23T00:18:56+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/armada-boliviana-despliega-efectivos-para-brindar-apoyo-humanitario-en-el-norte-de-la-paz/",
+   "titulo": "Armada Boliviana despliega efectivos para brindar apoyo humanitario en el norte de La Paz",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Ante la crecida de los ríos Merke y Tipuani, además de la emergencia registrada en el municipio de Sorata, departamento de La Paz, la Armada Boliviana desplegó tres componentes navales para ejecutar operaciones de búsqueda, rescate y salvamento en atención a las personas afectadas. En Mapiri, […] La entrada Armada Boliviana despliega efectivos para brindar apoyo humanitario en el norte de La Paz se…",
+   "fecha": "2026-12-23T00:07:04+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/ni-cavani-ni-guerrero-o-falcao-martins-considera-ser-mejor-9-a-nivel-selecciones-pero-se-rinde-ante-luis-suarez/?utm_source=rss&utm_medium=rss&utm_campaign=ni-cavani-ni-guerrero-o-falcao-martins-considera-ser-mejor-9-a-nivel-selecciones-pero-se-rinde-ante-luis-suarez",
+   "titulo": "Ni Cavani, ni Guerrero o Falcao: Martins considera ser mejor ‘9’ a nivel selecciones, pero se rinde ante Luis Suárez",
+   "resumen": "El goleador histórico de la Selección boliviana de fútbol, Marcelo Martins, se sometió a un conocido juego viral con el creador de contenido uruguayo Guillefútbol y sus respuestas ya generan… The post Ni Cavani, ni Guerrero o Falcao: Martins considera ser mejor ‘9’ a nivel selecciones, pero se rinde ante Luis Suárez first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T00:04:31+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/temporada-2027-golf-boliviano-tendra-total-38-campeonatos_1797984134",
+   "titulo": "La temporada 2027 del golf boliviano tendrá un total de 38 campeonatos",
+   "resumen": "La Federación Boliviana de Golf aprobó el calendario de competiciones para 2027, que contempla 38 torneos y tiene como principal atractivo la Copa Los Andes, que volverá a Santa Cruz después de una década.",
+   "fecha": "2026-12-23T00:02:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/rescatistas-ingresaran-este-miercoles-mina-sorata-auxiliar-trabajadores-atrapados_1797984005",
+   "titulo": "Confirman dos mineros fallecidos en Sorata y alistan el rescate de los otros 34 para este miércoles",
+   "resumen": "La autoridad informó que el ingreso aéreo fue coordinado con el viceministro de Defensa Civil, Roberto Rivero, como parte de la respuesta del Gobierno a la emergencia provocada por las intensas lluvias en el norte de La Paz",
+   "fecha": "2026-12-23T00:00:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-controlador-aereo-denuncio-que-la-ia-de-la-faa-es-cuestion-de-tiempo-para-provocar-una-tragedia/",
+   "titulo": "Un controlador aéreo denunció que la IA de la FAA es \"cuestión de tiempo\" para provocar una tragedia",
+   "resumen": "Michael Rejent alertó al Congreso que el sistema SMART fue implementado con demasiada rapidez y ya generó rutas que contradecían alertas meteorológicas activas en varios aeropuertos",
+   "fecha": "2026-12-22T23:57:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/el-caso-del-juez-alvaro-gutierrez-retorna-al-juzgado-sexto-este-miercoles-sera-su-audiencia/",
+   "titulo": "El caso del juez Álvaro Gutiérrez retorna al Juzgado Sexto; este miércoles será su audiencia",
+   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI). – El Juzgado Sexto de Instrucción de Santa Cruz será el encargado de llevar adelante este miércoles la audiencia del juez Franz Álvaro Gutiérrez, luego de que cinco juzgados decidieran excusarse de tratar el caso. Jerjes Justiniano, abogado de Gutiérrez, afirmó que una Sala Penal resolvió la […] La entrada El caso del juez Álvaro Gutiérrez retorna al Juzgado Sexto; este miércoles será su audiencia se…",
+   "fecha": "2026-12-22T23:54:51+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/primera-version-de-illapacha-en-tiwanaku-proyecta-a-la-paz-como-potencia-turistica-y-cultural/",
+   "titulo": "Primera versión de Illapacha en Tiwanaku proyecta a La Paz como potencia turística y cultural",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– La primera edición de Illapacha: El Tiempo del Sol, realizada en el municipio de Tiwanaku, proyecta a La Paz como potencia turística y cultural, mediante una iniciativa que integró patrimonio arqueológico, expresiones culturales, gastronomía y producción local para promover los atractivos del departamento. La actividad fue impulsada […] La entrada Primera versión de Illapacha en Tiwanaku proyecta a La Paz…",
+   "fecha": "2026-12-22T23:54:43+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/beni-inauguran-puente-que-une-a-las-regiones-de-baures-y-huacaraje-NG25678599",
    "titulo": "Beni: Inauguran puente que une a las regiones de Baures y Huacaraje",
@@ -69,6 +223,13 @@
    "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz (GAMLP) anunció este martes la realización de un estudio para reducir los costos operativos e incrementar los ingresos del servicio de transporte municipal PumaKatari a partir de 2027. “Para el próximo año ya hemos encargado un estudio para incrementar ingresos, […] La entrada Alcaldía de La Paz anuncia estudio para reducir costos e incrementar ingresos por el…",
    "fecha": "2026-12-22T23:15:05+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/cochabamba-impone-ley-sucre-grita-campeon-nacional-karate_1797981300",
+   "titulo": "Cochabamba impone su ley en Sucre y grita campeón nacional de karate",
+   "resumen": "Más de 30 preseas doradas cosechó la comitiva valluna en lo que fue el último evento del año dentro del calendario de la Feboka",
+   "fecha": "2026-12-22T23:15:00+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/ponzio-seguira-entrenador-river-plate-finales-2028_1797980958",
@@ -3352,167 +3513,6 @@
    "resumen": "La agresora peleaba con su pareja en el patio del inmueble donde alquilan, el perro al ver la agresión defendió al hombre, pero como venganza, la mujer lo apuñaló al perrito y le causó una herida profunda y murió",
    "fecha": "2026-12-21T19:18:35+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/defensa-concluye-informe-sobre-el-estado-de-excepcion-y-fortalece-la-coordinacion-estrategica-entre-militares-y-policias/",
-   "titulo": "Defensa concluye informe sobre el estado de excepción y fortalece la coordinación estratégica entre militares y policías",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).- El Ministerio de Defensa concluyó el informe sobre los resultados de la aplicación del estado de excepción y trabaja en su consolidación con el documento del Ministerio de Gobierno, con miras a presentar una evaluación conjunta de los 180 días de vigencia de la medida, informó este […] La entrada Defensa concluye informe sobre el estado de excepción y fortalece la coordinación estratégica entre militares y…",
-   "fecha": "2026-12-21T19:18:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/e%f0%9d%90%a0%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%ac%f0%9d%90%a8-%f0%9d%90%9d%f0%9d%90%9e-%f0%9d%90%9e%f0%9d%90%9f%f0%9d%90%9e%f0%9d%90%9c%f0%9d%90%ad%f0%9d%90%a2%f0%9d%90%af%f0%9d%90%a8%f0%9d%90%ac/",
-   "titulo": "E𝐠𝐫𝐞𝐬𝐨 𝐝𝐞 𝐞𝐟𝐞𝐜𝐭𝐢𝐯𝐨𝐬 𝐝𝐞 𝐥𝐨𝐬 𝐜𝐮𝐫𝐬𝐨𝐬 𝐆𝐚𝐫𝐫𝐚𝐬 𝐝𝐞𝐥 𝐕𝐚𝐥𝐨𝐫 𝐲 𝐆𝐄𝐑",
-   "resumen": "Cochabamba, 21 de diciembre de 2026 (ABI).– el ministro de Gobierno, Dr. Marco Antonio Oviedo, participó este lunes del acto de egreso del “LII Curso Internacional Avanzado Antinarcóticos Garras del Valor” y del “VI Curso de Reconocimiento de Largo Alcance GER – Gestión 2026”. Fotos Min Gobierno Fotos. Min Gobierno La entrada E𝐠𝐫𝐞𝐬𝐨 𝐝𝐞 𝐞𝐟𝐞𝐜𝐭𝐢𝐯𝐨𝐬 𝐝𝐞 𝐥𝐨𝐬 𝐜𝐮𝐫𝐬𝐨𝐬 𝐆𝐚𝐫𝐫𝐚𝐬 𝐝𝐞𝐥 𝐕𝐚𝐥𝐨𝐫 𝐲 𝐆𝐄𝐑 se publicó primero en ABI .",
-   "fecha": "2026-12-21T19:18:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/ninos-tienen-descuento-50-pasajes-terrestres-interdepartamentales-adultos-mayores-20/202612211515501000808.html",
-   "titulo": "Niños tienen descuento de 50% en pasajes terrestres interdepartamentales y adultos mayores, 20%",
-   "resumen": "En el caso del transporte aéreo, el descuento es del 40%. Antes de viajar, los padres o tutores primero deben tramitar la autorización de la Defensoría de la Niñez y Adolescencia.",
-   "fecha": "2026-12-21T19:15:50+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/ante-la-imposibilidad-del-encuentro-paz-fujimori-cancilleres-de-bolivia-y-peru-habilitaran-paso-fronterizo-en-extrema/",
-   "titulo": "Ante la imposibilidad del encuentro Paz-Fujimori, cancilleres de Bolivia y Perú habilitarán paso fronterizo en Extrema",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).- Debido a un deslizamiento que causó hasta el momento 23 fallecidos, siete desaparecidos, nueve heridos, 127 damnificados y 176 afectados, además de 34 viviendas y otros daños materiales en Huancavelica, Perú, su presidenta Keiko Fujimori, no podrá reunirse con el presidente de Bolivia, Rodrigo Paz Pereira. Según […] La entrada Ante la imposibilidad del encuentro Paz-Fujimori, cancilleres de Bolivia y Perú…",
-   "fecha": "2026-12-21T19:11:12+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-peru-habilitaran-paso-fronterizo-pando-pese-ausencia-keiko-fujimori_1797880036",
-   "titulo": "Bolivia y Perú habilitarán paso fronterizo en Pando pese a la ausencia de Keiko Fujimori",
-   "resumen": "Los cancilleres de ambos países encabezarán este martes el acto en Extrema, donde también se anunciará la construcción de la carretera Extrema–Cobija. La presidenta peruana suspendió su participación en el encuentro con Rodrigo Paz debido al deslizamiento que dejó 23 fallecidos en Huancavelica.",
-   "fecha": "2026-12-21T19:07:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/una-mujer-de-los-angeles-se-declaro-culpable-de-usar-datos-de-pacientes-fallecidos-para-facturar-usd-9-millones-a-medicare/",
-   "titulo": "Una mujer de Los Ángeles se declaró culpable de usar datos de pacientes fallecidos para facturar USD 9 millones a Medicare",
-   "resumen": "Acusada falsificó órdenes médicas, presentó muestras propias junto con material aportado por empleados, utilizó identidades ajenas; además, enfrenta hasta diez años tras admitirlo ante fiscales federales",
-   "fecha": "2026-12-21T19:07:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/gobierno-ratifica-respeto-a-independencia-de-organos-y-rechaza-injerencia-en-la-justicia/",
-   "titulo": "Gobierno ratifica respeto a independencia de órganos y rechaza injerencia en la justicia",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – Mediante un comunicado oficial, el Ministerio de Gobierno ratificó su respeto a la independencia de los órganos de gobierno y rechazó “cualquier insinuación de supuesta injerencia del Órgano Ejecutivo en las decisiones de la administración de justicia”. “La independencia judicial es una garantía fundamental para el […] La entrada Gobierno ratifica respeto a independencia de órganos y rechaza injerencia en…",
-   "fecha": "2026-12-21T19:01:30+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/alarma-en-el-sur-de-la-paz-incendio-en-un-centro-de-reciclaje-pone-en-riesgo-a-los-vecinos-HE25651701",
-   "titulo": "Alarma en el sur de La Paz: Incendio en un centro de reciclaje pone en riesgo a los vecinos",
-   "resumen": "Según los reportes preliminares, una fuga de gas provocó el fuego en un almacén de reciclaje que opera en el lugar. Debido a esta situación, personal de Yaci...",
-   "fecha": "2026-12-21T18:55:48.237614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/mujer-es-aprehendida-acusada-de-apunalar-y-provocar-la-muerte-de-su-pareja-EE25651476",
-   "titulo": "Mujer es aprehendida acusada de apuñalar y provocar la muerte de su pareja",
-   "resumen": "El hecho se registró en la ciudad de Cochabamba, en circunstancias que aún se desconocen, sin embargo, se reportó una presunta discusión que acabó en tragedi...",
-   "fecha": "2026-12-21T18:55:48.237614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/detectan-a-motociclista-lanzando-droga-al-penal-de-el-abra-custodios-impiden-que-el-paquete-ingrese-JF25649145",
-   "titulo": "Detectan a motociclista lanzando droga al penal de El Abra; custodios impiden que el paquete ingrese",
-   "resumen": "Según el reporte policial, desde una de las torres de vigilancia se observó cuando un desconocido lanzó un objeto hacia el interior del penal y luego se dio ...",
-   "fecha": "2026-12-21T18:55:48.237614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/expulsan-del-pais-a-brasileno-miembro-de-la-organizacion-criminal-os-balas-na-cara-FE25650342",
-   "titulo": "Expulsan del país a brasileño miembro de la organización criminal ´Os Balas na Cara´",
-   "resumen": "El sujeto había sido capturado el pasado viernes en la ciudad de Cochabamba junto a su pareja, con quien residía en esa capital y quien también fue expulsada...",
-   "fecha": "2026-12-21T18:55:48.237614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/la-alianza-libre-dice-que-hay-una-bancada-proplata-de-rodrigo-paz-y-publica-listas-de-legisladores/?utm_source=rss&utm_medium=rss&utm_campaign=la-alianza-libre-dice-que-hay-una-bancada-proplata-de-rodrigo-paz-y-publica-listas-de-legisladores",
-   "titulo": "La Alianza Libre dice que hay una “bancada ‘proplata’ de Rodrigo Paz” y publica listas de legisladores",
-   "resumen": "A través de su página oficial en el Facebook, la Alianza Libre – principal fuerza opositora en el Legislativo- acusó a parte de sus legisladores de conformar la “bancada ‘proplata’… The post La Alianza Libre dice que hay una “bancada ‘proplata’ de Rodrigo Paz” y publica listas de legisladores first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T18:40:30+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/incendio-almacen-reciclaje-alarma-vecinos-alto-seguencoma-fuga-gas_1797878125",
-   "titulo": "Incendio en almacén de reciclaje alarma a vecinos de Alto Següencoma por una fuga de gas",
-   "resumen": "El fuego generó una densa columna de humo negro y amenazó viviendas y edificios cercanos. Bomberos, la Policía y personal de YPFB se movilizaron para controlar la emergencia.",
-   "fecha": "2026-12-21T18:35:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-responde-criticas-lanza-mensaje-contundente-ladrones-mafiosos-deben-ir-carcel/202612211432401000806.html",
-   "titulo": "“Los mafiosos deben ir presos”: Paz responde a las críticas y asegura que respeta la justicia",
-   "resumen": "Tras la polémica por sus declaraciones sobre la justicia, el presidente aseguró que respeta al Órgano Judicial, cuestionó el desempeño del sistema en anteriores gestiones y anunció una reforma judicial para 2027.",
-   "fecha": "2026-12-21T18:32:40+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/ministerio-de-gobierno-la-independencia-judicial-no-puede-usarse-como-mecanismo-de-impunidad-para-actos-de-prevaricato/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-gobierno-la-independencia-judicial-no-puede-usarse-como-mecanismo-de-impunidad-para-actos-de-prevaricato",
-   "titulo": "Ministerio de Gobierno: “La independencia judicial no puede usarse como mecanismo de impunidad para actos de prevaricato”",
-   "resumen": "A través de un comunicado, el Ministerio de Gobierno rechazó las denuncias de presunta injerencia en la justicia; sin embargo, aseveró que “la independencia judicial no puede usarse como mecanismo… The post Ministerio de Gobierno: “La independencia judicial no puede usarse como mecanismo de impunidad para actos de prevaricato” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T18:22:11+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ministerio-defensa-concluye-informe-estado-excepcion-prepara-evaluacion-gobierno_1797876622",
-   "titulo": "Ministerio de Defensa concluye informe sobre el estado de excepción y prepara evaluación con el Gobierno",
-   "resumen": "El documento será unificado con el del Ministerio de Gobierno para presentar un balance sobre los 180 días de esta medida en el país. En enero se analizará si corresponde un nuevo estado de excepción.",
-   "fecha": "2026-12-21T18:10:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/rechazan-declaraciones-paz-consumo-fauna-silvestre/202612211407451000805.html",
-   "titulo": "Rechazan declaraciones de Paz sobre consumo de monos y quirquinchos",
-   "resumen": "El vicepresidente Edmand Lara, el gobernador de Cochabamba, Leonardo Loza, y otras voces cuestionaron al presidente Rodrigo Paz por mencionar al mono, quirquincho y tatú entre las alternativas alimentarias del país, durante la promulgación de la...",
-   "fecha": "2026-12-21T18:07:45+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/anulan-la-cadena-perpetua-de-una-madre-de-florida-condenada-por-la-muerte-de-su-hijo-de-18-meses-y-ordenan-un-nuevo-juicio/",
-   "titulo": "Anulan la cadena perpetua de una madre de Florida condenada por la muerte de su hijo de 18 meses y ordenan un nuevo juicio",
-   "resumen": "Los jueces concluyeron que la defensa no pudo preguntar al exmarido, testigo clave, por una posible razón de rencor; una audiencia sobre mociones estaba fijada para el 21 de diciembre",
-   "fecha": "2026-12-21T18:01:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/musica/20261221/muere-92-anos-lider-four-seasons-frankie-valli-afamado-canciones-como",
-   "titulo": "Muere a los 92 años el líder de los Four Seasons, Frankie Valli, afamado por canciones como 'Grease'",
-   "resumen": "El cantante estadounidense Frankie Valli, líder de los Four Seasons y afamado por éxitos como 'Can't take my eyes off of you', 'Grease' y 'Sherry', ha fallecido a los 92 años de edad, según han anunciado en torno a la medianoche de este lunes su familia y la organización del grupo que encabezó. \"Con profunda tristeza y un amor inmenso, la familia Valli y la organización de The Four Seasons anuncian el fallecimiento de Frankie Valli\", reza el…",
-   "fecha": "2026-12-21T18:00:52+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/paz-da-inicio-a-la-construccion-de-la-presa-villa-esperanza-en-tarija/",
-   "titulo": "Paz da inicio a la construcción de la Presa Villa Esperanza en Tarija",
-   "resumen": "Tarija, 21 de diciembre de 2026 (ABI).– El presidente del Estado Plurinacional de Bolivia, Rodrigo Paz Pereira, dio inicio este lunes a la construcción de la Presa Villa Esperanza, en la comunidad La Calama, municipio de San Lorenzo, departamento de Tarija, una obra estratégica para fortalecer la seguridad hídrica y la producción agrícola de la […] La entrada Paz da inicio a la construcción de la Presa Villa Esperanza en Tarija se publicó…",
-   "fecha": "2026-12-21T17:57:05+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/primer-ministro-groenlandia-revela-elaboraron-plan-si-ee-uu-capturaba-maduro_1797875686",
-   "titulo": "El primer ministro de Groenlandia revela que elaboraron un plan por si EE.UU. lo capturaba a él como a Maduro",
-   "resumen": "El primer ministro de Groenlandia reveló que se tomaron medidas preventivas ante la posibilidad de que fuera capturado por fuerzas militares estadounidenses durante una disputa en torno a la isla",
-   "fecha": "2026-12-21T17:54:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-se-estrella-contra-la-justicia-y-felicita-al-fiscal-interino-urioste-esta-poniendo-el-pecho-a-las-balas-PF25648430",
-   "titulo": "Paz se estrella contra la Justicia y “felicita” al fiscal interino Urioste: “Está poniendo el pecho a las balas”",
-   "resumen": "Según el presidente Rodrigo Paz, “el Ministerio Público no era para defender a los bolivianos, era para defender narcotraficantes, igualmente la Justicia”",
-   "fecha": "2026-12-21T17:49:11.479855+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/trabajadores-de-aseo-en-el-alto-levantan-paro-pero-alertan-que-la-acumulacion-de-basura-es-por-falta-de-combustible-EF25647715",
-   "titulo": "Trabajadores de aseo en El Alto levantan paro, pero alertan que la acumulación de basura es por falta de combustible",
-   "resumen": "Instaron al alcalde a instalarse en una mesa de diálogo junto con la empresa para destrabar el conflicto y garantizar la continuidad del servicio",
-   "fecha": "2026-12-21T17:49:11.479855+00:00",
-   "medio": "Unitel"
   }
  ]
 }
