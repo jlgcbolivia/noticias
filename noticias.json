@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T02:08:07.207445+00:00",
+ "actualizado": "2026-12-23T02:56:17.643501+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,101 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/esta-empezando-a-llegar-el-nino-paz-dice-que-la-prioridad-es-salvar-vidas-ante-riadas-en-el-norte-paceno-CJ25682734",
+   "titulo": "“Está empezando a llegar El Niño”: Paz dice que la prioridad es salvar vidas ante riadas en el norte paceño",
+   "resumen": "“A todas las familias afectadas quiero decirles que no están solas. Vamos a acompañarlas durante esta emergencia y también en la recuperación de sus comunida...",
+   "fecha": "2026-12-23T02:56:17.643501+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/reservas-de-oro-ascienden-a-24-toneladas-y-estan-invertidas-en-el-exterior-segun-presidente-del-bcb-AJ25683276",
+   "titulo": "Reservas de oro ascienden a 24 toneladas y están invertidas en el exterior, según presidente del BCB",
+   "resumen": "Tras saldar la deuda respaldada por el oro pignorado durante el gobierno de Luis Arce, el presidente del BCB recordó que la Ley 1503 obliga a la entidad a ma...",
+   "fecha": "2026-12-23T02:56:17.643501+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-afirma-que-es-prioridad-rescatar-a-mineros-atrapados-en-el-norte-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=paz-afirma-que-es-prioridad-rescatar-a-mineros-atrapados-en-el-norte-de-la-paz",
+   "titulo": "Paz afirma que es prioridad rescatar a mineros atrapados en el norte de La Paz",
+   "resumen": "En medio de la emergencia que atraviesa el norte de La Paz a consecuencia de las riadas, el presidente Rodrigo Paz afirmó este martes que la prioridad es rescatar a… The post Paz afirma que es prioridad rescatar a mineros atrapados en el norte de La Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T02:45:41+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/acto-de-conmemoracion-de-los-90-anos-de-yacimientos-petroliferos-fiscales-bolivianos-ypfb/",
+   "titulo": "Acto de conmemoración de los 90 años de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB)",
+   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI). – El presidente del Estado Plurinacional de Bolivia, Rodrigo Paz Pereira, participó este martes en el acto de conmemoración de los 90 años de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), institución fundada el 21 de diciembre de 1936 y que ha sido protagonista de la historia económica y […] La entrada Acto de conmemoración de los 90 años de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) se…",
+   "fecha": "2026-12-23T02:40:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/caso-radares-exministro-fernando-lopez-declaro-desde-argentina-por-contrato-modificatorio/?utm_source=rss&utm_medium=rss&utm_campaign=caso-radares-exministro-fernando-lopez-declaro-desde-argentina-por-contrato-modificatorio",
+   "titulo": "Caso radares: Exministro Fernando López declaró desde Argentina por contrato modificatorio",
+   "resumen": "El exministro de Defensa del Gobierno de Jeanine Añez, Fernando López, declaró vía virtual y desde Argentina en el marco del llamado ‘caso radares’, en el que figura como sindicado.… The post Caso radares: Exministro Fernando López declaró desde Argentina por contrato modificatorio first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T02:38:44+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/muere-el-actor-y-director-estadounidense-clint-eastwood-los-96-a%C3%B1os",
+   "titulo": "Muere el actor y director estadounidense Clint Eastwood a los 96 años",
+   "resumen": "EUROPA PRESS El célebre actor y director de cine estadounidense Clint Eastwood ha fallecido este martes a los 96 años de edad en su rancho de Carmel, California, según ha indicado la portavoz de su familia Susie Arons al diario 'The New York Times' y a la cadena CNN. Su muerte se ha producido \"pacíficamente y por causas naturales\", según ha apuntado a la televisión.",
+   "fecha": "2026-12-23T02:34:14+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/santa-cruz-abc-anuncia-corte-temporal-en-la-ruta-bermejo-la-angostura/",
+   "titulo": "Santa Cruz: ABC anuncia corte temporal en la ruta Bermejo-La Angostura",
+   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI).– La Administradora Boliviana de Carreteras (ABC) anunció este martes el corte temporal de la circulación vehicular en la ruta Bermejo-La Angostura, debido a los trabajos de estabilización e instalación de malla metálica en el sector de Petacas. El corte de transitabilidad está programado para este miércoles 23 […] La entrada Santa Cruz: ABC anuncia corte temporal en la ruta Bermejo-La Angostura se…",
+   "fecha": "2026-12-23T02:31:27+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/nino-podria-intensificarse-2027-elevar-riesgo-inundaciones-bolivia-advierte-meteorologa_1797993076",
+   "titulo": "El Niño podría intensificarse hasta 2027 y elevar el riesgo de inundaciones en Bolivia, advierte meteoróloga",
+   "resumen": "Cristina Chirino explicó en el programa Otra Noche de EL DEBER que el fenómeno puede alterar las temperaturas y las precipitaciones según la región. La saturación de los suelos durante la época de lluvias aumenta el riesgo de crecidas de ríos y emergencias",
+   "fecha": "2026-12-23T02:31:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/amplian-10-15-cupos-pase-directo-bachilleres-destacados-uagrm_1797992998",
+   "titulo": "Amplían de 10 a 15 los cupos para el pase directo de bachilleres destacados a la Uagrm",
+   "resumen": "El beneficio alcanza a los mejores estudiantes de colegios fiscales, privados y de convenio. Asimismo, cada establecimiento deberá presentar la lista de los 15 mejores bachilleres en los periodos establecidos",
+   "fecha": "2026-12-23T02:29:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cultura/silencio-mas-largo-cine-muere-clint-eastwood-96-anos/202612222218091000882.html",
+   "titulo": "El silencio más largo del cine: muere Clint Eastwood a los 96 años",
+   "resumen": "El polvo de los viejos caminos finalmente se ha asentado y la mirada más afilada de Hollywood se ha apagado para siempre. Este martes 22 de diciembre, a los 96 años, el legendario actor y cineasta Clint Eastwood falleció en paz por causas...",
+   "fecha": "2026-12-23T02:18:09+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/paz-afirma-que-es-prioridad-rescatar-a-mineros-atrapados-en-el-norte-de-la-paz/",
+   "titulo": "Paz afirma que es prioridad rescatar a mineros atrapados en el norte de La Paz",
+   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – En medio de la emergencia que atraviesa el norte de La Paz a consecuencia de las riadas, el presidente Rodrigo Paz afirmó este martes que la prioridad es rescatar a los 34 mineros que permanecen atrapados en el interior de la mina San Lorenzo de Luriacani, […] La entrada Paz afirma que es prioridad rescatar a mineros atrapados en el norte de La Paz se publicó primero en ABI .",
+   "fecha": "2026-12-23T02:11:48+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/paz-afirma-que-ypfb-seguira-siendo-estatal-y-podra-incorporar-socios-privados-nacionales-e-internacionales/",
+   "titulo": "Paz afirma que YPFB seguirá siendo estatal y podrá incorporar socios privados nacionales e internacionales",
+   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI).– El presidente del Estado, Rodrigo Paz, afirmó este martes que Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) continuará siendo una empresa estatal y no será privatizada, pero podrá incorporar socios privados nacionales e internacionales para fortalecer sus operaciones, atraer inversiones y recuperar su capacidad de desarrollo en el sector […] La entrada Paz afirma que YPFB seguirá siendo estatal y…",
+   "fecha": "2026-12-23T02:09:24+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/muere-clint-eastwood-leyenda-cine-96-anos_1797991701",
+   "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+   "resumen": "El actor ha muerto a los 96 años en su casa de California, informó este martes una portavoz de la familia al diario The New York Times",
+   "fecha": "2026-12-23T02:08:21+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/rodrigo-paz-ypfb-puede-tener-buenos-socios-nacionales-y-extranjeros-quien-lo-prohibe-MJ25681841",
    "titulo": "Rodrigo Paz: “YPFB puede tener buenos socios nacionales y extranjeros, ¿quién lo prohíbe?”",
@@ -43,11 +134,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/cinco-heridos-descarrilar-parcialmente-tren-pasajeros-tokio_1797991540",
+   "titulo": "Cinco heridos tras descarrilar parcialmente un tren de pasajeros en Tokio",
+   "resumen": "El descarrilamiento tuvo lugar en torno a las 08:40 hora local (23:40 GMT del martes) en la línea Oshiage de la compañía de transportes Keisei Electric Railway, entre las estaciones de Oshiage y Keisei Hikifune, detalló la empresa en su página web",
+   "fecha": "2026-12-23T02:05:40+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/deportes/aramayo-fin-filas-gobierno-devuelve-normalidad-gente/202612222203201000881.html",
    "titulo": "Aramayo sobre el fin de las filas: “El Gobierno devuelve la normalidad a la gente”",
    "resumen": "El ministro de la Presidencia, Fernando Aramayo, defendió la gestión del Ejecutivo asegurando que el país ha comenzado a recuperar la estabilidad tras años de incertidumbre, poniendo como principal ejemplo la eliminación de las extensas filas...",
    "fecha": "2026-12-23T02:03:20+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/dos-grandes-aludes-andes-peruanos-menos-semana-dejan-cerca-50-muertos_1797991375",
+   "titulo": "Dos grandes aludes en los Andes peruanos en menos de una semana dejan cerca de 50 muertos",
+   "resumen": "El primer huaico, término en quechua con el que se le conoce en Perú a estos deslizamientos de tierra, lodo y rocas, sucedió el pasado miércoles en la céntrica región andina de Huancavelica, con un saldo de 25 muertos; mientras que en la noche de este lunes sucedió el segundo en la sureña región de Puno, fronteriza con Bolivia, y hasta el momento causó 23 fallecidos",
+   "fecha": "2026-12-23T02:02:55+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/ministro-de-hidrocarburos-afirma-que-investigacion-por-gasolina-desestabilizada-sera-caiga-quien-caiga/?utm_source=rss&utm_medium=rss&utm_campaign=ministro-de-hidrocarburos-afirma-que-investigacion-por-gasolina-desestabilizada-sera-caiga-quien-caiga",
@@ -279,6 +384,13 @@
    "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– La primera edición de Illapacha: El Tiempo del Sol, realizada en el municipio de Tiwanaku, proyecta a La Paz como potencia turística y cultural, mediante una iniciativa que integró patrimonio arqueológico, expresiones culturales, gastronomía y producción local para promover los atractivos del departamento. La actividad fue impulsada […] La entrada Primera versión de Illapacha en Tiwanaku proyecta a La Paz…",
    "fecha": "2026-12-22T23:54:43+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/4-claves-entender-creciente-tension-ee-uu-cuba-marco-ejercicios-militares-washington-cerca-isla_1797983374",
+   "titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba en el marco de los ejercicios militares de Washington cerca de la isla",
+   "resumen": "El presidente Donald Trump ha planteado repetidamente la posibilidad de una acción militar para derrocar al gobierno comunista de Cuba, un país que su administración describe como una amenaza para la seguridad nacional de Estados Unidos",
+   "fecha": "2026-12-22T23:49:34+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/economia/beni-inauguran-puente-que-une-a-las-regiones-de-baures-y-huacaraje-NG25678599",
@@ -3401,118 +3513,6 @@
    "resumen": "El mandatario aseguró que su Gobierno trabaja con la Policía para que las organizaciones criminales se vayan del país porque \"persiguen y meten miedo a la sociedad\".",
    "fecha": "2026-12-21T20:15:10+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/paso-casi-20-anos-preso-por-un-asesinato-y-salio-libre-despues-de-que-un-juez-anulara-su-condena-en-memphis/",
-   "titulo": "Pasó casi 20 años preso por un asesinato y salió libre después de que un juez anulara su condena en Memphis",
-   "resumen": "Andrew Hayes recuperó la libertad cuando fiscales reconocieron fallas graves: aquella confesión nació durante interrogatorio prolongado, carecía respaldo material, mientras testimonios recientes señalaron a otra culpable directa",
-   "fecha": "2026-12-21T20:12:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/centralismo-no-protege-deja-proteger_1797883860",
-   "titulo": "El centralismo que no protege ni deja proteger",
-   "resumen": "",
-   "fecha": "2026-12-21T20:11:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/pge-plantea-ajustes-salariales-regiones-regula-fondos-tgn-cambia-nombre-renta-dignidad/202612211609041000811.html",
-   "titulo": "PGE plantea ajustes salariales en regiones, regula fondos del TGN y cambia el nombre de la Renta Dignidad",
-   "resumen": "El proyecto del Presupuesto General del Estado (PGE), que se encuentra en la Comisión de Planificación, cuenta con siete disposiciones adicionales, entre ellas, está la autorización a las Entidades Territoriales Autónomas (ETA), gobernaciones,...",
-   "fecha": "2026-12-21T20:09:04+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797883729",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-21T20:08:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/la-paz-controlan-incendio-en-almacen-de-reciclaje-en-alto-seguencoma/",
-   "titulo": "La Paz: controlan incendio en almacén de reciclaje en Alto Següencoma",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La Policía Boliviana informó que la tarde de este lunes el personal de Bomberos logró controlar el incendio registrado en un almacén de reciclaje en la zona de Alto Següencoma, en la ciudad de La Paz. El incendio, de magnitud, se registró pasado el mediodía y movilizó […] La entrada La Paz: controlan incendio en almacén de reciclaje en Alto Següencoma se publicó primero en ABI .",
-   "fecha": "2026-12-21T20:06:14+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/pobladores-regalan-vaquilla-presidente-rodrigo-paz_1797883545",
-   "titulo": "Pobladores regalan una vaquilla al presidente Rodrigo Paz",
-   "resumen": "El mandatario se sorprendió por el regalo de los comunarios en agradecimiento al impulso de la infraestructura hidráulica, con una inversión de Bs 84,6 millones",
-   "fecha": "2026-12-21T20:05:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/ministro-zamora-inspecciona-tramo-de-8-carriles-la-paz-oruro/",
-   "titulo": "Ministro Zamora inspecciona tramo de 8 carriles La Paz-Oruro",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).Ministro de Obras Públicas, Mauricio Zamora inspeccionó, junto a la ABC y dirigentes vecinales del Distrito 8, el trabajo de ampliación a ocho carriles de la carretera La Paz-Oruro, tramo Senkata-Apacheta. Fotos Min Obras Publicas Fotos Min Obras Publicas La entrada Ministro Zamora inspecciona tramo de 8 carriles La Paz-Oruro se publicó primero en ABI .",
-   "fecha": "2026-12-21T20:05:16+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-lunes-21-de-diciembre-de-2026%f0%9f%94%b4/",
-   "titulo": "🔴 EN VIVO: Lunes 21 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Lunes 21 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-21T20:05:13+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://abi.bo/empresarios-se-alistan-para-designar-a-representantes-ante-la-agencia-boliviana-de-inversiones/",
-   "titulo": "Empresarios se alistan para designar a representantes ante la Agencia Boliviana de Inversiones",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – El vicepresidente de la Confederación de Empresarios Privados de Bolivia (CEPB), Gastón Serrano, destacó la inclusión de esta institución como parte de la Agencia Boliviana de Inversiones (Proinversion Bolivia) y anunció que propondrá al presidente de la entidad Giovanni Ortuño la elaboración de un reglamento específico […] La entrada Empresarios se alistan para designar a representantes ante la Agencia…",
-   "fecha": "2026-12-21T20:05:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/independencia-judicial-inquisitio-generalis_1797883497",
-   "titulo": "Independencia judicial e inquisitio generalis",
-   "resumen": "",
-   "fecha": "2026-12-21T20:04:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/responsabilidad-desafios-nuevos-liderazgos_1797883362",
-   "titulo": "Responsabilidad y desafíos de los nuevos liderazgos",
-   "resumen": "",
-   "fecha": "2026-12-21T20:02:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/egresan-efectivos-de-garras-del-valor-y-largo-alcance-para-reforzar-la-lucha-antidroga/",
-   "titulo": "Egresan efectivos de “Garras del Valor” y “Largo Alcance” para reforzar la lucha antidroga",
-   "resumen": "Cochabamba, 21 de diciembre de 2026 (ABI). – En el marco del fortalecimiento de las capacidades operativas de la Policía Boliviana para combatir el narcotráfico y el crimen organizado transnacional, el ministro de Gobierno, Marco Antonio Oviedo, participó este lunes del acto de egreso del “LII Curso Internacional Avanzado Antinarcóticos Garras del Valor” y del […] La entrada Egresan efectivos de “Garras del Valor” y “Largo Alcance” para reforzar…",
-   "fecha": "2026-12-21T20:01:51+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/att-recuerda-que-ninos-y-adultos-mayores-tienen-descuentos-para-viajes-interdepartamentales/",
-   "titulo": "ATT recuerda que niños y adultos mayores tienen descuentos para viajes interdepartamentales",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI). – Los niños de entre cuatro y 12 años de edad tienen derecho a un descuento del 50% en las tarifas máximas del transporte terrestre interdepartamental, mientras que las personas adultas mayores acceden a una rebaja del 20%, informó la Autoridad de Regulación y Fiscalización de Telecomunicaciones […] La entrada ATT recuerda que niños y adultos mayores tienen descuentos para viajes interdepartamentales se…",
-   "fecha": "2026-12-21T20:00:53+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/carta-quien-tome-palabra_1797883178",
-   "titulo": "Carta a quien tome la palabra",
-   "resumen": "",
-   "fecha": "2026-12-21T19:59:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/defensor-del-pueblo-estado-de-excepcion-no-soluciono-las-causas-estructurales-del-conflicto/?utm_source=rss&utm_medium=rss&utm_campaign=defensor-del-pueblo-estado-de-excepcion-no-soluciono-las-causas-estructurales-del-conflicto",
-   "titulo": "Defensor del Pueblo: Estado de excepción no solucionó las causas estructurales del conflicto",
-   "resumen": "El defensor del Pueblo, Pedro Callisaya, advirtió que el estado de excepción de 180 días, implementados en dos periodos y concluidos el pasado 18 de diciembre, no logró solucionar las… The post Defensor del Pueblo: Estado de excepción no solucionó las causas estructurales del conflicto first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T19:59:37+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/registran-incendio-predio-reciclaje-ciudad-paz/202612211558041000810.html",
-   "titulo": "La Paz: reportan incendio en un centro de reciclaje",
-   "resumen": "Un incendio estructural de magnitud se registró este lunes en un predio dedicado al reciclaje de materiales, como papel y plástico, en la zona de Alto Següencoma de la ciudad de La Paz. El siniestro movilizó a efectivos de Bomberos, la Policía...",
-   "fecha": "2026-12-21T19:58:04+00:00",
-   "medio": "Opinión"
   }
  ]
 }
