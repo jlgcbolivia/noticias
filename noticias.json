@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T17:51:57.544611+00:00",
+ "actualizado": "2026-12-23T18:57:45.133004+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,87 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/abogada-es-hallada-sin-vida-en-miraflores-autopsia-revela-signos-de-violencia-y-aprehenden-a-su-concubino-II25696718",
+   "titulo": "Abogada es hallada sin vida en Miraflores; autopsia revela signos de violencia y aprehenden a su concubino",
+   "resumen": "El hecho ocurrió la mañana del martes y por la tarde, efectivos de la Felcv se constituyeron en el domicilio de la víctima",
+   "fecha": "2026-12-23T18:57:45.133004+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-hay-otras-formas-de-dar-golpes-de-intentar-desequilibrar-son-las-redes-sociales-GI25696891",
+   "titulo": "Paz: “Hay otras formas de dar golpes, de intentar desequilibrar, son las redes sociales”",
+   "resumen": "El mandatario boliviano advirtió que estas supuestas acciones pueden afectar la ejecución de obras en las regiones, en ese marco, pidió a las autoridades reg...",
+   "fecha": "2026-12-23T18:57:45.133004+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-celulares-escondidos-entre-libros-y-bs-164000-durante-requisa-en-el-penal-de-el-abra-EA25700958",
+   "titulo": "Hallan celulares escondidos entre libros y Bs 164.000 durante requisa en el penal de El Abra",
+   "resumen": "El informe lo brindó el comandante departamental, quien señaló que también se localizó armas blancas y otros objetos prohibidos",
+   "fecha": "2026-12-23T18:57:45.133004+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/estamos-preocupados-por-sorata-velasco-urge-descentralizacion-economica-para-atender-las-emergencias-PI25698766",
+   "titulo": "“Estamos preocupados por Sorata”: Velasco urge “descentralización económica” para atender las emergencias",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, apuntó a “la excesiva concentración de los recursos económicos en el nivel central del Estado” y dijo que lo...",
+   "fecha": "2026-12-23T18:57:45.133004+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/el-defensor-richet-gomez-se-despide-de-always-ready-y-negocia-con-bolivar-GI25697133",
+   "titulo": "El defensor Richet Gómez se despide de Always Ready y negocia con Bolívar",
+   "resumen": "El defensor Richet Gómez anunció su salida del club Always Ready y agradeció a la dirigencia por haberle abierto las puertas, donde salió campeón de la Copa Paceña y el torneo largo. Gómez está en negociación con el club Bolívar y, de llegar a un acuerdo, será anunciado oficialmente como nuevo refue...",
+   "fecha": "2026-12-23T18:57:45.133004+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/la-jueza-carla-lorena-anez-es-aprehendida-tras-presentarse-en-la-fiscalia/?utm_source=rss&utm_medium=rss&utm_campaign=la-jueza-carla-lorena-anez-es-aprehendida-tras-presentarse-en-la-fiscalia",
+   "titulo": "La jueza Carla Lorena Añez es aprehendida tras presentarse en la Fiscalía",
+   "resumen": "La jueza carla Lorena Añez se presentó a declarar ante la Fiscalía y quedó aprehendida este miércoles. La información fue confirmada por la fiscal departamental Rose María Barrientos. De acuerdo… The post La jueza Carla Lorena Añez es aprehendida tras presentarse en la Fiscalía first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T18:56:19+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-anuncia-incremento-35-recursos-gobernaciones-municipios-2027/202612231442221000901.html",
+   "titulo": "Paz anuncia un incremento del 35% en los recursos para gobernaciones y municipios en 2027",
+   "resumen": "El Presidente informó que el incremento presupuestario superará los Bs 26.000 millones para las entidades autónomas. El anuncio fue realizado en Santa Cruz, donde también adelantó medidas para aliviar las obligaciones financieras de las gobernaciones y fortalecer la descentralización.",
+   "fecha": "2026-12-23T18:42:22+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/nueva-jersey-declara-el-estado-de-emergencia-por-tormentas-previstas-durante-la-vispera-de-navidad/",
+   "titulo": "Nueva Jersey declara el estado de emergencia por tormentas previstas durante la víspera de Navidad",
+   "resumen": "La medida entra en vigor a las 22:00 del 23 de diciembre y habilita evacuaciones, cambios en la circulación y el uso de recursos estatales ante el pronóstico de lluvias, vientos e inundaciones",
+   "fecha": "2026-12-23T18:28:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-oficializa-cristian-diaz-comienza-armado-equipo_1798049763",
+   "titulo": "Blooming oficializa a Cristian Díaz: comienza el armado del equipo",
+   "resumen": "La academia celeste oficializó al entrenador argentino, que llega para ocupar el lugar de Cristian Paulucci. El nuevo director técnico estará acompañado por Patricio Toranzo y comenzará a trabajar en la planificación de la próxima temporada y el armado del plantel.",
+   "fecha": "2026-12-23T18:16:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/visas-de-trabajo-en-eeuu-estas-categorias-avanzan-en-enero-de-2027-y-cambian-los-tiempos-de-espera/",
+   "titulo": "Visas de trabajo en EEUU: estas categorías avanzan en enero de 2027 y cambian los tiempos de espera",
+   "resumen": "La actualización incluye movimientos de hasta 17 meses para determinados solicitantes, mientras que otras clasificaciones mantienen sus fechas anteriores",
+   "fecha": "2026-12-23T18:10:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/ministro-busca-justificar-la-accion-judicial-de-su-hermano-contra-tres-medios-con-tendencioso-recorte-de-declaraciones/?utm_source=rss&utm_medium=rss&utm_campaign=ministro-busca-justificar-la-accion-judicial-de-su-hermano-contra-tres-medios-con-tendencioso-recorte-de-declaraciones",
+   "titulo": "Ministro busca justificar la acción judicial de su hermano contra tres medios con tendencioso recorte de declaraciones",
+   "resumen": "El ministro de Producción Sostenible, Oscar Mario Justiniano, a través de sus cuentas en las redes sociales, intentó justificar la acción judicial iniciada por su hermano en contra de tres… The post Ministro busca justificar la acción judicial de su hermano contra tres medios con tendencioso recorte de declaraciones first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T18:04:20+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/aprehenden-a-la-jueza-carla-lorena-anez-tras-presentarse-en-la-fiscalia-GI25693757",
    "titulo": "Aprehenden a la jueza Carla Lorena Añez tras presentarse en la Fiscalía",
@@ -64,9 +141,23 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/economia/paz-promulga-ley-financiamiento-climatico-cidob-pide-avanzar-bonos-carbono_1798047650",
+   "titulo": "Paz promulga la ley de financiamiento climático y la CIDOB pide avanzar con los bonos de carbono",
+   "resumen": "El acto contó con la participación de los representantes de la CIDOB y autoridades nacionales. Lino Illimuri, presidente de esta instancia, pidió que sean parte de la construcción del marco normativo",
+   "fecha": "2026-12-23T17:40:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/rutas-estan-transitables-santa-cruz-viajar-feriado-navidad_1798047445",
+   "titulo": "¿Qué rutas están transitables en Santa Cruz para viajar por el feriado de Navidad?",
+   "resumen": "¿Viajarás aprovechando el feriado de Navidad? Las 15 provincias tienen caminos habilitados, pero hay sectores donde se pide reducir la velocidad por las condiciones de la vía.",
+   "fecha": "2026-12-23T17:37:25+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/vuelven-aprehender-jueza-carla-lorena-anez-fiscalia-santa-cruz_1798047256",
    "titulo": "Vuelven a aprehender a la jueza Carla Lorena Áñez en la Fiscalía de Santa Cruz",
-   "resumen": "La autoridad judicial debe ante la comisión de fiscales anticorrupción. El juez Álvaro Gutiérrez, quien le concedió la libertad el pasado sábado, también está aprehendido y enfrenta una audiencia cautelar.",
+   "resumen": "La autoridad judicial debe declarar ante la comisión de fiscales anticorrupción. El juez Álvaro Gutiérrez, quien le concedió la libertad el pasado sábado, también está aprehendido y enfrenta una audiencia cautelar.",
    "fecha": "2026-12-23T17:34:16+00:00",
    "medio": "El Deber"
   },
@@ -92,11 +183,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/secuestro-mujer-montero-hay-datos-caso-policia-guarda-reserva_1798045979",
+   "titulo": "Secuestro de una mujer en Montero: hay datos sobre el caso, pero la Policía guarda reserva",
+   "resumen": "La Policía activó operativos en carreteras y caminos secundarios del Norte Integrado. Hay datos referenciales sobre el caso, aunque todavía no fueron revelados.",
+   "fecha": "2026-12-23T17:12:59+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/deportes/jaime-cornejo-denuncia-que-jair-reinoso-intenta-llevarse-jugadores-aurora/202612231306011000895.html",
    "titulo": "Jaime Cornejo denuncia que Jair Reinoso intenta llevarse jugadores de Aurora",
    "resumen": "El presidente del Club Aurora, Jaime Cornejo, expresó su profunda molestia contra el exdelantero y actual representante de futbolistas, Jair Reinoso, a quien acusó directamente de intentar desarmar el plantel celeste mediante la captación de sus...",
    "fecha": "2026-12-23T17:06:01+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-anuncia-recursos-autonomias-subiran-35-2027_1798045256",
+   "titulo": "Gobierno anuncia que los recursos para las autonomías subirán un 35% en 2027",
+   "resumen": "El mandatario cifró en más de 26.000 millones de bolivianos los recursos proyectados para las regiones y universidades. También anunció que el proyecto de ley para transferir el control del RAU a las gobernaciones será tratado en enero.",
+   "fecha": "2026-12-23T17:00:56+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/mundo/incautan-en-argentina-mas-de-400-kilos-de-cocaina-en-una-aeronave-proveniente-de-bolivia-hay-cinco-detenidos-CI25696613",
@@ -281,6 +386,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/rfi/estados-unidos-realiza-ejercicios-militares-cerca-cuba-medio-creciente-tension_1798041789",
+   "titulo": "Estados Unidos realiza ejercicios militares cerca de Cuba en medio de una creciente tensión",
+   "resumen": "Estados Unidos realizó este martes ejercicios militares cerca de la base de Guantánamo. Entrenamiento marítimo y anfibio informó el Comando Sur estadounidense, pero para algunos analistas políticos, como Frank Rodríguez, podría tener el trasfondo de una intervención militar",
+   "fecha": "2026-12-23T16:03:09+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/mas-de-la-mitad-de-los-que-usan-chatbots-en-estados-unidos-ya-contrata-menos-profesionales-o-paga-menos-servicios/",
    "titulo": "Más de la mitad de los que usan chatbots en Estados Unidos ya contrata menos profesionales o paga menos servicios",
    "resumen": "Casi dos de cada tres no pagan de su bolsillo el asistente que más usan. Y el recorte empieza por las finanzas y los trámites",
@@ -460,6 +572,13 @@
    "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
    "resumen": "\"No es muy alentador el pronóstico (de lluvias) para estos días, especialmente hasta fin de año, (y) en los primeros días de enero\", afirmó el mandatario, quien enfatizó que la \"situación es crítica\".",
    "fecha": "2026-12-23T15:16:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/francia-adelanta-celebracion-elecciones-presidenciales-2027_1798038871",
+   "titulo": "Francia adelanta la celebración de sus elecciones presidenciales de 2027",
+   "resumen": "Las elecciones presidenciales francesas de 2027 se han adelantado una semana y tendrán lugar los días 11 y 25 de abril, según anunció el miércoles el Palacio del Elíseo tras varias semanas de polémica en torno al calendario inicial",
+   "fecha": "2026-12-23T15:14:31+00:00",
    "medio": "El Deber"
   },
   {
@@ -3394,125 +3513,6 @@
    "resumen": "El sistema de transporte por cable trasladó a más de 97,3 millones de personas hasta la fecha, superando la cifra registrada en 2019, cuando alcanzó su anterior máximo de pasajeros.",
    "fecha": "2026-12-22T14:54:08+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/santa-cruz-tiene-todo-listo-recibir-final-sudamericana_1797951227",
-   "titulo": "Santa Cruz tiene todo listo para recibir la final de la Sudamericana",
-   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, habló en el programa Influyentes sobre los trabajos realizados en el estadio y la inversión de Bs 50 millones del Gobierno nacional. La final está prevista para el 20 de noviembre de 2027 y solo resta la reconfirmación oficial de la Conmebol.",
-   "fecha": "2026-12-22T14:53:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/",
-   "titulo": "Wall Street cotiza a la baja por los chips: Nvidia cede tras la ley que endurece la venta de tecnología de IA a China",
-   "resumen": "Las acciones de fabricantes de semiconductores y de equipos para producirlos retrocedieron de forma generalizada, en un mercado que ya dudaba de la rentabilidad de la inteligencia artificial",
-   "fecha": "2026-12-22T14:52:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/encontro-requisa-sorpresa-palmasola_1797951082",
-   "titulo": "¿Qué se encontró en la requisa sorpresa en Palmasola?",
-   "resumen": "Van a implementar la digitalización de los registros, lo que permitirá conocer la frecuencia con la que las personas acuden al establecimiento carcelario y así llevar un seguimiento de las visitas.",
-   "fecha": "2026-12-22T14:51:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/bcb-recibe-segundo-desembolso-del-fmi-por-us-207-2-millones/",
-   "titulo": "BCB recibe segundo desembolso del FMI por $us 207, 2 millones",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – El Banco Central de Bolivia (BCB) informó que este lunes recibió un segundo desembolso del Fondo Monetario Internacional (FMI) por $us 207,2 millones, correspondiente al primer tramo del préstamo otorgado en el marco del Servicio Ampliado de ese organismo internacional. “Este desembolso permite que las Reservas […] La entrada BCB recibe segundo desembolso del FMI por $us 207, 2 millones se publicó primero…",
-   "fecha": "2026-12-22T14:46:39+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/autoridades-judiciales-sorprenden-juguetes-cientos-ninos-cotoca_1797950696",
-   "titulo": "Autoridades judiciales sorprenden con juguetes a cientos de niños en Cotoca",
-   "resumen": "La magistrada Miriam Rosell y la presidenta del Tribunal Departamental de Justicia, Gladis Alba, visitaron el barrio Rinconcito Mapaizo para compartir regalos con las familias.",
-   "fecha": "2026-12-22T14:44:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-promulga-tres-leyes-que-aprueban-us-845-millones-en-creditos-internacionales/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-tres-leyes-que-aprueban-us-845-millones-en-creditos-internacionales",
-   "titulo": "Paz promulga tres leyes que aprueban $us 845 millones en créditos internacionales",
-   "resumen": "El presidente del Estado, Rodrigo Paz, promulgó en las últimas horas tres leyes que aprueben créditos internacionales por 845 millones de dólares. Los créditos corresponden al Banco de Desarrollo de… The post Paz promulga tres leyes que aprueban $us 845 millones en créditos internacionales first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T14:44:01+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/tercera-vez-menos-dos-semanas-iran-cierra-oficinas-escuelas-bancos-bolsas-escasez-gas/202612221037171000844.html",
-   "titulo": "Por tercera vez en menos de dos semanas, Irán cierra oficinas, escuelas, bancos y bolsas por la escasez de gas",
-   "resumen": "El intenso frío aumenta la presión sobre el suministro de energía y obliga a las autoridades a tomar nuevas medidas para evitar que falte gas en los hogares.",
-   "fecha": "2026-12-22T14:37:17+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/bcb-recibe-segundo-desembolso-del-fmi-por-us-2072-millones-y-eleva-sus-reservas-en-divisas",
-   "titulo": "BCB recibe segundo desembolso del FMI por $us 207,2 millones y eleva sus reservas en divisas",
-   "resumen": "El Banco Central de Bolivia (BCB) recibió un segundo desembolso del Fondo Monetario Internacional (FMI) por $us 207,2 millones, con lo que las reservas internacionales en divisas llegaron a $us 1.232,3 millones, según un comunicado difundido este lunes. “Este desembolso permite que las Reservas Internacionales en divisas lleguen a USD 1.232,3 millones, un nivel récord”, señala el BCB. La entidad indicó que en noviembre de 2025 estas reservas se…",
-   "fecha": "2026-12-22T14:34:12+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-avion-descendio-con-un-paracaidas-de-emergencia-en-eeuu-y-sus-dos-ocupantes-salieron-ilesos/",
-   "titulo": "Un avión descendió con un paracaídas de emergencia en EEUU y sus dos ocupantes salieron ilesos",
-   "resumen": "El Cirrus había despegado de Nueva Jersey minutos antes; la NTSB y la FAA reúnen datos para saber por qué el piloto activó el sistema de rescate",
-   "fecha": "2026-12-22T14:31:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/rocha-exbembajador-bolivia-espio-cuba-acepta-perder-ciudadania-eeuu_1797949797",
-   "titulo": "Rocha, el ex embajador en Bolivia que espió para Cuba, acepta perder la ciudadanía de EEUU",
-   "resumen": "El exdiplomático, condenado a 15 años de prisión, sostiene ahora que empezó a trabajar para La Habana en 1979 tras ser contactado en Chile. En 2002, Evo Morales lo llamó su “mejor jefe de campaña”.",
-   "fecha": "2026-12-22T14:29:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/feria-navidena-se-instala-en-la-terminal-metropolitana-de-el-alto-con-mas-de-500-productores/",
-   "titulo": "Feria navideña se instala en la Terminal Metropolitana de El Alto con más de 500 productores",
-   "resumen": "El Alto, 22 de diciembre de 2026 (ABI). – Con la oferta de más de 500 productores, una Feria Mañanera Navideña ofrece variedad de productos nacionales en ambientes de la Terminal Metropolitana de El Alto. “Más de 500 productores alteños participan en la Feria Mañanera Navideña, una iniciativa gestionada por el Gobierno Municipal de El […] La entrada Feria navideña se instala en la Terminal Metropolitana de El Alto con más de 500 productores se…",
-   "fecha": "2026-12-22T14:29:55+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/hermano-de-ministro-oscar-mario-justiniano-presenta-accion-contra-tres-medios-y-exige-eliminar-publicaciones/?utm_source=rss&utm_medium=rss&utm_campaign=hermano-de-ministro-oscar-mario-justiniano-presenta-accion-contra-tres-medios-y-exige-eliminar-publicaciones",
-   "titulo": "Hermano de ministro Oscar Mario Justiniano presenta acción contra tres medios y exige eliminar publicaciones",
-   "resumen": "El empresario Diego Andrés Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, presentó una Acción de Protección de Privacidad contra tres medios de comunicación bolivianos y sus responsables,… The post Hermano de ministro Oscar Mario Justiniano presenta acción contra tres medios y exige eliminar publicaciones first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T14:29:40+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/hacer-trabajo-autoridad-no-logro-obligacion-jp-velasco-evalua-gestion_1797949750",
-   "titulo": "“Hacer el trabajo de una autoridad no es un logro, es una obligación”: JP Velasco evalúa su gestión",
-   "resumen": "El gobernador cruceño destacó la reducción del déficit fiscal, más de 200 pozos de agua y 180 kilómetros de carreteras asegurados. Además, anuncia que la salud será la prioridad del próximo año.",
-   "fecha": "2026-12-22T14:29:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ley-inversiones-empresas-deberan-generar-empleo-formal-acceder-incentivos-fiscales_1797949707",
-   "titulo": "Ley de Inversiones: empresas deberán generar empleo formal para acceder a incentivos fiscales",
-   "resumen": "La norma contempla beneficios como créditos tributarios al IUE, depreciación acelerada y facilidades para importar maquinaria. El acceso estará condicionado al cumplimiento de compromisos de inversión, generación de empleo y transferencia tecnológica.",
-   "fecha": "2026-12-22T14:28:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gobierno-moviliza-a-las-ffaa-y-defensa-civil-coordina-asistencia-para-afectados-por-las-inundaciones-en-mapiri-y-tipuani/",
-   "titulo": "Gobierno moviliza a las FFAA y Defensa Civil coordina asistencia para afectados por las inundaciones en Mapiri y Tipuani",
-   "resumen": "La Paz, 22 de diciembre 2026 (ABI). – Ante las emergencias reportadas por las intensas precipitaciones en el norte del departamento de La Paz, el Viceministerio de Defensa Civil activó acciones de coordinación y respuesta para atender a las familias afectadas por el desborde del río Merque, en el municipio de Mapiri, y las inundaciones […] La entrada Gobierno moviliza a las FFAA y Defensa Civil coordina asistencia para afectados por las…",
-   "fecha": "2026-12-22T14:27:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/cae-exconcejal-san-matias-fiscalia-senala-como-jefe-pcc-bolivia/202612221023201000842.html",
-   "titulo": "Cae exconcejal de San Matías: Fiscalía lo señala como jefe del PCC en Bolivia",
-   "resumen": "El exconcejal de San Matías Juanito Vargas Pesoa fue aprehendido el 20 de diciembre en un operativo policial. La Fiscalía de Santa Cruz lo señala como presunto jefe en Bolivia de organizaciones criminales vinculadas al Primer Comando Capital...",
-   "fecha": "2026-12-22T14:23:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/autoridades-federales-de-estados-unidos-detectaron-fraude-en-16-empresas-que-emplean-a-estudiantes-extranjeros-bajo-el-programa-stem-opt/",
-   "titulo": "Autoridades federales de Estados Unidos detectaron fraude en 16 empresas que emplean a estudiantes extranjeros bajo el programa STEM OPT",
-   "resumen": "HSI y USCIS auditaron casi 700 formularios de verificación laboral tras visitas sorpresivas en Virginia, Maryland y Washington D.C., donde la mayoría de los trabajadores no estaba presente",
-   "fecha": "2026-12-22T14:23:02+00:00",
-   "medio": "Infobae"
   }
  ]
 }
