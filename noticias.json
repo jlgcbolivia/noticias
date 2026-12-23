@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T14:59:12.061528+00:00",
+ "actualizado": "2026-12-23T15:54:50.417179+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,178 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/operativo-de-rescate-en-marcha-retiran-el-agua-y-el-lodo-del-tunel-para-sacar-a-los-mas-de-30-mineros-atrapados-en-sorata-OI25693739",
+   "titulo": "Operativo de rescate en marcha: retiran el agua y el lodo del túnel para sacar a los más de 30 mineros atrapados en Sorata",
+   "resumen": "La bomba no deja de operar para retirar el agua que ingresó a los túneles el martes, tras la inclemente riada. A ella se han sumado operarios de otro tipo de...",
+   "fecha": "2026-12-23T15:54:50.417179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/aguanten-ministro-justiniano-habla-con-los-mineros-y-les-dice-que-en-unas-dos-o-tres-horas-podremos-sacarlos-BI25694261",
+   "titulo": "“Aguanten”: Ministro Justiniano habla con los mineros y les dice que “en unas dos o tres horas podremos sacarlos”",
+   "resumen": "Uno de los dirigentes de las cooperativas que operan en la zona reveló que los trabajadores están sin alimento más de un día, con frío y algunos “han perdido...",
+   "fecha": "2026-12-23T15:54:50.417179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/secuestro-en-montero-familiares-de-la-victima-declaran-en-la-felcc-AI25694554",
+   "titulo": "Secuestro en Montero: familiares de la víctima declaran en la Felcc",
+   "resumen": "A raíz del reporte, la Policía activó el “Plan Z” para ubicar a la víctima y a los responsables, mientras que la Fiscalía abrió de oficio la investigación co...",
+   "fecha": "2026-12-23T15:54:50.417179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/lo-ideal-es-que-no-haya-estado-de-excepcion-justiniano-anuncia-que-en-enero-evaluaran-la-medida-LE25659570",
+   "titulo": "“Lo ideal es que no haya Estado de excepción”: Justiniano anuncia que en enero evaluarán la medida",
+   "resumen": "El ministro Ernesto Justiniano señaló que el reporte sobre la aplicación del Estado de excepción ya está concluido y será presentado al presidente Rodrigo Pa...",
+   "fecha": "2026-12-23T15:54:50.417179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/division-profesional-este-miercoles-se-define-el-formato-de-la-temporada-2027-GI25694882",
+   "titulo": "División Profesional: Este miércoles se define el formato de la temporada 2027",
+   "resumen": "Este miércoles se definirá el formato de la temporada de la División Profesional del fútbol boliviano. A las 19:00 está programado el inicio del Consejo, que se realizará de manera virtual y en el que participarán los 16 clubes de la máxima categoría. La Dirección de Competiciones de la Federación B...",
+   "fecha": "2026-12-23T15:54:50.417179+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/23/los-formularios-que-pueden-regularizar-la-situacion-migratoria-de-cubanos-en-estados-unidos-y-los-requisitos-que-exige-cada-uno/",
+   "titulo": "Los formularios que pueden regularizar la situación migratoria de cubanos en Estados Unidos y los requisitos que exige cada uno",
+   "resumen": "Dos vías legales con alcances muy distintos, condiciones estrictas y una advertencia clave sobre salidas del país que podría activar prohibiciones de reingreso para quienes acumularon presencia ilegal",
+   "fecha": "2026-12-23T15:50:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-indice-de-inflacion-preferido-por-la-reserva-federal-alcanzo-el-38-en-noviembre-su-nivel-mas-alto-en-tres-anos/",
+   "titulo": "El índice de inflación preferido por la Reserva Federal alcanzó el 3,8% en noviembre, su nivel más alto en tres años",
+   "resumen": "Los aranceles, la tensión en Medio Oriente y el auge de la inteligencia artificial sostienen una escalada de precios que acumula más del 30% desde antes de la pandemia",
+   "fecha": "2026-12-23T15:44:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/jefes-eln-estarian-buscando-refugiarse-nicaragua-presion-estados-unidos-cuba-venezuela/202612231139511000893.html",
+   "titulo": "Jefes del ELN estarían buscando refugiarse en Nicaragua tras presión de Estados Unidos sobre Cuba y Venezuela",
+   "resumen": "La administración de Abelardo de la Espriella reforzó la búsqueda de los jefes guerrilleros con mayor influencia, mientras procura establecer la ubicación de quienes permanecen o habrían permanecido fuera de Colombia.",
+   "fecha": "2026-12-23T15:39:51+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/abc-lanza-licitacion-por-bs-199-millones-para-el-estudio-de-preinversion-del-corredor-caranavi-quiquibey/",
+   "titulo": "ABC lanza licitación por Bs 19,9 millones para el estudio de preinversión del Corredor Caranavi – Quiquibey",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) lanzó la Licitación Pública Internacional (LPI) 010/2026-OFC para el Estudio de Diseño Técnico de Preinversión “Rehabilitación Corredor Oeste – Norte, tramo Caranavi – Quiquibey”, en el departamento de La Paz, con un presupuesto referencial de más de Bs 19,9 millones. […] La entrada ABC lanza licitación por Bs 19,9 millones para el estudio de preinversión…",
+   "fecha": "2026-12-23T15:38:55+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/frenan-salida-brasileno-palmasola-descubrir-usaba-dos-identidades_1798040228",
+   "titulo": "Frenan la salida de un brasileño de Palmasola tras descubrir que usaba dos identidades",
+   "resumen": "El extranjero tenía un mandamiento de libertad y estaba a punto de abandonar el penal. El gobernador del recinto confirmó que será entregado a la Felcc para esclarecer el caso.",
+   "fecha": "2026-12-23T15:37:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-revoco-las-visas-de-9-latinoamericanos-acusados-de-colaborar-con-china-contra-intereses-de-washington/",
+   "titulo": "Estados Unidos revocó las visas de 9 latinoamericanos acusados de colaborar con China contra intereses de Washington",
+   "resumen": "El Departamento de Estado identificó a exfuncionarios y ejecutivos de cuatro naciones del Caribe y Centroamérica como promotores de los intereses del Partido Comunista chino en sectores estratégicos como infraestructura, telecomunicaciones y energía",
+   "fecha": "2026-12-23T15:36:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-servicio-postal-de-estados-unidos-confirmo-un-ciberataque-tras-la-denuncia-de-un-grupo-extorsionador-por-el-robo-de-datos/",
+   "titulo": "El Servicio Postal de Estados Unidos confirmó un ciberataque tras la denuncia de un grupo extorsionador por el robo de datos",
+   "resumen": "La agencia federal activó sus protocolos de respuesta tras detectar actividad sospechosa y aseguró que el incidente fue contenido, mientras analiza el reclamo de robo de información atribuido a The Cabal",
+   "fecha": "2026-12-23T15:34:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/sorata-defensa-preve-rescatar-este-miercoles-a-los-trabajadores-mineros-atrapados/",
+   "titulo": "Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Defensa, Ernesto Justiniano, prevé rescatar este mismo miércoles a los 30 trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, del departamento de La Paz, tras las riadas provocadas por las intensas lluvias. “Acabamos de hablar personalmente con […] La entrada Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados se publicó…",
+   "fecha": "2026-12-23T15:29:58+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/lula-termina-tercer-mandato-47-aprobacion-45-rechazo_1798039792",
+   "titulo": "Lula termina su tercer mandato con un 47 % de aprobación y un 45 % de rechazo",
+   "resumen": "La diferencia se redujo de cuatro a dos puntos con respecto al sondeo de noviembre, cuando la popularidad de Lula era del 48 % y el 44 % desaprobaba su administración.",
+   "fecha": "2026-12-23T15:29:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/bolivia-llega-a-90-casos-de-feminicidios-a-pocos-dias-de-cerrar-el-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bolivia-llega-a-90-casos-de-feminicidios-a-pocos-dias-de-cerrar-el-2026",
+   "titulo": "Bolivia llega a 90 casos de feminicidios a pocos días de cerrar el 2026",
+   "resumen": "A poco más de una semana de terminar el 2026, Bolivia llegó a 90 casos de feminicidios a nivel nacional. El reporte de la Fiscalía General del Estado da cuenta… The post Bolivia llega a 90 casos de feminicidios a pocos días de cerrar el 2026 first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T15:27:22+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/nuevos-datos-demuestran-como-la-ia-esta-ayudando-a-los-conductores-a-pasar-menos-tiempo-en-los-semaforos-en-rojo/",
+   "titulo": "Nuevos datos demuestran cómo la IA está ayudando a los conductores a pasar menos tiempo en los semáforos en rojo",
+   "resumen": "El proyecto Green Light de Google analiza patrones de tráfico en Google Maps y recomienda ajustes en los semáforos para reducir detenciones, consumo de combustible y emisiones en las ciudades",
+   "fecha": "2026-12-23T15:25:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/navidad-estos-horarios-misas-santa-cruz-celebraciones-papa-leon-xiv_1798039418",
+   "titulo": "Navidad: estos son los horarios de las misas en Santa Cruz y las celebraciones del papa León XIV",
+   "resumen": "La Catedral Metropolitana cruceña celebrará la Misa de Gallo a las 20:00 de este jueves, mientras que el pontífice celebrará la Nochebuena en el Vaticano a las 17:00, hora boliviana.",
+   "fecha": "2026-12-23T15:23:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/costos-ocultos-temas-emergentes-y-caminos-de-transicion-hacia-la-sostenibilidad-repris/",
+   "titulo": "COSTOS OCULTOS: TEMAS EMERGENTES Y CAMINOS DE TRANSICIÓN HACIA LA SOSTENIBILIDAD (REPRÍS)",
+   "resumen": "COSTOS OCULTOS: TEMAS EMERGENTES Y CAMINOS DE TRANSICIÓN HACIA LA SOSTENIBILIDAD (REPRÍS) Invitados: Marcelo Albornoz Castro, Director General CIPCA Juan Pablo Chumacero, Director de Tierra #OtroKanal #HablemosDelPaís #CIPCA #Tierra #Bolivia",
+   "fecha": "2026-12-23T15:19:53+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/paraguay-declara-catastrofe-climatica-efectos-nino_1798038995",
+   "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
+   "resumen": "\"No es muy alentador el pronóstico (de lluvias) para estos días, especialmente hasta fin de año, (y) en los primeros días de enero\", afirmó el mandatario, quien enfatizó que la \"situación es crítica\".",
+   "fecha": "2026-12-23T15:16:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/ministro-habl%C3%B3-con-los-mineros-atrapados-%E2%80%9Chemos-mandado-un-mensaje-de-aliento-que-aguanten%E2%80%9D",
+   "titulo": "Ministro habló con los mineros atrapados: “Hemos mandado un mensaje de aliento, que aguanten”",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, llegó a la comunidad San Lorenzo de Sorata, donde supervisa las tareas de rescate de los mineros atrapados tras las lluvias y pudo comunicarse con ellos. “Hemos mandado un mensaje de aliento, que aguanten, que aguantemos por Bolivia, que aguantemos por nuestra patria, que tengan fuerza y esperanza, que en unas dos o tres horas, Dios mediante, podamos sacarlos con vidas a todos”, dijo la mañana de este…",
+   "fecha": "2026-12-23T15:14:22+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/revilla-anuncia-que-44-municipios-accederan-a-recursos-y-advierte-en-enero-seria-el-pico-del-supernino/?utm_source=rss&utm_medium=rss&utm_campaign=revilla-anuncia-que-44-municipios-accederan-a-recursos-y-advierte-en-enero-seria-el-pico-del-supernino",
+   "titulo": "Revilla anuncia que 44 municipios accederán a recursos y advierte en enero sería el pico del “Súperniño”",
+   "resumen": "El gobernador de La Paz, Luis Revilla, informó que 44 municipios, principalmente del norte paceño, recibirán recursos en los siguientes días para atender las emergencias de cada sector luego de… The post Revilla anuncia que 44 municipios accederán a recursos y advierte en enero sería el pico del “Súperniño” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T15:12:33+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/nuevas-pruebas-contra-larry-millete-paso-dinero-a-criptomonedas-y-freno-que-sus-hijos-hablaran-con-la-policia/",
+   "titulo": "Nuevas pruebas contra Larry Millete: pasó dinero a criptomonedas y frenó que sus hijos hablaran con la policía",
+   "resumen": "Un tribunal de San Diego liberó cerca de 1.300 elementos del expediente, que incluyen registros financieros, escuchas telefónicas y documentos sobre las entrevistas a los hijos de la pareja",
+   "fecha": "2026-12-23T15:07:09+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/paz-plantea-una-nueva-politica-hidrocarburifera-y-proyecta-a-ypfb-como-actor-estrategico-de-la-integracion-regional/",
+   "titulo": "Paz plantea una nueva política hidrocarburífera y proyecta a YPFB como actor estratégico de la integración regional",
+   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – El presidente del Estado, Rodrigo Paz, planteó una nueva etapa para el sector hidrocarburífero boliviano, basada en una nueva normativa, la apertura a socios privados nacionales e internacionales y el fortalecimiento de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) como empresa estratégica para el desarrollo y la integración […] La entrada Paz plantea una nueva política hidrocarburífera y…",
+   "fecha": "2026-12-23T15:05:25+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/trabajos-de-rescate-con-el-apoyo-de-un-helicoptero-de-defensa-civil/",
+   "titulo": "Trabajos de rescate con el apoyo de un helicóptero de Defensa Civil",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Defensa, Ernesto Justiniano Urenda, junto al alcalde del Gobierno Autónomo Municipal de Sorata, Lic. Eustaquio Huayta Poma y los concejales municipales Samuel Paye e Hilarión Soto, acompañan en las labores de rescate de los 34 trabajadores mineros atrapados en la comunidad San Lorenzo […] La entrada Trabajos de rescate con el apoyo de un helicóptero de Defensa Civil se publicó primero en…",
+   "fecha": "2026-12-23T15:00:28+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/mineros-siguen-atrapados-con-vida-en-sorata-les-dan-oxigeno-por-una-manga-y-trabajan-para-liberar-la-bocamina-KI25692679",
    "titulo": "Mineros siguen atrapados “con vida” en Sorata: les dan oxígeno por una manga y trabajan para liberar la bocamina",
@@ -55,6 +223,20 @@
    "resumen": "El hecho se suscitó en la zona sur de la capital cruceña, donde antisociales utilizaron un cable metálico para llevarse el dinero almacenado",
    "fecha": "2026-12-23T14:59:12.061528+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/una-bomba-ya-opera-en-la-mina-san-lorenzo-de-sorata-y-defensa-preve-instalar-mas-equipos-para-el-rescate/",
+   "titulo": "Una bomba ya opera en la mina San Lorenzo de Sorata y Defensa prevé instalar más equipos para el rescate",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Defensa, Ernesto Justiniano, llegó hasta la mina de San Lorenzo de Luriacani, en el municipio de Sorata, para supervisar las operaciones destinadas al rescate de los trabajadores que permanecen atrapados tras la inundación de la explotación minera. Desde el lugar, la autoridad informó […] La entrada Una bomba ya opera en la mina San Lorenzo de Sorata y Defensa prevé instalar más equipos…",
+   "fecha": "2026-12-23T14:57:20+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/activan-desague-mina-sorata-rescate-mineros-atrapados_1798037660",
+   "titulo": "Activan el desagüe de la mina en Sorata para el rescate de mineros atrapados",
+   "resumen": "El Ministro de Defensa supervisó las operaciones en San Lorenzo de Luriacani. Una trabajadora pidió reforzar los equipos de bombeo para evacuar el agua que mantiene atrapados a sus compañeros.",
+   "fecha": "2026-12-23T14:54:20+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/bombean-agua-llegar-mineros-atrapados-mina-sorata/202612231053271000890.html",
@@ -3331,188 +3513,6 @@
    "resumen": "Nueva Presencia Las intensas lluvias provocaron la crecida y el desborde del río Merke, en el municipio de Mapiri, provincia Larecaja. La riada destruyó el puente que conecta con Santa Rosa, arrastró vehículos y afectó a familias de la zona. El Gobierno activó la coordinación con Defensa Civil y movilizó personal militar y rescatistas para atender la emergencia. Las fuertes precipitaciones registradas en el norte del departamento de La Paz…",
    "fecha": "2026-12-22T12:25:24+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/dinero/urupabol-admite-inversion-privada-clave-hidrovia_1797941858",
-   "titulo": "Urupabol admite que la inversión privada es clave para la hidrovía",
-   "resumen": "Santa Cruz será sede del foro empresarial de los tres países en marzo de 2027. Dos meses más de navegación permitirá a Bolivia exportar $us 200 millones",
-   "fecha": "2026-12-22T12:17:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/revelan-que-empresas-chinas-entrenan-su-ia-con-chips-de-nvidia-desde-centros-de-datos-en-estados-unidos/",
-   "titulo": "Revelan que empresas chinas entrenan su IA con chips de Nvidia desde centros de datos en Estados Unidos",
-   "resumen": "Tencent, Alibaba y ByteDance alquilaron capacidad de cómputo en instalaciones de California y Virginia para acceder a semiconductores avanzados cuya exportación a China está prohibida",
-   "fecha": "2026-12-22T12:16:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-mujer-aplastada-por-una-perforadora-en-brickell-demando-a-la-constructora-dice-que-la-maquina-no-tenia-soportes/",
-   "titulo": "Una mujer aplastada por una perforadora en Brickell demandó a la constructora: dice que la máquina no tenía soportes",
-   "resumen": "La conductora reclama más de USD 50.000 tras el derrumbe de una máquina de 100 toneladas junto a la futura sede global de Citadel en Miami",
-   "fecha": "2026-12-22T12:11:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/22/el-servicio-postal-de-eeuu-investiga-un-ciberataque-tras-el-reclamo-de-un-grupo-que-dice-haber-robado-sus-bases-de-datos/",
-   "titulo": "El Servicio Postal de EEUU investiga un ciberataque tras el reclamo de un grupo que dice haber robado sus bases de datos",
-   "resumen": "El grupo The Cabal afirma tener información de empleados y 5.700 contraseñas sin cifrar; la agencia no confirma el robo y asegura que el servicio funciona con normalidad",
-   "fecha": "2026-12-22T12:11:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/dinero/cadena-hidrocarburos-experiencia-regional-ha-sido-positiva-trabajar-sector-empresarial_1797941446",
-   "titulo": "Cadena de hidrocarburos: la experiencia regional ha sido positiva al trabajar con el sector empresarial",
-   "resumen": "Brasil, Argentina y Colombia ofrecen experiencias de participación privada en la cadena de hidrocarburos",
-   "fecha": "2026-12-22T12:10:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/cuanto-cuesta-dolar-bolivia-este-martes-22-diciembre-cotizacion-sigue-cayendo_1797940632",
-   "titulo": "¿Cuánto cuesta el dólar en Bolivia este martes 22 de diciembre? La cotización sigue cayendo",
-   "resumen": "El tipo de cambio oficial bajó 20 centavos en diez días y este martes registró un nuevo retroceso de tres centavos, según el BCB.",
-   "fecha": "2026-12-22T11:57:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/los-cancilleres-de-bolivia-y-peru-abren-este-martes-el-paso-fronterizo-extrema-san-lorenzo-en-pando-MF25649476",
-   "titulo": "Los cancilleres de Bolivia y Perú abren este martes el paso fronterizo Extrema - San Lorenzo en Pando",
-   "resumen": "El presidente Rodrigo Paz anunció que delegaciones de alto nivel de los dos países llegarán a esa región. “Hemos quedado de acuerdo que irán cancilleres, irá...",
-   "fecha": "2026-12-22T11:50:49.214610+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/vamos-a-tomar-unas-chelas-los-chats-que-la-fiscalia-presenta-como-prueba-contra-los-jueces-anez-y-gutierrez-BH25664984",
-   "titulo": "“Vamos a tomar unas chelas”: Los chats que la Fiscalía presenta como prueba contra los jueces Áñez y Gutiérrez",
-   "resumen": "La fiscal departamental Rose María Barrientos informó que los delitos por los que se investiga al juez Álvaro Gutiérrez son tráfico de influencias y consorci...",
-   "fecha": "2026-12-22T11:50:49.214610+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/con-una-soga-metalica-y-usando-un-vehiculo-delincuentes-roban-el-dinero-de-un-cajero-automatico-EH25665076",
-   "titulo": "Con una soga metálica y usando un vehículo, delincuentes roban el dinero de un cajero automático",
-   "resumen": "El hecho se suscitó en la zona sur de la capital cruceña, cuando dos antisociales encapuchados se dieron modos para poder retirar la estructura metálica dond...",
-   "fecha": "2026-12-22T11:50:49.214610+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/cochabamba-incendio-en-un-centro-de-comida-rapida-de-la-avenida-heroinas-deja-danos-materiales-sin-heridos-KH25664961",
-   "titulo": "Cochabamba: Incendio en un centro de comida rápida de la avenida Heroínas deja daños materiales sin heridos",
-   "resumen": "Una aparente fuga de gas provocó el fuego anoche en el local. Vecinos y bomberos del SAR Bolivia lograron evacuar a los presentes y controlar las llamas para...",
-   "fecha": "2026-12-22T11:50:49.214610+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/mhoni-vidente-revela-las-predicciones-para-cada-signo-en-2027-que-te-espera-CF25645755",
-   "titulo": "Mhoni Vidente revela las predicciones para cada signo en 2027, ¿qué te espera?",
-   "resumen": "La astróloga compartió sus predicciones en cuanto al amor, trabajo, viajes, dinero y sorpresas marcarán a los 12 signos del zodiaco",
-   "fecha": "2026-12-22T11:50:49.214610+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/farandula/recien-casados-las-primeras-fotos-de-tini-y-rodrigo-de-paul-tras-su-boda-NF25648498",
-   "titulo": "¡Recién casados! Las primeras fotos de Tini y Rodrigo De Paul tras su boda",
-   "resumen": "Tras una celebración privada y bajo protocolos para evitar la difusión de imágenes, la esposa de Ángel Di María sorprendió al publicar las primeras fotos de ...",
-   "fecha": "2026-12-22T11:50:49.214610+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/dinero/ypfb-refinacion-cambia-modelo-negocio-pasa-combustible-crudo_1797940061",
-   "titulo": "YPFB Refinación cambia su modelo de negocio y pasa del combustible al crudo",
-   "resumen": "Brasil, Argentina y Colombia ofrecen experiencias de participación privada en la cadena de hidrocarburos. La sostenibilidad dependerá del acceso al crédito",
-   "fecha": "2026-12-22T11:47:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/polemica-prestigiosa-universidad-stanford-alumno-acusado-violacion-le-permitio-regresar-campus_1797939890",
-   "titulo": "La polémica en la prestigiosa Universidad de Stanford por el alumno acusado de violación al que se le permitió regresar al campus",
-   "resumen": "Los estudiantes de la Universidad de Stanford nunca olvidan la primera vez que llegan a su prestigioso campus en Silicon Valley, en el norte de California",
-   "fecha": "2026-12-22T11:44:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/gobierno-promulga-tres-leyes-creditos-us-845-millones-bolivia_1797939840",
-   "titulo": "Gobierno promulga tres leyes de créditos por $us 845 millones para Bolivia",
-   "resumen": "Los recursos provienen de la CAF, el Banco Mundial y el BID. Dos operaciones están destinadas al financiamiento de políticas de sostenibilidad fiscal y crecimiento económico, mientras que la tercera financiará obras complementarias en la carretera Santa Bárbara-Caranavi.",
-   "fecha": "2026-12-22T11:44:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/apartan-a-una-agente-tras-arrestar-a-una-madre-con-su-bebe-en-brazos-en-miami/",
-   "titulo": "Apartan a una agente tras arrestar a una madre con su bebé en brazos en Miami",
-   "resumen": "Un video muestra que la uniformada Linda Franco tomó del cabello a Viana Díaz, acusada de agredir a una policía durante un partido en el Hard Rock Stadium",
-   "fecha": "2026-12-22T11:36:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/22/china-amenazo-con-contramedidas-tras-la-aprobacion-de-restricciones-a-las-exportaciones-de-chips-de-estados-unidos/",
-   "titulo": "China amenazó con contramedidas tras la aprobación de restricciones a las exportaciones de chips de Estados Unidos",
-   "resumen": "El portavoz de Comercio de Beijing sostuvo que el paquete amplía de forma desmesurada la seguridad nacional y advirtió que defenderá la soberanía, las empresas locales y las cadenas mundiales de suministro",
-   "fecha": "2026-12-22T11:33:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tangara-inti-nueva-especie-ave-espero-20-anos-ser-reconocida_1797938266",
-   "titulo": "La tangara inti es una nueva especie de ave que esperó 20 años para ser reconocida",
-   "resumen": "La tangara anida en Bolivia y emigra hacia Perú en busca de alimento. Su extraño movimiento migratorio explica por qué pasó desapercibida durante tanto tiempo para los ornitólogos. Ahora su hábitat se encuentra amenazado por la minería ilegal",
-   "fecha": "2026-12-22T11:18:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/condenan-a-la-universidad-del-sur-de-california-a-pagar-usd-25-millones-a-mas-de-2000-exalumnos-por-manipular-rankings-universitarios/",
-   "titulo": "Condenan a la Universidad del Sur de California a pagar USD 25 millones a más de 2.000 exalumnos por manipular rankings universitarios",
-   "resumen": "Un jurado federal en Los Ángeles determinó que la Escuela de Educación Rossier ocultó datos sobre la selectividad de sus doctorados durante ocho años y usó esa información distorsionada para captar matrículas de posgrado",
-   "fecha": "2026-12-22T11:17:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/veo-a-una-nina-asustada-la-hermana-de-christa-pike-revela-que-no-puede-banarse-sola-ni-mover-las-manos-tras-la-ejecucion-fallida/",
-   "titulo": "\"Veo a una niña asustada\": la hermana de Christa Pike revela que no puede bañarse sola ni mover las manos tras la ejecución fallida",
-   "resumen": "Alicia Wills visitó a su hermana por primera vez desde el 30 de septiembre y describió daño nervioso permanente, heridas hasta el hueso y un profundo deterioro emocional",
-   "fecha": "2026-12-22T11:14:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/exconcejal-san-matias-acusado-ser-jefe-mafioso_1797937999",
-   "titulo": "Exconcejal de San Matías es acusado de ser jefe mafioso",
-   "resumen": "Juanito Vargas Pesoa debe responder por tráfico de drogas y la tenencia de municiones de grueso calibre",
-   "fecha": "2026-12-22T11:14:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-respalda-fiscal-magistrados-advierten-presion-justicia_1797937337",
-   "titulo": "Paz respalda al fiscal y magistrados advierten sobre presión a la justicia",
-   "resumen": "La detención de Carla Áñez y Álvaro Gutiérrez provocó varios pronunciamientos. El Gobierno niega injerencia y defiende las investigaciones por presuntos delitos vinculados con decisiones judiciales",
-   "fecha": "2026-12-22T11:02:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/asamblea-cierra-ano-sola-ley-estructural-apunta-reformar-cpe_1797937073",
-   "titulo": "La Asamblea cierra el año con una sola ley estructural y apunta a reformar la CPE",
-   "resumen": "Todas las bancadas coinciden en que su prioridad es la reforma a la Constitución, pero en un primer intento para declarar la prioridad de este cambio, no lograron ponerse de acuerdo. Se busca un cambio estructural del modelo económico",
-   "fecha": "2026-12-22T10:57:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/exdirigente-de-la-cob-plantea-que-mineros-cooperativistas-aporten-hasta-30-al-estado-algunos-tienen-mas-de-us-100-millones-DH25664766",
-   "titulo": "Exdirigente de la COB plantea que mineros cooperativistas aporten hasta 30% al Estado: “Algunos tienen más de $us 100 millones”",
-   "resumen": "Jaime Solares, expresidente de la COB, cuestiona que las cooperativas aporten solo $us 60 millones pese al ‘boom’ del oro y pide que la contribución suba del...",
-   "fecha": "2026-12-22T10:53:13.638825+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/china-amenaza-con-responder-a-las-nuevas-restricciones-de-eeuu-a-la-exportacion-de-chips-DH25664722",
-   "titulo": "China amenaza con responder a las nuevas restricciones de EEUU a la exportación de chips",
-   "resumen": "Las declaraciones surgen luego de que los legisladores estadounidenses aprobaran un texto que endurece los controles a la exportación de chips, claves para e...",
-   "fecha": "2026-12-22T10:53:13.638825+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/emapa-concreta-cierre-17-tiendas-alista-nuevo-modelo-comercial-2027_1797936635",
-   "titulo": "Emapa concreta el cierre de 17 tiendas y alista un nuevo modelo comercial para 2027",
-   "resumen": "Luego de que se identificó alquileres elevados, sucursales que no generaban ingresos y presuntas irregularidades en el manejo de las cajas, entre otros. La estatal ahora proyecta abrir sucursales en zonas de mayor movimiento económico.",
-   "fecha": "2026-12-22T10:50:35+00:00",
-   "medio": "El Deber"
   }
  ]
 }
