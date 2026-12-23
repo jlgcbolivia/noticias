@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T20:49:52.873538+00:00",
+ "actualizado": "2026-12-23T21:45:57.918687+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/buzos-ingresan-al-centro-minero-de-sorata-para-rescatar-a-mas-de-30-trabajadores-atrapados-BA25705361",
+   "titulo": "Buzos ingresan al centro minero de Sorata para rescatar a más de 30 trabajadores atrapados",
+   "resumen": "Más de 30 mineros se encuentran atrapados en el centro minero de Sorata, en el norte del departamento de La Paz. Una riada ha provocado la tragedia en este m...",
+   "fecha": "2026-12-23T21:45:57.918687+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/combustibles-ypfb-proyecta-dos-plantas-con-capacidad-de-100-millones-de-litros-para-santa-cruz-y-la-paz-MA25705696",
+   "titulo": "Combustibles: YPFB proyecta dos plantas con capacidad de 100 millones de litros para Santa Cruz y La Paz",
+   "resumen": "El presidente de la petrolera estatal anunció un nuevo modelo de reactivación de las refinerías y también la instalación de 16 laboratorios para fortalecer e...",
+   "fecha": "2026-12-23T21:45:57.918687+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/trasladan-a-la-jueza-carla-lorena-anez-a-la-felcc-a-la-espera-de-su-audiencia-cautelar-NA25705239",
+   "titulo": "Trasladan a la jueza Carla Lorena Añez a la Felcc a la espera de su audiencia cautelar",
+   "resumen": "La jueza, junto con el juez Álvaro Gutiérrez, es investigada por los presuntos delitos de prevaricato, consorcio de jueces y tráfico de influencias",
+   "fecha": "2026-12-23T21:45:57.918687+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/revilla-plantea-modificar-la-ley-minera-para-impulsar-una-explotacion-con-tecnologia-y-mejores-condiciones-FA25704562",
+   "titulo": "Revilla plantea modificar la Ley Minera para “impulsar una explotación con tecnología y mejores condiciones”",
+   "resumen": "Más de 30 mineros quedaron atrapados en un centro aurífero de Sorata tras una riada. Según el gobernador Luis Revilla, los trabajadores permanecen en un sect...",
+   "fecha": "2026-12-23T21:45:57.918687+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/sorata-declara-10-dias-de-duelo-tras-muertes-por-riada-e-inundacion-GA25702664",
+   "titulo": "Sorata declara 10 días de duelo tras muertes por riada e inundación",
+   "resumen": "La madrugada de este martes, una riada sorprendió a las personas en el norte de La Paz dejando muertos y personas atrapadas en una mina",
+   "fecha": "2026-12-23T21:45:57.918687+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/responsabilidad-y-desafios-de-los-nuevos-liderazgos-GH25666891",
+   "titulo": "Responsabilidad y desafíos de los nuevos liderazgos",
+   "resumen": "",
+   "fecha": "2026-12-23T21:45:57.918687+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/te-llegan-mensajes-con-ofertas-de-regalos-att-pide-precaucion-con-las-estafas/",
+   "titulo": "¿Te llegan mensajes con ofertas de regalos? ATT pide precaución con las estafas",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– Para evitar caer en ofertas digitales engañosas, la Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) pidió precaución antes de ingresar a enlaces, responder mensajes o compartir datos personales. La institución exhortó además a que la población pueda presentar las denuncias o cualquier intento de […] La entrada ¿Te llegan mensajes con ofertas de regalos? ATT pide precaución…",
+   "fecha": "2026-12-23T21:40:34+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/todo-politico-juez-alvaro-gutierrez-cuestiona-proceso-audiencia-cautelar_1798060941",
+   "titulo": "“Todo es político”, juez Álvaro Gutiérrez cuestiona el proceso en su audiencia cautelar",
+   "resumen": "El Ministerio Público solicitó 180 días de detención preventiva en la cárcel de Palmasola, mientras que su abogado defensor, Jerjes Justiniano Atala, pidió que se disponga su libertad",
+   "fecha": "2026-12-23T21:22:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/paz-promulga-la-ley-de-regulacion-y-articulacion-del-financiamiento-climatico-y-de-biodiversidad/",
+   "titulo": "Paz promulga la Ley de Regulación y Articulación del Financiamiento Climático y de Biodiversidad",
+   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI).– La Ley de Regulación y Articulación del Financiamiento Climático y de Biodiversidad en Bolivia fue promulgada este miércoles por el presidente Rodrigo Paz. El acto se realizó en la sede de la Confederación de Pueblos Indígenas de Bolivia (CIDOB), en Santa Cruz. “Esta ley es para entendernos […] La entrada Paz promulga la Ley de Regulación y Articulación del Financiamiento Climático y de Biodiversidad…",
+   "fecha": "2026-12-23T21:13:46+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-promulga-la-ley-de-financiamiento-climatico-y-busca-generar-recursos-con-el-cuidado-del-medio-ambiente/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-la-ley-de-financiamiento-climatico-y-busca-generar-recursos-con-el-cuidado-del-medio-ambiente",
+   "titulo": "Paz promulga la Ley de Financiamiento Climático y busca generar recursos con el cuidado del medio ambiente",
+   "resumen": "El presidente del Estado, Rodrigo Paz, promulgó este miércoles la Ley Marco de Regulación y Articulación del Financiamiento Climático y de Biodiversidad y aseveró que se busca que el país… The post Paz promulga la Ley de Financiamiento Climático y busca generar recursos con el cuidado del medio ambiente first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T21:12:38+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/diego-hoyos-voy-trabajar-entusiasmo-ganas-hacer-cosas-bien_1798060214",
+   "titulo": "Diego Hoyos: “Voy a trabajar con entusiasmo y ganas de hacer las cosas bien”",
+   "resumen": "En entrevista con Última Jugada de DIEZ, el nuevo mediocampista celeste explicó los motivos detrás de su llegada a la Academia cruceña y se refirió al trabajo que espera realizar bajo las órdenes de Cristian Díaz.",
+   "fecha": "2026-12-23T21:10:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/desembolsan-bs-211-millones-pago-prediario-bono-vacunacion_1798059858",
+   "titulo": "Desembolsan más de Bs 211 millones para el pago del prediario y el bono de vacunación",
+   "resumen": "El desembolso se hizo efectivo a un día de la promulgación de la Ley 1807, denominada Ley de Transferencia Excepcional de Recursos a las Gobernaciones que fue, previamente sancionada por la Asamblea Legislativa Plurinacional",
+   "fecha": "2026-12-23T21:04:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/catherine-pollard-jura-su-cargo-como-primera-secretaria-general-en-funciones-en-la-historia-de",
+   "titulo": "Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU",
+   "resumen": "EUROPA PRESS La diplomática guyanesa Catherine Pollard se ha convertido en la primera mujer en dirigir Naciones Unidas en toda la historia de la institución, tras su nombramiento por la Asamblea General como Secretaria General en funciones durante dos meses, a partir del 1 de enero de 2027, hasta el 28 de febrero. La Asamblea, integrada por 193 Estados miembros, ha tomado este miércoles la decisión a propuesta del Consejo de Seguridad, que…",
+   "fecha": "2026-12-23T20:58:06+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/entrega-equipos-insumos-tres-municipios-afectados-lluvias-paz_1798059227",
+   "titulo": "Entrega equipos e insumos a tres municipios afectados por las lluvias en La Paz",
+   "resumen": "La dotación incluye botas de agua, palas, picotas y guantes, destinados al personal que realiza labores de intervención en las zonas afectadas por los eventos adversos",
+   "fecha": "2026-12-23T20:53:47+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/mineros-atrapados-viceministro-senala-que-la-extraccion-de-agua-de-la-mina-entro-en-su-etapa-final-NA25704090",
    "titulo": "Mineros atrapados: Viceministro señala que la extracción de agua de la mina entró en su etapa final",
@@ -107,7 +205,7 @@
   },
   {
    "url": "https://eldeber.com.bo/la-paz/sorata-cuatro-buzos-llegan-equipos-insumos-reforzar-rescate-mineros-atrapados_1798056778",
-   "titulo": "Sorata: cuatro buzos llegan con equipos e insumos para reforzar el rescate de mineros atrapados",
+   "titulo": "Sorata: buzos ingresan a la mina para rescatar a más de 30 trabajadores atrapados",
    "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó el arribo del personal y los suministros. “Ya llegaron cuatro buzos con todos sus equipos, un par de bidones de 60 litros de diésel y algunos víveres también”, detalló",
    "fecha": "2026-12-23T20:12:58+00:00",
    "medio": "El Deber"
@@ -3415,104 +3513,6 @@
    "resumen": "El mayor acuerdo bajo la Ley de Reclamos Falsos contra un proveedor de cuidado de heridas cierra un caso en el que la compañía ocultó condenas penales, pagó a clínicos y facturó como atención médica servicios que nunca supervisó un médico",
    "fecha": "2026-12-22T16:44:44+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/deslizamiento-bloquea-la-via-locotal-villa-tunari-maquinaria-de-la-abc-trabaja-en-la-zona/",
-   "titulo": "Deslizamiento bloquea la vía Locotal–Villa Tunari; maquinaria de la ABC trabaja en la zona",
-   "resumen": "Cochabamba, 22 de diciembre de 2026 (ABI). – Debido a un derrumbe, la Administradora Boliviana de Carreteras (ABC) informó que se cortó la transitabilidad en el tramo Locotal – Villa Tunari. De acuerdo con el reporte de la entidad, el deslizamiento ocurrió en el sector de San Jacinto, en el departamento de Cochabamba.Ante esta situación, […] La entrada Deslizamiento bloquea la vía Locotal–Villa Tunari; maquinaria de la ABC trabaja en la zona se…",
-   "fecha": "2026-12-22T16:39:23+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/denuncian-sistema-sorteos-judiciales-habria-sido-manipulado-beneficiar-ciertos-jueces_1797957505",
-   "titulo": "Denuncian que el sistema de sorteos judiciales habría sido manipulado para beneficiar a ciertos jueces",
-   "resumen": "Una abogada habría tenido acceso al sistema informático y lo habría paralizado para favorecer a determinados administradores de justicia, según denunció la magistrada titular del Tribunal Supremo de Justicia de Bolivia.",
-   "fecha": "2026-12-22T16:38:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/evismo-presenta-denuncia-penal-por-los-cortes-de-energ%C3%ADa-en-el-tr%C3%B3pico",
-   "titulo": "Evismo presenta denuncia penal por los cortes de energía en el Trópico",
-   "resumen": "Evo Morales y autoridades del Trópico de Cochabamba presentaron este martes una denuncia penal contra Fernando Cerimedo y funcionarios del área de energía, debido a los cortes de electricidad que consideraron intencionales en esa región. La información fue proporcionada por el dirigente David Veizaga, quien se trasladó a Sucre para formalizar la denuncia.",
-   "fecha": "2026-12-22T16:37:59+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-reconoce-interes-patricio-rodriguez_1797957063",
-   "titulo": "Blooming reconoce su interés por Patricio Rodríguez",
-   "resumen": "La dirigencia celeste comenzó a trabajar en el armado del plantel para 2027 y tiene al mediocampista argentino entre sus prioridades. Fabricio Franzhek, secretario general del club, confirmó a DIEZ que existe interés en contar con sus servicios, aunque reconoció que sus pretensiones económicas son elevadas.",
-   "fecha": "2026-12-22T16:31:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pando/bolivia-apunta-conectar-peru-brasil-traves-nuevo-corredor-comercial_1797957049",
-   "titulo": "Bolivia apunta a conectar Perú y Brasil a través de un nuevo corredor comercial",
-   "resumen": "El Ministro de la Presidencia afirmó que la carretera Extrema-Cobija ya cuenta con financiamiento y que permitirá vincular los mercados de Pando y Beni con Brasil y los puertos peruanos.",
-   "fecha": "2026-12-22T16:30:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/diesel-calcula-precio-cambia-nuevo-decreto_1797956672",
-   "titulo": "Diésel: ¿cómo se calcula el precio y qué cambia con el nuevo decreto?",
-   "resumen": "El Decreto Supremo 5792 permite actualizar siete componentes de la estructura de costos del combustible cuando registren variaciones. La fórmula mantiene como referencia una cotización internacional publicada en Houston, pero incorpora una vía adicional para modificar el precio por cambios en costos de importación y logística.",
-   "fecha": "2026-12-22T16:24:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-policia-de-florida-fue-arrestado-por-vender-peptidos-por-discord-y-lavar-dinero-en-tiktok-shop/",
-   "titulo": "Un policía de Florida fue arrestado por vender péptidos por Discord y lavar dinero en TikTok Shop",
-   "resumen": "Thomas Joseph Seponski Jr., agente del condado de Marion desde agosto de 2024, quedó detenido sin fianza el 21 de diciembre y enfrenta decenas de imputaciones por comercialización no autorizada de fármacos",
-   "fecha": "2026-12-22T16:23:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/condenan-largas-penas-prision-6-miembros-equipo-medico-maradona-muerte-astro-argentino-2020_1797956590",
-   "titulo": "Condenan a largas penas de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino en 2020",
-   "resumen": "Un tribunal argentino condenó este martes a seis profesionales de la salud por su rol en la muerte del astro del fútbol argentino ​​Diego Armando Maradona, quien falleció en 2020 a los 60 años",
-   "fecha": "2026-12-22T16:23:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/todo-por-partes-33/",
-   "titulo": "TODO POR PARTES",
-   "resumen": "🔭 HOY EN TODO POR PARTES | Martes 22 de diciembre, desde las 12:00 🌎 ¿Por qué, mientras Bolivia recibe el verano, medio planeta empieza el invierno? En \"Un grano en el universo\", nuestro segmento de astronomía, viajamos de los solsticios y equinoccios a los templos que las antiguas civilizaciones alinearon con el sol. Y seguimos más lejos: hasta Saturno y Urano, donde las estaciones pueden durar décadas. Una invitación a mirar el cielo y…",
-   "fecha": "2026-12-22T16:21:23+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://abi.bo/tab-traslada-83-vacas-lecheras-de-alta-genetica-con-exito-desde-chile-hasta-panama-en-vuelo-de-carga/",
-   "titulo": "TAB traslada 83 vacas lecheras de alta genética con éxito desde Chile hasta Panamá en vuelo de carga",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Transportes Aéreos Bolivianos (TAB) informó que concretó, exitosamente, el transporte aéreo de 83 vacas lecheras de alta genética, con un peso aproximado de 49.000 kilogramos, desde Santiago de Chile hasta la ciudad de Panamá. “Por las características de la carga, esta operación demandó una planificación especializada […] La entrada TAB traslada 83 vacas lecheras de alta genética con éxito desde Chile…",
-   "fecha": "2026-12-22T16:20:42+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/promulgan-ley-que-aprueba-credito-de-us-500-millones-del-banco-mundial-para-sostenibilidad-fiscal/",
-   "titulo": "Promulgan ley que aprueba crédito de $us 500 millones del Banco Mundial para sostenibilidad fiscal",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz promulgó la Ley 1809, normativa que viabiliza un crédito internacional por $us 500 millones destinados al respaldo económico y fiscal del país. De acuerdo con el Artículo Único de la disposición publicada en la Gaceta Oficial de Bolivia, la norma aprueba el […] La entrada Promulgan ley que aprueba crédito de $us 500 millones del Banco Mundial para sostenibilidad fiscal se publicó…",
-   "fecha": "2026-12-22T16:20:05+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/condenan-seis-profesionales-salud-muerte-maradona_1797956246",
-   "titulo": "Condenan a seis profesionales de la salud por la muerte de Maradona",
-   "resumen": "El médico de cabecera Leopoldo Luque recibió 10 años de prisión por homicidio simple con dolo eventual. Otros cinco integrantes del equipo médico también fueron sentenciados por su responsabilidad en el fallecimiento del astro argentino.",
-   "fecha": "2026-12-22T16:17:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/edwin-callapino-propone-cambiar-2-ascensos-directos-dos-descensos-directos-2027/202612221214231000855.html",
-   "titulo": "Edwin Callapino propone cambiar a 2 ascensos directos y dos descensos directos para el 2027",
-   "resumen": "¿Quién sale favorecido? El vicepresidente de la Federación Boliviana de Fútbol (FBF) y titular de la División Aficionados, Edwin Callapino, anunció que impulsará una importante reforma en el sistema de competencia para la temporada 2027: suprimir...",
-   "fecha": "2026-12-22T16:14:23+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/jaime-soliz-jueces-clan-amigos_1797956034",
-   "titulo": "Jaime Soliz: “Los jueces son un clan de amigos”",
-   "resumen": "Cinco jueces se excusaron de definir la situación de su colega Álvaro Gutiérrez. Soliz pidió revisar la elección de magistrados y confirmó que se postulará a fiscal general.",
-   "fecha": "2026-12-22T16:13:54+00:00",
-   "medio": "El Deber"
   }
  ]
 }
