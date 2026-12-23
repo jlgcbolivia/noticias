@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T08:17:55.235713+00:00",
+ "actualizado": "2026-12-23T09:55:58.499820+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,17 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eju.tv/2026/12/papa-leon-xiv-anuncia-la-llegada-del-mesias-reza-por-la-paz-duradera-y-los-migrantes-en-peligro/",
+   "titulo": "Papa León XIV anuncia la llegada del Mesías, reza por la paz duradera y los migrantes en peligro",
+   "resumen": "",
+   "fecha": "2026-12-23T09:44:37+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/trump-dijo-que-apoyaria-una-intervencion-de-israel-en-gaza-contra-hamas-si-el-grupo-terrorista-no-entrega-las-armas/",
    "titulo": "Trump dijo que apoyaría una intervención de Israel en Gaza contra Hamas si el grupo terrorista no entrega las armas",
@@ -64,6 +71,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261222/alistan-operativo-aereo-rescatar-35-mineros-atrapados-sorata",
+   "titulo": "Alistan operativo aéreo para rescatar a 35 mineros atrapados en Sorata",
+   "resumen": "El Gobierno mediante el Ministerio de Defensa y las Fuerzas Armadas, alista un operativo aéreo para rescatar a 35 mineros que permanecen atrapados en el interior de una mina, cerca de Sorata, provincia Larecaja, en La Paz, cuya salida quedó bloqueada por el desborde de un río. Para esta operación se movilizó un helicóptero de la Fuerza Aérea Boliviana (FAB) y equipos especializados de rescate, cuyo ingreso está previsto para las primeras horas…",
+   "fecha": "2026-12-23T04:00:36+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/gobierno-mineros-reciben-oxigeno-por-una-manga-y-se-instalara-un-centro-de-operaciones-en-guanay-HJ25684210",
    "titulo": "Gobierno: Mineros reciben oxígeno por una manga y se instalará un centro de operaciones en Guanay",
    "resumen": "Más de 30 trabajadores se encuentran atrapados en una mina tras la riada en Sorata, zona norte de La Paz. El ministro Ernesto Justiniano señaló que hay señal...",
@@ -97,6 +111,13 @@
    "resumen": "",
    "fecha": "2026-12-23T03:10:16+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261222/paz-asegura-que-no-privatizara-ypfb",
+   "titulo": "Paz asegura que no privatizará YPFB",
+   "resumen": "El presidente Rodrigo Paz aseguró que Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) no será privatizada y planteó la posibilidad de incorporar socios privados nacionales e internacionales para impulsar su desarrollo. Durante el acto de conmemoración de los 90 años de la petrolera, celebrado este martes en Santa Cruz de la Sierra, el primer mandatario defendió la participación de capital privado como una alternativa para fortalecer las…",
+   "fecha": "2026-12-23T03:09:46+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eju.tv/2026/12/caiga-quien-caiga-advierte-el-ministro-blanco-sobre-la-investigacion-de-la-gasolina-desestabilizada/",
@@ -470,6 +491,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/ypfb-requiere-reforma-urgente_1797984384",
+   "titulo": "YPFB requiere de reforma urgente",
+   "resumen": "",
+   "fecha": "2026-12-23T00:06:24+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://oxigeno.bo/ni-cavani-ni-guerrero-o-falcao-martins-considera-ser-mejor-9-a-nivel-selecciones-pero-se-rinde-ante-luis-suarez/?utm_source=rss&utm_medium=rss&utm_campaign=ni-cavani-ni-guerrero-o-falcao-martins-considera-ser-mejor-9-a-nivel-selecciones-pero-se-rinde-ante-luis-suarez",
    "titulo": "Ni Cavani, ni Guerrero o Falcao: Martins considera ser mejor ‘9’ a nivel selecciones, pero se rinde ante Luis Suárez",
    "resumen": "El goleador histórico de la Selección boliviana de fútbol, Marcelo Martins, se sometió a un conocido juego viral con el creador de contenido uruguayo Guillefútbol y sus respuestas ya generan… The post Ni Cavani, ni Guerrero o Falcao: Martins considera ser mejor ‘9’ a nivel selecciones, pero se rinde ante Luis Suárez first appeared on Oxígeno Digital .",
@@ -477,10 +505,24 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1797984256",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-23T00:04:16+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/temporada-2027-golf-boliviano-tendra-total-38-campeonatos_1797984134",
    "titulo": "La temporada 2027 del golf boliviano tendrá un total de 38 campeonatos",
    "resumen": "La Federación Boliviana de Golf aprobó el calendario de competiciones para 2027, que contempla 38 torneos y tiene como principal atractivo la Copa Los Andes, que volverá a Santa Cruz después de una década.",
    "fecha": "2026-12-23T00:02:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/bolivia-faltan-buenas-politicas-sobran-malos-politicos_1797984077",
+   "titulo": "Bolivia: faltan buenas políticas y sobran malos políticos",
+   "resumen": "",
+   "fecha": "2026-12-23T00:01:17+00:00",
    "medio": "El Deber"
   },
   {
@@ -491,11 +533,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/volvimos-acercarnos-luna-tierra-seguimos-ponernos-acuerdo_1797983920",
+   "titulo": "Volvimos a acercarnos a la Luna. Pero en la Tierra seguimos sin ponernos de acuerdo",
+   "resumen": "",
+   "fecha": "2026-12-22T23:58:40+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-controlador-aereo-denuncio-que-la-ia-de-la-faa-es-cuestion-de-tiempo-para-provocar-una-tragedia/",
    "titulo": "Un controlador aéreo denunció que la IA de la FAA es \"cuestión de tiempo\" para provocar una tragedia",
    "resumen": "Michael Rejent alertó al Congreso que el sistema SMART fue implementado con demasiada rapidez y ya generó rutas que contradecían alertas meteorológicas activas en varios aeropuertos",
    "fecha": "2026-12-22T23:57:55+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/este-2027-ayudese-si-mismo-presidente_1797983713",
+   "titulo": "Este 2027, ayúdese a sí mismo, presidente",
+   "resumen": "Mientras las oposiciones no vean ganancias en el caos, Rodrigo Paz conservará el poder. Pero el silencio, la falta de estrategia, la escasez de alianzas y el hiperpresidencialismo juegan en su contra.",
+   "fecha": "2026-12-22T23:55:13+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/el-caso-del-juez-alvaro-gutierrez-retorna-al-juzgado-sexto-este-miercoles-sera-su-audiencia/",
@@ -512,10 +568,24 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/familia-lugar-siempre-podemos-volver_1797983501",
+   "titulo": "La familia: el lugar al que siempre podemos volver",
+   "resumen": "",
+   "fecha": "2026-12-22T23:51:41+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/bbc/4-claves-entender-creciente-tension-ee-uu-cuba-marco-ejercicios-militares-washington-cerca-isla_1797983374",
    "titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba en el marco de los ejercicios militares de Washington cerca de la isla",
    "resumen": "El presidente Donald Trump ha planteado repetidamente la posibilidad de una acción militar para derrocar al gobierno comunista de Cuba, un país que su administración describe como una amenaza para la seguridad nacional de Estados Unidos",
    "fecha": "2026-12-22T23:49:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/guardabosques-constitucion_1797983195",
+   "titulo": "Guardabosques de la Constitución",
+   "resumen": "",
+   "fecha": "2026-12-22T23:46:35+00:00",
    "medio": "El Deber"
   },
   {
@@ -622,6 +692,13 @@
    "resumen": "Las autoridades informaron que los trabajadores continúan con vida y anunciaron un operativo aéreo para llegar hasta el lugar y ejecutar las tareas de rescate",
    "fecha": "2026-12-22T22:58:01+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261222/fepc-ministro-trabajo-plantean-agenda-crear-empleo-formal",
+   "titulo": "La FEPC y ministro de Trabajo plantean una agenda para crear empleo formal",
+   "resumen": "La Federación de Entidades Empresariales Privadas de Cochabamba (FEPC) sostuvo una reunión con el ministro de Trabajo, Pablo Camacho, en el marco de una agenda de acercamiento del Gobierno con los sectores productivos y laborales con los nueve departamentos, según un reporte de prensa. Durante el encuentro se planteó una agenda de trabajo tripartita orientada a reducir la burocracia laboral, recuperar la competitividad empresarial y preservar y…",
+   "fecha": "2026-12-22T22:57:25+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/22/la-gobernadora-de-nueva-york-indulto-a-50-cent-por-dos-condenas-de-drogas-de-hace-32-anos/",
@@ -1574,6 +1651,13 @@
    "resumen": "El vehículo fue abandonado en la zona de la Villa Primero de Mayo, donde los vecinos vieron el momento cuando los antisociales dejaron la movilidad y huyeron en otro. La Policía busca a los sujetos que robaron no solo dinero, sino también la movilidad",
    "fecha": "2026-12-22T16:51:17+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/sorata-emergencia-riada-arrastra-puentes-deja-pobladores-incomunicados",
+   "titulo": "Sorata en emergencia: riada arrastra puentes y deja a pobladores incomunicados",
+   "resumen": "Una dirigente del municipio Sorata, del departamento de La Paz, reportó este martes que producto de una riada la noche del lunes que se llevó puentes, dañó antenas, entre otros, la zona se encuentra incomunicada, con personas desaparecidas y atrapadas.",
+   "fecha": "2026-12-22T16:49:23+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.lostiempos.com/deportes/futbol-int/20261222/justicia-argentina-condeno-todos-acusados-muerte-maradona",
@@ -3429,90 +3513,6 @@
    "resumen": "El procedimiento permitirá a los padres acelerar este trámite desde la comodidad de su hogar o trabajo, a través de una plataforma web a la que podrá acceder desde un celular o PC.",
    "fecha": "2026-12-21T21:17:33+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/emergencia-en-mapiri-gobierno-despliega-personal-especializado-y-activa-tareas-de-respuesta/",
-   "titulo": "Emergencia en Mapiri: Gobierno despliega personal especializado y activa tareas de respuesta",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– Ante el desborde del río Merke, que afecta a la población del municipio de Mapiri, en el departamento de La Paz, el Gobierno nacional activó acciones de apoyo y coordinación interinstitucional para atender la emergencia. Como parte del despliegue, el Viceministerio de Defensa Civil informó que personal […] La entrada Emergencia en Mapiri: Gobierno despliega personal especializado y activa tareas de…",
-   "fecha": "2026-12-21T21:17:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/pochi-chavez-abogado-solicitan-sanciones-quita-puntos-descenso-wilstermann/202612211714551000818.html",
-   "titulo": "«Pochi» Chávez y su abogado solicitan sanciones, quita de puntos y hasta el descenso para Wilstermann",
-   "resumen": "Crece la tensión. El litigio económico entre el exjugador – extécnico y ahora para muchos ´ex ídolo´ de Wilstermann, Cristian «Pochi» Chávez, y la institución aviadora sumó un nuevo episodio ante la FIFA. De acuerdo con reportes, el abogado...",
-   "fecha": "2026-12-21T21:14:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-independencia-judicial-no-puede-convertirse-mecanismo-impunidad_1797887516",
-   "titulo": "Gobierno: “La independencia judicial no puede convertirse en un mecanismo de impunidad”",
-   "resumen": "El Ministerio de Gobierno rechazó las acusaciones de injerencia del Ejecutivo en las decisiones judiciales y advirtió que la autonomía de la Justicia no puede servir para encubrir presuntos actos de prevaricato vinculados al narcotráfico y al crimen organizado",
-   "fecha": "2026-12-21T21:11:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261221/camara-oculta-capta-ladrones-boda-del-ano-potosi",
-   "titulo": "Cámara oculta capta a ladrones de la \"boda del año\" en Potosí",
-   "resumen": "El golpe que pretendía ser perfecto terminó con un error de cálculo de los delincuentes. Arrancaron el internet para borrar rastros, algunas cámaras visibles, pero no contaron con las cámaras ocultas instaladas en la vivienda. Peritos y agentes ya trabajan en el desdoblamiento de las imágenes para identificar a los autores del millonario robo cometido en medio de la llamada \"boda del año\".",
-   "fecha": "2026-12-21T21:10:43+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/dos-innovaciones-bolivianas-abren-camino-hacia-una-mineria-sin-mercurio/",
-   "titulo": "Dos innovaciones bolivianas abren camino hacia una minería sin mercurio",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– Una sustancia natural que recubre las semillas del cacao podría convertirse en una alternativa para separar el oro sin utilizar mercurio. La idea nació de un grupo de estudiantes de la Universidad Mayor de San Andrés (UMSA), que encontró en este fruto una posibilidad para reducir la […] La entrada Dos innovaciones bolivianas abren camino hacia una minería sin mercurio se publicó primero en ABI .",
-   "fecha": "2026-12-21T21:05:41+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/defensa-concluye-informe-sobre-el-estado-de-excepcion-y-dice-que-en-enero-se-analizara-si-se-vuelve-a-aplicar-la-medida/?utm_source=rss&utm_medium=rss&utm_campaign=defensa-concluye-informe-sobre-el-estado-de-excepcion-y-dice-que-en-enero-se-analizara-si-se-vuelve-a-aplicar-la-medida",
-   "titulo": "Defensa concluye informe sobre el estado de excepción y dice que en enero se analizará si se vuelve a aplicar la medida",
-   "resumen": "El Ministerio de Defensa concluyó el informe sobre los resultados de la aplicación del estado de excepción y trabaja en su consolidación con el documento del Ministerio de Gobierno, con… The post Defensa concluye informe sobre el estado de excepción y dice que en enero se analizará si se vuelve a aplicar la medida first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-21T21:01:00+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261221/juez-gutierrez-quedaria-libre-manana-no-hay-quien-decida-su-situacion",
-   "titulo": "Juez Gutiérrez quedaría libre mañana, no hay quien decida su situación",
-   "resumen": "El juez Frank Álvaro Gutiérrez podría quedar en libertad si, al cumplirse 72 horas de su aprehensión no se instala su audiencia de medidas cautelares, según advirtió su abogado, José Islas. Islas explicó que, si no se define su situación jurídica dentro del plazo establecido por el procedimiento, solicitará su liberación inmediata, tomando en cuenta que el juez fue aprehendido aproximadamente a las 17:00 del sábado. Mientras tanto, la autoridad…",
-   "fecha": "2026-12-21T20:59:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/camacho-afirma-sector-publico-pago-aguinaldo-advierte-sanciones-empresas-incumplidas_1797886609",
-   "titulo": "Camacho afirma que el sector público pagó el aguinaldo y advierte sanciones a empresas incumplidas",
-   "resumen": "El ministro de Trabajo señaló que las instituciones públicas cumplieron con el beneficio, mientras que los empleadores del sector privado que no pagaron hasta el 20 de diciembre deberán cancelar el doble. Pidió a los trabajadores afectados presentar sus denuncias.",
-   "fecha": "2026-12-21T20:56:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
-   "titulo": "Economía creativa Evolución en Cochabamba",
-   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
-   "fecha": "2026-12-21T20:49:41.326032+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/promulgan-ley-para-que-prediarios-y-bono-de-vacunacion-sean-pagados-por-el-gobierno-central-LE25654384",
-   "titulo": "Promulgan ley para que prediarios y bono de vacunación sean pagados por el Gobierno central",
-   "resumen": "La norma contempla la transferencia de más de Bs 211 millones del Tesoro General de la Nación para cubrir el Bono de Vacunación, los prediarios y los gastos ...",
-   "fecha": "2026-12-21T20:49:41.326032+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/defensa-espera-presentar-en-los-proximos-dias-un-informe-conjunto-sobre-el-estado-de-excepcion-FE25654980",
-   "titulo": "Defensa espera presentar en los próximos días un informe conjunto sobre el Estado de excepción",
-   "resumen": "El ministro Ernesto Justiniano sostuvo ya tiene un informe y espera presentar una evaluación conjunta con el Ministerio de Gobierno. También apuntó a crear u...",
-   "fecha": "2026-12-21T20:49:41.326032+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-y-fujimori-suspenden-su-encuentro-en-la-frontera-por-un-deslizamiento-en-peru-EE25655100",
-   "titulo": "Paz y Fujimori suspenden su encuentro en la frontera por un deslizamiento en Perú",
-   "resumen": "Para este martes se tiene prevista la inauguración del paso fronterizo Extrema -San Lorenzo, con la presencia de los cancilleres de ambos países",
-   "fecha": "2026-12-21T20:49:41.326032+00:00",
-   "medio": "Unitel"
   }
  ]
 }
