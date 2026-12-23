@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T14:06:44.603181+00:00",
+ "actualizado": "2026-12-23T14:59:12.061528+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,178 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 1,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/mineros-siguen-atrapados-con-vida-en-sorata-les-dan-oxigeno-por-una-manga-y-trabajan-para-liberar-la-bocamina-KI25692679",
+   "titulo": "Mineros siguen atrapados “con vida” en Sorata: les dan oxígeno por una manga y trabajan para liberar la bocamina",
+   "resumen": "En las labores de rescate trabajan efectivos de las tres fuerzas, de la FAPSAR, la SRAD, de la Fuerza de la Armada y el Ejército, informó el viceministro de ...",
+   "fecha": "2026-12-23T14:59:12.061528+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/los-mineros-estan-mas-de-30-horas-sin-comer-con-frio-y-han-perdido-hasta-la-esperanza-de-salir-revela-dirigente-de-sorata-JI25692830",
+   "titulo": "“Los mineros están más de 30 horas sin comer, con frío y han perdido hasta la esperanza de salir”, revela dirigente de Sorata",
+   "resumen": "Tras la riada, otro grupo de trabajadores se contactó con los afectados para tranquilidad de sus familias, pero el rescate no es una tarea fácil.",
+   "fecha": "2026-12-23T14:59:12.061528+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/juez-que-beneficio-a-carla-lorena-anez-enfrenta-su-audiencia-por-trafico-de-influencias-y-consorcio-BI25693112",
+   "titulo": "Juez que benefició a Carla Lorena Áñez enfrenta su audiencia por tráfico de influencias y consorcio",
+   "resumen": "Gutiérrez fue procesado luego que determinar la libertad de su colega Carla Lorena Áñez , investigada por supuestamente favorecer a miembros del PCC.",
+   "fecha": "2026-12-23T14:59:12.061528+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/como-estara-el-clima-en-nochebuena-estas-son-las-condiciones-previstas-para-el-eje-central-CI25693320",
+   "titulo": "¿Cómo estará el clima en Nochebuena? Estas son las condiciones previstas para el eje central",
+   "resumen": "El Senamhi pronostica cielos nubosos y poco nubosos para el eje central del país durante el 23 y 24 de diciembre",
+   "fecha": "2026-12-23T14:59:12.061528+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-llega-a-porongo-para-participar-de-acto-de-entrega-de-convenios-dentro-del-programa-de-empleos-BI25693938",
+   "titulo": "Rodrigo Paz llega a Porongo para participar de acto de entrega de convenios dentro del programa de empleos",
+   "resumen": "El presidente llegó hasta este municipio cruceño junto al ministro Óscar Mario Justiniano en un evento que se desarrolla en presencia de otras autoridades",
+   "fecha": "2026-12-23T14:59:12.061528+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/salen-a-la-luz-imagenes-de-sujetos-usando-un-vehiculo-para-robar-en-un-cajero-automatico-KI25692778",
+   "titulo": "Salen a la luz imágenes de sujetos usando un vehículo para robar en un cajero automático",
+   "resumen": "El hecho se suscitó en la zona sur de la capital cruceña, donde antisociales utilizaron un cable metálico para llevarse el dinero almacenado",
+   "fecha": "2026-12-23T14:59:12.061528+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/bombean-agua-llegar-mineros-atrapados-mina-sorata/202612231053271000890.html",
+   "titulo": "Bombean agua para llegar hasta los mineros atrapados en una mina de Sorata",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, supervisa las operaciones de rescate y coordina la incorporación de tres bombas de agua adicionales para acelerar el desagüe de la mina San Lorenzo de Luriacani, donde trabajadores permanecen atrapados tras una inundación.",
+   "fecha": "2026-12-23T14:53:27+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/revilla-anuncia-desembolsos-para-44-alcaldias-que-cumplieron-requisitos-ante-emergencias-climaticas/",
+   "titulo": "Revilla anuncia desembolsos para 44 alcaldías que cumplieron requisitos ante emergencias climáticas",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El gobernador de La Paz, Luis Revilla, informó que 44 municipios, principalmente del norte paceño, recibirán recursos en los siguientes días para atender las emergencias de cada sector luego de hacer su solicitud y cumplir con la presentación de todos los requisitos. “69 municipios han presentado […] La entrada Revilla anuncia desembolsos para 44 alcaldías que cumplieron requisitos ante emergencias…",
+   "fecha": "2026-12-23T14:50:44+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/extraditan-a-estados-unidos-a-su-yuanmiao-presunto-jefe-de-una-mega-red-de-estafas-con-criptomonedas-que-operaba-desde-birmania/",
+   "titulo": "Extraditan a Estados Unidos a Su Yuanmiao, presunto jefe de una mega red de estafas con criptomonedas que operaba desde Birmania",
+   "resumen": "El ciudadano chino de 37 años llegó desde Japón acusado de liderar una organización criminal transnacional que defraudó a víctimas en todo el mundo mediante plataformas digitales de inversión falsas",
+   "fecha": "2026-12-23T14:50:43+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/el-grinch-cambia-de-corazon-y-lleva-juguetes-a-los-ninos-internados-en-el-hospital-del-nino/",
+   "titulo": "El Grinch cambia de corazón y lleva juguetes al Hospital del Niño de La Paz",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – La Navidad llegó con una sorpresa para los niños internados en el Hospital del Niño de La Paz. Este martes, el concejal Fernando Ruiz visitó el centro de salud acompañado del Grinch y llevó juguetes para los pequeños que atraviesan estas fechas lejos de sus hogares […] La entrada El Grinch cambia de corazón y lleva juguetes al Hospital del Niño de La Paz se publicó primero en ABI .",
+   "fecha": "2026-12-23T14:50:25+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/gobernaci%C3%B3n-pace%C3%B1a-prev%C3%A9-reubicaci%C3%B3n-de-poblaciones-en-riesgo-y-paralizaci%C3%B3n-de-miner%C3%ADa",
+   "titulo": "Gobernación paceña prevé reubicación de poblaciones en riesgo y paralización de minería para prevenir desastres",
+   "resumen": "La Gobernación de La Paz prevé tareas para reubicar a las poblaciones asentadas en zonas de riesgo y promover la paralización de las actividades mineras durante la época de lluvias, como parte de las medidas preventivas frente a posibles inundaciones y desbordes de ríos.",
+   "fecha": "2026-12-23T14:46:58+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-piloto-que-lanzo-folletos-sobre-la-habana-rechazo-que-recauden-dinero-para-su-fianza-en-florida/",
+   "titulo": "El piloto que lanzó folletos sobre La Habana rechazó que recauden dinero para su fianza en Florida",
+   "resumen": "Steven Mylrea, canadiense arrestado por resistencia a la autoridad, sigue detenido por una orden migratoria aunque ya tiene fijados USD 11.000 de garantía. Su próxima audiencia es el 19 de enero de 2027",
+   "fecha": "2026-12-23T14:45:02+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/tecno/2026/12/23/taxis-sin-conductor-en-las-vegas-asi-funciona-el-nuevo-servicio-de-robotaxis-de-hyundai-y-motional/",
+   "titulo": "Taxis sin conductor en Las Vegas: así funciona el nuevo servicio de robotaxis de Hyundai y Motional",
+   "resumen": "El nuevo servicio opera en sectores delimitados y permite solicitar un vehículo sin conductor como parte de las opciones habituales de transporte",
+   "fecha": "2026-12-23T14:39:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/rodrigo-paz-llega-santa-cruz-anuncia-obras-enlosetado-54-municipios_1798036391",
+   "titulo": "Rodrigo Paz llega a Santa Cruz y anuncia obras de enlosetado para 54 municipios",
+   "resumen": "El presidente puso en marcha un programa que contempla 82 proyectos de enlosetado de calles y avenidas, con un financiamiento de $us 92,7 millones de Fonplata y la generación de empleos locales.",
+   "fecha": "2026-12-23T14:33:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/personal-del-sbra-b-de-la-armada-boliviana-se-traslado-desde-la-paz-hasta-mapiri-para-apoyar-en-tareas-de-rescate/",
+   "titulo": "Personal del (SBRA B) de la armada boliviana se trasladó desde La Paz hasta Mapiri para apoyar en tareas de rescate",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) se trasladó desde la ciudad de La Paz hasta el municipio de Mapiri para brindar apoyo en las tareas de búsqueda y rescate, ante la emergencia provocada por el desborde de ríos y los […] La entrada Personal del (SBRA B) de la armada boliviana se trasladó desde La Paz hasta Mapiri para apoyar en tareas de rescate se publicó primero…",
+   "fecha": "2026-12-23T14:31:23+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/feminicidio-tropico-victima-recibio-disparo-cabeza-buscan-concubino/202612231029461000888.html",
+   "titulo": "Feminicidio en el Trópico: mujer muere de un disparo en la cabeza y buscan a su pareja",
+   "resumen": "Giovanna T.V., de 31 años, fue encontrada sin vida en Valle Sacta, Puerto Villarroel. El principal sospechoso es su concubino, quien permanece prófugo. El hecho deja a dos niños, de 11 y seis años, en la orfandad.",
+   "fecha": "2026-12-23T14:29:46+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-tsa-preve-inspeccionar-a-mas-de-40-millones-de-pasajeros-durante-las-fiestas-en-aeropuertos-estadounidenses/",
+   "titulo": "La TSA prevé inspeccionar a más de 40 millones de pasajeros durante las fiestas en aeropuertos estadounidenses",
+   "resumen": "La proyección abarca del 18 de diciembre al 3 de enero y sitúa este período como el de mayor movimiento navideño en dos décadas, según la Administración Federal de Aviación",
+   "fecha": "2026-12-23T14:25:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/vamos-a-rescatarlos-alcalde-de-sorata-acompana-las-labores-para-salvar-a-los-mineros-atrapados/",
+   "titulo": "“Vamos a rescatarlos”: alcalde de Sorata acompaña las labores para salvar a los mineros atrapados",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El alcalde de Sorata, Eustaquio Huayta, acompaña este miércoles los trabajos del Gobierno nacional para salvar a los 30 mineros atrapados en la mina San Lorenzo tras las riadas provocadas por las intensas lluvias. “Nos han confirmado de que están vivos nuestros hermanos y estoy seguro […] La entrada “Vamos a rescatarlos”: alcalde de Sorata acompaña las labores para salvar a los mineros atrapados se…",
+   "fecha": "2026-12-23T14:24:14+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/no-podemos-seguir-lamentando-tragedias-podrian-prevenirse-jp-velasco-reclama-recursos-regiones_1798035750",
+   "titulo": "“No podemos seguir lamentando tragedias que podrían prevenirse”: JP Velasco reclama más recursos para las regiones",
+   "resumen": "El gobernador de Santa Cruz se pronunció sobre la emergencia en municipios paceños por las intensas lluvias y riadas. Cuestionó la concentración de recursos en el Gobierno central y exigió mayor coparticipación tributaria para las regiones.",
+   "fecha": "2026-12-23T14:22:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-pide-ayuda-internacional-ante-las-inundaciones-bolivia-necesita-solidaridad/?utm_source=rss&utm_medium=rss&utm_campaign=lara-pide-ayuda-internacional-ante-las-inundaciones-bolivia-necesita-solidaridad",
+   "titulo": "Lara pide ayuda internacional ante las inundaciones: “Bolivia necesita solidaridad”",
+   "resumen": "El vicepresidente del Estado, Edmand Lara, hizo un llamado a gobiernos, parlamentos y organismos internacionales para que brinden ayuda humanitaria a Bolivia, golpeada por intensas lluvias, inundaciones y desbordes de… The post Lara pide ayuda internacional ante las inundaciones: “Bolivia necesita solidaridad” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-23T14:21:44+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-promulga-cuarto-credito-esperaba-gobierno-us-500-millones-bid_1798035255",
+   "titulo": "Paz promulga el cuarto crédito que esperaba el Gobierno, por $us 500 millones del BID",
+   "resumen": "El financiamiento completa el paquete de cuatro operaciones externas por $us 1.345 millones, gestionadas por el Ejecutivo y aprobadas por la Asamblea Legislativa. Los recursos están destinados al apoyo de la estabilidad macroeconómica y fiscal.",
+   "fecha": "2026-12-23T14:14:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/condenan-a-dos-hombres-por-un-fraude-de-inversiones-millonario-en-florida/",
+   "titulo": "Condenan a dos hombres por un fraude de inversiones millonario en Florida",
+   "resumen": "James Roberts y Gregory Davis recibieron penas de 11 y 14 años de prisión respectivamente por un esquema que captó fondos de víctimas en Estados Unidos, Canadá y el Reino Unido. La restitución ordenada asciende a USD 9,4 millones",
+   "fecha": "2026-12-23T14:13:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/entregan-medalla-%E2%80%98%E2%80%99orgullo-llallague%C3%B1o%E2%80%99%E2%80%99-al-oblato-roberto-durette-y-radio-pio-xii-de-siglo-xx",
+   "titulo": "Entregan medalla ‘’Orgullo Llallagueño’’ al oblato Roberto Durette y a Radio Pio XII de Siglo XX",
+   "resumen": "Radio Pío XII - Héctor Mariaca El alcalde Llallagua, David Cruz Paco, entrego la medalla de ‘’Orgullo Llallagueño’’ al padre oblato Roberto Durette y otra a Radio Pio XII de Siglo XX, distinción y reconocimiento que realiza el gobierno municipal a personalidades e instituciones por el aporte al desarrollo del municipio de Llallagua.",
+   "fecha": "2026-12-23T14:09:34+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/una-tormenta-invernal-amenaza-los-viajes-navidenos-en-estados-unidos-habra-nieve-lluvias-y-fuertes-vientos/",
+   "titulo": "Una tormenta invernal amenaza los viajes navideños en Estados Unidos: habrá nieve, lluvias y fuertes vientos",
+   "resumen": "El Servicio Meteorológico Nacional advirtió sobre condiciones peligrosas en varias regiones, con posibles demoras en aeropuertos y dificultades para circular por carretera",
+   "fecha": "2026-12-23T14:07:57+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/imagenes-aereas-esta-es-la-zona-de-sorata-donde-estan-atrapados-mas-de-30-mineros-FI25691985",
    "titulo": "Imágenes aéreas: Esta es la zona de Sorata donde están atrapados más de 30 mineros",
@@ -50,11 +218,25 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://eldeber.com.bo/pais/feminicidio-paz-hombre-53-anos-aprehendido-victimar-esposa_1798034698",
+   "titulo": "Feminicidio en La Paz: un hombre de 53 años es aprehendido por victimar a su esposa",
+   "resumen": "La víctima es una mujer de 49, quien sufrió violencia por parte de su pareja. La autopsia determinó como causa de muerte asfixia mecánica por broncoaspiración y se evidenciaron signos de violencia en los miembros superiores e inferiores",
+   "fecha": "2026-12-23T14:04:58+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-dramatica-maniobra-de-un-avion-de-united-airlines-que-toco-la-pista-en-las-vegas-se-ladeo-por-el-viento-y-aborto-el-aterrizaje-a-ultimo-momento/",
    "titulo": "La dramática maniobra de un avión de United Airlines que tocó la pista en Las Vegas, se ladeó por el viento y abortó el aterrizaje a último momento",
    "resumen": "Un video muestra al Boeing 737-800 del vuelo UA652 balanceándose sobre la pista del aeropuerto Harry Reid hasta que la punta del ala izquierda quedó peligrosamente cerca del asfalto",
    "fecha": "2026-12-23T14:01:53+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobernacion-paz-evalua-declarar-emergencia-departamental-riadas_1798034491",
+   "titulo": "Gobernación de La Paz evalúa declarar emergencia departamental por riadas",
+   "resumen": "El gobernador Luis Revilla advirtió que el fenómeno climático El Niño tendrá su mayor impacto en enero. Mientras el norte paceño enfrenta inundaciones, el altiplano registra sequías y pérdidas de cultivos.",
+   "fecha": "2026-12-23T14:01:31+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/condenan-con-prision-perpetua-a-un-hombre-acusado-de-torturar-y-matar-al-joven-transgenero-sam-nordquist-en-nueva-york/",
@@ -103,6 +285,13 @@
    "titulo": "Richet Gómez se despide de Always Ready tras una temporada de títulos",
    "resumen": "El defensor central anunció su salida del conjunto millonario a través de sus redes sociales. Después de conquistar la Copa Bolivia y la División Profesional, su próximo destino sería Bolívar, para la temporada 2027.",
    "fecha": "2026-12-23T13:35:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/viajaras-hijos-navidad-santa-cruz-sierra-digitaliza-permisos-menores-edad_1798032900",
+   "titulo": "¿Viajarás con tus hijos en Navidad? Santa Cruz de la Sierra digitaliza los permisos para menores de edad",
+   "resumen": "La nueva plataforma municipal permite llenar el formulario desde casa, adjuntar los documentos y obtener un código para completar el trámite en una Defensoría de la Niñez y Adolescencia.",
+   "fecha": "2026-12-23T13:35:00+00:00",
    "medio": "El Deber"
   },
   {
@@ -3324,195 +3513,6 @@
    "resumen": "Luego de que se identificó alquileres elevados, sucursales que no generaban ingresos y presuntas irregularidades en el manejo de las cajas, entre otros. La estatal ahora proyecta abrir sucursales en zonas de mayor movimiento económico.",
    "fecha": "2026-12-22T10:50:35+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/exembajador-de-eeuu-que-espio-para-cuba-acepto-perder-su-ciudadania-estadounidense/",
-   "titulo": "El exembajador de EEUU que espió para Cuba aceptó perder su ciudadanía estadounidense",
-   "resumen": "Victor Manuel Rocha, condenado a 15 años de prisión federal, consintió la desnaturalización pero rectificó ante la justicia cuándo comenzó su relación clandestina con La Habana",
-   "fecha": "2026-12-22T10:48:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/crece-pedido-sectores-trabajar-normativa-ley-inversiones_1797936387",
-   "titulo": "Crece el pedido de sectores para trabajar en la normativa de la Ley de Inversiones",
-   "resumen": "Desde la Cámara Nacional de Industrias (CNI) y la Cámara Agropecuaria del Oriente (CAO) ven necesario participar en la reglamentación ya que los inversionistas buscan seguridad jurídica y mecanismos de arbitraje internacional",
-   "fecha": "2026-12-22T10:46:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/mostrador/mostrador/20261222/medicina-univalle-mejor-eleccion-su-formacion-academica-practica",
-   "titulo": "Medicina en UNIVALLE, la mejor elección por su formación académica, práctica y experiencia hospitalaria",
-   "resumen": "La carrera de Medina de la Universidad del Valle (UNIVALLE) es la mejor elección para estudiar por su excelente formación académica, la práctica clínica y su experiencia hospitalaria con 65 centros habilitados para acompañar la enseña de la salud. La carrera de Medicina de UNIVALLE cuenta con su tercera reacreditación en el sistema del Mercado Común de Sur (Mercosur), un reconocimiento que respalda el cumplimiento de estándares de calidad en la…",
-   "fecha": "2026-12-22T10:42:16+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/navidad-japon-donde-nochebuena-parece-san-valentin_1797936045",
-   "titulo": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
-   "resumen": "Cientos de árboles envueltos en luces iluminan los concurridos distritos comerciales. Las tiendas llenan sus estantes con regalos de edición limitada y ofrecen envoltorios rojos y verdes.",
-   "fecha": "2026-12-22T10:40:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-tendra-centro-ninos-autismo_1797936042",
-   "titulo": "Santa Cruz tendrá un centro para niños con autismo",
-   "resumen": "El proyecto es impulsado por el gobernador ‘JP’ Velasco. La obra estará lista antes de finalizar 2027",
-   "fecha": "2026-12-22T10:40:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/dolor-intenso-garganta-cansancio-dos-sintomas-nueva-variante-covid_1797935821",
-   "titulo": "Dolor intenso de garganta y cansancio, los dos síntomas de la nueva variante del covid",
-   "resumen": "El Sedes registró 32 nuevos casos de la enfermedad en el departamento cruceño. El Ministerio de Salud confirmó que el sublinaje PJ.2.1 ya circula en el país. Recomiendan reforzar las medidas de prevención por las fiestas de fin de año",
-   "fecha": "2026-12-22T10:37:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/extraditan-desde-mexico-a-ruben-fregoso-acusado-de-asesinar-a-su-pareja-en-los-angeles-y-huir-con-su-hija-de-5-anos/",
-   "titulo": "Extraditan desde México a Rubén Fregoso, acusado de asesinar a su pareja en Los Ángeles y huir con su hija de 5 años",
-   "resumen": "Autoridades del LAPD, el FBI y el Servicio de Marshals de Estados Unidos coordinaron la captura; la pequeña regresó sana y salva a su familia en California",
-   "fecha": "2026-12-22T10:37:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/descontrol-apodera-zonas-aledanas-ferias-mercados-ciudad_1797935418",
-   "titulo": "Descontrol se apodera de zonas aledañas a ferias y mercados de la ciudad",
-   "resumen": "El abuso de los ambulantes llega a copar calles y avenidas, como ocurre en la zona de la Feria Barrio Lindo, donde han cortado una de las vías de la av. Cumavi. Vecinos y conductores sufren por las trancaderas y se quejan por el escaso control",
-   "fecha": "2026-12-22T10:30:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/fraude-a-medicaid-en-nueva-jersey-el-dueno-de-una-farmacia-admitio-haber-fabricado-recetas-falsas-durante-cinco-anos-y-debera-pagar-usd-12-millones/",
-   "titulo": "Fraude a Medicaid en Nueva Jersey: el dueño de una farmacia admitió haber fabricado recetas falsas durante cinco años y deberá pagar USD 12 millones",
-   "resumen": "Charles Bree suministraba medicamentos a residencias de adultos mayores; las recetas que presentaba al cobro jamás habían sido autorizadas por ningún médico",
-   "fecha": "2026-12-22T10:09:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/resultados-loteria-powerball-numeros-ganadores-del-lunes-21-de-diciembre-de-2026/",
-   "titulo": "Resultados Lotería Powerball: números ganadores del lunes 21 de diciembre de 2026",
-   "resumen": "Como cada lunes, esta lotería estadounidense llevó a cabo su más reciente sorteo millonario",
-   "fecha": "2026-12-22T04:31:10+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261221/ypfb-aspira-digitalizacion-transformarse",
-   "titulo": "YPFB aspira a la digitalización para transformarse",
-   "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) proyecta una transformación tecnológica e institucional. En el marco de la celebración sus 90 años de creación, la empresa estatal anunció que a partir de 2027 comenzará a implementar un proceso de digitalización en toda su cadena hidrocarburífera, con la incorporación de inteligencia artificial y sistemas de automatización. El presidente de YPFB, Sebastián Daroca Oller, realizó el anuncio este…",
-   "fecha": "2026-12-22T03:17:22+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eju.tv/2026/12/diputados-potosinos-observan-falta-de-socializacion-en-el-pacto-de-los-salares/",
-   "titulo": "Diputados potosinos observan falta de socialización en el Pacto de los Salares",
-   "resumen": "",
-   "fecha": "2026-12-22T03:08:09+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-reactiva-investigaci%C3%B3n-contra-exprocurador-wilfredo-ch%C3%A1vez-por-presunto-da%C3%B1o-de",
-   "titulo": "Fiscalía reactiva investigación contra exprocurador Wilfredo Chávez por presunto daño de más de Bs 5,4 millones",
-   "resumen": "La Fiscalía Departamental de La Paz revocó la resolución de rechazo que favorecía al exprocurador Wilfredo Chávez y dispuso la continuidad de la investigación por presuntas irregularidades en 10 contratos de servicios legales, que habrían ocasionado un daño económico superior a Bs 5,4 millones, según la Procuraduría General del Estado (PGE).",
-   "fecha": "2026-12-22T03:01:30+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eju.tv/2026/12/amplio-respaldo-institucional-y-social-a-la-propuesta-de-trasladar-el-viceministerio-de-culturas-a-sucre/",
-   "titulo": "Amplio respaldo institucional y social a la propuesta de trasladar el Viceministerio de Culturas a Sucre",
-   "resumen": "",
-   "fecha": "2026-12-22T02:57:52+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/industriales-piden-al-gobierno-convocar-a-sectores-para-elaborar-la-reglamentacion-de-la-ley-de-inversiones-GH25660035",
-   "titulo": "Industriales piden al Gobierno convocar a sectores para elaborar la reglamentación de la Ley de Inversiones",
-   "resumen": "El vicepresidente de la CNI, Eduardo Iriarte, pidió que la convocatoria a los sectores involucrados se realice en las próximas semanas y no al límite del pla...",
-   "fecha": "2026-12-22T02:57:39.467474+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/quien-es-juanito-vargas-el-exconcejal-acusado-por-la-fiscalia-de-liderar-una-sucursal-del-pcc-en-bolivia-FE25659972",
-   "titulo": "¿Quién es Juanito Vargas, el exconcejal acusado por la Fiscalía de liderar una ‘sucursal’ del PCC en Bolivia?",
-   "resumen": "Juanito Vargas Pesoa, exconcejal de San Matías, fue aprehendido en las últimas horas en medio de intensos operativos contra el crimen organizado en la zona f...",
-   "fecha": "2026-12-22T02:57:39.467474+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261221/repercusiones-del-caso-dos-jueces-amigos-santa-cruz",
-   "titulo": "Las repercusiones del caso de dos jueces amigos en Santa Cruz",
-   "resumen": "Las investigaciones contra los jueces Carla Lorena Áñez y Álvaro Gutiérrez, en Santa Cruz de la Sierra, abrieron una controversia sobre la independencia judicial, la imparcialidad de las autoridades y la eficacia de los mecanismos disciplinarios. El caso se originó por una resolución que favoreció a cuatro ciudadanos brasileños investigados por sus presuntos vínculos con el Primer Comando de la Capital (PCC).",
-   "fecha": "2026-12-22T02:54:58+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eju.tv/2026/12/pekin-pone-limites-a-la-interaccion-afectiva-entre-humanos-y-robots/",
-   "titulo": "Pekín pone límites a la interacción afectiva entre humanos y robots",
-   "resumen": "",
-   "fecha": "2026-12-22T02:53:28+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/quien-es-catherine-pollard-la-funcionaria-guyanesa-que-asumira-temporalmente-el-liderazgo-de-naciones-unidas/",
-   "titulo": "Quién es Catherine Pollard, la funcionaria guyanesa que asumirá temporalmente el liderazgo de Naciones Unidas",
-   "resumen": "",
-   "fecha": "2026-12-22T02:48:58+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/ximena-camacho-falt%C3%B3-48-de-90-sesiones-de-sala-plena-del-ted-de-chuquisaca-durante-los",
-   "titulo": "Ximena Camacho faltó a 48 de 90 sesiones de sala plena del TED de Chuquisaca durante los primeros ocho meses de 2025",
-   "resumen": "Iván Camacho - Periodismo Que Cuenta La actual vicepresidenta del Tribunal Supremo Electoral (TSE), Ximena Camacho Goyzueta, faltó a 48 de las 90 sesiones de Sala Plena del Tribunal Electoral Departamental (TED) de Chuquisaca realizadas entre enero y agosto de 2025, cuando ejercía como vocal. Asistió a 42 reuniones, según un informe oficial al que accedió el Periodismo Que Cuenta mediante documentación obtenida a través de una petición de…",
-   "fecha": "2026-12-22T02:35:00+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-advierte-trato-de-extrema-familiaridad-y-favorecimiento-procesal-entre-jueces-anez-y-gutierrez-KE25659517",
-   "titulo": "Fiscalía advierte “trato de extrema familiaridad” y “favorecimiento procesal” entre jueces Añez y Gutiérrez",
-   "resumen": "Las autoridades investigan los nexos entre los jueces Áñez y Gutiérrez, quien permanece en celdas policiales a la espera de su audiencia de medidas cautelare...",
-   "fecha": "2026-12-22T02:08:32.981643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/gobierno-plantea-dialogo-tripartito-con-empresarios-y-trabajadores-para-tratar-el-incremento-salarial-KE25659883",
-   "titulo": "Gobierno plantea diálogo tripartito con empresarios y trabajadores para tratar el incremento salarial",
-   "resumen": "Hace unos días, el ministro de Trabajo señaló que a partir de enero se comenzará a trabajar en la negociación del incremento salarial",
-   "fecha": "2026-12-22T02:08:32.981643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/lo-ideal-es-que-no-haya-estado-de-excepcion-justiniano-anuncia-que-en-enero-evaluaran-la-medida-LE25659570",
-   "titulo": "“Lo ideal es que no haya Estado de excepción”: Justiniano anuncia que en enero evaluarán la medida",
-   "resumen": "El ministro Ernesto Justiniano señaló que el reporte sobre la aplicación del Estado de excepción ya está concluido y será presentado al presidente Rodrigo Pa...",
-   "fecha": "2026-12-22T02:08:32.981643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sin-fecha-ni-hora-suman-cinco-jueces-que-se-excusan-de-llevar-la-audiencia-contra-gutierrez-segun-abogado-ME25658361",
-   "titulo": "Sin fecha ni hora: Suman cinco jueces que se excusan de llevar la audiencia contra Gutiérrez, según abogado",
-   "resumen": "”Suponemos que hay una especie de temor entre los jueces”, manifestó el abogado defensor del juez Franz Álvaro Gutiérrez",
-   "fecha": "2026-12-22T02:08:32.981643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/venezuela-extradita-a-mexico-a-acusada-de-matar-a-tiros-a-su-nuera-una-exreina-de-belleza-LH25660856",
-   "titulo": "Venezuela extradita a México a acusada de matar a tiros a su nuera, una exreina de belleza",
-   "resumen": "La mujer fue detenida en Venezuela el pasado 29 de abril, dos semanas después del asesinato de Carolina Flores, de 27 años, en su departamento de Polanco, un...",
-   "fecha": "2026-12-22T02:08:32.981643+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/abc-coordina-con-legisladores-y-autoridades-municipales-avances-del-corredor-rio-abajo-sacambaya-cochabamba/",
-   "titulo": "ABC coordina con legisladores y autoridades municipales avances del corredor Río Abajo–Sacambaya–Cochabamba",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La Administradora Boliviana de Carreteras (ABC) informó que sostuvo una reunión de coordinación con legisladores nacionales y autoridades municipales para avanzar en el proyecto del corredor Río Abajo–Sacambaya–Cochabamba. Con el objetivo de impulsar proyectos viales estratégicos y avanzar en la transferencia de la carretera Cairoma del Servicio […] La entrada ABC coordina con legisladores y autoridades…",
-   "fecha": "2026-12-22T02:02:06+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/reportan-que-hay-10-familias-afectadas-por-crecida-del-rio-en-mapiri-y-gobernacion-desplegara-maquinaria/",
-   "titulo": "Reportan que hay 10 familias afectadas por crecida del río en Mapiri y Gobernación desplegará maquinaria",
-   "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– La Gobernación de La Paz informó este lunes que hasta el momento hay 10 familias afectadas por la crecida del río Merke, en el municipio de Mapiri, y anunció el despliegue de maquinaria pesada a la zona para realizar trabajos de emergencia. “El Sedcam de la Gobernación […] La entrada Reportan que hay 10 familias afectadas por crecida del río en Mapiri y Gobernación desplegará maquinaria se publicó primero…",
-   "fecha": "2026-12-22T01:53:24+00:00",
-   "medio": "ABI"
   }
  ]
 }
