@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T03:56:53.822236+00:00",
+ "actualizado": "2026-12-23T04:58:20.229650+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,38 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 1,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-anuncio-un-acuerdo-con-brasil-para-reconocer-mutuamente-a-sus-embajadores/",
+   "titulo": "Estados Unidos anunció un acuerdo con Brasil para reconocer mutuamente a sus embajadores",
+   "resumen": "La decisión, surgida tras una llamada entre Marco Rubio y Mauro Vieira, habilita la llegada de Danny Perez a Brasilia y restituye el permiso migratorio de María Luiza Ribeiro Viotti en Washington",
+   "fecha": "2026-12-23T04:26:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/defensa-mineros-atrapados-en-sorata-dan-senales-de-vida-y-reciben-oxigeno-por-una-manga-de-ventilacion/",
+   "titulo": "Defensa: mineros atrapados en Sorata dan señales de vida y reciben oxígeno por una manga de ventilación",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).- Los trabajadores mineros atrapados en el interior de una mina en el municipio de Sorata, en el norte del departamento de La Paz, dieron señales de vida y reciben aire a través de una manga de ventilación que permaneció operativa pese a la fuerza de la riada, […] La entrada Defensa: mineros atrapados en Sorata dan señales de vida y reciben oxígeno por una manga de ventilación se publicó primero en ABI .",
+   "fecha": "2026-12-23T04:19:11+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/23/resultados-de-mega-millions-todos-los-numeros-ganadores-del-22-de-diciembre-de-2026/",
+   "titulo": "Resultados de Mega Millions: todos los números ganadores del 22 de diciembre de 2026",
+   "resumen": "Enseguida los resultados del más reciente sorteo de Mega Millions y verifique si ha sido uno de los ganadores",
+   "fecha": "2026-12-23T04:16:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/presidente-anuncia-la-%E2%80%9Crevoluci%C3%B3n-de-los-ciudadanos%E2%80%9D-con-empresa-privada-y-un-estado-que-no",
+   "titulo": "Presidente anuncia la “revolución de los ciudadanos” con empresa privada y un Estado que no regala, sino facilita",
+   "resumen": "El presidente Rodrigo Paz anunció la construcción de lo que denominó la “revolución de los ciudadanos”, un modelo de desarrollo basado en la empresa privada donde el Estado sea un facilitador y no ejerza el rol de otorgar “regalos”. El mandatario planteó ese modelo en contraposición al impulsado durante los anteriores 20 años, con la “revolución del cambio”, al cual acusó de haber incumplido sus promesas con el país. “No es la revolución del…",
+   "fecha": "2026-12-23T04:11:00+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/gobierno-mineros-reciben-oxigeno-por-una-manga-y-se-instalara-un-centro-de-operaciones-en-guanay-HJ25684210",
    "titulo": "Gobierno: Mineros reciben oxígeno por una manga y se instalará un centro de operaciones en Guanay",
@@ -3485,34 +3513,6 @@
    "resumen": "La Paz, 21 de diciembre de 2026 (ABI).– El subcomandante general de la Policía Boliviana, general Roger Roca Saavedra, informó este lunes que el 100% de los efectivos policiales están desplegados en todo el país para realizar controles durante las fiestas de fin de año. “Está toda la Policía, el 100% de la Policía, trabajando […] La entrada Policía moviliza al 100% de sus efectivos para controles de fin de año en el país se publicó primero en…",
    "fecha": "2026-12-21T20:45:49+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-anuncia-ley-para-descentralizar-el-rau-hacia-las-gobernaciones",
-   "titulo": "Gobierno anuncia ley para descentralizar el RAU hacia las gobernaciones",
-   "resumen": "El presidente Rodrigo Paz anunció que se está presentado un proyecto de ley para descentralizar el tributo del Régimen Agropecuario Unificado (RAU) hacia las gobernaciones. El RAU es un impuesto que pagan actividades agrícolas o pecuarias cuyos terrenos no sobrepasan de determinados límites establecidos de extensión, además de organizaciones de pequeños productores. El mandatario explicó que el tributo era percibido por el Gobierno central, pero…",
-   "fecha": "2026-12-21T20:45:32+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/lanzan-bolsa-marihuana-penal-abra-motocicleta/202612211643281000817.html",
-   "titulo": "Lanzan una bolsa con marihuana al penal El Abra desde una motocicleta",
-   "resumen": "Un policía que vigilaba desde la torre 2 observó cuando una persona arrojó una bolsa negra hacia el interior de la cárcel de máxima seguridad de Cochabamba. El motociclista escapó y no pudo ser aprehendido.",
-   "fecha": "2026-12-21T20:43:28+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/yango-conecta-familias-bolivianas-navidad-revela-mueve-pais-fiestas_1797885737",
-   "titulo": "Yango conecta a las familias bolivianas en Navidad y revela cómo se mueve el país durante las fiestas",
-   "resumen": "La compañía sorprendió a tres de sus conductores en Santa Cruz, La Paz y Cochabamba con Papá Noel como pasajero. La iniciativa refleja cómo los viajes conectan a miles de familias y generan oportunidades durante las fiestas",
-   "fecha": "2026-12-21T20:42:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/21/proponen-una-ley-para-regular-el-despliegue-de-los-modelos-mas-avanzados-de-inteligencia-artificial/",
-   "titulo": "Proponen una ley para regular el despliegue de los modelos más avanzados de inteligencia artificial",
-   "resumen": "El proyecto busca instaurar evaluaciones estatales obligatorias. Además, contempla restricciones normativas frente al peligro de incidentes cibernéticos y la falta de supervisión humana",
-   "fecha": "2026-12-21T20:40:54+00:00",
-   "medio": "Infobae"
   }
  ]
 }
