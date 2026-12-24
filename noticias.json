@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T15:54:40.179514+00:00",
+ "actualizado": "2026-12-24T16:54:24.967380+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,209 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-24T16:54:24.967380+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/la-tregua-navidena-da-un-respiro-de-las-bombas-rusas-en-el-sur-de-ucrania-cerca-del-frente-IB25717384",
+   "titulo": "La tregua navideña da un respiro de las bombas rusas en el sur de Ucrania, cerca del frente",
+   "resumen": "La tregua comenzó el miércoles y debe durar hasta la misma hora del viernes 25 de diciembre. Es la primera de las tres acordadas entre Moscú, Kiev y Washingt...",
+   "fecha": "2026-12-24T16:54:24.967380+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-familia-el-lugar-al-que-siempre-podemos-volver-PI25690861",
+   "titulo": "La familia: el lugar al que siempre podemos volver",
+   "resumen": "",
+   "fecha": "2026-12-24T16:54:24.967380+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/red-de-alcantarillado-en-la-urbanizacion-11-de-septiembre-de-el-alto-entra-en-funcionamiento/",
+   "titulo": "Red de alcantarillado en la urbanización 11 de Septiembre de El Alto entra en funcionamiento",
+   "resumen": "El Alto, 24 de diciembre de 2026 (ABI). – La Empresa Pública Social de Agua y Saneamiento (Epsas) S.A. concluyó la ampliación de la red de alcantarillado sanitario y la habilitación de conexiones domiciliarias en la urbanización 11 de Septiembre, Distrito 5 de El Alto, que beneficia a 247 familias. La ejecución se desarrolló bajo […] La entrada Red de alcantarillado en la urbanización 11 de Septiembre de El Alto entra en funcionamiento se…",
+   "fecha": "2026-12-24T16:53:51+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/alcaldia-de-la-paz-interviene-hundimiento-en-la-avenida-del-poeta-y-cierra-el-carril-de-subida/",
+   "titulo": "Alcaldía de La Paz interviene hundimiento en la avenida del Poeta y cierra el carril de subida",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz (GAMLP) informó este jueves que intervendrá de emergencia un hundimiento superior a los 20 centímetros registrado en la avenida del Poeta, atribuido preliminarmente a deficiencias en la compactación de la estructura vial. Los trabajos comenzarán este viernes 25 y se […] La entrada Alcaldía de La Paz interviene hundimiento en la avenida del Poeta y cierra el carril…",
+   "fecha": "2026-12-24T16:50:26+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/internacionalista-miguel-jim%C3%A9nez-fallo-contra-medios-debilita-la-democracia-boliviana",
+   "titulo": "Internacionalista Miguel Jiménez: fallo contra medios debilita la democracia boliviana",
+   "resumen": "NUEVA PRESENCIA La decisión de la Sala Constitucional Segunda de Santa Cruz de conceder tutela constitucional al empresario Diego Andrés Justiniano Pinto y ordenar a tres medios de comunicación rectificar publicaciones sobre sus presuntos vínculos con el narcotráfico debilita el sistema democrático boliviano y constituye un precedente preocupante para la libertad de prensa.",
+   "fecha": "2026-12-24T16:48:27+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/un-chocolatero-de-plata-del-siglo-xviii-revela-los-vinculos-historicos-entre-potosi-y-beni/",
+   "titulo": "Un chocolatero de plata del siglo XVIII revela los vínculos históricos entre Potosí y Beni",
+   "resumen": "Potosí, 24 de diciembre de 2026 (ABI).- Una mazorca de cacao convertida en plata, coronada por la figura de un hombre mojeño, guarda una historia que conecta a la Villa Imperial con los territorios amazónicos de Beni. Se trata de un chocolatero del siglo XVIII, una pieza de 1.878 gramos de plata fina que conserva […] La entrada Un chocolatero de plata del siglo XVIII revela los vínculos históricos entre Potosí y Beni se publicó primero en ABI .",
+   "fecha": "2026-12-24T16:47:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/a-horas-de-la-nochebuena-la-gente-se-vuelca-a-los-centros-de-comercio/",
+   "titulo": "A horas de la Nochebuena, la gente se vuelca a los centros de comercio",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). a pocas horas de la Nochebuena, los mercados, ferias y calles comerciales de La Paz y el eje central registran una fuerte afluencia de gente buscando regalos, ropa, adornos navideños. Fotos Jorge Mamani Fotos Jorge Mamani La entrada A horas de la Nochebuena, la gente se vuelca a los centros de comercio se publicó primero en ABI .",
+   "fecha": "2026-12-24T16:45:59+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/legisladores-visitan-diferentes-regiones-para-entregar-juguetes-y-chocolatada-navidena/",
+   "titulo": "Legisladores visitan diferentes regiones para entregar juguetes y chocolatada navideña",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – A horas de celebrar la Navidad, diferentes legisladores se trasladaron hasta varias regiones del país para participar en agasajos, entrega de juguetes y compartir una chocolatada navideña con niñas y niños. La diputada Yhercina Méndez visitó las comunidades más alejadas de la región de los Cintis, […] La entrada Legisladores visitan diferentes regiones para entregar juguetes y chocolatada navideña se…",
+   "fecha": "2026-12-24T16:45:50+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/henry-vaca-vuelve-carga-exige-ejecute-fallo-oriente-petrolero_1798130612",
+   "titulo": "Henry Vaca vuelve a la carga y exige que se ejecute el fallo contra Oriente Petrolero",
+   "resumen": "El futbolista presentó un nuevo memorial ante el Tribunal de Disciplina Deportiva de la FBF, en el que acusa al organismo de beneficiar al club refinero. Oriente debe pagar USD 15.000 y Bs 210.000 por una deuda pendiente, pero hasta ahora no cumplió con la resolución.",
+   "fecha": "2026-12-24T16:43:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/brigadas-de-salud-atienden-casos-de-diarrea-aguda-tras-las-riadas-en-la-paz/",
+   "titulo": "Brigadas de salud atienden casos de diarrea aguda tras las riadas en La Paz",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Equipos de salud desplegados en Sorata, Luriacani, Mapiri, Tipuani, Guanay y La Asunta trabajan en la atención de las familias afectadas por las riadas, informó el director del Servicio Departamental de Salud (Sedes) de La Paz, Martín Carrasco. De acuerdo al informe brindado, los primeros reportes […] La entrada Brigadas de salud atienden casos de diarrea aguda tras las riadas en La Paz se publicó primero…",
+   "fecha": "2026-12-24T16:35:36+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/gobernaci%C3%B3n-cruce%C3%B1a-cambia-identidad-corporativa-%E2%80%9Cgobierno-de-santa-cruz%E2%80%9D-%E2%80%9Cqueremos",
+   "titulo": "Gobernación cruceña cambia identidad corporativa a “Gobierno de Santa Cruz”: “queremos proyectar que somos autonómicos”",
+   "resumen": "La Gobernación de Santa Cruz adoptó un cambio de identidad corporativa y simplificó su denominación institucional a “Gobierno de Santa Cruz”, bajo el argumento de proyectar una imagen de modernidad y autonomía. Así lo informó este jueves el vocero de la institución, Rolando Schrupp. “La visión es mostrar que somos un gobierno que no se subordina a nadie más que a su pueblo” enfatizó Schrupp.",
+   "fecha": "2026-12-24T16:32:37+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/recarga-juzgado-suspenden-reprograman-audiencia-spencer_1798129908",
+   "titulo": "Por recarga en el juzgado, suspenden y reprograman la audiencia de Spencer",
+   "resumen": "El abogado y su defendido se encontraban esperando en sala de audiencias virtuales, pero el juez argumentó que tenía que llevar más causas durante la jornada, por lo que suspendió y reprogramó la misma para el 29 de diciembre del presente año",
+   "fecha": "2026-12-24T16:31:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/aprehenden-a-cinco-personas-implicadas-en-el-robo-de-89-sacos-de-mineral-en-potosi/",
+   "titulo": "Aprehenden a cinco personas implicadas en el robo de 89 sacos de mineral en Potosí",
+   "resumen": "Potosí, 24 de diciembre de 2026 (ABI). – Un total de cinco personas fueron aprehendidas en pasadas horas tras ser implicadas en el robo de cinco sacos de mineral, presuntamente plata, suscitado en instalaciones de la Empresa Minera Argenta de Potosí. Luego de conocer la denuncia, las labores de seguimiento de la Policía lograron establecer, […] La entrada Aprehenden a cinco personas implicadas en el robo de 89 sacos de mineral en Potosí se…",
+   "fecha": "2026-12-24T16:31:04+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-hombre-desaparecido-en-nueva-york-fue-hallado-muerto-en-un-arroyo-tras-salir-de-un-club-nocturno/",
+   "titulo": "Un hombre desaparecido en Nueva York fue hallado muerto en un arroyo tras salir de un club nocturno",
+   "resumen": "El cuerpo de Keith Nakanishi fue recuperado del arroyo Newtown Creek luego de tres días de búsquedas, sumándose a una serie de muertes similares en la zona desde 2023 y sin conexión confirmada",
+   "fecha": "2026-12-24T16:29:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/la-alcaldia-proyecta-convertir-el-pumakatari-a-gnv-y-estudia-nuevas-rutas-hacia-el-alto/?utm_source=rss&utm_medium=rss&utm_campaign=la-alcaldia-proyecta-convertir-el-pumakatari-a-gnv-y-estudia-nuevas-rutas-hacia-el-alto",
+   "titulo": "La Alcaldía proyecta convertir el PumaKatari a GNV y estudia nuevas rutas hacia El Alto",
+   "resumen": "El Gobierno Autónomo Municipal de La Paz (GAMLP) avanza en la optimización de su sistema de transporte con una doble estrategia: reducir drásticamente los costos operativos del PumaKatari mediante su… The post La Alcaldía proyecta convertir el PumaKatari a GNV y estudia nuevas rutas hacia El Alto first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T16:29:47+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/asamblea-declara-90-dias-duelo-ocho-fallecidos-riadas/202612241228201000957.html",
+   "titulo": "Asamblea Legislativa de La Paz declara 90 días de duelo por las víctimas de las riadas",
+   "resumen": "El presidente de la ALD, Rufo Calle, informó que también se declaró emergencia departamental para atender los daños ocasionados por las lluvias. Las inundaciones afectaron a municipios del norte paceño y los Yungas, dejando además 700 familias damnificadas y pérdidas de cultivos.",
+   "fecha": "2026-12-24T16:28:20+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-repris/",
+   "titulo": "TODO POR PARTES (REPRÍS)",
+   "resumen": "Todo Por Partes de 12:00 a 13:00 ¡Sigue toda nuestra programación en vivo a través de la señal de Otro Kanal! #bolivia #noticias #información #analisis #OtroKanal",
+   "fecha": "2026-12-24T16:27:31+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-precios-de-la-gasolina-y-el-diesel-en-estados-unidos-los-mas-altos-en-una-navidad-desde-el-ano-2000/",
+   "titulo": "Los precios de la gasolina y el diésel en Estados Unidos: los más altos en una Navidad desde el año 2000",
+   "resumen": "El conflicto en Medio Oriente y la caída de la producción rusa presionan el surtidor mientras millones de estadounidenses se movilizan por las fiestas",
+   "fecha": "2026-12-24T16:24:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/detienen-a-un-reconocido-abogado-de-florida-acusado-de-pagar-por-transmisiones-de-abuso-infantil-desde-filipinas/",
+   "titulo": "Detienen a un reconocido abogado de Florida acusado de pagar por transmisiones de abuso infantil desde Filipinas",
+   "resumen": "Joseph Brien, de 63 años, enfrenta un cargo de intento de trata de personas tras una investigación de Homeland Security que rastreó su cuenta de Skype por seis años y halló mensajes con traficantes filipinos",
+   "fecha": "2026-12-24T16:22:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/rodrigo-paz-recuerda-navidades-perdio-exilio-llama-bolivianos-reencontrarse-familia_1798129277",
+   "titulo": "Rodrigo Paz recuerda las navidades que perdió por el exilio y llama a los bolivianos a reencontrarse en familia",
+   "resumen": "El presidente pasará Nochebuena en Tarija junto a sus padres, hijos y otros familiares. Recordó que los golpes de Estado y los desplazamientos por distintos países impidieron que su familia tuviera celebraciones normales y pidió recibir la Navidad con fe, afecto y esperanza.",
+   "fecha": "2026-12-24T16:21:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/ley-1813-amplia-30-junio-2027-plazo-regularizar-deudas-tributarias/202612241220491000956.html",
+   "titulo": "Ley 1813 amplía hasta el 30 de junio de 2027 el plazo para regularizar deudas tributarias",
+   "resumen": "La nueva norma amplía por seis meses el plazo establecido en la Ley de Alivio Tributario, que ahora estará vigente hasta el 30 de junio de 2027. La medida busca facilitar la regularización de deudas pendientes con Impuestos Nacionales y la Aduana Nacional, en beneficio de contribuyentes de distintos sectores.",
+   "fecha": "2026-12-24T16:20:49+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-apunta-iniciar-pretemporada-antes-10-enero_1798128605",
+   "titulo": "Blooming apunta a iniciar su pretemporada antes del 10 de enero",
+   "resumen": "La academia celeste ya trabaja en la planificación de la temporada 2027 junto a su nuevo entrenador, Cristian Díaz. Aunque el técnico se encuentra en Argentina, mantiene reuniones virtuales diarias con la dirigencia para definir el inicio de los entrenamientos y la conformación del plantel.",
+   "fecha": "2026-12-24T16:10:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/sedes-alerta-sobre-estafas-con-qr-por-puestos-de-trabajo-y-habilita-linea-de-denuncia/",
+   "titulo": "Sedes alerta sobre estafas con QR por puestos de trabajo y habilita línea de denuncia",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El Servicio Departamental de Salud (Sedes) en La Paz denunció a dos personas ante la Fuerza Especial de Lucha Contra el Crimen (Felcc) por realizar cobros por la venta de supuestos puestos en la institución. “Alertar a la población sobre estafas que están saliendo a nombre […] La entrada Sedes alerta sobre estafas con QR por puestos de trabajo y habilita línea de denuncia se publicó primero en ABI .",
+   "fecha": "2026-12-24T16:09:23+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ingreso-palmasola-mantienen-juez-gutierrez-area-aislamiento_1798128527",
+   "titulo": "Tras su ingreso a Palmasola, mantienen al juez Gutiérrez en un área de aislamiento",
+   "resumen": "El juez Álvaro Gutiérrez es investigado por al menos tres delitos luego de beneficiar con libertad condicionada a una jueza que fue denunciada por el Ministerio Público por prevaricato, debido a que ella emitió un fallo de libertad condicionada para cuatro brasileños vinculados al PCC",
+   "fecha": "2026-12-24T16:08:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/concejo-cochabamba-aprueba-firma-contrato-tunel-integracion/202612241204241000955.html",
+   "titulo": "Concejo de Cochabamba aprueba firma de contrato para ‘Túnel de la Integración’",
+   "resumen": "El proceso de contratación fue adjudicado a la Asociación Accidental Integra por un monto de 274 millones de bolivianos, con un plazo de ejecución de obra de 1.080 días calendario.",
+   "fecha": "2026-12-24T16:04:24+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/potosi-impulsan-actividad-piscicola-y-dotan-equipamiento-pesquero-a-comunarios-de-huanuni/",
+   "titulo": "Potosí: impulsan actividad piscícola y dotan equipamiento pesquero a comunarios de Huanuni",
+   "resumen": "Potosí, 24 de diciembre de 2026 (ABI). – En el departamento de Potosí, el Gobierno Autónomo Municipal de Huanuni inició acciones para impulsar la actividad piscícola en la comunidad de Tarucamarca. Entre las medidas asumidas por el municipio se encuentran la siembra de alevines de pejerrey y la entrega de equipamiento pesquero a los comunarios. […] La entrada Potosí: impulsan actividad piscícola y dotan equipamiento pesquero a comunarios de…",
+   "fecha": "2026-12-24T16:03:02+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/diesel-transporte-libre-exige-un-fondo-estabilizador-y-revela-ofertas-para-adquirir-el-carburante-a-menor-precio/?utm_source=rss&utm_medium=rss&utm_campaign=diesel-transporte-libre-exige-un-fondo-estabilizador-y-revela-ofertas-para-adquirir-el-carburante-a-menor-precio",
+   "titulo": "Diésel: Transporte libre exige un “fondo estabilizador” y revela ofertas para adquirir el carburante a menor precio",
+   "resumen": "El secretario ejecutivo del transporte libre, Liberth Tancara, se refirió a los contantes cambios en el precio del diésel y pidió al Gobierno crear un “fondo estabilizador” para evitar cambios… The post Diésel: Transporte libre exige un “fondo estabilizador” y revela ofertas para adquirir el carburante a menor precio first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T15:59:16+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/aduana-destruye-mas-de-20-toneladas-de-productos-cosmeticos-de-contrabando/",
+   "titulo": "Aduana destruye más de 20 toneladas de productos cosméticos de contrabando",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – La Aduana Nacional inició la destrucción de más de 20 toneladas de productos cosméticos y de cuidado personal de contrabando, incluidos maquillajes, cremas capilares, protectores solares, perfumes y lociones, distribuidos en 890 cajas que no contaban con las autorizaciones sanitarias necesarias para su comercialización en el […] La entrada Aduana destruye más de 20 toneladas de productos cosméticos de…",
+   "fecha": "2026-12-24T15:56:08+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/el-video-inedito-de-sorata-entre-el-agotamiento-y-las-bromas-para-resistir-un-minero-registro-la-espera-del-rescate-PB25716889",
    "titulo": "El video inédito de Sorata: Entre el agotamiento y las bromas para resistir, un minero registró la espera del rescate",
@@ -36,11 +239,32 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/pais/fue-gran-milagro-paz-destaca-unidad-mineros-rescatistas-sorata_1798127560",
+   "titulo": "“Fue un gran milagro”: Paz destaca la unidad de los mineros y rescatistas en Sorata",
+   "resumen": "El presidente resaltó el trabajo de las Fuerzas Armadas, la Policía, las cooperativas y las familias durante el operativo en Sorata. Dijo que el reencuentro de los 26 trabajadores con sus seres queridos fue un ejemplo de una Bolivia que lucha por salir adelante.",
+   "fecha": "2026-12-24T15:52:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/papa-noel-comenzo-su-recorrido-navideno-por-el-mundo-como-seguir-su-ubicacion-en-vivo-con-norad-y-google/",
+   "titulo": "Papá Noel comenzó su recorrido navideño por el mundo: cómo seguir su ubicación en vivo con NORAD y Google",
+   "resumen": "Dos plataformas gratuitas ofrecen mapas interactivos, actividades digitales y distintas opciones para consultar las paradas del trineo durante Nochebuena",
+   "fecha": "2026-12-24T15:51:47+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/policial/felcv-difunde-afiche-busqueda-presunto-autor-feminicidio-mujer-tropico-cochabamba/202612241151451000954.html",
    "titulo": "FELCV difunde afiche del presunto autor de feminicidio en el Trópico",
    "resumen": "El buscado fue identificado como Elmer Escobar Churata, de 32 años, y fue visto por última vez en Valle Sacta. La Policía pide a quienes tengan información sobre su paradero comunicarse a las líneas 110, 911 o 77996263.",
    "fecha": "2026-12-24T15:51:45+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/activan-fiscalizacion-presunta-filtracion-datos-personales-clientes-empresa-telefonica_1798127489",
+   "titulo": "Activan fiscalización tras presunta filtración de datos personales de clientes de empresa telefónica",
+   "resumen": "En un comunicado, la ATT informó que la labor comenzó en el marco de sus atribuciones, con el fin de “verificar los hechos, su alcance y las medidas de protección de información implementadas por el operador, así como analizar los aspectos regulatorios pertinentes conforme a la normativa vigente”",
+   "fecha": "2026-12-24T15:51:29+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/legislativo-de-la-paz-declara-emergencia-y-duelo-por-muertes-y-afectaciones-ante-lluvias-y-sequias/",
@@ -106,6 +330,13 @@
    "medio": "Oxígeno"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/intensifican-controles-sanitarios-mercados_1798125714",
+   "titulo": "Intensifican los controles sanitarios en los mercados",
+   "resumen": "El director municipal de Mercados, Guillermo Capobianco, informó que los controles se realizan de manera coordinada con Defensa al Consumidor y el área de Inocuidad Alimentaria",
+   "fecha": "2026-12-24T15:21:54+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://erbol.com.bo/seguridad/investigan-violento-robo-de-us-20000-y-bs-60000-de-un-domicilio-en-la-paz",
    "titulo": "Investigan violento robo de $us 20.000 y Bs 60.000 de un domicilio en La Paz",
    "resumen": "La Fuerza Especial de Lucha Contra el Crimen (FELCC) investiga un violento robo registrado en un domicilio de avenida Buenos Aires de la ciudad de La Paz, donde aproximadamente cuatro personas ingresaron por la fuerza, redujeron a los ocupantes y sustrajeron 20.000 dólares, 60.000 bolivianos y varias joyas. El jefe de la FELCC, coronel Jorge Sologuren, informó que los autores ingresaron al inmueble con barbijos y los rostros cubiertos. Uno de…",
@@ -132,6 +363,13 @@
    "resumen": "¿QUIÉN PAGA LOS COSTOS QUE NO VEMOS DE LA AGRICULTURA? (REPRÍS) Invitado: Mario Vargas, Investigador de CIPCA ¡Sigue toda nuestra programación en vivo a través de la señal de Otro Kanal!",
    "fecha": "2026-12-24T15:06:44+00:00",
    "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/carriles-exclusivos-transporte-publico-avenida-grigota-garantiza-fluidez-transito_1798124736",
+   "titulo": "Carriles exclusivos para el transporte público en la avenida Grigotá garantiza la fluidez del tránsito",
+   "resumen": "Según explicaron, la medida se aplica entre el primero y segundo anillo durante las fiestas de fin de año, priorizando la seguridad de los pasajeros y el ordenamiento de la circulación vehicular",
+   "fecha": "2026-12-24T15:05:36+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/bomberos-brinda-recomendaciones-en-el-uso-de-pirotecnia-y-garrafas-por-fiestas-de-fin-de-ano/",
@@ -3275,244 +3513,6 @@
    "resumen": "Luis Enrique respondió a las críticas de José Mourinho al Barcelona y aseguró que el ruido generado desde el entorno del Real Madrid demuestra que el conjunto azulgrana está haciendo las cosas bien. Además, descartó prácticamente un regreso al banquillo culé y elogió el trabajo de Hansi Flick.",
    "fecha": "2026-12-23T13:45:39+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/confirman-contacto-con-mineros-atrapados-en-sorata-y-la-fab-lleva-equipos-de-bombeo-para-evacuar-el-agua/",
-   "titulo": "Confirman contacto con mineros atrapados en Sorata y la FAB lleva equipos de bombeo para evacuar el agua",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El operativo para rescatar a más de 30 trabajadores mineros atrapados en la mina San Lorenzo, en la comunidad de Uriakani, municipio de Sorata, se intensifica con el apoyo de un helicóptero de la Fuerza Aérea Boliviana (FAB), que ya se encuentra en la zona de […] La entrada Confirman contacto con mineros atrapados en Sorata y la FAB lleva equipos de bombeo para evacuar el agua se publicó primero en ABI .",
-   "fecha": "2026-12-23T13:43:18+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/sube-a-siete-el-numero-de-fallecidos-en-el-norte-de-la-paz-y-activan-centro-de-emergencia-por-mineros-atrapados-en-sorata/?utm_source=rss&utm_medium=rss&utm_campaign=sube-a-siete-el-numero-de-fallecidos-en-el-norte-de-la-paz-y-activan-centro-de-emergencia-por-mineros-atrapados-en-sorata",
-   "titulo": "Sube a siete el número de fallecidos en el Norte de La Paz y activan Centro de Emergencia por mineros atrapados en Sorata",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó que las personas fallecidas a consecuencia de las riadas, inundaciones y deslizamientos registrados en el norte del departamento de La Paz se elevó… The post Sube a siete el número de fallecidos en el Norte de La Paz y activan Centro de Emergencia por mineros atrapados en Sorata first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T13:39:50+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/richet-gomez-despide-always-ready-temporada-titulos_1798032903",
-   "titulo": "Richet Gómez se despide de Always Ready tras una temporada de títulos",
-   "resumen": "El defensor central anunció su salida del conjunto millonario a través de sus redes sociales. Después de conquistar la Copa Bolivia y la División Profesional, su próximo destino sería Bolívar, para la temporada 2027.",
-   "fecha": "2026-12-23T13:35:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/viajaras-hijos-navidad-santa-cruz-sierra-digitaliza-permisos-menores-edad_1798032900",
-   "titulo": "¿Viajarás con tus hijos en Navidad? Santa Cruz de la Sierra digitaliza los permisos para menores de edad",
-   "resumen": "La nueva plataforma municipal permite llenar el formulario desde casa, adjuntar los documentos y obtener un código para completar el trámite en una Defensoría de la Niñez y Adolescencia.",
-   "fecha": "2026-12-23T13:35:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/despues-cuatro-dias-aprehendido-juez-gutierrez-comparece-justicia-acusado-prevaricato_1798032750",
-   "titulo": "Después de cuatro días de aprehendido, el juez Gutiérrez comparece ante la justicia acusado por prevaricato",
-   "resumen": "Cinco jueces se excusaron de atender el caso, lo que llevó a que el juez Álvaro Gutiérrez no sea llevado a audiencia y continúe aprehendido en celdas policiales. El magistrado quedó entre rejas tras emitir el fallo de libertad condicionada para su colega, la jueza denunciada por liberar a cuatro criminales del PCC",
-   "fecha": "2026-12-23T13:32:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/bolivia-open-tendra-dos-torneos-challenger-75-santa-cruz-2027_1798032233",
-   "titulo": "El Bolivia Open tendrá dos torneos Challenger 75 en Santa Cruz durante 2027",
-   "resumen": "Santa Cruz de la Sierra volverá a recibir dos torneos Challenger del circuito profesional de tenis. Las competencias se disputarán en abril y octubre, ambas con categoría 75 y en las instalaciones del Club de Tenis Santa Cruz. Las fechas ya fueron confirmadas en el calendario de la ATP.",
-   "fecha": "2026-12-23T13:23:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/sorata-paz-dice-que-prioridad-es-salvar-vidas-rescatar-mineros",
-   "titulo": "Sorata: Paz dice que la prioridad es salvar vidas y rescatar a los mineros atrapados en la mina",
-   "resumen": "El presidente Rodrigo Paz, a través de una publicación en su cuenta de X, indicó que la prioridad es salvar vidas y rescatar a los 34 trabajadores mineros que permanecen atrapados al interior de una mina en el municipio de Sorata, en el norte de La Paz, tras las riadas que afectaron a varias poblaciones de la región. \"Nuestra prioridad es salvar vidas y rescatar a los 34 trabajadores mineros que permanecen atrapados en una mina del municipio de…",
-   "fecha": "2026-12-23T13:21:28+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/el-alto-entrega-este-miercoles-24-315-juguetes-para-la-navidad-de-los-ninos/",
-   "titulo": "El Alto entrega este miércoles 24.315 juguetes para la Navidad de los niños",
-   "resumen": "El Alto, 23 de diciembre de 2026 (ABI). – La campaña navideña “Por la Ch’iti Sonrisa de los Niños Alteños” logró reunir un total de 24.315 juguetes, que serán distribuidos este miércoles de manera simultánea en las 14 subalcaldías de la ciudad de El Alto, a partir de las 10.00. La campaña fue organizada por […] La entrada El Alto entrega este miércoles 24.315 juguetes para la Navidad de los niños se publicó primero en ABI .",
-   "fecha": "2026-12-23T13:21:23+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/entel-celebra-61-anos-de-historia-con-resultados-positivos-que-reflejan-el-trabajo-y-compromiso-por-bolivia/",
-   "titulo": "Entel celebra 61 años de historia con resultados positivos que reflejan el trabajo y compromiso por Bolivia",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – La Empresa Nacional de Telecomunicaciones (Entel) S.A. conmemoró este martes 61 años de vida institucional, con una trayectoria que comenzó el 22 de diciembre de 1965 y que actualmente encuentra a la empresa en una etapa de crecimiento, evolución tecnológica y resultados económicos positivos que reflejan […] La entrada Entel celebra 61 años de historia con resultados positivos que reflejan el trabajo y…",
-   "fecha": "2026-12-23T13:15:33+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/nueva-york-libera-la-venta-de-gas-pimienta-que-cambia-con-la-nueva-ley-quien-puede-comprarlo-y-donde-se-consigue/",
-   "titulo": "Nueva York libera la venta de gas pimienta: qué cambia con la nueva ley, quién puede comprarlo y dónde se consigue",
-   "resumen": "La gobernadora Kathy Hochul firmó el 19 de diciembre una norma que habilita a cualquier comercio físico o en línea a ofrecer aerosoles de defensa personal. Los detalles",
-   "fecha": "2026-12-23T13:14:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/desastres-lluvias-y-riadas-450-familias-afectadas-en-el-norte-de-la-paz/",
-   "titulo": "Desastres, lluvias y riadas: 450 familias afectadas en el norte de La Paz",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Reporte desde el viceministerio de Defensa Civil, por las fuertes lluvias en Sorata provincia Larecaja- La Paz existen seis fallecidos y 34 mineros atrapadas. Fotos RRSS Fotos. RRSS La entrada Desastres, lluvias y riadas: 450 familias afectadas en el norte de La Paz se publicó primero en ABI .",
-   "fecha": "2026-12-23T13:13:02+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-comenzo-reforzarse-diego-hoyos-primero-llegar_1798031235",
-   "titulo": "Blooming comenzó a reforzarse: Diego Hoyos es el primero en llegar",
-   "resumen": "El volante de 34 años, que viene de jugar en Nacional Potosí, selló su vínculo con la academia cruceña en las últimas horas. Aunque todavía falta el anuncio oficial del club, se convirtió en la primera incorporación celeste para la próxima temporada.",
-   "fecha": "2026-12-23T13:07:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/texas-rechazo-otro-recurso-de-taylor-parker-la-condenada-a-muerte-que-fingio-un-embarazo-y-mato-a-una-embarazada/",
-   "titulo": "Texas rechazó otro recurso de Taylor Parker, la condenada a muerte que fingió un embarazo y mató a una embarazada",
-   "resumen": "La decisión agota las instancias estatales de la mujer de 34 años; su defensa tiene 15 días para definir su representación ante un tribunal federal",
-   "fecha": "2026-12-23T13:05:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/helicoptero-sobrevuela-sorata-y-se-activa-el-operativo-para-rescatar-a-los-mineros-atrapados-OI25691618",
-   "titulo": "Helicóptero sobrevuela Sorata y se activa el operativo para rescatar a los mineros atrapados",
-   "resumen": "“Lo más importante es llegar con la bomba para sacar el agua de la mina”, indicó el ministro de Defensa, Ernesto Justiniano, a UNITEL",
-   "fecha": "2026-12-23T13:04:03.455426+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/no-se-pierde-la-esperanza-nos-indican-que-los-mineros-estarian-con-vida-es-una-gran-noticia-dice-el-alcalde-de-sorata-CI25690893",
-   "titulo": "No se pierde la esperanza: “Nos indican que los mineros estarían con vida, es una gran noticia”, dice el alcalde de Sorata",
-   "resumen": "El alcalde de Sorata, Eustaquio Huayta, detalló que hasta la mañana de este miércoles “son cuatro fallecidos” reportados en esa región. Los operativos de con...",
-   "fecha": "2026-12-23T13:04:03.455426+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/no-podemos-esperar-a-que-la-tragedia-sea-mayor-lara-pide-ayuda-internacional-ante-las-inundaciones-FI25690612",
-   "titulo": "“No podemos esperar a que la tragedia sea mayor”: Lara pide ayuda internacional ante las inundaciones",
-   "resumen": "El vicepresidente Edmand Lara pide ayuda humanitaria internacional ante las inundaciones: “Bolivia necesita solidaridad, no podemos esperar a que la tragedia...",
-   "fecha": "2026-12-23T13:04:03.455426+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/este-miercoles-sera-la-audiencia-de-gutierrez-y-la-atendera-el-juez-que-inicialmente-se-excuso-de-ver-el-caso-DI25691013",
-   "titulo": "Este miércoles será la audiencia de Gutiérrez y la atenderá el juez que inicialmente se excusó de ver el caso",
-   "resumen": "El juez Elver Cabrera dirigirá la audiencia cautelar en contra de Gutiérrez. Él fue el primero en excusarse argumentando cercanía y amistad con el imputado",
-   "fecha": "2026-12-23T13:04:03.455426+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/milei-acusa-a-la-oposicion-de-siete-intentos-de-golpe-de-estado-y-promete-que-2027-sera-un-ano-de-crecimiento-LI25691390",
-   "titulo": "Milei acusa a la oposición de “siete intentos de golpe de Estado” y promete que 2027 será un año de crecimiento",
-   "resumen": "En cadena nacional, el presidente argentino responsabilizó al Congreso por 40 leyes que rompieron el equilibrio fiscal y agradeció a los argentinos por sopor...",
-   "fecha": "2026-12-23T13:04:03.455426+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sospechoso-del-feminicidio-de-giovana-tenia-un-juicio-pendiente-por-violencia-familiar-LI25690784",
-   "titulo": "Sospechoso del feminicidio de Giovana tenía un juicio pendiente por violencia familiar",
-   "resumen": "La víctima, de 31 años, fue hallada cerca del puente Urucuta con un proyectil de arma de fuego; su hijo de 12 años relató la agresión y la Fiscalía aguarda e...",
-   "fecha": "2026-12-23T13:04:03.455426+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/mineros-atrapados-sorata-dan-senales-vida-helicoptero-llega-rescate/202612230900301000885.html",
-   "titulo": "Mineros atrapados en Sorata dan señales de vida; helicóptero llega para el rescate",
-   "resumen": "Los trabajadores reciben aire mediante una manga de ventilación que permaneció operativa tras la riada. El ministro de Defensa llegó a la zona junto con personal especializado y bombas de agua para retirar el lodo acumulado en las bocaminas.",
-   "fecha": "2026-12-23T13:00:30+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/gobierno-entrega-1-060-herramientas-e-implementos-de-proteccion-a-sorata-tipuani-y-mapiri/",
-   "titulo": "Gobierno entrega 1.060 herramientas e implementos de protección a Sorata, Tipuani y Mapiri",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Viceministerio de Defensa Civil entregó herramientas de trabajo e implementos de protección a los municipios de Sorata, Tipuani y Mapiri, en el departamento de La Paz, como parte de las acciones de apoyo a las poblaciones afectadas por eventos adversos y de preparación frente a […] La entrada Gobierno entrega 1.060 herramientas e implementos de protección a Sorata, Tipuani y Mapiri se publicó primero…",
-   "fecha": "2026-12-23T12:58:02+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/horas-navidad-feria-barrio-lindo-vuelve-intransitable-compradores-vehiculos_1798030680",
-   "titulo": "A horas de Navidad, la feria Barrio Lindo se vuelve intransitable para compradores y vehículos",
-   "resumen": "Las aglomeraciones, la falta de espacio para comerciantes y compradores y el congestionamiento vehicular complican las compras navideñas en la feria y sus alrededores.",
-   "fecha": "2026-12-23T12:58:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-ciudadano-israeli-ruso-se-declaro-culpable-en-california-de-lavar-usd-28-millones-robados-con-una-falla-en-un-puente-cripto/",
-   "titulo": "Un ciudadano israelí-ruso se declaró culpable en California de lavar USD 2,8 millones robados con una falla en un puente cripto",
-   "resumen": "Alexander Gurevich, extraditado desde Israel en octubre, conocerá su pena en marzo de 2027 y enfrenta hasta 20 años de cárcel por cada cargo",
-   "fecha": "2026-12-23T12:56:44+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/sube-a-siete-el-numero-de-fallecidos-en-el-norte-de-la-paz-y-activan-el-centro-de-emergencia-por-mineros-atrapados-en-sorata/",
-   "titulo": "Sube a siete el número de fallecidos en el norte de La Paz y activan el Centro de Emergencia por mineros atrapados en Sorata",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Defensa, Ernesto Justiniano, confirmó que las personas fallecidas a consecuencia de las riadas, inundaciones y deslizamientos registrados en el norte del departamento de La Paz se elevó a siete. La autoridad informó que el dato fue actualizado durante la conferencia de prensa la […] La entrada Sube a siete el número de fallecidos en el norte de La Paz y activan el Centro de Emergencia por…",
-   "fecha": "2026-12-23T12:55:14+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/helicoptero-inicia-tareas-rescate-mineros-atrapados-sorata_1798030354",
-   "titulo": "Helicóptero inicia tareas de rescate de mineros atrapados en Sorata",
-   "resumen": "El ministro de Defensa se trasladó hasta la zona para coordinar las operaciones y ratificó que los accesos terrestres están interrumpidos por la caída de puentes y derrumbes. Los trabajadores llevan más de 35 horas atrapados, según un representante de Ferreco.",
-   "fecha": "2026-12-23T12:52:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/mancomunidad-pantanal-lleva-asamblea-legislativa-plan-potenciar-provincia-german-busch_1798030297",
-   "titulo": "La Mancomunidad del Pantanal lleva a la Asamblea Legislativa el plan para potenciar la provincia Germán Busch",
-   "resumen": "",
-   "fecha": "2026-12-23T12:51:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/mapocho-verde-cuales-posibles-efectos-salud-metales-toxicos-vertidos-principal-rio-santiago-chile_1798030248",
-   "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
-   "resumen": "Una de las mayores crisis ambientales de las últimas décadas en Santiago de Chile está derivando en una emergencia agrícola y sanitaria",
-   "fecha": "2026-12-23T12:50:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/sube-siete-fallecidos-inundaciones-norte-paz-informa-defensa",
-   "titulo": "Sube a siete los fallecidos por las inundaciones en el norte de La Paz, informa Defensa",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, informó este martes que los fallecidos por las inundaciones, riadas y deslizamientos en el norte de La Paz subieron a siete. \"Acabamos de recibir la información de que se ha encontrado una persona más fallecida, tendríamos siete personas fallecidas\", dijo Justiniano. Asimismo, dijo que, en conjunto con otros ministerios, están activando el Centro de Operaciones de Emergencia Nacional (COEN), para…",
-   "fecha": "2026-12-23T12:50:47+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/oriente-deudas-renovaciones-jugadores-esperan-acuerdo_1798030148",
-   "titulo": "Oriente, entre deudas y renovaciones: los jugadores esperan un acuerdo",
-   "resumen": "La dirigencia encabezada por Ronald Raldes todavía no brinda certezas sobre el futuro del plantel refinero. Los futbolistas que tienen predisposición para continuar esperan cobrar al menos un salario antes de las fiestas de fin de año y acordar un plan de pagos por los cuatro meses adeudados.",
-   "fecha": "2026-12-23T12:49:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/los-deportes-juveniles-se-volvieron-inaccesibles-y-los-atletas-de-la-generacion-alfa-estan-recurriendo-a-campanas-solidarias-en-eeuu/",
-   "titulo": "Los deportes juveniles se volvieron inaccesibles y los atletas de la Generación Alfa están recurriendo a campañas solidarias en EEUU",
-   "resumen": "El incremento en traslados y uniformes obliga a numerosos hogares a buscar aportes económicos comunitarios, recaudando millones a través de plataformas virtuales para que los pequeños deportistas no abandonen las canchas locales",
-   "fecha": "2026-12-23T12:48:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-despidio-paulucci-prepara-anunciar-nuevo-dt_1798029962",
-   "titulo": "Blooming despidió a Paulucci y se prepara para anunciar a su nuevo DT",
-   "resumen": "La academia cruceña anunció la desvinculación del entrenador argentino, que tuvo un paso para el olvido por el club. Ahora, Cristian Díaz tiene el camino allanado para asumir la dirección técnica.",
-   "fecha": "2026-12-23T12:46:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/23/allstate-despidio-a-mas-de-400-tecnicos-una-semana-antes-de-los-ciberataques-con-ia-que-derribaron-su-web/",
-   "titulo": "Allstate despidió a más de 400 técnicos una semana antes de los ciberataques con IA que derribaron su web",
-   "resumen": "La aseguradora no vincula los recortes con las caídas, pero entre los afectados hay personal de pruebas de sistemas y un ingeniero de seguridad",
-   "fecha": "2026-12-23T12:46:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cine/20261223/avengers-doomsday-se-convierte-segundo-mejor-estreno-historia",
-   "titulo": "Avengers: Doomsday se convierte en el segundo mejor estreno de la historia",
-   "resumen": "Avengers: Doomsday, la esperada superproducción de Marvel Studios dirigida por los hermanos Russo, debutó a lo grande en los cines de todo el mundo y recaudó 975 millones de dólares durante su primer fin de semana en cartelera. Con esa marca, la película se posicionó como la segunda con mayor recaudación histórica en un fin de semana de estreno a nivel global, quedando solo por detrás de Avengers: Endgame.",
-   "fecha": "2026-12-23T12:44:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-intensifica-su-actividad-militar-cerca-de-cuba-y-crece-la-tension-con-la-habana-en-torno-a-guantanamo/",
-   "titulo": "Estados Unidos intensifica su actividad militar cerca de Cuba y crece la tensión con La Habana en torno a Guantánamo",
-   "resumen": "Washington despliega marines y fuerzas especiales en el Caribe mientras el Pentágono evalúa posibles ataques a arsenales cubanos y Díaz-Canel advierte que cualquier invasión enfrentará condiciones \"infernales\"",
-   "fecha": "2026-12-23T12:42:40+00:00",
-   "medio": "Infobae"
   }
  ]
 }
