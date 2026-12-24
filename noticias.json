@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T09:56:56.830165+00:00",
+ "actualizado": "2026-12-24T10:57:24.858710+00:00",
  "estado": {
   "Los Tiempos": 20,
-  "Opinión": 20,
+  "Opinión": 0,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
@@ -15,11 +15,144 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/sociedad/rescatan-con-vida-a-26-mineros-que-estaban-atrapados-en-sorata-confirman-un-muerto-EA25708387",
+   "titulo": "Rescatan con vida a 26 mineros que estaban atrapados en Sorata; confirman un muerto",
+   "resumen": "Tras las labores ejecutadas a lo largo de la jornada, el personal de la Armada Boliviana logró concretar la salida de los trabajadores atrapados tras cerca d...",
+   "fecha": "2026-12-24T10:57:24.858710+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/recuperan-el-cuerpo-del-minero-fallecido-en-la-mina-de-sorata-y-se-anticipa-que-lo-trasladaran-a-el-alto-IB25713847",
+   "titulo": "Recuperan el cuerpo del minero fallecido en la mina de Sorata y se anticipa que lo trasladarán a El Alto",
+   "resumen": "El trabajador falleció en el interior de la mina San Lorenzo de Luriacani y su cuerpo será trasladado a El Alto",
+   "fecha": "2026-12-24T10:57:24.858710+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/el-diesel-baja-bs-049-y-desde-este-24-de-diciembre-cuesta-bs-1718-por-litro-CB25713735",
+   "titulo": "El diésel baja Bs 0,49 y desde este 24 de diciembre cuesta Bs 17,18 por litro",
+   "resumen": "La ANH informó que el nuevo precio rige desde las 00:00 de este 24 de diciembre en estaciones de servicio",
+   "fecha": "2026-12-24T10:57:24.858710+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/nochebuena-con-lluvia-o-calor-asi-estara-el-clima-en-santa-cruz-este-24-de-diciembre-JB25713912",
+   "titulo": "¿Nochebuena con lluvia o calor? Así estará el clima en Santa Cruz este 24 de diciembre",
+   "resumen": "Según el pronóstico del Senamhi, la capital cruceña tendrá una jornada marcada por las altas temperaturas y no se prevén lluvias",
+   "fecha": "2026-12-24T10:57:24.858710+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/rescatan-el-cuerpo-del-minero-que-falleci%C3%B3-luego-de-estar-atrapado-en-sorata",
+   "titulo": "Rescatan el cuerpo del minero que falleció luego de estar atrapado en Sorata",
+   "resumen": "Luego de varias horas de trabajo, se ha logrado rescatar el cuerpo del minero que falleció en un yacimiento de la comunidad San Lorenzo de Luriacani en Sorata. Según reportó red Uno, el fallecido es Juan Carlos Ramírez, cuyo cuerpo fue rescatado aún durante la noche. El ministro Ernesto Justiniano informó anteriormente que se había rescatado con vida a 26 mineros, mientras que uno había logrado salir antes y otro no lo había logrado. Los mineros…",
+   "fecha": "2026-12-24T10:50:36+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/mas-de-10000-demoras-y-456-vuelos-cancelados-por-la-tormenta-invernal-que-golpea-estados-unidos-en-navidad/",
+   "titulo": "Más de 10.000 demoras y 456 vuelos cancelados por la tormenta invernal que golpea Estados Unidos en Navidad",
+   "resumen": "Un sistema de baja presión que se extiende por más de 1.600 kilómetros afecta a unos 300 millones de personas en la semana de mayor movimiento del año, con vuelos cancelados, carreteras cortadas y estados de emergencia en varios estados",
+   "fecha": "2026-12-24T10:47:04+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/sorata-logran-retirar-cuerpo-minero-perdio-vida-san-lorenzo_1798109093",
+   "titulo": "Sorata: logran retirar el cuerpo del minero que perdió la vida en San Lorenzo",
+   "resumen": "El operativo de rescate de los 27 mineros atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, departamento de La Paz, concluyó con 26 trabajadores rescatados con vida y la confirmación de un fallecido",
+   "fecha": "2026-12-24T10:44:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261224/precio-del-litro-diesel-baja-bs-1718-pais",
+   "titulo": "El precio del litro de diésel baja a Bs 17,18 en el país",
+   "resumen": "El precio del diésel en Bolivia volvió a bajar y ahora el litro del carburante se encuentra a Bs 17,18, de acuerdo con la última actualización difundida este jueves por la Agencia Nacional de Hidrocarburos (ANH). La disminución corresponde a una rebaja de Bs 0,49 frente a los Bs 17,67 que estaba vigente desde el 15 de diciembre. El precio estará vigente desde las 00.00 de este jueves 24 de diciembre en todas las «estaciones de servicio y puestos…",
+   "fecha": "2026-12-24T10:41:52+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ocho-claves-cambiar-reglas-negocio-gas-petroleo-bolivia_1798108436",
+   "titulo": "Ocho claves para cambiar las reglas del negocio del gas y petróleo en Bolivia",
+   "resumen": "El proyecto que el Gobierno enviará al Legislativo deberá abordar el régimen fiscal, la exploración, los contratos petroleros, la participación privada y la protección ambiental. La caída del gas a 2,3 TCF presiona por una reforma a corto plazo",
+   "fecha": "2026-12-24T10:33:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/cainco-califica-al-2026-como-un-ano-dificil-y-pide-cambios-urgentes/",
+   "titulo": "Cainco califica al 2026 como un ‘año difícil’ y pide cambios urgentes",
+   "resumen": "",
+   "fecha": "2026-12-24T10:33:45+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/arrestaron-a-una-mujer-en-florida-y-enfrenta-cargos-de-un-presunto-fraude-hipotecario-por-mas-de-usd-580000/",
+   "titulo": "Arrestaron a una mujer en Florida y enfrenta cargos de un presunto fraude hipotecario por más de USD 580.000",
+   "resumen": "Las autoridades sostienen que Madelyn Erma Neidich obtuvo dos créditos con datos falsos sobre el inmueble de otra persona y que utilizó parte de los recursos para gastos propios personales",
+   "fecha": "2026-12-24T10:30:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz-edicion-impresa/200-adolescentes-ninos-alistan-celebrar-navidad-hogares_1798108197",
+   "titulo": "Más de 200 adolescentes y niños se alistan para celebrar la Navidad en hogares",
+   "resumen": "Los cuatro centros de la Comunidad Salesiana del Proyecto Don Bosco preparan una celebración para esta noche marcada por la fe, la alegría y la solidaridad",
+   "fecha": "2026-12-24T10:29:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/viceministerio-impulsa-agenda-de-trabajo-para-2027-contra-el-racismo-y-la-discriminacion-en-bolivia/",
+   "titulo": "Viceministerio impulsa agenda de trabajo para 2027 contra el racismo y la discriminación en Bolivia",
+   "resumen": "",
+   "fecha": "2026-12-24T10:29:30+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/rumbo-a-2027-exportadores-plantean-potenciar-la-quinua-carne-y-castana/",
+   "titulo": "Rumbo a 2027, exportadores plantean potenciar la quinua, carne y castaña",
+   "resumen": "",
+   "fecha": "2026-12-24T10:26:52+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/impuestos-nacionales-apunta-a-humanizar-la-atencion-a-contribuyentes/",
+   "titulo": "Impuestos Nacionales apunta a ‘humanizar’ la atención a contribuyentes",
+   "resumen": "",
+   "fecha": "2026-12-24T10:25:07+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/familias-reunen-compartir-cena-nochebuena-austera_1798107825",
+   "titulo": "Familias se reúnen para compartir una cena de Nochebuena más austera",
+   "resumen": "Muchos ajustaron su presupuesto para vivir la tradición de servirse un menú especial. El chancho al horno sigue siendo el plato estrella, pero hay quien optan por el pollo, que es más económico",
+   "fecha": "2026-12-24T10:23:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/condenan-a-9-anos-de-prision-al-cabecilla-dominicano-de-la-estafa-del-abuelo-que-robo-mas-de-usd-5-millones-en-estados-unidos/",
+   "titulo": "Condenan a 9 años de prisión al cabecilla dominicano de la “estafa del abuelo” que robó más de USD 5 millones en Estados Unidos",
+   "resumen": "El esquema transnacional engañó a más de 400 personas mayores de 84 años; otros cuatro integrantes ya recibieron sentencia y dos siguen prófugos",
+   "fecha": "2026-12-24T10:17:04+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/precio-litro-diesel-baja-bs-17-18-pais_1798106971",
+   "titulo": "El precio del litro de diésel baja a Bs 17,18 en el país",
+   "resumen": "El precio está vigente desde las 00.00 de este jueves, 24 de diciembre, en todas las \"estaciones de servicio y puestos de venta de combustibles líquidos\", de acuerdo con un comunicado de la ANH",
+   "fecha": "2026-12-24T10:09:36+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eju.tv/2026/12/el-precio-del-diesel-baja-a-bs-1718-desde-este-jueves-24-de-diciembre/",
    "titulo": "El precio del diésel baja a Bs 17,18 desde este jueves 24 de diciembre",
    "resumen": "",
    "fecha": "2026-12-24T08:35:01+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/primera-renovacion-600-anos-gruta-natividad-lugar-donde-cree-nacio-jesus_1798101219",
+   "titulo": "La primera renovación en 600 años de la Gruta de la Natividad, el lugar donde se cree que nació Jesús",
+   "resumen": "Debajo de la espléndida basílica del siglo VI de la Iglesia de la Natividad en Belén se encuentra la cueva rocosa, pequeña y más antigua donde se cree que comenzó la historia de la Navidad hace dos milenios",
+   "fecha": "2026-12-24T08:33:39+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/el-precio-del-litro-de-diesel-baja-a-bs-1718-en-el-pais/",
@@ -192,7 +325,7 @@
   {
    "url": "https://eldeber.com.bo/pais/justicia-falla-favor-diego-justiniano-ordena-tres-medios-rectificar-publicaciones-48-horas_1798078713",
    "titulo": "Justicia falla en favor de Diego Justiniano y ordena a tres medios rectificar sus publicaciones en 48 horas",
-   "resumen": "La decisión fue adoptada por unanimidad por los dos vocales, quienes argumentaron que ANF, Brújula y Correo del Sur no realizaron el debido contraste de la información publicada, sino que construyeron una narrativa que vulneró la presunción de inocencia del propietario de Exomad",
+   "resumen": "La decisión fue adoptada por unanimidad por los dos vocales, quienes argumentaron que ANF, Brújula y Correo del Sur no realizaron el debido contraste de la información publicada, sino que construyeron una narrativa que vulneró la presunción de inocencia del accionante",
    "fecha": "2026-12-24T02:18:33+00:00",
    "medio": "El Deber"
   },
@@ -293,6 +426,13 @@
    "resumen": "Estados Unidos, 23 de diciembre de 2026 (ABI). – Dos viceministros de Gobierno llegaron a los Estados Unidos para visitar el Departamento de Justicia con el objetivo de consolidar acuerdos de cooperación bilateral para combatir el crimen organizado transnacional. Los viceministros de Régimen Interior, Fortalecimiento y Transparencia Policial, Peter Maldonado y de Lucha Integral Contra […] La entrada Viceministros visitan el Departamento de…",
    "fecha": "2026-12-24T01:24:54+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261223/emocion-es-inmensa-paz-celebra-exitoso-rescate-mineros-sorata",
+   "titulo": "“La emoción es inmensa”: Paz celebra el exitoso rescate de mineros en Sorata",
+   "resumen": "Poco después de conocer que los mineros estaban siendo rescatados con vida de la mina San Lorenzo de Luriacani, ubicada en el municipio de Sorata, de La Paz, el presidente Rodrigo Paz expresó su alegría y esperanza por la noticia. “La emoción es inmensa. El ministro de Defensa acaba de confirmarme que nuestros mineros están siendo rescatados con vida. Esta noticia nos llena de esperanza y nos recuerda el valor de cada esfuerzo desplegado para…",
+   "fecha": "2026-12-24T01:22:50+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/pais/rescatan-mineros-atrapados-sorata-reportan-fallecido/202612232119201000928.html",
@@ -1639,6 +1779,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/nuevo-feminicidio-cochabamba-eleva-90-casos-bolivia-buscan-al",
+   "titulo": "Nuevo feminicidio en Cochabamba eleva a 90 los casos en Bolivia; buscan al concubino de la víctima",
+   "resumen": "El fiscal departamental de Cochabamba, Eddy Ordóñez, informó que se registró un nuevo caso de feminicidio en este departamento en el que una mujer de 31 años fue encontrada sin vida en el puente Urucuta, ubicado en la localidad de Valle Sacta, del municipio de Puerto Villarroel. Con este nuevo caso, se registran 90 víctimas de feminicidio a nivel nacional. \"Lo que se sabe es que la víctima antes de su muerte sufría violencia y un proceso…",
+   "fecha": "2026-12-23T17:09:44+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/deportes/jaime-cornejo-denuncia-que-jair-reinoso-intenta-llevarse-jugadores-aurora/202612231306011000895.html",
    "titulo": "Jaime Cornejo denuncia que Jair Reinoso intenta llevarse jugadores de Aurora",
    "resumen": "El presidente del Club Aurora, Jaime Cornejo, expresó su profunda molestia contra el exdelantero y actual representante de futbolistas, Jair Reinoso, a quien acusó directamente de intentar desarmar el plantel celeste mediante la captación de sus...",
@@ -1777,6 +1924,13 @@
    "resumen": "El presidente de la FIFA, Gianni Infantino, envió un mensaje oficial de felicitación al Club Always Ready tras conquistar el título de la División Profesional de Bolivia 2026 y sellar su bicampeonato nacional. A través de sus plataformas...",
    "fecha": "2026-12-23T16:22:16+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261223/donald-trump-comenta-fallecimiento-del-popular-actor-clint-eastwood",
+   "titulo": "Donald Trump comenta el fallecimiento del popular actor Clint Eastwood",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, reaccionó este miércoles a la muerte del legendario actor y director Clint Eastwood con un mensaje en el que exaltó tanto su trayectoria cinematográfica como su postura política. El mandatario lo describió como una figura \"fantástica\" con un estilo único -\"el más genial de todos\"- y confesó que la icónica película 'El bueno, el malo y el feo' es una de sus favoritas de todos los tiempos.",
+   "fecha": "2026-12-23T16:21:10+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/23/tres-presos-de-kentucky-rescataron-a-una-abuela-y-sus-dos-nietos-de-una-casa-en-llamas/",
@@ -3359,160 +3513,6 @@
    "resumen": "El robo ocurrió durante la madrugada del domingo, en la casa de Maguiver Choque Serrano, mientras él y su esposa, María Sullca Mamani, participaban de los festejos de su boda en Potosí",
    "fecha": "2026-12-23T00:41:50+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/hoy-nos-mueve-futuro-afirma-presidente-ypfb-90-aniversario-estatal-petrolera_1797985262",
-   "titulo": "“Hoy nos mueve el futuro”, afirma el presidente de YPFB, en el 90 aniversario de la estatal petrolera",
-   "resumen": "Daroca convocó a los ejecutivos, profesionales y trabajadores de las empresas subsidiarias y unidades de negocio a asumir los desafíos como parte de un mismo proyecto corporativo",
-   "fecha": "2026-12-23T00:21:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-juez-nego-un-nuevo-juicio-a-kouri-richins-condenada-a-cadena-perpetua-por-envenenar-a-su-esposo/",
-   "titulo": "Un juez negó un nuevo juicio a Kouri Richins, condenada a cadena perpetua por envenenar a su esposo",
-   "resumen": "El tribunal concluyó que la acusada no demostró errores que afectaran su derecho a un juicio justo ni fallas acumuladas que justificaran anular el veredicto",
-   "fecha": "2026-12-23T00:20:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/a-sus-90-anos-ypfb-apuesta-por-la-modernizacion-para-generar-valor-y-conectar-a-bolivia-con-el-mundo/",
-   "titulo": "A sus 90 años, YPFB apuesta por la modernización para generar valor y conectar a Bolivia con el mundo",
-   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI).- Al cumplirse 90 años de su creación, Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) mira hacia el futuro con el desafío de consolidarse como una corporación moderna, competitiva y sostenible, capaz de conectar a Bolivia con el mundo. Durante el acto conmemorativo, que contó con la participación del presidente […] La entrada A sus 90 años, YPFB apuesta por la modernización para generar valor y…",
-   "fecha": "2026-12-23T00:18:56+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/armada-boliviana-despliega-efectivos-para-brindar-apoyo-humanitario-en-el-norte-de-la-paz/",
-   "titulo": "Armada Boliviana despliega efectivos para brindar apoyo humanitario en el norte de La Paz",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – Ante la crecida de los ríos Merke y Tipuani, además de la emergencia registrada en el municipio de Sorata, departamento de La Paz, la Armada Boliviana desplegó tres componentes navales para ejecutar operaciones de búsqueda, rescate y salvamento en atención a las personas afectadas. En Mapiri, […] La entrada Armada Boliviana despliega efectivos para brindar apoyo humanitario en el norte de La Paz se…",
-   "fecha": "2026-12-23T00:07:04+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/ypfb-requiere-reforma-urgente_1797984384",
-   "titulo": "YPFB requiere de reforma urgente",
-   "resumen": "",
-   "fecha": "2026-12-23T00:06:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/ni-cavani-ni-guerrero-o-falcao-martins-considera-ser-mejor-9-a-nivel-selecciones-pero-se-rinde-ante-luis-suarez/?utm_source=rss&utm_medium=rss&utm_campaign=ni-cavani-ni-guerrero-o-falcao-martins-considera-ser-mejor-9-a-nivel-selecciones-pero-se-rinde-ante-luis-suarez",
-   "titulo": "Ni Cavani, ni Guerrero o Falcao: Martins considera ser mejor ‘9’ a nivel selecciones, pero se rinde ante Luis Suárez",
-   "resumen": "El goleador histórico de la Selección boliviana de fútbol, Marcelo Martins, se sometió a un conocido juego viral con el creador de contenido uruguayo Guillefútbol y sus respuestas ya generan… The post Ni Cavani, ni Guerrero o Falcao: Martins considera ser mejor ‘9’ a nivel selecciones, pero se rinde ante Luis Suárez first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T00:04:31+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1797984256",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-23T00:04:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/temporada-2027-golf-boliviano-tendra-total-38-campeonatos_1797984134",
-   "titulo": "La temporada 2027 del golf boliviano tendrá un total de 38 campeonatos",
-   "resumen": "La Federación Boliviana de Golf aprobó el calendario de competiciones para 2027, que contempla 38 torneos y tiene como principal atractivo la Copa Los Andes, que volverá a Santa Cruz después de una década.",
-   "fecha": "2026-12-23T00:02:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/bolivia-faltan-buenas-politicas-sobran-malos-politicos_1797984077",
-   "titulo": "Bolivia: faltan buenas políticas y sobran malos políticos",
-   "resumen": "",
-   "fecha": "2026-12-23T00:01:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/rescatistas-ingresaran-este-miercoles-mina-sorata-auxiliar-trabajadores-atrapados_1797984005",
-   "titulo": "Confirman dos mineros fallecidos en Sorata y alistan el rescate de los otros 34 para este miércoles",
-   "resumen": "La autoridad informó que el ingreso aéreo fue coordinado con el viceministro de Defensa Civil, Roberto Rivero, como parte de la respuesta del Gobierno a la emergencia provocada por las intensas lluvias en el norte de La Paz",
-   "fecha": "2026-12-23T00:00:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/volvimos-acercarnos-luna-tierra-seguimos-ponernos-acuerdo_1797983920",
-   "titulo": "Volvimos a acercarnos a la Luna. Pero en la Tierra seguimos sin ponernos de acuerdo",
-   "resumen": "",
-   "fecha": "2026-12-22T23:58:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-controlador-aereo-denuncio-que-la-ia-de-la-faa-es-cuestion-de-tiempo-para-provocar-una-tragedia/",
-   "titulo": "Un controlador aéreo denunció que la IA de la FAA es \"cuestión de tiempo\" para provocar una tragedia",
-   "resumen": "Michael Rejent alertó al Congreso que el sistema SMART fue implementado con demasiada rapidez y ya generó rutas que contradecían alertas meteorológicas activas en varios aeropuertos",
-   "fecha": "2026-12-22T23:57:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/este-2027-ayudese-si-mismo-presidente_1797983713",
-   "titulo": "Este 2027, ayúdese a sí mismo, presidente",
-   "resumen": "Mientras las oposiciones no vean ganancias en el caos, Rodrigo Paz conservará el poder. Pero el silencio, la falta de estrategia, la escasez de alianzas y el hiperpresidencialismo juegan en su contra.",
-   "fecha": "2026-12-22T23:55:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/el-caso-del-juez-alvaro-gutierrez-retorna-al-juzgado-sexto-este-miercoles-sera-su-audiencia/",
-   "titulo": "El caso del juez Álvaro Gutiérrez retorna al Juzgado Sexto; este miércoles será su audiencia",
-   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI). – El Juzgado Sexto de Instrucción de Santa Cruz será el encargado de llevar adelante este miércoles la audiencia del juez Franz Álvaro Gutiérrez, luego de que cinco juzgados decidieran excusarse de tratar el caso. Jerjes Justiniano, abogado de Gutiérrez, afirmó que una Sala Penal resolvió la […] La entrada El caso del juez Álvaro Gutiérrez retorna al Juzgado Sexto; este miércoles será su audiencia se…",
-   "fecha": "2026-12-22T23:54:51+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/primera-version-de-illapacha-en-tiwanaku-proyecta-a-la-paz-como-potencia-turistica-y-cultural/",
-   "titulo": "Primera versión de Illapacha en Tiwanaku proyecta a La Paz como potencia turística y cultural",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– La primera edición de Illapacha: El Tiempo del Sol, realizada en el municipio de Tiwanaku, proyecta a La Paz como potencia turística y cultural, mediante una iniciativa que integró patrimonio arqueológico, expresiones culturales, gastronomía y producción local para promover los atractivos del departamento. La actividad fue impulsada […] La entrada Primera versión de Illapacha en Tiwanaku proyecta a La Paz…",
-   "fecha": "2026-12-22T23:54:43+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/familia-lugar-siempre-podemos-volver_1797983501",
-   "titulo": "La familia: el lugar al que siempre podemos volver",
-   "resumen": "",
-   "fecha": "2026-12-22T23:51:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/4-claves-entender-creciente-tension-ee-uu-cuba-marco-ejercicios-militares-washington-cerca-isla_1797983374",
-   "titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba en el marco de los ejercicios militares de Washington cerca de la isla",
-   "resumen": "El presidente Donald Trump ha planteado repetidamente la posibilidad de una acción militar para derrocar al gobierno comunista de Cuba, un país que su administración describe como una amenaza para la seguridad nacional de Estados Unidos",
-   "fecha": "2026-12-22T23:49:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/guardabosques-constitucion_1797983195",
-   "titulo": "Guardabosques de la Constitución",
-   "resumen": "",
-   "fecha": "2026-12-22T23:46:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/beni-inauguran-puente-que-une-a-las-regiones-de-baures-y-huacaraje-NG25678599",
-   "titulo": "Beni: Inauguran puente que une a las regiones de Baures y Huacaraje",
-   "resumen": "Esta obra fortalecerá el comercio de la región, evitando el paso a través del río Blanco como se acostumbraba anteriormente, de acuerdo con el reporte del Mi...",
-   "fecha": "2026-12-22T23:43:33.601583+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/eeuu-anuncia-ejercicios-militares-cerca-de-cuba-en-pleno-aumento-de-tension-bilateral-IG25678536",
-   "titulo": "EEUU anuncia ejercicios militares cerca de Cuba en pleno aumento de tensión bilateral",
-   "resumen": "La base de Guantánamo se encuentra en un territorio que está en manos estadounidenses desde 1898, aunque el gobierno cubano exige su devolución",
-   "fecha": "2026-12-22T23:43:33.601583+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261222/autoridades-judiciales-defienden-jueces-probos",
-   "titulo": "Autoridades judiciales defienden a jueces probos",
-   "resumen": "En medio de las investigaciones contra los jueces Carla Lorena Áñez y Álvaro Gutiérrez, autoridades del Órgano Judicial defendieron a los administradores de justicia que actúan con honestidad y señalaron que la independencia judicial no puede ser utilizada para encubrir irregularidades. “Un juez no debe tener miedo a cumplir la ley y que ninguno se sienta con el poder tampoco para poder incumplir. (...) Sí, reconocemos y garantizamos la…",
-   "fecha": "2026-12-22T23:39:26+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/un-ciberataque-expuso-datos-de-quienes-pidieron-desempleo-en-kansas-que-deben-hacer-los-afectados/",
-   "titulo": "Un ciberataque expuso datos de quienes pidieron desempleo en Kansas: qué deben hacer los afectados",
-   "resumen": "El organismo estatal habilitó vías alternativas, permitirá presentar solicitudes atrasadas y ofrecerá monitoreo para proteger identidad, cuentas bancarias y beneficios",
-   "fecha": "2026-12-22T23:37:52+00:00",
-   "medio": "Infobae"
   }
  ]
 }
