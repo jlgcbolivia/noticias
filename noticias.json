@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T02:09:50.002795+00:00",
+ "actualizado": "2026-12-24T02:56:46.550997+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/se-desespero-quiso-salir-por-el-agua-pero-no-lo-logro-el-relato-de-un-minero-rescatado-sobre-su-companero-fallecido-en-sorata-DB25710074",
+   "titulo": "“Se desesperó, quiso salir por el agua, pero no lo logró”: El relato de un minero rescatado sobre su compañero fallecido en Sorata",
+   "resumen": "Un minero rescatado relató cómo la riada ingresó con fuerza a la mina San Lorenzo y contó que uno de sus compañeros intentó escapar, pero perdió la vida",
+   "fecha": "2026-12-24T02:56:46.550997+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/calor-extremo-en-cochabamba-reportan-mortandad-de-pollos-y-estres-termico-en-ganado-lechero-BB25710562",
+   "titulo": "Calor extremo en Cochabamba: Reportan mortandad de pollos y estrés térmico en ganado lechero",
+   "resumen": "Las altas temperaturas registradas en la región implican un estrés para los animales que incluso les puede ocasionar la muerte, situación que tiene en alerta...",
+   "fecha": "2026-12-24T02:56:46.550997+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/conductor-se-salva-de-milagro-un-muro-de-adobe-cayo-sobre-un-vehiculo-en-el-centro-de-cochabamba-PB25710609",
+   "titulo": "Conductor se salva de milagro: Un muro de adobe cayó sobre un vehículo en el centro de Cochabamba",
+   "resumen": "Una transeúnte contó que, cuando colapsó la pared, el semáforo de esa esquina estaba en rojo y había un vehículo, una moto y un ciclista detenidos",
+   "fecha": "2026-12-24T02:56:46.550997+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/sala-constitucional-ordena-tres-medios-rectificar-publicaciones-sobre-el-empresario-diego",
+   "titulo": "Sala Constitucional ordena a tres medios rectificar publicaciones sobre el empresario Diego Justiniano",
+   "resumen": "La Sala Constitucional Segunda de Santa Cruz concedió la tutela solicitada por el empresario Diego Andrés Justiniano Pinto, mediante una acción de protección de privacidad, y ordenó a Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificar publicaciones relacionadas con afirmaciones sobre una supuesta investigación por narcotráfico vinculada al envío de droga camuflada en cargamentos de madera.",
+   "fecha": "2026-12-24T02:46:48+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/riadas-paz-dejan-nueve-fallecidos-confirmarse-muerte-minero-sorata_1798080263",
+   "titulo": "Riadas en La Paz dejan nueve fallecidos tras confirmarse la muerte de un minero en Sorata",
+   "resumen": "La cifra de víctimas fatales sube a nueve tras el deceso de un trabajador atrapado en una mina inundada. La Policía había confirmado ocho cuerpos recuperados del río durante la tarde",
+   "fecha": "2026-12-24T02:44:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/la-temporada-2027-arrancaria-con-un-torneo-seriado-de-dos-grupos-y-terminaria-con-el-todos-contra-todos/?utm_source=rss&utm_medium=rss&utm_campaign=la-temporada-2027-arrancaria-con-un-torneo-seriado-de-dos-grupos-y-terminaria-con-el-todos-contra-todos",
+   "titulo": "La temporada 2027 arrancaría con un torneo seriado de dos grupos y terminaría con el ‘todos contra todos’",
+   "resumen": "A falta de oficializarse, la División Profesional del fútbol boliviano tendría definido sus formatos de competición para la temporada 2027. Los 16 clubes se reunieron la noche de este jueves… The post La temporada 2027 arrancaría con un torneo seriado de dos grupos y terminaría con el ‘todos contra todos’ first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T02:43:56+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/rescatan-a-26-mineros-en-sorata-y-uno-fallecio-al-intentar-salir-de-la-mina/",
+   "titulo": "Rescatan a 26 mineros en Sorata y uno falleció al intentar salir de la mina",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Un total de 26 trabajadores mineros fueron rescatados este miércoles de la mina San Lorenzo de Luriacani del municipio de Sorata, tras quedar atrapados por una riada, informó de manera preliminar el ministro de Defensa, Ernesto Justiniano. La autoridad detalló que en un inicio 28 mineros […] La entrada Rescatan a 26 mineros en Sorata y uno falleció al intentar salir de la mina se publicó primero en ABI .",
+   "fecha": "2026-12-24T02:37:33+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/futbol/todos-todos-fbf-propone-partido-campo-neutral-caso-empate-primer-lugar_1798079664",
+   "titulo": "Todos contra todos: La FBF propone partido en campo neutral en caso de empate en el primer lugar",
+   "resumen": "Para la definición por el título quedaría sin efecto los criterios de desempate. Sí regirán en caso de igualdad en la primera casilla entre tres equipos y en las otras posiciones. Se mantiene en primer lugar los partidos ganados.",
+   "fecha": "2026-12-24T02:34:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/cual-proyeccion-cainco-2027_1798079358",
+   "titulo": "¿Cuál es la proyección de Cainco para el 2027?",
+   "resumen": "De acuerdo a los pronósticos de Cainco el panorama económico para el país todavía será difícil en los próximos años.",
+   "fecha": "2026-12-24T02:29:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/sala-constitucional-ordena-a-medios-rectificar-informacion-del-hermano-del-ministro-justiniano/?utm_source=rss&utm_medium=rss&utm_campaign=sala-constitucional-ordena-a-medios-rectificar-informacion-del-hermano-del-ministro-justiniano",
+   "titulo": "Sala Constitucional ordena a tres medios rectificar información del hermano del Ministro Justiniano",
+   "resumen": "Los vocales constitucionales de Santa Cruz, Carla Arancibia y Efraín Cruz, dieron la razón a Diego Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, y ordenó a los… The post Sala Constitucional ordena a tres medios rectificar información del hermano del Ministro Justiniano first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T02:27:44+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/viceministerio-de-igualdad-de-oportunidades-impulsa-agenda-para-2027-contra-el-racismo-y-discriminacion/",
+   "titulo": "Viceministerio de Igualdad de Oportunidades impulsa agenda para 2027 contra el racismo y discriminación",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Comité Nacional contra el Racismo y Toda Forma de Discriminación llevó adelante la Segunda Sesión Ordinaria de la gestión 2026 y aprobó compromisos y acciones prioritarias para la próxima gestión. El encuentro, estuvo presidido por la viceministra de Igualdad de Oportunidades y Derechos Humanos, Jéssica […] La entrada Viceministerio de Igualdad de Oportunidades impulsa agenda para 2027 contra el…",
+   "fecha": "2026-12-24T02:26:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/justicia-falla-favor-diego-justiniano-ordena-tres-medios-rectificar-publicaciones-48-horas_1798078713",
+   "titulo": "Justicia falla en favor de Diego Justiniano y ordena a tres medios rectificar sus publicaciones en 48 horas",
+   "resumen": "La decisión fue adoptada por unanimidad por los dos vocales, quienes argumentaron que ANF, Brújula y Correo del Sur no realizaron el debido contraste de la información publicada, sino que construyeron una narrativa que vulneró la presunción de inocencia del propietario de Exomad",
+   "fecha": "2026-12-24T02:18:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/romer-saucedo-no-dedico-labor-judicial-dijo-magistrada-tsj-mirian-rossel_1798078398",
+   "titulo": "\"Rómer Saucedo no se dedicó a lo que es la labor judicial\", dijo la magistrada del TSJ, Mirian Rossel",
+   "resumen": "La actual situación de la justicia en el país, la magistrada la atribuye a la falta de gestión durante el periodo que Saucedo estuvo como titular",
+   "fecha": "2026-12-24T02:13:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/la-primera-dama-comparte-la-navidad-con-familias-de-tarija-y-eleva-una-oracion-por-los-afectados-en-el-norte-de-la-paz/",
+   "titulo": "La Primera Dama comparte la Navidad con familias de Tarija y eleva una oración por los afectados en el norte de La Paz",
+   "resumen": "Tarija, 23 de diciembre de 2026 (ABI). – En vísperas de la Navidad, la Primera Dama de Bolivia, Bibi Urquidi, participó como invitada en la actividad denominada “Navidad Distrital”, que reunió a niñas, niños y familias de los distritos 8, 9 y 10 de la ciudad de Tarija. La jornada se desarrolló en el barrio […] La entrada La Primera Dama comparte la Navidad con familias de Tarija y eleva una oración por los afectados en el norte de La Paz se…",
+   "fecha": "2026-12-24T02:10:40+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/hay-demasiado-lodo-ministro-justiniano-reporta-dificultades-para-recuperar-el-cuerpo-del-minero-fallecido-en-sorata-MA25709984",
    "titulo": "“Hay demasiado lodo”: Ministro Justiniano reporta dificultades para recuperar el cuerpo del minero fallecido en Sorata",
@@ -3415,104 +3513,6 @@
    "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI). – Comisiones nacionales de control y fiscalización del Consejo de la Magistratura fueron desplegadas en el departamento de Santa Cruz para realizar labores de inspección, verificación y relevamiento de información sobre las actuaciones de autoridades judiciales y servidores públicos de la representación distrital de la propia institución. […] La entrada Magistratura activa fiscalizaciones en Santa Cruz…",
    "fecha": "2026-12-22T22:06:03+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/sp-rebajo-la-calificacion-de-nvidia-por-fallas-de-gestion-tras-el-escandalo-de-jensen-huang/",
-   "titulo": "S&P rebajó la calificación de Nvidia por fallas de gestión tras el escándalo de Jensen Huang",
-   "resumen": "La agencia dejó la perspectiva en negativa y advirtió que otra baja depende de las investigaciones por posibles violaciones a los controles de exportación de chips",
-   "fecha": "2026-12-22T22:04:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/avasallamientos-diputados-hallan-viviendas-destruidas-plantaciones-ilegales-coca-yapacani_1797977024",
-   "titulo": "Avasallamientos: diputados hallan viviendas destruidas y plantaciones ilegales de coca en Yapacaní",
-   "resumen": "Según las denuncias, grupos de avasalladores pretenden despojar de sus tierras a familias dedicadas a la producción agrícola legal de limón, plátano y papaya",
-   "fecha": "2026-12-22T22:03:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/declaran-ilegal-excusa-juez-cabrera-caso-alvaro-gutierrez_1797976922",
-   "titulo": "Declaran ilegal la excusa del juez Cabrera en el caso de Álvaro Gutiérrez",
-   "resumen": "La audiencia cautelar se realizará este miércoles a las 9:00. La defensa retiró dos acciones de libertad y la Fiscalía pide 180 días de detención preventiva en Palmasola.",
-   "fecha": "2026-12-22T22:02:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/riadas-dejan-seis-fallecidos-mas-de-450-familias-afectadas-y-35-mineros-atrapados-en-el-norte-de-la-paz/",
-   "titulo": "Riadas dejan seis fallecidos, más de 450 familias afectadas y 35 mineros atrapados en el norte de La Paz",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– Las intensas lluvias, crecidas de ríos y riadas en el norte del departamento de La Paz dejaron seis personas fallecidas, más de 450 familias afectadas, daños en infraestructura y 35 cooperativistas mineros atrapados en el interior de una mina, informó este martes el viceministro de Defensa Civil, […] La entrada Riadas dejan seis fallecidos, más de 450 familias afectadas y 35 mineros atrapados en el norte…",
-   "fecha": "2026-12-22T22:00:45+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261222/hay-seis-muertos-mas-30-mineros-atrapados-riadas-paz",
-   "titulo": "Hay seis muertos y más de 30 mineros atrapados por riadas en La Paz",
-   "resumen": "Las riadas y torrentes de lodo y otros materiales que asolan varias localidades al norte de la ciudad de La Paz dejan, hasta el momento, seis personas fallecidas y más de 450 familias afectadas, informó este martes el viceministro de Defensa Civil, Roberto Rivero. Ante la magnitud de la emergencia, el Ejecutivo movilizó a las Fuerzas Armadas, dispuso recursos para atender a las comunidades damnificadas y anunció que activación de la ayuda…",
-   "fecha": "2026-12-22T21:55:25+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/vinicius-me-duele-no-van-conseguir-hundirme-voy-seguir-jugando-bailando_1797976334",
-   "titulo": "Vinícius: “Me duele, pero no van a conseguir hundirme. Voy a seguir jugando y bailando”",
-   "resumen": "El delantero brasileño recordó los episodios de racismo que sufrió, repasó su trayectoria en el Real Madrid y aseguró que seguirá disfrutando del fútbol pese a los insultos y las críticas.",
-   "fecha": "2026-12-22T21:52:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jacu-sola-error-registro-palabra-habla-camba-diccionario-rae_1797976152",
-   "titulo": "‘Jacú’ con una sola u, el error en el registro de la palabra 'de habla camba' en el diccionario de la RAE",
-   "resumen": "De acuerdo a los expertos en el tema, la modificación de esta palabra en el impreso del diccionario tomará 10 años; mientras que en lo digital, dos años aproximadamente.",
-   "fecha": "2026-12-22T21:49:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/anpb-advierte-que-judicializacion-trabajo-prensa-es-amenaza-democracia/202612221748101000878.html",
-   "titulo": "ANPB advierte que la judicialización al trabajo de la prensa es una amenaza a la democracia",
-   "resumen": "Diego Andrés Justiniano promueve una acción judicial mediante la cual se pretende, entre otros aspectos, modificar titulares y contenidos informativos, retirar publicaciones e intervenir archivos periodísticos.",
-   "fecha": "2026-12-22T21:48:10+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/riadas-paz-confirman-seis-fallecidos-gobierno-activa-operativo-aereo_1797976002",
-   "titulo": "Riadas en La Paz: confirman seis fallecidos y gobierno activa operativo aéreo",
-   "resumen": "El primer reporte oficial da cuenta de más de 450 familias damnificadas, seis personas fallecidas y 35 personas atrapadas en una mina, cuya salida quedó bloqueada por el agua y los escombros",
-   "fecha": "2026-12-22T21:46:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/alcalde-de-sorata-confirma-dos-fallecidos-y-mas-de-30-mineros-atrapados-tras-riada/?utm_source=rss&utm_medium=rss&utm_campaign=alcalde-de-sorata-confirma-dos-fallecidos-y-mas-de-30-mineros-atrapados-tras-riada",
-   "titulo": "Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada",
-   "resumen": "El alcalde de Sorata, Eustaquio Huayta, informó este martes que una riada en la región dejó dos personas fallecidas en la comunidad Joya y al menos 36 cooperativistas mineros atrapados… The post Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T21:45:18+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/emergencia-por-riadas-en-la-paz-gobierno-reporta-seis-muertos-y-activa-la-ayuda-internacional-DG25676335",
-   "titulo": "Emergencia por riadas en La Paz: Gobierno reporta seis muertos y activa la ayuda internacional",
-   "resumen": "El viceministro de Defensa Civil también confirmó que hay más de 30 mineros afectados por el temporal, advirtiendo dificultades para acceder a algunos sector...",
-   "fecha": "2026-12-22T21:44:45.377383+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/magistrada-acusa-a-abogada-de-manipular-el-sorteo-de-causas-para-favorecer-a-jueces-OG25674749",
-   "titulo": "Magistrada acusa a abogada de manipular el sorteo de causas para favorecer a jueces",
-   "resumen": "“Una abogada manejaba el sistema informático, lo paralizaba y llevaba (causas) a ciertos jueces con preferencia y privilegio”, manifestó Mirian Rosell",
-   "fecha": "2026-12-22T21:44:45.377383+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/despliegan-brigada-de-rescate-en-sorata-tras-riada-que-dejo-familias-afectadas-NG25676139",
-   "titulo": "Despliegan brigada de rescate en Sorata tras riada que dejó familias afectadas",
-   "resumen": "El alcalde de Sorata informó este martes que más de 30 personas están atrapadas en un centro minero tras la riada registrada la madrugada de este martes",
-   "fecha": "2026-12-22T21:44:45.377383+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/las-acciones-tecnologicas-cayeron-en-wall-street-tras-la-aprobacion-de-controles-a-las-exportaciones-de-chips/",
-   "titulo": "Las acciones tecnológicas cayeron en Wall Street tras la aprobación de controles a las exportaciones de chips",
-   "resumen": "El Nasdaq perdió un 1,1% y el S&P 500 cedió un 0,4%, al interrumpir sus rachas positivas luego de que la Cámara baja avalara la iniciativa dirigida contra China en Washington",
-   "fecha": "2026-12-22T21:40:52+00:00",
-   "medio": "Infobae"
   }
  ]
 }
