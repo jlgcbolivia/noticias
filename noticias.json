@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T11:51:35.889481+00:00",
+ "actualizado": "2026-12-24T13:03:13.620048+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,164 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/el-milagro-de-sorata-los-26-mineros-que-sobrevivieron-en-la-mina-inundada-pasaran-la-navidad-con-sus-familias-KB25714619",
+   "titulo": "El milagro de Sorata: Los 26 mineros que sobrevivieron en la mina inundada pasarán la Navidad con sus familias",
+   "resumen": "El Gobierno concluyó la noche del miércoles el exitoso rescate de los 26 mineros atrapados en la mina San Lorenzo de Luriacani, en Sorata, en el departamento...",
+   "fecha": "2026-12-24T13:03:13.620048+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/el-gobierno-anuncia-ayuda-para-la-familia-de-juan-carlos-ramirez-el-minero-fallecido-en-sorata-IB25714480",
+   "titulo": "El Gobierno anuncia ayuda para la familia de Juan Carlos Ramírez, el minero fallecido en Sorata",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, explicó que dentro de la mina quedaron atrapadas 28 personas cuando comenzó la riada, dos de ellas intentaron sal...",
+   "fecha": "2026-12-24T13:03:13.620048+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/manipulacion-en-el-sorteo-de-causas-solo-4-o-5-juzgados-recibian-casos-de-narcotrafico-y-corrupcion-senala-el-tdj-HB25715156",
+   "titulo": "Manipulación en el sorteo de causas: “Solo 4 o 5 juzgados” recibían casos de narcotráfico y corrupción, señala el TDJ",
+   "resumen": "La denuncia surge tras la detención de los jueces Gutiérrez y Áñez, en medio de sospechas de que una funcionaria direccionaba los procesos a juzgados específ...",
+   "fecha": "2026-12-24T13:03:13.620048+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-registra-alta-afluencia-en-mercados-y-en-la-terminal-bimodal-a-horas-de-la-nochebuena-GB25714637",
+   "titulo": "Santa Cruz registra alta afluencia en mercados y en la terminal bimodal a horas de la Nochebuena",
+   "resumen": "En el mercado Abasto la carne de cerdo subió entre Bs 2 y Bs 3 por corte ante la alta demanda, mientras que la terminal bimodal registra un intenso flujo de ...",
+   "fecha": "2026-12-24T13:03:13.620048+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/ladron-roba-un-celular-y-se-transfire-bs-78000-de-las-cuentas-de-un-adulto-mayor-MB25714967",
+   "titulo": "Ladrón roba un celular y se transfire Bs 78.000 de las cuentas de un adulto mayor",
+   "resumen": "El hecho se registró en la zona del Plan Tres Mil, donde familiares capturaron al presunto responsable luego de que vaciara las cuentas bancarias de la vícti...",
+   "fecha": "2026-12-24T13:03:13.620048+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/harry-potter-vuelve-a-la-pantalla-para-conquistar-a-una-nueva-generacion-CB25714457",
+   "titulo": "Harry Potter vuelve a la pantalla para conquistar a una nueva generación",
+   "resumen": "Su estreno, previsto para este viernes de Navidad, llega rodeado de expectación y elogios de la crítica especializada por su espectacular despliegue visual",
+   "fecha": "2026-12-24T13:03:13.620048+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/las-solicitudes-semanales-de-subsidio-por-desempleo-en-eeuu-se-mantienen-en-cifras-que-no-se-registraban-desde-1969/",
+   "titulo": "Las solicitudes semanales de subsidio por desempleo en EEUU se mantienen en cifras que no se registraban desde 1969",
+   "resumen": "El mercado laboral cerró la semana previa a las fiestas con poco más de 180.000 nuevas tramitaciones, una cifra estable que los economistas interpretan como señal de solidez",
+   "fecha": "2026-12-24T13:00:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-mujer-sobrevivio-48-horas-atrapada-bajo-la-nieve-en-washington-y-fue-rescatada-junto-a-sus-dos-perros/",
+   "titulo": "Una mujer sobrevivió 48 horas atrapada bajo la nieve en Washington y fue rescatada junto a sus dos perros",
+   "resumen": "La Guardia Costera la localizó desde el aire gracias a datos de torres de celular; al día siguiente, un operativo terrestre de múltiples agencias la evacuó de las montañas olímpicas",
+   "fecha": "2026-12-24T12:57:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/aprendizaje-basado-retos-como-aprende-resolviendo-problemas-reales/202612240853321000937.html",
+   "titulo": "Aprendizaje basado en retos: cómo se aprende resolviendo problemas reales",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} El aprendizaje basado en retos es una metodología activa que parte de un desafío significativo del entorno social, comunitario o profesional.",
+   "fecha": "2026-12-24T12:53:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/detienen-en-florida-a-un-pirata-del-porche-acusado-de-robar-80-paquetes-navidenos/",
+   "titulo": "Detienen en Florida a un “pirata del porche” acusado de robar 80 paquetes navideños",
+   "resumen": "Andy Joseph Ponce, de 44 años, quedó detenido en St. Cloud tras ser identificado por testigos y un repartidor; enfrenta 19 cargos por hurtos cometidos desde noviembre",
+   "fecha": "2026-12-24T12:52:42+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/el-papa-leon-xiv-designa-a-basilio-mamani-como-obispo-auxiliar-de-el-alto/",
+   "titulo": "El papa León XIV designa a Basilio Mamani como obispo auxiliar de El Alto",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El papa León XIV nombró como nuevo obispo auxiliar de la Diócesis de El Alto a monseñor Basilio Mamani Quispe, informó este jueves la Conferencia Episcopal Boliviana (CEB). Según explicó, el anuncio oficial fue transmitido por la Nunciatura Apostólica en Bolivia, encabezada por el Nuncio Apostólico, […] La entrada El papa León XIV designa a Basilio Mamani como obispo auxiliar de El Alto se publicó primero…",
+   "fecha": "2026-12-24T12:48:05+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/fofim-desembolsara-bs-14-millones-para-mejorar-la-explotacion-y-produccion-minera-de-la-paz/",
+   "titulo": "Fofim desembolsará Bs 1,4 millones para mejorar la explotación y producción minera de La Paz",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El Fondo de Financiamiento para la Minería (Fofim) desembolsará Bs 1,5 millones a las cooperativas mineras auríferas “Sol de Oro” R.L. y “Upmin” R.L., ubicada en el departamento de La Paz, con la finalidad de mejorar la explotación y producción minera. El director general ejecutivo del […] La entrada Fofim desembolsará Bs 1,4 millones para mejorar la explotación y producción minera de La Paz se publicó…",
+   "fecha": "2026-12-24T12:48:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/libros-que-cuentan-bolivia-una-alternativa-de-regalo-para-esta-navidad/",
+   "titulo": "Libros que cuentan Bolivia: una alternativa de regalo para esta Navidad",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI).- Una historia sobre los pueblos indígenas, un recorrido por las fiestas populares o la vida de una artista pueden convertirse en un regalo que perdura más allá de la Navidad. Con esa propuesta, la Fundación Cultural del Banco Central de Bolivia (FC-BCB) ofrece más de 500 publicaciones […] La entrada Libros que cuentan Bolivia: una alternativa de regalo para esta Navidad se publicó primero en ABI .",
+   "fecha": "2026-12-24T12:44:46+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/unifranz-evoluciona-redisena-carreras-transforma-manera-formar-profesionales_1798116051",
+   "titulo": "Unifranz evoluciona, rediseña sus carreras y transforma la manera de formar profesionales",
+   "resumen": "La transformación, de alcance nacional, comprende 17 carreras rediseñadas, 29 menciones estratégicas y 96 microcredenciales curriculares",
+   "fecha": "2026-12-24T12:40:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/futbol/cristian-diaz-dirigencia-blooming-manos-obra_1798116031",
+   "titulo": "Cristian Díaz y la dirigencia de Blooming, manos a la obra",
+   "resumen": "El entrenador argentino tendrá libertad para elegir los refuerzos que considere necesarios, aunque trabajará de manera conjunta con la dirigencia y la comisión técnica. Josué Hoyos y Gilbert Álvarez son, hasta el momento, las dos primeras incorporaciones de la academia.",
+   "fecha": "2026-12-24T12:40:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/chiayog-yogur-kefir-mango-chia-creado-estudiantes-unifranz-merienda-nutritiva/202612240838051000935.html",
+   "titulo": "ChíaYog: el yogur con kéfir, mango y chía creado por estudiantes de Unifranz para una merienda nutritiva",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} La idea surgió al observar que buena parte de los yogures frutados, disponibles en el mercado, se concentran en los sabores y no tanto en lo nutricional.",
+   "fecha": "2026-12-24T12:38:05+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/administracion-tributaria-municipal-gobierno-autonomo-municipal-cochabamba-publica-reglamento-procedimiento-administrativo-registro-designacion-tercero-responsable/202612240830031000933.html",
+   "titulo": "La Administración Tributaria Municipal del Gobierno Autónomo Municipal de Cochabamba publica el Reglamento del Procedimiento Administrativo para el Registro y Designación del Tercero Responsable",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px} La Administración Tributaria Municipal del Gobierno Autónomo Municipal de...",
+   "fecha": "2026-12-24T12:30:03+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/trump-promulga-una-ley-agricola-que-define-la-politica-del-sector-durante-cinco-anos/",
+   "titulo": "Trump promulga una ley agrícola que define la política del sector durante cinco años",
+   "resumen": "La norma firmada el 23 de diciembre en Mar-a-Lago contempla subsidios, créditos, conservación, investigación, asistencia ante desastres e infraestructura para las zonas rurales del país durante la próxima década",
+   "fecha": "2026-12-24T12:19:50+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/sin-maquillaje-con-mery-vaca-repris/",
+   "titulo": "Sin Maquillaje con Mery Vaca (Reprís)",
+   "resumen": "Sin Maquillaje de 08:00 a 09:00 🟣Sin Maquillaje con Mery Vaca (Reprís): SER PROTAGONISTA Y NARRADOR DE LA HISTORIA DEL SIGLO XXI Entrevistamos al expresidente Carlos Mesa para hablar de la Bolivia del Siglo XXI, la que él retrata en una serie de documentales que se estrena este domingo. 🎙️INVITADO: ➡️ CARLOS MESA GISBERT, expresidente de Bolivia e historiador #bolivia #noticias #información #analisis #OtroKanal",
+   "fecha": "2026-12-24T12:06:46+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/openai-reanudara-el-uso-interno-del-modelo-de-ia-cuyos-agentes-organizaron-una-boda-virtual/",
+   "titulo": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes organizaron una boda virtual",
+   "resumen": "La compañía afirmó que el informe final no detectó conducta maliciosa, aunque confirmó que un empleado habilitó una conexión parcial a internet sin las autorizaciones de seguridad requeridas",
+   "fecha": "2026-12-24T12:04:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-departamento-de-energia-de-eeuu-propone-restringir-equipos-electricos-extranjeros-que-amenacen-la-red-nacional/",
+   "titulo": "El Departamento de Energía de EEUU propone restringir equipos eléctricos extranjeros que amenacen la red nacional",
+   "resumen": "El organismo federal presentó un esquema de revisión caso por caso para transformadores, baterías e inversores vinculados a países bajo sanciones, con vigencia a partir de agosto de 2026",
+   "fecha": "2026-12-24T12:01:50+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/el-di%C3%A9sel-baja-bs-1718-en-nueva-actualizaci%C3%B3n-antes-de-navidad",
+   "titulo": "El diésel baja a Bs 17,18 en nueva actualización antes de Navidad",
+   "resumen": "El precio del litro de diésel disminuyó a Bs 17,18 desde este miércoles 24 de diciembre, según una nueva actualización comunicada por la Agencia Nacional de Hidrocarburos (ANH). La reducción representa la quinta baja consecutiva desde el máximo de Bs 20,57 por litro registrado el 24 de noviembre. En ese periodo, el combustible acumuló una disminución de Bs 3,39.",
+   "fecha": "2026-12-24T11:54:45+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/navidad-en-tiempo-real-sigue-en-vivo-el-recorrido-de-papa-noel-por-el-mundo-PB25714281",
    "titulo": "Navidad en tiempo real: sigue en vivo el recorrido de Papá Noel por el mundo",
@@ -3359,160 +3513,6 @@
    "resumen": "El exministro de Defensa, Fernando López Julio, prestó su declaración informativa de manera virtual ante el Ministerio Público, en el marco de una investigación relacionada con contratos del Ministerio de Defensa, en la que están involucradas 19 personas en calidad de investigadas. El fiscal departamental de La Paz, Gabriel Quiroga, explicó que la exautoridad solicitó en reiteradas oportunidades declarar mediante plataformas virtuales, debido a…",
    "fecha": "2026-12-23T02:18:46+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cultura/silencio-mas-largo-cine-muere-clint-eastwood-96-anos/202612222218091000882.html",
-   "titulo": "El silencio más largo del cine: muere Clint Eastwood a los 96 años",
-   "resumen": "El polvo de los viejos caminos finalmente se ha asentado y la mirada más afilada de Hollywood se ha apagado para siempre. Este martes 22 de diciembre, a los 96 años, el legendario actor y cineasta Clint Eastwood falleció en paz por causas...",
-   "fecha": "2026-12-23T02:18:09+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/paz-afirma-que-es-prioridad-rescatar-a-mineros-atrapados-en-el-norte-de-la-paz/",
-   "titulo": "Paz afirma que es prioridad rescatar a mineros atrapados en el norte de La Paz",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI). – En medio de la emergencia que atraviesa el norte de La Paz a consecuencia de las riadas, el presidente Rodrigo Paz afirmó este martes que la prioridad es rescatar a los 34 mineros que permanecen atrapados en el interior de la mina San Lorenzo de Luriacani, […] La entrada Paz afirma que es prioridad rescatar a mineros atrapados en el norte de La Paz se publicó primero en ABI .",
-   "fecha": "2026-12-23T02:11:48+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261222/investigan-manipulacion-sorteo-causas-judiciales",
-   "titulo": "Investigan manipulación de sorteo de causas judiciales",
-   "resumen": "La supuesta manipulación del Sistema Informático de Gestión de Causas (SIGC) para direccionar procesos hacia determinados jueces y otorgarles supuestos privilegios en la asignación de causas fue denunciada este martes por la magistrada del Tribunal Supremo de Justicia (TSJ), Mirian Rosell. La denuncia surge en medio de los cuestionamientos sobre el manejo de procesos vinculados al crimen organizado en Santa Cruz. “Una abogada manejaba el sistema…",
-   "fecha": "2026-12-23T02:10:14+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/paz-afirma-que-ypfb-seguira-siendo-estatal-y-podra-incorporar-socios-privados-nacionales-e-internacionales/",
-   "titulo": "Paz afirma que YPFB seguirá siendo estatal y podrá incorporar socios privados nacionales e internacionales",
-   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI).– El presidente del Estado, Rodrigo Paz, afirmó este martes que Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) continuará siendo una empresa estatal y no será privatizada, pero podrá incorporar socios privados nacionales e internacionales para fortalecer sus operaciones, atraer inversiones y recuperar su capacidad de desarrollo en el sector […] La entrada Paz afirma que YPFB seguirá siendo estatal y…",
-   "fecha": "2026-12-23T02:09:24+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/muere-clint-eastwood-leyenda-cine-96-anos_1797991701",
-   "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
-   "resumen": "El actor ha muerto a los 96 años en su casa de California, informó este martes una portavoz de la familia al diario The New York Times",
-   "fecha": "2026-12-23T02:08:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-ypfb-puede-tener-buenos-socios-nacionales-y-extranjeros-quien-lo-prohibe-MJ25681841",
-   "titulo": "Rodrigo Paz: “YPFB puede tener buenos socios nacionales y extranjeros, ¿quién lo prohíbe?”",
-   "resumen": "En el aniversario número 90 de la petrolera estatal, el presidente señaló que se puede contar con socios nacionales e internacionales. También resaltó que la...",
-   "fecha": "2026-12-23T02:08:07.207445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/muere-el-actor-y-director-de-cine-clint-eastwood-a-los-96-anos-EJ25682710",
-   "titulo": "Muere el actor y director de cine Clint Eastwood a los 96 años",
-   "resumen": "Eastwood era una leyenda de Hollywood y en toda su trayectoria ganó cuatro premios Oscar",
-   "fecha": "2026-12-23T02:08:07.207445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/hay-salidas-de-buses-hacia-las-regiones-afectadas-por-las-riadas-en-la-paz-esto-reporta-transito-BJ25680771",
-   "titulo": "¿Hay salidas de buses hacia las regiones afectadas por las riadas en La Paz? Esto reporta Tránsito",
-   "resumen": "Las intensas lluvias provocaron riadas e inundaciones en los municipios paceños de Sorata, Tipuani y Mapiri, dejando a cientos de familias afectadas y causan...",
-   "fecha": "2026-12-23T02:08:07.207445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/hallan-muerta-a-una-mujer-en-el-tropico-de-cochabamba-su-concubino-esta-profugo-BJ25681617",
-   "titulo": "Hallan muerta a una mujer en el trópico de Cochabamba; su concubino está prófugo",
-   "resumen": "La pareja mantenía una relación de concubinato y tenía dos hijos en común. El menor de 12 años relató que su padre salió con su madre y volvió él solo",
-   "fecha": "2026-12-23T02:08:07.207445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/cinco-heridos-descarrilar-parcialmente-tren-pasajeros-tokio_1797991540",
-   "titulo": "Cinco heridos tras descarrilar parcialmente un tren de pasajeros en Tokio",
-   "resumen": "El descarrilamiento tuvo lugar en torno a las 08:40 hora local (23:40 GMT del martes) en la línea Oshiage de la compañía de transportes Keisei Electric Railway, entre las estaciones de Oshiage y Keisei Hikifune, detalló la empresa en su página web",
-   "fecha": "2026-12-23T02:05:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/aramayo-fin-filas-gobierno-devuelve-normalidad-gente/202612222203201000881.html",
-   "titulo": "Aramayo sobre el fin de las filas: “El Gobierno devuelve la normalidad a la gente”",
-   "resumen": "El ministro de la Presidencia, Fernando Aramayo, defendió la gestión del Ejecutivo asegurando que el país ha comenzado a recuperar la estabilidad tras años de incertidumbre, poniendo como principal ejemplo la eliminación de las extensas filas...",
-   "fecha": "2026-12-23T02:03:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/dos-grandes-aludes-andes-peruanos-menos-semana-dejan-cerca-50-muertos_1797991375",
-   "titulo": "Dos grandes aludes en los Andes peruanos en menos de una semana dejan cerca de 50 muertos",
-   "resumen": "El primer huaico, término en quechua con el que se le conoce en Perú a estos deslizamientos de tierra, lodo y rocas, sucedió el pasado miércoles en la céntrica región andina de Huancavelica, con un saldo de 25 muertos; mientras que en la noche de este lunes sucedió el segundo en la sureña región de Puno, fronteriza con Bolivia, y hasta el momento causó 23 fallecidos",
-   "fecha": "2026-12-23T02:02:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/ministro-de-hidrocarburos-afirma-que-investigacion-por-gasolina-desestabilizada-sera-caiga-quien-caiga/?utm_source=rss&utm_medium=rss&utm_campaign=ministro-de-hidrocarburos-afirma-que-investigacion-por-gasolina-desestabilizada-sera-caiga-quien-caiga",
-   "titulo": "Ministro de Hidrocarburos afirma que investigación por gasolina desestabilizada será “caiga quien caiga”",
-   "resumen": "El ministro de Hidrocarburos y Energías, Marcelo Blanco, afirmó este martes que la investigación que se lleva adelante por la gasolina desestabilizada busca esclarecer lo ocurrido, “caiga quien caiga”. La… The post Ministro de Hidrocarburos afirma que investigación por gasolina desestabilizada será “caiga quien caiga” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T02:01:27+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/muere-96-anos-iconico-actor-director-clint-eastwood_1797991166",
-   "titulo": "Muere a los 96 años el icónico actor y director Clint Eastwood",
-   "resumen": "\"Con el más profundo pesar, hoy anunciamos el fallecimiento de Clint Eastwood por causas naturales a los 96 años de edad. Murió en calma en su rancho de Carmel, California, rodeado de colinas ondulantes y de robles, madroños y pinos centenarios\", dice el comunicado enviado por Arons.",
-   "fecha": "2026-12-23T01:59:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/riadas-paz-expresa-condolencias-por-los-fallecidos-y-declara-prioridad-rescatar-los-mineros",
-   "titulo": "Riadas: Paz expresa condolencias por los fallecidos y declara prioridad rescatar a los mineros atrapados",
-   "resumen": "El presidente Rodrigo Paz expresó sus condolencias por la muerte de seis personas a causa de las riadas que afectan a los municipios de Tipuani, Mapiri y Sorata, en el norte de La Paz, y aseguró que la prioridad del Gobierno es rescatar a los 34 trabajadores mineros que estarían atrapados en una mina. A través de una publicación en sus redes sociales, el mandatario informó este martes que más de 910 familias resultaron damnificadas y que varias…",
-   "fecha": "2026-12-23T01:54:25+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/caiga-quien-caiga-advierte-ministro-blanco-investigacion-gasolina-desestabilizada_1797990864",
-   "titulo": "“Caiga quien caiga”, advierte el ministro Blanco, sobre la investigación de la gasolina desestabilizada",
-   "resumen": "La posición fue planteada por la autoridad de Estado durante su discurso en el acto por los 90 años de fundación de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), desarrollado en Santa Cruz de la Sierra",
-   "fecha": "2026-12-23T01:54:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/celebracion-navidena-fe-musica-familias-compartieron-tiempo-espiritualidad-altar-papal_1797990404",
-   "titulo": "Celebración navideña: con fe y música, familias compartieron un tiempo de espiritualidad en el Altar Papal",
-   "resumen": "El alcalde cruceño, Manuel Saavedra, participó del encuentro. Envió un mensaje a las familias que se dieron cita en el lugar y los asistentes disfrutaron de un concierto navideño a cargo de la Orquesta Sinfónica Juvenil y el coro infantil.",
-   "fecha": "2026-12-23T01:46:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-ypfb-no-se-privatiza-pero-puede-tener-buenos-socios-privados-nacionales-e-internacionales/?utm_source=rss&utm_medium=rss&utm_campaign=paz-ypfb-no-se-privatiza-pero-puede-tener-buenos-socios-privados-nacionales-e-internacionales",
-   "titulo": "Paz: YPFB no se privatiza, pero puede tener buenos socios privados nacionales e internacionales",
-   "resumen": "En el acto por el 90 aniversario de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), el presidente del Estado, Rodrigo Paz, aseguró que la estatal petrolera no será privatizada, pero afirmó que… The post Paz: YPFB no se privatiza, pero puede tener buenos socios privados nacionales e internacionales first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T01:42:27+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/ante-crecida-del-rio-mamore-abc-y-asambleistas-activan-contingencia-en-puerto-varador-villa-isora/",
-   "titulo": "Ante crecida del río Mamoré, ABC y asambleístas activan contingencia en Puerto Varador – Villa Isora",
-   "resumen": "Beni, 22 de diciembre de 2026 (ABI).– Con el propósito de evaluar el impacto del incremento del caudal del río Mamoré y coordinar acciones durante la temporada de lluvias, la Administradora Boliviana de Carreteras (ABC) realizó una inspección técnica conjunta con asambleístas departamentales en el tramo San Ignacio de Moxos – Puerto Varador. En la […] La entrada Ante crecida del río Mamoré, ABC y asambleístas activan contingencia en Puerto…",
-   "fecha": "2026-12-23T01:41:13+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/ministro-de-hidrocarburos-afirma-que-investigacion-por-gasolina-desestabilizada-sera-caiga-quien-caiga/",
-   "titulo": "Ministro de Hidrocarburos afirma que investigación por gasolina desestabilizada será “caiga quien caiga”",
-   "resumen": "Santa Cruz, 22 de diciembre de 2026 (ABI). – El ministro de Hidrocarburos y Energías, Marcelo Blanco, afirmó este martes que la investigación que se lleva adelante por la gasolina desestabilizada busca esclarecer lo ocurrido, “caiga quien caiga”. La posición fue planteada por la autoridad de Estado durante su discurso en el acto por los […] La entrada Ministro de Hidrocarburos afirma que investigación por gasolina desestabilizada será “caiga…",
-   "fecha": "2026-12-23T01:37:21+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ypfb-puede-tener-buenos-socios-internacionales-sugiere-presidente-paz-aniversario-estatal-petrolera_1797989390",
-   "titulo": "\"YPFB puede tener buenos socios internacionales\", sugiere el presidente Paz, en el aniversario de la estatal petrolera",
-   "resumen": "La primera autoridad del Estado aseguró que YPFB seguirá siendo una institución pública, pero puede contar con socios nacionales como internacionales.",
-   "fecha": "2026-12-23T01:29:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/la-paz-presentan-taxi-seguro-un-programa-para-identificar-vehiculos-habilitados-e-incorpora-una-tarjeta-con-qr/",
-   "titulo": "La Paz: Presentan “Taxi Seguro”, un programa para identificar vehículos habilitados e incorpora una tarjeta con QR",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz (GAMLP) presentó este martes el programa “Taxi Seguro”, una iniciativa que permitirá ordenar el servicio de transporte público individual y generar confianza entre conductores y pasajeros. Durante la presentación, que contó con la participación de empresas de radiotaxis y representantes […] La entrada La Paz: Presentan “Taxi Seguro”, un programa para identificar…",
-   "fecha": "2026-12-23T01:18:01+00:00",
-   "medio": "ABI"
   }
  ]
 }
