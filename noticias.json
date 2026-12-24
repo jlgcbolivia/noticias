@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T16:54:24.967380+00:00",
+ "actualizado": "2026-12-24T17:48:02.390421+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,87 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/anez-enfrenta-audiencia-cautelar-ante-el-mismo-juez-que-envio-a-gutierrez-a-la-carcel-BB25717767",
+   "titulo": "Áñez enfrenta audiencia cautelar ante el mismo juez que envió a Gutiérrez a la cárcel",
+   "resumen": "La autoridad jurisdiccional es investigada por los presuntos delitos de consorcio judicial y tráfico de influencias",
+   "fecha": "2026-12-24T17:48:02.390421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/real-oruro-confia-en-julio-cesar-baldivieso-para-mejorar-su-campana-en-2027-DB25717554",
+   "titulo": "Real Oruro confía en Julio César Baldivieso para mejorar su campaña en 2027",
+   "resumen": "Julio César Baldivieso es el nuevo entrenador de Real Oruro. Así lo confirmó Richard Vásquez, presidente de la institución, quien señaló que se armará un plantel para que compita por un cupo internacional para 2027 y así mejorar lo hecho en esta temporada, que quedó entre los últimos lugares de la t...",
+   "fecha": "2026-12-24T17:48:02.390421+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/por-que-escalo-tanto-el-conflicto-entre-estados-unidos-y-cuba-que-escenarios-se-abren-si-trump-cumple-sus-amenazas/",
+   "titulo": "Por qué escaló tanto el conflicto entre Estados Unidos y Cuba: qué escenarios se abren si Trump cumple sus amenazas",
+   "resumen": "Bloqueo de combustible, sanciones ampliadas, maniobras navales cerca de La Habana y una retórica presidencial cada vez más agresiva: la escalada tiene causas concretas y derivaciones que podrían cambiar el mapa político del hemisferio",
+   "fecha": "2026-12-24T17:43:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/el-alto-y-tarija-registraron-r%C3%A9cord-de-temperatura-alta-este-mes",
+   "titulo": "El Alto y Tarija registraron récord de temperatura alta este mes",
+   "resumen": "El Alto y Tarija registraron temperaturas máximas históricas este mes, al igual que la localidad de Tarapaya, en Potosí, debido al ascenso de temperaturas que se presenta desde hace dos semanas en gran parte del territorio nacional, informó Jaime Llanque, pronosticador del Servicio Nacional de Meteorología e Hidrología (Senamhi). Según el especialista, El Alto alcanzó los 22,7 grados centígrados el día 13, superando su anterior registro de…",
+   "fecha": "2026-12-24T17:25:56+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/la-defensoria-rechaza-fallo-judicial-contra-medios-y-pide-a-la-prensa-difundir-informacion-sin-temor-a-represalias/?utm_source=rss&utm_medium=rss&utm_campaign=la-defensoria-rechaza-fallo-judicial-contra-medios-y-pide-a-la-prensa-difundir-informacion-sin-temor-a-represalias",
+   "titulo": "La Defensoría rechaza fallo judicial contra medios y pide a la prensa “difundir información sin temor a represalias”",
+   "resumen": "A través de un comunicado, la Defensoría del Pueblo expresó su rechazo al fallo de la Sala Constitucional Segunda del Tribunal Departamental de Justicia de Santa Cruz en contra de… The post La Defensoría rechaza fallo judicial contra medios y pide a la prensa “difundir información sin temor a represalias” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T17:23:30+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/ohio-ratifico-la-pena-de-muerte-a-un-hombre-por-matar-a-su-esposa-y-a-tres-familiares-en-2019/",
+   "titulo": "Ohio ratificó la pena de muerte a un hombre por matar a su esposa y a tres familiares en 2019",
+   "resumen": "Unos siete jueces desestimaron los 24 planteos de la defensa de Gurpreet Singh, aunque el gobernador Mike DeWine indicó que no habrá ejecuciones mientras la Legislatura no adopte otro método",
+   "fecha": "2026-12-24T17:21:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/apoyo-a-familias-afectadas-por-riadas-e-inundaciones/",
+   "titulo": "Apoyo a familias afectadas por riadas e inundaciones",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Policía Boliviana, se desplazan hasta los municipios de Sorata, Tipuani y Mapiri para brindar asistencia a las familias afectadas por las riadas, inundaciones y deslizamientos, realizando labores de rastrillaje, seguridad y apoyo en las zonas damnificadas. Fotos Policía Boliviana La entrada Apoyo a familias afectadas por riadas e inundaciones se publicó primero en ABI .",
+   "fecha": "2026-12-24T17:10:46+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/regalo-navidad-wilstermann-360-gana-proceso-pochi-podra-habilitar-jugadores/202612241309161000958.html",
+   "titulo": "Regalo de Navidad: Wilstermann 360 gana el proceso al \"Pochi\" y podrá habilitar jugadores",
+   "resumen": "¡Regalo de Navidad para el hincha aviador! La gestión de Wilstermann 360 ganó el proceso legal ante Cristian «Pochi» Chávez y recibió la notificación oficial de la FIFA confirmando el cierre jurídico del caso. Con esta resolución favorable, el...",
+   "fecha": "2026-12-24T17:09:16+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/robo-mas-de-usd-433000-del-gobierno-de-eeuu-y-gasto-parte-del-dinero-en-un-rolls-royce-y-casinos/",
+   "titulo": "Robó más de USD 433.000 del Gobierno de EEUU y gastó parte del dinero en un Rolls-Royce y casinos",
+   "resumen": "Harold Porter, de 45 años, movió casi todo el dinero en pocos días y retiró decenas de miles por noche en Las Vegas; el juez fijará la pena en marzo",
+   "fecha": "2026-12-24T17:09:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ruta-valles-refuerzan-trabajos-tramo-bermejo-angostura_1798131406",
+   "titulo": "Ruta a los Valles: refuerzan los trabajos en el tramo Bermejo - La Angostura",
+   "resumen": "Para asegurar la transitabilidad, desde la ABC, desplegaron una motoniveladora y personal operativo especializado",
+   "fecha": "2026-12-24T16:56:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/funesto-y-golpe-la-democracia-crece-el-rechazo-al-fallo-contra-tres-medios-y-alertan-sobre",
+   "titulo": "\"Funesto\" y \"golpe a la democracia\": crece el rechazo al fallo contra tres medios y alertan sobre riesgos para la libertad de prensa",
+   "resumen": "El fallo de la Sala Constitucional Segunda de Santa Cruz que concedió tutela al empresario Diego Justiniano en una acción contra ANF, Brújula Digital y Correo del Sur generó nuevas críticas de organizaciones, periodistas y actores políticos. Las reacciones advierten sobre posibles efectos en la libertad de prensa y el ejercicio del periodismo.",
+   "fecha": "2026-12-24T16:56:15+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -36,11 +113,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/audiencia-juez-anez-desarrollara-restriccion-medios-silencio-abogado_1798131238",
+   "titulo": "Audiencia de la juez Áñez se desarrollará con restricción a los medios y 'silencio' de su abogado",
+   "resumen": "La jueza comparecerá por segunda vez ante los tribunales en calidad de denunciada. Su captura se dio al existir un mandamiento de aprehensión, cuando se presentó a declara a la Fiscalía",
+   "fecha": "2026-12-24T16:53:58+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/red-de-alcantarillado-en-la-urbanizacion-11-de-septiembre-de-el-alto-entra-en-funcionamiento/",
    "titulo": "Red de alcantarillado en la urbanización 11 de Septiembre de El Alto entra en funcionamiento",
    "resumen": "El Alto, 24 de diciembre de 2026 (ABI). – La Empresa Pública Social de Agua y Saneamiento (Epsas) S.A. concluyó la ampliación de la red de alcantarillado sanitario y la habilitación de conexiones domiciliarias en la urbanización 11 de Septiembre, Distrito 5 de El Alto, que beneficia a 247 familias. La ejecución se desarrolló bajo […] La entrada Red de alcantarillado en la urbanización 11 de Septiembre de El Alto entra en funcionamiento se…",
    "fecha": "2026-12-24T16:53:51+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/video-inetido-muestra-agotamiento-bromas-mineros-resistir",
+   "titulo": "Un video inétido muestra el agotamiento y bromas de los mineros para resistir",
+   "resumen": "Uno de los 26 mineros que salió con vida tras estar atrapado por más de 40 horas al interior de la mina San Lorenzo de Luriacani, en el municipio de Sorata, grabó un video que muestra cómo vivieron la angustia mientras esperaban ser rescatados, según Unitel. En las imágenes se observa a una parte de los trabajadores descansando, visiblemente agotados, otros están pensativos y en silencio, y algunos que incluso se animan a bromear sobre la…",
+   "fecha": "2026-12-24T16:50:54+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/alcaldia-de-la-paz-interviene-hundimiento-en-la-avenida-del-poeta-y-cierra-el-carril-de-subida/",
@@ -167,6 +258,13 @@
    "resumen": "La nueva norma amplía por seis meses el plazo establecido en la Ley de Alivio Tributario, que ahora estará vigente hasta el 30 de junio de 2027. La medida busca facilitar la regularización de deudas pendientes con Impuestos Nacionales y la Aduana Nacional, en beneficio de contribuyentes de distintos sectores.",
    "fecha": "2026-12-24T16:20:49+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/mostrador/mostrador/20261224/cuenta-maravilla-del-bnb-premia-210-clientes-su-primer-sorteo-se",
+   "titulo": "Cuenta Maravilla del BNB premia a 210 clientes en su primer sorteo y se prepara para entregar Bs 500.000 el 31 de diciembre",
+   "resumen": "La promoción ya entregó Bs 150.000 en premios en su primera jornada de sorteos. Los clientes pueden seguir acumulando cupones para participar por el gran premio de Bs 500.000 que se sorteará este 31 de diciembre. La suerte ya comenzó a hacer maravillas! El Banco Nacional de Bolivia (BNB) realizó el primer sorteo de su promoción Cuenta Maravilla, premiando a 210 clientes con un total de Bs 150.000 en efectivo. Una primera jornada que marca el…",
+   "fecha": "2026-12-24T16:20:33+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/blooming-apunta-iniciar-pretemporada-antes-10-enero_1798128605",
@@ -806,6 +904,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261224/celebran-nochebuena-familias-remozan-imagenes-esperan-fe-al-nino",
+   "titulo": "Celebran la Nochebuena Familias remozan imágenes y esperan con fe al Niño Jesús",
+   "resumen": "A pocas horas de la Nochebuena, las familias se preparan para la llegada de la Nochebuena, en la que se recuerda el nacimiento del Niño. Varias, al percatarse que la réplica tiene daños, acuden a los talleres que realizan los arreglos para que la imagen luzca bien en Navidad. Aunque para muchas familias resultaría más sencillo y hasta económico comprar una imagen nueva se impone el cariño por el Niño Jesús que las acompañó por años, incluso, por…",
+   "fecha": "2026-12-24T12:51:51+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/el-papa-leon-xiv-designa-a-basilio-mamani-como-obispo-auxiliar-de-el-alto/",
    "titulo": "El papa León XIV designa a Basilio Mamani como obispo auxiliar de El Alto",
    "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El papa León XIV nombró como nuevo obispo auxiliar de la Diócesis de El Alto a monseñor Basilio Mamani Quispe, informó este jueves la Conferencia Episcopal Boliviana (CEB). Según explicó, el anuncio oficial fue transmitido por la Nunciatura Apostólica en Bolivia, encabezada por el Nuncio Apostólico, […] La entrada El papa León XIV designa a Basilio Mamani como obispo auxiliar de El Alto se publicó primero…",
@@ -820,11 +925,25 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/rescatan-26-mineros-44-horas-atrapados-mina-sorata",
+   "titulo": "Rescatan a 26 mineros tras 44 horas atrapados en mina de Sorata",
+   "resumen": "Luego de una tarea de bombeo de agua en el yacimiento donde estaban atrapados los 27 mineros en la mina San Lorenzo, en el municipio de Sorata, las fuerzas militares lograron contactarlos y rescatarlos: 26 con vida y uno fallecido. Alrededor de las 19:00, los mineros empezaron a salir del interior. Fueron recibidos con la alegría y hasta lágrimas de parte de sus familiares. Inmediatamente recibieron atención médica para estabilizarlos. “El…",
+   "fecha": "2026-12-24T12:46:08+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/libros-que-cuentan-bolivia-una-alternativa-de-regalo-para-esta-navidad/",
    "titulo": "Libros que cuentan Bolivia: una alternativa de regalo para esta Navidad",
    "resumen": "La Paz, 24 de diciembre de 2026 (ABI).- Una historia sobre los pueblos indígenas, un recorrido por las fiestas populares o la vida de una artista pueden convertirse en un regalo que perdura más allá de la Navidad. Con esa propuesta, la Fundación Cultural del Banco Central de Bolivia (FC-BCB) ofrece más de 500 publicaciones […] La entrada Libros que cuentan Bolivia: una alternativa de regalo para esta Navidad se publicó primero en ABI .",
    "fecha": "2026-12-24T12:44:46+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/aprehenden-jueza-anez-trafico-influencias-consorcio",
+   "titulo": "Aprehenden a jueza Áñez por tráfico de influencias y consorcio",
+   "resumen": "La jueza Carla Lorena Áñez acudió de forma sorpresiva ayer a las oficinas de la Fiscalía en Santa Cruz, donde fue aprehendida, esta vez por una denuncia de tráfico de influencias y consorcio entre responsables del servicio de justicia. El sábado había sido liberada por el juez Álvaro Gutiérrez en otro proceso vinculado con ciudadanos brasileños relacionados con el crimen organizado, según reporte de Visión 360. En tanto, al juez Gutiérrez le…",
+   "fecha": "2026-12-24T12:42:48+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/dockweiler-llama-reconciliacion-pide-recuperar-solidaridad-navidad_1798116068",
@@ -848,6 +967,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261224/reservas-oro-bolivia-ascienden-24-toneladas-estan-invertidas-exterior",
+   "titulo": "Las reservas de oro de Bolivia ascienden a 24 toneladas y están invertidas en el exterior",
+   "resumen": "Las reservas de oro del Banco Central de Bolivia (BCB) ascienden a 24 toneladas esta gestión y están invertidas en mercados internacionales, principalmente en Estados Unidos, Inglaterra y Canadá, informó ayer su presidente, David Espinoza, en entrevista con Radio Fides. El titular del BCB detalló: “Tenemos nuestras 24 toneladas (de oro), todas en el exterior, todo este capítulo se ha cerrado adecuadamente. (...) Están invertidas en mercados…",
+   "fecha": "2026-12-24T12:40:20+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/innovacion-educativa/chiayog-yogur-kefir-mango-chia-creado-estudiantes-unifranz-merienda-nutritiva/202612240838051000935.html",
    "titulo": "ChíaYog: el yogur con kéfir, mango y chía creado por estudiantes de Unifranz para una merienda nutritiva",
    "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} La idea surgió al observar que buena parte de los yogures frutados, disponibles en el mercado, se concentran en los sabores y no tanto en lo nutricional.",
@@ -867,6 +993,13 @@
    "resumen": "Chey Tae-won, presidente del conglomerado SK Group, deberá pagar 944.000 millones de wones coreanos (706 millones de dólares) a Roh Soh-yeong en uno de los casos de divorcio más caros del país.",
    "fecha": "2026-12-24T12:29:02+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/policia-reporta-ocho-muertos-paz-efecto-inundaciones",
+   "titulo": "La Policía reporta ocho muertos en La Paz, por efecto de inundaciones",
+   "resumen": "La Policía Boliviana informó ayer que se rescataron ocho cuerpos arrastrados por riadas y turbiones en el norte de La Paz, pero no hay una relación detallada de cuántas víctimas fueron halladas en qué municipios; además, algunos datos difundidos por diferentes autoridades, aparentan ser contradictorios. En tanto, el gobernador de La Paz, Luis Revilla, informó ayer que hay al menos 700 familias damnificadas en cinco municipios por las lluvias,…",
+   "fecha": "2026-12-24T12:28:48+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/trump-promulga-una-ley-agricola-que-define-la-politica-del-sector-durante-cinco-anos/",
@@ -951,6 +1084,13 @@
    "resumen": "La norma establece una evaluación sobre 200 puntos, impugnaciones y una elección por dos tercios en la Asamblea Legislativa. Urioste seguirá como fiscal general interino y podrá postularse al cargo titular.",
    "fecha": "2026-12-24T11:24:12+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/recuperan-restos-del-minero-fallecido-sorata",
+   "titulo": "Recuperan restos del minero fallecido en Sorata",
+   "resumen": "Personal de rescate de las FFAA y la Policía logró retirar esta madrugada del cuerpo sin vida del minero que quedó atrapado junto a sus 26 de sus compañeros en el interior de la mina San Lorenzo de Luriacani, en Sorata, La Paz, durante una riada que inundó las galerías. El trabajador falleció en el interior de la mina, de donde pretendio salir en medio de la riada que afectó a esa región del trópico de La Paz. Sus otros 26 compañeros fueron…",
+   "fecha": "2026-12-24T11:11:39+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/murio-un-hombre-tras-una-emergencia-medica-en-la-montana-rusa-hulk-de-universal-orlando/",
@@ -3373,146 +3513,6 @@
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El alcalde de Sorata, Eustaquio Huayta, acompaña este miércoles los trabajos del Gobierno nacional para salvar a los 30 mineros atrapados en la mina San Lorenzo tras las riadas provocadas por las intensas lluvias. “Nos han confirmado de que están vivos nuestros hermanos y estoy seguro […] La entrada “Vamos a rescatarlos”: alcalde de Sorata acompaña las labores para salvar a los mineros atrapados se…",
    "fecha": "2026-12-23T14:24:14+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/no-podemos-seguir-lamentando-tragedias-podrian-prevenirse-jp-velasco-reclama-recursos-regiones_1798035750",
-   "titulo": "“No podemos seguir lamentando tragedias que podrían prevenirse”: JP Velasco reclama más recursos para las regiones",
-   "resumen": "El gobernador de Santa Cruz se pronunció sobre la emergencia en municipios paceños por las intensas lluvias y riadas. Cuestionó la concentración de recursos en el Gobierno central y exigió mayor coparticipación tributaria para las regiones.",
-   "fecha": "2026-12-23T14:22:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/lara-pide-ayuda-internacional-ante-las-inundaciones-bolivia-necesita-solidaridad/?utm_source=rss&utm_medium=rss&utm_campaign=lara-pide-ayuda-internacional-ante-las-inundaciones-bolivia-necesita-solidaridad",
-   "titulo": "Lara pide ayuda internacional ante las inundaciones: “Bolivia necesita solidaridad”",
-   "resumen": "El vicepresidente del Estado, Edmand Lara, hizo un llamado a gobiernos, parlamentos y organismos internacionales para que brinden ayuda humanitaria a Bolivia, golpeada por intensas lluvias, inundaciones y desbordes de… The post Lara pide ayuda internacional ante las inundaciones: “Bolivia necesita solidaridad” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T14:21:44+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-promulga-cuarto-credito-esperaba-gobierno-us-500-millones-bid_1798035255",
-   "titulo": "Paz promulga el cuarto crédito que esperaba el Gobierno, por $us 500 millones del BID",
-   "resumen": "El financiamiento completa el paquete de cuatro operaciones externas por $us 1.345 millones, gestionadas por el Ejecutivo y aprobadas por la Asamblea Legislativa. Los recursos están destinados al apoyo de la estabilidad macroeconómica y fiscal.",
-   "fecha": "2026-12-23T14:14:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/condenan-a-dos-hombres-por-un-fraude-de-inversiones-millonario-en-florida/",
-   "titulo": "Condenan a dos hombres por un fraude de inversiones millonario en Florida",
-   "resumen": "James Roberts y Gregory Davis recibieron penas de 11 y 14 años de prisión respectivamente por un esquema que captó fondos de víctimas en Estados Unidos, Canadá y el Reino Unido. La restitución ordenada asciende a USD 9,4 millones",
-   "fecha": "2026-12-23T14:13:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/diputada-diana-romero-lleva-mil-juguetes-ninos-chulumani",
-   "titulo": "Diputada Diana Romero lleva mil juguetes para los niños de Chulumani",
-   "resumen": "La diputada Diana Romero llegó ayer al municipio de Chulumani, en La Paz, con mil juguetes destinados a los niños y niñas, en el marco de las actividades de celebración de la Navidad en Bolivia. Esta iniciativa busca llevar alegría y momentos de felicidad a los más pequeños del municipio mediante la entrega de presentes navideños. Asimismo, se anunció que la legisladora también visitará el municipio de Irupana, donde realizará una actividad…",
-   "fecha": "2026-12-23T14:13:33+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/entregan-medalla-%E2%80%98%E2%80%99orgullo-llallague%C3%B1o%E2%80%99%E2%80%99-al-oblato-roberto-durette-y-radio-pio-xii-de-siglo-xx",
-   "titulo": "Entregan medalla ‘’Orgullo Llallagueño’’ al oblato Roberto Durette y a Radio Pio XII de Siglo XX",
-   "resumen": "Radio Pío XII - Héctor Mariaca El alcalde Llallagua, David Cruz Paco, entrego la medalla de ‘’Orgullo Llallagueño’’ al padre oblato Roberto Durette y otra a Radio Pio XII de Siglo XX, distinción y reconocimiento que realiza el gobierno municipal a personalidades e instituciones por el aporte al desarrollo del municipio de Llallagua.",
-   "fecha": "2026-12-23T14:09:34+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/una-tormenta-invernal-amenaza-los-viajes-navidenos-en-estados-unidos-habra-nieve-lluvias-y-fuertes-vientos/",
-   "titulo": "Una tormenta invernal amenaza los viajes navideños en Estados Unidos: habrá nieve, lluvias y fuertes vientos",
-   "resumen": "El Servicio Meteorológico Nacional advirtió sobre condiciones peligrosas en varias regiones, con posibles demoras en aeropuertos y dificultades para circular por carretera",
-   "fecha": "2026-12-23T14:07:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/imagenes-aereas-esta-es-la-zona-de-sorata-donde-estan-atrapados-mas-de-30-mineros-FI25691985",
-   "titulo": "Imágenes aéreas: Esta es la zona de Sorata donde están atrapados más de 30 mineros",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, sobrevoló San Lorenzo de Luriacani, donde se concentra la atención del país.",
-   "fecha": "2026-12-23T14:06:44.603181+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/defensa-civil-hay-siete-muertos-mas-de-30-mineros-atrapados-y-cuatro-desaparecidos-por-confirmar-tras-riadas-en-la-paz-DI25692346",
-   "titulo": "Defensa Civil: Hay siete muertos, más de 30 mineros atrapados y cuatro desaparecidos por confirmar tras riadas en La Paz",
-   "resumen": "El reporte fue brindado cerca de las 08:00 de este miércoles, un día después de las inundaciones registradas en el norte paceño",
-   "fecha": "2026-12-23T14:06:44.603181+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/consejo-de-la-magistratura-ningun-juez-debe-temer-aplicar-la-ley-pero-el-cargo-no-puede-ser-un-canal-para-la-impunidad-AI25692121",
-   "titulo": "Consejo de la Magistratura: “Ningún juez debe temer aplicar la ley, pero el cargo no puede ser un canal para la impunidad”",
-   "resumen": "Manuel Baptista, presidente del Consejo de la Magistratura, anunció acciones de control sobre la actuación de dos jueces investigados por presuntos vínculos ...",
-   "fecha": "2026-12-23T14:06:44.603181+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/camara-capta-el-momento-en-el-que-un-camion-desciende-de-una-pendiente-y-vuelca-luego-de-chocar-DI25691828",
-   "titulo": "Cámara capta el momento en el que un camión desciende de una pendiente y vuelca luego de chocar",
-   "resumen": "El vehículo de alto tonelaje transportaba objetos de una familia que se estaba mudando, pero terminó sufriendo una falla en sus frenos",
-   "fecha": "2026-12-23T14:06:44.603181+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/dunn-sobre-paz-ha-sido-antimasista-en-la-campana-hoy-da-continuidad-a-las-politicas-de-mas/?utm_source=rss&utm_medium=rss&utm_campaign=dunn-sobre-paz-ha-sido-antimasista-en-la-campana-hoy-da-continuidad-a-las-politicas-de-mas",
-   "titulo": "Dunn sobre Paz: Ha sido ‘antimasista’ en la campaña, hoy da continuidad a las políticas de MAS",
-   "resumen": "Jaime Dunn, el economista que fue inhabilitado para participar de las elecciones generales del 2025 y encara un proyecto de cara al 2030, analizó al Gobierno de Rodrigo Paz y… The post Dunn sobre Paz: Ha sido ‘antimasista’ en la campaña, hoy da continuidad a las políticas de MAS first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T14:06:24+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/guerra-todo-pueblo-cuba-ha-preparado-decadas-operacion-militar-ee-uu_1798034730",
-   "titulo": "\"La guerra de todo el pueblo\": cómo Cuba se ha preparado durante décadas para una operación militar de EE.UU.",
-   "resumen": "Recuerdo la primera vez que me vestí de militar. Me lo instruyeron en una escuela primaria de La Habana, Cuba, para participar en una acampada estudiantil de carácter ideológico",
-   "fecha": "2026-12-23T14:05:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/feminicidio-paz-hombre-53-anos-aprehendido-victimar-esposa_1798034698",
-   "titulo": "Feminicidio en La Paz: un hombre de 53 años es aprehendido por victimar a su esposa",
-   "resumen": "La víctima es una mujer de 49, quien sufrió violencia por parte de su pareja. La autopsia determinó como causa de muerte asfixia mecánica por broncoaspiración y se evidenciaron signos de violencia en los miembros superiores e inferiores",
-   "fecha": "2026-12-23T14:04:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-dramatica-maniobra-de-un-avion-de-united-airlines-que-toco-la-pista-en-las-vegas-se-ladeo-por-el-viento-y-aborto-el-aterrizaje-a-ultimo-momento/",
-   "titulo": "La dramática maniobra de un avión de United Airlines que tocó la pista en Las Vegas, se ladeó por el viento y abortó el aterrizaje a último momento",
-   "resumen": "Un video muestra al Boeing 737-800 del vuelo UA652 balanceándose sobre la pista del aeropuerto Harry Reid hasta que la punta del ala izquierda quedó peligrosamente cerca del asfalto",
-   "fecha": "2026-12-23T14:01:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobernacion-paz-evalua-declarar-emergencia-departamental-riadas_1798034491",
-   "titulo": "Gobernación de La Paz evalúa declarar emergencia departamental por riadas",
-   "resumen": "El gobernador Luis Revilla advirtió que el fenómeno climático El Niño tendrá su mayor impacto en enero. Mientras el norte paceño enfrenta inundaciones, el altiplano registra sequías y pérdidas de cultivos.",
-   "fecha": "2026-12-23T14:01:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/condenan-con-prision-perpetua-a-un-hombre-acusado-de-torturar-y-matar-al-joven-transgenero-sam-nordquist-en-nueva-york/",
-   "titulo": "Condenan con prisión perpetua a un hombre acusado de torturar y matar al joven transgénero Sam Nordquist en Nueva York",
-   "resumen": "Kyle Sage, uno de los ocho imputados por el caso, fue el tercero en recibir una sentencia por el asesinato ocurrido en febrero de 2025",
-   "fecha": "2026-12-23T13:54:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/presidente-anuncia-revolucion-ciudadanos-empresa-privada-estado-que-regala-facilita/202612230945431000887.html",
-   "titulo": "Presidente anuncia la “revolución de los ciudadanos” con empresa privada y un Estado que no regala, sino facilita",
-   "resumen": "El mandatario planteó ese modelo en contraposición al impulsado durante los anteriores 20 años, con la “revolución del cambio”, al cual acusó de haber incumplido sus promesas con el país.",
-   "fecha": "2026-12-23T13:45:43+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/clint-eastwood-uno-ultimos-grandes-cine_1798033400",
-   "titulo": "Clint Eastwood, uno de los últimos grandes del cine",
-   "resumen": "En los setenta dirigió sus primeras películas: 'Play Misty for Me' (1971), 'High Plains Drifter' (1973), 'The Eiger Sanction' (1975), 'The Outlaw Josey Wales' (1976) y 'The Gaunlet' (1977). Títulos que ya anticipaban el gran director en el que se convertiría.",
-   "fecha": "2026-12-23T13:45:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/luis-enrique-deja-recado-mourinho-hay-dos-caminos-excusas-resultados_1798033539",
-   "titulo": "Luis Enrique deja un recado a Mourinho: \"Hay dos caminos, excusas o resultados\"",
-   "resumen": "Luis Enrique respondió a las críticas de José Mourinho al Barcelona y aseguró que el ruido generado desde el entorno del Real Madrid demuestra que el conjunto azulgrana está haciendo las cosas bien. Además, descartó prácticamente un regreso al banquillo culé y elogió el trabajo de Hansi Flick.",
-   "fecha": "2026-12-23T13:45:39+00:00",
-   "medio": "El Deber"
   }
  ]
 }
