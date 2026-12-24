@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T10:57:24.858710+00:00",
+ "actualizado": "2026-12-24T11:51:35.889481+00:00",
  "estado": {
   "Los Tiempos": 20,
-  "Opinión": 0,
+  "Opinión": 20,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/navidad-en-tiempo-real-sigue-en-vivo-el-recorrido-de-papa-noel-por-el-mundo-PB25714281",
+   "titulo": "Navidad en tiempo real: sigue en vivo el recorrido de Papá Noel por el mundo",
+   "resumen": "Los más pequeños podrán conocer minuto a minuto dónde se encuentra Santa Claus y cuánto falta para que llegue a sus hogares",
+   "fecha": "2026-12-24T11:51:35.889481+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/alcalde-saavedra-pide-a-la-abc-autorizacion-para-que-el-municipio-arregle-la-doble-via-a-cotoca-hasta-el-octavo-anillo-JB25713930",
+   "titulo": "Alcalde Saavedra pide a la ABC autorización para que el municipio arregle la doble vía a Cotoca hasta el octavo anillo",
+   "resumen": "Actualmente el municipio solo tiene competencia hasta el cuarto anillo; el objetivo es arreglar, señalizar y pintar ese tramo de ingreso a la capital cruceña",
+   "fecha": "2026-12-24T11:51:35.889481+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/mujer-sufre-el-robo-de-su-celular-y-el-ladron-contacto-a-sus-conocidos-para-pedirles-dinero-HB25714434",
+   "titulo": "Mujer sufre el robo de su celular y el ladrón contactó a sus conocidos para pedirles dinero",
+   "resumen": "El hecho se registró en la capital cruceña, donde un robo terminó volviéndose en una estafa para varias personas que pensaban estaban ayudando a la víctima",
+   "fecha": "2026-12-24T11:51:35.889481+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/seis-exiliados-cubanos-presos-en-la-habana-podrian-enfrentar-la-pena-de-muerte-uno-es-ciudadano-estadounidense/",
+   "titulo": "Seis exiliados cubanos presos en La Habana podrían enfrentar la pena de muerte: uno es ciudadano estadounidense",
+   "resumen": "El grupo permanece incomunicado en Combinado del Este desde el 25 de febrero, sin visitas consulares y acusado de terrorismo por el régimen de La Habana, con riesgo de cadena perpetua",
+   "fecha": "2026-12-24T11:34:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/nueve-clubes-ratificaron-tecnicos-campana-2027_1798111840",
+   "titulo": "Nueve clubes ratificaron a sus técnicos para la campaña 2027",
+   "resumen": "Entre los que siguen está Leonardo Égüez en Guabirá; Blooming cambió y eligió a Cristian Díaz. Oriente todavía no definió si el paraguayo Gustavo Florentín seguirá o se marchará",
+   "fecha": "2026-12-24T11:30:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-promulga-ley-elegir-fiscal-general-activa-plazo-90-dias_1798111452",
+   "titulo": "Paz promulga la ley para elegir al Fiscal General y activa plazo de 90 días",
+   "resumen": "La norma establece una evaluación sobre 200 puntos, impugnaciones y una elección por dos tercios en la Asamblea Legislativa. Urioste seguirá como fiscal general interino y podrá postularse al cargo titular.",
+   "fecha": "2026-12-24T11:24:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/murio-un-hombre-tras-una-emergencia-medica-en-la-montana-rusa-hulk-de-universal-orlando/",
+   "titulo": "Murió un hombre tras una emergencia médica en la montaña rusa Hulk de Universal Orlando",
+   "resumen": "Joshua Salgado tenía 52 años y falleció luego de ser trasladado a un hospital; el informe forense aún no definió el origen del episodio",
+   "fecha": "2026-12-24T11:11:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-madre-demando-a-openai-porque-chatgpt-diagnostico-un-aborto-desafio-a-sus-medicos-y-llevo-su-reduccion-de-antidepresivos-a-una-crisis-suicida/",
+   "titulo": "Una madre demandó a OpenAI porque ChatGPT diagnosticó un aborto, desafió a sus médicos y llevó su reducción de antidepresivos a una crisis suicida",
+   "resumen": "La paciente de Ohio sostiene que el chatbot interpretó sus ecografías y dirigió la baja de su antidepresivo; reclama un monitor independiente y destruir modelos entrenados con sus datos",
+   "fecha": "2026-12-24T11:02:57+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/rescatan-con-vida-a-26-mineros-que-estaban-atrapados-en-sorata-confirman-un-muerto-EA25708387",
    "titulo": "Rescatan con vida a 26 mineros que estaban atrapados en Sorata; confirman un muerto",
@@ -85,6 +141,13 @@
    "medio": "eju.tv"
   },
   {
+   "url": "https://www.opinion.com.bo/pais/sala-constitucional-falla-favor-diego-justiniano-ordena-rectificaciones-tres-medios-anp-advierte-riesgo-libertad-prensa/202612240633161000931.html",
+   "titulo": "Sala Constitucional falla a favor de Diego Justiniano y ordena rectificaciones a tres medios; la ANP advierte riesgo para la libertad de prensa",
+   "resumen": "La resolución de la Sala Constitucional Segunda de Santa Cruz establece un plazo de 48 horas para que Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectifiquen publicaciones sobre una supuesta vinculación del empresario con una investigación por narcotráfico relacionada con cargamentos de madera.",
+   "fecha": "2026-12-24T10:33:16+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/arrestaron-a-una-mujer-en-florida-y-enfrenta-cargos-de-un-presunto-fraude-hipotecario-por-mas-de-usd-580000/",
    "titulo": "Arrestaron a una mujer en Florida y enfrenta cargos de un presunto fraude hipotecario por más de USD 580.000",
    "resumen": "Las autoridades sostienen que Madelyn Erma Neidich obtuvo dos créditos con datos falsos sobre el inmueble de otra persona y que utilizó parte de los recursos para gastos propios personales",
@@ -134,6 +197,20 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/consejos-expertos-mantenerte-forma-fiestas-incluso-si-cortas-dieta-ejercicio_1798107313",
+   "titulo": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+   "resumen": "Experta explica que el tipo de alimentos que consumimos en esta época —a menudo ricos tanto en grasas como en carbohidratos—, suele implicar una ingesta insuficiente de fibra, lo que puede derivar en estreñimiento y una sensación de pesadez o falta de energía.",
+   "fecha": "2026-12-24T10:15:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/diesel-baja-bs-1718-litro-nueva-actualizacion-anh/202612240611471000929.html",
+   "titulo": "El diésel baja a Bs 17,18 por litro en nueva actualización de la ANH",
+   "resumen": "El precio registra una reducción de 49 centavos respecto al 15 de diciembre.",
+   "fecha": "2026-12-24T10:11:47+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/precio-litro-diesel-baja-bs-17-18-pais_1798106971",
    "titulo": "El precio del litro de diésel baja a Bs 17,18 en el país",
    "resumen": "El precio está vigente desde las 00.00 de este jueves, 24 de diciembre, en todas las \"estaciones de servicio y puestos de venta de combustibles líquidos\", de acuerdo con un comunicado de la ANH",
@@ -160,6 +237,13 @@
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– El precio del diésel en Bolivia volvió a bajar y ahora el litro del carburante se encuentra a Bs 17,18, de acuerdo con la última actualización difundida este jueves por la Agencia Nacional de Hidrocarburos (ANH). La disminución corresponde auna rebaja de Bs 0,49 frente a los […] La entrada El precio del litro de diésel baja a Bs 17,18 en el país se publicó primero en ABI .",
    "fecha": "2026-12-24T04:50:55+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/camara-lores-gobierno-reino-unido-quiere-abolirla-casi-7-siglos-historia_1798087409",
+   "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+   "resumen": "\"Reino Unido no puede ser un Estado-museo donde la pompa y la ceremonia importen más que la confianza en la política\", declaró el primer ministro Andy Burnham hace unos días para defender un plan que causó un gran revuelo",
+   "fecha": "2026-12-24T04:43:29+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eju.tv/2026/12/riadas-en-la-paz-dejan-nueve-fallecidos-tras-confirmarse-la-muerte-de-un-minero-en-sorata/",
@@ -447,6 +531,13 @@
    "resumen": "La aseguradora Univida, la única empresa que vende el Seguro Obligatorio de Accidentes de Tránsito (SOAT), registró más de 20.000 siniestros de tránsito hasta noviembre de este año, de los cuales el 58% se produjo en el departamento de Santa Cruz, según información que proporcionó la gerente de la compañía, Tania Hidalgo. De acuerdo con los datos presentados por Hidalgo, Santa Cruz concentra 11.767 siniestros, seguido de La Paz, con 3.546, y…",
    "fecha": "2026-12-24T01:17:01+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/quien-catherine-pollard-nombrada-lider-interina-onu-insolito-bloqueo-elegir-cargo-aspira-america-latina_1798074808",
+   "titulo": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
+   "resumen": "El nombramiento de la guyanesa Catherine Pollard como líder interina de Naciones Unidas tiene ribetes históricos, pero por motivos distintos a los que esperaba América Latina.",
+   "fecha": "2026-12-24T01:13:28+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/sociedad/rescatan-con-vida-a-al-menos-25-mineros-atrapados-en-sorata-confirman-un-muerto-EA25708387",
@@ -2696,6 +2787,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/mapocho-verde-cuales-posibles-efectos-salud-metales-toxicos-vertidos-principal-rio-santiago-chile_1798030248",
+   "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
+   "resumen": "Una de las mayores crisis ambientales de las últimas décadas en Santiago de Chile está derivando en una emergencia agrícola y sanitaria",
+   "fecha": "2026-12-23T12:50:48+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/sube-siete-fallecidos-inundaciones-norte-paz-informa-defensa",
    "titulo": "Sube a siete los fallecidos por las inundaciones en el norte de La Paz, informa Defensa",
    "resumen": "El ministro de Defensa, Ernesto Justiniano, informó este martes que los fallecidos por las inundaciones, riadas y deslizamientos en el norte de La Paz subieron a siete. \"Acabamos de recibir la información de que se ha encontrado una persona más fallecida, tendríamos siete personas fallecidas\", dijo Justiniano. Asimismo, dijo que, en conjunto con otros ministerios, están activando el Centro de Operaciones de Emergencia Nacional (COEN), para…",
@@ -3415,104 +3513,6 @@
    "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz (GAMLP) presentó este martes el programa “Taxi Seguro”, una iniciativa que permitirá ordenar el servicio de transporte público individual y generar confianza entre conductores y pasajeros. Durante la presentación, que contó con la participación de empresas de radiotaxis y representantes […] La entrada La Paz: Presentan “Taxi Seguro”, un programa para identificar…",
    "fecha": "2026-12-23T01:18:01+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ted-chuquisaca-queda-dos-cinco-vocales-vigencia-suspension-dispuesta-tse_1797988444",
-   "titulo": "TED Chuquisaca se queda con dos de cinco vocales por la vigencia de la suspensión dispuesta por el TSE",
-   "resumen": "De momento el TED Chuquisaca se quedó con los vocales Favio Chacolla (Presidente) y Sergio Miranda",
-   "fecha": "2026-12-23T01:14:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tragedia-en-sorata-fallecieron-dos-de-los-mas-de-30-mineros-atrapados-tras-una-riada-reporta-el-alcalde-JG25678760",
-   "titulo": "Tragedia en Sorata: Fallecieron dos de los más de 30 mineros atrapados tras una riada, reporta el alcalde",
-   "resumen": "Un helicóptero fue puesto a disposición para apoyar las labores de rescate de los trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio...",
-   "fecha": "2026-12-23T01:10:42.011270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/ffaa-vias-de-comunicacion-dificultan-la-busqueda-de-personas-desaparecidas-en-el-norte-paceno-MG25679371",
-   "titulo": "FFAA: Vías de comunicación dificultan la búsqueda de personas desaparecidas en el norte paceño",
-   "resumen": "Además de estar pendiente el rescate de más de 30 mineros en Sorata, el general de Brigada y comandante de la Unidad Militar de Emergencias señaló que hay en...",
-   "fecha": "2026-12-23T01:10:42.011270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/gasolina-basura-fiscalia-enfila-citaciones-y-desde-la-camara-de-diputados-advierten-rezago-en-las-pesquisas-GJ25680655",
-   "titulo": "Gasolina basura: Fiscalía enfila citaciones y desde la Cámara de Diputados advierten rezago en las pesquisas",
-   "resumen": "“Ya han pasado muchos meses y no hay avances significativos”, sostuvo el diputado Carlos Alarcón al pedir a la Fiscalía una actuación independiente, imparcia...",
-   "fecha": "2026-12-23T01:10:42.011270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/celebran-misa-navidena-y-concierto-de-villancicos-en-el-atrio-papal-con-la-asistencia-del-alcalde-LJ25680803",
-   "titulo": "Celebran misa navideña y concierto de villancicos en el atrio papal con la asistencia del alcalde",
-   "resumen": "“Hicimos esta misa para cerrar el año y agradecerle por todo lo que nos ha dado”, manifestó el alcalde Manuel Saavedra",
-   "fecha": "2026-12-23T01:10:42.011270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tome-precauciones-estas-son-las-recomendaciones-de-la-policia-para-no-ser-victima-de-robos-IG25679089",
-   "titulo": "¡Tome precauciones! Estas son las recomendaciones de la Policía para no ser víctima de robos",
-   "resumen": "La Policía recomendó a la población tomar precauciones para evitar robos en centros comerciales, viviendas y vehículos durante las fiestas de fin de año",
-   "fecha": "2026-12-23T01:10:42.011270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/blooming-hace-oficial-la-salida-del-entrenador-argentino-cristian-paulucci-CG25679920",
-   "titulo": "Blooming hace oficial la salida del entrenador argentino Cristian Paulucci",
-   "resumen": "Oficial. Cristian Paulucci no continuará en Blooming. El club celeste dio a conocer este martes por la noche la salida del entrenador argentino, quien no pudo levantar al equipo en la División Profesional para conseguir la clasificación a un torneo internacional. “Gracias profesor Cristian Paulucci....",
-   "fecha": "2026-12-23T01:10:42.011270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/sedes-evalua-a-mas-de-3-200-universitarios-para-el-servicio-social-de-salud-rural-en-municipios-de-la-paz/",
-   "titulo": "SEDES evalúa a más de 3.200 universitarios para el Servicio Social de Salud Rural en municipios de La Paz",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Servicio Departamental de Salud (SEDES) La Paz evaluó este martes a más de 3.200 estudiantes de universidades públicas y privadas para el Servicio Social de Salud Rural Obligatorio (SSSRO), que se realizará en los 85 municipios del departamento de La Paz. La prueba permitirá asignar las […] La entrada SEDES evalúa a más de 3.200 universitarios para el Servicio Social de Salud Rural en municipios de La…",
-   "fecha": "2026-12-23T01:06:49+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-declaran-prioridad-rescate-34-mineros-atrapados-sorata_1797987771",
-   "titulo": "La Paz: declaran como prioridad el rescate de los 34 mineros atrapados en Sorata",
-   "resumen": "El presidente Rodrigo Paz remarcó que hay más de 910 familias damnificadas como resultado de las riadas registradas el norte de La Paz",
-   "fecha": "2026-12-23T01:02:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/plaza-principal-yapacani-tiene-nueva-imagen_1797987558",
-   "titulo": "La plaza principal de Yapacaní tiene nueva imagen",
-   "resumen": "Este espacio representa una de las principales áreas de encuentro y recreación para las familias de este municipio. Del acto participaron autoridades nacionales y locales.",
-   "fecha": "2026-12-23T00:59:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-supera-299-000-metros-lineales-canales-limpios-ciudad_1797986883",
-   "titulo": "La Alcaldía supera los 299.000 metros lineales de canales limpios en la ciudad",
-   "resumen": "En el Distrito Municipal 9 continúan los trabajos de limpieza del canal Pedro Casal, como parte de las intervenciones que se ejecutan de manera simultánea en diferentes sectores de Santa Cruz de la Sierra",
-   "fecha": "2026-12-23T00:48:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-nuevo-congreso-de-estados-unidos-citara-a-pete-hegseth-para-que-responda-preguntas-por-la-guerra-contra-iran/",
-   "titulo": "El nuevo Congreso de Estados Unidos citará a Pete Hegseth para que responda preguntas por la guerra contra Irán",
-   "resumen": "El senador demócrata Jack Reed, que asumirá la presidencia de la Comisión de Servicios Armados, convocó también al jefe del CENTCOM y a otros funcionarios del Pentágono para examinar la estrategia, los costos y las consecuencias de las operaciones",
-   "fecha": "2026-12-23T00:47:58+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/controles-rutas-alojamientos-vehiculos-asi-refuerzan-seguridad-ichilo-fiestas-fin-ano_1797986616",
-   "titulo": "Controles en rutas, alojamientos y vehículos, así refuerzan la seguridad en Ichilo por las fiestas de fin de año",
-   "resumen": "El comandante de la Policía de esta provincia confirmó el desplazamiento de efectivos de diferentes unidades para prevenir, vigilar y estar atentos a hechos relacionados con la actividad delincuencial.",
-   "fecha": "2026-12-23T00:43:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/potosi/fiscalia-investiga-robo-agravado-asalto-boda-ano-alista-dos-allanamientos-potosi_1797986510",
-   "titulo": "Fiscalía investiga como robo agravado el asalto a la ‘boda del año’ y alista dos allanamientos en Potosí",
-   "resumen": "El robo ocurrió durante la madrugada del domingo, en la casa de Maguiver Choque Serrano, mientras él y su esposa, María Sullca Mamani, participaban de los festejos de su boda en Potosí",
-   "fecha": "2026-12-23T00:41:50+00:00",
-   "medio": "El Deber"
   }
  ]
 }
