@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:17:28.609281+00:00",
+ "actualizado": "2026-12-24T09:56:56.830165+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,17 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eju.tv/2026/12/el-precio-del-diesel-baja-a-bs-1718-desde-este-jueves-24-de-diciembre/",
+   "titulo": "El precio del diésel baja a Bs 17,18 desde este jueves 24 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-24T08:35:01+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://abi.bo/el-precio-del-litro-de-diesel-baja-a-bs-1718-en-el-pais/",
    "titulo": "El precio del litro de diésel baja a Bs 17,18 en el país",
@@ -729,6 +736,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/navidad-luz-esperanza-bolivia_1798066290",
+   "titulo": "Navidad, luz de esperanza para Bolivia",
+   "resumen": "",
+   "fecha": "2026-12-23T22:51:30+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/manuel-rocha-exembajador-eeuu-bolivia-acepta-le-retiren-ciudadania-estadounidense_1798066210",
    "titulo": "Manuel Rocha, exembajador de EEUU en Bolivia, acepta que le retiren la ciudadanía estadounidense",
    "resumen": "Si bien Rocha aceptó perder la ciudadanía estadounidense, en Colombia se conoció que mantiene una cédula expedida en 1972",
@@ -797,6 +811,13 @@
    "resumen": "Sergio Jesús Rodríguez Méndez fue acusado de apología del delito por una novela que presuntamente inspiró un feminicidio",
    "fecha": "2026-12-23T22:47:21.905442+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1798066037",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-23T22:47:17+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/econom%C3%ADa/dirigente-obrero-pide-subir-el-salario-m%C3%ADnimo-m%C3%A1s-de-bs-8000",
@@ -974,10 +995,31 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/esperanza-noche-oscura-radiante_1798061881",
+   "titulo": "Esperanza en la noche oscura y radiante",
+   "resumen": "",
+   "fecha": "2026-12-23T21:38:01+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/para-ellas/antes-comilona-disfrutemos-fiestas-culpa_1798061705",
    "titulo": "Antes de la comilona: ¡disfrutemos las fiestas sin culpa!",
    "resumen": "Diciembre es uno de los meses más esperados del año. Llegan las reuniones familiares, los encuentros con amigos, las cenas, los brindis y esas comidas especiales que forman parte de nuestras tradiciones.",
    "fecha": "2026-12-23T21:35:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/reyes-cuatro-paredes_1798061677",
+   "titulo": "Reyes de cuatro paredes",
+   "resumen": "",
+   "fecha": "2026-12-23T21:34:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/resonancias-evolandia_1798061491",
+   "titulo": "Resonancias de Evolandia",
+   "resumen": "",
+   "fecha": "2026-12-23T21:31:31+00:00",
    "medio": "El Deber"
   },
   {
@@ -988,10 +1030,24 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/justicia-explica-fortalece-legitimidad_1798061244",
+   "titulo": "Una justicia que se explica fortalece su legitimidad",
+   "resumen": "",
+   "fecha": "2026-12-23T21:27:24+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/para-ellas/sugerencia-nochebuena-sour-frutos-rojos_1798061205",
    "titulo": "Sugerencia para Nochebuena: sour de frutos rojos",
    "resumen": "Esta producción culinaria del chef Fernando Catalán, junto al equipo de Gastronomía de la UDI, trae recetas de platos tradicionales y los clásicos dulces para cerrar la noche más esperada disfrutando la cercanía familiar",
    "fecha": "2026-12-23T21:26:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/policia-guardiana-orden-libertad-crucena_1798061029",
+   "titulo": "La Policía: guardiana del orden y de la libertad cruceña",
+   "resumen": "",
+   "fecha": "2026-12-23T21:23:49+00:00",
    "medio": "El Deber"
   },
   {
@@ -1006,6 +1062,13 @@
    "titulo": "“Todo es político”, juez Álvaro Gutiérrez cuestiona el proceso en su audiencia cautelar",
    "resumen": "El Ministerio Público solicitó 180 días de detención preventiva en la cárcel de Palmasola, mientras que su abogado defensor, Jerjes Justiniano Atala, pidió que se disponga su libertad",
    "fecha": "2026-12-23T21:22:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/noche-paz_1798060851",
+   "titulo": "Noche de paz",
+   "resumen": "",
+   "fecha": "2026-12-23T21:20:51+00:00",
    "medio": "El Deber"
   },
   {
@@ -3450,69 +3513,6 @@
    "resumen": "El organismo estatal habilitó vías alternativas, permitirá presentar solicitudes atrasadas y ofrecerá monitoreo para proteger identidad, cuentas bancarias y beneficios",
    "fecha": "2026-12-22T23:37:52+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/cod-oruro-alerta-que-se-est%C3%A1-desaprovechando-la-cotizaci%C3%B3n-de-los-minerales",
-   "titulo": "COD-Oruro alerta que se está desaprovechando la cotización de los minerales",
-   "resumen": "El secretario ejecutivo de la Central Obrera Departamental (COD) de Oruro, David Villca, cuestionó la falta de políticas mineras del Gobierno nacional y advirtió que Bolivia está desaprovechando el actual contexto favorable de los precios internacionales de los minerales, que podría contribuir a la recuperación de la economía del país. “No lo están sabiendo aprovechar, porque como nunca la cotización de los minerales está elevada, y esto se…",
-   "fecha": "2026-12-22T23:37:26+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/lara-en-democracia-nadie-puede-utilizar-el-poder-para-imponer-silencio-a-la-prensa/?utm_source=rss&utm_medium=rss&utm_campaign=lara-en-democracia-nadie-puede-utilizar-el-poder-para-imponer-silencio-a-la-prensa",
-   "titulo": "Lara: “En democracia, nadie puede utilizar el poder para imponer silencio a la prensa”",
-   "resumen": "A través de un comunicado, el vicepresidente del Estado, Edmand Lara, cuestionó que Diego Andrés Justiniano, hermano del ministro Oscar Justiniano, haya iniciado acciones judiciales en contra de tres medios… The post Lara: “En democracia, nadie puede utilizar el poder para imponer silencio a la prensa” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T23:30:12+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/inauguran-el-primer-instituto-tecnologico-en-palca-y-viceministro-santamaria-compromete-equipamiento/",
-   "titulo": "Inauguran el primer instituto tecnológico en Palca y viceministro Santamaría compromete equipamiento",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El viceministro de Gestión Legislativa y Coordinación con Organizaciones Sociales, Wilson Santamaría, participó este martes en la inauguración del primer Instituto Superior de Estudios en el municipio de Palca y comprometió equipamiento para el funcionamiento de esa infraestructura educativa. Se trata del proyecto “Construcción del Módulo BTH […] La entrada Inauguran el primer instituto tecnológico en…",
-   "fecha": "2026-12-22T23:26:43+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/gobierno-y-fuerzas-armadas-alistan-operativo-aereo-para-rescatar-a-35-mineros-atrapados-en-el-norte-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-y-fuerzas-armadas-alistan-operativo-aereo-para-rescatar-a-35-mineros-atrapados-en-el-norte-de-la-paz",
-   "titulo": "Gobierno y Fuerzas Armadas alistan operativo aéreo para rescatar a 35 mineros atrapados en el norte de La Paz",
-   "resumen": "El Gobierno nacional, a través del Ministerio de Defensa y las Fuerzas Armadas, alista un operativo aéreo para rescatar a 35 mineros que permanecen atrapados en el interior de una… The post Gobierno y Fuerzas Armadas alistan operativo aéreo para rescatar a 35 mineros atrapados en el norte de La Paz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T23:18:50+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/alcaldia-de-la-paz-anuncia-estudio-para-reducir-costos-e-incrementar-ingresos-por-el-pumakatari/",
-   "titulo": "Alcaldía de La Paz anuncia estudio para reducir costos e incrementar ingresos por el PumaKatari",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz (GAMLP) anunció este martes la realización de un estudio para reducir los costos operativos e incrementar los ingresos del servicio de transporte municipal PumaKatari a partir de 2027. “Para el próximo año ya hemos encargado un estudio para incrementar ingresos, […] La entrada Alcaldía de La Paz anuncia estudio para reducir costos e incrementar ingresos por el…",
-   "fecha": "2026-12-22T23:15:05+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/cochabamba-impone-ley-sucre-grita-campeon-nacional-karate_1797981300",
-   "titulo": "Cochabamba impone su ley en Sucre y grita campeón nacional de karate",
-   "resumen": "Más de 30 preseas doradas cosechó la comitiva valluna en lo que fue el último evento del año dentro del calendario de la Feboka",
-   "fecha": "2026-12-22T23:15:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261222/ia-pone-aprietos-ciberseguridad-banca-digital",
-   "titulo": "La IA pone en aprietos a la ciberseguridad y la banca digital",
-   "resumen": "A medida que la inteligencia artificial avanza a un ritmo vertiginoso, surgen preguntas sobre cuán segura es realmente la infraestructura digital que sustenta la banca en línea, las criptomonedas y el sistema financiero en general. A comienzos de este mes, la Agencia de Seguridad Nacional (NSA) de Estados Unidos y ocho grandes tecnológicas, entre ellas Google, Microsoft y OpenAI, instaron a apurar la transición hacia sistemas de cifrado…",
-   "fecha": "2026-12-22T23:12:10+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/ponzio-seguira-entrenador-river-plate-finales-2028_1797980958",
-   "titulo": "Ponzio seguirá como entrenador de River Plate hasta finales de 2028",
-   "resumen": "El exfutbolista y entrenador argentino Leonardo Ponzio firmó este martes contrato para continuar como técnico del River Plate hasta el 31 diciembre de 2028, informó el club 'millonario'.",
-   "fecha": "2026-12-22T23:09:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/ambientalistas-de-la-paz-presentaron-dos-propuestas-de-conservaci%C3%B3n-de-%C3%A1reas",
-   "titulo": "Ambientalistas de La Paz presentaron dos propuestas de conservación de áreas protegidas ante el gobierno municipal",
-   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Hampaturi Vivo y Bolognia Vivo 2030 son las dos propuestas que fueron presentadas por la plataforma de Áreas Protegidas y Ecosistemas Estratégicos ante la Alcaldía de La Paz y dirigidas a su ejecutivo, César Dockweiler, con el objeto de que sean incluidas en el Plan Autonómico de Desarrollo (PAD 2026-30).",
-   "fecha": "2026-12-22T23:03:05+00:00",
-   "medio": "Erbol"
   }
  ]
 }
