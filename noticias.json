@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T19:49:33.120196+00:00",
+ "actualizado": "2026-12-24T20:48:04.444264+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,102 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/caso-mariaca-fiscalia-y-policia-allanan-un-edificio-en-la-zona-sur-de-la-ciudad-de-la-paz-GC25722253",
+   "titulo": "Caso Mariaca: Fiscalía y Policía allanan un edificio en la zona sur de la ciudad de La Paz",
+   "resumen": "El exfiscal general del Estado, Roger Mariaca, cumple detención preventiva en la cárcel de Cantumarca, en Potosí, mientras avanzan las investigaciones por lo...",
+   "fecha": "2026-12-24T20:48:04.444264+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/se-aceleran-las-ultimas-compras-navidenas-en-bolivia-EC25721467",
+   "titulo": "Se aceleran las últimas compras navideñas en Bolivia",
+   "resumen": "La gente llegó este jueves a los mercados en busca de juguetes, ropa y hasta comida para celebrar la Navidad este 2026",
+   "fecha": "2026-12-24T20:48:04.444264+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/productores-senalan-que-reduccion-del-precio-del-diesel-es-insuficiente-y-advierten-incertidumbre-LC25721785",
+   "titulo": "Productores señalan que reducción del precio del diésel es insuficiente y advierten incertidumbre",
+   "resumen": "Para el analista energético José Padilla, si bien hay una baja del precio del petróleo, la medida es política, por las fiestas de fin de año. Los cisterneros...",
+   "fecha": "2026-12-24T20:48:04.444264+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/familias-damnificadas-por-las-riadas-en-cinco-municipios-pacenos-aun-esperan-ayuda-GC25721698",
+   "titulo": "Familias damnificadas por las riadas en cinco municipios paceños aún esperan ayuda",
+   "resumen": "Las inundaciones afectaron a comunidades de Tipuani, La Asunta, Mapiri, Guanay y Sorata. Los pobladores denuncian que el nivel del agua continúa elevado y va...",
+   "fecha": "2026-12-24T20:48:04.444264+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/como-estan-las-carreteras-a-horas-de-navidad-este-es-el-reporte-de-las-autoridades-OC25721719",
+   "titulo": "¿Cómo están las carreteras a horas de Navidad? Este es el reporte de las autoridades",
+   "resumen": "La ABC informó que todas las rutas del país están expeditas para Navidad y Año Nuevo, levantó las restricciones en tramos en construcción hasta el 3 de enero",
+   "fecha": "2026-12-24T20:48:04.444264+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/encuentran-a-las-dos-mujeres-reportadas-como-secuestradas-en-el-tropico-de-cochabamba-OC25721681",
+   "titulo": "Encuentran a las dos mujeres reportadas como secuestradas en el trópico de Cochabamba",
+   "resumen": "En redes sociales circularon videos de ellas siendo amedrentadas, y aparentemente junto a armas de fuego y droga",
+   "fecha": "2026-12-24T20:48:04.444264+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/chatbots-ia-dejan-dar-consejos-medicos-seguros-cuando-pacientes-rebaten_1798144014",
+   "titulo": "Los chatbots de IA dejan de dar consejos médicos seguros cuando los pacientes los rebaten",
+   "resumen": "Este comportamiento podría poner en peligro a los usuarios, advierten los responsables del trabajo que publica la revista Science, quienes describen que estas herramientas parecen centrarse más en ser complacientes que en basarse en la evidencia.",
+   "fecha": "2026-12-24T20:26:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/riadas-inundaciones-paz-declara-emergencia-90-dias-duelo_1798143434",
+   "titulo": "Tras las riadas e inundaciones, La Paz declara emergencia y 90 días de duelo",
+   "resumen": "Las inundaciones dejaron siete fallecidos y alrededor de 700 damnificados. La Asamblea también exhortó a la Gobernación a ejecutar Bs 133 millones para atender a los municipios afectados.",
+   "fecha": "2026-12-24T20:17:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/incrementan-precios-carne-cena-navidena_1798143380",
+   "titulo": "Se incrementan los precios de la carne para la cena navideña",
+   "resumen": "La alta demanda repercutió en el incremento de estos productos que rondaban entre los 5 y 10 bolivianos.",
+   "fecha": "2026-12-24T20:16:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/california-volvio-a-perder-poblacion-y-la-llegada-de-inmigrantes-cayo-a-su-nivel-mas-bajo-en-decadas/",
+   "titulo": "California volvió a perder población y la llegada de inmigrantes cayó a su nivel más bajo en décadas",
+   "resumen": "El estado registró su mayor retroceso demográfico desde 2021, mientras Los Ángeles concentró parte del descenso y sectores clave enfrentan menor disponibilidad laboral",
+   "fecha": "2026-12-24T20:16:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/autoridades-tarijenas-exhortan-celebrar-navidad-unidad-empatia_1798143316",
+   "titulo": "Autoridades tarijeñas exhortan a celebrar la Navidad en unidad y empatía",
+   "resumen": "\"La Navidad siempre va a ser la búsqueda de la felicidad. Una vez más hoy deseo que todos pasemos una fiesta en familia con felicidad, amor y por supuesto en unidad de nuestra amada ciudad\", enfatizó el burgomaestre de Tarija",
+   "fecha": "2026-12-24T20:15:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/potosi-aprehenden-cinco-personas-recuperan-89-sacos-mineral-robado-potosi_1798142654",
+   "titulo": "En Potosí aprehenden a cinco personas y recuperan 89 sacos de mineral robado en Potosí",
+   "resumen": "La Felcc investiga un robo agravado ocurrido en instalaciones de la Empresa Minera Argenta. En un operativo, la Policía secuestró el mineral concentrado, una vagoneta y cuatro celulares",
+   "fecha": "2026-12-24T20:04:14+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/estamos-aislados-riada-deja-incomunicados-a-pobladores-de-luriacani-tras-destruir-dos-caminos-en-sorata-CC25720705",
    "titulo": "“Estamos aislados”: Riada deja incomunicados a pobladores de Luriacani tras destruir dos caminos en Sorata",
    "resumen": "Luriacani es una comunidad ubicada en el municipio de Sorata, provincia Larecaja, al norte del departamento de La Paz. La riada destruyó el puente de acceso ...",
    "fecha": "2026-12-24T19:49:33.120196+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/refuerzan-busqueda-productora-arroz-secuestrada-montero_1798141506",
+   "titulo": "Refuerzan la búsqueda de una productora de arroz secuestrada en Montero",
+   "resumen": "La mujer, de aproximadamente 50 años, fue llevada por encapuchados armados la noche del martes. La Fiscalía confirmó que ya tomó declaraciones a testigos y busca dar con su paradero y rescatarla con vida",
+   "fecha": "2026-12-24T19:45:06+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-joven-que-viajaba-a-casa-por-navidad-murio-tras-recibir-disparos-de-un-agente-de-policia-en-oregon/",
@@ -34,6 +125,13 @@
    "resumen": "Un magistrado federal rechazó solicitud defensiva; familiares esperan avances procesales tras hallazgo corporal, mientras fiscales preparan argumentos ante eventual condena capital, según documentos judiciales, si jurado determina culpabilidad",
    "fecha": "2026-12-24T19:33:21+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/vas-usar-pirotecnia-navidad-bomberos-alertan-riesgos-pirotecnia_1798140705",
+   "titulo": "¿Vas a usar pirotecnia en Navidad? Bomberos alertan sobre los riesgos de la pirotecnia",
+   "resumen": "Bomberos emitieron recomendaciones para el uso responsable de pirotecnia durante las fiestas de fin de año y remarcaron que estos artefactos no solo ponen en riesgo a los niños, sino que también afectan a los animales por los fuertes estruendos.",
+   "fecha": "2026-12-24T19:31:45+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/la-gobernacion-crucena-cambia-su-imagen-institucional-y-se-denomina-gobierno-de-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=la-gobernacion-crucena-cambia-su-imagen-institucional-y-se-denomina-gobierno-de-santa-cruz",
@@ -187,6 +285,13 @@
    "titulo": "Río de Janeiro 'arde' en plena Navidad con ola de calor cinco grados más alta de lo normal",
    "resumen": "Más de 106 millones de brasileños permanecen bajo alerta roja por temperaturas extremas que podrían superar los 40 °C hasta fin de año. En Río de Janeiro, el calor ya comienza a saturar los servicios de salud y obligó a habilitar espacios públicos para refrescarse.",
    "fecha": "2026-12-24T18:15:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/espectaculares-imagenes-ultima-superluna-2026-ilumino-cielo-nocturno-todo-mundo_1798134763",
+   "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+   "resumen": "La luna llena de diciembre, también conocida como la Luna Fría, alcanzó su máxima plenitud en la madrugada del jueves en Reino Unido.",
+   "fecha": "2026-12-24T17:52:43+00:00",
    "medio": "El Deber"
   },
   {
@@ -362,6 +467,13 @@
    "titulo": "Henry Vaca vuelve a la carga y exige que se ejecute el fallo contra Oriente Petrolero",
    "resumen": "El futbolista presentó un nuevo memorial ante el Tribunal de Disciplina Deportiva de la FBF, en el que acusa al organismo de beneficiar al club refinero. Oriente debe pagar USD 15.000 y Bs 210.000 por una deuda pendiente, pero hasta ahora no cumplió con la resolución.",
    "fecha": "2026-12-24T16:43:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-servicios-municipales-fiestas-fin-ano_1798130214",
+   "titulo": "Garantizan la atención de servicios municipales en las fiestas de fin de año",
+   "resumen": "Desde la Alcaldía detallaron que el sistema municipal de salud, la flota de ambulancias, las cuadrillas de emergencia y el recojo de residuos sólidos mantendrán toda su capacidad operativa",
+   "fecha": "2026-12-24T16:36:54+00:00",
    "medio": "El Deber"
   },
   {
@@ -559,6 +671,13 @@
    "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – La Asamblea Legislativa Departamental de La Paz (ALDLP) declaró emergencia y duelo departamental por las muertes y afectaciones ocasionadas por las lluvias, riadas y sequias en diferentes municipios paceños. Además, la instancia legislativa dio curso a transferencias de recursos para la atención de las emergencias. “La […] La entrada Legislativo de La Paz declara emergencia y duelo por muertes y…",
    "fecha": "2026-12-24T15:47:55+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/detective-dumbledore-lugares-nunca-antes-vistos-hogwarts-sorpresas-trae-nueva-serie-harry-potter_1798127041",
+   "titulo": "El \"detective\" Dumbledore y lugares nunca antes vistos de Hogwarts: qué sorpresas trae la nueva serie de Harry Potter",
+   "resumen": "Los dos primeros episodios estarán disponibles para su reproducción en streaming en todo el mundo exactamente a la misma hora en HBO Max, a partir de las 08:00 (GMT) del día de Navidad.",
+   "fecha": "2026-12-24T15:44:01+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/liberan-a-inmigrantes-detenidos-en-el-centro-krome-de-miami-dade-tras-la-protesta-sos/",
@@ -3394,125 +3513,6 @@
    "resumen": "Dos vías legales con alcances muy distintos, condiciones estrictas y una advertencia clave sobre salidas del país que podría activar prohibiciones de reingreso para quienes acumularon presencia ilegal",
    "fecha": "2026-12-23T15:50:48+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/policia-colecta-datos-vehiculo-secuestraron-mujer-montero-continua-busqueda-victima_1798040872",
-   "titulo": "La Policía colecta datos del vehículo utilizado en secuestro de una mujer en Montero",
-   "resumen": "El supuesto secuestro se registró la noche del martes, en la localidad de Guabirá, municipio de Montero. Cuatro sujetos armados y encapuchados fueron captados por cámaras cometiendo el hecho",
-   "fecha": "2026-12-23T15:47:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-indice-de-inflacion-preferido-por-la-reserva-federal-alcanzo-el-38-en-noviembre-su-nivel-mas-alto-en-tres-anos/",
-   "titulo": "El índice de inflación preferido por la Reserva Federal alcanzó el 3,8% en noviembre, su nivel más alto en tres años",
-   "resumen": "Los aranceles, la tensión en Medio Oriente y el auge de la inteligencia artificial sostienen una escalada de precios que acumula más del 30% desde antes de la pandemia",
-   "fecha": "2026-12-23T15:44:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/son-horas-dificiles-granizos-riadas-azotan-cinco-municipios-dejan-700",
-   "titulo": "\"Son horas difíciles\": Granizos y riadas azotan a cinco municipios y dejan 700 familias damnificadas",
-   "resumen": "El gobernador de La Paz, Luis Revilla, informó este miércoles que hay al menos 700 familias damnificadas en cinco municipios por las lluvias, granizada e inundaciones que se suscitaron al norte del departamento de La Paz. \"Estamos viviendo horas difíciles en nuestro departamento, particularmente en el norte de La Paz (...) Estamos hablando de cerca de 700 familias que han quedado damnificadas de distinta manera\", afirmó la autoridad en…",
-   "fecha": "2026-12-23T15:40:29+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/jefes-eln-estarian-buscando-refugiarse-nicaragua-presion-estados-unidos-cuba-venezuela/202612231139511000893.html",
-   "titulo": "Jefes del ELN estarían buscando refugiarse en Nicaragua tras presión de Estados Unidos sobre Cuba y Venezuela",
-   "resumen": "La administración de Abelardo de la Espriella reforzó la búsqueda de los jefes guerrilleros con mayor influencia, mientras procura establecer la ubicación de quienes permanecen o habrían permanecido fuera de Colombia.",
-   "fecha": "2026-12-23T15:39:51+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/blanco-asegura-proyecto-ley-hidrocarburos-esta-listo-envio-asamblea_1798040356",
-   "titulo": "Blanco asegura que el proyecto de Ley de Hidrocarburos está listo para su envío a la Asamblea",
-   "resumen": "Desde YPFB señalaron que, con una nueva Ley de Hidrocarburos, como condición para atraer inversiones, la estatal concentrará sus esfuerzos en la exploración para recuperar las reservas de gas natural",
-   "fecha": "2026-12-23T15:39:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/abc-lanza-licitacion-por-bs-199-millones-para-el-estudio-de-preinversion-del-corredor-caranavi-quiquibey/",
-   "titulo": "ABC lanza licitación por Bs 19,9 millones para el estudio de preinversión del Corredor Caranavi – Quiquibey",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) lanzó la Licitación Pública Internacional (LPI) 010/2026-OFC para el Estudio de Diseño Técnico de Preinversión “Rehabilitación Corredor Oeste – Norte, tramo Caranavi – Quiquibey”, en el departamento de La Paz, con un presupuesto referencial de más de Bs 19,9 millones. […] La entrada ABC lanza licitación por Bs 19,9 millones para el estudio de preinversión…",
-   "fecha": "2026-12-23T15:38:55+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/frenan-salida-brasileno-palmasola-descubrir-usaba-dos-identidades_1798040228",
-   "titulo": "Frenan la salida de un brasileño de Palmasola tras descubrir que usaba dos identidades",
-   "resumen": "El extranjero tenía un mandamiento de libertad y estaba a punto de abandonar el penal. El gobernador del recinto confirmó que será entregado a la Felcc para esclarecer el caso.",
-   "fecha": "2026-12-23T15:37:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-revoco-las-visas-de-9-latinoamericanos-acusados-de-colaborar-con-china-contra-intereses-de-washington/",
-   "titulo": "Estados Unidos revocó las visas de 9 latinoamericanos acusados de colaborar con China contra intereses de Washington",
-   "resumen": "El Departamento de Estado identificó a exfuncionarios y ejecutivos de cuatro naciones del Caribe y Centroamérica como promotores de los intereses del Partido Comunista chino en sectores estratégicos como infraestructura, telecomunicaciones y energía",
-   "fecha": "2026-12-23T15:36:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-servicio-postal-de-estados-unidos-confirmo-un-ciberataque-tras-la-denuncia-de-un-grupo-extorsionador-por-el-robo-de-datos/",
-   "titulo": "El Servicio Postal de Estados Unidos confirmó un ciberataque tras la denuncia de un grupo extorsionador por el robo de datos",
-   "resumen": "La agencia federal activó sus protocolos de respuesta tras detectar actividad sospechosa y aseguró que el incidente fue contenido, mientras analiza el reclamo de robo de información atribuido a The Cabal",
-   "fecha": "2026-12-23T15:34:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/meses-paralizacion-inauguran-pavimento-barrio-san-jose-chiquitos_1798040002",
-   "titulo": "Tras meses de paralización, inauguran pavimento en un barrio de San José de Chiquitos",
-   "resumen": "La obra comprende más de 200 metros lineales en Villa 13 de Mayo y requirió una inversión adicional de Bs 130.000 para su conclusión.",
-   "fecha": "2026-12-23T15:33:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/sorata-defensa-preve-rescatar-este-miercoles-a-los-trabajadores-mineros-atrapados/",
-   "titulo": "Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Defensa, Ernesto Justiniano, prevé rescatar este mismo miércoles a los 30 trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, del departamento de La Paz, tras las riadas provocadas por las intensas lluvias. “Acabamos de hablar personalmente con […] La entrada Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados se publicó…",
-   "fecha": "2026-12-23T15:29:58+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/lula-termina-tercer-mandato-47-aprobacion-45-rechazo_1798039792",
-   "titulo": "Lula termina su tercer mandato con un 47 % de aprobación y un 45 % de rechazo",
-   "resumen": "La diferencia se redujo de cuatro a dos puntos con respecto al sondeo de noviembre, cuando la popularidad de Lula era del 48 % y el 44 % desaprobaba su administración.",
-   "fecha": "2026-12-23T15:29:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/bolivia-llega-a-90-casos-de-feminicidios-a-pocos-dias-de-cerrar-el-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bolivia-llega-a-90-casos-de-feminicidios-a-pocos-dias-de-cerrar-el-2026",
-   "titulo": "Bolivia llega a 90 casos de feminicidios a pocos días de cerrar el 2026",
-   "resumen": "A poco más de una semana de terminar el 2026, Bolivia llegó a 90 casos de feminicidios a nivel nacional. El reporte de la Fiscalía General del Estado da cuenta… The post Bolivia llega a 90 casos de feminicidios a pocos días de cerrar el 2026 first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T15:27:22+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/nuevos-datos-demuestran-como-la-ia-esta-ayudando-a-los-conductores-a-pasar-menos-tiempo-en-los-semaforos-en-rojo/",
-   "titulo": "Nuevos datos demuestran cómo la IA está ayudando a los conductores a pasar menos tiempo en los semáforos en rojo",
-   "resumen": "El proyecto Green Light de Google analiza patrones de tráfico en Google Maps y recomienda ajustes en los semáforos para reducir detenciones, consumo de combustible y emisiones en las ciudades",
-   "fecha": "2026-12-23T15:25:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/navidad-estos-horarios-misas-santa-cruz-celebraciones-papa-leon-xiv_1798039418",
-   "titulo": "Navidad: estos son los horarios de las misas en Santa Cruz y las celebraciones del papa León XIV",
-   "resumen": "La Catedral Metropolitana cruceña celebrará la Misa de Gallo a las 20:00 de este jueves, mientras que el pontífice celebrará la Nochebuena en el Vaticano a las 17:00, hora boliviana.",
-   "fecha": "2026-12-23T15:23:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/costos-ocultos-temas-emergentes-y-caminos-de-transicion-hacia-la-sostenibilidad-repris/",
-   "titulo": "COSTOS OCULTOS: TEMAS EMERGENTES Y CAMINOS DE TRANSICIÓN HACIA LA SOSTENIBILIDAD (REPRÍS)",
-   "resumen": "COSTOS OCULTOS: TEMAS EMERGENTES Y CAMINOS DE TRANSICIÓN HACIA LA SOSTENIBILIDAD (REPRÍS) Invitados: Marcelo Albornoz Castro, Director General CIPCA Juan Pablo Chumacero, Director de Tierra #OtroKanal #HablemosDelPaís #CIPCA #Tierra #Bolivia",
-   "fecha": "2026-12-23T15:19:53+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/paraguay-declara-catastrofe-climatica-efectos-nino_1798038995",
-   "titulo": "Paraguay declara la catástrofe climática por los efectos de El Niño",
-   "resumen": "\"No es muy alentador el pronóstico (de lluvias) para estos días, especialmente hasta fin de año, (y) en los primeros días de enero\", afirmó el mandatario, quien enfatizó que la \"situación es crítica\".",
-   "fecha": "2026-12-23T15:16:39+00:00",
-   "medio": "El Deber"
   }
  ]
 }
