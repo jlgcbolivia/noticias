@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T01:08:05.947393+00:00",
+ "actualizado": "2026-12-24T02:09:50.002795+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/hay-demasiado-lodo-ministro-justiniano-reporta-dificultades-para-recuperar-el-cuerpo-del-minero-fallecido-en-sorata-MA25709984",
+   "titulo": "“Hay demasiado lodo”: Ministro Justiniano reporta dificultades para recuperar el cuerpo del minero fallecido en Sorata",
+   "resumen": "El ministro de Defensa, Ernesto Justiniano, informó que la mina volvió a llenarse de agua y que la acumulación de lodo dificulta las labores para recuperar e...",
+   "fecha": "2026-12-24T02:09:50.002795+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/toda-la-mina-esta-llena-de-agua-y-habia-cero-visibilidad-el-relato-del-buzo-que-ingreso-al-centro-minero-de-sorata-EA25708268",
+   "titulo": "“Toda la mina está llena de agua y había cero visibilidad”: El relato del buzo que ingresó al centro minero de Sorata",
+   "resumen": "Uno de los buzos de rescate logró establecer contacto con los trabajadores atrapados en la mina San Lorenzo. Los mineros fueron rescatados la noche del miérc...",
+   "fecha": "2026-12-24T02:09:50.002795+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/doria-medina-la-gasolina-basura-fue-un-negociado-se-han-robado-us-10-millones-me-parece-encubrimiento-BJ25682298",
+   "titulo": "Doria Medina: “La gasolina basura fue un negociado, se han robado $us 10 millones; me parece encubrimiento”",
+   "resumen": "Doria Medina cuestionó que hasta ahora no se haya identificado ni investigado a los responsables directos de la importación de gasolina de mala calidad y den...",
+   "fecha": "2026-12-24T02:09:50.002795+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/rusia-y-ucrania-iniciaron-una-tregua-de-48-horas-por-navidad-DB25710627",
+   "titulo": "Rusia y Ucrania iniciaron una tregua de 48 horas por Navidad",
+   "resumen": "Se trata de la primera tregua de las tres acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inici...",
+   "fecha": "2026-12-24T02:09:50.002795+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/gobierno-confirma-un-minero-fallecido-y-reporta-dificultades-para-recuperar-su-cuerpo",
+   "titulo": "Gobierno confirma un minero fallecido y reporta dificultades para recuperar su cuerpo",
+   "resumen": "El Gobierno confirmó el fallecimiento de uno de los mineros que quedó atrapado en la mina San Lorenzo, en el municipio de Sorata, La Paz, y reportó dificultades para recuperar su cuerpo debido a la acumulación de agua y lodo en el yacimiento. “Nos confirman también el fallecimiento de uno de los mineros, ocurrido al inicio de esta emergencia. Lamentamos profundamente esta pérdida y acompañamos a su familia en este difícil momento”, informó el…",
+   "fecha": "2026-12-24T02:06:29+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/gobernacion-de-la-paz-evalua-declarar-alerta-departamental-para-movilizar-mas-recursos-por-desastres/",
+   "titulo": "Gobernación de La Paz evalúa declarar alerta departamental para movilizar más recursos por desastres",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El gobernador de La Paz, Luis Revilla, informó este miércoles que evalúa declarar alerta departamental ante las afectaciones provocadas por las lluvias en distintos municipios del departamento, con el objetivo de movilizar recursos adicionales para la atención a las familias damnificadas y prevenir mayores riesgos. “Estamos […] La entrada Gobernación de La Paz evalúa declarar alerta departamental para…",
+   "fecha": "2026-12-24T01:54:40+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/alcaldia-de-la-paz-avanza-en-conversion-a-gnv-de-los-pumakataris-y-estudia-nuevas-rutas-a-el-alto/",
+   "titulo": "Alcaldía de La Paz avanza en conversión a GNV de los PumaKataris y estudia nuevas rutas a El Alto",
+   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Gobierno Autónomo Municipal de La Paz (GAMLP) informó este miércoles que avanza en la optimización de su sistema de transporte con el proceso de conversión a Gas Natural Vehicular (GNV) de los buses PumaKatari y analiza ampliar la cobertura del servicio con nuevas rutas hacia […] La entrada Alcaldía de La Paz avanza en conversión a GNV de los PumaKataris y estudia nuevas rutas a El Alto se publicó…",
+   "fecha": "2026-12-24T01:49:36+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/futbol/temporada-2027-comenzara-torneo-grupos-dara-dos-premios-libertadores_1798076913",
+   "titulo": "La temporada 2027 comenzará con el torneo de grupos y dará dos premios a la Libertadores",
+   "resumen": "",
+   "fecha": "2026-12-24T01:48:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/evo-dice-que-el-pueblo-paso-de-la-resistencia-a-la-rebelion-y-el-siguiente-paso-es-la-revolucion-democratica/?utm_source=rss&utm_medium=rss&utm_campaign=evo-dice-que-el-pueblo-paso-de-la-resistencia-a-la-rebelion-y-el-siguiente-paso-es-la-revolucion-democratica",
+   "titulo": "Evo dice que el “pueblo” pasó de la “resistencia a la rebelión” y el siguiente paso es la “revolución democrática”",
+   "resumen": "El expresidente del Estado, Evo Morales, afirmó este miércoles que el “pueblo” ya pasó de la “resistencia a la rebelión” y advirtió que ahora sigue la “revolución democrática”. En un… The post Evo dice que el “pueblo” pasó de la “resistencia a la rebelión” y el siguiente paso es la “revolución democrática” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T01:33:46+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/viceministros-visitan-el-departamento-de-justicia-de-eeuu-para-consolidar-cooperacion-bilateral/",
+   "titulo": "Viceministros visitan el Departamento de Justicia de EEUU para consolidar cooperación bilateral",
+   "resumen": "Estados Unidos, 23 de diciembre de 2026 (ABI). – Dos viceministros de Gobierno llegaron a los Estados Unidos para visitar el Departamento de Justicia con el objetivo de consolidar acuerdos de cooperación bilateral para combatir el crimen organizado transnacional. Los viceministros de Régimen Interior, Fortalecimiento y Transparencia Policial, Peter Maldonado y de Lucha Integral Contra […] La entrada Viceministros visitan el Departamento de…",
+   "fecha": "2026-12-24T01:24:54+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/rescatan-mineros-atrapados-sorata-reportan-fallecido/202612232119201000928.html",
+   "titulo": "Rescatan a los mineros atrapados en Sorata y reportan un fallecido",
+   "resumen": "Los equipos de rescate evacuaron a los trabajadores de San Lorenzo de Luriacani, tras la riada que inundó el yacimiento. El ministro de Defensa reportó un fallecido y señaló que se trabaja en la recuperación del cuerpo, mientras se verifica si lograron salir 25 o 26 mineros.",
+   "fecha": "2026-12-24T01:19:20+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/rescatan-con-vida-a-al-menos-25-mineros-atrapados-en-sorata-confirman-un-muerto-EA25708387",
    "titulo": "Rescatan con vida a al menos 25 mineros atrapados en Sorata; confirman un muerto",
@@ -69,6 +146,27 @@
    "resumen": "Racing Club anunció este miércoles a Guillermo Barros Schelotto como su nuevo director técnico hasta diciembre de 2028, con el objetivo de cambiar el aire tras un 2026 difícil para el equipo de Avellaneda. El nuevo DT encabezará un cuerpo técnico con su hermano Gustavo Barros Schelotto y Federico In...",
    "fecha": "2026-12-24T01:08:05.947393+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/eeuu-promueve-deportaciones-cancion-grupo-mexicano-tucanes-tijuana_1798074341",
+   "titulo": "EEUU promueve las deportaciones con una canción del grupo mexicano Los Tucanes de Tijuana",
+   "resumen": "El video, publicado en las redes sociales del ICE, muestra extractos de un videoclip del grupo mexicano, imágenes de migrantes en vuelos de deportación y un texto que dice '3.000 dólares + vuelo gratis' con el dibujo de un sombrero y los colores de la bandera de México, verde, blanco y rojo",
+   "fecha": "2026-12-24T01:05:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobernacion-cambia-imagen-institucional-denomina-gobierno-santa-cruz_1798074300",
+   "titulo": "La Gobernación cambia su imagen institucional y se denomina “Gobierno de Santa Cruz”",
+   "resumen": "El nuevo logotipo incorpora el escudo cruceño y adopta la denominación de “Gobierno de Santa Cruz”",
+   "fecha": "2026-12-24T01:05:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/buque-hospital-ee-uu-partira-mision-humanitaria-cinco-paises-latinoamericanos_1798074142",
+   "titulo": "Un buque hospital de EE.UU. partirá a misión humanitaria en cinco países latinoamericanos",
+   "resumen": "El despliegue, denominado 'Promesa Continua 2027', se desarrollará en el área de operaciones del Comando Sur de Estados Unidos (Southcom) y constituye la decimoséptima misión de este tipo en la región desde 2007 y la novena a bordo del USNS Comfort, según informó ese organismo militar",
+   "fecha": "2026-12-24T01:02:22+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/lima-registra-records-temperaturas-maximas-diciembre-efecto-nino_1798073992",
@@ -181,6 +279,13 @@
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– Poco después de conocer que los mineros estaban siendo rescatados con vida de la mina San Lorenzo de Luriacani, ubicada en el municipio de Sorata, de La Paz, el presidente Rodrigo Paz expresó su alegría y esperanza por la noticia. “La emoción es inmensa. El ministro de […] La entrada “La emoción es inmensa”: Paz celebra el exitoso rescate de mineros en Sorata se publicó primero en ABI .",
    "fecha": "2026-12-24T00:27:18+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/catastrofe-ambiental-precedentes-chile-dimension-crisis-vertido-metales-rio-mapocho_1798071710",
+   "titulo": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
+   "resumen": "Durante décadas, Santiago de Chile le dio la espalda al río Mapocho, aunque le debía -para empezar- su existencia",
+   "fecha": "2026-12-24T00:21:50+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/reparan-pavimento-6to-7mo-anillo-cambodromo-piden-precaucion-conductores_1798071275",
@@ -3408,111 +3513,6 @@
    "resumen": "El Nasdaq perdió un 1,1% y el S&P 500 cedió un 0,4%, al interrumpir sus rachas positivas luego de que la Cámara baja avalara la iniciativa dirigida contra China en Washington",
    "fecha": "2026-12-22T21:40:52+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/justicia-falla-favor-san-jose-ordena-restablecer-bs-70-pasaje-interprovincial_1797975435",
-   "titulo": "La justicia falla a favor de San José y ordena restablecer en Bs 70 el pasaje interprovincial",
-   "resumen": "El conflicto por el incremento unilateral del pasaje de Bs 70 a Bs 90 escaló en pocas semanas desde el anuncio sindical y la suspensión de salidas en la Terminal Diego de Mendoza hasta la intervención municipal y el pulso legal",
-   "fecha": "2026-12-22T21:37:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/la-paz-alcaldia-busca-poner-publicidad-en-los-pumakatari-y-las-paradas-para-no-subir-la-tarifa-de-los-buses-municipales/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-alcaldia-busca-poner-publicidad-en-los-pumakatari-y-las-paradas-para-no-subir-la-tarifa-de-los-buses-municipales",
-   "titulo": "La Paz: Alcaldía busca poner publicidad en los Pumakatari y las paradas para no subir la tarifa de los buses municipales",
-   "resumen": "El alcalde de La Paz, César Dockweiler, informó que, por el momento, se descarta subir la tarifa de los pasajes de los buses Pumakatari y Chikititi y anunció que se… The post La Paz: Alcaldía busca poner publicidad en los Pumakatari y las paradas para no subir la tarifa de los buses municipales first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-22T21:37:15+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/una-nueva-norma-restringe-cuatro-creditos-fiscales-reembolsables-para-determinados-inmigrantes-en-estados-unidos/",
-   "titulo": "Una nueva norma restringe los reembolsos de cuatro créditos fiscales para determinados inmigrantes en Estados Unidos",
-   "resumen": "El Departamento del Tesoro y el Servicio de Impuestos Internos (IRS) aplicarán la disposición al ejercicio 2026, por lo que los contribuyentes alcanzados podrían observar modificaciones en las devoluciones al presentar sus declaraciones tributarias durante 2027",
-   "fecha": "2026-12-22T21:33:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/menos-48-muertos-dos-deslizamientos-tierra-menos-semana-fuertes-lluvias-peru_1797974994",
-   "titulo": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
-   "resumen": "Al menos 23 personas murieron y decenas resultaron heridas después de que un deslizamiento de tierra sepultara varios vehículos en una carretera de la región montañosa de los Andes peruanos la noche de este lunes, según informó un funcionario del gobierno",
-   "fecha": "2026-12-22T21:29:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/intendencia-municipal-certificara-puestos-de-venta-de-carne-de-cerdo-y-anuncia-controles/",
-   "titulo": "Intendencia Municipal certificará puestos de venta de carne de cerdo y anuncia controles",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz, a través de la Unidad de Intendencia Municipal, informó este lunes que impulsa la certificación de puestos de venta y establecimientos dedicados a la comercialización de carne de cerdo, con el objetivo de garantizar su inocuidad para proteger la salud […] La entrada Intendencia Municipal certificará puestos de venta de carne de cerdo y anuncia controles se publicó…",
-   "fecha": "2026-12-22T21:28:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/inicia-plan-pavimentacion-san-jose-chiquitos_1797974887",
-   "titulo": "Se inicia el plan de pavimentación en San José de Chiquitos",
-   "resumen": "El proyecto, que fue adjudicado a la empresa Codas y Asociados, cuenta con un plazo de ejecución de 120 días calendario a partir de la firma, aunque los cortes iniciales ya comenzaron en el entorno de la Escuela de Música (Orquesta Municipal) y el Centro San Francisco de Asís",
-   "fecha": "2026-12-22T21:28:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/alcalde-de-sorata-confirma-dos-fallecidos-y-mas-de-30-mineros-atrapados-tras-riada/",
-   "titulo": "Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada",
-   "resumen": "La Paz, 22 de diciembre de 2026 (ABI).– El alcalde de Sorata, Eustaquio Huayta, informó este martes que una riada en la región dejó dos personas fallecidas en la comunidad Joya y al menos 36 cooperativistas mineros atrapados tras un derrumbe en la comunidad de San Lorenzo de Luriacani. “Hay dos fallecidos y están buscando […] La entrada Alcalde de Sorata confirma dos fallecidos y más de 30 mineros atrapados tras riada se publicó primero en ABI .",
-   "fecha": "2026-12-22T21:24:17+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/registran-seis-fallecidos-y-m%C3%A1s-de-450-familias-afectadas-por-las-riadas",
-   "titulo": "Registran seis fallecidos y más de 450 familias afectadas por las riadas",
-   "resumen": "Seis personas fallecidas, más de 450 familias afectadas, además de personas desaparecidas,es el saldo preliminar de las inundaciones y riadas que golpean a municipios del norte del departamento de La Paz, principalmente Tipuani, Mapiri y Sorata, informaron autoridades este martes. El viceministro de Defensa Civil, Roberto Rivero, precisó que, además de las víctimas fatales, 10 familias fueron evacuadas en Mapiri y se reportó la afectación de al…",
-   "fecha": "2026-12-22T21:19:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/modulo-fronterizo-extrema-san-lorenzo-impulsara-el-comercio-y-facilitara-operaciones-aduaneras-entre-bolivia-y-peru/",
-   "titulo": "Módulo fronterizo Extrema–San Lorenzo impulsará el comercio y facilitará operaciones aduaneras entre Bolivia y Perú",
-   "resumen": "Pando, 22 de diciembre de 2026 (ABI). – La facilitación del comercio, la simplificación de los trámites aduaneros y la generación de nuevas oportunidades económicas para las poblaciones fronterizas son algunos de los principales beneficios que traerá la puesta en funcionamiento del Módulo Temporal Fronterizo (MTF) Extrema–San Lorenzo. “La habilitación de este Módulo Temporal Fronterizo […] La entrada Módulo fronterizo Extrema–San Lorenzo…",
-   "fecha": "2026-12-22T21:19:24+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/ford-enfrenta-demandas-en-un-tribunal-federal-por-la-muerte-de-dos-universitarios-intoxicados-en-un-bronco-sport/",
-   "titulo": "Ford enfrenta demandas en un tribunal federal por la muerte de dos universitarios intoxicados en un Bronco Sport",
-   "resumen": "Las familias acusan a la automotriz de conocer el defecto del convertidor catalítico desde 2023 sin advertir a los propietarios; la empresa ya suma al menos siete acciones legales por el retiro masivo de diciembre",
-   "fecha": "2026-12-22T21:07:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/tiempo-intervencion-var-redujo-cerca-40-fbf_1797973640",
-   "titulo": "El tiempo de intervención del VAR se redujo cerca de un 40%, según la FBF",
-   "resumen": "El organismo federativo presentó un balance de las últimas cinco temporadas y reportó 48 errores no corregidos durante 2026.",
-   "fecha": "2026-12-22T21:07:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/22/trump-anuncio-la-compra-de-la-sede-de-la-cruz-roja-en-washington-para-ampliar-la-casa-blanca/",
-   "titulo": "Trump anunció la compra de la sede de la Cruz Roja en Washington para ampliar la Casa Blanca",
-   "resumen": "El contrato incorpora al complejo de la Casa Blanca un predio de tres edificios frente a la residencia presidencial, cuya transferencia fue confirmada por la Administración de Servicios Generales y cerrará en 90 días",
-   "fecha": "2026-12-22T21:05:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/chuquisaca-indemnizan-bs-4-4-millones-productores-afectados-fenomenos-climaticos_1797973004",
-   "titulo": "Chuquisaca: indemnizan con Bs 4,4 millones a productores afectados por los fenómenos climáticos",
-   "resumen": "La entrega de las compensaciones contó con la participación del viceministro de Desarrollo Agropecuario y Agroforestal, Karel Rivero, y del director general ejecutivo del INSA, Juan Pablo Coimbra",
-   "fecha": "2026-12-22T20:56:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/54-2-cigarrillos-decomisados-haber-ingresado-contrabando-provienen-paraguay_1797972844",
-   "titulo": "El 54,2% de los cigarrillos decomisados por haber ingresado por contrabando provienen de Paraguay",
-   "resumen": "La Aduana Nacional incautó más de 14,5 millones de unidades entre enero y octubre de 2026. Las mercancías ingresan principalmente por rutas secundarias de la frontera sur y son trasladadas en vehículos particulares y de transporte público.",
-   "fecha": "2026-12-22T20:54:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fijan-para-este-miercoles-la-audiencia-cautelar-de-gutierrez-el-caso-retorna-al-juzgado-sexto-segun-abogado-IG25675409",
-   "titulo": "Fijan para este miércoles la audiencia cautelar de Gutiérrez: el caso retorna al Juzgado Sexto, según abogado",
-   "resumen": "Después de que cinco jueces se excusaran, el abogado Jerjes Justiniano señaló que se declaró ilegal la excusa del primer juez, quien convocó a audiencia para...",
-   "fecha": "2026-12-22T20:52:05.486317+00:00",
-   "medio": "Unitel"
   }
  ]
 }
