@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:44:51.304614+00:00",
+ "actualizado": "2026-12-24T22:50:01.395254+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,146 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/subsecretario-de-estado-de-eeuu-se-refiere-al-rescate-de-mineros-en-bolivia-DC25724304",
+   "titulo": "Subsecretario de Estado de EEUU se refiere al rescate de mineros en Bolivia",
+   "resumen": "“Fue una operación especialmente complicada porque las fuertes lluvias habían destruido puentes y carreteras en la zona”, dijo Christopher Landau, a tiempo d...",
+   "fecha": "2026-12-24T22:50:01.395254+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/el-alto-muere-hombre-golpeado-tras-ser-acusado-de-abusar-de-una-nina-de-cuatro-anos-KC25722855",
+   "titulo": "El Alto: Muere hombre golpeado tras ser acusado de abusar de una niña de cuatro años",
+   "resumen": "El hombre permaneció varios días internado debido a las lesiones que sufrió tras ser agredido por varias personas. La Defensoría de la Niñez y Adolescencia c...",
+   "fecha": "2026-12-24T22:50:01.395254+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/ataque-armado-a-comerciantes-de-castana-en-pando-deja-un-muerto-y-tres-heridos-DC25723462",
+   "titulo": "Ataque armado a comerciantes de castaña en Pando deja un muerto y tres heridos",
+   "resumen": "Las personas heridas fueron trasladadas a un centro de salud, donde reciben atención médica",
+   "fecha": "2026-12-24T22:50:01.395254+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/sale-a-la-luz-un-video-del-robo-a-la-casa-del-novio-de-la-boda-del-ano-FC25722142",
+   "titulo": "Sale a la luz un video del robo a la casa del novio de la ‘boda del año’",
+   "resumen": "El robo ocurrió la noche del sábado mientras que los novios, Maguiver Choque Serrano y María Sullca Mamani, celebraban su boda que se viralizó y fue conocida...",
+   "fecha": "2026-12-24T22:50:01.395254+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/papa-leon-xiv-que-la-paz-de-la-navidad-se-difunda-en-todo-el-mundo-AC25724455",
+   "titulo": "Papa León XIV: “Que la paz de la Navidad se difunda en todo el mundo”",
+   "resumen": "León XIV ha inaugurado la Navidad, su segunda como Papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basí...",
+   "fecha": "2026-12-24T22:50:01.395254+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-decidira-en-las-proximas-semanas-si-es-necesaria-una-intervencion-militar-en-cuba-PC25723491",
+   "titulo": "Trump decidirá “en las próximas semanas” si es necesaria una intervención militar en Cuba",
+   "resumen": "Los rumores de una acción militar han aumentado a medida que se acerca el 3 de enero, fecha en que la oposición demócrata asumirá el control del Congreso y p...",
+   "fecha": "2026-12-24T22:50:01.395254+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/alto-hallan-cadaver-mujer-via-publica/202612241833591000971.html",
+   "titulo": "El Alto: Hallan el cadáver de una mujer en vía pública",
+   "resumen": "El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV) de El Alto, Wilson Méndez, informó que este miércoles 23 de diciembre se realizó el levantamiento legal del cadáver de una mujer que fue encontrada sin vida en la vía pública,...",
+   "fecha": "2026-12-24T22:33:59+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/papa-leon-xiv-esta-noche-santa-nos-recuerda-no-estamos-solos-senor-esta-nosotros_1798151504",
+   "titulo": "Papa León XIV: “Esta noche santa nos recuerda que ya no estamos solos. El Señor está con nosotros”",
+   "resumen": "En su homilía de la misa de Gallo, León XIV dijo que el nacimiento de Jesús representa una respuesta a las dificultades de la humanidad e invitó a construir esperanza y fraternidad.",
+   "fecha": "2026-12-24T22:31:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-nina-de-7-anos-sobrevivio-al-tiroteo-de-oregon-su-familia-ahora-lleva-a-juicio-a-la-madre-del-atacante/",
+   "titulo": "Una niña de 7 años sobrevivió al tiroteo de Oregón. Su familia ahora lleva a juicio a la madre del atacante",
+   "resumen": "La acción civil presentada esta semana reclama USD 100 millones a Shauntai Nickerson, quien entregó la escopeta a su hijo sin asegurarla y lo dejaba solo con acceso irrestricto a redes sociales violentas",
+   "fecha": "2026-12-24T22:28:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/television-estatal-china-retira-dune-parrilla-plena-polemica-dune-3_1798151127",
+   "titulo": "La televisión estatal china retira 'Dune' de su parrilla en plena polémica por 'Dune 3'",
+   "resumen": "El cambio se produce después de que numerosas salas de cine del país cancelaran el pasado fin de semana los pases anticipados de 'Dune: Parte tres' y de que la cuenta oficial de la película en la red social Weibo anunciara la suspensión del estreno de presentación en Pekín y de los actos promocionales con su director, el canadiense Denis Villeneuve.",
+   "fecha": "2026-12-24T22:25:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/presidente-paz-pide-familias-bolivianas-celebrar-navidad-fe-unidad/202612241823231000969.html",
+   "titulo": "Presidente Paz pide a las familias bolivianas celebrar la Navidad con fe y unidad",
+   "resumen": "En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz Pereira, expresó sus deseos de paz, cariño y esperanza e invitó a compartir esta fecha con los seres queridos, sin olvidar a...",
+   "fecha": "2026-12-24T22:23:23+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/dwayne-johnson-fue-divertido-conectar-lado-femenino-jumanji_1798150771",
+   "titulo": "Para Dwayne Johnson fue \"muy divertido\" conectar con su lado femenino en 'Jumanji'",
+   "resumen": "Johnson interpreta a varios personajes en esta entrega: su personaje en las anteriores películas, que es un avatar del videojuego de Jumanji llamado Dr. Smolder Bravestone; a Spencer, un joven que juega al videojuego y quien suele adquirir su avatar, y a su madre, Janice.",
+   "fecha": "2026-12-24T22:19:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/primera-dama-impulsa-ayuda-humanitaria-para-familias-afectadas-por-riadas-en-el-norte-de-la-paz/",
+   "titulo": "Primera Dama impulsa ayuda humanitaria para familias afectadas por riadas en el norte de La Paz",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – En medio de la emergencia que golpea al norte de La Paz, la primera dama del país, Bibi Urquidi, impulsa desde el Despacho de Gestión Social el envío de ayuda humanitaria para atender las necesidades más urgentes de las familias afectadas por las riadas. Su pronunciamiento […] La entrada Primera Dama impulsa ayuda humanitaria para familias afectadas por riadas en el norte de La Paz se publicó primero en…",
+   "fecha": "2026-12-24T22:16:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/lara-alerta-que-el-gobierno-busca-regular-las-redes-sociales-y-ve-intento-de-silenciar-la-libertad-de-expresion/?utm_source=rss&utm_medium=rss&utm_campaign=lara-alerta-que-el-gobierno-busca-regular-las-redes-sociales-y-ve-intento-de-silenciar-la-libertad-de-expresion",
+   "titulo": "Lara alerta que el Gobierno busca regular las redes sociales y ve intento de “silenciar la libertad de expresión”",
+   "resumen": "El vicepresidente del Estado, Edmand Lara, a través de un comunicado, alertó que el Gobierno y “legisladores afines” buscan regular las redes sociales en el país y alertó respecto a… The post Lara alerta que el Gobierno busca regular las redes sociales y ve intento de “silenciar la libertad de expresión” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T22:14:52+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/nasa-comparte-exclusiva-imagen-cumulo-estelar-arbol-navidad-visperas-fiestas_1798150486",
+   "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+   "resumen": "Esta formación cósmica está compuesta de gas y polvo interestelar en la región NGC 2264, también conocida como el Cúmulo Estelar del Árbol de Navidad, en la constelación de Monoceros o El Unicornio, que forma parte de la galaxia Vía Láctea.",
+   "fecha": "2026-12-24T22:14:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/liberaron-a-una-mujer-condenada-por-un-doble-asesinato-en-illinois-tras-la-orden-de-un-nuevo-juicio/",
+   "titulo": "Liberaron a una mujer condenada por un doble asesinato en Illinois tras la orden de un nuevo juicio",
+   "resumen": "Bethany McKee cumplió 14 años por la muerte de dos jóvenes de 22 en el caso de la calle Hickory, y su nuevo juicio seguía pendiente",
+   "fecha": "2026-12-24T22:11:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-agente-que-aplico-tres-descargas-de-taser-a-una-mujer-de-70-anos-no-habia-completado-su-certificacion-en-oklahoma/",
+   "titulo": "El agente que aplicó tres descargas de táser a una mujer de 70 años no había completado su certificación en Oklahoma",
+   "resumen": "El FBI investiga posibles infracciones federales en la detención de tránsito de Howe, que derivó en la suspensión de la fuerza local y la renuncia de sus cuatro miembros",
+   "fecha": "2026-12-24T22:09:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/singapur-llevara-a-juicio-a-megaspeed-la-empresa-vinculada-al-presunto-desvio-de-chips-de-nvidia-hacia-china/",
+   "titulo": "Singapur llevará a juicio a Megaspeed, la empresa vinculada al presunto desvío de chips de Nvidia hacia China",
+   "resumen": "La firma de computación en la nube comparecerá ante los tribunales de la ciudad-Estado el 28 de diciembre por dos cargos vinculados al manejo de fondos de presunto origen ilícito",
+   "fecha": "2026-12-24T22:05:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/la-paz-concejal-denuncia-que-la-alcaldia-incrementa-las-tarifas-de-parques-hasta-en-250/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-concejal-denuncia-que-la-alcaldia-incrementa-las-tarifas-de-parques-hasta-en-250",
+   "titulo": "La Paz: Concejal denuncia que la Alcaldía incrementa las tarifas de parques hasta en 250%",
+   "resumen": "El concejal de La Paz Fernando Ruiz Saldias denunció un incremento de los precios de distintos servicios en parques municipales durante la gestión del alcalde César Dockweiler y anunció que… The post La Paz: Concejal denuncia que la Alcaldía incrementa las tarifas de parques hasta en 250% first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T21:55:51+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/julio-cesar-baldivieso-dirigira-real-oruro-estos-refuerzos-2027_1798148814",
+   "titulo": "Julio César Baldivieso dirigirá a Real Oruro: estos son sus refuerzos para 2027",
+   "resumen": "El Rojo Carmesí confirmó diez incorporaciones, nueve renovaciones y mantiene negociaciones avanzadas con otros siete futbolistas. Conocé cómo se está conformando el plantel orureño.",
+   "fecha": "2026-12-24T21:46:54+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/rodrigo-paz-manda-un-mensaje-de-unidad-por-navidad-y-destaca-el-rescate-de-los-mineros-en-sorata-DC25722809",
    "titulo": "Rodrigo Paz manda un mensaje de unidad por Navidad y destaca el rescate de los mineros en Sorata",
@@ -76,6 +216,20 @@
    "resumen": "El Alto y Tarija registraron temperaturas máximas históricas este mes, al igual que la localidad de Tarapaya, en Potosí, debido al ascenso de temperaturas que se presenta desde hace dos semanas en gran parte del territorio nacional, informó Jaime...",
    "fecha": "2026-12-24T21:28:55+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/conoce-opciones-disfrutar-este-feriado-navidad_1798147628",
+   "titulo": "Conoce las opciones para disfrutar este feriado de Navidad",
+   "resumen": "Las propuestas van desde actividades al aire libre, hasta eventos culturales y recreativos. Algunas tienen acceso gratuito y otras un precio módico por persona.",
+   "fecha": "2026-12-24T21:27:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/quiero-desearles-mayor-esperanzas-bolivia-este-unida-mensaje-navideno-rodrigo-paz_1798147548",
+   "titulo": "\"Quiero desearles la mayor de las esperanzas y una Bolivia que esté unida\": el mensaje navideño de Rodrigo Paz",
+   "resumen": "El presidente de Bolivia habló del dolor por las pérdidas humanas en La Paz, pero también destacó la fe y el trabajo conjunto que permitió salvar 26 vidas.",
+   "fecha": "2026-12-24T21:25:48+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/papa-leon-celebra-misa-nochebuena-verlo-bolivia_1798147151",
@@ -3358,160 +3512,6 @@
    "titulo": "Gobierno anuncia que los recursos para las autonomías subirán un 35% en 2027",
    "resumen": "El mandatario cifró en más de 26.000 millones de bolivianos los recursos proyectados para las regiones y universidades. También anunció que el proyecto de ley para transferir el control del RAU a las gobernaciones será tratado en enero.",
    "fecha": "2026-12-23T17:00:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/incautan-en-argentina-mas-de-400-kilos-de-cocaina-en-una-aeronave-proveniente-de-bolivia-hay-cinco-detenidos-CI25696613",
-   "titulo": "Incautan en Argentina más de 400 kilos de cocaína en una aeronave proveniente de Bolivia; hay cinco detenidos",
-   "resumen": "Tres ciudadanos argentinos y dos bolivianos fueron capturados por la Policía durante un operativo en una localidad de Córdoba",
-   "fecha": "2026-12-23T16:56:18.418109+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sospechoso-del-feminicidio-de-giovanna-sigue-profugo-y-la-policia-esta-movilizada-HI25696045",
-   "titulo": "Sospechoso del feminicidio de Giovanna sigue prófugo y la Policía está movilizada",
-   "resumen": "La mujer de 31 años fue encontrada sin vida cerca de un garaje en el trópico de Cochabamba, mientras que su pareja aún no ha sido localizada",
-   "fecha": "2026-12-23T16:56:18.418109+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/compras-carne-cerdo-navidad-esto-debes-revisar-antes-llevarla-casa_1798044736",
-   "titulo": "¿Compras carne de cerdo para Navidad? Esto debes revisar antes de llevarla a casa",
-   "resumen": "La Alcaldía de la capital cruceña intensificó los controles en la Nueva Ramada para verificar el sello sanitario, la procedencia y la conservación de la carne.",
-   "fecha": "2026-12-23T16:52:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-hace-referencia-al-caso-zuniga-y-advierte-que-hoy-se-busca-dar-golpes-a-traves-de-las-redes-sociales/?utm_source=rss&utm_medium=rss&utm_campaign=paz-hace-referencia-al-caso-zuniga-y-advierte-que-hoy-se-busca-dar-golpes-a-traves-de-las-redes-sociales",
-   "titulo": "Paz hace referencia al caso Zúñiga y advierte que hoy se busca dar “golpes” a través de las redes sociales",
-   "resumen": "El presidente del Estado, Rodrigo Paz, alertó este miércoles que se busca dar “golpes” a la democracia y “desequilibrar” a su Gobierno a través de las redes sociales. En un… The post Paz hace referencia al caso Zúñiga y advierte que hoy se busca dar “golpes” a través de las redes sociales first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T16:50:52+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/million-dollar-baby-otras-5-peliculas-emblematicas-clint-eastwood_1798044569",
-   "titulo": "\"Million Dollar Baby\" y otras 5 películas emblemáticas de Clint Eastwood",
-   "resumen": "Con la muerte de Clint Eastwood, este martes, a los 96 años, la industria del cine ha perdido a una de sus grandes figuras",
-   "fecha": "2026-12-23T16:49:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/consejo-division-profesional-reunira-este-miercoles-forma-virtual_1798044378",
-   "titulo": "El Consejo de la División Profesional se reunirá este miércoles de forma virtual",
-   "resumen": "La reunión fue convocada para las 19:00 y tendrá como principal objetivo analizar y definir el formato de los torneos del fútbol boliviano para la temporada 2027. También se abordarán los espacios de trabajo de la selección boliviana y una posible modificación en el sistema de ascensos y descensos.",
-   "fecha": "2026-12-23T16:46:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-suma-gilbert-alvarez-temporada-2027_1798044059",
-   "titulo": "Blooming suma a Gilbert Álvarez para la temporada 2027",
-   "resumen": "El delantero estampó su firma este miércoles por la mañana y se convirtió en nuevo refuerzo de la Academia cruceña para la temporada 2027. Llega procedente de Independiente, después de haber vestido la camiseta de Oriente Petrolero",
-   "fecha": "2026-12-23T16:40:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicado_1798043244",
-   "titulo": "COMUNICADO",
-   "resumen": "",
-   "fecha": "2026-12-23T16:40:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-denuncia-nuevas-formas-golpe-estado-apunta-redes-sociales_1798044005",
-   "titulo": "Paz denuncia nuevas formas de golpe de Estado y apunta a las redes sociales",
-   "resumen": "El Presidente sostuvo que existen movimientos que buscan frenar la gestión gubernamental y acusó a quienes tienen recursos económicos de pagar campañas digitales para atacar a autoridades.",
-   "fecha": "2026-12-23T16:40:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-tribunal-de-inteligencia-de-estados-unidos-determino-que-el-fbi-violo-las-reglas-del-programa-federal-de-vigilancia/",
-   "titulo": "Un tribunal de inteligencia de Estados Unidos determinó que el FBI violó las reglas del programa federal de vigilancia",
-   "resumen": "La resolución judicial, desclasificada este lunes por la Oficina del Director de Inteligencia Nacional, concluye que el buró federal usó de forma indebida el sistema de intercepción de comunicaciones de extranjeros sin orden judicial",
-   "fecha": "2026-12-23T16:38:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/caen-dos-bolivianos-megaoperativo-incauto-481-kilos-droga-arsenal-armas-argentina_1798043711",
-   "titulo": "Caen dos bolivianos en megaoperativo que incautó 481 kg de droga y armas en Argentina",
-   "resumen": "Los agentes antidroga de la Policía argentina realizaron el seguimiento a la organización de traficantes, durante seis meses. Los narcotraficantes respondieron con disparos y se produjo un enfrentamiento; uno de los dos bolivianos detenidos fue herido de bala, pero se encuentra fuera de peligro",
-   "fecha": "2026-12-23T16:35:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/nuevo-feminicidio-en-cochabamba-eleva-a-90-los-casos-en-bolivia-buscan-al-concubino-de-la-victima/",
-   "titulo": "Nuevo feminicidio en Cochabamba eleva a 90 los casos en Bolivia; buscan al concubino de la víctima",
-   "resumen": "Cochabamba, 23 de diciembre de 2026 (ABI). – El fiscal departamental de Cochabamba, Eddy Ordóñez, informó que se registró un nuevo caso de feminicidio en este departamento en el que una mujer de 31 años fue encontrada sin vida en el puente Urucuta, ubicado en la localidad de Valle Sacta, del municipio de Puerto Villarroel. […] La entrada Nuevo feminicidio en Cochabamba eleva a 90 los casos en Bolivia; buscan al concubino de la víctima se publicó…",
-   "fecha": "2026-12-23T16:34:31+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/gobierno-y-municipios-crucenos-sellan-acuerdos-para-ejecutar-82-proyectos-de-enlosetado-por-bs-242-millones/",
-   "titulo": "Gobierno y municipios cruceños sellan acuerdos para ejecutar 82 proyectos de enlosetado por Bs 242 millones",
-   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – A través del proyecto Losetas Patria, el Gobierno nacional y más de 50 municipios de Santa Cruz firmaron este miércoles acuerdos para ejecutar 82 proyectos de enlosetado por Bs 242 millones. “Ustedes hoy están recibiendo 82 proyectos que valen casi 242 millones de bolivianos”, afirmó el […] La entrada Gobierno y municipios cruceños sellan acuerdos para ejecutar 82 proyectos de enlosetado por Bs 242…",
-   "fecha": "2026-12-23T16:32:30+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/paz-participa-en-la-entrega-de-convenios-del-programa-losetas-patria-en-santa-cruz/",
-   "titulo": "Paz participa en la entrega de convenios del programa Losetas Patria en Santa Cruz",
-   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – El presidente Rodrigo Paz participa en el acto de firma y entrega de convenios del Programa Nacional de Emergencias para la Generación de Empleo, Fase II BOL-38, denominado Losetas Patria, en el departamento de Santa Cruz. La actividad reúne a autoridades nacionales para formalizar acuerdos destinados […] La entrada Paz participa en la entrega de convenios del programa Losetas Patria en Santa Cruz se…",
-   "fecha": "2026-12-23T16:32:07+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/llega-no-blooming-aclara-situacion-patricio-rodriguez_1798043366",
-   "titulo": "¿Llega o no? Blooming aclara la situación de Patricio Rodríguez",
-   "resumen": "La dirigencia celeste confirmó a DIEZ que no existe ningún acuerdo con el futbolista argentino para la temporada 2027. Aunque reconoció que es un jugador del agrado del club, su elevado costo económico dificulta las negociaciones.",
-   "fecha": "2026-12-23T16:29:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/condenan-con-prision-perpetua-a-un-hombre-que-mato-a-cuatro-jovenes-en-minnesota/",
-   "titulo": "Condenan con prisión perpetua a un hombre que mató a cuatro jóvenes en Minnesota",
-   "resumen": "El tribunal del condado de Hennepin impuso meses adicionales por el ataque contra una quinta joven, después de que un jurado lo declarara responsable de los 21 cargos presentados por la fiscalía",
-   "fecha": "2026-12-23T16:25:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/picana-churrasco-lechon-sabores-marcan-navidad-mesas-bolivianas_1798043013",
-   "titulo": "¿Picana, churrasco o lechón?: los sabores que marcan la Navidad en las mesas bolivianas",
-   "resumen": "Las costumbres cambian de una región a otra, pero la comida sigue siendo protagonista de Nochebuena. La gastronomía navideña combina recetas heredadas con nuevos sabores que llegan a las mesas familiares.",
-   "fecha": "2026-12-23T16:23:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/gianni-infantino-saluda-always-ready-coronarse-bicampeon-futbol-boliviano/202612231222161000894.html",
-   "titulo": "Gianni Infantino saluda a Always Ready por coronarse bicampeón del fútbol boliviano",
-   "resumen": "El presidente de la FIFA, Gianni Infantino, envió un mensaje oficial de felicitación al Club Always Ready tras conquistar el título de la División Profesional de Bolivia 2026 y sellar su bicampeonato nacional. A través de sus plataformas...",
-   "fecha": "2026-12-23T16:22:16+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261223/donald-trump-comenta-fallecimiento-del-popular-actor-clint-eastwood",
-   "titulo": "Donald Trump comenta el fallecimiento del popular actor Clint Eastwood",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, reaccionó este miércoles a la muerte del legendario actor y director Clint Eastwood con un mensaje en el que exaltó tanto su trayectoria cinematográfica como su postura política. El mandatario lo describió como una figura \"fantástica\" con un estilo único -\"el más genial de todos\"- y confesó que la icónica película 'El bueno, el malo y el feo' es una de sus favoritas de todos los tiempos.",
-   "fecha": "2026-12-23T16:21:10+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/tres-presos-de-kentucky-rescataron-a-una-abuela-y-sus-dos-nietos-de-una-casa-en-llamas/",
-   "titulo": "Tres presos de Kentucky rescataron a una abuela y sus dos nietos de una casa en llamas",
-   "resumen": "Los detenidos del Centro de Detención del Condado de Logan se dirigían a una asignación de reciclaje cuando divisaron el humo y actuaron antes de que llegaran los bomberos",
-   "fecha": "2026-12-23T16:19:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/todo-por-partes-34/",
-   "titulo": "Todo Por Partes",
-   "resumen": "📚 ¡Hoy en Todo Por Partes! En nuestro segmento 3600 Letras y Signos, conversamos con el escritor David Caicedo sobre literatura, escritura y las historias que merecen ser contadas. 🔴 ¡Acompáñanos en vivo! #TodoPorPartes #3600LetrasYSignos #DavidCaicedo #Literatura #Cultura",
-   "fecha": "2026-12-23T16:14:14+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/argentina-secuestran-casi-media-toneladas-droga-avioneta-proveniente-bolivia_1798042412",
-   "titulo": "En Argentina secuestran casi media toneladas de droga en una avioneta proveniente de Bolivia",
-   "resumen": "La avioneta proveniente de Bolivia fue interceptada en la localidad de Piquillín, en Córdoba. Cinco personas fueron detenidas",
-   "fecha": "2026-12-23T16:13:32+00:00",
    "medio": "El Deber"
   }
  ]
