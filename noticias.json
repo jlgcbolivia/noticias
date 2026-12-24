@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T22:50:01.395254+00:00",
+ "actualizado": "2026-12-24T23:45:17.226617+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,146 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/fallo-constitucional-ordena-rectificar-publicaciones-a-tres-medios-y-desata-alerta-de-gremios-de-prensa-MC25724901",
+   "titulo": "Fallo constitucional ordena rectificar publicaciones a tres medios y desata alerta de gremios de prensa",
+   "resumen": "La Sala Constitucional Segunda de Santa Cruz emitió un fallo ordenando rectificar notas difundidas el 3 y 4 de diciembre por Correo del Sur, Brújula Digital ...",
+   "fecha": "2026-12-24T23:45:17.226617+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/procesion-del-nino-jesus-marca-la-antesala-a-la-misa-de-gallo-en-visperas-de-navidad-OC25724381",
+   "titulo": "Procesión del Niño Jesús marca la antesala a la Misa de Gallo en vísperas de Navidad",
+   "resumen": "Familias, niños vestidos de ángeles y fieles recorrieron las principales calles de La Paz hasta llegar a la plaza Murillo, en una manifestación de fe que ant...",
+   "fecha": "2026-12-24T23:45:17.226617+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/comandante-en-jefe-de-las-ffaa-ingreso-a-la-mina-para-rescatar-a-mineros-atrapados-en-sorata-KC25724358",
+   "titulo": "Comandante en jefe de las FFAA ingresó a la mina para rescatar a mineros atrapados en Sorata",
+   "resumen": "“No hay visibilidad, entonces él tiene una linterna, es el que va a guiarnos. Dos se quedan afuera, pero están listos para cualquier emergencia”, así instruí...",
+   "fecha": "2026-12-24T23:45:17.226617+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/robo-millonario-en-la-boda-del-ano-policia-identifica-a-alguien-del-circulo-intimo-del-novio-EC25724404",
+   "titulo": "Robo millonario en la ‘boda del año’: Policía identifica a alguien del círculo íntimo del novio",
+   "resumen": "El comandante departamental de la Policía de Potosí, Franklin Villazón, indicó que otro de los delicuentes tiene un “amplio prontuario policial”",
+   "fecha": "2026-12-24T23:45:17.226617+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/san-juan-fc-anuncio-a-murillo-y-a-los-ribera-como-sus-primeros-refuerzos-LC25722900",
+   "titulo": "San Juan FC anunció a Murillo y a los Ribera como sus primeros refuerzos",
+   "resumen": "El club San Juan FC dio a conocer este 24 de diciembre a las primeras incorporaciones para afrontar su primera temporada como miembro de la División Profesional en 2027. El club norteño reforzó la zona del mediocampo con la contratación de los nacionales Carlos Ribera y Alexis Ribera, además del col...",
+   "fecha": "2026-12-24T23:45:17.226617+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/wilstermann-cierra-el-caso-de-pochi-chavez-y-ya-puede-habilitar-refuerzos-para-2027-AC25721427",
+   "titulo": "Wilstermann cierra el caso de ‘Pochi’ Chávez y ya puede habilitar refuerzos para 2027",
+   "resumen": "Los hinchas de Wilstermann tuvieron su regalo navideño por adelantado. Se confirmó en esta jornada que la FIFA levantó todas las sanciones que impedían inscribir nuevos jugadores para la temporada 2027. La dirigencia del Rojo le ganó la demanda al exjugador y exentrenador Cristian ‘Pochi’ Chávez, qu...",
+   "fecha": "2026-12-24T23:45:17.226617+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eju.tv/2026/12/subsecretario-de-eeuu-destaca-el-complejo-rescate-de-los-26-mineros-en-sorata/",
+   "titulo": "Subsecretario de EEUU destaca el complejo rescate de los 26 mineros en Sorata",
+   "resumen": "",
+   "fecha": "2026-12-24T23:44:31+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/la-excavacion-para-el-nuevo-salon-de-baile-de-la-casa-blanca-dejo-a-la-vista-el-bunker-presidencial-utilizado-durante-el-11-s/",
+   "titulo": "La excavación para el nuevo salón de baile de la Casa Blanca dejó a la vista el búnker presidencial utilizado durante el 11-S",
+   "resumen": "Un análisis de más de 300 imágenes permitió identificar el contorno del PEOC bajo el Ala Este, cuya ubicación precisa había permanecido reservada durante ocho décadas, según la investigación del diario",
+   "fecha": "2026-12-24T23:41:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2026/12/canciller-manda-un-mensaje-por-navidad-y-reconoce-que-los-bolivianos-en-el-exterior-llevan-a-bolivia-al-mundo/",
+   "titulo": "Canciller manda un mensaje por Navidad y reconoce que los bolivianos en el exterior llevan a Bolivia al mundo",
+   "resumen": "",
+   "fecha": "2026-12-24T23:28:39+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://oxigeno.bo/un-pais-muchas-respuestas/?utm_source=rss&utm_medium=rss&utm_campaign=un-pais-muchas-respuestas",
+   "titulo": "Un país, muchas respuestas",
+   "resumen": "¿Qué revela un año de conversaciones cuando las palabras dejan de estar dispersas? Entre octubre de 2025 y diciembre de 2026, personas con experiencias, intereses y convicciones diferentes se sentaron… The post Un país, muchas respuestas first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T23:28:15+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eju.tv/2026/12/santa-cruz-policia-refuerza-la-seguridad-en-palmasola-con-nuevos-escaneres-para-detectar-el-ingreso-de-objetos-prohibidos/",
+   "titulo": "Santa Cruz: Policía refuerza la seguridad en Palmasola con nuevos escáneres para detectar el ingreso de objetos prohibidos",
+   "resumen": "",
+   "fecha": "2026-12-24T23:26:19+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/navidad-momento-reencuentro-llena-esperanza-familias_1798154671",
+   "titulo": "Navidad, momento de reencuentro que llena de esperanza a las familias",
+   "resumen": "En los hogares y barrios, las familias mantienen viva la fe y las tradiciones navideñas en torno al pesebre. La Iglesia invita a vivir esta celebración en familia, en un ambiente de paz y reconciliación.",
+   "fecha": "2026-12-24T23:24:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pando/emboscada-tiros-comerciantes-castana-pando-deja-muerto-tres-heridos_1798154656",
+   "titulo": "Emboscada a tiros a comerciantes de castaña en Pando deja un muerto y tres heridos",
+   "resumen": "Las cuatro víctimas retornaban a Cobija tras comercializar castaña cuando fueron interceptadas por dos sujetos armados en la carretera Mukden-Cobija",
+   "fecha": "2026-12-24T23:24:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/jueza-anez-antes-de-entrar-a-prision-quien-se-animara-a-soltar-a-alguien-si-lo-van-a-meter-preso/",
+   "titulo": "Jueza Áñez antes de entrar a prisión: “¿Quién se animará a soltar a alguien si lo van a meter preso?”",
+   "resumen": "",
+   "fecha": "2026-12-24T23:22:12+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/att-fiscaliza-presunta-filtracion-datos-personales-clientes-telefonica/202612241921461000977.html",
+   "titulo": "ATT fiscaliza presunta filtración de datos personales de clientes de una telefónica",
+   "resumen": "La Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) informó que ha iniciado una fiscalización para verificar una presunta exposición de datos personales de clientes y exclientes de la empresa telefónica NUEVATEL...",
+   "fecha": "2026-12-24T23:21:46+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/sucre-alcaldesa-tardio-entrega-tres-nuevos-carros-basureros/202612241906591000975.html",
+   "titulo": "En Sucre, alcaldesa Tardío entrega tres nuevos carros basureros",
+   "resumen": "La alcaldesa de Sucre, Fátima Tardío, entregó este jueves tres nuevos carros basureros con el fin de renovar el equipamiento municipal y fortalecer el servicio de aseo urbano. “Que mejor regalo, un sistema de recojo de basura de alto nivel,...",
+   "fecha": "2026-12-24T23:06:59+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senador-pdc-propone-regular-noticias-redes-sociales/202612241858131000973.html",
+   "titulo": "Senador del PDC propone regular las noticias en redes sociales",
+   "resumen": "El senador del Partido Demócrata Cristiano (PDC), Víctor Quispe, planteó la necesidad de impulsar una nueva legislación para regular las noticias que se difunden en redes sociales. Hizo esta propuesta ante la proliferación de contenidos...",
+   "fecha": "2026-12-24T22:58:13+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/potosi/identifican-uruguayo-presunto-autor-robo-bs-2-millones-boda-ano_1798153086",
+   "titulo": "Identifican a un uruguayo como presunto autor del robo de más de Bs 2 millones en la ‘boda del año’",
+   "resumen": "Las cámaras de seguridad instaladas en la vivienda de Maguiver Choque permitieron avanzar en la investigación. La Fiscalía confirmó que el sospechoso es un extranjero que obtuvo la ciudadanía boliviana, pero aún debe corroborar su participación",
+   "fecha": "2026-12-24T22:58:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-llama-a-las-familias-bolivianas-a-celebrar-la-navidad-con-fe-esperanza-y-unidad/?utm_source=rss&utm_medium=rss&utm_campaign=paz-llama-a-las-familias-bolivianas-a-celebrar-la-navidad-con-fe-esperanza-y-unidad",
+   "titulo": "Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad",
+   "resumen": "En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz, expresó sus deseos de paz, cariño y esperanza e invitó a… The post Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T22:53:02+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/senador-del-pdc-plantea-normar-las-noticias-en-redes-sociales",
+   "titulo": "Senador del PDC plantea normar las noticias en redes sociales",
+   "resumen": "El senador del Partido Demócrata Cristiano (PDC), Víctor Quispe, planteó la necesidad de impulsar una nueva legislación para regular las noticias que se difunden en redes sociales. Hizo esta propuesta ante la proliferación de contenidos difundidos por personas que, según afirmó, se presentan como medios de comunicación sin contar con acreditación.",
+   "fecha": "2026-12-24T22:52:10+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/subsecretario-de-estado-de-eeuu-se-refiere-al-rescate-de-mineros-en-bolivia-DC25724304",
    "titulo": "Subsecretario de Estado de EEUU se refiere al rescate de mineros en Bolivia",
@@ -57,6 +197,20 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/belen-celebra-navidad-esperanza-dias-mejores",
+   "titulo": "Belén celebra la Navidad con la esperanza de días mejores",
+   "resumen": "La ciudad de Belén celebra este jueves la Navidad con la esperanza de un futuro mejor, después de años de guerra en Oriente Medio, mientras el papa León XIV se prepara para presidir la misa de Nochebuena en la basílica de San Pedro. Para celebrar esta festividad, que para los cristianos tiene un mensaje de esperanza, el patriarca latino de Jerusalén oficiará la misa de medianoche en la iglesia de la Natividad de Belén, construida en el lugar…",
+   "fecha": "2026-12-24T22:48:59+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/leon-xiv-pide-paz-navidad-pueda-crecer-difundirse-todo-mundo_1798151831",
+   "titulo": "León XIV pide que “la paz de la Navidad pueda crecer y difundirse” en todo el mundo",
+   "resumen": "En su segunda misa de Nochebuena como pontífice, el Papa recordó que la paz debe llegar especialmente a los lugares donde la humanidad está herida o amenazada.",
+   "fecha": "2026-12-24T22:37:11+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/policial/alto-hallan-cadaver-mujer-via-publica/202612241833591000971.html",
    "titulo": "El Alto: Hallan el cadáver de una mujer en vía pública",
    "resumen": "El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV) de El Alto, Wilson Méndez, informó que este miércoles 23 de diciembre se realizó el levantamiento legal del cadáver de una mujer que fue encontrada sin vida en la vía pública,...",
@@ -83,6 +237,13 @@
    "resumen": "El cambio se produce después de que numerosas salas de cine del país cancelaran el pasado fin de semana los pases anticipados de 'Dune: Parte tres' y de que la cuenta oficial de la película en la red social Weibo anunciara la suspensión del estreno de presentación en Pekín y de los actos promocionales con su director, el canadiense Denis Villeneuve.",
    "fecha": "2026-12-24T22:25:32+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/paz-hoy-dia-renace-nuestro-nino-dios",
+   "titulo": "Paz: “Hoy día renace nuestro Niño Dios”",
+   "resumen": "En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz Pereira, expresó sus deseos de paz, cariño y esperanza e invitó a compartir esta fecha con los seres queridos, sin olvidar a quienes ya partieron. “Les quiero transmitir todo mi cariño a todas sus familias, que tengan una noche con los presentes y los ausentes, porque hay muchos ausentes que ya partieron, pero van a estar en su…",
+   "fecha": "2026-12-24T22:24:11+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/pais/presidente-paz-pide-familias-bolivianas-celebrar-navidad-fe-unidad/202612241823231000969.html",
@@ -141,6 +302,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261224/gobierno-australia-desconecta-servicios-linea-ciberataques",
+   "titulo": "Gobierno de Australia desconecta servicios en línea por ciberataques",
+   "resumen": "Varios servicios gubernamentales de Australia fueron desconectados el jueves hasta después de Año Nuevo, tras advertencias de que la reducción de personal durante las fiestas podría dejarlos más vulnerables después de una oleada de ciberataques que afectó a millones de personas. Desde la noche del miércoles, no estaban disponibles servicios del regulador financiero, los ministerios de Trabajo y de Finanzas y la oficina tributaria de Australia,…",
+   "fecha": "2026-12-24T21:58:47+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://oxigeno.bo/la-paz-concejal-denuncia-que-la-alcaldia-incrementa-las-tarifas-de-parques-hasta-en-250/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-concejal-denuncia-que-la-alcaldia-incrementa-las-tarifas-de-parques-hasta-en-250",
    "titulo": "La Paz: Concejal denuncia que la Alcaldía incrementa las tarifas de parques hasta en 250%",
    "resumen": "El concejal de La Paz Fernando Ruiz Saldias denunció un incremento de los precios de distintos servicios en parques municipales durante la gestión del alcalde César Dockweiler y anunció que… The post La Paz: Concejal denuncia que la Alcaldía incrementa las tarifas de parques hasta en 250% first appeared on Oxígeno Digital .",
@@ -153,6 +321,13 @@
    "resumen": "El Rojo Carmesí confirmó diez incorporaciones, nueve renovaciones y mantiene negociaciones avanzadas con otros siete futbolistas. Conocé cómo se está conformando el plantel orureño.",
    "fecha": "2026-12-24T21:46:54+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/luriacani-esta-aislada-efecto-riada-del-lunes",
+   "titulo": "Luriacani está aislada por efecto de la riada del lunes",
+   "resumen": "La comunidad de Luriacani, en el municipio paceño de Sorata, quedó aislada tras las riadas que destruyeron el puente que conectaba a sus habitantes con otras poblaciones y dejaron intransitable otro camino de acceso al lugar. La situación genera preocupación entre los comunarios, que temen quedarse sin alimentos y no pueden trasladar su producción agrícola. “Nosotros estamos aislados, no tenemos acceso hacia Guanay, tampoco tenemos acceso a…",
+   "fecha": "2026-12-24T21:45:20+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/politica/rodrigo-paz-manda-un-mensaje-de-unidad-por-navidad-y-destaca-el-rescate-de-los-mineros-en-sorata-DC25722809",
@@ -253,6 +428,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/calor-bate-records-alto-tarapaya-tarija",
+   "titulo": "El calor bate récords en El Alto, Tarapaya y Tarija",
+   "resumen": "El Alto y Tarija registraron temperaturas máximas históricas este mes, al igual que la localidad de Tarapaya, en Potosí, debido al ascenso de temperaturas que se presenta desde hace dos semanas en gran parte del territorio nacional, informó Jaime Llanque, pronosticador del Servicio Nacional de Meteorología e Hidrología (Senamhi). Según el especialista, El Alto alcanzó los 22,7 grados centígrados el día 13, superando su anterior registro de…",
+   "fecha": "2026-12-24T21:06:27+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-fiscales-en-el-caso-de-lindsay-clancy-quieren-prohibir-las-transmisiones-en-vivo-y-la-ropa-rosa/",
    "titulo": "Los fiscales en el caso de Lindsay Clancy quieren prohibir las transmisiones en vivo y la ropa rosa",
    "resumen": "El pedido se fundamenta en los incidentes de seguridad, la exposición mediática y el presunto acoso a integrantes del proceso durante el primer juicio",
@@ -310,10 +492,17 @@
   },
   {
    "url": "https://eldeber.com.bo/pais/villa-montes-registro-44-c-nochebuena-ubico-ciudades-calientes-mundo_1798144686",
-   "titulo": "Villa Montes registró 44°C en Nochebuena y se ubicó entre las ciudades más calientes del mundo",
+   "titulo": "¡Qué calor! Villa Montes registró 44°C este jueves y se ubicó entre las ciudades más calientes del mundo",
    "resumen": "Este jueves, el municipio tarijeño, de la región del Chaco, alcanzó la cuarta temperatura máxima más alta del registro internacional, con 44°C. La sensación térmica de este jueves fue superior a 47 °C. Santa Cruz no se queda atrás, San José de Chiquitos y San Matías también figuran entre los lugares con mayor temperatura promedio.",
    "fecha": "2026-12-24T20:38:06+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261224/ley-1816-elegir-al-fiscal-general-esta-vigente",
+   "titulo": "La Ley 1816 para elegir al Fiscal General está vigente",
+   "resumen": "El presidente Rodrigo Paz promulgó el miércoles la Ley 1816 que sienta las bases para elegir al fiscal general del Estado, pero la Asamblea Legislativa Plurinacional, encargada de ese proceso, está de vacaciones. El fiscal interino José Armando Urioste juró el cargo el lunes 5 de octubre cuando fue posesionado por el vicepresidente Edmand Lara y, por mandato de la ley, debe cumplir funciones durante 90 días, es decir, hasta el 3 de enero. El…",
+   "fecha": "2026-12-24T20:28:44+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/chatbots-ia-dejan-dar-consejos-medicos-seguros-cuando-pacientes-rebaten_1798144014",
@@ -349,6 +538,13 @@
    "resumen": "\"La Navidad siempre va a ser la búsqueda de la felicidad. Una vez más hoy deseo que todos pasemos una fiesta en familia con felicidad, amor y por supuesto en unidad de nuestra amada ciudad\", enfatizó el burgomaestre de Tarija",
    "fecha": "2026-12-24T20:15:22+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/juez-gutierrez-apela-su-detencion-preventiva",
+   "titulo": "El juez Gutiérrez apela su detención preventiva",
+   "resumen": "José Islas, abogado defensor del juez Álvaro Gutiérrez, informó que presentó una apelación contra la detención preventiva que debe cumplir su cliente en el penal de Palmasola. Asimismo, cuestionó que el juez fuera trasladado al recinto penitenciario pese a que la autoridad judicial dispuso que sea llevado a una clínica tras sufrir un desmayo. Islas explicó que Gutiérrez se encontraba ansioso durante la audiencia y que, al conocer la…",
+   "fecha": "2026-12-24T20:07:44+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/potosi-aprehenden-cinco-personas-recuperan-89-sacos-mineral-robado-potosi_1798142654",
@@ -526,6 +722,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/alto-hallan-mujer-vida-publica-tenia-bolsa-yute-cabeza",
+   "titulo": "El Alto: Hallan a mujer sin vida en vía pública, tenía una bolsa de yute en la cabeza",
+   "resumen": "El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV) de El Alto, Wilson Méndez, informó que este miércoles 23 de diciembre se realizó el levantamiento legal del cadáver de una mujer que fue encontrada sin vida en la vía pública, con la cabeza cubierta por una bolsa de yute. \"El día de ayer, personal de la FELCV llegó a realizar el levantamiento legal del cadáver de sexo femenino. (...) Estaba envuelta toda la cabeza con una…",
+   "fecha": "2026-12-24T18:35:01+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/wall-street-completa-su-segunda-semana-de-alzas-impulsada-por-las-tecnologicas-y-la-tregua-comercial/",
    "titulo": "Wall Street completó su segunda semana con ganancias por el impulso de las tecnológicas y la tregua comercial",
    "resumen": "Los principales índices estadounidenses avanzaron en una jornada acortada por Nochebuena, con el Dow Jones en 50.538,62 puntos y los mercados cerrados el viernes por el feriado navideño en Estados Unidos",
@@ -547,6 +750,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/zona-minera-del-norte-paceno-es-riesgosa-exminero-presume-que-sorata",
+   "titulo": "Zona minera del norte paceño es riesgosa, exminero presume que en Sorata no hubo vías de escape",
+   "resumen": "El exsecretario de la Central Obrera Boliviana (COB), Jaime Solares, afirmó que las zonas mineras del norte de La Paz, como Mapiri, Tipuani, Guanay y Sorata, siempre representaron un riesgo para los trabajadores. Además, presume que la mina San Lorenzo, ubicada en Luriacani, no contaba con vías de escape o rutas de salvataje ante una emergencia como la riada que dejó atrapados a 26 mineros.",
+   "fecha": "2026-12-24T18:05:03+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/bbc/espectaculares-imagenes-ultima-superluna-2026-ilumino-cielo-nocturno-todo-mundo_1798134763",
    "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
    "resumen": "La luna llena de diciembre, también conocida como la Luna Fría, alcanzó su máxima plenitud en la madrugada del jueves en Reino Unido.",
@@ -559,6 +769,13 @@
    "resumen": "Un senador demócrata le dio hasta el 15 de enero a Jensen Huang para responder si la deducción impositiva abarcó operaciones con una firma señalada por desviar chips a China",
    "fecha": "2026-12-24T17:49:14+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/aprehenden-cinco-personas-implicadas-robo-89-sacos-mineral-potosi",
+   "titulo": "Aprehenden a cinco personas implicadas en el robo de 89 sacos de mineral en Potosí",
+   "resumen": "Un total de cinco personas fueron aprehendidas en pasadas horas tras ser implicadas en el robo de cinco sacos de mineral, presuntamente plata, suscitado en instalaciones de la Empresa Minera Argenta de Potosí. Luego de conocer la denuncia, las labores de seguimiento de la Policía lograron establecer, mediante la verificación de registros audiovisuales de seguridad la ubicación de una vagoneta presuntamente vinculado con el caso.",
+   "fecha": "2026-12-24T17:49:02+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/anez-enfrenta-audiencia-cautelar-ante-el-mismo-juez-que-envio-a-gutierrez-a-la-carcel-BB25717767",
@@ -3296,223 +3513,6 @@
    "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, apuntó a “la excesiva concentración de los recursos económicos en el nivel central del Estado” y dijo que lo...",
    "fecha": "2026-12-23T18:57:45.133004+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/el-defensor-richet-gomez-se-despide-de-always-ready-y-negocia-con-bolivar-GI25697133",
-   "titulo": "El defensor Richet Gómez se despide de Always Ready y negocia con Bolívar",
-   "resumen": "El defensor Richet Gómez anunció su salida del club Always Ready y agradeció a la dirigencia por haberle abierto las puertas, donde salió campeón de la Copa Paceña y el torneo largo. Gómez está en negociación con el club Bolívar y, de llegar a un acuerdo, será anunciado oficialmente como nuevo refue...",
-   "fecha": "2026-12-23T18:57:45.133004+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/la-jueza-carla-lorena-anez-es-aprehendida-tras-presentarse-en-la-fiscalia/?utm_source=rss&utm_medium=rss&utm_campaign=la-jueza-carla-lorena-anez-es-aprehendida-tras-presentarse-en-la-fiscalia",
-   "titulo": "La jueza Carla Lorena Añez es aprehendida tras presentarse en la Fiscalía",
-   "resumen": "La jueza carla Lorena Añez se presentó a declarar ante la Fiscalía y quedó aprehendida este miércoles. La información fue confirmada por la fiscal departamental Rose María Barrientos. De acuerdo… The post La jueza Carla Lorena Añez es aprehendida tras presentarse en la Fiscalía first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T18:56:19+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cercado-declara-emergencia-intensa-sequia_1798051889",
-   "titulo": "Cercado se declara en emergencia por la intensa sequía",
-   "resumen": "Torres indicó que se habilitaron otros dos carros cisternas, de los varios que ya circulan, para el traslado de agua a barrios y comunidades afectadas por esta anomalía climática causada por El Niño",
-   "fecha": "2026-12-23T18:51:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/senamhi-activa-alerta-naranja-vientos-90-km-h-temperaturas-42-c-navidad_1798051701",
-   "titulo": "Senamhi activa alerta naranja por vientos de hasta 90 km/h y temperaturas de 42 °C en Navidad",
-   "resumen": "Los avisos estarán vigentes hasta el 26 de diciembre. Las advertencias alcanzan a provincias de Santa Cruz, Tarija y Chuquisaca, donde se prevén condiciones meteorológicas adversas.",
-   "fecha": "2026-12-23T18:48:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/dinero/ley-treinta-anos-impuesto-contradice_1798051605",
-   "titulo": "Una ley para treinta años y un impuesto que la contradice",
-   "resumen": "El economista Carlos Aranda considera que una persona que invierte a 30 años quiere saber si las reglas seguirán siendo las mismas, antes que conocer quién está gobernando",
-   "fecha": "2026-12-23T18:46:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-anuncia-incremento-35-recursos-gobernaciones-municipios-2027/202612231442221000901.html",
-   "titulo": "Paz anuncia un incremento del 35% en los recursos para gobernaciones y municipios en 2027",
-   "resumen": "El Presidente informó que el incremento presupuestario superará los Bs 26.000 millones para las entidades autónomas. El anuncio fue realizado en Santa Cruz, donde también adelantó medidas para aliviar las obligaciones financieras de las gobernaciones y fortalecer la descentralización.",
-   "fecha": "2026-12-23T18:42:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cine/20261223/ultimo-mito-hollywood-10-peliculas-imprescindibles-entender-legado-clint",
-   "titulo": "El último mito de Hollywood: 10 películas imprescindibles para entender el legado de Clint Eastwood",
-   "resumen": "Tras su fallecimiento a los 96 años, repasamos una filmografía irrepetible. De pistolero taciturno en el desierto de Almería a cineasta crepuscular premiado por la Academia, estas diez obras resumen más de seis décadas de historia del cine. Pocas figuras en la historia de Hollywood han logrado transitar con tanta naturalidad, y autoridad, entre el estatus de estrella de masas y el de autor respetado por la crítica. Clint Eastwood (1930–2026) no…",
-   "fecha": "2026-12-23T18:37:06+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/nueva-jersey-declara-el-estado-de-emergencia-por-tormentas-previstas-durante-la-vispera-de-navidad/",
-   "titulo": "Nueva Jersey declara el estado de emergencia por tormentas previstas durante la víspera de Navidad",
-   "resumen": "La medida entra en vigor a las 22:00 del 23 de diciembre y habilita evacuaciones, cambios en la circulación y el uso de recursos estatales ante el pronóstico de lluvias, vientos e inundaciones",
-   "fecha": "2026-12-23T18:28:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-oficializa-cristian-diaz-comienza-armado-equipo_1798049763",
-   "titulo": "Blooming oficializa a Cristian Díaz: comienza el armado del equipo",
-   "resumen": "La academia celeste oficializó al entrenador argentino, que llega para ocupar el lugar de Cristian Paulucci. El nuevo director técnico estará acompañado por Patricio Toranzo y comenzará a trabajar en la planificación de la próxima temporada y el armado del plantel.",
-   "fecha": "2026-12-23T18:16:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/visas-de-trabajo-en-eeuu-estas-categorias-avanzan-en-enero-de-2027-y-cambian-los-tiempos-de-espera/",
-   "titulo": "Visas de trabajo en EEUU: estas categorías avanzan en enero de 2027 y cambian los tiempos de espera",
-   "resumen": "La actualización incluye movimientos de hasta 17 meses para determinados solicitantes, mientras que otras clasificaciones mantienen sus fechas anteriores",
-   "fecha": "2026-12-23T18:10:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/ministro-busca-justificar-la-accion-judicial-de-su-hermano-contra-tres-medios-con-tendencioso-recorte-de-declaraciones/?utm_source=rss&utm_medium=rss&utm_campaign=ministro-busca-justificar-la-accion-judicial-de-su-hermano-contra-tres-medios-con-tendencioso-recorte-de-declaraciones",
-   "titulo": "Ministro busca justificar la acción judicial de su hermano contra tres medios con tendencioso recorte de declaraciones",
-   "resumen": "El ministro de Producción Sostenible, Oscar Mario Justiniano, a través de sus cuentas en las redes sociales, intentó justificar la acción judicial iniciada por su hermano en contra de tres… The post Ministro busca justificar la acción judicial de su hermano contra tres medios con tendencioso recorte de declaraciones first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T18:04:20+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/ministro-aramayo-captura-evo-tiene-que-hacerse-se-hara",
-   "titulo": "Ministro Aramayo sobre la captura de Evo: \"Tiene que hacerse y se hará\"",
-   "resumen": "Fernando Aramayo, ministro de la Presidencia, ratificó que el se buscará ejecutar la orden de aprehensión contra el expresidente Evo Morales. La autoridad afirmó que se realizaron varios análisis sobre las circunstancias en las que se podría llevar adelante la acción y sostuvo que se hará con “responsabilidad”.",
-   "fecha": "2026-12-23T17:59:27+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/aprehenden-a-la-jueza-carla-lorena-anez-tras-presentarse-en-la-fiscalia-GI25693757",
-   "titulo": "Aprehenden a la jueza Carla Lorena Añez tras presentarse en la Fiscalía",
-   "resumen": "Se la investiga por los delitos de prevaricato, tráfico de influencias y consorcio, por supuestamente favorecer a brasileños vinculados al Primer Comando de ...",
-   "fecha": "2026-12-23T17:51:57.544611+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/minero-grabo-un-video-antes-de-la-riada-en-sorata-tengo-miedo-de-este-lado-CI25697115",
-   "titulo": "Minero grabó un video antes de la riada en Sorata: “Tengo miedo de este lado”",
-   "resumen": "Grupos de rescate realizan labores para sacar con vida a los más de 30 mineros que quedaron atrapados tras la riada que se produjo en esta zona del norte pac...",
-   "fecha": "2026-12-23T17:51:57.544611+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/atrapados-en-sorata-el-helicoptero-lleva-comida-caliente-a-luriacani-brigadas-parten-de-la-paz-con-vituallas-JI25695783",
-   "titulo": "Atrapados en Sorata: El helicóptero lleva comida caliente a Luriacani; brigadas parten de La Paz con vituallas",
-   "resumen": "Las brigadas se desplazan con una serie de enseres pese a las dificultades que se presentan en las carreteras afectadas por las lluvias.",
-   "fecha": "2026-12-23T17:51:57.544611+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/senamhi-emite-alertas-por-temperaturas-de-hasta-42-c-en-tres-departamentos-EI25693722",
-   "titulo": "Senamhi emite alertas por temperaturas de hasta 42 °C en tres departamentos",
-   "resumen": "Las alertas estarán vigentes hasta el 25 y 26 de diciembre, estas anticipan altas temperaturas y ráfagas de viento de hasta 90 km/h",
-   "fecha": "2026-12-23T17:51:57.544611+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/se-hara-auditoria-ante-denuncia-de-manipulacion-en-el-sorteo-de-casos-anuncia-el-presidente-del-consejo-de-la-magistratura-GI25693063",
-   "titulo": "Se hará auditoría ante denuncia de manipulación en el sorteo de casos, anuncia el presidente del Consejo de la Magistratura",
-   "resumen": "Asimismo señaló que primero buscarán dejar sin efecto el convenio suscrito con el Tribunal Supremo o pedirán los ajustes correspondientes para evitar cualqui...",
-   "fecha": "2026-12-23T17:51:57.544611+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/paraguay-decreta-catastrofe-climatica-por-inundaciones-con-balance-de-24-fallecidos-EI25698792",
-   "titulo": "Paraguay decreta “catástrofe climática” por inundaciones con balance de 24 fallecidos",
-   "resumen": "“La situación es crítica y nos exige dar un paso más”, indicó el presidente de Paraguay, Pedro Alliana, quien señaló que las FFAA se desplegarán para colabor...",
-   "fecha": "2026-12-23T17:51:57.544611+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/santa-cruz-aprehenden-jueza-carla-anez-luego-presentarse-fiscalia",
-   "titulo": "Santa Cruz: aprehenden a la jueza Carla Añez luego de presentarse en la Fiscalía",
-   "resumen": "Este miércoles, la jueza Carla Añez fue aprehendida cuando se presentaba ante la Fiscalía Departamental de Santa Cruz, informó la fiscal Rose María Barrientos. Añez no se presentó este martes a declarar por el delito de consorcio y tráfico de influencias en la Fiscalía Anticorrupción de Santa Cruz. El 19 de diciembre, la Fiscalía cruceña emitió una nueva orden de aprehensión por tráfico de influencias y consorcio, en el caso que también…",
-   "fecha": "2026-12-23T17:51:42+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/un-vuelo-de-united-que-iba-de-amsterdam-a-houston-solto-combustible-sobre-el-atlantico-y-aterrizo-en-irlanda-por-una-falla-mecanica/",
-   "titulo": "Un vuelo de United que iba de Ámsterdam a Houston soltó combustible sobre el Atlántico y aterrizó en Irlanda por una falla mecánica",
-   "resumen": "El Boeing 767 desvió su ruta tras dos horas, llegó sin incidentes a Dublín con 208 ocupantes y canceló el servicio previsto hacia Texas para la jornada posterior",
-   "fecha": "2026-12-23T17:42:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/paz-promulga-ley-financiamiento-climatico-cidob-pide-avanzar-bonos-carbono_1798047650",
-   "titulo": "Paz promulga la ley de financiamiento climático y la CIDOB pide avanzar con los bonos de carbono",
-   "resumen": "El acto contó con la participación de los representantes de la CIDOB y autoridades nacionales. Lino Illimuri, presidente de esta instancia, pidió que sean parte de la construcción del marco normativo",
-   "fecha": "2026-12-23T17:40:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/aguanten-aguanten-ya-estamos-ahi-cerca-ministro-justiniano-se-comunica",
-   "titulo": "\"Aguanten, aguanten, ya estamos ahí cerca\": Ministro Justiniano se comunica con mineros atrapados",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, se comunica con los mineros atrapados dentro de la mina San Lorenzo de Luriacani, en Sorata, y les pide que aguanten, que ya los rescatarán. \"Aguanten, aguanten, que ya estamos ahí cerca. Fuerza, fuerza por Bolivia, por la patria\", dijo Justiniano por la tubería que llega a los mineros. Los más de 30 mineros llevan más de 30 horas bajo tierra, sin acceso a agua ni alimentos. Algunos presentan debilidad…",
-   "fecha": "2026-12-23T17:40:24+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/rutas-estan-transitables-santa-cruz-viajar-feriado-navidad_1798047445",
-   "titulo": "¿Qué rutas están transitables en Santa Cruz para viajar por el feriado de Navidad?",
-   "resumen": "¿Viajarás aprovechando el feriado de Navidad? Las 15 provincias tienen caminos habilitados, pero hay sectores donde se pide reducir la velocidad por las condiciones de la vía.",
-   "fecha": "2026-12-23T17:37:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/vuelven-aprehender-jueza-carla-lorena-anez-fiscalia-santa-cruz_1798047256",
-   "titulo": "Vuelven a aprehender a la jueza Carla Lorena Áñez en la Fiscalía de Santa Cruz",
-   "resumen": "La autoridad judicial debe declarar ante la comisión de fiscales anticorrupción. El juez Álvaro Gutiérrez, quien le concedió la libertad el pasado sábado, también está aprehendido y enfrenta una audiencia cautelar.",
-   "fecha": "2026-12-23T17:34:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/bolivia-mundo-formar-abogados-capaces-entender-leyes-otros-paises/202612231322231000899.html",
-   "titulo": "De Bolivia al mundo para formar abogados capaces de entender las leyes de otros países",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Su experiencia le permitió comparar enfoques, compartir con estudiantes de otras nacionalidades y salir de su zona de confort.",
-   "fecha": "2026-12-23T17:22:23+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/tim-estudiantes-desarrollan-robot-inteligencia-artificial-innovar-atencion-cliente-restaurantes/202612231315391000897.html",
-   "titulo": "Tim: estudiantes desarrollan un robot con inteligencia artificial para innovar la atención al cliente en restaurantes",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} El prototipo fue presentado el 27 de noviembre durante Humanoides y Hamburguesas: Tecno Gastronomía Experience, una actividad realizada en Unifranz La Paz que reunió a estudiantes de Ingeniería de Sistemas e Innovación Digital y Gastronomía y Artes Culinarias.",
-   "fecha": "2026-12-23T17:15:39+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-escena-poscreditos-de-avengers-doomsday-tambien-llegara-a-las-pantallas-estandar-de-los-cines/",
-   "titulo": "La escena poscréditos de “Avengers: Doomsday” también llegará a las pantallas estándar de los cines",
-   "resumen": "La compañía tomó la decisión después de reservar el contenido adicional para las salas premium Infinity Vision durante el fin de semana de estreno",
-   "fecha": "2026-12-23T17:15:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/secuestro-mujer-montero-hay-datos-caso-policia-guarda-reserva_1798045979",
-   "titulo": "Secuestro de una mujer en Montero: hay datos sobre el caso, pero la Policía guarda reserva",
-   "resumen": "La Policía activó operativos en carreteras y caminos secundarios del Norte Integrado. Hay datos referenciales sobre el caso, aunque todavía no fueron revelados.",
-   "fecha": "2026-12-23T17:12:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/nuevo-feminicidio-cochabamba-eleva-90-casos-bolivia-buscan-al",
-   "titulo": "Nuevo feminicidio en Cochabamba eleva a 90 los casos en Bolivia; buscan al concubino de la víctima",
-   "resumen": "El fiscal departamental de Cochabamba, Eddy Ordóñez, informó que se registró un nuevo caso de feminicidio en este departamento en el que una mujer de 31 años fue encontrada sin vida en el puente Urucuta, ubicado en la localidad de Valle Sacta, del municipio de Puerto Villarroel. Con este nuevo caso, se registran 90 víctimas de feminicidio a nivel nacional. \"Lo que se sabe es que la víctima antes de su muerte sufría violencia y un proceso…",
-   "fecha": "2026-12-23T17:09:44+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/jaime-cornejo-denuncia-que-jair-reinoso-intenta-llevarse-jugadores-aurora/202612231306011000895.html",
-   "titulo": "Jaime Cornejo denuncia que Jair Reinoso intenta llevarse jugadores de Aurora",
-   "resumen": "El presidente del Club Aurora, Jaime Cornejo, expresó su profunda molestia contra el exdelantero y actual representante de futbolistas, Jair Reinoso, a quien acusó directamente de intentar desarmar el plantel celeste mediante la captación de sus...",
-   "fecha": "2026-12-23T17:06:01+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-anuncia-recursos-autonomias-subiran-35-2027_1798045256",
-   "titulo": "Gobierno anuncia que los recursos para las autonomías subirán un 35% en 2027",
-   "resumen": "El mandatario cifró en más de 26.000 millones de bolivianos los recursos proyectados para las regiones y universidades. También anunció que el proyecto de ley para transferir el control del RAU a las gobernaciones será tratado en enero.",
-   "fecha": "2026-12-23T17:00:56+00:00",
-   "medio": "El Deber"
   }
  ]
 }
