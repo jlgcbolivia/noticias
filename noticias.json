@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:48:02.390421+00:00",
+ "actualizado": "2026-12-24T18:54:33.099970+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,115 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/anh-instruye-a-ypfb-garantizar-el-suministro-de-diesel-gasolina-y-glp-en-navidad-y-ano-nuevo-EB25716828",
+   "titulo": "ANH instruye a YPFB garantizar el suministro de diésel, gasolina y GLP en Navidad y Año Nuevo",
+   "resumen": "En anteriores gestiones se registraron filas en los surtidores del país pese a este tipo de disposiciones. El Gobierno aseguró recientemente que el suministr...",
+   "fecha": "2026-12-24T18:54:33.099970+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/a-horas-de-la-navidad-la-crisis-por-la-basura-sigue-golpeando-a-el-alto-GB25717537",
+   "titulo": "A horas de la Navidad, la crisis por la basura sigue golpeando a El Alto",
+   "resumen": "‎Los puntos más críticos son las zonas comerciales, donde la basura rápidamente se descompone.",
+   "fecha": "2026-12-24T18:54:33.099970+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-muerta-a-una-mujer-en-el-alto-tenia-la-cabeza-cubierta-con-una-bolsa-LB25719354",
+   "titulo": "Hallan muerta a una mujer en El Alto; tenía la cabeza cubierta con una bolsa",
+   "resumen": "El director de la Felcv de El Alto, Wilson Méndez, indicó que el cuerpo presentaba signos de violencia y se presume que la mujer murió por asfixia por estran...",
+   "fecha": "2026-12-24T18:54:33.099970+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/se-intensifica-el-comercio-y-los-controles-a-horas-de-la-navidad-en-distintos-mercados-AB25716152",
+   "titulo": "Se intensifica el comercio y los controles a horas de la Navidad en distintos mercados",
+   "resumen": "Desde la unidad de inocuidad, salud señalaron que los operativos sobre carne de cerdo se realizan desde hace una semana, pero se reforzaron tras denuncias re...",
+   "fecha": "2026-12-24T18:54:33.099970+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/defensa-del-juez-alvaro-gutierrez-prepara-apelacion-tras-60-dias-de-detencion-preventiva-en-palmasola-KB25716950",
+   "titulo": "Defensa del juez Álvaro Gutiérrez prepara apelación tras 60 días de detención preventiva en Palmasola",
+   "resumen": "El abogado Fabricio Ortiz denunció vulneración al debido proceso y la falta de una resolución que sustente las acusaciones; entretanto, el juez permanece ais...",
+   "fecha": "2026-12-24T18:54:33.099970+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/preguntaron-por-un-inexistente-anticretico-para-ingresar-en-una-casa-y-atracar-a-sus-ocupantes-GB25717212",
+   "titulo": "Preguntaron por un inexistente anticrético para ingresar en una casa y atracar a sus ocupantes",
+   "resumen": "La Policía recomendó a la ciudadanía no abrir las puertas de sus domicilios a personas desconocidas y evitar el ingreso de supuestos interesados en alquilar ...",
+   "fecha": "2026-12-24T18:54:33.099970+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/gobernacion-cochabamba-entregan-atajados-vila-vila-alalay/202612241450071000961.html",
+   "titulo": "La Gobernación de Cochabamba entregan atajados en Vila Vila y Alalay",
+   "resumen": "El objetivo es atender a familias con agua de consumo y para riego a decenas de familias de comunidades de estos municipios.",
+   "fecha": "2026-12-24T18:50:07+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/jueza-anez-enfrenta-audiencia-cautelar-presunto-consorcio-judicial-trafico-influencias/202612241447491000959.html",
+   "titulo": "Jueza Áñez enfrenta audiencia cautelar por presunto consorcio judicial y tráfico de influencias",
+   "resumen": "La jueza, investigada por los presuntos delitos de consorcio judicial y tráfico de influencias, comparece ante un juzgado de Santa Cruz.",
+   "fecha": "2026-12-24T18:47:49+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-juez-de-florida-nego-la-fianza-al-exprometido-de-michelle-parker-desaparecida-en-2011-tras-participar-en-un-programa-de-tv/",
+   "titulo": "Un juez de Florida negó la fianza al exprometido de Michelle Parker, desaparecida en 2011 tras participar en un programa de TV",
+   "resumen": "Dale Smith Jr. seguirá detenido hasta el juicio por asesinato en segundo grado. La mujer fue vista por última vez después de dejar a los hijos gemelos de ambos en el apartamento del acusado",
+   "fecha": "2026-12-24T18:42:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/organizaciones-de-prensa-rechazan-fallo-contra-tres-medios-y-alertan-intento-de-instaurar-un-regimen-de-autocensura/?utm_source=rss&utm_medium=rss&utm_campaign=organizaciones-de-prensa-rechazan-fallo-contra-tres-medios-y-alertan-intento-de-instaurar-un-regimen-de-autocensura",
+   "titulo": "Organizaciones de prensa rechazan fallo contra tres medios y alertan intento de instaurar un “régimen de autocensura”",
+   "resumen": "Más de una veintena de organizaciones periodísticas del país emitieron este jueves un enérgico pronunciamiento público en rechazo a la resolución de la Sala Constitucional Segunda de Santa Cruz que… The post Organizaciones de prensa rechazan fallo contra tres medios y alertan intento de instaurar un “régimen de autocensura” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T18:41:16+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/dos-astronautas-inician-caminata-eei-reparar-averia-refrigeracion_1798137663",
+   "titulo": "Dos astronautas inician una caminata en la EEI para reparar una avería en la refrigeración",
+   "resumen": "La avería en uno de los circuitos de refrigeración obligó a la NASA a realizar dos caminatas espaciales para sustituir una bomba y restablecer el sistema de respaldo.",
+   "fecha": "2026-12-24T18:41:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/instala-audiencia-cautelar-jueza-anez-fiscalia-pide-180-dias-detencion-preventiva_1798137490",
+   "titulo": "Se instala la audiencia cautelar de la jueza Áñez y la Fiscalía pide 180 días de detención preventiva",
+   "resumen": "Carla Lorena Áñez comparece ante el juez sexto de Instrucción Penal, Helver Cabrera, por presuntos delitos de consorcio judicial y tráfico de influencias. La audiencia se desarrolla en el Palacio de Justicia, con restricciones a la cobertura de los medios",
+   "fecha": "2026-12-24T18:38:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/wall-street-completa-su-segunda-semana-de-alzas-impulsada-por-las-tecnologicas-y-la-tregua-comercial/",
+   "titulo": "Wall Street completó su segunda semana con ganancias por el impulso de las tecnológicas y la tregua comercial",
+   "resumen": "Los principales índices estadounidenses avanzaron en una jornada acortada por Nochebuena, con el Dow Jones en 50.538,62 puntos y los mercados cerrados el viernes por el feriado navideño en Estados Unidos",
+   "fecha": "2026-12-24T18:34:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/rio-janeiro-arde-plena-navidad-ola-calor-cinco-grados-alta-normal_1798136041",
+   "titulo": "Río de Janeiro 'arde' en plena Navidad con ola de calor cinco grados más alta de lo normal",
+   "resumen": "Más de 106 millones de brasileños permanecen bajo alerta roja por temperaturas extremas que podrían superar los 40 °C hasta fin de año. En Río de Janeiro, el calor ya comienza a saturar los servicios de salud y obligó a habilitar espacios públicos para refrescarse.",
+   "fecha": "2026-12-24T18:15:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/nvidia-ahorro-usd-4200-millones-en-impuestos-y-el-senado-le-exige-que-explique-si-ese-dinero-vino-de-ventas-ilegales/",
+   "titulo": "Nvidia ahorró USD 4.200 millones en impuestos y el Senado le exige que explique si ese dinero vino de ventas ilegales",
+   "resumen": "Un senador demócrata le dio hasta el 15 de enero a Jensen Huang para responder si la deducción impositiva abarcó operaciones con una firma señalada por desviar chips a China",
+   "fecha": "2026-12-24T17:49:14+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/anez-enfrenta-audiencia-cautelar-ante-el-mismo-juez-que-envio-a-gutierrez-a-la-carcel-BB25717767",
    "titulo": "Áñez enfrenta audiencia cautelar ante el mismo juez que envió a Gutiérrez a la cárcel",
@@ -31,9 +136,16 @@
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/por-que-escalo-tanto-el-conflicto-entre-estados-unidos-y-cuba-que-escenarios-se-abren-si-trump-cumple-sus-amenazas/",
    "titulo": "Por qué escaló tanto el conflicto entre Estados Unidos y Cuba: qué escenarios se abren si Trump cumple sus amenazas",
-   "resumen": "Bloqueo de combustible, sanciones ampliadas, maniobras navales cerca de La Habana y una retórica presidencial cada vez más agresiva: la escalada tiene causas concretas y derivaciones que podrían cambiar el mapa político del hemisferio",
+   "resumen": "Bloqueo de combustible, sanciones ampliadas, maniobras navales cerca de La Habana y una retórica presidencial cada vez más agresiva. Qué hay detrás de la presión de Washington, cómo respondió el gobierno de Díaz-Canel y cuáles son los riesgos de una acción militar",
    "fecha": "2026-12-24T17:43:21+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/rescate-26-mineros-9-comunidades-sorata-piden-reconstruir-puentes-caminos_1798133928",
+   "titulo": "Tras el rescate de 26 mineros, 9 comunidades de Sorata piden reconstruir puentes y caminos",
+   "resumen": "La emergencia por las riadas en el norte de La Paz no termina con el rescate de los 26 mineros que permanecieron atrapados en una mina de Sorata, ahora, nueve comunidades esperan una respuesta para recuperar los puentes, caminos y viviendas afectados por las inundaciones, además de recibir asistencia para las familias damnificadas.",
+   "fecha": "2026-12-24T17:38:48+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/gente/el-alto-y-tarija-registraron-r%C3%A9cord-de-temperatura-alta-este-mes",
@@ -804,6 +916,13 @@
    "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó la recuperación del cuerpo del minero que falleció durante la inundación de la mina San Lorenzo de Luriacani, en el norte del departamento de La Paz. El trabajador fue evacuado en helicóptero...",
    "fecha": "2026-12-24T13:20:13+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/quiza-celebremos-estamos-vivos-navidad-guaira-zona-devastada-dos-terremotos-venezuela_1798118335",
+   "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+   "resumen": "Mientras los mercados navideños iluminan las ciudades europeas y las familias latinoamericanas ultiman los preparativos para la cena de Nochebuena, en La Guaira, en el norte de Venezuela, la Navidad llega este año marcada por el duelo.",
+   "fecha": "2026-12-24T13:18:55+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/murio-eddie-smith-el-primo-de-alex-murdaugh-acusado-de-lavarle-dinero-antes-del-nuevo-juicio-por-asesinato/",
@@ -3394,125 +3513,6 @@
    "resumen": "El presidente llegó hasta este municipio cruceño junto al ministro Óscar Mario Justiniano en un evento que se desarrolla en presencia de otras autoridades",
    "fecha": "2026-12-23T14:59:12.061528+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/salen-a-la-luz-imagenes-de-sujetos-usando-un-vehiculo-para-robar-en-un-cajero-automatico-KI25692778",
-   "titulo": "Salen a la luz imágenes de sujetos usando un vehículo para robar en un cajero automático",
-   "resumen": "El hecho se suscitó en la zona sur de la capital cruceña, donde antisociales utilizaron un cable metálico para llevarse el dinero almacenado",
-   "fecha": "2026-12-23T14:59:12.061528+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/argentina-prohibe-juguetes-chinos-riesgos-salud-infantil_1798037924",
-   "titulo": "Argentina prohibe juguetes chinos por riesgos para la salud infantil",
-   "resumen": "Las pruebas detectaron concentraciones de ftalatos superiores al doble del límite permitido. Estas sustancias, utilizadas para dar flexibilidad a los plásticos, están restringidas por el Ministerio de Salud debido a los posibles riesgos para la salud infantil.",
-   "fecha": "2026-12-23T14:58:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/una-bomba-ya-opera-en-la-mina-san-lorenzo-de-sorata-y-defensa-preve-instalar-mas-equipos-para-el-rescate/",
-   "titulo": "Una bomba ya opera en la mina San Lorenzo de Sorata y Defensa prevé instalar más equipos para el rescate",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Defensa, Ernesto Justiniano, llegó hasta la mina de San Lorenzo de Luriacani, en el municipio de Sorata, para supervisar las operaciones destinadas al rescate de los trabajadores que permanecen atrapados tras la inundación de la explotación minera. Desde el lugar, la autoridad informó […] La entrada Una bomba ya opera en la mina San Lorenzo de Sorata y Defensa prevé instalar más equipos…",
-   "fecha": "2026-12-23T14:57:20+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/activan-desague-mina-sorata-rescate-mineros-atrapados_1798037660",
-   "titulo": "Activan el desagüe de la mina en Sorata para el rescate de mineros atrapados",
-   "resumen": "El Ministro de Defensa supervisó las operaciones en San Lorenzo de Luriacani. Una trabajadora pidió reforzar los equipos de bombeo para evacuar el agua que mantiene atrapados a sus compañeros.",
-   "fecha": "2026-12-23T14:54:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/bombean-agua-llegar-mineros-atrapados-mina-sorata/202612231053271000890.html",
-   "titulo": "Bombean agua para llegar hasta los mineros atrapados en una mina de Sorata",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, supervisa las operaciones de rescate y coordina la incorporación de tres bombas de agua adicionales para acelerar el desagüe de la mina San Lorenzo de Luriacani, donde trabajadores permanecen atrapados tras una inundación.",
-   "fecha": "2026-12-23T14:53:27+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/revilla-anuncia-desembolsos-para-44-alcaldias-que-cumplieron-requisitos-ante-emergencias-climaticas/",
-   "titulo": "Revilla anuncia desembolsos para 44 alcaldías que cumplieron requisitos ante emergencias climáticas",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El gobernador de La Paz, Luis Revilla, informó que 44 municipios, principalmente del norte paceño, recibirán recursos en los siguientes días para atender las emergencias de cada sector luego de hacer su solicitud y cumplir con la presentación de todos los requisitos. “69 municipios han presentado […] La entrada Revilla anuncia desembolsos para 44 alcaldías que cumplieron requisitos ante emergencias…",
-   "fecha": "2026-12-23T14:50:44+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/extraditan-a-estados-unidos-a-su-yuanmiao-presunto-jefe-de-una-mega-red-de-estafas-con-criptomonedas-que-operaba-desde-birmania/",
-   "titulo": "Extraditan a Estados Unidos a Su Yuanmiao, presunto jefe de una mega red de estafas con criptomonedas que operaba desde Birmania",
-   "resumen": "El ciudadano chino de 37 años llegó desde Japón acusado de liderar una organización criminal transnacional que defraudó a víctimas en todo el mundo mediante plataformas digitales de inversión falsas",
-   "fecha": "2026-12-23T14:50:43+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/el-grinch-cambia-de-corazon-y-lleva-juguetes-a-los-ninos-internados-en-el-hospital-del-nino/",
-   "titulo": "El Grinch cambia de corazón y lleva juguetes al Hospital del Niño de La Paz",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – La Navidad llegó con una sorpresa para los niños internados en el Hospital del Niño de La Paz. Este martes, el concejal Fernando Ruiz visitó el centro de salud acompañado del Grinch y llevó juguetes para los pequeños que atraviesan estas fechas lejos de sus hogares […] La entrada El Grinch cambia de corazón y lleva juguetes al Hospital del Niño de La Paz se publicó primero en ABI .",
-   "fecha": "2026-12-23T14:50:25+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/gobernaci%C3%B3n-pace%C3%B1a-prev%C3%A9-reubicaci%C3%B3n-de-poblaciones-en-riesgo-y-paralizaci%C3%B3n-de-miner%C3%ADa",
-   "titulo": "Gobernación paceña prevé reubicación de poblaciones en riesgo y paralización de minería para prevenir desastres",
-   "resumen": "La Gobernación de La Paz prevé tareas para reubicar a las poblaciones asentadas en zonas de riesgo y promover la paralización de las actividades mineras durante la época de lluvias, como parte de las medidas preventivas frente a posibles inundaciones y desbordes de ríos.",
-   "fecha": "2026-12-23T14:46:58+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/el-piloto-que-lanzo-folletos-sobre-la-habana-rechazo-que-recauden-dinero-para-su-fianza-en-florida/",
-   "titulo": "El piloto que lanzó folletos sobre La Habana rechazó que recauden dinero para su fianza en Florida",
-   "resumen": "Steven Mylrea, canadiense arrestado por resistencia a la autoridad, sigue detenido por una orden migratoria aunque ya tiene fijados USD 11.000 de garantía. Su próxima audiencia es el 19 de enero de 2027",
-   "fecha": "2026-12-23T14:45:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/23/taxis-sin-conductor-en-las-vegas-asi-funciona-el-nuevo-servicio-de-robotaxis-de-hyundai-y-motional/",
-   "titulo": "Taxis sin conductor en Las Vegas: así funciona el nuevo servicio de robotaxis de Hyundai y Motional",
-   "resumen": "El nuevo servicio opera en sectores delimitados y permite solicitar un vehículo sin conductor como parte de las opciones habituales de transporte",
-   "fecha": "2026-12-23T14:39:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/rodrigo-paz-llega-santa-cruz-anuncia-obras-enlosetado-54-municipios_1798036391",
-   "titulo": "Rodrigo Paz llega a Santa Cruz y anuncia obras de enlosetado para 54 municipios",
-   "resumen": "El presidente puso en marcha un programa que contempla 82 proyectos de enlosetado de calles y avenidas, con un financiamiento de $us 92,7 millones de Fonplata y la generación de empleos locales.",
-   "fecha": "2026-12-23T14:33:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/mineros-siguen-atrapados-vida-sorata",
-   "titulo": "Mineros siguen atrapados “con vida” en Sorata",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, informó que el Gobierno refuerza las operaciones de rescate con más de 180 efectivos y rescatistas movilizados para llegar hasta los trabajadores atrapados en el interior de la mina. Indicó que se logró establecer comunicación con los mineros, quienes reciben aire mediante una manga de ventilación que continúa operativa. Los reportes preliminares señalan que serían entre 33 y 34 trabajadores.",
-   "fecha": "2026-12-23T14:32:51+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/personal-del-sbra-b-de-la-armada-boliviana-se-traslado-desde-la-paz-hasta-mapiri-para-apoyar-en-tareas-de-rescate/",
-   "titulo": "Personal del (SBRA B) de la armada boliviana se trasladó desde La Paz hasta Mapiri para apoyar en tareas de rescate",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) se trasladó desde la ciudad de La Paz hasta el municipio de Mapiri para brindar apoyo en las tareas de búsqueda y rescate, ante la emergencia provocada por el desborde de ríos y los […] La entrada Personal del (SBRA B) de la armada boliviana se trasladó desde La Paz hasta Mapiri para apoyar en tareas de rescate se publicó primero…",
-   "fecha": "2026-12-23T14:31:23+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/feminicidio-tropico-victima-recibio-disparo-cabeza-buscan-concubino/202612231029461000888.html",
-   "titulo": "Feminicidio en el Trópico: mujer muere de un disparo en la cabeza y buscan a su pareja",
-   "resumen": "Giovanna T.V., de 31 años, fue encontrada sin vida en Valle Sacta, Puerto Villarroel. El principal sospechoso es su concubino, quien permanece prófugo. El hecho deja a dos niños, de 11 y seis años, en la orfandad.",
-   "fecha": "2026-12-23T14:29:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-tsa-preve-inspeccionar-a-mas-de-40-millones-de-pasajeros-durante-las-fiestas-en-aeropuertos-estadounidenses/",
-   "titulo": "La TSA prevé inspeccionar a más de 40 millones de pasajeros durante las fiestas en aeropuertos estadounidenses",
-   "resumen": "La proyección abarca del 18 de diciembre al 3 de enero y sitúa este período como el de mayor movimiento navideño en dos décadas, según la Administración Federal de Aviación",
-   "fecha": "2026-12-23T14:25:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/vamos-a-rescatarlos-alcalde-de-sorata-acompana-las-labores-para-salvar-a-los-mineros-atrapados/",
-   "titulo": "“Vamos a rescatarlos”: alcalde de Sorata acompaña las labores para salvar a los mineros atrapados",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El alcalde de Sorata, Eustaquio Huayta, acompaña este miércoles los trabajos del Gobierno nacional para salvar a los 30 mineros atrapados en la mina San Lorenzo tras las riadas provocadas por las intensas lluvias. “Nos han confirmado de que están vivos nuestros hermanos y estoy seguro […] La entrada “Vamos a rescatarlos”: alcalde de Sorata acompaña las labores para salvar a los mineros atrapados se…",
-   "fecha": "2026-12-23T14:24:14+00:00",
-   "medio": "ABI"
   }
  ]
 }
