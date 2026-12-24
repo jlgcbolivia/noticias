@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T18:54:33.099970+00:00",
+ "actualizado": "2026-12-24T19:49:33.120196+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,73 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/estamos-aislados-riada-deja-incomunicados-a-pobladores-de-luriacani-tras-destruir-dos-caminos-en-sorata-CC25720705",
+   "titulo": "“Estamos aislados”: Riada deja incomunicados a pobladores de Luriacani tras destruir dos caminos en Sorata",
+   "resumen": "Luriacani es una comunidad ubicada en el municipio de Sorata, provincia Larecaja, al norte del departamento de La Paz. La riada destruyó el puente de acceso ...",
+   "fecha": "2026-12-24T19:49:33.120196+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-joven-que-viajaba-a-casa-por-navidad-murio-tras-recibir-disparos-de-un-agente-de-policia-en-oregon/",
+   "titulo": "Una joven que viajaba a casa por Navidad murió tras recibir disparos de un agente de policía en Oregón",
+   "resumen": "Katherine “Katie” Timmerman, de 26 años, viajaba desde Washington hacia Utah cuando un agente de Burns se acercó a ella en el estacionamiento de una tienda. Se desconoce qué motivó ese contacto ni las circunstancias que derivaron en el uso de fuerza letal",
+   "fecha": "2026-12-24T19:43:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-acusado-por-el-secuestro-de-una-madre-de-florida-podria-enfrentar-la-pena-de-muerte-el-juicio-sera-en-2028/",
+   "titulo": "El acusado por el secuestro de una madre de Florida podría enfrentar la pena de muerte: el juicio será en 2028",
+   "resumen": "Un magistrado federal rechazó solicitud defensiva; familiares esperan avances procesales tras hallazgo corporal, mientras fiscales preparan argumentos ante eventual condena capital, según documentos judiciales, si jurado determina culpabilidad",
+   "fecha": "2026-12-24T19:33:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/la-gobernacion-crucena-cambia-su-imagen-institucional-y-se-denomina-gobierno-de-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=la-gobernacion-crucena-cambia-su-imagen-institucional-y-se-denomina-gobierno-de-santa-cruz",
+   "titulo": "La Gobernación cruceña cambia su imagen institucional y se denomina “Gobierno de Santa Cruz”",
+   "resumen": "La Gobernación cruceña decidió cambiar su imagen institucional y, ahora, adoptó el denominativo de “Gobierno de Santa Cruz” como una forma de consolidar su visión autonómica. “La visión es mostrar… The post La Gobernación cruceña cambia su imagen institucional y se denomina “Gobierno de Santa Cruz” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-24T19:28:50+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-irs-cambia-las-condiciones-del-credito-tributario-por-hijos-y-otros-tres-beneficios-fiscales-en-eeuu/",
+   "titulo": "El IRS cambia las condiciones del Crédito Tributario por Hijos y otros tres beneficios fiscales en EEUU",
+   "resumen": "La nueva disposición establece un requisito de ciudadanía o situación migratoria para recibir el dinero adicional durante la próxima temporada de declaraciones",
+   "fecha": "2026-12-24T19:26:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/vivo-papa-noel-recorre-mundo-asi-puedes-seguir-ruta-tiempo-real_1798140270",
+   "titulo": "EN VIVO | Papá Noel recorre el mundo: así puedes seguir su ruta en tiempo real",
+   "resumen": "Google habilitó una plataforma interactiva que permite seguir en tiempo real el viaje de Papá Noel, conocer los países que ya visitó y ver cuándo se acerca a tu país.",
+   "fecha": "2026-12-24T19:25:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/en-sucre-alcaldesa-tardio-entrega-tres-nuevos-carros-basureros/",
+   "titulo": "En Sucre, alcaldesa Tardío entrega tres nuevos carros basureros",
+   "resumen": "Sucre, 24 de diciembre de 2026 (ABI).– La alcaldesa de Sucre, Fátima Tardío, entregó este jueves tres nuevos carros basureros con el fin de renovar el equipamiento municipal y fortalecer el servicio de aseo urbano. “Que mejor regalo, un sistema de recojo de basura de alto nivel, tecnologizado, moderno, disciplinado, sin lugar a dudas, genera […] La entrada En Sucre, alcaldesa Tardío entrega tres nuevos carros basureros se publicó primero en ABI .",
+   "fecha": "2026-12-24T19:12:16+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-brasileno-fue-condenado-en-florida-por-vender-credenciales-falsas-que-prometian-proteccion-contra-la-deportacion/",
+   "titulo": "Un brasileño fue condenado en Florida por vender credenciales falsas que prometían protección contra la deportación",
+   "resumen": "El acusado cobraba hasta USD 450 por certificados con emblemas oficiales, engañaba a inmigrantes y se presentaba como representante de organismos federales estadounidenses",
+   "fecha": "2026-12-24T19:07:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/atraparon-en-alabama-al-hombre-acusado-de-matar-a-su-pareja-en-un-estacionamiento-de-miami-dade/",
+   "titulo": "Atraparon en Alabama al hombre acusado de matar a su pareja en un estacionamiento de Miami-Dade",
+   "resumen": "Los detectives de homicidios identificaron a David Anthony Rivas un día después de que apareciera el cuerpo de Margueda Ponthieux en el complejo Point Ives; enfrentará un cargo de homicidio en segundo grado",
+   "fecha": "2026-12-24T19:01:49+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/anh-instruye-a-ypfb-garantizar-el-suministro-de-diesel-gasolina-y-glp-en-navidad-y-ano-nuevo-EB25716828",
    "titulo": "ANH instruye a YPFB garantizar el suministro de diésel, gasolina y GLP en Navidad y Año Nuevo",
@@ -57,8 +120,15 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-entrega-comodato-mas-1600-metros-cuadrados-policia-adiestramiento-canes/202612241454301000963.html",
+   "titulo": "Alcaldía entrega en comodato más de 1.600 metros cuadrados a la Policía para adiestramiento de canes",
+   "resumen": "La primera autoridad municipal resaltó la importancia de brindar seguridad a la ciudadanía y destacó el trabajo que se realiza desde la Unidad de Canes de la Policía.",
+   "fecha": "2026-12-24T18:54:30+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://www.opinion.com.bo/cochabamba/gobernacion-cochabamba-entregan-atajados-vila-vila-alalay/202612241450071000961.html",
-   "titulo": "La Gobernación de Cochabamba entregan atajados en Vila Vila y Alalay",
+   "titulo": "La Gobernación de Cochabamba entrega atajados en Vila Vila y Alalay",
    "resumen": "El objetivo es atender a familias con agua de consumo y para riego a decenas de familias de comunidades de estos municipios.",
    "fecha": "2026-12-24T18:50:07+00:00",
    "medio": "Opinión"
@@ -104,6 +174,13 @@
    "resumen": "Los principales índices estadounidenses avanzaron en una jornada acortada por Nochebuena, con el Dow Jones en 50.538,62 puntos y los mercados cerrados el viernes por el feriado navideño en Estados Unidos",
    "fecha": "2026-12-24T18:34:54+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/habilitan-atencion-20-00-extender-permisos-viaje-feriados-fin-ano_1798137214",
+   "titulo": "Permisos de viaje para menores: estos son los horarios de atención en Navidad y Año Nuevo",
+   "resumen": "En Santa Cruz de la Sierra, Personal de la Defensoría atenderá con este servicio en su oficina central ubicada en la zona del Zoológico y los dos puntos instalados al interior de la terminal Bimodal.",
+   "fecha": "2026-12-24T18:33:34+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/rio-janeiro-arde-plena-navidad-ola-calor-cinco-grados-alta-normal_1798136041",
@@ -3436,83 +3513,6 @@
    "resumen": "\"No es muy alentador el pronóstico (de lluvias) para estos días, especialmente hasta fin de año, (y) en los primeros días de enero\", afirmó el mandatario, quien enfatizó que la \"situación es crítica\".",
    "fecha": "2026-12-23T15:16:39+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/francia-adelanta-celebracion-elecciones-presidenciales-2027_1798038871",
-   "titulo": "Francia adelanta la celebración de sus elecciones presidenciales de 2027",
-   "resumen": "Las elecciones presidenciales francesas de 2027 se han adelantado una semana y tendrán lugar los días 11 y 25 de abril, según anunció el miércoles el Palacio del Elíseo tras varias semanas de polémica en torno al calendario inicial",
-   "fecha": "2026-12-23T15:14:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/ministro-habl%C3%B3-con-los-mineros-atrapados-%E2%80%9Chemos-mandado-un-mensaje-de-aliento-que-aguanten%E2%80%9D",
-   "titulo": "Ministro habló con los mineros atrapados: “Hemos mandado un mensaje de aliento, que aguanten”",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, llegó a la comunidad San Lorenzo de Sorata, donde supervisa las tareas de rescate de los mineros atrapados tras las lluvias y pudo comunicarse con ellos. “Hemos mandado un mensaje de aliento, que aguanten, que aguantemos por Bolivia, que aguantemos por nuestra patria, que tengan fuerza y esperanza, que en unas dos o tres horas, Dios mediante, podamos sacarlos con vidas a todos”, dijo la mañana de este…",
-   "fecha": "2026-12-23T15:14:22+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/revilla-anuncia-que-44-municipios-accederan-a-recursos-y-advierte-en-enero-seria-el-pico-del-supernino/?utm_source=rss&utm_medium=rss&utm_campaign=revilla-anuncia-que-44-municipios-accederan-a-recursos-y-advierte-en-enero-seria-el-pico-del-supernino",
-   "titulo": "Revilla anuncia que 44 municipios accederán a recursos y advierte en enero sería el pico del “Súperniño”",
-   "resumen": "El gobernador de La Paz, Luis Revilla, informó que 44 municipios, principalmente del norte paceño, recibirán recursos en los siguientes días para atender las emergencias de cada sector luego de… The post Revilla anuncia que 44 municipios accederán a recursos y advierte en enero sería el pico del “Súperniño” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T15:12:33+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/nuevas-pruebas-contra-larry-millete-paso-dinero-a-criptomonedas-y-freno-que-sus-hijos-hablaran-con-la-policia/",
-   "titulo": "Nuevas pruebas contra Larry Millete: pasó dinero a criptomonedas y frenó que sus hijos hablaran con la policía",
-   "resumen": "Un tribunal de San Diego liberó cerca de 1.300 elementos del expediente, que incluyen registros financieros, escuchas telefónicas y documentos sobre las entrevistas a los hijos de la pareja",
-   "fecha": "2026-12-23T15:07:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/paz-plantea-una-nueva-politica-hidrocarburifera-y-proyecta-a-ypfb-como-actor-estrategico-de-la-integracion-regional/",
-   "titulo": "Paz plantea una nueva política hidrocarburífera y proyecta a YPFB como actor estratégico de la integración regional",
-   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – El presidente del Estado, Rodrigo Paz, planteó una nueva etapa para el sector hidrocarburífero boliviano, basada en una nueva normativa, la apertura a socios privados nacionales e internacionales y el fortalecimiento de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) como empresa estratégica para el desarrollo y la integración […] La entrada Paz plantea una nueva política hidrocarburífera y…",
-   "fecha": "2026-12-23T15:05:25+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/trabajos-de-rescate-con-el-apoyo-de-un-helicoptero-de-defensa-civil/",
-   "titulo": "Trabajos de rescate con el apoyo de un helicóptero de Defensa Civil",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Defensa, Ernesto Justiniano Urenda, junto al alcalde del Gobierno Autónomo Municipal de Sorata, Lic. Eustaquio Huayta Poma y los concejales municipales Samuel Paye e Hilarión Soto, acompañan en las labores de rescate de los 34 trabajadores mineros atrapados en la comunidad San Lorenzo […] La entrada Trabajos de rescate con el apoyo de un helicóptero de Defensa Civil se publicó primero en…",
-   "fecha": "2026-12-23T15:00:28+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/mineros-siguen-atrapados-con-vida-en-sorata-les-dan-oxigeno-por-una-manga-y-trabajan-para-liberar-la-bocamina-KI25692679",
-   "titulo": "Mineros siguen atrapados “con vida” en Sorata: les dan oxígeno por una manga y trabajan para liberar la bocamina",
-   "resumen": "En las labores de rescate trabajan efectivos de las tres fuerzas, de la FAPSAR, la SRAD, de la Fuerza de la Armada y el Ejército, informó el viceministro de ...",
-   "fecha": "2026-12-23T14:59:12.061528+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/los-mineros-estan-mas-de-30-horas-sin-comer-con-frio-y-han-perdido-hasta-la-esperanza-de-salir-revela-dirigente-de-sorata-JI25692830",
-   "titulo": "“Los mineros están más de 30 horas sin comer, con frío y han perdido hasta la esperanza de salir”, revela dirigente de Sorata",
-   "resumen": "Tras la riada, otro grupo de trabajadores se contactó con los afectados para tranquilidad de sus familias, pero el rescate no es una tarea fácil.",
-   "fecha": "2026-12-23T14:59:12.061528+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/juez-que-beneficio-a-carla-lorena-anez-enfrenta-su-audiencia-por-trafico-de-influencias-y-consorcio-BI25693112",
-   "titulo": "Juez que benefició a Carla Lorena Áñez enfrenta su audiencia por tráfico de influencias y consorcio",
-   "resumen": "Gutiérrez fue procesado luego que determinar la libertad de su colega Carla Lorena Áñez , investigada por supuestamente favorecer a miembros del PCC.",
-   "fecha": "2026-12-23T14:59:12.061528+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/como-estara-el-clima-en-nochebuena-estas-son-las-condiciones-previstas-para-el-eje-central-CI25693320",
-   "titulo": "¿Cómo estará el clima en Nochebuena? Estas son las condiciones previstas para el eje central",
-   "resumen": "El Senamhi pronostica cielos nubosos y poco nubosos para el eje central del país durante el 23 y 24 de diciembre",
-   "fecha": "2026-12-23T14:59:12.061528+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-llega-a-porongo-para-participar-de-acto-de-entrega-de-convenios-dentro-del-programa-de-empleos-BI25693938",
-   "titulo": "Rodrigo Paz llega a Porongo para participar de acto de entrega de convenios dentro del programa de empleos",
-   "resumen": "El presidente llegó hasta este municipio cruceño junto al ministro Óscar Mario Justiniano en un evento que se desarrolla en presencia de otras autoridades",
-   "fecha": "2026-12-23T14:59:12.061528+00:00",
-   "medio": "Unitel"
   }
  ]
 }
