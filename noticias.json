@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T20:48:04.444264+00:00",
+ "actualizado": "2026-12-24T21:44:51.304614+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-manda-un-mensaje-de-unidad-por-navidad-y-destaca-el-rescate-de-los-mineros-en-sorata-DC25722809",
+   "titulo": "Rodrigo Paz manda un mensaje de unidad por Navidad y destaca el rescate de los mineros en Sorata",
+   "resumen": "El mandatario recordó a las víctimas de los desastres en La Paz y destacó el rescate de los 26 mineros que quedaron atrapados en una mina tras una riada",
+   "fecha": "2026-12-24T21:44:51.304614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/dictan-30-dias-de-detencion-preventiva-para-la-jueza-carla-lorena-anez-KC25722967",
+   "titulo": "Dictan 30 días de detención preventiva para la jueza Carla Lorena Añez",
+   "resumen": "La Fiscalía confirmó que la jueza será recluida en la cárcel de Palmasola, mientras se llevan adelante las investigaciones en su contra por los presuntos del...",
+   "fecha": "2026-12-24T21:44:51.304614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/sale-a-la-luz-un-nuevo-video-del-robo-a-la-casa-del-novio-de-la-boda-del-ano-FC25722142",
+   "titulo": "Sale a la luz un nuevo video del robo a la casa del novio de la ‘boda del año’",
+   "resumen": "El robo ocurrió la noche del sábado mientras que los novios, Maguiver Choque Serrano y María Sullca Mamani, celebraban su boda que se viralizó y fue conocida...",
+   "fecha": "2026-12-24T21:44:51.304614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tome-sus-previsiones-asi-estaran-las-temperaturas-en-santa-cruz-para-el-feriado-largo-de-navidad-GC25722455",
+   "titulo": "Tome sus previsiones: Así estarán las temperaturas en Santa Cruz para el feriado largo de Navidad",
+   "resumen": "El calor y las lluvias se harán presentes durante el último fin de semana de 2026, según el pronóstico del especialista Luis Alberto Alpire, quien también ad...",
+   "fecha": "2026-12-24T21:44:51.304614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/juzgado-posterga-para-el-29-de-diciembre-la-audiencia-de-carlos-spencer-DC25722313",
+   "titulo": "Juzgado posterga para el 29 de diciembre la audiencia de Carlos Spencer",
+   "resumen": "El abogado Alberto Cornejo manifestó que la defensa solicitará medidas menos gravosas contra el magistrado Carlos Spencer",
+   "fecha": "2026-12-24T21:44:51.304614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/presidente-paz-llama-a-las-familias-bolivianas-a-celebrar-la-navidad-con-fe-esperanza-y-unidad/",
+   "titulo": "Presidente Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad",
+   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz Pereira, expresó sus deseos de paz, cariño y esperanza e invitó a compartir esta fecha con los seres queridos, sin olvidar a quienes ya partieron. “Les quiero […] La entrada Presidente Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad se publicó primero…",
+   "fecha": "2026-12-24T21:39:26+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-va-palmasola-30-dias-presunto-consorcio-judicial_1798148238",
+   "titulo": "Jueza Áñez va a Palmasola por 30 días por presunto consorcio judicial",
+   "resumen": "El juez Helver Cabrera dispuso la detención preventiva de Carla Lorena Áñez, aunque la Fiscalía había solicitado 180 días. La jueza es investigada por presuntos acuerdos con Álvaro Gutiérrez para favorecer resoluciones judiciales",
+   "fecha": "2026-12-24T21:37:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/ley-1813-amplian-junio-2027-plazo-regularizar-deudas-tributarias/202612241734581000967.html",
+   "titulo": "Ley 1813: amplían hasta junio de 2027 el plazo para regularizar deudas tributarias",
+   "resumen": "El presidente del Estado, Rodrigo Paz, promulgó la Ley 1813 que amplía hasta el 30 de junio de 2027 el plazo para que los contribuyentes puedan regularizar sus deudas tributarias. “Se amplía hasta el 30 de junio de 2027, el plazo para la...",
+   "fecha": "2026-12-24T21:34:58+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/alto-tarija-marcan-record-calor-diciembre/202612241728551000965.html",
+   "titulo": "El Alto y Tarija marcan récord de calor en diciembre",
+   "resumen": "El Alto y Tarija registraron temperaturas máximas históricas este mes, al igual que la localidad de Tarapaya, en Potosí, debido al ascenso de temperaturas que se presenta desde hace dos semanas en gran parte del territorio nacional, informó Jaime...",
+   "fecha": "2026-12-24T21:28:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/papa-leon-celebra-misa-nochebuena-verlo-bolivia_1798147151",
+   "titulo": "El papa León celebra la misa de Nochebuena: ¿cómo verlo desde Bolivia?",
+   "resumen": "La ceremonia comenzó a las 22:00 (hora del Vaticano), 17:00 en Bolivia, en la Basílica de San Pedro. El pontífice también tiene previstas otras celebraciones para Navidad y Año Nuevo.",
+   "fecha": "2026-12-24T21:19:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/clint-eastwood-tiene-cruz-cementerio-sad-hill-inscripcion-poncho-sombrero_1798146914",
+   "titulo": "Clint Eastwood ya tiene su cruz en el cementerio Sad Hill: inscripción, poncho y sombrero",
+   "resumen": "La Asociación Cultural Sad Hill, impulsora de la revitalización del camposanto, colocó una lápida dedicada a al actor y director de cine estadounidense. Una cruz de madera con la inscripción con su nombre y las fechas 1930-2026, que cubrieron con el mítico poncho 'estilo Eastwood' junto con el no menos emblemático sombrero y un rifle.",
+   "fecha": "2026-12-24T21:15:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/cochabamba/rescatan-dos-mujeres-reportadas-secuestradas-tropico-aprehenden-sospechoso_1798146877",
+   "titulo": "Rescatan a dos mujeres reportadas como secuestradas en el Trópico y aprehenden a un sospechoso",
+   "resumen": "Las víctimas, de 29 y 24 años, fueron encontradas en San Gabriel, Villa Tunari, en menos de 24 horas. La Policía investiga videos en los que aparecen maniatadas",
+   "fecha": "2026-12-24T21:14:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-fiscales-en-el-caso-de-lindsay-clancy-quieren-prohibir-las-transmisiones-en-vivo-y-la-ropa-rosa/",
+   "titulo": "Los fiscales en el caso de Lindsay Clancy quieren prohibir las transmisiones en vivo y la ropa rosa",
+   "resumen": "El pedido se fundamenta en los incidentes de seguridad, la exposición mediática y el presunto acoso a integrantes del proceso durante el primer juicio",
+   "fecha": "2026-12-24T20:59:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/rosalia-dona-zapatillas-ballet-gira-lux-subasta-benefica-navidena_1798145618",
+   "titulo": "Rosalía dona sus zapatillas de ballet de la gira 'Lux' a una subasta benéfica navideña",
+   "resumen": "Las puntas de ballet clásico (símbolo característico de la gira) de Rosalía, quien ya donó en años anteriores objetos a esta subasta benéfica que recauda fondos para repartir juguetes entre niños vulnerables, están firmadas y dedicadas por la artista con un \"con amor\", según explicó la organización.",
+   "fecha": "2026-12-24T20:53:44+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/caso-mariaca-fiscalia-y-policia-allanan-un-edificio-en-la-zona-sur-de-la-ciudad-de-la-paz-GC25722253",
    "titulo": "Caso Mariaca: Fiscalía y Policía allanan un edificio en la zona sur de la ciudad de La Paz",
@@ -55,6 +153,13 @@
    "resumen": "En redes sociales circularon videos de ellas siendo amedrentadas, y aparentemente junto a armas de fuego y droga",
    "fecha": "2026-12-24T20:48:04.444264+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/villa-montes-registro-44-c-nochebuena-ubico-ciudades-calientes-mundo_1798144686",
+   "titulo": "Villa Montes registró 44°C en Nochebuena y se ubicó entre las ciudades más calientes del mundo",
+   "resumen": "Este jueves, el municipio tarijeño, de la región del Chaco, alcanzó la cuarta temperatura máxima más alta del registro internacional, con 44°C. La sensación térmica de este jueves fue superior a 47 °C. Santa Cruz no se queda atrás, San José de Chiquitos y San Matías también figuran entre los lugares con mayor temperatura promedio.",
+   "fecha": "2026-12-24T20:38:06+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/chatbots-ia-dejan-dar-consejos-medicos-seguros-cuando-pacientes-rebaten_1798144014",
@@ -128,7 +233,7 @@
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/vas-usar-pirotecnia-navidad-bomberos-alertan-riesgos-pirotecnia_1798140705",
-   "titulo": "¿Vas a usar pirotecnia en Navidad? Bomberos alertan sobre los riesgos de la pirotecnia",
+   "titulo": "¿Vas a usar pirotecnia en Navidad? Bomberos alertan sobre los riesgos de su manejo",
    "resumen": "Bomberos emitieron recomendaciones para el uso responsable de pirotecnia durante las fiestas de fin de año y remarcaron que estos artefactos no solo ponen en riesgo a los niños, sino que también afectan a los animales por los fuertes estruendos.",
    "fecha": "2026-12-24T19:31:45+00:00",
    "medio": "El Deber"
@@ -3408,111 +3513,6 @@
    "resumen": "La avioneta proveniente de Bolivia fue interceptada en la localidad de Piquillín, en Córdoba. Cinco personas fueron detenidas",
    "fecha": "2026-12-23T16:13:32+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/estados-unidos-emitio-una-alerta-sanitaria-por-la-transmision-de-una-nueva-variante-de-la-viruela-del-mono/",
-   "titulo": "Estados Unidos emitió una alerta sanitaria por la transmisión de una nueva variante de la viruela del mono",
-   "resumen": "Los Centros para el Control y la Prevención de Enfermedades (CDC) confirmaron más de 360 casos del clado Ib de mpox en 31 estados desde noviembre de 2024",
-   "fecha": "2026-12-23T16:12:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/sorata-defensa-preve-rescatar-este-miercoles-a-los-trabajadores-mineros-atrapados/?utm_source=rss&utm_medium=rss&utm_campaign=sorata-defensa-preve-rescatar-este-miercoles-a-los-trabajadores-mineros-atrapados",
-   "titulo": "Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, prevé rescatar este mismo miércoles a los 30 trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, del departamento… The post Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T16:09:56+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/confirman-contacto-mineros-atrapados-sorata-fab-lleva-equipos-bombeo",
-   "titulo": "Confirman contacto con mineros atrapados en Sorata y la FAB lleva equipos de bombeo para evacuar el agua",
-   "resumen": "El operativo para rescatar a más de 30 trabajadores mineros atrapados en la mina San Lorenzo, en la comunidad de Uriakani, municipio de Sorata, se intensifica con el apoyo de un helicóptero de la Fuerza Aérea Boliviana (FAB), que ya se encuentra en la zona de emergencia y trasladará una bomba para evacuar el agua acumulada en el interior del socavón.",
-   "fecha": "2026-12-23T16:09:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-plantea-identificar-reconvertir-obras-publicas-califica-elefantes-azules_1798042139",
-   "titulo": "Paz plantea identificar y reconvertir obras públicas que califica como “elefantes azules”",
-   "resumen": "El Gobierno anunció en julio un inventario nacional de infraestructuras sin uso. Una investigación reciente identificó 25 proyectos abandonados o con funcionamiento irregular en cinco departamentos, con inversiones cercanas a 3.000 millones de bolivianos.",
-   "fecha": "2026-12-23T16:08:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/paz-advierte-sobre-nuevas-formas-de-golpe-y-apunta-al-uso-de-redes-sociales-contra-su",
-   "titulo": "Paz advierte sobre nuevas formas de golpe y apunta al uso de redes sociales contra su Gobierno",
-   "resumen": "El presidente Rodrigo Paz advirtió sobre nuevas formas de intentar dar golpes y desequilibrar a su Gobierno, entre ellas el uso de redes sociales, que, según afirmó, pueden utilizarse para pagar la difusión de mensajes contra autoridades y gestiones gubernamentales. “Antes, en su momento, fueron Zúñigas y la justicia se encargó de que nunca más, y espero que así sea. Y tenemos que defender todos que una tanqueta entre a la plaza Murillo. Hay…",
-   "fecha": "2026-12-23T16:08:58+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/estados-unidos-realiza-ejercicios-militares-cerca-cuba-medio-creciente-tension_1798041789",
-   "titulo": "Estados Unidos realiza ejercicios militares cerca de Cuba en medio de una creciente tensión",
-   "resumen": "Estados Unidos realizó este martes ejercicios militares cerca de la base de Guantánamo. Entrenamiento marítimo y anfibio informó el Comando Sur estadounidense, pero para algunos analistas políticos, como Frank Rodríguez, podría tener el trasfondo de una intervención militar",
-   "fecha": "2026-12-23T16:03:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/mas-de-la-mitad-de-los-que-usan-chatbots-en-estados-unidos-ya-contrata-menos-profesionales-o-paga-menos-servicios/",
-   "titulo": "Más de la mitad de los que usan chatbots en Estados Unidos ya contrata menos profesionales o paga menos servicios",
-   "resumen": "Casi dos de cada tres no pagan de su bolsillo el asistente que más usan. Y el recorte empieza por las finanzas y los trámites",
-   "fecha": "2026-12-23T16:03:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/sorata-defensa-preve-rescatar-este-miercoles-trabajadores-mineros",
-   "titulo": "Sorata: Defensa prevé rescatar este miércoles a los trabajadores mineros atrapados",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, prevé rescatar este mismo miércoles a los 30 trabajadores atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, del departamento de La Paz, tras las riadas provocadas por las intensas lluvias. \"Acabamos de hablar personalmente con la gente que está en la mina, hemos mandado un mensaje de aliento, que aguante, que aguantemos por Bolivia, por nuestra patria, que tengan fuerza y…",
-   "fecha": "2026-12-23T16:02:53+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/tres-expresidentes-repudian-accion-judicial-del-hermano-del-ministro-justiniano-contra-medios-paz-guarda-silencio/?utm_source=rss&utm_medium=rss&utm_campaign=tres-expresidentes-repudian-accion-judicial-del-hermano-del-ministro-justiniano-contra-medios-paz-guarda-silencio",
-   "titulo": "Tres expresidentes repudian acción judicial del hermano del ministro Justiniano contra medios; Paz guarda silencio",
-   "resumen": "Tres expresidentes del Estado repudiaron la acción judicial iniciada por Diego Andrés Justiniano, hermano del ministro Oscar Justiniano, en contra de tres medios de comunicación, y advirtieron riesgos contra la… The post Tres expresidentes repudian acción judicial del hermano del ministro Justiniano contra medios; Paz guarda silencio first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T15:58:17+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/operativo-de-rescate-en-marcha-retiran-el-agua-y-el-lodo-del-tunel-para-sacar-a-los-mas-de-30-mineros-atrapados-en-sorata-OI25693739",
-   "titulo": "Operativo de rescate en marcha: retiran el agua y el lodo del túnel para sacar a los más de 30 mineros atrapados en Sorata",
-   "resumen": "La bomba no deja de operar para retirar el agua que ingresó a los túneles el martes, tras la inclemente riada. A ella se han sumado operarios de otro tipo de...",
-   "fecha": "2026-12-23T15:54:50.417179+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/aguanten-ministro-justiniano-habla-con-los-mineros-y-les-dice-que-en-unas-dos-o-tres-horas-podremos-sacarlos-BI25694261",
-   "titulo": "“Aguanten”: Ministro Justiniano habla con los mineros y les dice que “en unas dos o tres horas podremos sacarlos”",
-   "resumen": "Uno de los dirigentes de las cooperativas que operan en la zona reveló que los trabajadores están sin alimento más de un día, con frío y algunos “han perdido...",
-   "fecha": "2026-12-23T15:54:50.417179+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/secuestro-en-montero-familiares-de-la-victima-declaran-en-la-felcc-AI25694554",
-   "titulo": "Secuestro en Montero: familiares de la víctima declaran en la Felcc",
-   "resumen": "A raíz del reporte, la Policía activó el “Plan Z” para ubicar a la víctima y a los responsables, mientras que la Fiscalía abrió de oficio la investigación co...",
-   "fecha": "2026-12-23T15:54:50.417179+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/lo-ideal-es-que-no-haya-estado-de-excepcion-justiniano-anuncia-que-en-enero-evaluaran-la-medida-LE25659570",
-   "titulo": "“Lo ideal es que no haya Estado de excepción”: Justiniano anuncia que en enero evaluarán la medida",
-   "resumen": "El ministro Ernesto Justiniano señaló que el reporte sobre la aplicación del Estado de excepción ya está concluido y será presentado al presidente Rodrigo Pa...",
-   "fecha": "2026-12-23T15:54:50.417179+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/division-profesional-este-miercoles-se-define-el-formato-de-la-temporada-2027-GI25694882",
-   "titulo": "División Profesional: Este miércoles se define el formato de la temporada 2027",
-   "resumen": "Este miércoles se definirá el formato de la temporada de la División Profesional del fútbol boliviano. A las 19:00 está programado el inicio del Consejo, que se realizará de manera virtual y en el que participarán los 16 clubes de la máxima categoría. La Dirección de Competiciones de la Federación B...",
-   "fecha": "2026-12-23T15:54:50.417179+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/23/los-formularios-que-pueden-regularizar-la-situacion-migratoria-de-cubanos-en-estados-unidos-y-los-requisitos-que-exige-cada-uno/",
-   "titulo": "Los formularios que pueden regularizar la situación migratoria de cubanos en Estados Unidos y los requisitos que exige cada uno",
-   "resumen": "Dos vías legales con alcances muy distintos, condiciones estrictas y una advertencia clave sobre salidas del país que podría activar prohibiciones de reingreso para quienes acumularon presencia ilegal",
-   "fecha": "2026-12-23T15:50:48+00:00",
-   "medio": "Infobae"
   }
  ]
 }
