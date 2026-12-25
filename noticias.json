@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T02:56:41.504198+00:00",
+ "actualizado": "2026-12-25T03:57:37.316598+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,41 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://erbol.com.bo/nacional/paz-llama-la-unidad-del-pa%C3%ADs-y-destaca-el-rescate-de-los-26-mineros-en-su-mensaje-navide%C3%B1o",
+   "titulo": "Paz llama a la unidad del país y destaca el rescate de los 26 mineros en su mensaje navideño",
+   "resumen": "El presidente Rodrigo Paz destacó el rescate de los 26 mineros atrapados en Sorota y llamó a la unidad y la esperanza de los bolivianos, en su mensaje navideño, en el que también recordó a las víctimas de los desastres ocurridos en esa región. “26 hombres mineros atrapados supieron estar en unidad y unas Fuerzas Armadas, una Policía boliviana, la institucionalidad del Gobierno lograron trabajar junto a las familias, cooperativistas, vecinos, los…",
+   "fecha": "2026-12-25T03:15:09+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eju.tv/2026/12/una-fuerte-tormenta-interrumpe-los-viajes-de-vacaciones-en-estados-unidos/",
+   "titulo": "Una fuerte tormenta interrumpe los viajes de vacaciones en Estados Unidos",
+   "resumen": "",
+   "fecha": "2026-12-25T02:40:06+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/trump-convoco-a-los-lideres-del-escudo-de-las-americas-a-una-cumbre-en-mar-a-lago-antes-de-fin-de-ano/",
+   "titulo": "Trump convocó a los líderes del Escudo de las Américas a una cumbre en Mar-a-Lago antes de fin de año",
+   "resumen": "",
+   "fecha": "2026-12-25T02:22:14+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/rodrigo-paz-manda-un-mensaje-de-unidad-para-bolivia-por-navidad-y-resalta-el-rescate-de-los-26-mineros/",
+   "titulo": "Rodrigo Paz manda un mensaje de unidad para Bolivia por Navidad y resalta el rescate de los 26 mineros",
+   "resumen": "",
+   "fecha": "2026-12-25T02:09:33+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/evo-morales-dice-que-seguira-en-la-lucha-para-salvar-bolivia-una-vez-mas/",
+   "titulo": "Evo Morales dice que seguirá en la lucha para “salvar Bolivia una vez más”",
+   "resumen": "",
+   "fecha": "2026-12-25T02:05:25+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/calendario-lunar-estados-unidos-cuando-es-la-proxima-luna-llena-de-diciembre-2026/",
    "titulo": "Calendario lunar Estados Unidos: cuándo es la próxima luna llena de diciembre 2026",
@@ -608,6 +643,13 @@
    "resumen": "Este comportamiento podría poner en peligro a los usuarios, advierten los responsables del trabajo que publica la revista Science, quienes describen que estas herramientas parecen centrarse más en ser complacientes que en basarse en la evidencia.",
    "fecha": "2026-12-24T20:26:59+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/organizaciones-de-la-prensa-piden-al-tcp-restablecer-el-orden-legal-tras-fallo-contra-tres",
+   "titulo": "Organizaciones de la prensa piden al TCP restablecer el orden legal tras fallo contra tres medios",
+   "resumen": "Al menos 20 organizaciones nacionales de la prensa y la comunicación exigieron al Tribunal Constitucional Plurinacional (TCP) restablecer el orden legal, tras rechazar la resolución de la Sala Constitucional Segunda de Santa Cruz que ordenó a ANF, Brújula Digital y Correo del Sur rectificar publicaciones observadas por el empresario Diego Andrés Justiniano Pinto.",
+   "fecha": "2026-12-24T20:24:59+00:00",
+   "medio": "Erbol"
   },
   {
    "url": "https://eldeber.com.bo/pais/riadas-inundaciones-paz-declara-emergencia-90-dias-duelo_1798143434",
@@ -3471,48 +3513,6 @@
    "resumen": "La madrugada de este martes, una riada sorprendió a las personas en el norte de La Paz dejando muertos y personas atrapadas en una mina",
    "fecha": "2026-12-23T19:51:55.372369+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/mas-de-700-familias-damnificadas-por-riadas-y-mazamorras-en-el-norte-de-la-paz-segun-la-gobernacion-OA25702693",
-   "titulo": "Más de 700 familias damnificadas por riadas y mazamorras en el norte de La Paz, según la Gobernación",
-   "resumen": "La Gobernación de La Paz despliega ayuda humanitaria y maquinaria, mientras continúan las labores para rescatar a más de 30 mineros atrapados en un centro au...",
-   "fecha": "2026-12-23T19:51:55.372369+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/liga-de-quito-ficha-al-entrenador-uruguayo-martin-varini-en-reemplazo-de-gustavo-alvarez-AI25695746",
-   "titulo": "Liga de Quito ficha al entrenador uruguayo Martín Varini en reemplazo de Gustavo Álvarez",
-   "resumen": "Liga Deportiva Universitaria de Quito anunció en las últimas horas la contratación del entrenador uruguayo Martín Varini para la temporada 2027, en sustitución del argentino Gustavo Álvarez, que dejó el club tras una discreta campaña del conjunto quiteño en 2026. “¡Bienvenido al Rey de Copas, Martín...",
-   "fecha": "2026-12-23T19:51:55.372369+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-69-municipios-44-recibiran-recursos-afrontar-eventualidades-climaticas_1798055403",
-   "titulo": "La Paz: de 69 municipios, 44 recibirán recursos para afrontar las eventualidades climáticas",
-   "resumen": "La Gobernación de La Paz asignó Bs 900 mil a todos los gobiernos municipales del departamento para situaciones de emergencias",
-   "fecha": "2026-12-23T19:50:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/entrega-de-convenios-del-programa-losetas-patria-a-los-municipios-crucenos/",
-   "titulo": "Entrega de convenios del programa Losetas Patria a los Municipios Cruceños",
-   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – Entrega de los convenios de Losetas Patria para 82 proyectos en 54 municipios cruceños, por más de Bs 242 millones, con financiamiento de FONPLATA y ejecución del FPS. Mejoraremos calles, avenidas y accesos a hospitales y unidades educativas, y cada obra generará trabajo. Fotos Oficina del […] La entrada Entrega de convenios del programa Losetas Patria a los Municipios Cruceños se publicó primero en…",
-   "fecha": "2026-12-23T19:49:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/aprehenden-jueza-carla-anez-caso-consorcio-trafico-influencias/202612231547301000910.html",
-   "titulo": "Aprehenden a jueza Carla Añez por el caso de consorcio y tráfico de influencias",
-   "resumen": "La jueza fue detenida cuando se presentó ante la Fiscalía Departamental de Santa Cruz. La investigación también involucra al juez Álvaro Gutiérrez y está relacionada con presuntas irregularidades en procesos judiciales.",
-   "fecha": "2026-12-23T19:47:30+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/acusan-de-asesinato-a-una-mujer-por-la-muerte-de-un-bebe-de-tres-meses-encontrado-dentro-de-un-inodoro/",
-   "titulo": "Acusan de asesinato a una mujer por la muerte de un bebé de tres meses encontrado dentro de un inodoro",
-   "resumen": "Acusada de asesinato en segundo grado, conocía a la familia y fue la última persona vista con el niño, según la policía, que aún no explica el motivo",
-   "fecha": "2026-12-23T19:45:36+00:00",
-   "medio": "Infobae"
   }
  ]
 }
