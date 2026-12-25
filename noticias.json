@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T11:46:03.558061+00:00",
+ "actualizado": "2026-12-25T12:58:01.969091+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,48 @@
  },
  "noticias": [
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/una-mujer-de-florida-fue-acusada-por-la-muerte-de-su-bebe-de-16-meses-con-fentanilo/",
+   "titulo": "Una mujer de Florida fue acusada por la muerte de su bebé de 16 meses con fentanilo",
+   "resumen": "El sheriff del condado de Nassau afirmó que la dosis en la sangre de la niña alcanzaba para matar a seis adultos; el padre no enfrenta ese cargo",
+   "fecha": "2026-12-25T12:51:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/que-estara-abierto-y-cerrado-en-eeuu-por-navidad-de-2026-horarios-de-oficinas-postales-bancos-supermercados-y-mas/",
+   "titulo": "¿Qué estará abierto y cerrado en EEUU por Navidad de 2026? Horarios de oficinas postales, bancos, supermercados y más",
+   "resumen": "El feriado modifica la atención presencial, la entrega de correspondencia y el procesamiento de determinadas operaciones financieras en todo el país",
+   "fecha": "2026-12-25T12:41:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-pide-unidad-resalta-rescate-26-mineros-mensaje-navidad/202612250829591000981.html",
+   "titulo": "Paz pide unidad y resalta el rescate de los 26 mineros en su mensaje de Navidad",
+   "resumen": "El presidente Rodrigo Paz destacó el rescate de los 26 mineros atrapados en Sorota y llamó a la unidad y la esperanza de los bolivianos, en su mensaje navideño, en el que también recordó a las víctimas de los desastres ocurridos en esa región....",
+   "fecha": "2026-12-25T12:29:59+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/avengers-gollum-scorsese-sean-baker-greta-gerwig-22-titulos-cine-2027_1798201597",
+   "titulo": "De Avengers a Gollum, Scorsese, Sean Baker o Greta Gerwig: 22 títulos de cine para 2027",
+   "resumen": "",
+   "fecha": "2026-12-25T12:26:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/papa-leon-xiv-felicita-navidad-mundo-diez-idiomas-espanol-chino-latin_1798201236",
+   "titulo": "Papa León XIV felicita la Navidad al mundo en diez idiomas: del español hasta el chino y latín",
+   "resumen": "\"¡Feliz Navidad! Que la paz de Cristo reine en sus corazones y en sus familias\", proclamó el pontífice estadounidense desde el balcón central de la basílica de San Pedro ante miles de fieles llegados a la plaza vaticana para recibir la bendición papal.",
+   "fecha": "2026-12-25T12:20:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/leon-xiv-alerta-urbi-et-orbi-aumento-violencia-jovenes-egoismo_1798200893",
+   "titulo": "León XIV alerta en el Urbi et Orbi del aumento de la violencia entre jóvenes y el egoísmo",
+   "resumen": "León XIV explicó que la Navidad conmemora el nacimiento de Jesús en la oscuridad de la noche para \"iluminar las tinieblas\" del mundo pero, avisó, \"la oscuridad nos envuelve aún\".",
+   "fecha": "2026-12-25T12:14:57+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-subira-usd-200000-el-minimo-para-obtener-la-green-card-por-inversion-desde-el-1-de-enero/",
    "titulo": "Estados Unidos subirá USD 200.000 el mínimo para obtener la green card por inversión desde el 1 de enero",
    "resumen": "El monto estándar llegará a USD 1,25 millones y se ajusta por inflación cada cinco años; en zonas rurales o de alto desempleo será de USD 937.500",
@@ -27,6 +69,20 @@
    "resumen": "El hospital enfrenta tres demandas colectivas y no aclaró si hubo robo de datos de pacientes, mientras el FBI advierte que la herramienta sigue circulando",
    "fecha": "2026-12-25T10:48:28+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/abusador-detenido-despues-victima-hiciera-senales-extrano-mientras-compras_1798193967",
+   "titulo": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
+   "resumen": "Kristiyan Georgiev, un hombre controlador y abusivo, fue encarcelado después de que su víctima alertara en secreto a una desconocida sobre su situación durante un día de compras.",
+   "fecha": "2026-12-25T10:19:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/china-defiende-cuba-frente-donald-trump-mientras-trinidad-tobago-rompe-relaciones-isla_1798189312",
+   "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
+   "resumen": "Después de las declaraciones de Donald Trump acerca de la posibilidad de una intervención militar en Cuba, China afirmó este viernes que Washington debe poner fin a sus amenazas contra la isla. El jueves, Trinidad y Tobago rompió las relaciones diplomáticas de más de cinco décadas con Cuba.",
+   "fecha": "2026-12-25T09:01:52+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-llamo-a-fortalecer-la-relacion-con-venezuela-en-2027-y-avanzar-con-plan-de-tres-fases-para-el-pais/",
@@ -3457,62 +3513,6 @@
    "resumen": "En entrevista con Última Jugada de DIEZ, el nuevo mediocampista celeste explicó los motivos detrás de su llegada a la Academia cruceña y se refirió al trabajo que espera realizar bajo las órdenes de Cristian Díaz.",
    "fecha": "2026-12-23T21:10:14+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/desembolsan-bs-211-millones-pago-prediario-bono-vacunacion_1798059858",
-   "titulo": "Desembolsan más de Bs 211 millones para el pago del prediario y el bono de vacunación",
-   "resumen": "El desembolso se hizo efectivo a un día de la promulgación de la Ley 1807, denominada Ley de Transferencia Excepcional de Recursos a las Gobernaciones que fue, previamente sancionada por la Asamblea Legislativa Plurinacional",
-   "fecha": "2026-12-23T21:04:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/catherine-pollard-jura-su-cargo-como-primera-secretaria-general-en-funciones-en-la-historia-de",
-   "titulo": "Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU",
-   "resumen": "EUROPA PRESS La diplomática guyanesa Catherine Pollard se ha convertido en la primera mujer en dirigir Naciones Unidas en toda la historia de la institución, tras su nombramiento por la Asamblea General como Secretaria General en funciones durante dos meses, a partir del 1 de enero de 2027, hasta el 28 de febrero. La Asamblea, integrada por 193 Estados miembros, ha tomado este miércoles la decisión a propuesta del Consejo de Seguridad, que…",
-   "fecha": "2026-12-23T20:58:06+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/entrega-equipos-insumos-tres-municipios-afectados-lluvias-paz_1798059227",
-   "titulo": "Entrega equipos e insumos a tres municipios afectados por las lluvias en La Paz",
-   "resumen": "La dotación incluye botas de agua, palas, picotas y guantes, destinados al personal que realiza labores de intervención en las zonas afectadas por los eventos adversos",
-   "fecha": "2026-12-23T20:53:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/todas-amamos-navidad_1798059058",
-   "titulo": "\"Todas amamos la Navidad",
-   "resumen": "“Deseo que más mujeres se animen a creer en ellas mismas, a construir sus caminos y a entender que los sueños navideños no tienen fecha de vencimiento”",
-   "fecha": "2026-12-23T20:50:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/mineros-atrapados-viceministro-senala-que-la-extraccion-de-agua-de-la-mina-entro-en-su-etapa-final-NA25704090",
-   "titulo": "Mineros atrapados: Viceministro señala que la extracción de agua de la mina entró en su etapa final",
-   "resumen": "Por su parte, el ministro de Defensa, Ernesto Justiniano, informó que llegaron al lugar cuatro buzos con todos sus equipos, además de bidones de 60 litros de...",
-   "fecha": "2026-12-23T20:49:52.873538+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/estan-en-un-lugar-donde-no-ha-llegado-el-agua-dice-revilla-sobre-los-mas-de-30-mineros-atrapados-en-sorata-DA25703660",
-   "titulo": "“Están en un lugar donde no ha llegado el agua”, dice Revilla sobre los más de 30 mineros atrapados en Sorata",
-   "resumen": "Más de 30 mineros quedaron atrapados en un centro aurífero de Sorata debido a una riada, pero permanecen en un sector donde no llegó el agua, informó el gobe...",
-   "fecha": "2026-12-23T20:49:52.873538+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/policia-realiza-operativos-en-el-norte-integrado-en-busca-de-la-mujer-secuestrada-en-montero-FA25704010",
-   "titulo": "Policía realiza operativos en el Norte Integrado en busca de la mujer secuestrada en Montero",
-   "resumen": "El hecho ocurrió alrededor de las 19:00 de este martes en las inmediaciones de Guabirá, en Santa Cruz y quedó registrado en cámaras de seguridad",
-   "fecha": "2026-12-23T20:49:52.873538+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/florentino-perez-felicita-por-navidad-el-madrid-es-una-familia-que-trasciende-fronteras-PA25702863",
-   "titulo": "Florentino Pérez felicita por Navidad: “El Madrid es una familia que trasciende fronteras”",
-   "resumen": "Florentino Pérez, presidente del Real Madrid, felicitó la Navidad en nombre del club blanco y manifestó sus mejores deseos para los madridistas, destacando en un vídeo que “el Real Madrid es una gran familia que trasciende fronteras y generaciones”. “El Real Madrid es una gran familia que trasciende...",
-   "fecha": "2026-12-23T20:49:52.873538+00:00",
-   "medio": "Unitel"
   }
  ]
 }
