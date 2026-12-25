@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T15:49:49.792232+00:00",
+ "actualizado": "2026-12-25T16:49:29.637655+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,97 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/rigen-alertas-naranja-y-amarilla-en-bolivia-por-posibles-desbordes-de-rios-hasta-el-4-de-enero-BC25729822",
+   "titulo": "Rigen alertas naranja y amarilla en Bolivia por posibles desbordes de ríos hasta el 4 de enero",
+   "resumen": "Según un boletín de Senamhi, la situación de emergencia comienza este viernes 25 de diciembre de 2026 y se extiende hasta el lunes 4 de enero de 2027.",
+   "fecha": "2026-12-25T16:49:29.637655+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/del-cielo-de-la-paz-a-bogota-mi-teleferico-pone-en-marcha-transmicable-en-colombia-NC25729501",
+   "titulo": "Del cielo de La Paz a Bogotá: Mi teleférico pone en marcha TransMiCable en Colombia",
+   "resumen": "La empresa estatal boliviana marca un hito en su proyección internacional al formar parte de la sociedad que administra el teleférico en San Cristóbal, Bogot...",
+   "fecha": "2026-12-25T16:49:29.637655+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/73-personas-fallecidas-por-el-gran-alud-en-el-sur-de-peru-que-dejo-tambien-71-heridos-AD25730123",
+   "titulo": "73 personas fallecidas por el gran alud en el sur de Perú que dejó también 71 heridos",
+   "resumen": "El informe del Instituto Nacional de Defensa Civil (Indeci) indicó que hay 52 damnificados, 19 viviendas destruidas y más de dos kilómetros afectados en la C...",
+   "fecha": "2026-12-25T16:49:29.637655+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/tres-medios-rectifican-publicaciones-sobre-diego-justiniano-en-cumplimiento-de-fallo",
+   "titulo": "Tres medios rectifican publicaciones sobre Diego Justiniano en cumplimiento de fallo constitucional",
+   "resumen": "Los medios de comunicación Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificaron publicaciones sobre el empresario Diego Andrés Justiniano Pinto, en cumplimiento del fallo de la Sala Constitucional Segunda de Santa Cruz, que concedió una acción de protección de privacidad a su favor. Los tres medios incorporaron una aclaración en sus notas en la que señalan que la información fue rectificada por orden judicial y que…",
+   "fecha": "2026-12-25T16:47:01+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/alrededor-35-personas-fueron-asesinadas-noche-navidad-colombia_1798216554",
+   "titulo": "Alrededor de 35 personas fueron asesinadas durante la noche de Navidad en Colombia",
+   "resumen": "Durante la jornada, la Policía recibió 38.894 llamadas a sus líneas de atención, relacionadas principalmente con perturbaciones a la tranquilidad (2.725), riñas y agresiones entre ciudadanos (1.785) y violencia intrafamiliar (788).",
+   "fecha": "2026-12-25T16:35:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/como-practicas-laboratorio-desarrollan-criterio-cientifico-estudiantes-bioquimica-farmacia/202612251228241000993.html",
+   "titulo": "Cómo las prácticas de laboratorio desarrollan el criterio científico en estudiantes de Bioquímica y Farmacia",
+   "resumen": "En Bioquímica y Farmacia, obtener un resultado no siempre significa que un procedimiento haya salido bien. Es necesario analizar los datos, identificar posibles errores y determinar qué debe corregirse. Esta capacidad de razonar con evidencia...",
+   "fecha": "2026-12-25T16:28:24+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/cambian-los-impuestos-en-eeuu-quienes-pagaran-menos-y-quienes-tendran-mayores-descuentos-en-2027/",
+   "titulo": "Cambian los impuestos en EEUU: quiénes pagarán menos y quiénes tendrán mayores descuentos en 2027",
+   "resumen": "El Servicio de Impuestos Internos anunció nuevos montos para las deducciones, los tramos tributarios y el beneficio destinado a familias con hijos",
+   "fecha": "2026-12-25T16:25:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/mufasa-bioparque-vesty-pakos-ser-rescatado-octubre/202612251223361000991.html",
+   "titulo": "Mufasa ya está en el bioparque Vesty Pakos tras ser rescatado en octubre",
+   "resumen": "Mufasa, un puma macho de entre cuatro y cinco meses de edad, rescatado en octubre en el municipio de Concepción, en Santa Cruz, ya se encuentra en La Paz para su custodia en el Bioparque Municipal Vesty Pakos. De acuerdo con un reporte...",
+   "fecha": "2026-12-25T16:23:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/elevan-73-muertos-gran-alud-sur-peru-deja-71-heridos_1798215713",
+   "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
+   "resumen": "El alcalde electo del distrito de San Gabán, donde ocurrió la tragedia, Antonio Escobar, indicó en el medio local Canal N, que los equipos de rescatistas han encontrado en las últimas horas nueve cuerpos más, después de que el último reporte oficial de este jueves diera 65 muertos.",
+   "fecha": "2026-12-25T16:21:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/familiares-buscan-persona-tercera-desaparecida_1798215196",
+   "titulo": "Familiares buscan a una persona de la tercera desaparecida",
+   "resumen": "De acuerdo con la denuncia presentada en la Policía, don Edgar Fernando no llevaba su teléfono móvil cuando salió de su vivienda, ubicada en el condominio Sevilla Pinatar. Tampoco se sabe si salió acompañado. El vehículo que conducía es un Kia Picanto, con placa 1715BSS.",
+   "fecha": "2026-12-25T16:13:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/navidad-llego-dos-nuevos-nacimientos-santa-cruz_1798214277",
+   "titulo": "Navidad llegó con dos nuevos nacimientos en Santa Cruz",
+   "resumen": "Una niña y un niño nacieron en Nochebuena en el hospital Percy Boland. Sus madres todavía no definieron los nombres que llevarán los pequeños.",
+   "fecha": "2026-12-25T15:57:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/fab-prosigue-labores-de-rescate-y-asistencia-en-el-norte-de-la-paz-tras-desastres-naturales/",
+   "titulo": "FAB prosigue labores de rescate y asistencia en el norte de La Paz tras desastres naturales",
+   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- Ante los desastres naturales ocurridos en el norte de La Paz y tras operaciones de ayuda, la Fuerza Aérea Boliviana (FAB) informó que personal especializado continúa desplegado en las zonas afectadas y seguirá desarrollando tareas de búsqueda, rescate y asistencia humanitaria. El 24 de diciembre, la institución […] La entrada FAB prosigue labores de rescate y asistencia en el norte de La Paz tras desastres…",
+   "fecha": "2026-12-25T15:57:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusan-a-preparadora-de-impuestos-de-participar-en-un-presunto-fraude-de-usd-55-millones-en-eeuu/",
+   "titulo": "Acusan a preparadora de impuestos de participar en un presunto fraude de USD 5,5 millones en EEUU",
+   "resumen": "Juana Cordero comparecerá el 27 de enero en un caso de identidades robadas y ayudas por la pandemia que ya tiene una culpable confesa",
+   "fecha": "2026-12-25T15:53:02+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/luriacani-activa-el-recuento-de-los-danos-tras-el-rescate-de-los-26-mineros-la-prioridad-es-reponer-el-camino-y-la-electricidad-CC25729281",
    "titulo": "Luriacani activa el recuento de los daños tras el rescate de los 26 mineros; la prioridad es reponer el camino y la electricidad",
@@ -55,6 +146,13 @@
    "resumen": "Sumit Kumar Singh admitió que utilizó un teléfono de contrabando para coordinar con cómplices una maniobra que incluyó a una mujer de 93 años, engañada para enviar un cheque de USD 45.000",
    "fecha": "2026-12-25T15:47:18+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/mi-teleferico-amplia-su-presencia-internacional-con-la-operacion-del-transmicable-de-bogota-desde-el-29-de-diciembre/",
+   "titulo": "Mi Teleférico amplía su presencia internacional con la operación del TransMiCable de Bogotá desde el 29 de diciembre",
+   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).– A partir del martes 29 de diciembre, TransMiCable de San Cristóbal, en Bogotá – Colombia, entrará en operación comercial bajo la responsabilidad de la sociedad Gran Américas Mi Teleférico San Cristóbal S.A.S., de la cual forma parte la empresa estatal de transporte por cable Mi Teleférico, marcando […] La entrada Mi Teleférico amplía su presencia internacional con la operación del TransMiCable de Bogotá…",
+   "fecha": "2026-12-25T15:44:52+00:00",
+   "medio": "ABI"
   },
   {
    "url": "https://eldeber.com.bo/pais/tres-incendios-reportaron-santa-cruz-otro-paz-nochebuena_1798212431",
@@ -3415,104 +3513,6 @@
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– Durante las fiestas de Navidad y Año Nuevo, la Agencia Nacional de Hidrocarburos (ANH) instruyó a Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) implementar medidas técnicas, operativas y logísticas para incrementar los volúmenes de despacho de combustibles líquidos y Gas Licuado de Petróleo (GLP) en el país. El instructivo […] La entrada ANH instruye a YPFB garantizar el abastecimiento de…",
    "fecha": "2026-12-23T23:18:55+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/buzos-contactan-con-los-mineros-atrapados-en-sorata-%E2%80%9Cson-27-y-est%C3%A1n-bien%E2%80%9D",
-   "titulo": "Buzos contactan con los mineros atrapados en Sorata: “Son 27 y están bien”",
-   "resumen": "La misión de buzos, desplegada para contactarse con los mineros atrapados tras la riada en la comunidad San Lorenzo de Sorata, ha logrado hacer contacto este miércoles por la tarde y recibir la información de que hay 27 personas en el yacimiento y que se encuentran bien. “Indica que son 27 y están bien”. Así uno de los buzos de la Armada informó que se ha contactado con uno de los mineros al interior del yacimiento. El ministro de Defensa,…",
-   "fecha": "2026-12-23T23:17:42+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/pollard-promete-estabilidad-continuidad-frente-onu-mandato-interino_1798067692",
-   "titulo": "Pollard promete estabilidad y continuidad al frente de la ONU durante su mandato interino",
-   "resumen": "La Asamblea General de Naciones Unidas nombró este miércoles a Pollard secretaria general interina de la organización del 1 de enero al 28 de febrero de 2027, ante el bloqueo en la elección del sucesor del portugués António Guterres",
-   "fecha": "2026-12-23T23:14:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-corte-de-florida-ratifica-la-renuncia-de-un-condenado-a-muerte-a-impugnar-su-sentencia-por-matar-a-una-mujer-y-a-su-hija/",
-   "titulo": "La Corte de Florida ratifica la renuncia de un condenado a muerte a impugnar su sentencia por matar a una mujer y a su hija",
-   "resumen": "Los homicidios de Kaladaa Crowell, de 36 años, y Kyra Kalis Inglett, de 11, ocurrieron el 28 de diciembre de 2017. Un jurado emitió un veredicto unánime para imponerle la pena capital a Marlin L. Joseph en 2020",
-   "fecha": "2026-12-23T23:07:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/sorata-sinchi-wayra-envia-dos-bombas-sumergibles-acelerar-rescate-mineros-atrapados_1798067091",
-   "titulo": "Sorata: Sinchi Wayra envía dos bombas sumergibles para acelerar el rescate de mineros atrapados",
-   "resumen": "Los equipos fueron proporcionados por el Grupo Minero Sinchi Wayra y corresponden al modelo Flygt 2201 HT, de fabricación sueca. Cada bomba tiene una potencia de 36 kilovatios (48 HP) y un peso de 385 kilogramos",
-   "fecha": "2026-12-23T23:04:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicado_1798066982",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-23T23:03:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/sorata-ministro-confirma-hay-27-mineros-vida-operativo-rescate-continua_1798066871",
-   "titulo": "Sorata: ministro confirma que hay 27 mineros con vida, el operativo de rescate continúa",
-   "resumen": "Según indicaron la mina tiene 60 metros de profundidad, lo que complica el trabajo de los buzos. Afirman que las bombas de agua siguen trabajando y de a poco, desciende el nivel",
-   "fecha": "2026-12-23T23:01:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/estrecha-relacion-clint-eastwood-mantuvo-traves-cine-mexico-espana_1798066762",
-   "titulo": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
-   "resumen": "Clint Eastwood tuvo una trayectoria de siete décadas en la industria cinematográfica que casi no tiene paralelo",
-   "fecha": "2026-12-23T22:59:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/tome-previsiones-cerraran-varias-vias-del-centro-paceno-por-las-ferias-navidenas-y-de-fin-de-ano/",
-   "titulo": "Tome previsiones: cerrarán varias vías del centro paceño por las ferias navideñas y de fin de año",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Gobierno Autónomo Municipal de La Paz (GAMLP), a través de la Secretaría Municipal de Ciudad Conectada y Movilidad Urbana, informó a la ciudadanía que, debido a la realización de las ferias navideñas y de fin de año, se efectuarán cierres temporales al tránsito vehicular de […] La entrada Tome previsiones: cerrarán varias vías del centro paceño por las ferias navideñas y de fin de año se publicó…",
-   "fecha": "2026-12-23T22:56:09+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/cuatro-buzos-ingresan-mina-sorata-rescatar-34-mineros/202612231855341000914.html",
-   "titulo": "Cuatro buzos ingresan a mina de Sorata para rescatar a 34 mineros",
-   "resumen": "El equipo de rescate está encabezado por el vicealmirante Ernesto Adalid Alfaro Palma, quien ingresó al yacimiento junto a otros tres efectivos especializados para evaluar las condiciones de los trabajadores atrapados y avanzar en las labores de evacuación.",
-   "fecha": "2026-12-23T22:55:34+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/denuncian-presuntas-presiones-del-magisterio-a-maestros-para-autorizar-descuentos-del-1/",
-   "titulo": "Denuncian presuntas presiones del magisterio a maestros para autorizar descuentos del 1%",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El ministro de Educación, Erick Sanjinés, denunció este miércoles presuntas presiones de dirigentes del magisterio urbano de Sucre a maestros de base para que firmen formularios de autorización para el descuento sindical del 1% de su haber básico, a cambio de recibir un panetón y una […] La entrada Denuncian presuntas presiones del magisterio a maestros para autorizar descuentos del 1% se publicó primero…",
-   "fecha": "2026-12-23T22:51:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/navidad-luz-esperanza-bolivia_1798066290",
-   "titulo": "Navidad, luz de esperanza para Bolivia",
-   "resumen": "",
-   "fecha": "2026-12-23T22:51:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/manuel-rocha-exembajador-eeuu-bolivia-acepta-le-retiren-ciudadania-estadounidense_1798066210",
-   "titulo": "Manuel Rocha, exembajador de EEUU en Bolivia, acepta que le retiren la ciudadanía estadounidense",
-   "resumen": "Si bien Rocha aceptó perder la ciudadanía estadounidense, en Colombia se conoció que mantiene una cédula expedida en 1972",
-   "fecha": "2026-12-23T22:50:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/oruro-comisanun-camion-mercaderia-ilegal-valuada-bs-920-mil/202612231849141000912.html",
-   "titulo": "Golpe al contrabando: decomisan mercadería valuada en más de bs 920 mil en Oruro",
-   "resumen": "El operativo fue ejecutado por efectivos del CEO-LCC, en coordinación con el Grupo de Reacción Inmediata Aduanera (GRIA) “Sabaya”. El vehículo transportaba zapatillas deportivas usadas sin documentación que acreditara su legal internación al país.",
-   "fecha": "2026-12-23T22:49:14+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/departamento-de-justicia-de-eeuu-se-reunio-con-el-gobierno-de-bolivia-para-abordar-cuatro-ejes-clave-FA25706535",
-   "titulo": "Departamento de Justicia de EEUU se reunió con el Gobierno de Bolivia para abordar cuatro ejes clave",
-   "resumen": "Según el reporte, el encuentro se da por primera vez en más de una década y contó con la participación de los viceministros bolivianos Peter Maldonado y Dori...",
-   "fecha": "2026-12-23T22:47:21.905442+00:00",
-   "medio": "Unitel"
   }
  ]
 }
