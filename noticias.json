@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T19:47:23.272058+00:00",
+ "actualizado": "2026-12-25T20:44:53.101735+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/habia-prometido-volver-por-navidad-velan-al-minero-que-murio-tras-quedar-atrapado-en-la-mina-de-sorata-PD25731907",
+   "titulo": "“Había prometido volver por Navidad”: Velan al minero que murió tras quedar atrapado en la mina de Sorata",
+   "resumen": "Juan Carlos Ramírez, de 42 años, deja tres hijos en la orfandad. Trabajaba como minero hace casi cinco años sin contrato y ahora sus familiares piden ayuda a...",
+   "fecha": "2026-12-25T20:44:53.101735+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusaron-a-tres-hombres-de-filadelfia-de-robar-mas-de-usd-600000-a-ancianos-haciendose-pasar-por-su-banco/",
+   "titulo": "Acusaron a tres hombres de Filadelfia de robar más de USD 600.000 a ancianos haciéndose pasar por su banco",
+   "resumen": "La investigación sostiene que los imputados se hicieron pasar por bancos y empresas de servicios públicos para obtener tarjetas de débito de residentes de Filadelfia de entre 70 y 80 años",
+   "fecha": "2026-12-25T20:41:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/derrumbe-bloquea-el-tramo-santa-rosa-colopampa-sedcam-atiende-la-emergencia-en-la-paz/",
+   "titulo": "Derrumbe bloquea el tramo Santa Rosa–Colopampa; Sedcam atiende la emergencia en La Paz",
+   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- El Gobierno Autónomo Departamental de La Paz, a través del Servicio Departamental de Caminos (Sedcam), movilizó maquinaria pesada y personal operativo para atender el derrumbe registrado en el tramo Santa Rosa–Colopampa, en el municipio de La Asunta, ubicado en la provincia Sud Yungas, que provocó la interrupción […] La entrada Derrumbe bloquea el tramo Santa Rosa–Colopampa; Sedcam atiende la emergencia en…",
+   "fecha": "2026-12-25T20:26:54+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/avalancha-lodo-peru-deja-73-muertos-menos-60-desaparecidos/202612251622391001000.html",
+   "titulo": "Avalancha de lodo en Perú deja 73 muertos y al menos 60 desaparecidos",
+   "resumen": "El alud de lodo y rocas que cayó el lunes sobre una carretera del sur de los Andes peruanos ya deja 73 muertos y 71 heridos, informaron este viernes autoridades locales, que pidieron más apoyo estatal para atender a los afectados y buscar a...",
+   "fecha": "2026-12-25T20:22:39+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/trump-arremete-democratas-inmigrantes-felicitacion-navidad_1798229933",
+   "titulo": "Trump arremete contra demócratas e inmigrantes en su felicitación de Navidad",
+   "resumen": "Trump aseguró a los estadounidenses que es un honor ser su presidente en un momento \"sin precedentes\" en la historia del país: \"Estados Unidos vuelve a ser grande\"",
+   "fecha": "2026-12-25T20:18:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/ypfb-distrito-comercial-santa-cruz-garantiza-abastecimiento-de-gasolina-para-el-feriado-y-fin-de-semana/",
+   "titulo": "YPFB Distrito Comercial Santa Cruz garantiza abastecimiento de gasolina para el feriado y fin de semana",
+   "resumen": "Santa Cruz, 25 de diciembre de 2026 (ABI). – Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), a través de su Distrito Comercial Santa Cruz (DCOR), informó que está garantizado el abastecimiento de gasolina en el departamento para cubrir la demanda generada por el feriado y fin de semana. De acuerdo con el informe de la DCOR, para […] La entrada YPFB Distrito Comercial Santa Cruz garantiza abastecimiento de gasolina para el feriado y fin de…",
+   "fecha": "2026-12-25T20:10:44+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/tome-previsiones-abc-anuncia-cortes-ruta-valles-crucenos-este-sabado_1798229386",
+   "titulo": "¡Tome sus previsiones! la ABC anuncia cortes en la ruta a los valles cruceños para este sábado",
+   "resumen": "Los cortes de ruta se ejecutarán en dos periodos. Uno durante la mañana y otro por la tarde. Pidieron a los conductores manejar con precaución para evitar siniestros viales.",
+   "fecha": "2026-12-25T20:09:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-programa-2-8-millones-litros-gasolina-feriado-fin-semana-santa-cruz_1798228926",
+   "titulo": "YPFB programa más de 2,8 millones de litros de gasolina para el feriado y el fin de semana en Santa Cruz",
+   "resumen": "La estatal prevé despachar un volumen similar este sábado para atender la demanda hasta el domingo. Desde el lunes retomará la programación habitual.",
+   "fecha": "2026-12-25T20:02:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/feriado-navideno-familias-acuden-masivamente-parque-arenal-disfrutar-barquitos-pedal_1798228776",
+   "titulo": "Feriado navideño: Familias acuden masivamente al Parque El Arenal para disfrutar de los barquitos a pedal",
+   "resumen": "El servicio gratuito de esta atracción estará disponible de lunes a domingo, de 9:00 a 11:00, durante las vacaciones escolares y hasta los primeros días de febrero",
+   "fecha": "2026-12-25T19:59:36+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/las-riadas-ya-dejan-nueve-fallecidos-en-la-paz-las-brigadas-se-movilizan-con-ayuda-MD25730590",
    "titulo": "Las riadas ya dejan nueve fallecidos en La Paz; las brigadas se movilizan con ayuda",
@@ -94,7 +157,7 @@
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/el-fundador-de-santacon-se-declaro-culpable-de-un-cargo-en-el-caso-por-desviar-fondos-destinados-a-organizaciones-beneficas/",
    "titulo": "El fundador de SantaCon se declaró culpable de un cargo en el caso por desviar fondos destinados a organizaciones benéficas",
-   "resumen": "Stefan Pildes, de 51 años, admitió haber ocultado parte de sus ingresos de 2021 y haber comprado un automóvil a través de una entidad controlada por él",
+   "resumen": "Stefan Pildes, de 51 años, admitió haber ocultado parte de sus ingresos de 2021 y haber comprado un automóvil a través de una entidad controlada por él, pese a que lo utilizaba tanto con fines personales como comerciales",
    "fecha": "2026-12-25T19:40:43+00:00",
    "medio": "Infobae"
   },
@@ -3450,69 +3513,6 @@
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El gobernador de La Paz, Luis Revilla, informó este miércoles que evalúa declarar alerta departamental ante las afectaciones provocadas por las lluvias en distintos municipios del departamento, con el objetivo de movilizar recursos adicionales para la atención a las familias damnificadas y prevenir mayores riesgos. “Estamos […] La entrada Gobernación de La Paz evalúa declarar alerta departamental para…",
    "fecha": "2026-12-24T01:54:40+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/alcaldia-de-la-paz-avanza-en-conversion-a-gnv-de-los-pumakataris-y-estudia-nuevas-rutas-a-el-alto/",
-   "titulo": "Alcaldía de La Paz avanza en conversión a GNV de los PumaKataris y estudia nuevas rutas a El Alto",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Gobierno Autónomo Municipal de La Paz (GAMLP) informó este miércoles que avanza en la optimización de su sistema de transporte con el proceso de conversión a Gas Natural Vehicular (GNV) de los buses PumaKatari y analiza ampliar la cobertura del servicio con nuevas rutas hacia […] La entrada Alcaldía de La Paz avanza en conversión a GNV de los PumaKataris y estudia nuevas rutas a El Alto se publicó…",
-   "fecha": "2026-12-24T01:49:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/temporada-2027-comenzara-torneo-grupos-dara-dos-premios-libertadores_1798076913",
-   "titulo": "La temporada 2027 comenzará con el torneo de grupos y dará dos premios a la Libertadores",
-   "resumen": "",
-   "fecha": "2026-12-24T01:48:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261223/juez-franz-alvaro-gutierrez-tiene-60-dias-detencion-preventiva",
-   "titulo": "El juez Franz Álvaro Gutiérrez tiene 60 días de detención preventiva",
-   "resumen": "El fiscal Sergio Toro informó que la Justicia dispuso 60 días de detención preventiva para el juez Franz Álvaro Gutiérrez por la investigación en su contra por los presuntos delitos de prevaricato, consorcio de jueces y tráfico de influencias. “Detención preventiva por 60 días”, indicó el fiscal, tras ser consultado por la determinación del juez. “Lastimosamente, no consideró (el juez) el tema de la amistad, que debía excusarse. Sin embargo,…",
-   "fecha": "2026-12-24T01:45:31+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261223/catherine-pollard-es-secretaria-general-interina-onu",
-   "titulo": "Catherine Pollard es secretaria general interina de la ONU",
-   "resumen": "La diplomática guyanesa Catherine Pollard prestó juramento este miércoles como secretaria general interina de la ONU después de que la Asamblea General del organismo ratificara su designación para ejercer esas funciones del 1 de enero al 28 de febrero. El órgano confirmó la elección de Pollard, una alta funcionaria de larga trayectoria en Naciones Unidas, propuesta por el Consejo de Seguridad el lunes tras fracasar las votaciones para elegir un…",
-   "fecha": "2026-12-24T01:33:55+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/evo-dice-que-el-pueblo-paso-de-la-resistencia-a-la-rebelion-y-el-siguiente-paso-es-la-revolucion-democratica/?utm_source=rss&utm_medium=rss&utm_campaign=evo-dice-que-el-pueblo-paso-de-la-resistencia-a-la-rebelion-y-el-siguiente-paso-es-la-revolucion-democratica",
-   "titulo": "Evo dice que el “pueblo” pasó de la “resistencia a la rebelión” y el siguiente paso es la “revolución democrática”",
-   "resumen": "El expresidente del Estado, Evo Morales, afirmó este miércoles que el “pueblo” ya pasó de la “resistencia a la rebelión” y advirtió que ahora sigue la “revolución democrática”. En un… The post Evo dice que el “pueblo” pasó de la “resistencia a la rebelión” y el siguiente paso es la “revolución democrática” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T01:33:46+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/viceministros-visitan-el-departamento-de-justicia-de-eeuu-para-consolidar-cooperacion-bilateral/",
-   "titulo": "Viceministros visitan el Departamento de Justicia de EEUU para consolidar cooperación bilateral",
-   "resumen": "Estados Unidos, 23 de diciembre de 2026 (ABI). – Dos viceministros de Gobierno llegaron a los Estados Unidos para visitar el Departamento de Justicia con el objetivo de consolidar acuerdos de cooperación bilateral para combatir el crimen organizado transnacional. Los viceministros de Régimen Interior, Fortalecimiento y Transparencia Policial, Peter Maldonado y de Lucha Integral Contra […] La entrada Viceministros visitan el Departamento de…",
-   "fecha": "2026-12-24T01:24:54+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/emocion-es-inmensa-paz-celebra-exitoso-rescate-mineros-sorata",
-   "titulo": "“La emoción es inmensa”: Paz celebra el exitoso rescate de mineros en Sorata",
-   "resumen": "Poco después de conocer que los mineros estaban siendo rescatados con vida de la mina San Lorenzo de Luriacani, ubicada en el municipio de Sorata, de La Paz, el presidente Rodrigo Paz expresó su alegría y esperanza por la noticia. “La emoción es inmensa. El ministro de Defensa acaba de confirmarme que nuestros mineros están siendo rescatados con vida. Esta noticia nos llena de esperanza y nos recuerda el valor de cada esfuerzo desplegado para…",
-   "fecha": "2026-12-24T01:22:50+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/rescatan-mineros-atrapados-sorata-reportan-fallecido/202612232119201000928.html",
-   "titulo": "Rescatan a los mineros atrapados en Sorata y reportan un fallecido",
-   "resumen": "Los equipos de rescate evacuaron a los trabajadores de San Lorenzo de Luriacani, tras la riada que inundó el yacimiento. El ministro de Defensa reportó un fallecido y señaló que se trabaja en la recuperación del cuerpo, mientras se verifica si lograron salir 25 o 26 mineros.",
-   "fecha": "2026-12-24T01:19:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/univida-registro-mas-20000-siniestros-transito-este-ano",
-   "titulo": "Univida registró más de 20.000 siniestros de tránsito este año",
-   "resumen": "La aseguradora Univida, la única empresa que vende el Seguro Obligatorio de Accidentes de Tránsito (SOAT), registró más de 20.000 siniestros de tránsito hasta noviembre de este año, de los cuales el 58% se produjo en el departamento de Santa Cruz, según información que proporcionó la gerente de la compañía, Tania Hidalgo. De acuerdo con los datos presentados por Hidalgo, Santa Cruz concentra 11.767 siniestros, seguido de La Paz, con 3.546, y…",
-   "fecha": "2026-12-24T01:17:01+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
