@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-25T01:09:41.360014+00:00",
+ "actualizado": "2026-12-25T02:09:01.837607+00:00",
  "estado": {
   "Los Tiempos": 20,
-  "Opinión": 20,
+  "Opinión": 0,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/calendario-lunar-estados-unidos-cuando-es-la-proxima-luna-llena-de-diciembre-2026/",
+   "titulo": "Calendario lunar Estados Unidos: cuándo es la próxima luna llena de diciembre 2026",
+   "resumen": "En los siguientes días, el satélite natural más cercano al planeta adornará el firmamento con esas fases",
+   "fecha": "2026-12-25T01:16:01+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/picana-lechon-o-pollo-relleno-cual-es-el-plato-favorito-para-esta-navidad-en-bolivia-IC25725418",
    "titulo": "Picana, lechón o pollo relleno: ¿Cuál es el plato favorito para esta Navidad en Bolivia?",
@@ -3506,13 +3513,6 @@
    "resumen": "Acusada de asesinato en segundo grado, conocía a la familia y fue la última persona vista con el niño, según la policía, que aún no explica el motivo",
    "fecha": "2026-12-23T19:45:36+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/abc-garantiza-circulacion-en-los-yungas-y-recomienda-conducir-con-precaucion/",
-   "titulo": "ABC garantiza circulación en los Yungas y recomienda conducir con precaución",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Ante las precipitaciones pluviales de la temporada, la Administradora Boliviana de Carreteras (ABC) informó este miércoles que ejecuta trabajos en la Red Vial Fundamental (RVF) que conectan con los Yungas del departamento de La Paz y recomendó a los usuarios conducir con precaución. En el tramo […] La entrada ABC garantiza circulación en los Yungas y recomienda conducir con precaución se publicó primero…",
-   "fecha": "2026-12-23T19:40:01+00:00",
-   "medio": "ABI"
   }
  ]
 }
