@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T21:43:04.149471+00:00",
+ "actualizado": "2026-12-25T22:44:56.715627+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,97 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/navidad-en-palmasola-familias-hacen-fila-para-compartir-con-sus-seres-queridos-ND25732690",
+   "titulo": "Navidad en Palmasola: Familias hacen fila para compartir con sus seres queridos",
+   "resumen": "Para la ocasión, las autoridades autorizaron el ingreso de niños, por lo que familias enteras hicieron largas filas para compartir un momento especial con su...",
+   "fecha": "2026-12-25T22:44:56.715627+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-vehiculo-impacta-de-frente-contra-una-vagoneta-cuando-huia-de-la-policia-PD25731790",
+   "titulo": "Santa Cruz: Vehículo impacta de frente contra una vagoneta cuando huía de la Policía",
+   "resumen": "El hecho se registró en la capital cruceña, donde un vecino captó a un conductor, en presunto estado de ebriedad, escapando de la Policía",
+   "fecha": "2026-12-25T22:44:56.715627+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/farandula/grupo-bronco-esta-de-luto-anuncian-la-muerte-de-un-querido-musico-JD25732975",
+   "titulo": "Grupo Bronco está de luto: Anuncian la muerte de un querido músico",
+   "resumen": "Se trata de Salomón Guajardo Villarreal, tecladista y miembro fundador de Los Barón de Apodaca, murió a los 71 años en Nuevo León, México, el 22 de diciembre",
+   "fecha": "2026-12-25T22:44:56.715627+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/haaland-celebra-la-navidad-vestido-de-un-papa-noel-inspirado-en-el-manchester-city-FD25732043",
+   "titulo": "Haaland celebra la Navidad vestido de un Papá Noel inspirado en el Manchester City",
+   "resumen": "El futbolista noruego dejó por un momento su traje deportivo para convertirse en ‘Santa Claus’",
+   "fecha": "2026-12-25T22:44:56.715627+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/farandula/mariah-carey-celebra-la-navidad-con-una-emotiva-dedicatoria-y-su-cancion-all-i-want-for-christmas-is-you-ND25731873",
+   "titulo": "Mariah Carey celebra la Navidad con una emotiva dedicatoria y su canción ‘All I want for Christmas is you’",
+   "resumen": "La artista estadounidense compartió un video en Instagram en el que aparece cantando su éxito navideño en medio de la nieve",
+   "fecha": "2026-12-25T22:44:56.715627+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/cisterna-cae-70-metros-termina-rio-caranavi/202612251838441001004.html",
+   "titulo": "Cisterna cae 70 metros y termina en un río en Caranavi",
+   "resumen": "Un camión cisterna se embarrancó cerca de 70 metros y llegó hasta un río en el sector Cajones, sobre la carretera a La Paz, la mañana de este viernes 25 de diciembre, según el reporte del SAR Bolivia Caranavi. \"Se constató que el camión...",
+   "fecha": "2026-12-25T22:38:44+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/nueve-fallecidos-riadas-tipuani-mapiri-sorata-sigue-busqueda/202612251833441001002.html",
+   "titulo": "Nueve fallecidos por riadas en Tipuani, Mapiri y Sorata; sigue la búsqueda",
+   "resumen": "Las riadas registradas en los municipios de Tipuani, Mapiri y Sorata, en el norte de La Paz, dejaron hasta el momento nueve personas fallecidas, ocho varones y una mujer, informó el comandante departamental de la Policía, Ricardo Terrazas. Además...",
+   "fecha": "2026-12-25T22:33:44+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/cami%C3%B3n-cisterna-se-embarranca-cerca-de-70-metros-y-llega-hasta-un-r%C3%ADo-en-caranavi",
+   "titulo": "Camión cisterna se embarranca cerca de 70 metros y llega hasta un río en Caranavi",
+   "resumen": "Un camión cisterna se embarrancó cerca de 70 metros y llegó hasta un río en el sector Cajones, sobre la carretera a La Paz, la mañana de este viernes 25 de diciembre, según el reporte del SAR Bolivia Caranavi. \"Se constató que el camión cisterna llegó hasta el río\", señala el informe de la unidad de rescate, que recibió el aviso del accidente a las 08:20 de este viernes, por parte de personas que transitaban por el lugar. Tras conocer el hecho,…",
+   "fecha": "2026-12-25T22:25:56+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/xxxxxx-medios-cumplen-fallo-y-rectifican-informacion-sobre-hermano-de-ministro-justiniano/?utm_source=rss&utm_medium=rss&utm_campaign=xxxxxx-medios-cumplen-fallo-y-rectifican-informacion-sobre-hermano-de-ministro-justiniano",
+   "titulo": "“XXXXXX”: Medios cumplen fallo y rectifican información sobre hermano de Ministro Justiniano",
+   "resumen": "Reemplazando nombres con “XXXXXX”, tres medios de comunicación bolivianos cumplieron el fallo de una Sala Constitucional de Santa Cruz y rectificaron la información que publicaron sobre Diego Justiniano, hermano del… The post “XXXXXX”: Medios cumplen fallo y rectifican información sobre hermano de Ministro Justiniano first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-25T22:21:11+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://oxigeno.bo/senamhi-advierte-posibles-desbordes-de-rios-del-25-de-diciembre-al-4-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=senamhi-advierte-posibles-desbordes-de-rios-del-25-de-diciembre-al-4-de-enero",
+   "titulo": "Senamhi advierte posibles desbordes de ríos del 25 de diciembre al 4 de enero",
+   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió un aviso de alerta naranja y otro de alerta amarilla por posibles desbordes de ríos en los nueve departamentos del país.… The post Senamhi advierte posibles desbordes de ríos del 25 de diciembre al 4 de enero first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-25T22:03:08+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/navidad-dos-accidentes-transito-registrados-dia-hoy-afectan-circulacion-vehicular-carretera-vias-pacenas-benianas_1798236113",
+   "titulo": "Navidad: Dos accidentes de tránsito registrados el día de hoy afectan la circulación vehicular en la carretera en vías paceñas y benianas",
+   "resumen": "Las autoridades policiales recomendaron a los conductores circular con precaución. Un camión cisterna terminó cayendo a las aguas del río Cajones. Según la información preliminar, el vehículo se encontraba vacío al momento del accidente",
+   "fecha": "2026-12-25T22:01:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/fuerzas-federales-asisten-comunidades-evacuadas-inundaciones-noreste-argentina_1798236018",
+   "titulo": "Fuerzas federales asisten a comunidades evacuadas por inundaciones en noreste de Argentina",
+   "resumen": "El director provincial de Defensa Civil, Bruno Lovinson, informó el lunes de que 2.660 personas habían sido evacuadas o autoevacuadas ante la crecida del Paraná, río que nace en Brasil y recorre también Paraguay y Argentina",
+   "fecha": "2026-12-25T22:00:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/un-nacimiento-de-plata-del-siglo-xvii-anuncia-la-navidad-en-la-casa-de-la-libertad/",
+   "titulo": "Un nacimiento de plata del siglo XVII anuncia la Navidad en la Casa de la Libertad",
+   "resumen": "Sucre, 25 de diciembre de 2026 (ABI).- En medio de la historia que guardan sus muros, la Casa de la Libertad tiene en estos días un motivo especial para atraer las miradas: un nacimiento de plata que, cada Navidad, deja por un momento su espacio habitual de exhibición para mostrarse hacia la calle. Sus pequeñas […] La entrada Un nacimiento de plata del siglo XVII anuncia la Navidad en la Casa de la Libertad se publicó primero en ABI .",
+   "fecha": "2026-12-25T22:00:00+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/es-oficial-armando-urioste-se-queda-hasta-que-el-legislativo-elija-al-fiscal-general-titular-KC25728727",
    "titulo": "Es oficial: Armando Urioste se queda hasta que el Legislativo elija al fiscal general titular",
@@ -34,6 +125,20 @@
    "resumen": "En total, son 92 las vacantes laborales que se pueden aplicar en Estados Unidos, Latinoamérica y bajo modalidad remota",
    "fecha": "2026-12-25T21:43:04.149471+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/historico-alto-supero-22-c-rompio-record-calor-despues-29-anos_1798234803",
+   "titulo": "Histórico: El Alto superó los 22°C y rompió su récord de calor después de 29 años",
+   "resumen": "Los datos revelan que el anterior récord se remonta al año 1997. De acuerdo al Senamhi, esta anomalía se debió a la falta de humedad y las consecuencias del Fenómeno de El Niño.",
+   "fecha": "2026-12-25T21:40:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/rio-paraguay-marca-nuevo-record-sube-asuncion-9-03-metros-medio-nino_1798234705",
+   "titulo": "El río Paraguay marca nuevo récord y sube en Asunción a 9,03 metros en medio de El Niño",
+   "resumen": "Asunción fue declarada en alerta roja por la intendenta (alcaldesa), Soledad Núñez, el pasado 8 de diciembre, horas antes de un temporal con vientos de más de 100 kilómetros por hora que arrasó con más de 1.500 árboles y derribó partes del tendido eléctrico",
+   "fecha": "2026-12-25T21:38:25+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/medio-ambiente/miner%C3%ADa-en-bolivia-2026-r%C3%ADos-contaminados-muertes-y-un-da%C3%B1o-que-nadie-termina-de",
@@ -3408,111 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-24T03:52:21+00:00",
    "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-dolar-sube-un-centavo-y-se-cotiza-en-bs-1168/",
-   "titulo": "El dólar sube un centavo y se cotiza en Bs 11,68",
-   "resumen": "",
-   "fecha": "2026-12-24T03:34:33+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/sin-plan-para-navidad-el-zoologico-municipal-lanza-una-sugerencia/",
-   "titulo": "¿Sin plan para Navidad? El Zoológico municipal lanza una sugerencia",
-   "resumen": "",
-   "fecha": "2026-12-24T03:30:12+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/dos-policias-mueren-en-un-atentado-en-el-suroeste-de-colombia/",
-   "titulo": "Dos policías mueren en un atentado en el suroeste de Colombia",
-   "resumen": "",
-   "fecha": "2026-12-24T03:20:21+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/se-desespero-quiso-salir-por-el-agua-pero-no-lo-logro-el-relato-de-un-minero-rescatado-sobre-su-companero-fallecido-en-sorata-DB25710074",
-   "titulo": "“Se desesperó, quiso salir por el agua, pero no lo logró”: El relato de un minero rescatado sobre su compañero fallecido en Sorata",
-   "resumen": "Un minero rescatado relató cómo la riada ingresó con fuerza a la mina San Lorenzo y contó que uno de sus compañeros intentó escapar, pero perdió la vida",
-   "fecha": "2026-12-24T02:56:46.550997+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/calor-extremo-en-cochabamba-reportan-mortandad-de-pollos-y-estres-termico-en-ganado-lechero-BB25710562",
-   "titulo": "Calor extremo en Cochabamba: Reportan mortandad de pollos y estrés térmico en ganado lechero",
-   "resumen": "Las altas temperaturas registradas en la región implican un estrés para los animales que incluso les puede ocasionar la muerte, situación que tiene en alerta...",
-   "fecha": "2026-12-24T02:56:46.550997+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/conductor-se-salva-de-milagro-un-muro-de-adobe-cayo-sobre-un-vehiculo-en-el-centro-de-cochabamba-PB25710609",
-   "titulo": "Conductor se salva de milagro: Un muro de adobe cayó sobre un vehículo en el centro de Cochabamba",
-   "resumen": "Una transeúnte contó que, cuando colapsó la pared, el semáforo de esa esquina estaba en rojo y había un vehículo, una moto y un ciclista detenidos",
-   "fecha": "2026-12-24T02:56:46.550997+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/sala-constitucional-ordena-tres-medios-rectificar-publicaciones-sobre-el-empresario-diego",
-   "titulo": "Sala Constitucional ordena a tres medios rectificar publicaciones sobre el empresario Diego Justiniano",
-   "resumen": "La Sala Constitucional Segunda de Santa Cruz concedió la tutela solicitada por el empresario Diego Andrés Justiniano Pinto, mediante una acción de protección de privacidad, y ordenó a Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificar publicaciones relacionadas con afirmaciones sobre una supuesta investigación por narcotráfico vinculada al envío de droga camuflada en cargamentos de madera.",
-   "fecha": "2026-12-24T02:46:48+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/riadas-paz-dejan-nueve-fallecidos-confirmarse-muerte-minero-sorata_1798080263",
-   "titulo": "Riadas en La Paz dejan nueve fallecidos tras confirmarse la muerte de un minero en Sorata",
-   "resumen": "La cifra de víctimas fatales sube a nueve tras el deceso de un trabajador atrapado en una mina inundada. La Policía había confirmado ocho cuerpos recuperados del río durante la tarde",
-   "fecha": "2026-12-24T02:44:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/la-temporada-2027-arrancaria-con-un-torneo-seriado-de-dos-grupos-y-terminaria-con-el-todos-contra-todos/?utm_source=rss&utm_medium=rss&utm_campaign=la-temporada-2027-arrancaria-con-un-torneo-seriado-de-dos-grupos-y-terminaria-con-el-todos-contra-todos",
-   "titulo": "La temporada 2027 arrancaría con un torneo seriado de dos grupos y terminaría con el ‘todos contra todos’",
-   "resumen": "A falta de oficializarse, la División Profesional del fútbol boliviano tendría definido sus formatos de competición para la temporada 2027. Los 16 clubes se reunieron la noche de este jueves… The post La temporada 2027 arrancaría con un torneo seriado de dos grupos y terminaría con el ‘todos contra todos’ first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T02:43:56+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/departamento-justicia-eeuu-recibe-dos-viceministros-bolivianos",
-   "titulo": "Departamento de Justicia de EEUU recibe a dos viceministros bolivianos",
-   "resumen": "La División Criminal del Departamento de Justicia de Estados Unidos recibió en su sede principal, por primera vez en más de una década, a una delegación de alto nivel del Gobierno boliviano para abordar la cooperación bilateral contra el crimen organizado transnacional, los cárteles de la droga, el narcotráfico y la corrupción, refiere una publicación en X de esa instancia gubernamental estadounidense.",
-   "fecha": "2026-12-24T02:43:47+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/sinchi-wayra-envio-dos-bombas-agua-apoyar-rescate-mineros-atrapados-sorata",
-   "titulo": "Sinchi Wayra envió dos bombas de agua para apoyar el rescate de los mineros atrapados en Sorata",
-   "resumen": "El Grupo Minero Sinchi Wayra envió dos bombas de agua sumergibles para apoyar el rescate de los mineros atrapados en la comunidad San Lorenzo de Luriacani, en el municipio de Sorata, al norte del departamento de La Paz. Los equipos partieron hacia el lugar del siniestro desde las operaciones de la empresa en Mina Bolívar, en el departamento de Oruro. La emergencia comenzó el lunes, cuando la crecida de un río inundó la mina. Según el alcalde de…",
-   "fecha": "2026-12-24T02:40:40+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/rescatan-a-26-mineros-en-sorata-y-uno-fallecio-al-intentar-salir-de-la-mina/",
-   "titulo": "Rescatan a 26 mineros en Sorata y uno falleció al intentar salir de la mina",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Un total de 26 trabajadores mineros fueron rescatados este miércoles de la mina San Lorenzo de Luriacani del municipio de Sorata, tras quedar atrapados por una riada, informó de manera preliminar el ministro de Defensa, Ernesto Justiniano. La autoridad detalló que en un inicio 28 mineros […] La entrada Rescatan a 26 mineros en Sorata y uno falleció al intentar salir de la mina se publicó primero en ABI .",
-   "fecha": "2026-12-24T02:37:33+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/todos-todos-fbf-propone-partido-campo-neutral-caso-empate-primer-lugar_1798079664",
-   "titulo": "Todos contra todos: La FBF propone partido en campo neutral en caso de empate en el primer lugar",
-   "resumen": "Para la definición por el título quedaría sin efecto los criterios de desempate. Sí regirán en caso de igualdad en la primera casilla entre tres equipos y en las otras posiciones. Se mantiene en primer lugar los partidos ganados.",
-   "fecha": "2026-12-24T02:34:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/cual-proyeccion-cainco-2027_1798079358",
-   "titulo": "¿Cuál es la proyección de Cainco para el 2027?",
-   "resumen": "De acuerdo a los pronósticos de Cainco el panorama económico para el país todavía será difícil en los próximos años",
-   "fecha": "2026-12-24T02:29:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/sala-constitucional-ordena-a-medios-rectificar-informacion-del-hermano-del-ministro-justiniano/?utm_source=rss&utm_medium=rss&utm_campaign=sala-constitucional-ordena-a-medios-rectificar-informacion-del-hermano-del-ministro-justiniano",
-   "titulo": "Sala Constitucional ordena a tres medios rectificar publicaciones sobre el hermano del Ministro Justiniano",
-   "resumen": "Los vocales constitucionales de Santa Cruz, Carla Arancibia y Efraín Cruz, dieron la razón a Diego Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, y ordenó a los… The post Sala Constitucional ordena a tres medios rectificar publicaciones sobre el hermano del Ministro Justiniano first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T02:27:44+00:00",
-   "medio": "Oxígeno"
   }
  ]
 }
