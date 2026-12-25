@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T08:17:47.567377+00:00",
+ "actualizado": "2026-12-25T09:53:11.738113+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -155,11 +155,32 @@
    "medio": "eju.tv"
   },
   {
+   "url": "https://eldeber.com.bo/pais/rodrigo-paz-promulga-ley-elegir-fiscal-90-dias_1798156495",
+   "titulo": "Rodrigo Paz promulga la ley para elegir al Fiscal en 90 días",
+   "resumen": "José Armando Urioste podrá postularse para asumir la titularidad del Ministerio Público en 2027",
+   "fecha": "2026-12-24T23:54:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/riadas-dejan-nueve-muertos-comunidades-aisladas-paz_1798156357",
+   "titulo": "Riadas dejan nueve muertos y comunidades aisladas en La Paz",
+   "resumen": "El Gobierno prioriza la evacuación de mujeres, niños y enfermos de las poblaciones incomunicadas. El colapso de puentes dificulta la asistencia humanitaria. Defensa ampliará las operaciones aéreas",
+   "fecha": "2026-12-24T23:52:37+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eju.tv/2026/12/robo-millonario-en-la-boda-del-ano-policia-identifica-a-alguien-del-circulo-intimo-del-novio/",
    "titulo": "Robo millonario en la ‘boda del año’: Policía identifica a alguien del círculo íntimo del novio",
    "resumen": "",
    "fecha": "2026-12-24T23:51:56+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/hallan-bs-200-000-armas-celulares-abra_1798156127",
+   "titulo": "Hallan unos Bs 200.000; armas y celulares en El Abra",
+   "resumen": "En la cárcel cochabambina donde está el exfiscal Alberto Zeballos la Policía practicó una requisa",
+   "fecha": "2026-12-24T23:48:47+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/politica/fallo-constitucional-ordena-rectificar-publicaciones-a-tres-medios-y-desata-alerta-de-gremios-de-prensa-MC25724901",
@@ -204,6 +225,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/investigan-30-viajes-exterior-jueza-carla-lorena-anez_1798155912",
+   "titulo": "Investigan los 30 viajes al exterior de la jueza Carla Lorena Áñez",
+   "resumen": "La última ausencia de la jueza se prolongó por 74 días. El Consejo de la Magistratura observó los permisos otorgados por las exautoridades judiciales Quezada y Saucedo y no por la sala plena del TDJ",
+   "fecha": "2026-12-24T23:45:12+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eju.tv/2026/12/subsecretario-de-eeuu-destaca-el-complejo-rescate-de-los-26-mineros-en-sorata/",
    "titulo": "Subsecretario de EEUU destaca el complejo rescate de los 26 mineros en Sorata",
    "resumen": "",
@@ -216,6 +244,27 @@
    "resumen": "Un análisis de más de 300 imágenes permitió identificar el contorno del PEOC bajo el Ala Este, cuya ubicación precisa había permanecido reservada durante ocho décadas, según la investigación del diario",
    "fecha": "2026-12-24T23:41:15+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/navidad-ano-nuevo-impulsan-turismo-cierre-ano-complejo_1798155633",
+   "titulo": "Navidad y Año Nuevo impulsan el turismo al cierre de un año complejo",
+   "resumen": "El sector espera que las fiestas de fin de año dinamicen los viajes, aunque estima que la demanda aún está por debajo de años anteriores. Los bloqueos y la escasez de combustibles golpearon al turismo esta gestión.",
+   "fecha": "2026-12-24T23:40:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/diesel-baja-segunda-vez-litro-comercializa-bs-17-18-bolivia_1798155279",
+   "titulo": "El diésel baja por segunda vez y el litro se comercializa en Bs 17,18 en Bolivia",
+   "resumen": "La Agencia Nacional de Hidrocarburos (ANH) informó que la nueva tarifa rige desde el jueves 24 de diciembre en todas las estaciones de servicio y puntos de venta de combustibles líquidos del país. La demanda aumenta por el fin de semana largo",
+   "fecha": "2026-12-24T23:34:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/navidad-celebracion-ilumina-mundo-magia-colores_1798154971",
+   "titulo": "Navidad: una celebración que ilumina al mundo con magia y colores",
+   "resumen": "Un recorrido visual para ver cómo se vive la tradicional fiesta en distintos países",
+   "fecha": "2026-12-24T23:29:31+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eju.tv/2026/12/canciller-manda-un-mensaje-por-navidad-y-reconoce-que-los-bolivianos-en-el-exterior-llevan-a-bolivia-al-mundo/",
@@ -1114,10 +1163,24 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/ciudad-rehen-informalidad_1798130306",
+   "titulo": "La ciudad, rehén de la informalidad",
+   "resumen": "",
+   "fecha": "2026-12-24T16:38:26+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-servicios-municipales-fiestas-fin-ano_1798130214",
    "titulo": "Garantizan la atención de servicios municipales en las fiestas de fin de año",
    "resumen": "Desde la Alcaldía detallaron que el sistema municipal de salud, la flota de ambulancias, las cuadrillas de emergencia y el recojo de residuos sólidos mantendrán toda su capacidad operativa",
    "fecha": "2026-12-24T16:36:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1798130166",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-24T16:36:06+00:00",
    "medio": "El Deber"
   },
   {
@@ -1126,6 +1189,13 @@
    "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Equipos de salud desplegados en Sorata, Luriacani, Mapiri, Tipuani, Guanay y La Asunta trabajan en la atención de las familias afectadas por las riadas, informó el director del Servicio Departamental de Salud (Sedes) de La Paz, Martín Carrasco. De acuerdo al informe brindado, los primeros reportes […] La entrada Brigadas de salud atienden casos de diarrea aguda tras las riadas en La Paz se publicó primero…",
    "fecha": "2026-12-24T16:35:36+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/corresponsabilidad-ciudadana-frente-quienes-estado-abandona_1798129974",
+   "titulo": "Corresponsabilidad ciudadana frente a quienes el Estado abandona",
+   "resumen": "",
+   "fecha": "2026-12-24T16:32:54+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/nacional/gobernaci%C3%B3n-cruce%C3%B1a-cambia-identidad-corporativa-%E2%80%9Cgobierno-de-santa-cruz%E2%80%9D-%E2%80%9Cqueremos",
@@ -1147,6 +1217,13 @@
    "resumen": "Potosí, 24 de diciembre de 2026 (ABI). – Un total de cinco personas fueron aprehendidas en pasadas horas tras ser implicadas en el robo de cinco sacos de mineral, presuntamente plata, suscitado en instalaciones de la Empresa Minera Argenta de Potosí. Luego de conocer la denuncia, las labores de seguimiento de la Policía lograron establecer, […] La entrada Aprehenden a cinco personas implicadas en el robo de 89 sacos de mineral en Potosí se…",
    "fecha": "2026-12-24T16:31:04+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/bolivia-alla-gobiernos_1798129824",
+   "titulo": "Bolivia, más allá de sus gobiernos",
+   "resumen": "",
+   "fecha": "2026-12-24T16:30:24+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-hombre-desaparecido-en-nueva-york-fue-hallado-muerto-en-un-arroyo-tras-salir-de-un-club-nocturno/",
@@ -1177,6 +1254,13 @@
    "medio": "Otro Kanal"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/india-avanza-tres-acuerdos-comerciales-canada-estados-unidos-union-europea_1798129641",
+   "titulo": "India avanza en tres acuerdos comerciales con Canadá, Estados Unidos y la Unión Europea",
+   "resumen": "",
+   "fecha": "2026-12-24T16:27:21+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-precios-de-la-gasolina-y-el-diesel-en-estados-unidos-los-mas-altos-en-una-navidad-desde-el-ano-2000/",
    "titulo": "Los precios de la gasolina y el diésel en Estados Unidos: los más altos en una Navidad desde el año 2000",
    "resumen": "El conflicto en Medio Oriente y la caída de la producción rusa presionan el surtidor mientras millones de estadounidenses se movilizan por las fiestas",
@@ -1205,11 +1289,25 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/necesita-pais-atraer-inversiones_1798129246",
+   "titulo": "¿Qué necesita un país para atraer inversiones?",
+   "resumen": "",
+   "fecha": "2026-12-24T16:20:46+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.lostiempos.com/mostrador/mostrador/20261224/cuenta-maravilla-del-bnb-premia-210-clientes-su-primer-sorteo-se",
    "titulo": "Cuenta Maravilla del BNB premia a 210 clientes en su primer sorteo y se prepara para entregar Bs 500.000 el 31 de diciembre",
    "resumen": "La promoción ya entregó Bs 150.000 en premios en su primera jornada de sorteos. Los clientes pueden seguir acumulando cupones para participar por el gran premio de Bs 500.000 que se sorteará este 31 de diciembre. La suerte ya comenzó a hacer maravillas! El Banco Nacional de Bolivia (BNB) realizó el primer sorteo de su promoción Cuenta Maravilla, premiando a 210 clientes con un total de Bs 150.000 en efectivo. Una primera jornada que marca el…",
    "fecha": "2026-12-24T16:20:33+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/peaje-aduanero-legalidad-preguntenle-pampeno_1798128985",
+   "titulo": "El peaje aduanero de la legalidad (Pregúntenle a Pampeño)",
+   "resumen": "",
+   "fecha": "2026-12-24T16:16:25+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/blooming-apunta-iniciar-pretemporada-antes-10-enero_1798128605",
@@ -3415,104 +3513,6 @@
    "resumen": "En el inicio de la audiencia por la denuncia presentada por Diego Andrés Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, en contra de tres medios de comunicación,… The post “No es guerra contra la libertad de expresión”: Abogado de Justiniano justifica la acción judicial de contra medios de prensa first appeared on Oxígeno Digital .",
    "fecha": "2026-12-23T20:43:55+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/tormenta-navidena-en-nueva-york-las-autoridades-piden-adelantar-viajes-y-limitar-los-desplazamientos/",
-   "titulo": "Tormenta navideña en Nueva York: las autoridades piden adelantar viajes y limitar los desplazamientos",
-   "resumen": "El sistema meteorológico combinará lluvias intensas, inundaciones, ráfagas de hasta 105 kilómetros por hora y nevadas lacustres desde este miércoles por la tarde en distintas regiones del estado",
-   "fecha": "2026-12-23T20:39:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/gobierno-cumple-con-las-regiones-y-transfiere-mas-de-bs-211-millones-a-las-gobernaciones/",
-   "titulo": "Gobierno cumple con las regiones y transfiere más de Bs 211 millones a las gobernaciones",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– El Ministerio de Economía y Finanzas Públicas (MEFP), a través del Tesoro General de la Nación (TGN), efectuó este martes la transferencia de Bs 211.062.184 a los nueve gobiernos autónomos departamentales del país. La transferencia se concretó en cumplimiento de los compromisos asumidos por el Gobierno del […] La entrada Gobierno cumple con las regiones y transfiere más de Bs 211 millones a las…",
-   "fecha": "2026-12-23T20:35:25+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/regalo-hermoso-saber-alguien-penso-vos_1798057953",
-   "titulo": "El regalo más hermoso es saber que alguien pensó en vos",
-   "resumen": "Hay presentes que se quedan para siempre en el corazón. Esta Navidad celebremos la maravillosa capacidad que tenemos de hacer sentir amado a alguien",
-   "fecha": "2026-12-23T20:32:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/pando-proyecta-mas-comercio-y-oportunidades-economicas-con-la-apertura-del-paso-fronterizo-extrema-san-lorenzo/",
-   "titulo": "Pando proyecta más comercio y oportunidades económicas con la apertura del paso fronterizo Extrema – San Lorenzo",
-   "resumen": "Pando, 23 de diciembre de 2026 (ABI). – La gobernadora de Pando, Gabriela De Paiva, proyectó más comercio y oportunidades económicas para el departamento con la inauguración del paso fronterizo Extrema – San Lorenzo, entre Bolivia y Perú. “Desde Pando, queremos que esta conexión fronteriza se traduzca en más movimiento económico, comercio y bienestar para […] La entrada Pando proyecta más comercio y oportunidades económicas con la apertura del…",
-   "fecha": "2026-12-23T20:31:20+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-miercoles-23-de-diciembre-de-2026%f0%9f%94%b4/",
-   "titulo": "🔴 EN VIVO: Miércoles 23 de diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Miércoles 23 de diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-23T20:26:11+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/acusan-a-la-exadministradora-de-una-tribu-de-alaska-de-robar-mas-de-usd-1-millon-en-fondos-federales-incluida-ayuda-por-covid/",
-   "titulo": "Acusan a la exadministradora de una tribu de Alaska de robar más de USD 1 millón en fondos federales, incluida ayuda por covid",
-   "resumen": "La fiscalía sostiene que falsificó documentos, desvió cheques y gastó el dinero en una multipropiedad de Disney; también envió una amenaza a un funcionario tribal",
-   "fecha": "2026-12-23T20:25:44+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/transportistas-ven-con-optimismo-la-habilitacion-del-paso-fronterizo-extrema-san-lorenzo-y-proyectan-ampliar-sus-rutas/",
-   "titulo": "Transportistas ven con optimismo la habilitación del paso fronterizo Extrema – San Lorenzo y proyectan ampliar sus rutas",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El secretario general del Sindicato de Transportes 18 de Mayo de Cobija, Francisco Méndez, expresó el optimismo de este sector por la habilitación del paso fronterizo Extrema – San Lorenzo e informó que se proyecta ampliar sus rutas. “Como Sindicato de Transporte 18 de Mayo, nosotros […] La entrada Transportistas ven con optimismo la habilitación del paso fronterizo Extrema – San Lorenzo y proyectan…",
-   "fecha": "2026-12-23T20:24:14+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/bruno-savio-vuelve-futbol-boliviano-vestir-camiseta-always-ready_1798057178",
-   "titulo": "Bruno Sávio vuelve al fútbol boliviano para vestir la camiseta de Always Ready",
-   "resumen": "El brasileño, con pasado en Bolívar, llega procedente de Goiás y se convierte en la segunda incorporación del conjunto alteño para la temporada 2027.",
-   "fecha": "2026-12-23T20:19:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/fenomeno-nino-no-dara-tregua-marzo-2027_1798057013",
-   "titulo": "El fenómeno de El Niño no dará tregua hasta marzo del 2027",
-   "resumen": "Advierten que altas temperaturas, lluvias sectorizadas, riesgo de sequía e incendios forestales, es el panorama que se avizora para Santa Cruz en los primeros meses del próximo año",
-   "fecha": "2026-12-23T20:16:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/sorata-cuatro-buzos-llegan-equipos-insumos-reforzar-rescate-mineros-atrapados_1798056778",
-   "titulo": "Sorata: buzos ingresan a la mina para rescatar a más de 30 trabajadores atrapados",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó el arribo del personal y los suministros. “Ya llegaron cuatro buzos con todos sus equipos, un par de bidones de 60 litros de diésel y algunos víveres también”, detalló",
-   "fecha": "2026-12-23T20:12:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/manos-creativas-llenan-magia-navidad_1798056373",
-   "titulo": "Manos creativas que llenan de magia la Navidad",
-   "resumen": "La creatividad y el entusiasmo por las manualidades impulsan a dos emprendedoras, que encontraron en los detalles hechos a mano una oportunidad para compartir su talento y generar ingresos",
-   "fecha": "2026-12-23T20:06:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/la-att-emite-recomendaciones-para-evitar-estafas-digitales-en-las-fiestas-de-fin-de-ano/?utm_source=rss&utm_medium=rss&utm_campaign=la-att-emite-recomendaciones-para-evitar-estafas-digitales-en-las-fiestas-de-fin-de-ano",
-   "titulo": "La ATT emite recomendaciones para evitar estafas digitales en las fiestas de fin de año",
-   "resumen": "Para evitar caer en ofertas digitales engañosas, la Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) pide precaución antes de hacer clic, responder mensajes o compartir datos personales.… The post La ATT emite recomendaciones para evitar estafas digitales en las fiestas de fin de año first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T20:05:37+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/sinchi-wayra-env%C3%ADa-dos-bombas-de-agua-para-apoyar-el-rescate-de-los-mineros-atrapados-en",
-   "titulo": "Sinchi Wayra envía dos bombas de agua para apoyar el rescate de los mineros atrapados en Sorata",
-   "resumen": "El Grupo Minero Sinchi Wayra envió dos bombas de agua sumergibles para apoyar el rescate de los mineros atrapados en la comunidad San Lorenzo de Luriacani, en el municipio de Sorata, al norte del departamento de La Paz. Los equipos partieron hacia el lugar del siniestro desde las operaciones de la empresa en Mina Bolívar, en el departamento de Oruro. La emergencia comenzó el lunes, cuando la crecida de un río inundó la mina. Según el alcalde de…",
-   "fecha": "2026-12-23T20:03:45+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/santa-cruz-aprehenden-nuevamente-a-la-jueza-carla-lorena-anez/",
-   "titulo": "Santa Cruz: aprehenden nuevamente a la jueza Carla Lorena Áñez",
-   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – La jueza Carla Lorena Áñez fue nuevamente aprehendida este miércoles luego de presentarse en la Fiscalía de Santa Cruz dentro del proceso que enfrenta por prevaricato, resoluciones contrarias a la Constitución y a las leyes, y tráfico de influencias. “Una vez más me estoy presentando”, afirmó […] La entrada Santa Cruz: aprehenden nuevamente a la jueza Carla Lorena Áñez se publicó primero en ABI .",
-   "fecha": "2026-12-23T20:00:44+00:00",
-   "medio": "ABI"
   }
  ]
 }
