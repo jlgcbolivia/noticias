@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:44:38.453329+00:00",
+ "actualizado": "2026-12-25T18:53:27.029323+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,55 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/llega-esperanza-proyecto-lumen-reparte-1-500-almuerzos-familias-vulnerabilidad_1798223856",
+   "titulo": "Llega la esperanza: Proyecto Lumen reparte 1.500 almuerzos a familias en vulnerabilidad",
+   "resumen": "La actividad fue posible gracias al compromiso de voluntarios, colaboradores y personas de buen corazón que se sumaron a esta causa",
+   "fecha": "2026-12-25T18:37:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/caso-mariaca-encuentran-pruebas-allanamiento-seguencoma_1798223111",
+   "titulo": "Caso Mariaca: encuentran más pruebas durante un allanamiento en Següencoma",
+   "resumen": "Las acciones investigativas han supuesto el registro de más de 30 allanamientos a escala nacional, el secuestro de casi medio centenar de vehículos y la incautación de sumas millonarias de dinero en efectivo",
+   "fecha": "2026-12-25T18:25:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/concejo-obsequia-regalos-ninos-internados-hospital-villa-primero-mayo_1798222791",
+   "titulo": "Concejo obsequia regalos a niños internados en el Hospital de la Villa Primero de Mayo",
+   "resumen": "La titular del legislativo municipal cruceño también se trasladó a otros barrios de la capital",
+   "fecha": "2026-12-25T18:19:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/feriado-orillas-pirai-familias-disfrutan-rio-navidad_1798222335",
+   "titulo": "Feriado a orillas del Piraí: familias disfrutan del río en Navidad",
+   "resumen": "Desde tempranas horas, grupos de amigos y familias llegaron hasta el río para pasar el día en contacto con la naturaleza.",
+   "fecha": "2026-12-25T18:12:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/alto-refuerzan-labores-recogida-basura-67-camiones_1798222268",
+   "titulo": "El Alto: refuerzan las labores de recojo de basura con 67 camiones",
+   "resumen": "El recojo de basura se restablece paulatinamente y de forma progresiva. “Se prevé que hasta el lunes se concluya con esta tarea”, explicaron desde el gobierno municipal",
+   "fecha": "2026-12-25T18:11:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/maquillaje-perfumes-y-productos-de-cuidado-personal-que-cambiara-en-tres-estados-de-eeuu-en-2027/",
+   "titulo": "Maquillaje, perfumes y productos de cuidado personal: qué cambiará en tres estados de EEUU en 2027",
+   "resumen": "Las nuevas disposiciones establecen límites para determinados componentes químicos y obligan a fabricantes y comercios a adaptar sus fórmulas y existencias",
+   "fecha": "2026-12-25T18:01:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/nino-provoca-inundaciones-deslizamientos-ocho-provincias-ecuador-navidad_1798221613",
+   "titulo": "El Niño provoca inundaciones y deslizamientos en ocho provincias de Ecuador en Navidad",
+   "resumen": "En la provincia costera de Esmeraldas, fronteriza con Colombia, la secretaria nacional de Gestión de Riesgos, Carolina Lozano, informó este viernes de que las lluvias han provocado el colapso de una vivienda, el cierre de varias carreteras y daños en los servicios básicos.",
+   "fecha": "2026-12-25T18:01:01+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/la-magistratura-investiga-los-viajes-de-la-jueza-anez-y-revisa-sus-decisiones-LC25729983",
    "titulo": "La Magistratura investiga los viajes de la jueza Áñez y revisa sus decisiones",
@@ -615,6 +664,13 @@
    "resumen": "El Gobierno de China instó este viernes a Washington a poner fin \"de inmediato\" a las amenazas militares contra Cuba, ante la escalada de tensión desencadenada por las recientes advertencias de autoridades estadounidenses sobre un posible uso de la fuerza. Pekín señaló que \"seguirá apoyando firmemente\" la soberanía de la isla. El portavoz de la cancillería china, Guo Jiakun, sostuvo que el uso de la fuerza o la amenaza de recurrir a ella en las…",
    "fecha": "2026-12-25T12:38:49+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/verdadera-historia-nicolas-flamel-piedra-filosofal-mayores-leyendas-quimica_1798201899",
+   "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
+   "resumen": "Los primeros escritos alquímicos aparecieron hace unos 2.000 años en el antiguo Egipto. Mediante copias y traducciones, se extendieron a Europa en el siglo XII con la conquista islámica. Se cree que la palabra \"alquimia\" es un híbrido árabe-griego, con un significado incierto: podría referirse a la fusión o a Egipto",
+   "fecha": "2026-12-25T12:31:39+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/paz-pide-unidad-resalta-rescate-26-mineros-mensaje-navidad/202612250829591000981.html",
@@ -3457,62 +3513,6 @@
    "resumen": "El Juzgado Sexto de Instrucción Penal y Anticorrupción de Santa Cruz ordenó este miércoles la detención preventiva del juez Álvaro Gutiérrez en la cárcel de Palmasola por el lapso de… The post Dictan 60 días de detención preventiva en Palmasola para el juez Álvaro Gutiérrez first appeared on Oxígeno Digital .",
    "fecha": "2026-12-24T00:51:20+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/rescate-sorata-termina-26-mineros-salvo-trabajador-fallecido_1798073327",
-   "titulo": "Rescate en Sorata termina con 26 mineros a salvo y un trabajador fallecido",
-   "resumen": "El presidente Rodrigo Paz confirmó la muerte de uno de los 27 mineros que quedaron atrapados en la mina San Lorenzo de Luriacani, en el municipio paceño de Sorata",
-   "fecha": "2026-12-24T00:48:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/envian-palmasola-juez-alvaro-gutierrez-60-dias/202612232048141000922.html",
-   "titulo": "Envían a Palmasola al juez Álvaro Gutiérrez por 60 días",
-   "resumen": "El juez es investigado por tráfico de influencias, consorcio y prevaricato. Tras conocer la decisión judicial, el imputado se descompensó.",
-   "fecha": "2026-12-24T00:48:14+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/abc-reporta-que-las-carreteras-estan-expeditas-en-los-nueve-departamentos-para-el-largo-feriado/",
-   "titulo": "ABC reporta que las carreteras están expeditas en los nueve departamentos para el largo feriado",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Ante la proximidad de las fiestas de Navidad y Año Nuevo, la Administradora Boliviana de Carreteras (ABC) informó este miércoles que las carreteras se encuentran transitables en los nueve departamentos del país. La estatal caminera indicó que las gerencias regionales mantienen cuadrillas de emergencia y maquinaria […] La entrada ABC reporta que las carreteras están expeditas en los nueve departamentos…",
-   "fecha": "2026-12-24T00:46:56+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-duenos-de-la-guarderia-de-florida-donde-murio-una-bebe-atacada-por-un-mapache-podran-salir-bajo-fianza/",
-   "titulo": "Los dueños de la guardería de Florida donde murió una bebé atacada por un mapache podrán salir bajo fianza",
-   "resumen": "Un juez impuso garantías de USD 200.000 y USD 150.000 a Cynthia y Robert Roe, imputados por homicidio agravado y negligencia infantil después del ataque ocurrido el 14 de diciembre",
-   "fecha": "2026-12-24T00:43:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-promulga-ley-regulacion-articulacion-financiamiento-climatico-biodiversidad-bolivia/202612232042431000920.html",
-   "titulo": "Paz promulga la Ley de Regulación y Articulación del Financiamiento Climático y de Biodiversidad en Bolivia",
-   "resumen": "La norma busca facilitar el acceso de Bolivia a recursos internacionales destinados a la protección del medioambiente y la biodiversidad, además de impulsar proyectos en beneficio de los pueblos indígenas y las regiones del país.",
-   "fecha": "2026-12-24T00:42:43+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/rescatan-con-vida-a-26-mineros-que-quedaron-atrapados-en-sorata-paz-confirma-que-hay-un-fallecido/?utm_source=rss&utm_medium=rss&utm_campaign=rescatan-con-vida-a-26-mineros-que-quedaron-atrapados-en-sorata-paz-confirma-que-hay-un-fallecido",
-   "titulo": "Rescatan con vida a 26 mineros que quedaron atrapados en Sorata; Paz confirma que hay un fallecido",
-   "resumen": "La noche de este miércoles fueron rescatados con vida 26 de los 27 mineros que quedaron atrapados en la mina San Lorenzo de Luriacani en Sorata, departamento de La Paz.… The post Rescatan con vida a 26 mineros que quedaron atrapados en Sorata; Paz confirma que hay un fallecido first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T00:38:42+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/mineros-logran-salir-mina-san-lorenzo-mas-40-horas-atrapados/202612232033081000918.html",
-   "titulo": "Tras más de 40 horas, rescatan a los mineros atrapados en Sorata",
-   "resumen": "Los trabajadores fueron evacuados de la mina San Lorenzo de Luriacani, luego de que una riada inundara el yacimiento e impidiera su salida. Su rescate fue recibido entre aplausos y emoción.",
-   "fecha": "2026-12-24T00:33:08+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-abstiene-declarar-pasara-noche-celdas-felcc_1798072104",
-   "titulo": "Jueza Áñez se abstiene a declarar y pasará la noche en celdas de la Felcc",
-   "resumen": "Áñez fue conducida a instalaciones de la Felcc, donde pasará la noche a la espera de ser puesta ante un juez cautelar en las próximas horas",
-   "fecha": "2026-12-24T00:28:24+00:00",
-   "medio": "El Deber"
   }
  ]
 }
