@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T03:57:37.316598+00:00",
+ "actualizado": "2026-12-25T05:00:50.792470+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261224/leon-xiv-que-paz-navidad-se-extienda-mundo",
+   "titulo": "León XIV: que la \"paz de la Navidad\" se extienda por el mundo",
+   "resumen": "El papa León XIV presidió este jueves su segunda misa de Nochebuena como pontífice y, durante su homilía, destacó el valor \"purificador\" de la Navidad para augurar que la paz \"crezca y se difunda\" en todo el mundo y en la humanidad, sobre todo allá donde esté herida o amenazada. \"Dejemos que el Signo que nos ha dado Dios en esta Noche Santa purifique nuestros ojos y nuestro corazón (...) Que nos ayude la Virgen Santa, silenciosa y amorosa…",
+   "fecha": "2026-12-25T03:27:09+00:00",
+   "medio": "Los Tiempos"
+  },
   {
    "url": "https://erbol.com.bo/nacional/paz-llama-la-unidad-del-pa%C3%ADs-y-destaca-el-rescate-de-los-26-mineros-en-su-mensaje-navide%C3%B1o",
    "titulo": "Paz llama a la unidad del país y destaca el rescate de los 26 mineros en su mensaje navideño",
@@ -881,6 +888,13 @@
    "resumen": "En Santa Cruz de la Sierra, Personal de la Defensoría atenderá con este servicio en su oficina central ubicada en la zona del Zoológico y los dos puntos instalados al interior de la terminal Bimodal.",
    "fecha": "2026-12-24T18:33:34+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261224/wilstermann-logra-victoria-legal-pochi-chavez-podra-habilitar",
+   "titulo": "Wilstermann logra una victoria legal ante \"Pochi\" Chávez y podrá habilitar",
+   "resumen": "El Club Wilstermann 360 logró una victoria legal en el proceso iniciado por Cristian “Pochi” Chávez y recibió la notificación oficial de la FIFA confirmando el cierre jurídico del caso y descartando sanciones para el Rojo. Con este fallo, Wilstermann queda completamente libre de bloqueos en el sistema COMET y se encuentra plenamente habilitado para inscribir nuevos jugadores de cara a la temporada 2027. Por ello, además, ha intensificado la…",
+   "fecha": "2026-12-24T18:18:45+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/rio-janeiro-arde-plena-navidad-ola-calor-cinco-grados-alta-normal_1798136041",
@@ -3499,20 +3513,6 @@
    "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Gobierno nacional, a través del Viceministerio de Defensa Civil, realizó la entrega de herramientas de trabajo e implementos de protección a los municipios de Sorata, Tipuani y Mapiri, en el departamento de La Paz, afectados por las lluvias y crecida de ríos. La dotación está […] La entrada Gobierno entrega herramientas e implementos de protección a municipios afectados en el norte de La Paz se publicó…",
    "fecha": "2026-12-23T19:56:24+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-promulga-ley-de-financiamiento-climatico-y-dice-que-hay-un-mar-para-captar-recursos-BA25703112",
-   "titulo": "Paz promulga Ley de Financiamiento Climático y dice que hay un “mar” para captar recursos",
-   "resumen": "“Este va a ser nuestro barco insignia para navegar en ese mar de financiamiento, para captar, para pescar esos recursos”, sostuvo el presidente desde la Cido...",
-   "fecha": "2026-12-23T19:51:55.372369+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sorata-declara-10-dias-de-duelo-tras-muertes-por-riada-e-inundacion-GA25702664",
-   "titulo": "Sorata declara 10 días de duelo tras muertes por riada e inundación",
-   "resumen": "La madrugada de este martes, una riada sorprendió a las personas en el norte de La Paz dejando muertos y personas atrapadas en una mina",
-   "fecha": "2026-12-23T19:51:55.372369+00:00",
-   "medio": "Unitel"
   }
  ]
 }
