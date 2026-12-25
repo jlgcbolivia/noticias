@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T22:44:56.715627+00:00",
+ "actualizado": "2026-12-25T23:40:14.501880+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,41 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/recuperan-el-cuerpo-de-un-trabajador-tras-vuelco-de-una-barcaza-en-tipuani-GD25733162",
+   "titulo": "Recuperan el cuerpo de un trabajador tras vuelco de una barcaza en Tipuani",
+   "resumen": "El cuerpo fue recuperado al promediar las 14:15 horas, se trata de Joel C. Z. de 30 años, quien era trabajador de la empresa de electricidad local",
+   "fecha": "2026-12-25T23:40:14.501880+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/harry-potter-vuelve-a-la-pantalla-como-y-cuando-ver-los-proximos-capitulos-FD25733305",
+   "titulo": "Harry Potter vuelve a la pantalla: ¿Cómo y cuando ver los próximos capítulos?",
+   "resumen": "La primera temporada de la serie se centra en el primer libro de la saga literaria de J.K.Rowling, que se publicó en 1997 y fue adaptado al cine en 2001",
+   "fecha": "2026-12-25T23:40:14.501880+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/ffaa-recuperan-el-cuerpo-de-un-trabajador-tras-el-vuelco-de-una-barcaza-en-tipuani/",
+   "titulo": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
+   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) recuperó a las 14.15 de este viernes el cuerpo sin vida de Joel C. Z., de 30 años, trabajador de una empresa de electricidad local, tras el vuelco de una barcaza en inmediaciones de la […] La entrada FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani se publicó primero en ABI .",
+   "fecha": "2026-12-25T23:19:03+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/navidad-diferente-pacientes-centro-hemodialisis-celebraron-conectados-maquina_1798239806",
+   "titulo": "Una Navidad diferente: Pacientes del centro de hemodiálisis celebraron conectados a una máquina",
+   "resumen": "Para los pacientes con enfermedad renal, su condición no ha sido una limitante para compartir un momento como familia y agradecer por la vida.",
+   "fecha": "2026-12-25T23:03:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261225/nasa-comparte-imagen-inedita-arbol-navidad-hecho-estrellas",
+   "titulo": "La NASA comparte una imagen inédita de un árbol de Navidad hecho de estrellas",
+   "resumen": "La Administración Nacional de Aeronáutica y el Espacio (NASA por sus siglas en inglés) compartió una imagen inédita de un cúmulo de estrellas que asemejan la forma de un árbol de Navidad en el espacio, según Unitel. “¡Feliz Navidad de parte de la NASA y del universo! Este árbol de Navidad cósmico es un cúmulo estelar ubicado a unos 2.500 años luz de la Tierra, fotografiado por @chandraxray”, indica la publicación de la NASA.",
+   "fecha": "2026-12-25T22:49:50+00:00",
+   "medio": "Los Tiempos"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/navidad-en-palmasola-familias-hacen-fila-para-compartir-con-sus-seres-queridos-ND25732690",
    "titulo": "Navidad en Palmasola: Familias hacen fila para compartir con sus seres queridos",
@@ -3477,41 +3512,6 @@
    "titulo": "Riadas en La Paz dejan nueve fallecidos tras confirmarse la muerte de un minero en Sorata",
    "resumen": "",
    "fecha": "2026-12-24T04:32:00+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/microempresarios-reportan-el-cierre-de-13-000-unidades-productivas-en-esta-gestion/",
-   "titulo": "Microempresarios reportan el cierre de 13.000 unidades productivas en esta gestión",
-   "resumen": "",
-   "fecha": "2026-12-24T04:23:54+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/blooming-sella-los-fichajes-de-alvarez-y-hoyos-sus-primeras-incorporaciones/",
-   "titulo": "Blooming sella los fichajes de Álvarez y Hoyos, sus primeras incorporaciones",
-   "resumen": "",
-   "fecha": "2026-12-24T04:22:03+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/richet-gomez-confirma-su-fichaje-por-bolivar-es-el-equipo-mas-grande-del-pais/",
-   "titulo": "Richet Gómez confirma su fichaje por Bolívar: “Es el equipo más grande del país”",
-   "resumen": "",
-   "fecha": "2026-12-24T04:18:50+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/resultados-loteria-powerball-numeros-ganadores-del-miercoles-23-de-diciembre-de-2026/",
-   "titulo": "Resultados Lotería Powerball: números ganadores del miércoles 23 de diciembre de 2026",
-   "resumen": "Como cada miércoles, esta lotería estadounidense llevó a cabo su más reciente sorteo millonario",
-   "fecha": "2026-12-24T04:16:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eju.tv/2026/12/ola-de-calor-dispara-la-demanda-de-ventiladores-y-aires-acondicionados-en-cochabamba/",
-   "titulo": "Ola de calor dispara la demanda de ventiladores y aires acondicionados en Cochabamba",
-   "resumen": "",
-   "fecha": "2026-12-24T03:52:21+00:00",
    "medio": "eju.tv"
   }
  ]
