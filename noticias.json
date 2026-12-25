@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T05:00:50.792470+00:00",
+ "actualizado": "2026-12-25T05:58:14.250052+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/los-viajeros-de-eeuu-sufren-retrasos-en-aeropuertos-y-carreteras-inundadas-por-el-mal-tiempo-durante-la-nochebuena/",
+   "titulo": "Los viajeros de EEUU sufren retrasos en aeropuertos y carreteras inundadas por el mal tiempo durante la Nochebuena",
+   "resumen": "Se cerraron rutas en zonas rurales de Georgia y Alabama debido a las fuertes lluvias, y algunas personas quedaron atrapadas en sus hogares o vehículos. En Minnesota, un avión que transportaba a 196 personas se salió de la superficie pavimentada y la situación obligó al cierre de una pista adyacente",
+   "fecha": "2026-12-25T05:00:55+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.lostiempos.com/actualidad/mundo/20261224/leon-xiv-que-paz-navidad-se-extienda-mundo",
    "titulo": "León XIV: que la \"paz de la Navidad\" se extienda por el mundo",
@@ -3506,13 +3513,6 @@
    "resumen": "La Policía activó el Plan Z y desplegó controles en carreteras y caminos secundarios del Norte Integrado, desde Montero hasta Yapacaní",
    "fecha": "2026-12-23T19:57:59+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gobierno-entrega-herramientas-e-implementos-de-proteccion-a-municipios-afectados-en-el-norte-de-la-paz/",
-   "titulo": "Gobierno entrega herramientas e implementos de protección a municipios afectados en el norte de La Paz",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – El Gobierno nacional, a través del Viceministerio de Defensa Civil, realizó la entrega de herramientas de trabajo e implementos de protección a los municipios de Sorata, Tipuani y Mapiri, en el departamento de La Paz, afectados por las lluvias y crecida de ríos. La dotación está […] La entrada Gobierno entrega herramientas e implementos de protección a municipios afectados en el norte de La Paz se publicó…",
-   "fecha": "2026-12-23T19:56:24+00:00",
-   "medio": "ABI"
   }
  ]
 }
