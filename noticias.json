@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T10:52:23.444514+00:00",
+ "actualizado": "2026-12-25T11:46:03.558061+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-subira-usd-200000-el-minimo-para-obtener-la-green-card-por-inversion-desde-el-1-de-enero/",
+   "titulo": "Estados Unidos subirá USD 200.000 el mínimo para obtener la green card por inversión desde el 1 de enero",
+   "resumen": "El monto estándar llegará a USD 1,25 millones y se ajusta por inflación cada cinco años; en zonas rurales o de alto desempleo será de USD 937.500",
+   "fecha": "2026-12-25T11:29:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/orlando-health-confirmo-que-un-ciberataque-con-una-herramienta-de-ia-lleva-cinco-dias-afectando-sus-sistemas/",
+   "titulo": "Orlando Health confirmó que un ciberataque con una herramienta de IA lleva cinco días afectando sus sistemas",
+   "resumen": "El hospital enfrenta tres demandas colectivas y no aclaró si hubo robo de datos de pacientes, mientras el FBI advierte que la herramienta sigue circulando",
+   "fecha": "2026-12-25T10:48:28+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-llamo-a-fortalecer-la-relacion-con-venezuela-en-2027-y-avanzar-con-plan-de-tres-fases-para-el-pais/",
    "titulo": "Estados Unidos llamó a fortalecer la relación con Venezuela en 2027 y avanzar con plan de tres fases para el país",
@@ -3499,20 +3513,6 @@
    "resumen": "Florentino Pérez, presidente del Real Madrid, felicitó la Navidad en nombre del club blanco y manifestó sus mejores deseos para los madridistas, destacando en un vídeo que “el Real Madrid es una gran familia que trasciende fronteras y generaciones”. “El Real Madrid es una gran familia que trasciende...",
    "fecha": "2026-12-23T20:49:52.873538+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261223/hay-54-muertos-avalancha-lodo-puno-peru",
-   "titulo": "Hay 54 muertos por avalancha de lodo en Puno, Perú",
-   "resumen": "La cifra de muertes por la avalancha de lodo y piedras en una carretera de Puno, sureste del Perú, subió a 54, en un desastre ocasionado por intensas lluvias vinculadas al fenómeno climático de El Niño, según un nuevo balance de autoridades este miércoles, después de que ayer se cifrara inicialmente en 23 el número de víctimas mortales. En la mañana se elevó la cifra a 34. El jefe del Centro de Operaciones de Emergencia Regional (COER) de Puno,…",
-   "fecha": "2026-12-23T20:47:05+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/no-es-guerra-contra-la-libertad-de-expresion-abogado-de-justiniano-justifica-la-accion-judicial-de-contra-medios-de-prensa/?utm_source=rss&utm_medium=rss&utm_campaign=no-es-guerra-contra-la-libertad-de-expresion-abogado-de-justiniano-justifica-la-accion-judicial-de-contra-medios-de-prensa",
-   "titulo": "“No es guerra contra la libertad de expresión”: Abogado de Justiniano justifica la acción judicial de contra medios de prensa",
-   "resumen": "En el inicio de la audiencia por la denuncia presentada por Diego Andrés Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, en contra de tres medios de comunicación,… The post “No es guerra contra la libertad de expresión”: Abogado de Justiniano justifica la acción judicial de contra medios de prensa first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T20:43:55+00:00",
-   "medio": "Oxígeno"
   }
  ]
 }
