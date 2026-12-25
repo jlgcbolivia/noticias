@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T12:58:01.969091+00:00",
+ "actualizado": "2026-12-25T13:57:19.185988+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,102 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/economia/en-el-feriado-de-navidad-el-dolar-oficial-se-cotiza-en-bs-1168-AC25728549",
+   "titulo": "En el feriado de Navidad, el dólar oficial se cotiza en Bs 11,68",
+   "resumen": "La divisa estadounidense había registrado una tendencia a la baja hasta el miércoles, cuando se situó en Bs 11,67, pero le jueves subió un centavo.",
+   "fecha": "2026-12-25T13:57:19.185988+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/tormenta-invernal-causa-retrasos-de-vuelos-y-accidentes-en-eeuu-en-plena-navidad-PC25728575",
+   "titulo": "Tormenta invernal causa retrasos de vuelos y accidentes en EEUU en plena Navidad",
+   "resumen": "Hay un riesgo moderado de lluvias excesivas, de nivel 3 en una escala de 4, en una parte del noreste del país, donde las autoridades advirtieron de la posibi...",
+   "fecha": "2026-12-25T13:57:19.185988+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/tecno/2026/12/25/un-funcionario-de-nueva-york-advirtio-que-lo-peor-esta-por-venir-tras-ciberataques-con-ia-a-hospitales-y-jubilados/",
+   "titulo": "Un funcionario de Nueva York advirtió que \"lo peor está por venir\" tras ciberataques con IA a hospitales y jubilados",
+   "resumen": "Una biblioteca estuvo casi tres semanas sin sistemas y los datos médicos de unos 4.000 jubilados quedaron expuestos, según el contralor Mark Levine, que pide reforzar las defensas",
+   "fecha": "2026-12-25T13:43:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/vaca-muerta-cierra-2026-cuadruple-record-apuntala-perfil-petrolero-argentina_1798206160",
+   "titulo": "Vaca Muerta cierra un 2026 de cuádruple récord y apuntala el perfil petrolero de Argentina",
+   "resumen": "Según fuentes del Gobierno de Neuquén consultadas por EFE, este año las inversiones de las petroleras alcanzaron un récord de 12.469 millones de dólares, un 16,5 % más que en 2025.",
+   "fecha": "2026-12-25T13:42:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/los-cdc-extienden-hasta-marzo-de-2027-la-declaracion-sanitaria-para-viajeros-que-hayan-estado-en-la-republica-democratica-del-congo/",
+   "titulo": "Los CDC extienden hasta marzo de 2027 la declaración sanitaria para viajeros que hayan estado en la República Democrática del Congo",
+   "resumen": "Los pasajeros tendrán prohibido tomar un avión desde la salida del país africano hasta completar 21 días, el período máximo de incubación de la enfermedad causada por el virus del Ébola",
+   "fecha": "2026-12-25T13:42:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/lula-senala-costo-vida-inseguridad-grandes-retos-proximo-mandato_1798205359",
+   "titulo": "Lula señala el costo de vida y la inseguridad como los grandes retos de su próximo mandato",
+   "resumen": "Lula iniciará el próximo 5 de enero su cuarto mandato no consecutivo tras protagonizar una histórica remontada en la segunda vuelta de los comicios de octubre ante el senador Flávio Bolsonaro, hijo del expresidente Jair Bolsonaro.",
+   "fecha": "2026-12-25T13:29:24+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/primera-dama-gestiona-ayuda-humanitaria-familias-afectadas-riadas-norte-paz_1798204873",
+   "titulo": "Primera Dama gestiona ayuda humanitaria para familias afectadas por las riadas en el norte de La Paz",
+   "resumen": "El Despacho de Gestión Social coordina el envío de asistencia para atender las necesidades urgentes de los damnificados. La emergencia afectó a cinco municipios y dejó más de 700 familias damnificadas, según reportes oficiales.",
+   "fecha": "2026-12-25T13:21:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/la-paz-nueve-museos-municipales-cerraran-temporalmente-sus-puertas-hasta-el-2-de-enero/",
+   "titulo": "La Paz: Nueve museos municipales cerrarán temporalmente sus puertas hasta el 2 de enero",
+   "resumen": "La Paz, 25 de diciembre de 2026 (ABI). – La Secretaría Municipal de Ciudad Cultural, Turismo de Altura y Economía Naranja del Gobierno Autónomo Municipal de La Paz (GAMLP) informó que nueve museos cerrarán de manera temporal sus puertas desde este sábado 26 de diciembre hasta el 2 de enero de 2027 por trabajos de […] La entrada La Paz: Nueve museos municipales cerrarán temporalmente sus puertas hasta el 2 de enero se publicó primero en ABI .",
+   "fecha": "2026-12-25T13:20:16+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/arrestan-a-un-exmaestro-de-una-escuela-charter-de-miami-dade-por-agredir-sexualmente-a-una-alumna-de-11-anos/",
+   "titulo": "Arrestan a un exmaestro de una escuela chárter de Miami-Dade por agredir sexualmente a una alumna de 11 años",
+   "resumen": "Los detectives creen que habría otras víctimas del exprofesor, que hoy trabaja como mesero y quedó detenido sin fianza, a casi tres años de los hechos",
+   "fecha": "2026-12-25T13:18:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/futbol-recupera-boxing-day_1798204296",
+   "titulo": "El fútbol recupera el 'boxing day'",
+   "resumen": "La Premier League recupera el tradicional Boxing Day con una jornada especial este 26 de diciembre, en plena Navidad. El Arsenal defenderá el liderato y el Manchester United afrontará la fecha como colista.",
+   "fecha": "2026-12-25T13:11:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/paz-sujetos-ingresan-casa-fuerza-roban-us-20000-bs-60000/202612250902291000982.html",
+   "titulo": "La Paz: Sujetos ingresan a una casa por la fuerza y roban $us 20.000 y Bs 60.000",
+   "resumen": "Al menos cuatro sujetos ingresaron a un domicilio de la zona Buenos Aires, de la ciudad de La Paz y sustrajeron $us 20.000 y Bs 60.000 tras reducir a los dueños. De acuerdo al informe de Jorge Sologuren, jefe de la Fuerza Especial de...",
+   "fecha": "2026-12-25T13:02:29+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/el-chuntunqui-la-memoria-que-chuquisaca-baila-cada-navidad-y-quiere-compartir-con-el-mundo/",
+   "titulo": "El Chuntunqui, la memoria que Chuquisaca baila cada Navidad y quiere compartir con el mundo",
+   "resumen": "Sucre, 25 de diciembre de 2026 (ABI).- En las provincias chuquisaqueñas, la Navidad tiene el sonido de los charangos, las quenas y los villancicos, pero también el recuerdo de los abuelos que enseñaron los primeros pasos. De Tarabuco a Villa Serrano, pasando por Zudáñez, Alcalá, Sopachuy y Tarvita, esta tradición reúne distintas formas de celebrar […] La entrada El Chuntunqui, la memoria que Chuquisaca baila cada Navidad y quiere compartir con…",
+   "fecha": "2026-12-25T13:00:00+00:00",
+   "medio": "ABI"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/una-mujer-de-florida-fue-acusada-por-la-muerte-de-su-bebe-de-16-meses-con-fentanilo/",
    "titulo": "Una mujer de Florida fue acusada por la muerte de su bebé de 16 meses con fentanilo",
    "resumen": "El sheriff del condado de Nassau afirmó que la dosis en la sangre de la niña alcanzaba para matar a seis adultos; el padre no enfrenta ese cargo",
    "fecha": "2026-12-25T12:51:21+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/senamhi-activa-alertas-riesgo-desbordes-ocho-departamentos-4-enero_1798202606",
+   "titulo": "Senamhi activa alertas por riesgo de desbordes en ocho departamentos hasta el 4 de enero",
+   "resumen": "Las advertencias amarilla y naranja alertan sobre crecidas repentinas y progresivas de ríos, posibles inundaciones y formación de zonas pantanosas durante las fiestas de fin de año. El trópico de Cochabamba, el norte de La Paz y varias regiones de Santa Cruz están entre las zonas de mayor atención.",
+   "fecha": "2026-12-25T12:43:26+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/que-estara-abierto-y-cerrado-en-eeuu-por-navidad-de-2026-horarios-de-oficinas-postales-bancos-supermercados-y-mas/",
@@ -3421,97 +3512,6 @@
    "titulo": "Antes de la comilona: ¡disfrutemos las fiestas sin culpa!",
    "resumen": "Diciembre es uno de los meses más esperados del año. Llegan las reuniones familiares, los encuentros con amigos, las cenas, los brindis y esas comidas especiales que forman parte de nuestras tradiciones.",
    "fecha": "2026-12-23T21:35:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/reyes-cuatro-paredes_1798061677",
-   "titulo": "Reyes de cuatro paredes",
-   "resumen": "",
-   "fecha": "2026-12-23T21:34:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/resonancias-evolandia_1798061491",
-   "titulo": "Resonancias de Evolandia",
-   "resumen": "",
-   "fecha": "2026-12-23T21:31:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/estara-clima-nochebuena-navidad_1798061330",
-   "titulo": "¿Cómo estará el clima para la Nochebuena y la Navidad?",
-   "resumen": "Las altas temperaturas se mantendrán en la ciudad capital y el resto del departamento. Se prevé sensaciones térmicas de hasta 41°C",
-   "fecha": "2026-12-23T21:28:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/justicia-explica-fortalece-legitimidad_1798061244",
-   "titulo": "Una justicia que se explica fortalece su legitimidad",
-   "resumen": "",
-   "fecha": "2026-12-23T21:27:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/sugerencia-nochebuena-sour-frutos-rojos_1798061205",
-   "titulo": "Sugerencia para Nochebuena: sour de frutos rojos",
-   "resumen": "Esta producción culinaria del chef Fernando Catalán, junto al equipo de Gastronomía de la UDI, trae recetas de platos tradicionales y los clásicos dulces para cerrar la noche más esperada disfrutando la cercanía familiar",
-   "fecha": "2026-12-23T21:26:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/policia-guardiana-orden-libertad-crucena_1798061029",
-   "titulo": "La Policía: guardiana del orden y de la libertad cruceña",
-   "resumen": "",
-   "fecha": "2026-12-23T21:23:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/paz-promulga-ley-financiamiento-climatico",
-   "titulo": "Paz promulga la Ley de Financiamiento Climático",
-   "resumen": "El presidente Rodrigo Paz promulgó, este miércoles en Santa Cruz de la Sierra, la Ley Marco de Regulación y Articulación del Financiamiento Climático y de Biodiversidad, y aseguró que la adhesión a esta normativa es voluntaria. “Nadie está obligado a participar. La decisión es libre y así debe mantenerse”, escribió el mandatario en su cuenta de la red social X, donde informó sobre la promulgación efectuada en la sede de la Confederación de…",
-   "fecha": "2026-12-23T21:23:34+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/todo-politico-juez-alvaro-gutierrez-cuestiona-proceso-audiencia-cautelar_1798060941",
-   "titulo": "“Todo es político”, juez Álvaro Gutiérrez cuestiona el proceso en su audiencia cautelar",
-   "resumen": "El Ministerio Público solicitó 180 días de detención preventiva en la cárcel de Palmasola, mientras que su abogado defensor, Jerjes Justiniano Atala, pidió que se disponga su libertad",
-   "fecha": "2026-12-23T21:22:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/noche-paz_1798060851",
-   "titulo": "Noche de paz",
-   "resumen": "",
-   "fecha": "2026-12-23T21:20:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261223/presidente-paz-pide-unidad-nacional-mientras-continua-rescate-34-mineros",
-   "titulo": "Presidente Paz pide unidad nacional mientras continúa el rescate a 34 mineros en Sorata",
-   "resumen": "El presidente Rodrigo Paz Pereira envió este miércoles un mensaje de solidaridad y aliento a los 34 trabajadores que permanecen atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, así como a las familias afectadas por los desastres naturales en el norte del departamento de La Paz.",
-   "fecha": "2026-12-23T21:14:16+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/paz-promulga-la-ley-de-regulacion-y-articulacion-del-financiamiento-climatico-y-de-biodiversidad/",
-   "titulo": "Paz promulga la Ley de Regulación y Articulación del Financiamiento Climático y de Biodiversidad",
-   "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI).– La Ley de Regulación y Articulación del Financiamiento Climático y de Biodiversidad en Bolivia fue promulgada este miércoles por el presidente Rodrigo Paz. El acto se realizó en la sede de la Confederación de Pueblos Indígenas de Bolivia (CIDOB), en Santa Cruz. “Esta ley es para entendernos […] La entrada Paz promulga la Ley de Regulación y Articulación del Financiamiento Climático y de Biodiversidad…",
-   "fecha": "2026-12-23T21:13:46+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-promulga-la-ley-de-financiamiento-climatico-y-busca-generar-recursos-con-el-cuidado-del-medio-ambiente/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-la-ley-de-financiamiento-climatico-y-busca-generar-recursos-con-el-cuidado-del-medio-ambiente",
-   "titulo": "Paz promulga la Ley de Financiamiento Climático y busca generar recursos con el cuidado del medio ambiente",
-   "resumen": "El presidente del Estado, Rodrigo Paz, promulgó este miércoles la Ley Marco de Regulación y Articulación del Financiamiento Climático y de Biodiversidad y aseveró que se busca que el país… The post Paz promulga la Ley de Financiamiento Climático y busca generar recursos con el cuidado del medio ambiente first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T21:12:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/diego-hoyos-voy-trabajar-entusiasmo-ganas-hacer-cosas-bien_1798060214",
-   "titulo": "Diego Hoyos: “Voy a trabajar con entusiasmo y ganas de hacer las cosas bien”",
-   "resumen": "En entrevista con Última Jugada de DIEZ, el nuevo mediocampista celeste explicó los motivos detrás de su llegada a la Academia cruceña y se refirió al trabajo que espera realizar bajo las órdenes de Cristian Díaz.",
-   "fecha": "2026-12-23T21:10:14+00:00",
    "medio": "El Deber"
   }
  ]
