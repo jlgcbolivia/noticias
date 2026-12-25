@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:49:29.637655+00:00",
+ "actualizado": "2026-12-25T17:44:38.453329+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-magistratura-investiga-los-viajes-de-la-jueza-anez-y-revisa-sus-decisiones-LC25729983",
+   "titulo": "La Magistratura investiga los viajes de la jueza Áñez y revisa sus decisiones",
+   "resumen": "Para el Consejo de la Magistratura, no se cumplieron los procedimientos para aprobar una ausencia de al menos tres meses. Además, se indaga el juzgado que ad...",
+   "fecha": "2026-12-25T17:44:38.453329+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/familias-aprovechan-el-feriado-de-navidad-en-el-rio-en-plazas-y-degustando-la-tradicional-picana-DD25730461",
+   "titulo": "Familias aprovechan el feriado de Navidad en el río, en plazas y degustando la tradicional picana",
+   "resumen": "En Santa Cruz se refrescaron en el río Piraí, en La Paz los niños estrenaron juguetes en la Plaza Villarroel y en Cochabamba no faltó la tradicional picana n...",
+   "fecha": "2026-12-25T17:44:38.453329+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/siete-bebes-nacieron-entre-nochebuena-y-navidad-en-el-hospital-de-la-mujer-de-la-paz-AD25730426",
+   "titulo": "Siete bebés nacieron entre Nochebuena y Navidad en el Hospital de la Mujer de La Paz",
+   "resumen": "Nuevas vidas han llegado al mundo en estas fechas festivas. El Hospital de la Mujer prevé algunos partos más durante esta jornada",
+   "fecha": "2026-12-25T17:44:38.453329+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/arrestaron-a-un-hombre-por-el-disparo-que-hirio-a-un-nino-de-5-anos-en-miami-dade/",
+   "titulo": "Arrestaron a un hombre por el disparo que hirió a un niño de 5 años en Miami-Dade",
+   "resumen": "El acusado, de 37 años, estaba bajo libertad condicional federal y tenía prohibido portar armas",
+   "fecha": "2026-12-25T17:30:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/rescataron-26-mineros-riadas-dejaron-norte-paceno-aislado-golpeado_1798219316",
+   "titulo": "Rescataron a los 26 mineros, pero las riadas dejaron al norte paceño aislado y golpeado",
+   "resumen": "El rescate de 26 mineros no termina con la emergencia, porque las crecidas de ríos golpearon principalmente a los municipios de Irupana, La Asunta y sectores de Palos Blancos.",
+   "fecha": "2026-12-25T17:21:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/fab-mantiene-operativos-lleva-ayuda-comunidades-norte-paceno-mientras-centra-rescate-busqueda-menor_1798218398",
+   "titulo": "FAB mantiene operativos y lleva ayuda a comunidades del norte paceño, mientras centra rescate en la búsqueda de una menor",
+   "resumen": "Tras las riadas y el rescate de los trabajadores mineros en Sorata, las operaciones continúan en Tipuani, Mapiri y otras poblaciones golpeadas por las inundaciones. Las comunidades enfrentan dificultades de acceso y requieren asistencia humanitaria.",
+   "fecha": "2026-12-25T17:06:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/mufasa-puma-rescatado-concepcion-encuentra-nuevo-hogar-bioparque-municipal-vesty-pakos_1798218275",
+   "titulo": "Mufasa, un puma de rescatado en Concepción, encuentra un nuevo hogar en el Bioparque Municipal Vesty Pakos",
+   "resumen": "Camila Serrate Roca, profesional veterinaria del Gobierno de Santa Cruz, acompañó en todo momento al felino. Destacan la coordinación entre las gobernaciones de La Paz y Santa Cruz",
+   "fecha": "2026-12-25T17:04:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/arrestan-a-un-hombre-de-75-anos-por-el-asesinato-de-una-nina-de-15-en-colorado-en-1970/",
+   "titulo": "Arrestan a un hombre de 75 años por el asesinato de una niña de 15 en Colorado en 1970",
+   "resumen": "Una coincidencia de ADN analizada por un laboratorio de Texas llevó a los investigadores hasta una residencia para adultos mayores en Denver, 56 años después del crimen",
+   "fecha": "2026-12-25T17:01:56+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/terminal-bimodal-mantiene-operaciones-navidad-registra-flujo-moderado-viajeros_1798217998",
+   "titulo": "La Terminal Bimodal mantiene sus operaciones en Navidad, pero registra un flujo moderado de viajeros",
+   "resumen": "Las salidas hacia distintos destinos se desarrollan sin inconvenientes, aunque el movimiento de pasajeros es menor al habitual. La atención se mantendrá el 31 de diciembre hasta el mediodía y se suspenderá el 1 de enero.",
+   "fecha": "2026-12-25T16:59:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/tres-medios-rectifican-publicaciones-diego-justiniano-cumplimiento-fallo-constitucional/202612251258091000997.html",
+   "titulo": "Tres medios rectifican publicaciones sobre Diego Justiniano en cumplimiento de fallo constitucional",
+   "resumen": "Los medios de comunicación Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificaron publicaciones sobre el empresario Diego Andrés Justiniano Pinto, en cumplimiento del fallo de la Sala Constitucional Segunda de Santa...",
+   "fecha": "2026-12-25T16:58:09+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/mas-de-60-camiones-retiran-3-500-toneladas-de-residuos-acumulados-en-el-alto/",
+   "titulo": "Más de 60 camiones retiran 3.500 toneladas de residuos acumulados en El Alto",
+   "resumen": "El Alto, 25 de diciembre de 2026 (ABI). – El alcalde de El Alto, Eliser Roca, informó que un total de 67 camiones recogieron de las calles de la ciudad al menos 3.500 toneladas de residuos acumulados mientras se normaliza el servicio en los 14 distritos. “¡El recojo de basura se restablece en El Alto! […] La entrada Más de 60 camiones retiran 3.500 toneladas de residuos acumulados en El Alto se publicó primero en ABI .",
+   "fecha": "2026-12-25T16:56:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/grupos-legales-demandaron-a-la-administracion-trump-por-plazos-de-10-dias-para-defensas-en-tribunales-de-inmigracion/",
+   "titulo": "Grupos legales demandaron a la administración Trump por plazos de 10 días para presentar defensas en tribunales de inmigración",
+   "resumen": "La acción federal presentada en Washington busca suspender una directiva de la Oficina Ejecutiva para la Revisión de Casos de Inmigración (EOIR) que redujo el tiempo para entregar documentos y pruebas en los trámites",
+   "fecha": "2026-12-25T16:55:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/obstaculizan-inspeccion-por-presunta-mineria-ilegal-en-chayanta-autoridades-denuncian-bloqueo-de-salida/",
+   "titulo": "Obstaculizan inspección por presunta minería ilegal en Chayanta; autoridades denuncian bloqueo de salida",
+   "resumen": "Potosí, 25 de diciembre de 2026 (ABI).- La Autoridad Jurisdiccional Administrativa Minera (AJAM), a través de su Dirección Departamental de Potosí, denunció que en el municipio de Pocoata, provincia Chayanta, una actuación investigativa fue obstaculizada, impidiendo la ejecución de la inspección prevista y dificultando el retiro de las autoridades del sector, en el marco de […] La entrada Obstaculizan inspección por presunta minería ilegal en…",
+   "fecha": "2026-12-25T16:54:44+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/como-radio-adapta-era-digital-perder-identidad/202612251251301000995.html",
+   "titulo": "¿Cómo la radio se adapta a la era digital sin perder su identidad?",
+   "resumen": "La radio continúa vinculada a la historia de la comunicación boliviana. Su permanencia en un ecosistema donde conviven radio, sitios web, video, redes sociales e inteligencia artificial plantea un desafío central: adaptarse a las nuevas formas de...",
+   "fecha": "2026-12-25T16:51:30+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/rigen-alertas-naranja-y-amarilla-en-bolivia-por-posibles-desbordes-de-rios-hasta-el-4-de-enero-BC25729822",
    "titulo": "Rigen alertas naranja y amarilla en Bolivia por posibles desbordes de ríos hasta el 4 de enero",
@@ -43,10 +141,31 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://erbol.com.bo/gente/tres-medios-rectifican-publicaciones-sobre-diego-justiniano-tras-fallo-constitucional",
+   "titulo": "Tres medios rectifican publicaciones sobre Diego Justiniano tras fallo constitucional",
+   "resumen": "Los medios de comunicación Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificaron publicaciones sobre el empresario Diego Andrés Justiniano Pinto, tras fallo de la Sala Constitucional Segunda de Santa Cruz, que concedió una acción de protección de privacidad a su favor. Los tres medios incorporaron una aclaración en sus notas en la que señalan que la información fue rectificada por orden judicial y que se eliminaron…",
+   "fecha": "2026-12-25T16:47:01+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/embarrancamiento-cisterna-ruta-caranavi-enciende-alarma-yungas_1798216888",
+   "titulo": "Embarrancamiento de una cisterna en la ruta a Caranavi enciende la alarma en los Yungas",
+   "resumen": "Ese accidente genera preocupación por los riesgos que implica en una carretera estratégica para el norte paceño, en medio de las dificultades del tránsito provocadas por las lluvias. Hasta el momento no hay un reporte oficial sobre las circunstancias del hecho.",
+   "fecha": "2026-12-25T16:41:28+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/alrededor-35-personas-fueron-asesinadas-noche-navidad-colombia_1798216554",
    "titulo": "Alrededor de 35 personas fueron asesinadas durante la noche de Navidad en Colombia",
    "resumen": "Durante la jornada, la Policía recibió 38.894 llamadas a sus líneas de atención, relacionadas principalmente con perturbaciones a la tranquilidad (2.725), riñas y agresiones entre ciudadanos (1.785) y violencia intrafamiliar (788).",
    "fecha": "2026-12-25T16:35:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/fenomeno-nino-llama-asi-incluso-ingles-cual-vinculo-navidad_1798216248",
+   "titulo": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
+   "resumen": "Este fenómeno produce un calentamiento anómalo de las aguas superficiales en la región ecuatorial del océano Pacífico. El impacto varía según la intensidad y la ubicación: en América del Sur; por ejemplo, provoca precipitaciones por encima de la media en el sur y sureste de Brasil, y sequía en zonas del norte y noreste",
+   "fecha": "2026-12-25T16:30:48+00:00",
    "medio": "El Deber"
   },
   {
@@ -83,6 +202,20 @@
    "resumen": "De acuerdo con la denuncia presentada en la Policía, don Edgar Fernando no llevaba su teléfono móvil cuando salió de su vivienda, ubicada en el condominio Sevilla Pinatar. Tampoco se sabe si salió acompañado. El vehículo que conducía es un Kia Picanto, con placa 1715BSS.",
    "fecha": "2026-12-25T16:13:27+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/harry-potter-ver-serie-boicotear-rompecabezas-fans_1798214334",
+   "titulo": "Harry Potter: Ver la serie o boicotear, el rompecabezas de los fans",
+   "resumen": "La serie de Harry Potter es uno de los estrenos televisivos más importantes de este fin de año. Más de 15 años después de la última película, la serie llega con ocho episodios para su primera temporada.",
+   "fecha": "2026-12-25T15:58:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261225/samuel-doria-medina-entrega-regalos-ninos-cancer-les-da-mensaje-optimismo",
+   "titulo": "Samuel Doria Medina entrega regalos a niños con cáncer y les da un mensaje de optimismo",
+   "resumen": "El líder de Unidad Nacional y empresario Samuel Doria Medina, quien enfrenta una batalla contra el cáncer, se mostró empático con los niños con cáncer y les entregó regalos en los hospitales oncológicos de La Paz, Cochabamba y Santa Cruz, según publicó en sus redes sociales. En el Oncológico Pedriático de Cochabamba son atendidos más de 60 niños, niñas y adolescentes desde los cero a los 18 años. 15 de ellos están internados y los demás en…",
+   "fecha": "2026-12-25T15:58:48+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/navidad-llego-dos-nuevos-nacimientos-santa-cruz_1798214277",
@@ -155,6 +288,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261225/lara-envia-felicitaciones-buenos-policias-nochebuena",
+   "titulo": "Lara envía felicitaciones a los buenos policías en Nochebuena",
+   "resumen": "El vicepresidente Edmand Lara Montaño envió un mensaje a través de sus redes sociales a los buenos policías de Bolivia y les agradeció por su servicio a favor de la población. En su mensaje resaltó: “En esta Nochebuena quiero expresar mi admiración, respeto y profundo agradecimiento a todos los buenos policías de Bolivia, hombres y mujeres que, con vocación de servicio, sacrifican incluso su propia vida para proteger a nuestra patria y a…",
+   "fecha": "2026-12-25T15:35:08+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/tres-incendios-reportaron-santa-cruz-otro-paz-nochebuena_1798212431",
    "titulo": "Tres incendios se reportaron en Santa Cruz y otro en La Paz en Nochebuena",
    "resumen": "Los siniestros en la capital cruceña dejaron daños materiales, sin personas heridas. En el Plan Autopista paceño, una mujer resultó afectada y fue evacuada a un hospital.",
@@ -167,6 +307,20 @@
    "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- La Administradora Boliviana de Carreteras (ABC) informó que hasta este viernes 25 de diciembre el tramo Santa Bárbara – Caranavi – Quiquibey, sector Abra de las Brujas, se encuentra intransitable debido a trabajos de limpieza. “Los trabajos se ejecutarán del 24 al 25 de diciembre, durante este […] La entrada Sector Abra de las Brujas del tramo Santa Bárbara – Caranavi – Quiquibey permanece intransitable…",
    "fecha": "2026-12-25T15:26:09+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261225/despierta-hombre-leon-xiv-aboga-dignidad-paz-crisis-mundo",
+   "titulo": "“¡Despierta, hombre!”: León XIV aboga por la dignidad y la paz ante las crisis en el mundo",
+   "resumen": "En su mensaje por la fiesta de la Navidad, el papa León XIV exhortó a recuperar la humanidad, la plena dignidad y la responsabilidad frente a la oscuridad de la guerra que afligen a Ucrania, Gaza, Sudán y a tantos otros pueblos, frente a la violencia, la pobreza y el abandono de millones de personas en el mundo. Esta jornada, como es costumbre, el sumo pontífice recorrió en el papamóvil toda la Plaza de San Pedro, ocupada por una multitud de más…",
+   "fecha": "2026-12-25T15:22:59+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261225/alerta-naranja-amarilla-bolivia-senamhi-advierte-posibles-desbordes-rios",
+   "titulo": "Alerta naranja y amarilla en Bolivia: Senamhi advierte posibles desbordes de ríos",
+   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió un aviso de alerta naranja y otro de alerta amarilla por posibles desbordes de ríos en los nueve departamentos del país. De acuerdo con el reporte, el evento inicia este viernes 25 de diciembre de 2026 y se extiende hasta el lunes 4 de enero de 2027.",
+   "fecha": "2026-12-25T15:15:47+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/pais/alerta-amarilla-bolivia-senamhi-advierte-posibles-desbordes-rios-9-departamentos/202612251110481000988.html",
@@ -456,6 +610,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261225/china-llama-estados-unidos-dejar-amenazar-cuba",
+   "titulo": "China llama a Estados Unidos a dejar de amenazar a Cuba",
+   "resumen": "El Gobierno de China instó este viernes a Washington a poner fin \"de inmediato\" a las amenazas militares contra Cuba, ante la escalada de tensión desencadenada por las recientes advertencias de autoridades estadounidenses sobre un posible uso de la fuerza. Pekín señaló que \"seguirá apoyando firmemente\" la soberanía de la isla. El portavoz de la cancillería china, Guo Jiakun, sostuvo que el uso de la fuerza o la amenaza de recurrir a ella en las…",
+   "fecha": "2026-12-25T12:38:49+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/paz-pide-unidad-resalta-rescate-26-mineros-mensaje-navidad/202612250829591000981.html",
    "titulo": "Paz pide unidad y resalta el rescate de los 26 mineros en su mensaje de Navidad",
    "resumen": "El presidente Rodrigo Paz destacó el rescate de los 26 mineros atrapados en Sorota y llamó a la unidad y la esperanza de los bolivianos, en su mensaje navideño, en el que también recordó a las víctimas de los desastres ocurridos en esa región....",
@@ -468,6 +629,13 @@
    "resumen": "",
    "fecha": "2026-12-25T12:26:42+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261225/envian-mes-al-penal-palmasola-jueza-carla-lorena-anez",
+   "titulo": "Envían por un mes al penal de Palmasola a la jueza Carla Lorena Áñez",
+   "resumen": "La Justicia determinó ayer jueves la reclusión preventiva de la jueza Carla Lorena Áñez por un lapso de 30 días, tras una audiencia de medidas cautelares que se llevó adelante en el Juzgado 6º de Instrucción, según un reporte de Unitel. El fiscal Sergio Toro confirmó la determinación de la autoridad judicial, aunque señaló que en primera instancia se había solicitado la reclusión preventiva por 180 días. La audiencia de medidas cautelares se…",
+   "fecha": "2026-12-25T12:22:51+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/papa-leon-xiv-felicita-navidad-mundo-diez-idiomas-espanol-chino-latin_1798201236",
@@ -3345,174 +3513,6 @@
    "resumen": "Áñez fue conducida a instalaciones de la Felcc, donde pasará la noche a la espera de ser puesta ante un juez cautelar en las próximas horas",
    "fecha": "2026-12-24T00:28:24+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/la-emocion-es-inmensa-paz-celebra-el-exitoso-rescate-de-mineros-en-sorata/",
-   "titulo": "“La emoción es inmensa”: Paz celebra el exitoso rescate de mineros en Sorata",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– Poco después de conocer que los mineros estaban siendo rescatados con vida de la mina San Lorenzo de Luriacani, ubicada en el municipio de Sorata, de La Paz, el presidente Rodrigo Paz expresó su alegría y esperanza por la noticia. “La emoción es inmensa. El ministro de […] La entrada “La emoción es inmensa”: Paz celebra el exitoso rescate de mineros en Sorata se publicó primero en ABI .",
-   "fecha": "2026-12-24T00:27:18+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/catastrofe-ambiental-precedentes-chile-dimension-crisis-vertido-metales-rio-mapocho_1798071710",
-   "titulo": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
-   "resumen": "Durante décadas, Santiago de Chile le dio la espalda al río Mapocho, aunque le debía -para empezar- su existencia",
-   "fecha": "2026-12-24T00:21:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/reparan-pavimento-6to-7mo-anillo-cambodromo-piden-precaucion-conductores_1798071275",
-   "titulo": "Reparan pavimento en el 6to y 7mo anillo del Cambódromo, piden precaución a los conductores",
-   "resumen": "Este trabajo permitirá reemplazar las losas deterioradas que ocasionaban inconvenientes a los conductores que circulaban por el lugar.",
-   "fecha": "2026-12-24T00:14:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gracias-senor-darme-vida-todavia-dice-primer-minero-rescatado-sorata_1798071058",
-   "titulo": "“Gracias al Señor por darme la vida todavía”, dice el primer minero rescatado en Sorata",
-   "resumen": "“Espero que no se preocupen mis familiares, mis hijos. Me voy a recuperar muy pronto. Gracias a todos”, expresó Paulino Machicado Rodríguez ante los medios de comunicación",
-   "fecha": "2026-12-24T00:10:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/r%f0%9d%90%9e%f0%9d%90%ac%f0%9d%90%9c%f0%9d%90%9a%f0%9d%90%ad%f0%9d%90%9e-%f0%9d%90%9a-%f0%9d%9f%91%f0%9d%9f%92-%f0%9d%90%a6%f0%9d%90%a2%f0%9d%90%a7%f0%9d%90%9e%f0%9d%90%ab%f0%9d%90%a8%f0%9d%90%ac/",
-   "titulo": "Comienza la rescate de los mineros atrapados en la mina de Sorata",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Comienza el rescate de los trabajadores de la mina San Lorenzo de Luriacani en Sorata. Fotos MIn Defensa y Bolivia Tv Fotos MIn Defensa y Bolivia Tv La entrada Comienza la rescate de los mineros atrapados en la mina de Sorata se publicó primero en ABI .",
-   "fecha": "2026-12-24T00:07:26+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/ante-accion-contra-medios-de-prensa-paz-dice-que-cualquier-ciudadano-tiene-derecho-a-acudir-a-la-justicia/?utm_source=rss&utm_medium=rss&utm_campaign=ante-accion-contra-medios-de-prensa-paz-dice-que-cualquier-ciudadano-tiene-derecho-a-acudir-a-la-justicia",
-   "titulo": "Ante acción contra medios de prensa, Paz dice que “cualquier ciudadano tiene derecho” a acudir a la justicia",
-   "resumen": "Ante la denuncia presentada por Diego Andrés Justiniano, hermano del ministro de Producción Sostenible, Oscar Mario Justiniano, contra tres medios de comunicación bolivianos, el presidente del Estado aseguró que “cualquier… The post Ante acción contra medios de prensa, Paz dice que “cualquier ciudadano tiene derecho” a acudir a la justicia first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T00:06:30+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/sorata-defensa-reporta-27-mineros-con-vida-y-buzos-empiezan-a-rescatarlos/",
-   "titulo": "Sorata: Defensa reporta 27 mineros con vida y buzos empiezan a rescatarlos",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI). – Los grupos de rescate comenzaron a evacuar a los 27 trabajadores mineros que permanecían atrapados en la mina San Lorenzo de Luriacani de Sorata. El trabajo se desarrolla tras que los buzos de la Armada Boliviana hayan tomado contacto con ellos. “En este momento están saliendo […] La entrada Sorata: Defensa reporta 27 mineros con vida y buzos empiezan a rescatarlos se publicó primero en ABI .",
-   "fecha": "2026-12-23T23:59:32+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/la-fda-no-decidira-hasta-julio-de-2027-si-aprueba-el-primer-farmaco-psicodelico-para-la-depresion/",
-   "titulo": "La FDA no decidirá hasta julio de 2027 si aprueba el primer fármaco psicodélico para la depresión",
-   "resumen": "El organismo aceptó la solicitud de Compass Pathways para su droga a base de psilocibina y abrió la puerta a un pronunciamiento anticipado, aunque sin garantías de plazo",
-   "fecha": "2026-12-23T23:58:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/plan-navidad-zoologico-municipal-lanza-sugerencia_1798069944",
-   "titulo": "¿Sin plan para Navidad? El Zoológico municipal lanza una sugerencia",
-   "resumen": "Desde las 09:00 de la mañana, el espacio patrimonial recibirá a los visitantes para que disfruten y conozcan a las 200 especies de animales que alberga",
-   "fecha": "2026-12-23T23:52:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/florida-registro-un-aumento-de-casos-de-varicela-mientras-avanza-el-plan-para-eliminar-la-vacuna-obligatoria-en-las-escuelas/",
-   "titulo": "Florida registró un aumento de casos de varicela mientras avanza el plan para eliminar la vacuna obligatoria en las escuelas",
-   "resumen": "El estado reportó 585 contagios hasta el 12 de diciembre, un 14% más que en el mismo período de 2025. Miami-Dade concentró el mayor incremento",
-   "fecha": "2026-12-23T23:50:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/emocion-inmensa-afirma-presidente-paz-conocer-salieron-primeros-mineros-rescatados-vida-sorata_1798069664",
-   "titulo": "\"La emoción es inmensa\", afirma el presidente Paz tras conocer que salieron los primeros mineros rescatados con vida en Sorata",
-   "resumen": "Más temprano, el ministro de Defensa, Ernesto Justiniano, confirmó desde Sorata que los equipos de rescate lograron establecer contacto con 27 mineros atrapados",
-   "fecha": "2026-12-23T23:47:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/rescatan-con-vida-a-mas-de-15-mineros-que-quedaron-atrapados-en-sorata-EA25708387",
-   "titulo": "Rescatan con vida a más de 15 mineros que quedaron atrapados en Sorata",
-   "resumen": "Tras las labores ejecutadas a lo largo de la jornada, el personal de la Armada Boliviana logró concretar la salida de los trabajadores atrapados tras cerca d...",
-   "fecha": "2026-12-23T23:44:53.052472+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/ministro-de-defensa-hemos-tomado-contacto-con-27-mineros-que-estan-con-vida-HA25707891",
-   "titulo": "Ministro de Defensa: “Hemos tomado contacto con 27 mineros que están con vida”",
-   "resumen": "La autoridad sostuvo que el desafío es sacarlos de la mina en la que se encuentran atrapados y que se debe seguir extrayendo agua para ingresar al lugar en d...",
-   "fecha": "2026-12-23T23:44:53.052472+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/catherine-pollard-jura-como-primera-secretaria-general-en-funciones-en-la-historia-de-la-onu-AA25704602",
-   "titulo": "Catherine Pollard jura como primera secretaria general en funciones en la historia de la ONU",
-   "resumen": "La Asamblea General de Naciones Unidas nombró este miércoles a la guyanesa Catherine Pollard secretaria general interina de la organización hasta finales de ...",
-   "fecha": "2026-12-23T23:44:53.052472+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/me-pude-comunicar-con-mi-esposo-mujer-cuenta-como-logro-contactarse-con-uno-de-los-mineros-atrapados-en-sorata-KA25707827",
-   "titulo": "“Me pude comunicar con mi esposo”: Mujer cuenta cómo logró contactarse con uno de los mineros atrapados en Sorata",
-   "resumen": "La esposa de uno de los trabajadores atrapados contó a UNITEL que logró comunicarse brevemente con él",
-   "fecha": "2026-12-23T23:44:53.052472+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/logran-rescatar-los-mineros-atrapados-en-sorata",
-   "titulo": "Logran rescatar a los mineros atrapados en Sorata",
-   "resumen": "Luego de una tarea de bombeo de agua en el yacimiento donde estaban atrapados, las autoridades y fuerzas militares han logrado contactar y comenzar el rescate de los mineros que se encontraban atrapados en la mina San Lorenzo del municipio de Sorata. Alrededor de las 19:00, los mineros empezaron a salir del interior del yacimiento. Fueron recibidos con la alegría y hasta lágrimas de parte de sus familiares. \"El ministro de Defensa acaba de…",
-   "fecha": "2026-12-23T23:40:37+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/doble-bandera-melbourne-dellien-prado-diran-presente-abierto-australia_1798068801",
-   "titulo": "¡Doble bandera en Melbourne! Dellien y Prado dirán presente en el Abierto de Australia",
-   "resumen": "Ambos volverán a representar al país en el primer Grand Slam de 2027 y lo harán desde las fases clasificatorias que se disputarán del 11 al 14 de enero",
-   "fecha": "2026-12-23T23:33:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/23/pensilvania-supera-los-2000-casos-de-sarampion-en-el-peor-brote-del-estado-en-tres-decadas/",
-   "titulo": "Pensilvania supera los 2.000 casos de sarampión en el peor brote del estado en tres décadas",
-   "resumen": "Con 11 muertos y casi 460 hospitalizados, el Departamento de Salud de Pensilvania elevó este miércoles el recuento oficial de contagios a 2.018 en 46 condados, mientras expertos advierten que la cifra real podría superar los 11.000",
-   "fecha": "2026-12-23T23:32:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/sorata-rescatan-primeros-mineros-atrapados-san-lorenzo_1798068572",
-   "titulo": "Rescatan a los primeros 17 mineros atrapados en Sorata; reciben atención médica",
-   "resumen": "El rescate se desarrolla después de que el ministro Justiniano confirmara que se logró establecer contacto con 27 mineros que permanecían atrapados y con vida",
-   "fecha": "2026-12-23T23:29:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/declaran-10-dias-duelo-sorata-cuatro-muertes-afectaciones-riada_1798068396",
-   "titulo": "Declaran 10 días de duelo en Sorata por cuatro muertes y afectaciones tras riada",
-   "resumen": "Dos de las personas fallecidas son de la comunidad de San Lorenzo de Luriacani y los otros dos de la comunidad La Joya",
-   "fecha": "2026-12-23T23:26:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/hemos-tomado-contacto-27-mineros-que-estan-vida-confirma-ministro-defensa/202612231926171000916.html",
-   "titulo": "“Hemos tomado contacto con 27 mineros que están con vida”, confirma el ministro de Defensa",
-   "resumen": "Los buceadores informaron que la mina está inundada, sin visibilidad y con maderas y otros objetos que dificultan el desplazamiento bajo el agua. Un especialista tardó entre 15 y 20 minutos en llegar hasta los mineros y entre 7 y 10 minutos en retornar a la superficie.",
-   "fecha": "2026-12-23T23:26:17+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/sorata-defensa-afirma-que-tomo-contacto-con-27-mineros-y-buzo-asegura-que-todos-estan-bien/?utm_source=rss&utm_medium=rss&utm_campaign=sorata-defensa-afirma-que-tomo-contacto-con-27-mineros-y-buzo-asegura-que-todos-estan-bien",
-   "titulo": "Sorata: Defensa afirma que tomó contacto con 27 mineros y buzo asegura que “todos están bien”",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, afirmó que logró tomar contacto con los 27 mineros atrapados en Sorata. Entretanto, un buzo que ingresó a la mina afirmó que “todos están… The post Sorata: Defensa afirma que tomó contacto con 27 mineros y buzo asegura que “todos están bien” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-23T23:24:17+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/robinho-sale-primera-vez-prision-casi-tres-anos-encarcelado-violacion_1798068245",
-   "titulo": "Robinho sale por primera vez de prisión tras casi tres años encarcelado por violación",
-   "resumen": "El exfutbolista brasileño Robson de Souza 'Robinho' salió este miércoles de prisión por primera vez desde que empezó a cumplir, en marzo de 2024, una pena de nueve años de cárcel por una violación grupal cometida en Italia, según informaron medios locales.",
-   "fecha": "2026-12-23T23:24:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/anh-instruye-a-ypfb-garantizar-el-abastecimiento-de-combustibles-durante-las-fiestas-de-fin-de-ano/",
-   "titulo": "ANH instruye a YPFB garantizar el abastecimiento de combustibles durante las fiestas de fin de año",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– Durante las fiestas de Navidad y Año Nuevo, la Agencia Nacional de Hidrocarburos (ANH) instruyó a Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) implementar medidas técnicas, operativas y logísticas para incrementar los volúmenes de despacho de combustibles líquidos y Gas Licuado de Petróleo (GLP) en el país. El instructivo […] La entrada ANH instruye a YPFB garantizar el abastecimiento de…",
-   "fecha": "2026-12-23T23:18:55+00:00",
-   "medio": "ABI"
   }
  ]
 }
