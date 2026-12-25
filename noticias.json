@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T07:13:38.993248+00:00",
+ "actualizado": "2026-12-25T08:17:47.567377+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-llamo-a-fortalecer-la-relacion-con-venezuela-en-2027-y-avanzar-con-plan-de-tres-fases-para-el-pais/",
+   "titulo": "Estados Unidos llamó a fortalecer la relación con Venezuela en 2027 y avanzar con plan de tres fases para el país",
+   "resumen": "El diplomático John Barrett señaló en un mensaje de Nochebuena que Washington busca fortalecer los vínculos bilaterales y ejecutar las tres etapas diseñadas por Donald Trump y Marco Rubio para el país suramericano",
+   "fecha": "2026-12-25T07:25:32+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/los-viajeros-de-eeuu-sufren-retrasos-en-aeropuertos-y-carreteras-inundadas-por-el-mal-tiempo-durante-la-nochebuena/",
    "titulo": "Los viajeros de EEUU sufren retrasos en aeropuertos y carreteras inundadas por el mal tiempo durante la Nochebuena",
@@ -3506,13 +3513,6 @@
    "resumen": "Santa Cruz, 23 de diciembre de 2026 (ABI). – La jueza Carla Lorena Áñez fue nuevamente aprehendida este miércoles luego de presentarse en la Fiscalía de Santa Cruz dentro del proceso que enfrenta por prevaricato, resoluciones contrarias a la Constitución y a las leyes, y tráfico de influencias. “Una vez más me estoy presentando”, afirmó […] La entrada Santa Cruz: aprehenden nuevamente a la jueza Carla Lorena Áñez se publicó primero en ABI .",
    "fecha": "2026-12-23T20:00:44+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/familiares-mujer-secuestrada-montero-declaran-felcc-mientras-intensifica-busqueda_1798055879",
-   "titulo": "Familiares de mujer secuestrada en Montero declaran ante la Felcc, mientras se intensifica la búsqueda",
-   "resumen": "La Policía activó el Plan Z y desplegó controles en carreteras y caminos secundarios del Norte Integrado, desde Montero hasta Yapacaní",
-   "fecha": "2026-12-23T19:57:59+00:00",
-   "medio": "El Deber"
   }
  ]
 }
