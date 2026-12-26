@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T08:49:45.486953+00:00",
+ "actualizado": "2026-12-26T09:44:14.133201+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -82,6 +82,27 @@
    "titulo": "Incendio en un inmueble de la calle Ayacucho preocupa a vecinos del centro de la ciudad",
    "resumen": "Las llamas consumen la segunda planta de un edificio a escasas cuadras de la plaza 24 de Septiembre. Vecinos alerta por el riesgo de que el fuego se expanda a otras viviendas",
    "fecha": "2026-12-26T01:43:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/inteligencia-artificial-nunca-sera-dios_1798248249",
+   "titulo": "La inteligencia artificial nunca será Dios",
+   "resumen": "",
+   "fecha": "2026-12-26T01:24:09+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/gobernar-economia-subterranea-disruptivas-propuestas-javier-medina_1798248100",
+   "titulo": "Cómo gobernar la economía subterránea: las disruptivas propuestas de Javier Medina",
+   "resumen": "",
+   "fecha": "2026-12-26T01:21:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/bomba-tiempo-gasolina-subsidiada_1798247944",
+   "titulo": "La bomba de tiempo de la gasolina subsidiada",
+   "resumen": "",
+   "fecha": "2026-12-26T01:19:04+00:00",
    "medio": "El Deber"
   },
   {
@@ -3492,27 +3513,6 @@
    "resumen": "La compañía afirmó que el informe final no detectó conducta maliciosa, aunque confirmó que un empleado habilitó una conexión parcial a internet sin las autorizaciones de seguridad requeridas",
    "fecha": "2026-12-24T12:04:38+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-departamento-de-energia-de-eeuu-propone-restringir-equipos-electricos-extranjeros-que-amenacen-la-red-nacional/",
-   "titulo": "El Departamento de Energía de EEUU propone restringir equipos eléctricos extranjeros que amenacen la red nacional",
-   "resumen": "El organismo federal presentó un esquema de revisión caso por caso para transformadores, baterías e inversores vinculados a países bajo sanciones, con vigencia a partir de agosto de 2026",
-   "fecha": "2026-12-24T12:01:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/el-di%C3%A9sel-baja-bs-1718-en-nueva-actualizaci%C3%B3n-antes-de-navidad",
-   "titulo": "El diésel baja a Bs 17,18 en nueva actualización antes de Navidad",
-   "resumen": "El precio del litro de diésel disminuyó a Bs 17,18 desde este miércoles 24 de diciembre, según una nueva actualización comunicada por la Agencia Nacional de Hidrocarburos (ANH). La reducción representa la quinta baja consecutiva desde el máximo de Bs 20,57 por litro registrado el 24 de noviembre. En ese periodo, el combustible acumuló una disminución de Bs 3,39.",
-   "fecha": "2026-12-24T11:54:45+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/navidad-en-tiempo-real-sigue-en-vivo-el-recorrido-de-papa-noel-por-el-mundo-PB25714281",
-   "titulo": "Navidad en tiempo real: sigue en vivo el recorrido de Papá Noel por el mundo",
-   "resumen": "Los más pequeños podrán conocer minuto a minuto dónde se encuentra Santa Claus y cuánto falta para que llegue a sus hogares",
-   "fecha": "2026-12-24T11:51:35.889481+00:00",
-   "medio": "Unitel"
   }
  ]
 }
