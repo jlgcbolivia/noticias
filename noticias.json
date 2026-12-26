@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T19:42:10.422802+00:00",
+ "actualizado": "2026-12-26T20:42:41.283738+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,104 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/sociedad/gobernacion-declara-estado-de-desastre-en-la-paz-ante-inundaciones-que-han-dejado-nueve-fallecidos-BE25741808",
+   "titulo": "Gobernación declara Estado de desastre en La Paz ante inundaciones que han dejado nueve fallecidos",
+   "resumen": "El gobernador Luis Revilla explicó que con la declaratoria de desastre se tendrá la posibilidad de movilizar recursos del Gobierno nacional",
+   "fecha": "2026-12-26T20:42:41.283738+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/inundaciones-lara-dice-que-tipuani-no-recibio-ayuda-del-gobierno-y-convoca-a-donar-viveres-HE25741215",
+   "titulo": "Inundaciones: Lara dice que Tipuani no recibió ayuda del Gobierno y convoca a donar víveres",
+   "resumen": "Un concejal del municipio alertó que las familias afectadas no recibieron ayuda del nivel central, perdieron sus pertenencias y consumen agua contaminada",
+   "fecha": "2026-12-26T20:42:41.283738+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-sano-y-salvo-al-coronel-en-servicio-pasivo-que-estaba-desaparecido-desde-el-24-de-diciembre-FE25741576",
+   "titulo": "Hallan sano y salvo al coronel en servicio pasivo que estaba desaparecido desde el 24 de diciembre",
+   "resumen": "Fernando Eguez, de 86 años, salió de su casa en la zona norte el 24 de diciembre y fue hallado este sábado junto a su vehículo, confirmó su familia",
+   "fecha": "2026-12-26T20:42:41.283738+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/un-hombre-mata-a-punaladas-a-su-esposa-y-tres-de-sus-hijos-en-eeuu-JE25741549",
+   "titulo": "Un hombre mata a puñaladas a su esposa y tres de sus hijos en EEUU",
+   "resumen": "El sospechoso y otros dos menores que sobrevivieron al ataque fueron hospitalizados con heridas graves",
+   "fecha": "2026-12-26T20:42:41.283738+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/leo-messi-paredes-gustavo-gomez-y-jose-lopez-van-por-la-corona-del-rey-de-america-CE25741021",
+   "titulo": "Leo Messi, Paredes, Gustavo Gómez y José López van por la corona del ‘Rey de América’",
+   "resumen": "Los argentinos Lionel Messi, Leandro Paredes y José Manuel López y el paraguayo Gustavo Gómez fueron los cuatro futbolistas más votados en la tradicional encuesta ‘América le Responde a El País’ y uno de ellos se convertirá en el nuevo ‘Rey de América’. El próximo 31 de diciembre, el periódico urugu...",
+   "fecha": "2026-12-26T20:42:41.283738+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/revilla-declara-estado-de-desastre-departamental-en-la-paz-tras-las-inundaciones",
+   "titulo": "Revilla declara estado de desastre departamental en La Paz tras las inundaciones",
+   "resumen": "El gobernador de La Paz, Luis Revilla, declaró este sábado estado de desastre en el departamento debido a las inundaciones y desbordes de ríos provocados por las intensas lluvias, que dejaron nueve personas fallecidas y cerca de 2.000 familias damnificadas en especial en el norte de la región. La autoridad informó que los municipios más afectados son Inquisivi, Mapiri, Tipuani, Guanay, La Asunta, Irupana y Sorata, donde numerosas familias…",
+   "fecha": "2026-12-26T20:39:59+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/gobernacion-declara-desastre-en-la-paz-riadas-dejan-nueve-fallecidos-y-cerca-de-2-000-familias-damnificadas/",
+   "titulo": "Gobernación declara desastre en La Paz; riadas dejan nueve fallecidos y cerca de 2.000 familias damnificadas",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- La Gobernación de La Paz declaró este sábado estado de desastre en el departamento, debido a las graves afectaciones provocadas por las intensas lluvias, desbordes de ríos e inundaciones que dejaron al menos nueve personas fallecidas y cerca de 2.000 familias damnificadas, informó el gobernador Luis Revilla. […] La entrada Gobernación declara desastre en La Paz; riadas dejan nueve fallecidos y cerca de…",
+   "fecha": "2026-12-26T20:30:45+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/el-actor-kiefer-sutherland-no-enfrentara-cargos-graves-por-la-presunta-agresion-a-un-conductor-en-los-angeles/",
+   "titulo": "El actor Kiefer Sutherland no enfrentará cargos graves por la presunta agresión a un conductor en Los Ángeles",
+   "resumen": "La Fiscalía del Condado remitió el expediente a la Fiscalía de la Ciudad, que evaluará la posible presentación de una acusación por un delito menor",
+   "fecha": "2026-12-26T20:26:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/santa-cruz-potosi-felcn-incinera-sustancias-controladas-secuestradas-operativos/202612261617371001052.html",
+   "titulo": "En Santa Cruz y Potosí, FELCN incinera sustancias controladas secuestradas en operativos",
+   "resumen": "De acuerdo con el reporte policial, se incineraron 17 kilos con 38 gramos de marihuana, lo que generó una afectación económica al narcotráfico de $us 136.304.",
+   "fecha": "2026-12-26T20:17:37+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/estamos-comprando-viveres-salario-lara-lanza-campana-afectados-tipuani/202612261600411001050.html",
+   "titulo": "\"Estamos comprando víveres con el salario\": Lara lanza campaña para afectados en Tipuani",
+   "resumen": "Según el Vicepresidente, varias familias se encuentran sin electricidad, agua potable ni alimentos, mientras que algunas perdieron sus viviendas y pertenencias.",
+   "fecha": "2026-12-26T20:00:41+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/trump-convoca-escudo-americas-reunion-paz-analiza-asistencia_1798315094",
+   "titulo": "Trump convoca al Escudo de las Américas a una reunión; Paz analiza su asistencia",
+   "resumen": "Al menos cuatro presidentes del bloque regional declinaron la invitación del presidente de Estados Unidos porque deben atender las situaciones de emergencia climática que deja el Súper Niño. Enviarán a sus representantes.",
+   "fecha": "2026-12-26T19:58:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/hombre-mata-punaladas-esposa-tres-hijos-florida-ee-uu_1798315015",
+   "titulo": "Un hombre mata a puñaladas a su esposa y tres de sus hijos en Florida (EE.UU.)",
+   "resumen": "El sospechoso y otros dos menores que sobrevivieron al ataque fueron hospitalizados con heridas graves, en un suceso que las autoridades investigan como un caso de \"violencia doméstica\".",
+   "fecha": "2026-12-26T19:56:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/detienen-rio-vendedor-cobro-14-000-dolares-turista-bolsa-mani_1798314566",
+   "titulo": "Detienen en Río a un vendedor que cobró 14.000 dólares a un turista por una bolsa de maní",
+   "resumen": "La policía informó que el operativo busca frenar la modalidad delictiva conocida en Brasil como el \"golpe de la maquininha\", en la que los delincuentes manipulan una terminal de pago electrónico para cobrar sumas mucho mayores a las acordadas, especialmente a turistas.",
+   "fecha": "2026-12-26T19:49:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/sabes-reconocer-golpe-calor-recomendaciones-enfrentar-altas-temperaturas_1798314475",
+   "titulo": "¿Sabes reconocer un golpe de calor?: Recomendaciones para enfrentar las altas temperaturas",
+   "resumen": "Desde el occidente hasta el oriente y el sur del país, el calor no da tregua. Conoce qué medidas tomar para evitar la deshidratación y proteger especialmente a niños, adultos mayores y mascotas.",
+   "fecha": "2026-12-26T19:47:55+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/encuentran-con-vida-a-conscripto-reportado-como-desaparecido-hace-mas-de-una-semana-ME25740693",
    "titulo": "Encuentran con vida a conscripto reportado como desaparecido hace más de una semana",
    "resumen": "Presuntamente el joven escapó de su unidad militar, tomando rutas alternas para no ser encontrado y llegar hasta Cobija",
@@ -27,6 +125,20 @@
    "resumen": "En Santa Cruz, el hospital de la mujer Dr. Percy Boland registró el nacimiento de dos niñas durante las celebraciones navideñas",
    "fecha": "2026-12-26T19:42:10.422802+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/entretenimiento/2026/12/26/jumanji-open-world-batio-el-record-de-taquilla-para-un-estreno-en-navidad-con-usd-258-millones/",
+   "titulo": "“Jumanji: Open World” batió el récord de taquilla para un estreno en Navidad con USD 25,8 millones",
+   "resumen": "La tercera película con Dwayne Johnson, Kevin Hart y Jack Black superó a “Sherlock Holmes”, mientras “Avengers: Doomsday” sigue primera",
+   "fecha": "2026-12-26T19:38:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/mexico-pais-letal-prensa-2026-1-cada-4-asesinatos-mundo_1798313768",
+   "titulo": "México, el país más letal para la prensa en 2026 con 1 de cada 4 asesinatos en el mundo",
+   "resumen": "En su balance anual de 2026, RSF documentó 35 periodistas asesinados a nivel global, nueve de ellos en México (26 %), el país con más casos, seguido por Palestina, con cuatro (11 %).",
+   "fecha": "2026-12-26T19:36:29+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/gobernacion-crucena-anuncia-ayuda-policias-destinados-san-matias-condiciones-precarias/202612261532321001049.html",
@@ -3401,118 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-24T16:54:24.967380+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/audiencia-juez-anez-desarrollara-restriccion-medios-silencio-abogado_1798131238",
-   "titulo": "Audiencia de la juez Áñez se desarrollará con restricción a los medios y 'silencio' de su abogado",
-   "resumen": "La jueza comparecerá por segunda vez ante los tribunales en calidad de denunciada. Su captura se dio al existir un mandamiento de aprehensión, cuando se presentó a declara a la Fiscalía",
-   "fecha": "2026-12-24T16:53:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/red-de-alcantarillado-en-la-urbanizacion-11-de-septiembre-de-el-alto-entra-en-funcionamiento/",
-   "titulo": "Red de alcantarillado en la urbanización 11 de Septiembre de El Alto entra en funcionamiento",
-   "resumen": "El Alto, 24 de diciembre de 2026 (ABI). – La Empresa Pública Social de Agua y Saneamiento (Epsas) S.A. concluyó la ampliación de la red de alcantarillado sanitario y la habilitación de conexiones domiciliarias en la urbanización 11 de Septiembre, Distrito 5 de El Alto, que beneficia a 247 familias. La ejecución se desarrolló bajo […] La entrada Red de alcantarillado en la urbanización 11 de Septiembre de El Alto entra en funcionamiento se…",
-   "fecha": "2026-12-24T16:53:51+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/video-inetido-muestra-agotamiento-bromas-mineros-resistir",
-   "titulo": "Un video inétido muestra el agotamiento y bromas de los mineros para resistir",
-   "resumen": "Uno de los 26 mineros que salió con vida tras estar atrapado por más de 40 horas al interior de la mina San Lorenzo de Luriacani, en el municipio de Sorata, grabó un video que muestra cómo vivieron la angustia mientras esperaban ser rescatados, según Unitel. En las imágenes se observa a una parte de los trabajadores descansando, visiblemente agotados, otros están pensativos y en silencio, y algunos que incluso se animan a bromear sobre la…",
-   "fecha": "2026-12-24T16:50:54+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/alcaldia-de-la-paz-interviene-hundimiento-en-la-avenida-del-poeta-y-cierra-el-carril-de-subida/",
-   "titulo": "Alcaldía de La Paz interviene hundimiento en la avenida del Poeta y cierra el carril de subida",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI).– El Gobierno Autónomo Municipal de La Paz (GAMLP) informó este jueves que intervendrá de emergencia un hundimiento superior a los 20 centímetros registrado en la avenida del Poeta, atribuido preliminarmente a deficiencias en la compactación de la estructura vial. Los trabajos comenzarán este viernes 25 y se […] La entrada Alcaldía de La Paz interviene hundimiento en la avenida del Poeta y cierra el carril…",
-   "fecha": "2026-12-24T16:50:26+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/internacionalista-miguel-jim%C3%A9nez-fallo-contra-medios-debilita-la-democracia-boliviana",
-   "titulo": "Internacionalista Miguel Jiménez: fallo contra medios debilita la democracia boliviana",
-   "resumen": "NUEVA PRESENCIA La decisión de la Sala Constitucional Segunda de Santa Cruz de conceder tutela constitucional al empresario Diego Andrés Justiniano Pinto y ordenar a tres medios de comunicación rectificar publicaciones sobre sus presuntos vínculos con el narcotráfico debilita el sistema democrático boliviano y constituye un precedente preocupante para la libertad de prensa.",
-   "fecha": "2026-12-24T16:48:27+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/un-chocolatero-de-plata-del-siglo-xviii-revela-los-vinculos-historicos-entre-potosi-y-beni/",
-   "titulo": "Un chocolatero de plata del siglo XVIII revela los vínculos históricos entre Potosí y Beni",
-   "resumen": "Potosí, 24 de diciembre de 2026 (ABI).- Una mazorca de cacao convertida en plata, coronada por la figura de un hombre mojeño, guarda una historia que conecta a la Villa Imperial con los territorios amazónicos de Beni. Se trata de un chocolatero del siglo XVIII, una pieza de 1.878 gramos de plata fina que conserva […] La entrada Un chocolatero de plata del siglo XVIII revela los vínculos históricos entre Potosí y Beni se publicó primero en ABI .",
-   "fecha": "2026-12-24T16:47:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/a-horas-de-la-nochebuena-la-gente-se-vuelca-a-los-centros-de-comercio/",
-   "titulo": "A horas de la Nochebuena, la gente se vuelca a los centros de comercio",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). a pocas horas de la Nochebuena, los mercados, ferias y calles comerciales de La Paz y el eje central registran una fuerte afluencia de gente buscando regalos, ropa, adornos navideños. Fotos Jorge Mamani Fotos Jorge Mamani La entrada A horas de la Nochebuena, la gente se vuelca a los centros de comercio se publicó primero en ABI .",
-   "fecha": "2026-12-24T16:45:59+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/legisladores-visitan-diferentes-regiones-para-entregar-juguetes-y-chocolatada-navidena/",
-   "titulo": "Legisladores visitan diferentes regiones para entregar juguetes y chocolatada navideña",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – A horas de celebrar la Navidad, diferentes legisladores se trasladaron hasta varias regiones del país para participar en agasajos, entrega de juguetes y compartir una chocolatada navideña con niñas y niños. La diputada Yhercina Méndez visitó las comunidades más alejadas de la región de los Cintis, […] La entrada Legisladores visitan diferentes regiones para entregar juguetes y chocolatada navideña se…",
-   "fecha": "2026-12-24T16:45:50+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/henry-vaca-vuelve-carga-exige-ejecute-fallo-oriente-petrolero_1798130612",
-   "titulo": "Henry Vaca vuelve a la carga y exige que se ejecute el fallo contra Oriente Petrolero",
-   "resumen": "El futbolista presentó un nuevo memorial ante el Tribunal de Disciplina Deportiva de la FBF, en el que acusa al organismo de beneficiar al club refinero. Oriente debe pagar USD 15.000 y Bs 210.000 por una deuda pendiente, pero hasta ahora no cumplió con la resolución.",
-   "fecha": "2026-12-24T16:43:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/ciudad-rehen-informalidad_1798130306",
-   "titulo": "La ciudad, rehén de la informalidad",
-   "resumen": "",
-   "fecha": "2026-12-24T16:38:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-servicios-municipales-fiestas-fin-ano_1798130214",
-   "titulo": "Garantizan la atención de servicios municipales en las fiestas de fin de año",
-   "resumen": "Desde la Alcaldía detallaron que el sistema municipal de salud, la flota de ambulancias, las cuadrillas de emergencia y el recojo de residuos sólidos mantendrán toda su capacidad operativa",
-   "fecha": "2026-12-24T16:36:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1798130166",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-24T16:36:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/brigadas-de-salud-atienden-casos-de-diarrea-aguda-tras-las-riadas-en-la-paz/",
-   "titulo": "Brigadas de salud atienden casos de diarrea aguda tras las riadas en La Paz",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Equipos de salud desplegados en Sorata, Luriacani, Mapiri, Tipuani, Guanay y La Asunta trabajan en la atención de las familias afectadas por las riadas, informó el director del Servicio Departamental de Salud (Sedes) de La Paz, Martín Carrasco. De acuerdo al informe brindado, los primeros reportes […] La entrada Brigadas de salud atienden casos de diarrea aguda tras las riadas en La Paz se publicó primero…",
-   "fecha": "2026-12-24T16:35:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/corresponsabilidad-ciudadana-frente-quienes-estado-abandona_1798129974",
-   "titulo": "Corresponsabilidad ciudadana frente a quienes el Estado abandona",
-   "resumen": "",
-   "fecha": "2026-12-24T16:32:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/gobernaci%C3%B3n-cruce%C3%B1a-cambia-identidad-corporativa-%E2%80%9Cgobierno-de-santa-cruz%E2%80%9D-%E2%80%9Cqueremos",
-   "titulo": "Gobernación cruceña cambia identidad corporativa a “Gobierno de Santa Cruz”: “queremos proyectar que somos autonómicos”",
-   "resumen": "La Gobernación de Santa Cruz adoptó un cambio de identidad corporativa y simplificó su denominación institucional a “Gobierno de Santa Cruz”, bajo el argumento de proyectar una imagen de modernidad y autonomía. Así lo informó este jueves el vocero de la institución, Rolando Schrupp. “La visión es mostrar que somos un gobierno que no se subordina a nadie más que a su pueblo” enfatizó Schrupp.",
-   "fecha": "2026-12-24T16:32:37+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/recarga-juzgado-suspenden-reprograman-audiencia-spencer_1798129908",
-   "titulo": "Por recarga en el juzgado, suspenden y reprograman la audiencia de Spencer",
-   "resumen": "El abogado y su defendido se encontraban esperando en sala de audiencias virtuales, pero el juez argumentó que tenía que llevar más causas durante la jornada, por lo que suspendió y reprogramó la misma para el 29 de diciembre del presente año",
-   "fecha": "2026-12-24T16:31:48+00:00",
-   "medio": "El Deber"
   }
  ]
 }
