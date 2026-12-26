@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T18:49:46.080477+00:00",
+ "actualizado": "2026-12-26T19:42:10.422802+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/encuentran-con-vida-a-conscripto-reportado-como-desaparecido-hace-mas-de-una-semana-ME25740693",
+   "titulo": "Encuentran con vida a conscripto reportado como desaparecido hace más de una semana",
+   "resumen": "Presuntamente el joven escapó de su unidad militar, tomando rutas alternas para no ser encontrado y llegar hasta Cobija",
+   "fecha": "2026-12-26T19:42:10.422802+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/hospitales-de-cinco-ciudades-reportan-el-nacimiento-de-18-bebes-durante-la-navidad-JE25740999",
+   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
+   "resumen": "En Santa Cruz, el hospital de la mujer Dr. Percy Boland registró el nacimiento de dos niñas durante las celebraciones navideñas",
+   "fecha": "2026-12-26T19:42:10.422802+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobernacion-crucena-anuncia-ayuda-policias-destinados-san-matias-condiciones-precarias/202612261532321001049.html",
+   "titulo": "Gobernación cruceña anuncia ayuda para policías destinados a San Matías en condiciones precarias",
+   "resumen": "A través de una publicación en sus redes sociales, la autoridad señaló que se llevó agua, víveres, colchonetas y otros insumos necesarios para que los uniformados puedan desempeñar sus labores en condiciones dignas.",
+   "fecha": "2026-12-26T19:32:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/tarija-suman-13-muertes-medio-intenso-calor-ocho-ocurrieron-sensacion-termica-56-c/202612261525471001047.html",
+   "titulo": "Tarija: Suman 13 muertes en medio de intenso calor; ocho ocurrieron con una sensación térmica de 56 °C",
+   "resumen": "Según el responsable de la Red de Salud, cuatro de los fallecidos eran bebedores consuetudinarios, otros cuatro realizaban actividades al aire libre, mientras se investiga las circunstancias del resto de las víctimas.",
+   "fecha": "2026-12-26T19:25:47+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/ee-uu-modifica-rutas-llegada-vuelos-miami-operaciones-especiales_1798313060",
+   "titulo": "EE.UU. modifica las rutas de llegada de vuelos a Miami por \"operaciones especiales\"",
+   "resumen": "La medida está vigente desde las 21:00 horas del viernes (02:00 GMT del sábado) hasta las 21:00 del sábado (02:00 GMT del domingo), hora local de Miami, y afecta a cinco aeródromos de la zona, entre ellos el Aeropuerto Internacional de Miami.",
+   "fecha": "2026-12-26T19:24:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/en-santa-cruz-y-potosi-felcn-incinera-sustancias-controladas-secuestradas-en-operativos/",
+   "titulo": "En Santa Cruz y Potosí, FELCN incinera sustancias controladas secuestradas en operativos",
+   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- Efectivos de la Fuerza Especial de Lucha Contra el Narcotráfico (FELCN) procedieron a la destrucción e incineración de sustancias controladas secuestradas durante operativos realizados en los departamentos de Santa Cruz y Potosí. La Dirección Departamental de la FELCN de Santa Cruz llevó adelante el procedimiento en cumplimiento […] La entrada En Santa Cruz y Potosí, FELCN incinera sustancias…",
+   "fecha": "2026-12-26T19:20:54+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/reyes-villa-destaca-que-la-decoracion-navidena-de-cochabamba-resalte-a-nivel-internacional/",
+   "titulo": "Reyes Villa destaca que la decoración navideña de Cochabamba resalte a nivel internacional",
+   "resumen": "Cochabamba, 26 de diciembre de 2026 (ABI).- El alcalde de Cochabamba, Manfred Reyes Villa, destacó este sábado que la decoración navideña del municipio cochabambino haya cobrado relevancia a nivel internacional. “Cochabamba está entre las 12 ciudades del mundo con la mejor ambientación navideña. Me llena de orgullo que nuestra Llajta muestre al mundo la belleza […] La entrada Reyes Villa destaca que la decoración navideña de Cochabamba resalte a…",
+   "fecha": "2026-12-26T19:15:42+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/nueva-york-y-nueva-jersey-tendran-nuevas-leyes-en-2027-quienes-deberan-cumplir-los-cambios-desde-enero/",
+   "titulo": "Nueva York y Nueva Jersey tendrán nuevas leyes en 2027: quiénes deberán cumplir los cambios desde enero",
+   "resumen": "Las disposiciones abarcan desde restricciones a determinadas funciones de plataformas digitales hasta modificaciones en salarios, seguros médicos y programas de asistencia sanitaria",
+   "fecha": "2026-12-26T19:10:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/nueva-york-se-prepara-para-lluvias-intensas-vientos-de-hasta-80-kmh-y-riesgo-de-inundaciones-desde-el-domingo/",
+   "titulo": "Nueva York se prepara para lluvias intensas, vientos de hasta 80 km/h y riesgo de inundaciones",
+   "resumen": "El Servicio Meteorológico Nacional mantiene una vigilancia desde la noche del domingo hasta el martes. Se prevé que el período de mayor intensidad coincidirá con las horas de traslado de los residentes",
+   "fecha": "2026-12-26T19:10:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/sedes-reporta-13-personas-fallecidas-por-las-altas-temperaturas-en-bermejo-y-villa-montes/",
+   "titulo": "Sedes reporta 13 personas fallecidas por las altas temperaturas en Bermejo y Villa Montes",
+   "resumen": "Tarija, 26 de diciembre de 2026 (ABI).- Al menos 13 personas fallecieron en los municipios de Bermejo y Villa Montes, en el departamento de Tarija, en medio de las altas temperaturas que afectan a esa región del país, informó la directora del Servicio Departamental de Salud (Sedes), Sara Cuevas. La autoridad precisó que ocho de […] La entrada Sedes reporta 13 personas fallecidas por las altas temperaturas en Bermejo y Villa Montes se publicó…",
+   "fecha": "2026-12-26T19:09:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/una-tormenta-con-potencial-de-ciclon-bomba-pone-en-alerta-a-mas-de-60-millones-de-personas-en-el-noreste-de-estados-unidos/",
+   "titulo": "Una tormenta con potencial de ciclón bomba pone en alerta a más de 60 millones de personas en el noreste de Estados Unidos",
+   "resumen": "El sistema avanza desde California y alcanzaría su pico el lunes, con ráfagas de hasta 96 km/h, acumulaciones de nieve de hasta 53 centímetros en zonas de montaña y riesgo de inundaciones sobre ríos ya desbordados",
+   "fecha": "2026-12-26T19:00:25+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/autoridades-analizan-declarar-desastre-departamental-tras-lluvias-riadas-y-emergencia-en-el-norte-paceno-GD25739539",
    "titulo": "Autoridades analizan declarar desastre departamental tras lluvias, riadas y emergencia en el norte paceño",
@@ -48,6 +125,13 @@
    "resumen": "El apoyo contempla recursos para alimentación, colchones y mejoras en la infraestructura del módulo policial",
    "fecha": "2026-12-26T18:49:46.080477+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/cochabamba/umopar-destruye-nueve-fabricas-moviles-droga-chapare_1798310955",
+   "titulo": "Umopar destruye nueve fábricas móviles de droga en el Chapare",
+   "resumen": "Tras el operativo, procedieron a la destrucción e incineración de las fábricas, además de las sustancias químicas y sólidas halladas en el lugar",
+   "fecha": "2026-12-26T18:49:15+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/bomberos-rescatan-perezoso-aparecio-patio-vivienda-santa-cruz_1798309490",
@@ -160,6 +244,13 @@
    "resumen": "Un total de 18 bebés nacieron en establecimientos de salud de cinco ciudades de Bolivia durante las celebraciones de Nochebuena y Navidad. Los nacimientos se registraron en La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro. En La Paz, el Hospital de la Mujer reportó siete nacimientos, tres niñas y cuatro niños, entre el 24 y el 25 de diciembre. El personal médico atendió tres partos y cuatro cesáreas. Los recién nacidos se encuentran estables…",
    "fecha": "2026-12-26T17:02:20+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/rareza-evolutiva-hoacin-pajaro-apestoso-amazonico-come-vaca_1798304517",
+   "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
+   "resumen": "Nace con garras en las alas, trepa a los árboles, nada antes de poder volar y es la única entre las aves que existen hoy que digiere su alimento mediante un proceso de fermentación similar al de las vacas.",
+   "fecha": "2026-12-26T17:01:57+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/como-es-el-uss-hershel-woody-williams-el-buque-de-guerra-de-eeuu-que-fue-visto-frente-a-cuba/",
@@ -3422,97 +3513,6 @@
    "resumen": "El abogado y su defendido se encontraban esperando en sala de audiencias virtuales, pero el juez argumentó que tenía que llevar más causas durante la jornada, por lo que suspendió y reprogramó la misma para el 29 de diciembre del presente año",
    "fecha": "2026-12-24T16:31:48+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/aprehenden-a-cinco-personas-implicadas-en-el-robo-de-89-sacos-de-mineral-en-potosi/",
-   "titulo": "Aprehenden a cinco personas implicadas en el robo de 89 sacos de mineral en Potosí",
-   "resumen": "Potosí, 24 de diciembre de 2026 (ABI). – Un total de cinco personas fueron aprehendidas en pasadas horas tras ser implicadas en el robo de cinco sacos de mineral, presuntamente plata, suscitado en instalaciones de la Empresa Minera Argenta de Potosí. Luego de conocer la denuncia, las labores de seguimiento de la Policía lograron establecer, […] La entrada Aprehenden a cinco personas implicadas en el robo de 89 sacos de mineral en Potosí se…",
-   "fecha": "2026-12-24T16:31:04+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/bolivia-alla-gobiernos_1798129824",
-   "titulo": "Bolivia, más allá de sus gobiernos",
-   "resumen": "",
-   "fecha": "2026-12-24T16:30:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-hombre-desaparecido-en-nueva-york-fue-hallado-muerto-en-un-arroyo-tras-salir-de-un-club-nocturno/",
-   "titulo": "Un hombre desaparecido en Nueva York fue hallado muerto en un arroyo tras salir de un club nocturno",
-   "resumen": "El cuerpo de Keith Nakanishi fue recuperado del arroyo Newtown Creek luego de tres días de búsquedas, sumándose a una serie de muertes similares en la zona desde 2023 y sin conexión confirmada",
-   "fecha": "2026-12-24T16:29:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/la-alcaldia-proyecta-convertir-el-pumakatari-a-gnv-y-estudia-nuevas-rutas-hacia-el-alto/?utm_source=rss&utm_medium=rss&utm_campaign=la-alcaldia-proyecta-convertir-el-pumakatari-a-gnv-y-estudia-nuevas-rutas-hacia-el-alto",
-   "titulo": "La Alcaldía proyecta convertir el PumaKatari a GNV y estudia nuevas rutas hacia El Alto",
-   "resumen": "El Gobierno Autónomo Municipal de La Paz (GAMLP) avanza en la optimización de su sistema de transporte con una doble estrategia: reducir drásticamente los costos operativos del PumaKatari mediante su… The post La Alcaldía proyecta convertir el PumaKatari a GNV y estudia nuevas rutas hacia El Alto first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T16:29:47+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/asamblea-declara-90-dias-duelo-ocho-fallecidos-riadas/202612241228201000957.html",
-   "titulo": "Asamblea Legislativa de La Paz declara 90 días de duelo por las víctimas de las riadas",
-   "resumen": "El presidente de la ALD, Rufo Calle, informó que también se declaró emergencia departamental para atender los daños ocasionados por las lluvias. Las inundaciones afectaron a municipios del norte paceño y los Yungas, dejando además 700 familias damnificadas y pérdidas de cultivos.",
-   "fecha": "2026-12-24T16:28:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://otrokanal.com/videos/todo-por-partes-repris/",
-   "titulo": "TODO POR PARTES (REPRÍS)",
-   "resumen": "Todo Por Partes de 12:00 a 13:00 ¡Sigue toda nuestra programación en vivo a través de la señal de Otro Kanal! #bolivia #noticias #información #analisis #OtroKanal",
-   "fecha": "2026-12-24T16:27:31+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/india-avanza-tres-acuerdos-comerciales-canada-estados-unidos-union-europea_1798129641",
-   "titulo": "India avanza en tres acuerdos comerciales con Canadá, Estados Unidos y la Unión Europea",
-   "resumen": "",
-   "fecha": "2026-12-24T16:27:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-precios-de-la-gasolina-y-el-diesel-en-estados-unidos-los-mas-altos-en-una-navidad-desde-el-ano-2000/",
-   "titulo": "Los precios de la gasolina y el diésel en Estados Unidos: los más altos en una Navidad desde el año 2000",
-   "resumen": "El conflicto en Medio Oriente y la caída de la producción rusa presionan el surtidor mientras millones de estadounidenses se movilizan por las fiestas",
-   "fecha": "2026-12-24T16:24:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/detienen-a-un-reconocido-abogado-de-florida-acusado-de-pagar-por-transmisiones-de-abuso-infantil-desde-filipinas/",
-   "titulo": "Detienen a un reconocido abogado de Florida acusado de pagar por transmisiones de abuso infantil desde Filipinas",
-   "resumen": "Joseph Brien, de 63 años, enfrenta un cargo de intento de trata de personas tras una investigación de Homeland Security que rastreó su cuenta de Skype por seis años y halló mensajes con traficantes filipinos",
-   "fecha": "2026-12-24T16:22:29+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/rodrigo-paz-recuerda-navidades-perdio-exilio-llama-bolivianos-reencontrarse-familia_1798129277",
-   "titulo": "Rodrigo Paz recuerda las navidades que perdió por el exilio y llama a los bolivianos a reencontrarse en familia",
-   "resumen": "El presidente pasará Nochebuena en Tarija junto a sus padres, hijos y otros familiares. Recordó que los golpes de Estado y los desplazamientos por distintos países impidieron que su familia tuviera celebraciones normales y pidió recibir la Navidad con fe, afecto y esperanza.",
-   "fecha": "2026-12-24T16:21:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/ley-1813-amplia-30-junio-2027-plazo-regularizar-deudas-tributarias/202612241220491000956.html",
-   "titulo": "Ley 1813 amplía hasta el 30 de junio de 2027 el plazo para regularizar deudas tributarias",
-   "resumen": "La nueva norma amplía por seis meses el plazo establecido en la Ley de Alivio Tributario, que ahora estará vigente hasta el 30 de junio de 2027. La medida busca facilitar la regularización de deudas pendientes con Impuestos Nacionales y la Aduana Nacional, en beneficio de contribuyentes de distintos sectores.",
-   "fecha": "2026-12-24T16:20:49+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/necesita-pais-atraer-inversiones_1798129246",
-   "titulo": "¿Qué necesita un país para atraer inversiones?",
-   "resumen": "",
-   "fecha": "2026-12-24T16:20:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/mostrador/mostrador/20261224/cuenta-maravilla-del-bnb-premia-210-clientes-su-primer-sorteo-se",
-   "titulo": "Cuenta Maravilla del BNB premia a 210 clientes en su primer sorteo y se prepara para entregar Bs 500.000 el 31 de diciembre",
-   "resumen": "La promoción ya entregó Bs 150.000 en premios en su primera jornada de sorteos. Los clientes pueden seguir acumulando cupones para participar por el gran premio de Bs 500.000 que se sorteará este 31 de diciembre. La suerte ya comenzó a hacer maravillas! El Banco Nacional de Bolivia (BNB) realizó el primer sorteo de su promoción Cuenta Maravilla, premiando a 210 clientes con un total de Bs 150.000 en efectivo. Una primera jornada que marca el…",
-   "fecha": "2026-12-24T16:20:33+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
