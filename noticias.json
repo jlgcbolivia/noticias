@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T12:54:39.273624+00:00",
+ "actualizado": "2026-12-26T13:49:11.778008+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,76 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/ecuador-peru-y-paraguay-azotados-por-las-fuertes-lluvias-asociadas-a-el-nino-ID25737483",
+   "titulo": "Ecuador, Perú y Paraguay, azotados por las fuertes lluvias asociadas a El Niño",
+   "resumen": "Los deslizamientos en la zona costera de la provincia de Esmeraldas, en el noroeste de Ecuador, destruyeron viviendas y sepultaron personas",
+   "fecha": "2026-12-26T13:49:11.778008+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/nueva-york-promulga-la-ley-de-centros-de-datos-mas-estricta-de-estados-unidos-y-congela-nuevos-proyectos-hasta-finales-de-2027/",
+   "titulo": "Nueva York promulgó la ley de centros de datos más estricta de Estados Unidos y congela nuevos proyectos hasta finales de 2027",
+   "resumen": "Kathy Hochul firmó la regulación que exige energía renovable, audiencias comunitarias y fondos de compensación para las localidades que reciban grandes instalaciones de cómputo",
+   "fecha": "2026-12-26T13:44:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/fbf-tiene-nueva-fecha-revelar-fallo-villegas_1798292335",
+   "titulo": "La FBF tiene nueva fecha para revelar el fallo sobre Villegas",
+   "resumen": "El Tribunal de Ética de la Federación Boliviana de Fútbol ya definió su resolución sobre el caso que involucra al entrenador de la selección boliviana y a Ronald Raldes. Según pudo conocer DIEZ, fuentes de la FBF confirmaron que el dictamen se hará público el lunes. Inicialmente, estaba previsto que se conociera antes de Navidad.",
+   "fecha": "2026-12-26T13:38:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/diaz-llegara-santa-cruz-1-enero-tomar-riendas-blooming_1798292132",
+   "titulo": "Díaz llegará a Santa Cruz el 1 de enero para tomar las riendas de Blooming",
+   "resumen": "El entrenador argentino arribará a Bolivia para ponerse al frente de Blooming y comenzar a trabajar en la planificación de la temporada 2027. Mientras tanto, mantiene reuniones virtuales diarias con la dirigencia para definir los refuerzos y la conformación del plantel.",
+   "fecha": "2026-12-26T13:37:01+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/uscis-fija-el-21-de-enero-como-fecha-limite-para-presentar-las-versiones-anteriores-del-g-1566-y-el-g-884/",
+   "titulo": "USCIS fija el 21 de enero como fecha límite para presentar las versiones anteriores del G-1566 y el G-884",
+   "resumen": "La agencia de inmigración publicó el 21 de diciembre las nuevas ediciones de ambos formularios y advierte que quien envíe por correo el G-884 deberá notarizarlo",
+   "fecha": "2026-12-26T13:35:45+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/espinoza-verdadera-prueba-regimen-economico-sera-precio-gasolina-eliminar-topes-tasas-medidas-ingresos/202612260924581001025.html",
+   "titulo": "Espinoza: la verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos",
+   "resumen": "En su documento de trabajo titulado Unificar por convergencia: diseño, secuencia y economía política de la salida del tipo de cambio administrado en Bolivia (2025–2026) , Espinoza reveló que parte del ajuste económico quedó diferido por situaciones como los bloqueos de caminos.",
+   "fecha": "2026-12-26T13:24:58+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/lluvias-descenso-temperaturas-marcaran-clima-cochabamba-fin-semana/202612260912141001023.html",
+   "titulo": "Lluvias y descenso de temperaturas marcarán el clima en Cochabamba este fin de semana",
+   "resumen": "El pronóstico departamental prevé precipitaciones y tormentas eléctricas aisladas en el Trópico, los Valles y la región Andina. Para este domingo se anuncia un descenso de las temperaturas máximas en las tres regiones.",
+   "fecha": "2026-12-26T13:12:14+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/capturan-en-texas-a-dos-hombres-buscados-por-el-asesinato-de-un-joven-de-24-anos-en-florida/",
+   "titulo": "Capturan en Texas a dos hombres buscados por el asesinato de un joven de 24 años en Florida",
+   "resumen": "La policía siguió pistas desde Marianna hasta Georgia antes de ubicarlos en un mercado de pulgas; los restos que creen corresponden a la víctima fueron hallados el 18 de diciembre",
+   "fecha": "2026-12-26T13:12:10+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/leon-xiv-critica-hipocresia-quienes-piden-paz-quieren-guerra_1798290302",
+   "titulo": "León XIV critica la \"hipocresía\" de quienes piden la paz pero quieren la guerra",
+   "resumen": "\"Aún hoy vemos las trágicas consecuencias de esta profecía en las persecuciones contra los cristianos y en las heridas de muchos pueblos. ¡Cuántas veces, de hecho, se pide la paz, pero se quiere la guerra! ¡Cuántas veces se promete el bien de todos, pero se favorecen los intereses de unos pocos!\", denunció.",
+   "fecha": "2026-12-26T13:05:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/controlan-incendio-calle-ayacucho-vecino-sufrio-intoxicacion-rescataron-dos-animales_1798289738",
+   "titulo": "Controlan incendio en la calle Ayacucho: un vecino sufrió intoxicación y rescataron dos animales",
+   "resumen": "Los equipos de emergencia utilizaron entre 10.000 y 12.000 litros de agua para controlar el fuego y enfriar la estructura. Un vecino sufrió una intoxicación por humo y fue atendido. Bomberos advierten que el incendio pudo comprometer una imprenta ubicada en la planta baja, donde se almacenaba alcohol isopropil",
+   "fecha": "2026-12-26T12:55:38+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/trump-invita-a-miembros-del-escudo-de-las-americas-a-una-cena-para-el-29-de-diciembre-AD25734004",
    "titulo": "Trump invita a miembros del ‘Escudo de las Américas’ a una cena para el 29 de diciembre",
@@ -36,11 +106,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-registra-hecho-de-feminicidio-en-el-alto-y-suman-m%C3%A1s-de-90-casos-este-a%C3%B1o",
+   "titulo": "Fiscalía registra hecho de feminicidio en El Alto y suman más de 90 casos este año",
+   "resumen": "El Ministerio Público investiga un nuevo caso de feminicidio registrado en la zona Ballivián de la ciudad de El Alto, donde la víctima es Santusa T. A., de 44 años. Con este hecho, la cifra de víctimas de feminicidio en Bolivia llegó a 91 en lo que va de 2026. El fiscal departamental de La Paz, Gabriel Quiroga, indicó que el hecho ocurrió el pasado 23 de diciembre y aseguró que las investigaciones continúan para esclarecer las circunstancias de…",
+   "fecha": "2026-12-26T12:20:45+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/un-copiloto-de-united-airlines-quedo-incapacitado-y-una-sobrecargo-asistio-al-capitan-durante-un-aterrizaje-en-denver/",
    "titulo": "Un copiloto de United Airlines quedó incapacitado y una sobrecargo asistió al capitán durante un aterrizaje en Denver",
    "resumen": "El primer oficial se recuperó antes de la llegada; la aeronave aterrizó sin daños y personal médico lo atendió en tierra",
    "fecha": "2026-12-26T12:16:53+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/espinoza-la-verdadera-prueba-del-r%C3%A9gimen-econ%C3%B3mico-ser%C3%A1-el-precio-de-la-gasolina-eliminar",
+   "titulo": "Espinoza: la verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos",
+   "resumen": "El exministro de Economía Gabriel Espinoza sostuvo que el nuevo régimen económico todavía debe superar una prueba decisiva: la aplicación de medidas que fueron postergadas durante la transición cambiaria, entre ellas el ajuste del precio de la gasolina, la eliminación de los topes a las tasas de interés y la adopción de medidas referidas a los ingresos fiscales.",
+   "fecha": "2026-12-26T12:16:53+00:00",
+   "medio": "Erbol"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/ordenan-liberar-en-24-horas-a-dos-cubanos-detenidos-en-florida-sin-derecho-a-fianza-pese-a-tener-parole/",
@@ -85,6 +169,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://erbol.com.bo/medio-ambiente/meta-30%C3%9730-2026-marc%C3%B3-acciones-de-conservaci%C3%B3n-desde-los-territorios-la-sociedad",
+   "titulo": "Meta 30×30: 2026 marcó acciones de conservación desde los territorios, la sociedad civil organizada y la ciencia",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Durante el año 2026 hubo escasos avances en torno a la Meta 30×30 asumida por Bolivia durante la 15.ª Conferencia de las Partes del Convenio sobre la Diversidad Biológica de la ONU (COP15), y no fueron ejecutados por el Estado, sino desde las comunidades locales y la sociedad civil.",
+   "fecha": "2026-12-26T11:23:21+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-tormenta-invernal-dejo-inundaciones-cortes-de-luz-y-caos-aereo-en-la-navidad-de-estados-unidos/",
    "titulo": "La tormenta invernal dejó inundaciones, cortes de luz y caos aéreo en la Navidad de Estados Unidos",
    "resumen": "El temporal se extendió desde el Medio Oeste hasta la costa del Pacífico, con récords históricos de lluvia en Nueva York y emergencias declaradas en Georgia, Alabama y Florida",
@@ -99,10 +190,24 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/rfi/ataques-rusos-kiev-noche-viernes-marcan-fin-tregua-navidena_1798279843",
+   "titulo": "Ataques rusos contra Kiev en la noche del viernes marcan el fin de la tregua navideña",
+   "resumen": "La tregua navideña fue la primera de tres treguas acordadas por Kiev y Moscú, bajo la mediación de Estados Unidos. Las dos siguientes tendrán lugar del 31 de diciembre al 2 de enero por Año Nuevo, y del 6 al 8 de enero por la Navidad ortodoxa.",
+   "fecha": "2026-12-26T10:10:43+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/rfi/rio-paraguay-supera-altura-record-profundiza-emergencia-fenomeno-nino_1798278201",
    "titulo": "El río Paraguay supera altura récord y profundiza la emergencia del fenómeno de El Niño",
    "resumen": "En Paraguay, la emergencia por los efectos del fenómeno de El Niño sigue agravándose, por lo cual, más de 45 mil familias pasan las fiestas decembrinas en los 210 albergues abiertos hasta el momento para atender la emergencia.",
    "fecha": "2026-12-26T09:43:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/6-factores-explican-sorpresivo-espectacular-colapso-union-sovietica-hace-35-anos-impacto-nuestros-dias_1798261172",
+   "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
+   "resumen": "¿Cómo fue que el bloque socialista, con semejante influencia política, ideológica, económica y tecnológica, que marcó buena parte de la historia del siglo XX, dejó de existir casi de un día para otro?",
+   "fecha": "2026-12-26T04:59:32+00:00",
    "medio": "El Deber"
   },
   {
@@ -3408,111 +3513,6 @@
    "resumen": "Había sido señalado como posible testigo de la fiscalía en 2023 y nunca declaró; sus cargos quedaron sin resolver a 15 semanas del nuevo juicio",
    "fecha": "2026-12-24T13:16:10+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/seis-extranjeros-tienen-aun-contrato-oriente_1798118062",
-   "titulo": "Los seis extranjeros tienen aún contrato con Oriente",
-   "resumen": "Los seis futbolistas deberán incorporarse a la preparación del equipo refinero, mientras la dirigencia trabaja en la cancelación de deudas pendientes para dar inicio a los entrenamientos de cara a una temporada en la que Oriente disputará el torneo local y la Copa Sudamericana.",
-   "fecha": "2026-12-24T13:14:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/el-milagro-de-sorata-los-26-mineros-que-sobrevivieron-en-la-mina-inundada-pasaran-la-navidad-con-sus-familias-KB25714619",
-   "titulo": "El milagro de Sorata: Los 26 mineros que sobrevivieron en la mina inundada pasarán la Navidad con sus familias",
-   "resumen": "El Gobierno concluyó la noche del miércoles el exitoso rescate de los 26 mineros atrapados en la mina San Lorenzo de Luriacani, en Sorata, en el departamento...",
-   "fecha": "2026-12-24T13:03:13.620048+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/el-gobierno-anuncia-ayuda-para-la-familia-de-juan-carlos-ramirez-el-minero-fallecido-en-sorata-IB25714480",
-   "titulo": "El Gobierno anuncia ayuda para la familia de Juan Carlos Ramírez, el minero fallecido en Sorata",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, explicó que dentro de la mina quedaron atrapadas 28 personas cuando comenzó la riada, dos de ellas intentaron sal...",
-   "fecha": "2026-12-24T13:03:13.620048+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/manipulacion-en-el-sorteo-de-causas-solo-4-o-5-juzgados-recibian-casos-de-narcotrafico-y-corrupcion-senala-el-tdj-HB25715156",
-   "titulo": "Manipulación en el sorteo de causas: “Solo 4 o 5 juzgados” recibían casos de narcotráfico y corrupción, señala el TDJ",
-   "resumen": "La denuncia surge tras la detención de los jueces Gutiérrez y Áñez, en medio de sospechas de que una funcionaria direccionaba los procesos a juzgados específ...",
-   "fecha": "2026-12-24T13:03:13.620048+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-registra-alta-afluencia-en-mercados-y-en-la-terminal-bimodal-a-horas-de-la-nochebuena-GB25714637",
-   "titulo": "Santa Cruz registra alta afluencia en mercados y en la terminal bimodal a horas de la Nochebuena",
-   "resumen": "En el mercado Abasto la carne de cerdo subió entre Bs 2 y Bs 3 por corte ante la alta demanda, mientras que la terminal bimodal registra un intenso flujo de ...",
-   "fecha": "2026-12-24T13:03:13.620048+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/ladron-roba-un-celular-y-se-transfire-bs-78000-de-las-cuentas-de-un-adulto-mayor-MB25714967",
-   "titulo": "Ladrón roba un celular y se transfire Bs 78.000 de las cuentas de un adulto mayor",
-   "resumen": "El hecho se registró en la zona del Plan Tres Mil, donde familiares capturaron al presunto responsable luego de que vaciara las cuentas bancarias de la vícti...",
-   "fecha": "2026-12-24T13:03:13.620048+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/harry-potter-vuelve-a-la-pantalla-para-conquistar-a-una-nueva-generacion-CB25714457",
-   "titulo": "Harry Potter vuelve a la pantalla para conquistar a una nueva generación",
-   "resumen": "Su estreno, previsto para este viernes de Navidad, llega rodeado de expectación y elogios de la crítica especializada por su espectacular despliegue visual",
-   "fecha": "2026-12-24T13:03:13.620048+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/las-solicitudes-semanales-de-subsidio-por-desempleo-en-eeuu-se-mantienen-en-cifras-que-no-se-registraban-desde-1969/",
-   "titulo": "Las solicitudes semanales de subsidio por desempleo en EEUU se mantienen en cifras que no se registraban desde 1969",
-   "resumen": "El mercado laboral cerró la semana previa a las fiestas con poco más de 180.000 nuevas tramitaciones, una cifra estable que los economistas interpretan como señal de solidez",
-   "fecha": "2026-12-24T13:00:58+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-mujer-sobrevivio-48-horas-atrapada-bajo-la-nieve-en-washington-y-fue-rescatada-junto-a-sus-dos-perros/",
-   "titulo": "Una mujer sobrevivió 48 horas atrapada bajo la nieve en Washington y fue rescatada junto a sus dos perros",
-   "resumen": "La Guardia Costera la localizó desde el aire gracias a datos de torres de celular; al día siguiente, un operativo terrestre de múltiples agencias la evacuó de las montañas olímpicas",
-   "fecha": "2026-12-24T12:57:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/salud-y-bienestar/comidas-navidad-evitar-ardor-hinchazon-empachos_1798116840",
-   "titulo": "Comidas de Navidad: cómo evitar el ardor, la hinchazón y los empachos",
-   "resumen": "Las fiestas no tienen por qué terminar con ardor y malas digestiones. Unas pocas medidas sencillas marcan la diferencia, y conviene saber qué síntomas no son un simple empacho",
-   "fecha": "2026-12-24T12:54:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/aprendizaje-basado-retos-como-aprende-resolviendo-problemas-reales/202612240853321000937.html",
-   "titulo": "Aprendizaje basado en retos: cómo se aprende resolviendo problemas reales",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} El aprendizaje basado en retos es una metodología activa que parte de un desafío significativo del entorno social, comunitario o profesional.",
-   "fecha": "2026-12-24T12:53:32+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/supercopa-premio-1-000-000-dolares-conmebol_1798116794",
-   "titulo": "Una supercopa por el premio de 1.000.000 de dólares de la Conmebol",
-   "resumen": "La FBF propone organizar un partido entre el campeón de la Liga y el ganador del certamen por series. Será en cancha neutral para cerrar la temporada.",
-   "fecha": "2026-12-24T12:53:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/detienen-en-florida-a-un-pirata-del-porche-acusado-de-robar-80-paquetes-navidenos/",
-   "titulo": "Detienen en Florida a un “pirata del porche” acusado de robar 80 paquetes navideños",
-   "resumen": "Andy Joseph Ponce, de 44 años, quedó detenido en St. Cloud tras ser identificado por testigos y un repartidor; enfrenta 19 cargos por hurtos cometidos desde noviembre",
-   "fecha": "2026-12-24T12:52:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261224/celebran-nochebuena-familias-remozan-imagenes-esperan-fe-al-nino",
-   "titulo": "Celebran la Nochebuena Familias remozan imágenes y esperan con fe al Niño Jesús",
-   "resumen": "A pocas horas de la Nochebuena, las familias se preparan para la llegada de la Nochebuena, en la que se recuerda el nacimiento del Niño. Varias, al percatarse que la réplica tiene daños, acuden a los talleres que realizan los arreglos para que la imagen luzca bien en Navidad. Aunque para muchas familias resultaría más sencillo y hasta económico comprar una imagen nueva se impone el cariño por el Niño Jesús que las acompañó por años, incluso, por…",
-   "fecha": "2026-12-24T12:51:51+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/el-papa-leon-xiv-designa-a-basilio-mamani-como-obispo-auxiliar-de-el-alto/",
-   "titulo": "El papa León XIV designa a Basilio Mamani como obispo auxiliar de El Alto",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El papa León XIV nombró como nuevo obispo auxiliar de la Diócesis de El Alto a monseñor Basilio Mamani Quispe, informó este jueves la Conferencia Episcopal Boliviana (CEB). Según explicó, el anuncio oficial fue transmitido por la Nunciatura Apostólica en Bolivia, encabezada por el Nuncio Apostólico, […] La entrada El papa León XIV designa a Basilio Mamani como obispo auxiliar de El Alto se publicó primero…",
-   "fecha": "2026-12-24T12:48:05+00:00",
-   "medio": "ABI"
   }
  ]
 }
