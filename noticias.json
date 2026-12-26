@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T11:39:47.755647+00:00",
+ "actualizado": "2026-12-26T12:54:39.273624+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/trump-invita-a-miembros-del-escudo-de-las-americas-a-una-cena-para-el-29-de-diciembre-AD25734004",
+   "titulo": "Trump invita a miembros del ‘Escudo de las Américas’ a una cena para el 29 de diciembre",
+   "resumen": "Hasta este viernes, el presidente Rodrigo Paz no ha confirmado su asistencia a este evento",
+   "fecha": "2026-12-26T12:54:39.273624+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/avistan-frente-a-la-costa-de-cuba-un-buque-de-guerra-de-estados-unidos-OD25737229",
+   "titulo": "Avistan frente a la costa de Cuba un buque de guerra de Estados Unidos",
+   "resumen": "El avistamiento se produce en un clima de tensión por una posible intervención militar en la isla, después de que el presidente estadounidense, Donald Trump,...",
+   "fecha": "2026-12-26T12:54:39.273624+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/condenan-a-10-anos-de-carcel-a-un-estafador-de-texas-que-oculto-un-fraude-de-usd-27-millones-y-aposto-el-dinero-de-sus-victimas-en-casinos/",
+   "titulo": "Condenan a 10 años de prisión a un estafador de Texas que ocultó un fraude de USD 2,7 millones y apostó el dinero de sus víctimas en casinos",
+   "resumen": "Un juez federal rechazó el acuerdo de la fiscalía y casi duplicó la pena prevista para Sean Christopher Sladek, quien ya había sido sentenciado en 2017 por un esquema idéntico",
+   "fecha": "2026-12-26T12:45:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/un-copiloto-de-united-airlines-quedo-incapacitado-y-una-sobrecargo-asistio-al-capitan-durante-un-aterrizaje-en-denver/",
+   "titulo": "Un copiloto de United Airlines quedó incapacitado y una sobrecargo asistió al capitán durante un aterrizaje en Denver",
+   "resumen": "El primer oficial se recuperó antes de la llegada; la aeronave aterrizó sin daños y personal médico lo atendió en tierra",
+   "fecha": "2026-12-26T12:16:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/ordenan-liberar-en-24-horas-a-dos-cubanos-detenidos-en-florida-sin-derecho-a-fianza-pese-a-tener-parole/",
+   "titulo": "Ordenan liberar en 24 horas a dos cubanos detenidos en Florida sin derecho a fianza pese a tener parole",
+   "resumen": "La jueza Sheri Polster Chappell falló a favor de ambos migrantes después de que el Gobierno de Estados Unidos admitiera por escrito que su propia postura contradice un precedente vinculante",
+   "fecha": "2026-12-26T12:13:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/menos-17-muertos-esmeraldas-ecuador-lluvias-intensas-vinculadas-nino_1798286816",
+   "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+   "resumen": "Las precipitaciones, que comenzaron en la Nochebuena y continuaron hasta el viernes, también han causado desbordamientos de ríos, daños graves en viviendas y bloqueos de vías.",
+   "fecha": "2026-12-26T12:06:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ola-calor-villa-montes-adulto-mayor-muere-temperaturas-44-2-grados_1798286579",
+   "titulo": "Ola de calor en Villa Montes: un adulto mayor muere tras temperaturas de 44,2 grados",
+   "resumen": "Un hombre de 80 años murió este viernes por un golpe de calor, según confirmó un familiar a EL DEBER. La ola de calor afecta a Tarija, donde las temperaturas superan los 40 grados",
+   "fecha": "2026-12-26T12:03:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/dos-presos-del-corredor-de-la-muerte-de-idaho-demandan-al-estado-para-frenar-su-ejecucion-por-fusilamiento/",
+   "titulo": "Dos presos del corredor de la muerte de Idaho demandan al Estado para frenar su ejecución por fusilamiento",
+   "resumen": "Sus abogados afirman que tres disparos al corazón no garantizan una muerte rápida y que el protocolo aprobado en junio carece de toda justificación por parte de las autoridades penitenciarias",
+   "fecha": "2026-12-26T12:01:31+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/confirmaron-la-condena-a-10-anos-de-prision-para-stephanie-hockridge-cofundadora-de-blueacorn-por-fraude-con-prestamos-del-covid-19/",
    "titulo": "Confirmaron la condena a 10 años de prisión para Stephanie Hockridge, cofundadora de Blueacorn, por fraude con préstamos del COVID-19",
@@ -41,6 +97,13 @@
    "resumen": "La actriz, ganadora de dos Oscar, compartió la noticia el 25 de diciembre en sus redes sociales junto a una foto con su recién nacido en brazos",
    "fecha": "2026-12-26T10:30:44+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/rio-paraguay-supera-altura-record-profundiza-emergencia-fenomeno-nino_1798278201",
+   "titulo": "El río Paraguay supera altura récord y profundiza la emergencia del fenómeno de El Niño",
+   "resumen": "En Paraguay, la emergencia por los efectos del fenómeno de El Niño sigue agravándose, por lo cual, más de 45 mil familias pasan las fiestas decembrinas en los 210 albergues abiertos hasta el momento para atender la emergencia.",
+   "fecha": "2026-12-26T09:43:21+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/mega-millions-resultados-ganadores-del-25-de-diciembre-de-2026/",
@@ -97,6 +160,13 @@
    "resumen": "Según el reporte preliminar, el fuego se originó al interior de un domicilio particular ubicado en la calle Ayacucho, a poca distancia de la Plaza principal",
    "fecha": "2026-12-26T02:52:49.568867+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/china-advierte-caos-economico-mundial-ley-estadounidense-chips_1798252265",
+   "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+   "resumen": "A última hora del jueves, el presidente de Estados Unidos, Donald Trump, dijo: \"La firmaré\", después de que el Congreso aprobara la legislación a principios de semana.",
+   "fecha": "2026-12-26T02:31:05+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/la-piramide-de-kelsen/?utm_source=rss&utm_medium=rss&utm_campaign=la-piramide-de-kelsen",
@@ -3443,76 +3513,6 @@
    "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El papa León XIV nombró como nuevo obispo auxiliar de la Diócesis de El Alto a monseñor Basilio Mamani Quispe, informó este jueves la Conferencia Episcopal Boliviana (CEB). Según explicó, el anuncio oficial fue transmitido por la Nunciatura Apostólica en Bolivia, encabezada por el Nuncio Apostólico, […] La entrada El papa León XIV designa a Basilio Mamani como obispo auxiliar de El Alto se publicó primero…",
    "fecha": "2026-12-24T12:48:05+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/fofim-desembolsara-bs-14-millones-para-mejorar-la-explotacion-y-produccion-minera-de-la-paz/",
-   "titulo": "Fofim desembolsará Bs 1,4 millones para mejorar la explotación y producción minera de La Paz",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El Fondo de Financiamiento para la Minería (Fofim) desembolsará Bs 1,5 millones a las cooperativas mineras auríferas “Sol de Oro” R.L. y “Upmin” R.L., ubicada en el departamento de La Paz, con la finalidad de mejorar la explotación y producción minera. El director general ejecutivo del […] La entrada Fofim desembolsará Bs 1,4 millones para mejorar la explotación y producción minera de La Paz se publicó…",
-   "fecha": "2026-12-24T12:48:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/rescatan-26-mineros-44-horas-atrapados-mina-sorata",
-   "titulo": "Rescatan a 26 mineros tras 44 horas atrapados en mina de Sorata",
-   "resumen": "Luego de una tarea de bombeo de agua en el yacimiento donde estaban atrapados los 27 mineros en la mina San Lorenzo, en el municipio de Sorata, las fuerzas militares lograron contactarlos y rescatarlos: 26 con vida y uno fallecido. Alrededor de las 19:00, los mineros empezaron a salir del interior. Fueron recibidos con la alegría y hasta lágrimas de parte de sus familiares. Inmediatamente recibieron atención médica para estabilizarlos. “El…",
-   "fecha": "2026-12-24T12:46:08+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/libros-que-cuentan-bolivia-una-alternativa-de-regalo-para-esta-navidad/",
-   "titulo": "Libros que cuentan Bolivia: una alternativa de regalo para esta Navidad",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI).- Una historia sobre los pueblos indígenas, un recorrido por las fiestas populares o la vida de una artista pueden convertirse en un regalo que perdura más allá de la Navidad. Con esa propuesta, la Fundación Cultural del Banco Central de Bolivia (FC-BCB) ofrece más de 500 publicaciones […] La entrada Libros que cuentan Bolivia: una alternativa de regalo para esta Navidad se publicó primero en ABI .",
-   "fecha": "2026-12-24T12:44:46+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/aprehenden-jueza-anez-trafico-influencias-consorcio",
-   "titulo": "Aprehenden a jueza Áñez por tráfico de influencias y consorcio",
-   "resumen": "La jueza Carla Lorena Áñez acudió de forma sorpresiva ayer a las oficinas de la Fiscalía en Santa Cruz, donde fue aprehendida, esta vez por una denuncia de tráfico de influencias y consorcio entre responsables del servicio de justicia. El sábado había sido liberada por el juez Álvaro Gutiérrez en otro proceso vinculado con ciudadanos brasileños relacionados con el crimen organizado, según reporte de Visión 360. En tanto, al juez Gutiérrez le…",
-   "fecha": "2026-12-24T12:42:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/dockweiler-llama-reconciliacion-pide-recuperar-solidaridad-navidad_1798116068",
-   "titulo": "Dockweiler llama a la reconciliación y pide recuperar la solidaridad en Navidad",
-   "resumen": "El alcalde de La Paz participó en una chocolatada con niños y familias que utilizan el albergue de la Terminal de Buses. Invitó a los paceños a expresar su afecto y acercarse a quienes se han distanciado.",
-   "fecha": "2026-12-24T12:41:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/unifranz-evoluciona-redisena-carreras-transforma-manera-formar-profesionales_1798116051",
-   "titulo": "Unifranz evoluciona, rediseña sus carreras y transforma la manera de formar profesionales",
-   "resumen": "La transformación, de alcance nacional, comprende 17 carreras rediseñadas, 29 menciones estratégicas y 96 microcredenciales curriculares",
-   "fecha": "2026-12-24T12:40:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/futbol/cristian-diaz-dirigencia-blooming-manos-obra_1798116031",
-   "titulo": "Cristian Díaz y la dirigencia de Blooming, manos a la obra",
-   "resumen": "El entrenador argentino tendrá libertad para elegir los refuerzos que considere necesarios, aunque trabajará de manera conjunta con la dirigencia y la comisión técnica. Josué Hoyos y Gilbert Álvarez son, hasta el momento, las dos primeras incorporaciones de la academia.",
-   "fecha": "2026-12-24T12:40:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261224/reservas-oro-bolivia-ascienden-24-toneladas-estan-invertidas-exterior",
-   "titulo": "Las reservas de oro de Bolivia ascienden a 24 toneladas y están invertidas en el exterior",
-   "resumen": "Las reservas de oro del Banco Central de Bolivia (BCB) ascienden a 24 toneladas esta gestión y están invertidas en mercados internacionales, principalmente en Estados Unidos, Inglaterra y Canadá, informó ayer su presidente, David Espinoza, en entrevista con Radio Fides. El titular del BCB detalló: “Tenemos nuestras 24 toneladas (de oro), todas en el exterior, todo este capítulo se ha cerrado adecuadamente. (...) Están invertidas en mercados…",
-   "fecha": "2026-12-24T12:40:20+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/chiayog-yogur-kefir-mango-chia-creado-estudiantes-unifranz-merienda-nutritiva/202612240838051000935.html",
-   "titulo": "ChíaYog: el yogur con kéfir, mango y chía creado por estudiantes de Unifranz para una merienda nutritiva",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} La idea surgió al observar que buena parte de los yogures frutados, disponibles en el mercado, se concentran en los sabores y no tanto en lo nutricional.",
-   "fecha": "2026-12-24T12:38:05+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/administracion-tributaria-municipal-gobierno-autonomo-municipal-cochabamba-publica-reglamento-procedimiento-administrativo-registro-designacion-tercero-responsable/202612240830031000933.html",
-   "titulo": "La Administración Tributaria Municipal del Gobierno Autónomo Municipal de Cochabamba publica el Reglamento del Procedimiento Administrativo para el Registro y Designación del Tercero Responsable",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px} La Administración Tributaria Municipal del Gobierno Autónomo Municipal de...",
-   "fecha": "2026-12-24T12:30:03+00:00",
-   "medio": "Opinión"
   }
  ]
 }
