@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T15:40:36.692571+00:00",
+ "actualizado": "2026-12-26T16:43:33.036270+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,125 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-bomberos-controlan-incendio-en-una-vivienda-de-la-calle-ayacucho-sin-heridos-DD25738568",
+   "titulo": "Santa Cruz: Bomberos controlan incendio en una vivienda de la calle Ayacucho sin heridos",
+   "resumen": "El trabajo de emergencia estuvo a cargo de Bomberos de la Policía, del municipio y voluntarios quienes controlaron el fuego. Reporte preliminar señala que fu...",
+   "fecha": "2026-12-26T16:43:33.036270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/gestion-de-riesgo-atiende-tres-emergencias-por-vientos-de-hasta-80-km-h-en-santa-cruz-AD25738910",
+   "titulo": "Gestión de Riesgo atiende tres emergencias por vientos de hasta 80 km/h en Santa Cruz",
+   "resumen": "Las autoridades recomendaron a la población evitar estacionar vehículos o transitar cerca de árboles frondosos y gigantografías",
+   "fecha": "2026-12-26T16:43:33.036270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/un-alcalde-en-peru-fallece-ahogado-en-una-playa-en-navidad-PD25739071",
+   "titulo": "Un alcalde en Perú fallece ahogado en una playa en Navidad",
+   "resumen": "Una corriente marina arrastró al alcalde de Uchumayo cuando se bañaba en la playa Arizona, de la provincia de Islay, en un balneario que no contaba con salva...",
+   "fecha": "2026-12-26T16:43:33.036270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/fue-una-pesadilla-viajo-a-turquia-por-pectorales-y-desperto-con-implantes-femeninos-ID25737942",
+   "titulo": "“Fue una pesadilla”: viajó a Turquía por pectorales y despertó con implantes femeninos",
+   "resumen": "El creador de contenido Reciel Xarson viajó para un aumento pectoral, pero revisó su expediente y encontró que le pusieron prótesis mamarias de 300 ml",
+   "fecha": "2026-12-26T16:43:33.036270+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/bomberos-colapsa-planta-alta-vivienda-incendio-centro-santa-cruz/202612261238171001037.html",
+   "titulo": "Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz",
+   "resumen": "El hecho se registró a las 21.15 del viernes 25 de diciembre, en la calle Ayacucho, a escasas cuadras de la plaza 24 de Septiembre.",
+   "fecha": "2026-12-26T16:38:17+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/hospitales-de-cinco-ciudades-reportan-el-nacimiento-de-18-bebes-durante-la-navidad/",
+   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- Un total de 18 bebés nacieron en establecimientos de salud de cinco ciudades de Bolivia durante las celebraciones de Nochebuena y Navidad. Los nacimientos se registraron en La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro. En La Paz, el Hospital de la Mujer reportó siete nacimientos, tres […] La entrada Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad se publicó primero en…",
+   "fecha": "2026-12-26T16:32:23+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/los-trovadorcitos-piden-ayuda-para-llevar-canastones-y-abrigo-a-adultos-mayores/",
+   "titulo": "Los Trovadorcitos piden ayuda para llevar canastones y abrigo a adultos mayores",
+   "resumen": "La Paz 26 de diciembre de 2026 (ABI).- Los adultos mayores que todavía salen a las calles del centro de La Paz para vender dulces y otros pequeños productos son los destinatarios de una campaña navideña de Los Trovadorcitos. El colectivo busca reunir alimentos, ropa y mantas para entregarles canastones el próximo 6 de enero, […] La entrada Los Trovadorcitos piden ayuda para llevar canastones y abrigo a adultos mayores se publicó primero en ABI .",
+   "fecha": "2026-12-26T16:31:16+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/rescatan-a-un-perezoso-que-se-encontraba-en-una-vivienda-particular-en-santa-cruz/",
+   "titulo": "Rescatan a un perezoso que se encontraba en una vivienda particular en Santa Cruz",
+   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- La Dirección Departamental de Bomberos de Santa Cruz informó este sábado sobre el rescate de un perezoso que se encontraba al interior de una vivienda particular. El animal silvestre fue encontrado en el patio del inmueble, por lo que los bomberos aplicaron los procedimientos correspondientes para ponerlo […] La entrada Rescatan a un perezoso que se encontraba en una vivienda particular en Santa Cruz…",
+   "fecha": "2026-12-26T16:21:53+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/avistan-buque-guerra-eeuu-frente-costa-cuba/202612261217181001035.html",
+   "titulo": "Avistan buque de guerra de EEUU frente a la costa de Cuba",
+   "resumen": "Los pasajeros de un crucero avistaron el buque de guerra de la Marina de EEUU Hershel “Woody” Williams frente a la Costa de Cuba el 24 de diciembre, en medio de temores cada vez mayores en la isla ante una posible acción militar estadounidense.",
+   "fecha": "2026-12-26T16:17:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/uscis-modifica-los-tramites-migratorios-en-eeuu-estos-solicitantes-deberan-presentar-nuevos-formularios/",
+   "titulo": "USCIS modifica los trámites migratorios en EEUU: estos solicitantes deberán presentar nuevos formularios",
+   "resumen": "Las disposiciones entrarán en vigor en distintas fechas del primer mes del año y alcanzarán a inversores extranjeros, residentes permanentes y profesionales del sector legal",
+   "fecha": "2026-12-26T16:10:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/26/mike-waltz-embajador-de-eeuu-ante-la-onu-el-regimen-de-cuba-esta-tambaleante-y-mas-aislado-que-nunca/",
+   "titulo": "Mike Waltz, embajador de EEUU ante la ONU: “El régimen de Cuba está tambaleante y más aislado que nunca”",
+   "resumen": "En medio de las tensiones entre Washington y La Habana, el representante norteamericano ante las Naciones Unidas sostuvo que la propaganda sobre la que se ha sostenido la dictadura durante casi siete décadas “se está desmoronando”",
+   "fecha": "2026-12-26T16:09:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/tres-mujeres-murieron-colapso-viviendas-barrio-san-pedro-esmeraldas/202612261207351001033.html",
+   "titulo": "Ecuador: Tres mujeres murieron por el colapso de viviendas en el barrio San Pedro, en Esmeraldas",
+   "resumen": "En Esmeraldas y Atacames, 17 personas fallecieron el 25 de diciembre a causa de los deslizamientos provocados por las fuertes lluvias.",
+   "fecha": "2026-12-26T16:07:35+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobernador-jp-velasco-envia-ayuda-policias-san-matias-mejorar-condiciones-trabajo_1798300914",
+   "titulo": "Gobernador JP Velasco envía ayuda a policías de San Matías para mejorar sus condiciones de trabajo",
+   "resumen": "El apoyo contempla recursos para alimentación, colchones y mejoras en la infraestructura del módulo policial, ante las condiciones precarias en las que desempeñan sus funciones los uniformados.",
+   "fecha": "2026-12-26T16:02:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/bomberos-colapsa-la-planta-alta-de-una-vivienda-por-un-incendio-en-el-centro-de-santa-cruz/",
+   "titulo": "Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz",
+   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- El director departamental de Bomberos de la Policía en Santa Cruz, Kibert Rioja, informó este sábado que un incendio de magnitud ocasionó el colapso de la planta alta de una vivienda en la zona central de la ciudad de Santa Cruz. El hecho se registró a las […] La entrada Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz se publicó primero en ABI .",
+   "fecha": "2026-12-26T15:59:52+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/56-anos-despues-el-adn-permitio-arrestar-al-presunto-asesino-de-marilee-burt-la-adolescente-hallada-en-1970-en-colorado/",
+   "titulo": "56 años después, el ADN permitió arrestar al presunto asesino de Marilee Burt, la adolescente hallada en 1970 en Colorado",
+   "resumen": "William Paul Lewis quedó detenido el 23 de diciembre. La víctima de 15 había desaparecido tras un partido de básquetbol en las afueras de Denver y su familia esperó más de cinco décadas por justicia",
+   "fecha": "2026-12-26T15:57:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/fiscalia-registra-hecho-feminicidio-alto-suman-mas-90-casos-ano/202612261144311001031.html",
+   "titulo": "Fiscalía registra hecho de feminicidio en El Alto y suman más de 90 casos este año",
+   "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, indicó que el hecho ocurrió el pasado 23 de diciembre y aseguró que las investigaciones continúan para esclarecer las circunstancias de la muerte.",
+   "fecha": "2026-12-26T15:44:31+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/alcalde-municipal-peru-fallece-ahogado-playa-navidad_1798299857",
+   "titulo": "Un alcalde municipal en Perú fallece ahogado en una playa en Navidad",
+   "resumen": "Una corriente marina arrastró al alcalde de Uchumayo cuando se bañaba en la playa Arizona, de la provincia de Islay, en un balneario que no contaba con salvavidas, de acuerdo a un reporte de la Policía Nacional del Perú (PNP).",
+   "fecha": "2026-12-26T15:44:24+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/reportan-un-incendio-en-una-vivienda-en-la-paz-FD25738591",
    "titulo": "Reportan un incendio en una vivienda en La Paz",
@@ -3393,125 +3512,6 @@
    "titulo": "Ministerio de Producción Sostenible estrena plataforma “Trabaja con nosotros” para convocatorias laborales",
    "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Desde este jueves, la ciudadanía podrá acceder a “Trabaja con nosotros”, la nueva plataforma digital del Ministerio de Producción Sostenible, Medio Ambiente y Agua, que permitirá conocer las oportunidades laborales disponibles en esta institución y realizar postulaciones de manera sencilla, sin necesidad de acudir a sus […] La entrada Ministerio de Producción Sostenible estrena plataforma “Trabaja con…",
    "fecha": "2026-12-24T14:58:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/ley-1813-amplia-hasta-junio-de-2027-el-plazo-para-que-contribuyentes-regularicen-sus-deudas-tributarias/",
-   "titulo": "Ley 1813 amplía hasta junio de 2027 el plazo para que contribuyentes regularicen sus deudas tributarias",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El presidente del Estado, Rodrigo Paz, promulgó la Ley 1813 que amplía hasta el 30 de junio de 2027 el plazo para que los contribuyentes puedan regularizar sus deudas tributarias. “Se amplía hasta el 30 de junio de 2027, el plazo para la regularización de las […] La entrada Ley 1813 amplía hasta junio de 2027 el plazo para que contribuyentes regularicen sus deudas tributarias se publicó primero en ABI .",
-   "fecha": "2026-12-24T14:56:30+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/ya-es-navidad-en-el-mundo-kiribati-samoa-y-nueva-zelanda-fueron-los-primeros-en-recibir-el-25-de-diciembre-KB25716059",
-   "titulo": "¡Ya es Navidad en el mundo! Kiribati, Samoa y Nueva Zelanda fueron los primeros en recibir el 25 de diciembre",
-   "resumen": "Kiribati, fue uno de los primeros lugares en dar la bienvenida al 25 de diciembre, debido a su ubicación y el horario más adelantado del mundo",
-   "fecha": "2026-12-24T14:56:23.848196+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-promulga-la-ley-1816-para-elegir-al-fiscal-general-pero-el-legislativo-tiene-vacaciones-BB25715848",
-   "titulo": "Paz promulga la Ley 1816 para elegir al fiscal general, pero el Legislativo tiene vacaciones",
-   "resumen": "El fiscal interino José Armando Urioste juró el cargo el 5 de octubre y, por mandato de la ley, debe cumplir funciones durante 90 días, es decir, hasta el 3 ...",
-   "fecha": "2026-12-24T14:56:23.848196+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/mi-tren-metropolitano-anuncia-horarios-especiales-de-atencion-para-este-feriado-de-navidad-BB25715598",
-   "titulo": "Mi Tren Metropolitano anuncia horarios especiales de atención para este feriado de Navidad",
-   "resumen": "Las salidas en las líneas Verde y Roja se realizarán cada 30 minutos a partir del mediodía, operando hasta las 20:00 y 19:02 respectivamente",
-   "fecha": "2026-12-24T14:56:23.848196+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-promulga-la-ley-para-elegir-al-fiscal-general-del-estado-y-que-amplia-el-interinato-de-armando-urioste/?utm_source=rss&utm_medium=rss&utm_campaign=paz-promulga-la-ley-para-elegir-al-fiscal-general-del-estado-y-que-amplia-el-interinato-de-armando-urioste",
-   "titulo": "Paz promulga la Ley para elegir al Fiscal General del Estado y que amplía el interinato de Armando Urioste",
-   "resumen": "El presidente del Estado, Rodrigo Paz, promulgó la “Ley para la Selección y Designación de la o el Fiscal General del Estado” que también amplía el interinato del fiscal interino,… The post Paz promulga la Ley para elegir al Fiscal General del Estado y que amplía el interinato de Armando Urioste first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T14:52:47+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/estos-siete-estados-de-eeuu-podrian-tener-una-navidad-blanca-se-esperan-nevadas-y-bajas-temperaturas/",
-   "titulo": "Estos siete estados de EEUU podrían tener una Navidad blanca: se esperan nevadas y bajas temperaturas",
-   "resumen": "La NOAA y el Servicio Meteorológico Nacional identificaron zonas del Medio Oeste, los Grandes Lagos y las cordilleras del oeste con condiciones favorables para conservar nieve acumulada durante el 25 de diciembre",
-   "fecha": "2026-12-24T14:45:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-promulga-ley-seleccion-designacion-fiscal-general-estado/202612241045381000949.html",
-   "titulo": "Paz promulga ley para la selección y designación del Fiscal General del Estado",
-   "resumen": "Una vez concluida la etapa legislativa, el presidente Rodrigo Paz promulgó el miércoles la “Ley para la Selección y Designación de la o el Fiscal General del Estado”, que establece una serie de etapas y procedimientos para elegir a la...",
-   "fecha": "2026-12-24T14:45:38+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/navidad-en-miami-los-7-mejores-espectaculos-de-luces-para-ver-antes-de-fin-de-ano/",
-   "titulo": "Navidad en Miami: los 7 mejores espectáculos de luces para ver antes de fin de año",
-   "resumen": "Desde Coral Gables hasta Pinecrest, el condado despliega una agenda de iluminaciones, desfiles y actividades familiares para toda la temporada",
-   "fecha": "2026-12-24T14:44:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/nueva-jersey-declara-el-estado-de-emergencia-por-un-fuerte-temporal-navideno/",
-   "titulo": "Nueva Jersey declara el estado de emergencia por un fuerte temporal navideño",
-   "resumen": "La gobernadora Mikie Sherrill activó la medida ante lluvias torrenciales, ráfagas de hasta 80 km/h e inundaciones costeras que afectan a millones de personas desde Delaware hasta Maine",
-   "fecha": "2026-12-24T14:43:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-inundaciones-aislan-comunidades-norte-defensa-prioriza-evacuacion-mujeres-ninos_1798123341",
-   "titulo": "La Paz: Inundaciones aíslan comunidades en el norte y Defensa prioriza la evacuación de mujeres y niños",
-   "resumen": "Los municipios de Tipuani, Mapiri y Sorata siguen afectados por el colapso de puentes y las dificultades de acceso. El Gobierno anunció que se atenderá primero a personas enfermas y familias que necesitan salir de las zonas damnificadas.",
-   "fecha": "2026-12-24T14:42:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/en-cochabamba-entregan-predios-municipales-para-el-centro-de-adiestramiento-de-canes-de-la-policia/",
-   "titulo": "En Cochabamba, entregan predios municipales para el centro de adiestramiento de canes de la Policía",
-   "resumen": "Cochabamba, 24 de diciembre de 2026 (ABI). – El alcalde de Cochabamba, Manfred Reyes Villa, entregó este jueves a la Policía Boliviana un predio municipal, en calidad de comodato, para el funcionamiento del Centro de Adiestramiento de Canes. “Siempre he estado ayudando y coadyuvando con la Policía, desde antes, dándoles las mejores condiciones y, sobre […] La entrada En Cochabamba, entregan predios municipales para el centro de adiestramiento de…",
-   "fecha": "2026-12-24T14:39:43+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-parada-de-trafico-en-miami-beach-destapo-712-cheques-falsos-por-casi-usd-1-millon/",
-   "titulo": "Una parada de tráfico en Miami Beach destapó 712 cheques falsos por casi USD 1 millón",
-   "resumen": "Dos mujeres quedaron detenidas tras un operativo que también permitió incautar armas, tarjetas presuntamente robadas y documentos de identidad falsificados",
-   "fecha": "2026-12-24T14:38:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/mercados-terminal-bimodal-reportan-alta-afluencia-plena-vispera-navidad_1798122968",
-   "titulo": "Mercados y la terminal Bimodal reportan alta afluencia en plena víspera de Navidad",
-   "resumen": "La atención en la Bimodal será hasta las 22:00, mientras que desde Ferroviaria Oriental informaron que suspenderán el servicio hasta el domingo, 27 de diciembre, tanto en los recorridos de ida como de vuelta",
-   "fecha": "2026-12-24T14:36:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/las-acciones-de-los-familiares-no-son-acciones-del-gobierno-aramayo-asegura-que-existe-respeto-a-la-libertad-de-prensa/?utm_source=rss&utm_medium=rss&utm_campaign=las-acciones-de-los-familiares-no-son-acciones-del-gobierno-aramayo-asegura-que-existe-respeto-a-la-libertad-de-prensa",
-   "titulo": "“Las acciones de los familiares no son acciones del Gobierno”: Aramayo asegura que existe respeto a la libertad de prensa",
-   "resumen": "El ministro de la Presidencia, Fernando Aramayo, señaló que la acción judicial en contra de tres medios de comunicación fue realizada por un “particular” e independientemente de que se haya… The post “Las acciones de los familiares no son acciones del Gobierno”: Aramayo asegura que existe respeto a la libertad de prensa first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T14:34:08+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-agente-de-policia-de-texas-fue-condenado-a-10-anos-de-libertad-condicional-por-un-choque-que-mato-a-dos-hermanos-pequenos/",
-   "titulo": "Un agente de policía de Texas fue condenado a 10 años de libertad condicional por un choque que mató a dos hermanos pequeños",
-   "resumen": "El oficial Michael Hightower recibió la sentencia sin encarcelamiento y una multa de USD 10.000 por el siniestro que causó en octubre de 2025 en Baytown",
-   "fecha": "2026-12-24T14:32:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/24/google-tiktok-y-meta-demandaron-a-california-por-prohibir-el-feed-personalizado-a-menores-de-16-anos/",
-   "titulo": "Google, TikTok y Meta demandaron a California por prohibir el feed personalizado a menores de 16 años",
-   "resumen": "Un juez federal escuchó a las empresas el 17 de diciembre y no resolvió; la norma prevé multas de hasta USD 50.000 por menor afectado",
-   "fecha": "2026-12-24T14:29:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/de-la-cuspide-del-mundo-al-cerro-que-se-hunde-un-libro-interpela-la-realidad-de-potosi/",
-   "titulo": "De la cúspide del mundo al cerro que se hunde: un libro interpela la realidad de Potosí",
-   "resumen": "Potosí, 24 de diciembre de 2026 (ABI).- Una mujer palliri que trabaja en las minas, niños y adolescentes que ingresan a los socavones, problemas de abastecimiento de agua y una ciudad que contrasta su riqueza histórica con las dificultades de sus habitantes forman parte de las reflexiones de un grupo de estudiantes de Sociología de […] La entrada De la cúspide del mundo al cerro que se hunde: un libro interpela la realidad de Potosí se publicó…",
-   "fecha": "2026-12-24T14:12:27+00:00",
    "medio": "ABI"
   }
  ]
