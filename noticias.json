@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T21:40:13.102612+00:00",
+ "actualizado": "2026-12-26T22:41:27.623045+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,116 @@
  },
  "noticias": [
   {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-26T22:41:27.623045+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/riadas-en-el-norte-paceno-y-13-muertos-por-ola-de-calor-en-tarija-paz-compromete-mas-ayuda-GE25743014",
+   "titulo": "Riadas en el norte paceño y 13 muertos por ola de calor en Tarija: Paz compromete más ayuda",
+   "resumen": "El mandatario aseguró que la declaratoria de desastre permitirá movilizar más ayuda, que Defensa permanece en la zona y que continúa la búsqueda del niño de ...",
+   "fecha": "2026-12-26T22:41:27.623045+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/ola-de-calor-deja-13-muertos-en-bermejo-y-villa-montes-confirma-el-sedes-de-tarija-NE25742258",
+   "titulo": "Ola de calor deja 13 muertos en Bermejo y Villa Montes, confirma el Sedes de Tarija",
+   "resumen": "La directora del Sedes, Sara Cuevas, informó que ocho decesos se registraron en Bermejo y cinco en Villa Montes por complicaciones atribuidas a las altas tem...",
+   "fecha": "2026-12-26T22:41:27.623045+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/imitador-boliviano-de-enrique-iglesias-conquista-al-jurado-de-yo-soy-en-peru-OE25742048",
+   "titulo": "Imitador boliviano de Enrique Iglesias conquista al jurado de “Yo soy” en Perú",
+   "resumen": "El imitador relató que viajó tres días en flota para audicionar tras su paso por Yo Me Llamo Bolivia (Unitel)",
+   "fecha": "2026-12-26T22:41:27.623045+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-familia-el-lugar-al-que-siempre-podemos-volver-PI25690861",
+   "titulo": "La familia: el lugar al que siempre podemos volver",
+   "resumen": "",
+   "fecha": "2026-12-26T22:41:27.623045+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/lebron-y-bronny-james-protagonizan-el-primer-duelo-padre-hijo-en-la-historia-de-la-nba-JE25742685",
+   "titulo": "LeBron y Bronny James protagonizan el primer duelo padre-hijo en la historia de la NBA",
+   "resumen": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA, cuando ambos coincidieron brevemente en la pista en el último cuarto del partido entre Los Angeles Lakers y los Philadelphia 76ers. Bronny saltó a la pista con el part...",
+   "fecha": "2026-12-26T22:41:27.623045+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/city-sobrevive-error-donnarumma-conquista-newcastle_1798324155",
+   "titulo": "El City sobrevive al error de Donnarumma y conquista Newcastle",
+   "resumen": "El Manchester City venció 1-2 al Newcastle en St. James' Park gracias a un gol decisivo de Jeremy Doku, reaccionó al error de Donnarumma y sumó tres puntos clave para mantenerse en la pelea por el liderato de la Premier League.",
+   "fecha": "2026-12-26T22:29:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/lluvia-llego-villa-montes-dio-respiro-poblacion-soporto-44-c_1798323981",
+   "titulo": "La lluvia llegó a Villa Montes y dio un respiro a la población que soportó más de 44 °C",
+   "resumen": "La población chaqueña soportó una semana de temperaturas extremas y sensaciones térmicas superiores a los 47 °C. Las precipitaciones comenzaron este sábado, después de fuertes vientos.",
+   "fecha": "2026-12-26T22:26:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-faa-propone-proteger-de-divulgacion-publica-los-riesgos-que-las-aerolineas-informan-voluntariamente/",
+   "titulo": "La FAA propone proteger de divulgación pública los riesgos que las aerolíneas informan voluntariamente",
+   "resumen": "La iniciativa abarcaría reportes sobre incidentes, auditorías y controles operativos, aunque excluiría posibles delitos, abuso de sustancias y falsificaciones deliberadas",
+   "fecha": "2026-12-26T22:22:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/encuentran-soldado-que-habia-sido-reportado-como-desaparecido-pando/202612261806211001060.html",
+   "titulo": "Encuentran al soldado que había sido reportado como desaparecido en Pando",
+   "resumen": "El joven presta servicio en el Batallón de Ingeniería VI “Riosinho”. Según el reporte de desaparición, había sido visto por última vez el domingo 20 de diciembre, después de retirarse de manera arbitraria de su puesto militar, supuestamente para recoger hojas de motacú.",
+   "fecha": "2026-12-26T22:06:21+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/revilla-declara-estado-desastre-departamental-paz-inundaciones/202612261800011001058.html",
+   "titulo": "Revilla declara estado de desastre departamental en La Paz tras las inundaciones",
+   "resumen": "La autoridad informó que los municipios más afectados son Inquisivi, Mapiri, Tipuani, Guanay, La Asunta, Irupana y Sorata, donde numerosas familias perdieron sus cultivos y viviendas a consecuencia de las precipitaciones.",
+   "fecha": "2026-12-26T22:00:01+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/liverpool-estrella-hull-deja-escapar-dos-puntos-boxing-day_1798321715",
+   "titulo": "El Liverpool se estrella en Hull y deja escapar dos puntos en el Boxing Day",
+   "resumen": "El Liverpool dejó escapar dos puntos ante el Hull (1-1) pese al recital de Rio Ngumoha y al gol de Alexis Mac Allister. John Egan castigó un desajuste defensivo de los ‘reds’, que desperdiciaron numerosas ocasiones y se alejaron de su objetivo de presionar al Arsenal.",
+   "fecha": "2026-12-26T21:48:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/anh-activa-controles-pais-ypfb-promete-gasolina-feriado-largo_1798321314",
+   "titulo": "ANH activa controles en el país y YPFB promete gasolina para el feriado largo",
+   "resumen": "La estatal programó más de 2,8 millones de litros de gasolina para Santa Cruz durante la jornada de Navidad y un volumen similar para el sábado. El ente regulador reforzó la fiscalización en los nueve departamentos para evitar interrupciones y especulación.",
+   "fecha": "2026-12-26T21:41:54+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/santa-cruz-difunden-nuevo-video-del-conductor-que-escapo-de-la-policia-y-esquivo-a-un-jeep-BE25740980",
    "titulo": "Santa Cruz: difunden nuevo video del conductor que escapó de la Policía y esquivó a un jeep",
    "resumen": "De acuerdo con el relato de un testigo, el implicado conducía en aparente estado de ebriedad.",
    "fecha": "2026-12-26T21:40:13.102612+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/preve-lluvias-tormentas-electricas-tarija-santa-cruz-chuquisaca-dias-intenso-calor_1798321061",
+   "titulo": "Se prevé lluvias y tormentas eléctricas en Tarija, Santa Cruz y Chuquisaca tras días de intenso calor",
+   "resumen": "Este sábado se espera la llegada de lluvias y tormentas eléctricas en Tarija y Santa Cruz, departamentos que soportaron jornadas de intenso calor, especialmente en el Chaco tarijeño. Chuquisaca también está bajo alerta meteorológica.",
+   "fecha": "2026-12-26T21:37:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-declara-estado-desastre-hay-casi-2-000-familias-afectadas-lluvias-inundaciones_1798320344",
+   "titulo": "La Paz se declara en estado de desastre: hay casi 2.000 familias afectadas por las lluvias e inundaciones",
+   "resumen": "La medida fue anunciada por el gobernador Luis Revilla este sábado, tras confirmarse nueve fallecidos y cerca de 2.000 familias damnificadas. Siete municipios enfrentan las consecuencias de las intensas precipitaciones y los desbordes de ríos.",
+   "fecha": "2026-12-26T21:25:44+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/seguridad/encuentran-al-soldado-que-hab%C3%ADa-sido-reportado-como-desaparecido-en-pando",
@@ -3408,111 +3513,6 @@
    "resumen": "El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV) de El Alto, Wilson Méndez, informó que este miércoles 23 de diciembre se realizó el levantamiento legal del cadáver de una mujer que fue encontrada sin vida en la vía pública, con la cabeza cubierta por una bolsa de yute. \"El día de ayer, personal de la FELCV llegó a realizar el levantamiento legal del cadáver de sexo femenino. (...) Estaba envuelta toda la cabeza con una…",
    "fecha": "2026-12-24T18:35:01+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/wall-street-completa-su-segunda-semana-de-alzas-impulsada-por-las-tecnologicas-y-la-tregua-comercial/",
-   "titulo": "Wall Street completó su segunda semana con ganancias por el impulso de las tecnológicas y la tregua comercial",
-   "resumen": "Los principales índices estadounidenses avanzaron en una jornada acortada por Nochebuena, con el Dow Jones en 50.538,62 puntos y los mercados cerrados el viernes por el feriado navideño en Estados Unidos",
-   "fecha": "2026-12-24T18:34:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/habilitan-atencion-20-00-extender-permisos-viaje-feriados-fin-ano_1798137214",
-   "titulo": "Permisos de viaje para menores: estos son los horarios de atención en Navidad y Año Nuevo",
-   "resumen": "En Santa Cruz de la Sierra, Personal de la Defensoría atenderá con este servicio en su oficina central ubicada en la zona del Zoológico y los dos puntos instalados al interior de la terminal Bimodal.",
-   "fecha": "2026-12-24T18:33:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261224/wilstermann-logra-victoria-legal-pochi-chavez-podra-habilitar",
-   "titulo": "Wilstermann logra una victoria legal ante \"Pochi\" Chávez y podrá habilitar",
-   "resumen": "El Club Wilstermann 360 logró una victoria legal en el proceso iniciado por Cristian “Pochi” Chávez y recibió la notificación oficial de la FIFA confirmando el cierre jurídico del caso y descartando sanciones para el Rojo. Con este fallo, Wilstermann queda completamente libre de bloqueos en el sistema COMET y se encuentra plenamente habilitado para inscribir nuevos jugadores de cara a la temporada 2027. Por ello, además, ha intensificado la…",
-   "fecha": "2026-12-24T18:18:45+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/rio-janeiro-arde-plena-navidad-ola-calor-cinco-grados-alta-normal_1798136041",
-   "titulo": "Río de Janeiro 'arde' en plena Navidad con ola de calor cinco grados más alta de lo normal",
-   "resumen": "Más de 106 millones de brasileños permanecen bajo alerta roja por temperaturas extremas que podrían superar los 40 °C hasta fin de año. En Río de Janeiro, el calor ya comienza a saturar los servicios de salud y obligó a habilitar espacios públicos para refrescarse.",
-   "fecha": "2026-12-24T18:15:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/zona-minera-del-norte-paceno-es-riesgosa-exminero-presume-que-sorata",
-   "titulo": "Zona minera del norte paceño es riesgosa, exminero presume que en Sorata no hubo vías de escape",
-   "resumen": "El exsecretario de la Central Obrera Boliviana (COB), Jaime Solares, afirmó que las zonas mineras del norte de La Paz, como Mapiri, Tipuani, Guanay y Sorata, siempre representaron un riesgo para los trabajadores. Además, presume que la mina San Lorenzo, ubicada en Luriacani, no contaba con vías de escape o rutas de salvataje ante una emergencia como la riada que dejó atrapados a 26 mineros.",
-   "fecha": "2026-12-24T18:05:03+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/espectaculares-imagenes-ultima-superluna-2026-ilumino-cielo-nocturno-todo-mundo_1798134763",
-   "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-   "resumen": "La luna llena de diciembre, también conocida como la Luna Fría, alcanzó su máxima plenitud en la madrugada del jueves en Reino Unido.",
-   "fecha": "2026-12-24T17:52:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/nvidia-ahorro-usd-4200-millones-en-impuestos-y-el-senado-le-exige-que-explique-si-ese-dinero-vino-de-ventas-ilegales/",
-   "titulo": "Nvidia ahorró USD 4.200 millones en impuestos y el Senado le exige que explique si ese dinero vino de ventas ilegales",
-   "resumen": "Un senador demócrata le dio hasta el 15 de enero a Jensen Huang para responder si la deducción impositiva abarcó operaciones con una firma señalada por desviar chips a China",
-   "fecha": "2026-12-24T17:49:14+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/aprehenden-cinco-personas-implicadas-robo-89-sacos-mineral-potosi",
-   "titulo": "Aprehenden a cinco personas implicadas en el robo de 89 sacos de mineral en Potosí",
-   "resumen": "Un total de cinco personas fueron aprehendidas en pasadas horas tras ser implicadas en el robo de cinco sacos de mineral, presuntamente plata, suscitado en instalaciones de la Empresa Minera Argenta de Potosí. Luego de conocer la denuncia, las labores de seguimiento de la Policía lograron establecer, mediante la verificación de registros audiovisuales de seguridad la ubicación de una vagoneta presuntamente vinculado con el caso.",
-   "fecha": "2026-12-24T17:49:02+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/anez-enfrenta-audiencia-cautelar-ante-el-mismo-juez-que-envio-a-gutierrez-a-la-carcel-BB25717767",
-   "titulo": "Áñez enfrenta audiencia cautelar ante el mismo juez que envió a Gutiérrez a la cárcel",
-   "resumen": "La autoridad jurisdiccional es investigada por los presuntos delitos de consorcio judicial y tráfico de influencias",
-   "fecha": "2026-12-24T17:48:02.390421+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/real-oruro-confia-en-julio-cesar-baldivieso-para-mejorar-su-campana-en-2027-DB25717554",
-   "titulo": "Real Oruro confía en Julio César Baldivieso para mejorar su campaña en 2027",
-   "resumen": "Julio César Baldivieso es el nuevo entrenador de Real Oruro. Así lo confirmó Richard Vásquez, presidente de la institución, quien señaló que se armará un plantel para que compita por un cupo internacional para 2027 y así mejorar lo hecho en esta temporada, que quedó entre los últimos lugares de la t...",
-   "fecha": "2026-12-24T17:48:02.390421+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/por-que-escalo-tanto-el-conflicto-entre-estados-unidos-y-cuba-que-escenarios-se-abren-si-trump-cumple-sus-amenazas/",
-   "titulo": "Por qué escaló tanto el conflicto entre Estados Unidos y Cuba: qué escenarios se abren si Trump cumple sus amenazas",
-   "resumen": "Bloqueo de combustible, sanciones ampliadas, maniobras navales cerca de La Habana y una retórica presidencial cada vez más agresiva. Qué hay detrás de la presión de Washington, cómo respondió el gobierno de Díaz-Canel y cuáles son los riesgos de una acción militar",
-   "fecha": "2026-12-24T17:43:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/rescate-26-mineros-9-comunidades-sorata-piden-reconstruir-puentes-caminos_1798133928",
-   "titulo": "Tras el rescate de 26 mineros, 9 comunidades de Sorata piden reconstruir puentes y caminos",
-   "resumen": "La emergencia por las riadas en el norte de La Paz no termina con el rescate de los 26 mineros que permanecieron atrapados en una mina de Sorata, ahora, nueve comunidades esperan una respuesta para recuperar los puentes, caminos y viviendas afectados por las inundaciones, además de recibir asistencia para las familias damnificadas.",
-   "fecha": "2026-12-24T17:38:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/el-alto-y-tarija-registraron-r%C3%A9cord-de-temperatura-alta-este-mes",
-   "titulo": "El Alto y Tarija registraron récord de temperatura alta este mes",
-   "resumen": "El Alto y Tarija registraron temperaturas máximas históricas este mes, al igual que la localidad de Tarapaya, en Potosí, debido al ascenso de temperaturas que se presenta desde hace dos semanas en gran parte del territorio nacional, informó Jaime Llanque, pronosticador del Servicio Nacional de Meteorología e Hidrología (Senamhi). Según el especialista, El Alto alcanzó los 22,7 grados centígrados el día 13, superando su anterior registro de…",
-   "fecha": "2026-12-24T17:25:56+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/la-defensoria-rechaza-fallo-judicial-contra-medios-y-pide-a-la-prensa-difundir-informacion-sin-temor-a-represalias/?utm_source=rss&utm_medium=rss&utm_campaign=la-defensoria-rechaza-fallo-judicial-contra-medios-y-pide-a-la-prensa-difundir-informacion-sin-temor-a-represalias",
-   "titulo": "La Defensoría rechaza fallo judicial contra medios y pide a la prensa “difundir información sin temor a represalias”",
-   "resumen": "A través de un comunicado, la Defensoría del Pueblo expresó su rechazo al fallo de la Sala Constitucional Segunda del Tribunal Departamental de Justicia de Santa Cruz en contra de… The post La Defensoría rechaza fallo judicial contra medios y pide a la prensa “difundir información sin temor a represalias” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T17:23:30+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/ohio-ratifico-la-pena-de-muerte-a-un-hombre-por-matar-a-su-esposa-y-a-tres-familiares-en-2019/",
-   "titulo": "Ohio ratificó la pena de muerte a un hombre por matar a su esposa y a tres familiares en 2019",
-   "resumen": "Unos siete jueces desestimaron los 24 planteos de la defensa de Gurpreet Singh, aunque el gobernador Mike DeWine indicó que no habrá ejecuciones mientras la Legislatura no adopte otro método",
-   "fecha": "2026-12-24T17:21:52+00:00",
-   "medio": "Infobae"
   }
  ]
 }
