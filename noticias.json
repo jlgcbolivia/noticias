@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T22:41:27.623045+00:00",
+ "actualizado": "2026-12-26T23:38:49.906775+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,55 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/riadas-en-el-norte-paceno-y-13-muertos-por-ola-de-calor-en-tarija-paz-compromete-mas-ayuda-ante-el-supernino-GE25743014",
+   "titulo": "Riadas en el norte paceño y 13 muertos por ola de calor en Tarija: Paz compromete más ayuda ante el “superniño”",
+   "resumen": "El mandatario aseguró que la declaratoria de desastre permitirá movilizar más ayuda, que Defensa permanece en la zona y que continúa la búsqueda del niño de ...",
+   "fecha": "2026-12-26T23:38:49.906775+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/fuerte-lluvia-sorprende-a-camiri-y-convierte-calles-en-rios-tras-dias-de-intenso-calor-KE25743458",
+   "titulo": "Fuerte lluvia sorprende a Camiri y convierte calles en ríos tras días de intenso calor",
+   "resumen": "La intensa precipitación formó corrientes en calles y avenidas y dificultó la circulación, luego de varios días de altas temperaturas en el Chaco cruceño",
+   "fecha": "2026-12-26T23:38:49.906775+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/anh-despliega-operativo-nacional-para-verificar-el-abastecimiento-de-combustibles-durante-las-fiestas-de-fin-de-ano-CE25742550",
+   "titulo": "ANH despliega operativo nacional para verificar el abastecimiento de combustibles durante las fiestas de fin de año",
+   "resumen": "Este operativo se realiza en los nueve departamentos del país para verificar el cumplimiento al instructivo emitido por la ANH para tener los volúmenes de de...",
+   "fecha": "2026-12-26T23:38:49.906775+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/ejercito-de-eeuu-reposiciona-aviones-cisterna-en-florida-cerca-de-cuba-EE25743326",
+   "titulo": "Ejército de EEUU reposiciona aviones cisterna en Florida, cerca de Cuba",
+   "resumen": "Las aeronaves aterrizaron en la base aérea de MacDill, en Tampa, y en el aeropuerto Cecil, en Jacksonville",
+   "fecha": "2026-12-26T23:38:49.906775+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/dorny-romero-dice-adios-a-bolivar-y-se-convierte-en-la-cuarta-baja-del-club-GE25743151",
+   "titulo": "Dorny Romero dice adiós a Bolívar y se convierte en la cuarta baja del club",
+   "resumen": "Dorny Romero, delantero dominicano, cerró su etapa con Bolívar y en los próximos días oficializará dónde continuará su carrera deportiva. Romero se convirtió en la cuarta baja confirmada del club paceño. El representante del caribeño, Silvio Fontana, confirmó la salida del delantero, quien cumplió s...",
+   "fecha": "2026-12-26T23:38:49.906775+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/vamos-dejarlas-solas-presidente-paz-expresa-solidaridad-familias-afectadas-riadas-paz-lamenta-13-fallecidos-bermejo-villa-montes/202612261916341001062.html",
+   "titulo": "No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por riadas en La Paz y lamenta 13 fallecidos en Bermejo y Villa Montes",
+   "resumen": "A través de una publicación en su cuenta oficial de la red social X, el mandatario afirmó que las familias afectadas por las inundaciones no serán abandonadas y señaló que la declaratoria de desastre departamental permitirá movilizar mayor asistencia para atender la emergencia.",
+   "fecha": "2026-12-26T23:16:34+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/norte-paz-agua-tarija-golpeada-calor-dijo-rodrigo-paz-respecto_1798325857",
+   "titulo": "El norte de La Paz bajo el agua y Tarija golpeada por el calor: ¿qué dijo Rodrigo Paz al respecto?",
+   "resumen": "Mientras en el sur del país 13 personas fallecieron en medio de las temperaturas extremas, en el norte de La Paz las lluvias y riadas dejaron familias damnificadas y comunidades inundadas. El presidente Rodrigo Paz se pronunció sobre ambas situaciones.",
+   "fecha": "2026-12-26T22:57:37+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -57,6 +106,27 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/pais/temporal-avanza-santa-cruz-camiri-registra-lluvias-bermejo-suspende-paso-fronterizo_1798324798",
+   "titulo": "El temporal avanza hacia Santa Cruz: Camiri registra lluvias y Bermejo suspende el paso fronterizo",
+   "resumen": "La crecida del río Bermejo interrumpió el transporte por chalanas hacia Argentina. El Senamhi mantiene alertas por lluvias, tormentas eléctricas y posibles desbordes en varias regiones del país.",
+   "fecha": "2026-12-26T22:39:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/no-vamos-a-dejarlas-solas-presidente-paz-expresa-solidaridad-con-familias-afectadas-por-riadas-en-la-paz-y-lamenta-13-fallecidos-en-bermejo-y-villa-montes/",
+   "titulo": "No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por riadas en La Paz y lamenta 13 fallecidos en Bermejo y Villa Montes",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El presidente del Estado, Rodrigo Paz Pereira, expresó este sábado su solidaridad con las familias afectadas por las riadas en el norte del departamento de La Paz y aseguró que el Gobierno moviliza ayuda humanitaria para atender a las comunidades damnificadas. Asimismo, expresó sus condolencias por la […] La entrada No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por…",
+   "fecha": "2026-12-26T22:38:21+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261226/encuentran-al-soldado-que-habia-sido-reportado-como-desaparecido-pando",
+   "titulo": "Encuentran al soldado que había sido reportado como desaparecido en Pando",
+   "resumen": "El conscripto de 18 años que había sido reportado como desaparecido en Pando fue encontrado con vida en inmediaciones del barrio Avaroa, en la ciudad de Cobija, informó el comandante departamental de la Policía, Pavel Laguna. El joven presta servicio en el Batallón de Ingeniería VI \"Riosinho\". Según el reporte de desaparición, había sido visto por última vez el domingo 20 de diciembre, después de retirarse de manera arbitraria de su puesto…",
+   "fecha": "2026-12-26T22:29:57+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/city-sobrevive-error-donnarumma-conquista-newcastle_1798324155",
    "titulo": "El City sobrevive al error de Donnarumma y conquista Newcastle",
    "resumen": "El Manchester City venció 1-2 al Newcastle en St. James' Park gracias a un gol decisivo de Jeremy Doku, reaccionó al error de Donnarumma y sumó tres puntos clave para mantenerse en la pelea por el liderato de la Premier League.",
@@ -76,6 +146,13 @@
    "resumen": "La iniciativa abarcaría reportes sobre incidentes, auditorías y controles operativos, aunque excluiría posibles delitos, abuso de sustancias y falsificaciones deliberadas",
    "fecha": "2026-12-26T22:22:47+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/buque-guerra-ee-uu-visto-frente-costas-cuba-medio-tensiones-mensajes-trump-gobierno-comunista-isla_1798323483",
+   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones y mensajes de Trump sobre el gobierno comunista de la isla",
+   "resumen": "Imágenes de video del barco USS Hershel \"Woody\" Williams fueron registradas el jueves por pasajeros de un crucero a 12 kilómetros de Playa Covarrubias, a unas 10 horas en auto de la capital cubana.",
+   "fecha": "2026-12-26T22:18:03+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/encuentran-soldado-que-habia-sido-reportado-como-desaparecido-pando/202612261806211001060.html",
@@ -365,6 +442,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261226/tarija-suman-13-muertes-medio-intenso-calor-ocho-ocurrieron-sensacion",
+   "titulo": "Tarija: Suman 13 muertes en medio de intenso calor; ocho ocurrieron con una sensación térmica de 56 °C",
+   "resumen": "En Tarija, la intensa ola de calor dejó al menos 13 muertes en los municipios de Bermejo y Villa Montes. Más de la mitad de los fallecimientos ocurrieron en Navidad, cuando la sensación térmica en la zona fronteriza llegó a 56°C. De acuerdo al reporte de El País, ocho muertes ocurrieron en Bermejo, y otros cinco en Villa Montes. Según el responsable de la Red de Salud, cuatro de los fallecidos eran bebedores consuetudinarios, otros cuatro…",
+   "fecha": "2026-12-26T18:58:14+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/autoridades-analizan-declarar-desastre-departamental-tras-lluvias-riadas-y-emergencia-en-el-norte-paceno-GD25739539",
    "titulo": "Autoridades analizan declarar desastre departamental tras lluvias, riadas y emergencia en el norte paceño",
    "resumen": "La Gobernación paceña se reúne con el Gobierno para gestionar recursos y fondos. En Sorata se reportan al menos ocho fallecidos y aún hay desaparecidos",
@@ -405,6 +489,13 @@
    "resumen": "Tras el operativo, procedieron a la destrucción e incineración de las fábricas, además de las sustancias químicas y sólidas halladas en el lugar",
    "fecha": "2026-12-26T18:49:15+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/farandula/20261226/baja-telon-final-2026-estrellas-del-cine-musica-que-nos-dejaron-este",
+   "titulo": "Baja telón final de 2026: las estrellas del cine y la música que nos dejaron este 2026",
+   "resumen": "El año 2026 quedará marcado en la historia del entretenimiento como el cierre de una era. A lo largo de doce meses, los escenarios, las pantallas de cine y los estudios de grabación despidieron a leyendas centenarias, íconos de la cultura pop y voces irrepetibles que moldearon la memoria colectiva de varias generaciones. A continuación, un recorrido cronológico, mes a mes, por las figuras más emblemáticas de la actuación y la música que…",
+   "fecha": "2026-12-26T18:31:55+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/bomberos-rescatan-perezoso-aparecio-patio-vivienda-santa-cruz_1798309490",
@@ -461,6 +552,13 @@
    "resumen": "El ataque ocurrió durante la mañana del sábado en un complejo residencial de St. Petersburg. Otros dos menores y el presunto agresor fueron trasladados a centros médicos con lesiones graves",
    "fecha": "2026-12-26T17:55:53+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261226/tragedia-norte-ecuador-17-personas-mueren-deslizamientos-tierra-fuertes",
+   "titulo": "Tragedia en el norte de Ecuador: 17 personas mueren por deslizamientos de tierra tras las fuertes lluvias",
+   "resumen": "Al menos 17 personas fallecieron por los deslizamientos de tierra provocados por las fuertes lluvias en la provincia costera de Esmeraldas, en el norte de Ecuador, según confirmó el ministro de Infraestructura, Roberto Luque, en medio de una emergencia que también ha dejado inundaciones, daños en viviendas y afectaciones a la infraestructura vial y los servicios básicos. Las víctimas se registraron en las ciudades de Esmeraldas y Atacames.",
+   "fecha": "2026-12-26T17:48:36+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://oxigeno.bo/revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz",
@@ -1627,7 +1725,7 @@
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusaron-a-tres-hombres-de-filadelfia-de-robar-mas-de-usd-600000-a-ancianos-haciendose-pasar-por-su-banco/",
    "titulo": "Acusaron a tres hombres de Filadelfia de robar más de USD 600.000 a ancianos haciéndose pasar por su banco",
-   "resumen": "La investigación sostiene que los imputados se hicieron pasar por bancos y empresas de servicios públicos para obtener tarjetas de débito de residentes de Filadelfia de entre 70 y 80 años",
+   "resumen": "La investigación detalla una maniobra que usaba datos personales para contactar a las víctimas, obtener sus claves y retirar dinero antes de que advirtieran el fraude",
    "fecha": "2026-12-25T20:41:13+00:00",
    "medio": "Infobae"
   },
@@ -3415,104 +3513,6 @@
    "resumen": "Manuel Morales Álvarez La vieja aspiración boliviana de llegar al Atlántico por la hidrovía Paraguay-Paraná ha vuelto al debate con la reunión de Urupabol en Tarija, donde la alianza entre Uruguay, Paraguay y Bolivia, desatendida durante décadas, reaparece de la mano del presidente Rodrigo Paz. Sin embargo, entre el discurso y la posibilidad real de exportar por esa vía media una distancia que el país todavía está lejos de recorrer.",
    "fecha": "2026-12-24T18:55:46+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/anh-instruye-a-ypfb-garantizar-el-suministro-de-diesel-gasolina-y-glp-en-navidad-y-ano-nuevo-EB25716828",
-   "titulo": "ANH instruye a YPFB garantizar el suministro de diésel, gasolina y GLP en Navidad y Año Nuevo",
-   "resumen": "En anteriores gestiones se registraron filas en los surtidores del país pese a este tipo de disposiciones. El Gobierno aseguró recientemente que el suministr...",
-   "fecha": "2026-12-24T18:54:33.099970+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/a-horas-de-la-navidad-la-crisis-por-la-basura-sigue-golpeando-a-el-alto-GB25717537",
-   "titulo": "A horas de la Navidad, la crisis por la basura sigue golpeando a El Alto",
-   "resumen": "‎Los puntos más críticos son las zonas comerciales, donde la basura rápidamente se descompone.",
-   "fecha": "2026-12-24T18:54:33.099970+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/hallan-muerta-a-una-mujer-en-el-alto-tenia-la-cabeza-cubierta-con-una-bolsa-LB25719354",
-   "titulo": "Hallan muerta a una mujer en El Alto; tenía la cabeza cubierta con una bolsa",
-   "resumen": "El director de la Felcv de El Alto, Wilson Méndez, indicó que el cuerpo presentaba signos de violencia y se presume que la mujer murió por asfixia por estran...",
-   "fecha": "2026-12-24T18:54:33.099970+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/se-intensifica-el-comercio-y-los-controles-a-horas-de-la-navidad-en-distintos-mercados-AB25716152",
-   "titulo": "Se intensifica el comercio y los controles a horas de la Navidad en distintos mercados",
-   "resumen": "Desde la unidad de inocuidad, salud señalaron que los operativos sobre carne de cerdo se realizan desde hace una semana, pero se reforzaron tras denuncias re...",
-   "fecha": "2026-12-24T18:54:33.099970+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/defensa-del-juez-alvaro-gutierrez-prepara-apelacion-tras-60-dias-de-detencion-preventiva-en-palmasola-KB25716950",
-   "titulo": "Defensa del juez Álvaro Gutiérrez prepara apelación tras 60 días de detención preventiva en Palmasola",
-   "resumen": "El abogado Fabricio Ortiz denunció vulneración al debido proceso y la falta de una resolución que sustente las acusaciones; entretanto, el juez permanece ais...",
-   "fecha": "2026-12-24T18:54:33.099970+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/preguntaron-por-un-inexistente-anticretico-para-ingresar-en-una-casa-y-atracar-a-sus-ocupantes-GB25717212",
-   "titulo": "Preguntaron por un inexistente anticrético para ingresar en una casa y atracar a sus ocupantes",
-   "resumen": "La Policía recomendó a la ciudadanía no abrir las puertas de sus domicilios a personas desconocidas y evitar el ingreso de supuestos interesados en alquilar ...",
-   "fecha": "2026-12-24T18:54:33.099970+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-entrega-comodato-mas-1600-metros-cuadrados-policia-adiestramiento-canes/202612241454301000963.html",
-   "titulo": "Alcaldía entrega en comodato más de 1.600 metros cuadrados a la Policía para adiestramiento de canes",
-   "resumen": "La primera autoridad municipal resaltó la importancia de brindar seguridad a la ciudadanía y destacó el trabajo que se realiza desde la Unidad de Canes de la Policía.",
-   "fecha": "2026-12-24T18:54:30+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/gobernacion-cochabamba-entregan-atajados-vila-vila-alalay/202612241450071000961.html",
-   "titulo": "La Gobernación de Cochabamba entrega atajados en Vila Vila y Alalay",
-   "resumen": "El objetivo es atender a familias con agua de consumo y para riego a decenas de familias de comunidades de estos municipios.",
-   "fecha": "2026-12-24T18:50:07+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/jueza-anez-enfrenta-audiencia-cautelar-presunto-consorcio-judicial-trafico-influencias/202612241447491000959.html",
-   "titulo": "Jueza Áñez enfrenta audiencia cautelar por presunto consorcio judicial y tráfico de influencias",
-   "resumen": "La jueza, investigada por los presuntos delitos de consorcio judicial y tráfico de influencias, comparece ante un juzgado de Santa Cruz.",
-   "fecha": "2026-12-24T18:47:49+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-juez-de-florida-nego-la-fianza-al-exprometido-de-michelle-parker-desaparecida-en-2011-tras-participar-en-un-programa-de-tv/",
-   "titulo": "Un juez de Florida negó la fianza al exprometido de Michelle Parker, desaparecida en 2011 tras participar en un programa de TV",
-   "resumen": "Dale Smith Jr. seguirá detenido hasta el juicio por asesinato en segundo grado. La mujer fue vista por última vez después de dejar a los hijos gemelos de ambos en el apartamento del acusado",
-   "fecha": "2026-12-24T18:42:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/organizaciones-de-prensa-rechazan-fallo-contra-tres-medios-y-alertan-intento-de-instaurar-un-regimen-de-autocensura/?utm_source=rss&utm_medium=rss&utm_campaign=organizaciones-de-prensa-rechazan-fallo-contra-tres-medios-y-alertan-intento-de-instaurar-un-regimen-de-autocensura",
-   "titulo": "Organizaciones de prensa rechazan fallo contra tres medios y alertan intento de instaurar un “régimen de autocensura”",
-   "resumen": "Más de una veintena de organizaciones periodísticas del país emitieron este jueves un enérgico pronunciamiento público en rechazo a la resolución de la Sala Constitucional Segunda de Santa Cruz que… The post Organizaciones de prensa rechazan fallo contra tres medios y alertan intento de instaurar un “régimen de autocensura” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T18:41:16+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/dos-astronautas-inician-caminata-eei-reparar-averia-refrigeracion_1798137663",
-   "titulo": "Dos astronautas inician una caminata en la EEI para reparar una avería en la refrigeración",
-   "resumen": "La avería en uno de los circuitos de refrigeración obligó a la NASA a realizar dos caminatas espaciales para sustituir una bomba y restablecer el sistema de respaldo.",
-   "fecha": "2026-12-24T18:41:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/instala-audiencia-cautelar-jueza-anez-fiscalia-pide-180-dias-detencion-preventiva_1798137490",
-   "titulo": "Se instala la audiencia cautelar de la jueza Áñez y la Fiscalía pide 180 días de detención preventiva",
-   "resumen": "Carla Lorena Áñez comparece ante el juez sexto de Instrucción Penal, Helver Cabrera, por presuntos delitos de consorcio judicial y tráfico de influencias. La audiencia se desarrolla en el Palacio de Justicia, con restricciones a la cobertura de los medios",
-   "fecha": "2026-12-24T18:38:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261224/alto-hallan-mujer-vida-publica-tenia-bolsa-yute-cabeza",
-   "titulo": "El Alto: Hallan a mujer sin vida en vía pública, tenía una bolsa de yute en la cabeza",
-   "resumen": "El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV) de El Alto, Wilson Méndez, informó que este miércoles 23 de diciembre se realizó el levantamiento legal del cadáver de una mujer que fue encontrada sin vida en la vía pública, con la cabeza cubierta por una bolsa de yute. \"El día de ayer, personal de la FELCV llegó a realizar el levantamiento legal del cadáver de sexo femenino. (...) Estaba envuelta toda la cabeza con una…",
-   "fecha": "2026-12-24T18:35:01+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
