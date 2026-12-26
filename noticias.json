@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T10:41:20.745922+00:00",
+ "actualizado": "2026-12-26T11:39:47.755647+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/confirmaron-la-condena-a-10-anos-de-prision-para-stephanie-hockridge-cofundadora-de-blueacorn-por-fraude-con-prestamos-del-covid-19/",
+   "titulo": "Confirmaron la condena a 10 años de prisión para Stephanie Hockridge, cofundadora de Blueacorn, por fraude con préstamos del COVID-19",
+   "resumen": "El Quinto Circuito rechazó todas las apelaciones de la acusada y ratificó una orden de restitución de USD 63,9 millones a la Administración de Pequeñas Empresas",
+   "fecha": "2026-12-26T11:33:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-faa-desvio-vuelos-hacia-miami-y-fort-lauderdale-por-operaciones-especiales-sin-explicar-cuales/",
+   "titulo": "La FAA ordenó el desvío de vuelos internacionales con destino a Miami y el sur de Florida por “operaciones especiales”",
+   "resumen": "Los avisos, vigentes hasta la noche del sábado, coinciden con la presencia de un buque militar estadounidense frente a la costa norte de Cuba, aunque ninguna autoridad estableció una relación entre ambos hechos",
+   "fecha": "2026-12-26T11:26:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-tormenta-invernal-dejo-inundaciones-cortes-de-luz-y-caos-aereo-en-la-navidad-de-estados-unidos/",
+   "titulo": "La tormenta invernal dejó inundaciones, cortes de luz y caos aéreo en la Navidad de Estados Unidos",
+   "resumen": "El temporal se extendió desde el Medio Oeste hasta la costa del Pacífico, con récords históricos de lluvia en Nueva York y emergencias declaradas en Georgia, Alabama y Florida",
+   "fecha": "2026-12-26T11:15:18+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/hilary-swank-fue-mama-por-tercera-vez-a-los-52-anos-el-mejor-regalo-de-navidad/",
    "titulo": "Hilary Swank fue mamá por tercera vez a los 52 años: \"El mejor regalo de Navidad\"",
@@ -3492,27 +3513,6 @@
    "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; min-height: 15.0px} La Administración Tributaria Municipal del Gobierno Autónomo Municipal de...",
    "fecha": "2026-12-24T12:30:03+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/divorcio-siglo-corea-sur-llega-fin-confirmacion-judicial-acuerdo-us-700-millones_1798115342",
-   "titulo": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras acuerdo de US$700 millones",
-   "resumen": "Chey Tae-won, presidente del conglomerado SK Group, deberá pagar 944.000 millones de wones coreanos (706 millones de dólares) a Roh Soh-yeong en uno de los casos de divorcio más caros del país.",
-   "fecha": "2026-12-24T12:29:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/policia-reporta-ocho-muertos-paz-efecto-inundaciones",
-   "titulo": "La Policía reporta ocho muertos en La Paz, por efecto de inundaciones",
-   "resumen": "La Policía Boliviana informó ayer que se rescataron ocho cuerpos arrastrados por riadas y turbiones en el norte de La Paz, pero no hay una relación detallada de cuántas víctimas fueron halladas en qué municipios; además, algunos datos difundidos por diferentes autoridades, aparentan ser contradictorios. En tanto, el gobernador de La Paz, Luis Revilla, informó ayer que hay al menos 700 familias damnificadas en cinco municipios por las lluvias,…",
-   "fecha": "2026-12-24T12:28:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/trump-promulga-una-ley-agricola-que-define-la-politica-del-sector-durante-cinco-anos/",
-   "titulo": "Trump promulga una ley agrícola que define la política del sector durante cinco años",
-   "resumen": "La norma firmada el 23 de diciembre en Mar-a-Lago contempla subsidios, créditos, conservación, investigación, asistencia ante desastres e infraestructura para las zonas rurales del país durante la próxima década",
-   "fecha": "2026-12-24T12:19:50+00:00",
-   "medio": "Infobae"
   }
  ]
 }
