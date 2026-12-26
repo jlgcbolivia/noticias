@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:06:34.294056+00:00",
+ "actualizado": "2026-12-26T02:00:38.268533+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/incendio-inmueble-calle-ayacucho-preocupa-vecinos-centro-ciudad_1798249178",
+   "titulo": "Incendio en un inmueble de la calle Ayacucho preocupa a vecinos del centro de la ciudad",
+   "resumen": "Las llamas consumen la segunda planta de un edificio a escasas cuadras de la plaza 24 de Septiembre. Vecinos alerta por el riesgo de que el fuego se expanda a otras viviendas",
+   "fecha": "2026-12-26T01:43:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/caso-roma-allanan-inmuebles-zona-sur-paz-uno-estaria-ligado-exfiscal/202612252112341001009.html",
+   "titulo": "Caso Roma: Allanan inmuebles en la zona Sur de La Paz; uno estaría ligado a un exfiscal",
+   "resumen": "Este viernes se realizaron allanamientos a varios inmuebles de la zona Sur de La Paz. Según el reporte preliminar, se conoció que una de las propiedades intervenidas estaría vinculada al exfiscal superior Martín Irusta, quien figura entre los...",
+   "fecha": "2026-12-26T01:12:34+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/agropecuarios-cuestionan-que-el-transporte-mantenga-sus-tarifas-de-flete-pese-a-la-reduccion-del-precio-del-diesel-LD25733866",
    "titulo": "Agropecuarios cuestionan que el transporte mantenga sus tarifas de flete, pese a la reducción del precio del diésel",
@@ -3499,20 +3513,6 @@
    "resumen": "Un sistema de baja presión que se extiende por más de 1.600 kilómetros afecta a unos 300 millones de personas en la semana de mayor movimiento del año, con vuelos cancelados, carreteras cortadas y estados de emergencia en varios estados",
    "fecha": "2026-12-24T10:47:04+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/sorata-logran-retirar-cuerpo-minero-perdio-vida-san-lorenzo_1798109093",
-   "titulo": "Sorata: logran retirar el cuerpo del minero que perdió la vida en San Lorenzo",
-   "resumen": "El operativo de rescate de los 27 mineros atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, departamento de La Paz, concluyó con 26 trabajadores rescatados con vida y la confirmación de un fallecido",
-   "fecha": "2026-12-24T10:44:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261224/precio-del-litro-diesel-baja-bs-1718-pais",
-   "titulo": "El precio del litro de diésel baja a Bs 17,18 en el país",
-   "resumen": "El precio del diésel en Bolivia volvió a bajar y ahora el litro del carburante se encuentra a Bs 17,18, de acuerdo con la última actualización difundida este jueves por la Agencia Nacional de Hidrocarburos (ANH). La disminución corresponde a una rebaja de Bs 0,49 frente a los Bs 17,67 que estaba vigente desde el 15 de diciembre. El precio estará vigente desde las 00.00 de este jueves 24 de diciembre en todas las «estaciones de servicio y puestos…",
-   "fecha": "2026-12-24T10:41:52+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
