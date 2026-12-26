@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:52:49.568867+00:00",
+ "actualizado": "2026-12-26T03:52:26.224578+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/mas-de-500-vuelos-demorados-y-150000-viviendas-sin-luz-tras-el-fuerte-temporal-que-afecto-a-estados-unidos/",
+   "titulo": "Más de 500 vuelos demorados y 150.000 viviendas sin luz tras el fuerte temporal que afectó a Estados Unidos",
+   "resumen": "Tras varios días de temperaturas inusualmente altas en la costa este, el Servicio Meteorológico Nacional anticipó el avance de un “poderoso frente frío” sobre una región que abarca varios estados. El mal tiempo continuará durante el fin de semana",
+   "fecha": "2026-12-26T03:41:45+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/reportan-incendio-en-el-centro-de-la-capital-crucena-FD25734551",
    "titulo": "Reportan incendio en el centro de la capital cruceña",
@@ -3506,13 +3513,6 @@
    "resumen": "Con pequeñas figuras de barro, madera o yeso, el ornamento recrea la escena del nacimiento de Jesús hace más de 2.000 años: José y María junto al niño, acostado en un comedero para animales, rodeados de pastores, Reyes Magos y animales.",
    "fecha": "2026-12-24T11:08:39+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-madre-demando-a-openai-porque-chatgpt-diagnostico-un-aborto-desafio-a-sus-medicos-y-llevo-su-reduccion-de-antidepresivos-a-una-crisis-suicida/",
-   "titulo": "Una madre demandó a OpenAI porque ChatGPT diagnosticó un aborto, desafió a sus médicos y llevó su reducción de antidepresivos a una crisis suicida",
-   "resumen": "La paciente de Ohio sostiene que el chatbot interpretó sus ecografías y dirigió la baja de su antidepresivo; reclama un monitor independiente y destruir modelos entrenados con sus datos",
-   "fecha": "2026-12-24T11:02:57+00:00",
-   "medio": "Infobae"
   }
  ]
 }
