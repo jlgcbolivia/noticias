@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T17:39:09.816950+00:00",
+ "actualizado": "2026-12-26T18:49:46.080477+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,111 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/autoridades-analizan-declarar-desastre-departamental-tras-lluvias-riadas-y-emergencia-en-el-norte-paceno-GD25739539",
+   "titulo": "Autoridades analizan declarar desastre departamental tras lluvias, riadas y emergencia en el norte paceño",
+   "resumen": "La Gobernación paceña se reúne con el Gobierno para gestionar recursos y fondos. En Sorata se reportan al menos ocho fallecidos y aún hay desaparecidos",
+   "fecha": "2026-12-26T18:49:46.080477+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-modifica-las-rutas-de-llegada-de-vuelos-a-miami-por-operaciones-especiales-ED25739951",
+   "titulo": "EEUU modifica las rutas de llegada de vuelos a Miami por “operaciones especiales”",
+   "resumen": "El aviso establece que los aviones procedentes del extranjero deberán utilizar corredores sobre el mar Caribe antes de dirigirse a sus destinos en el sur de ...",
+   "fecha": "2026-12-26T18:49:46.080477+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/dan-el-ultimo-adios-en-viacha-al-minero-fallecido-en-sorata-cooperativa-anuncia-indemnizacion-BD25739888",
+   "titulo": "Dan el último adiós en Viacha al minero fallecido en Sorata; cooperativa anuncia indemnización",
+   "resumen": "Juan Carlos Ramírez murió atrapado por una riada en la mina San Lorenzo en su segundo día de trabajo. Deja tres hijos en la orfandad",
+   "fecha": "2026-12-26T18:49:46.080477+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/riadas-en-la-paz-policia-confirma-al-menos-nueve-muertos-y-busca-a-los-desaparecidos-BD25739787",
+   "titulo": "Riadas en La Paz: Policía confirma al menos nueve muertos y busca a los desaparecidos",
+   "resumen": "Entre las personas desaparecidas se encuentra un niño de tres años. La Gobernación paceña alista la declaratoria de desastre para las próximas horas",
+   "fecha": "2026-12-26T18:49:46.080477+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/velasco-envia-ayuda-a-policias-de-san-matias-para-mejorar-sus-condiciones-de-trabajo-HD25739871",
+   "titulo": "Velasco envía ayuda a policías de San Matías para mejorar sus condiciones de trabajo",
+   "resumen": "El apoyo contempla recursos para alimentación, colchones y mejoras en la infraestructura del módulo policial",
+   "fecha": "2026-12-26T18:49:46.080477+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/bomberos-rescatan-perezoso-aparecio-patio-vivienda-santa-cruz_1798309490",
+   "titulo": "Bomberos rescatan a un perezoso que apareció en el patio de una vivienda en Santa Cruz",
+   "resumen": "Efectivos de la Dirección Departamental de Bomberos rescataron a un perezoso que apareció en el patio de una vivienda particular",
+   "fecha": "2026-12-26T18:24:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/gobernador-de-santa-cruz-envia-ayuda-a-policias-destinados-en-san-matias/",
+   "titulo": "Gobernador de Santa Cruz envía ayuda a policías destinados en San Matías",
+   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- El gobernador de Santa Cruz, Juan Pablo Velasco, informó este sábado sobre el envío de ayuda de emergencia a los efectivos policiales destinados en el municipio de San Matías, luego de que los uniformados manifestaran que no contaban con las condiciones necesarias para cumplir con su labor. […] La entrada Gobernador de Santa Cruz envía ayuda a policías destinados en San Matías se publicó primero en ABI…",
+   "fecha": "2026-12-26T18:23:29+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/no-podemos-acostumbrarnos-violencia-asambleista-pide-patrullajes-preventivos-san-ignacio_1798308676",
+   "titulo": "“No podemos acostumbrarnos a la violencia”, asambleísta pide patrullajes preventivos en San Ignacio",
+   "resumen": "La legisladora señaló que la inseguridad es una preocupación de las autoridades y de los habitantes de San Ignacio, una población que históricamente se ha caracterizado por ser tranquila, trabajadora y hospitalaria",
+   "fecha": "2026-12-26T18:11:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/trump-convoca-a-rodrigo-paz-y-otros-13-mandatarios-a-encuentro-regional-contra-el-crimen-organizado/",
+   "titulo": "Trump convoca a Rodrigo Paz y otros 13 mandatarios a encuentro regional contra el crimen organizado",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El presidente de Estados Unidos, Donald Trump, invitó a su homólogo boliviano, Rodrigo Paz, y a otros 13 jefes de Estado y de Gobierno de América Latina a una cena oficial prevista para el 29 de diciembre en su residencia de Mar-a-Lago, en Palm Beach, Florida, con […] La entrada Trump convoca a Rodrigo Paz y otros 13 mandatarios a encuentro regional contra el crimen organizado se publicó primero en ABI .",
+   "fecha": "2026-12-26T18:10:36+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/el-trajin-digital-de-las-comerciantes-de-el-alto-a-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=el-trajin-digital-de-las-comerciantes-de-el-alto-a-santa-cruz",
+   "titulo": "El trajín digital de las comerciantes: de El Alto a Santa Cruz",
+   "resumen": "Gerardo Jorge Camargo Terán Junto a la Feria 16 de Julio, la Huyustus, Eloy Salmón, Barrio Lindo o Cumavi, el comercio popular boliviano tiene hoy otro puesto: el live de… The post El trajín digital de las comerciantes: de El Alto a Santa Cruz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-26T18:07:38+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/gobernaci%C3%B3n-cruce%C3%B1a-anuncia-ayuda-para-polic%C3%ADas-destinados-san-mat%C3%ADas-en-condiciones",
+   "titulo": "Gobernación cruceña anuncia ayuda para policías destinados a San Matías en condiciones precarias",
+   "resumen": "La Gobernación de Santa Cruz gestionó asistencia para 50 efectivos de la Policía Boliviana destinados al municipio de San Matías, quienes manifestaron que no cuentan con condiciones básicas de descanso y alimentación para cumplir sus funciones, informó el gobernador Juan Pablo Velasco. A través de una publicación en sus redes sociales, la autoridad señaló que se llevó agua, víveres, colchonetas y otros insumos necesarios para que los uniformados…",
+   "fecha": "2026-12-26T18:03:32+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/la-federacion-tupac-katari-advierte-que-el-2027-se-define-si-rodrigo-paz-continua-como-presidente/?utm_source=rss&utm_medium=rss&utm_campaign=la-federacion-tupac-katari-advierte-que-el-2027-se-define-si-rodrigo-paz-continua-como-presidente",
+   "titulo": "La Federación ‘Túpac Katari’ advierte que el 2027 se define si Rodrigo Paz continúa como Presidente",
+   "resumen": "La Federación Departamental de Campesinos ‘Tupac Katari’ advirtió que el 2027 se definirá si Rodrigo Paz continúa como Presidente del Estado y advirtió que hay un descontento social mayoritario en… The post La Federación ‘Túpac Katari’ advierte que el 2027 se define si Rodrigo Paz continúa como Presidente first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-26T18:02:00+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/un-hombre-llamo-al-911-y-confeso-haber-matado-a-su-familia-cuatro-personas-murieron-en-florida/",
+   "titulo": "Un hombre llamó al 911 y confesó haber matado a su familia: cuatro personas murieron en Florida",
+   "resumen": "El ataque ocurrió durante la mañana del sábado en un complejo residencial de St. Petersburg. Otros dos menores y el presunto agresor fueron trasladados a centros médicos con lesiones graves",
+   "fecha": "2026-12-26T17:55:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz",
+   "titulo": "Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz",
+   "resumen": "El gobernador de La Paz, Luis Revilla, hizo referencia este sábado a los factores que contribuyeron a la crecida de ríos y las inundaciones en el norte paceño. Entre ellos,… The post Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-26T17:40:53+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/18-bebes-nacen-cinco-ciudades-bolivia-navidad_1798306843",
+   "titulo": "Navidad: 18 bebés nacieron en cinco ciudades de Bolivia",
+   "resumen": "Los nacimientos se registraron en hospitales de La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro entre Nochebuena y Navidad. La mayoría de los recién nacidos se encuentra estable junto a sus madres",
+   "fecha": "2026-12-26T17:40:48+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/fiscalia-investiga-nuevo-caso-de-feminicidio-en-el-alto-cifra-nacional-asciende-a-91-victimas-FD25739518",
    "titulo": "Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas",
@@ -3408,111 +3513,6 @@
    "resumen": "La promoción ya entregó Bs 150.000 en premios en su primera jornada de sorteos. Los clientes pueden seguir acumulando cupones para participar por el gran premio de Bs 500.000 que se sorteará este 31 de diciembre. La suerte ya comenzó a hacer maravillas! El Banco Nacional de Bolivia (BNB) realizó el primer sorteo de su promoción Cuenta Maravilla, premiando a 210 clientes con un total de Bs 150.000 en efectivo. Una primera jornada que marca el…",
    "fecha": "2026-12-24T16:20:33+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/peaje-aduanero-legalidad-preguntenle-pampeno_1798128985",
-   "titulo": "El peaje aduanero de la legalidad (Pregúntenle a Pampeño)",
-   "resumen": "",
-   "fecha": "2026-12-24T16:16:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-apunta-iniciar-pretemporada-antes-10-enero_1798128605",
-   "titulo": "Blooming apunta a iniciar su pretemporada antes del 10 de enero",
-   "resumen": "La academia celeste ya trabaja en la planificación de la temporada 2027 junto a su nuevo entrenador, Cristian Díaz. Aunque el técnico se encuentra en Argentina, mantiene reuniones virtuales diarias con la dirigencia para definir el inicio de los entrenamientos y la conformación del plantel.",
-   "fecha": "2026-12-24T16:10:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/sedes-alerta-sobre-estafas-con-qr-por-puestos-de-trabajo-y-habilita-linea-de-denuncia/",
-   "titulo": "Sedes alerta sobre estafas con QR por puestos de trabajo y habilita línea de denuncia",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El Servicio Departamental de Salud (Sedes) en La Paz denunció a dos personas ante la Fuerza Especial de Lucha Contra el Crimen (Felcc) por realizar cobros por la venta de supuestos puestos en la institución. “Alertar a la población sobre estafas que están saliendo a nombre […] La entrada Sedes alerta sobre estafas con QR por puestos de trabajo y habilita línea de denuncia se publicó primero en ABI .",
-   "fecha": "2026-12-24T16:09:23+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/ingreso-palmasola-mantienen-juez-gutierrez-area-aislamiento_1798128527",
-   "titulo": "Tras su ingreso a Palmasola, mantienen al juez Gutiérrez en un área de aislamiento",
-   "resumen": "El juez Álvaro Gutiérrez es investigado por al menos tres delitos luego de beneficiar con libertad condicionada a una jueza que fue denunciada por el Ministerio Público por prevaricato, debido a que ella emitió un fallo de libertad condicionada para cuatro brasileños vinculados al PCC",
-   "fecha": "2026-12-24T16:08:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/concejo-cochabamba-aprueba-firma-contrato-tunel-integracion/202612241204241000955.html",
-   "titulo": "Concejo de Cochabamba aprueba firma de contrato para ‘Túnel de la Integración’",
-   "resumen": "El proceso de contratación fue adjudicado a la Asociación Accidental Integra por un monto de 274 millones de bolivianos, con un plazo de ejecución de obra de 1.080 días calendario.",
-   "fecha": "2026-12-24T16:04:24+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/potosi-impulsan-actividad-piscicola-y-dotan-equipamiento-pesquero-a-comunarios-de-huanuni/",
-   "titulo": "Potosí: impulsan actividad piscícola y dotan equipamiento pesquero a comunarios de Huanuni",
-   "resumen": "Potosí, 24 de diciembre de 2026 (ABI). – En el departamento de Potosí, el Gobierno Autónomo Municipal de Huanuni inició acciones para impulsar la actividad piscícola en la comunidad de Tarucamarca. Entre las medidas asumidas por el municipio se encuentran la siembra de alevines de pejerrey y la entrega de equipamiento pesquero a los comunarios. […] La entrada Potosí: impulsan actividad piscícola y dotan equipamiento pesquero a comunarios de…",
-   "fecha": "2026-12-24T16:03:02+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/diesel-transporte-libre-exige-un-fondo-estabilizador-y-revela-ofertas-para-adquirir-el-carburante-a-menor-precio/?utm_source=rss&utm_medium=rss&utm_campaign=diesel-transporte-libre-exige-un-fondo-estabilizador-y-revela-ofertas-para-adquirir-el-carburante-a-menor-precio",
-   "titulo": "Diésel: Transporte libre exige un “fondo estabilizador” y revela ofertas para adquirir el carburante a menor precio",
-   "resumen": "El secretario ejecutivo del transporte libre, Liberth Tancara, se refirió a los contantes cambios en el precio del diésel y pidió al Gobierno crear un “fondo estabilizador” para evitar cambios… The post Diésel: Transporte libre exige un “fondo estabilizador” y revela ofertas para adquirir el carburante a menor precio first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T15:59:16+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/aduana-destruye-mas-de-20-toneladas-de-productos-cosmeticos-de-contrabando/",
-   "titulo": "Aduana destruye más de 20 toneladas de productos cosméticos de contrabando",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – La Aduana Nacional inició la destrucción de más de 20 toneladas de productos cosméticos y de cuidado personal de contrabando, incluidos maquillajes, cremas capilares, protectores solares, perfumes y lociones, distribuidos en 890 cajas que no contaban con las autorizaciones sanitarias necesarias para su comercialización en el […] La entrada Aduana destruye más de 20 toneladas de productos cosméticos de…",
-   "fecha": "2026-12-24T15:56:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/el-video-inedito-de-sorata-entre-el-agotamiento-y-las-bromas-para-resistir-un-minero-registro-la-espera-del-rescate-PB25716889",
-   "titulo": "El video inédito de Sorata: Entre el agotamiento y las bromas para resistir, un minero registró la espera del rescate",
-   "resumen": "Una mina de Sorata quedó inundada tras una riada registrada en el norte de La Paz. Los mineros estuvieron más de 40 horas bajo tierra mientras esperaban a se...",
-   "fecha": "2026-12-24T15:54:40.179514+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/att-anuncia-fiscalizacion-ante-denuncia-de-presunta-exposicion-de-datos-de-clientes-de-una-telefonica-AB25716978",
-   "titulo": "ATT anuncia fiscalización ante denuncia de presunta “exposición de datos” de clientes de una telefónica",
-   "resumen": "La empresa estatal aseguró que realizará la verificación de dicha denuncia con el fin de corroborarlo, posteriormente dará a conocer los resultados",
-   "fecha": "2026-12-24T15:54:40.179514+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/es-oficial-se-amplia-el-alivio-tributario-esto-es-lo-que-debe-saber-DB25716423",
-   "titulo": "Es oficial, se amplía el alivio tributario: Esto es lo que debe saber",
-   "resumen": "El plan establece la condonación extraordinaria de deudas tributarias anteriores al 31 de diciembre de 2017 y de las obligaciones generadas durante la gestió...",
-   "fecha": "2026-12-24T15:54:40.179514+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/fue-gran-milagro-paz-destaca-unidad-mineros-rescatistas-sorata_1798127560",
-   "titulo": "“Fue un gran milagro”: Paz destaca la unidad de los mineros y rescatistas en Sorata",
-   "resumen": "El presidente resaltó el trabajo de las Fuerzas Armadas, la Policía, las cooperativas y las familias durante el operativo en Sorata. Dijo que el reencuentro de los 26 trabajadores con sus seres queridos fue un ejemplo de una Bolivia que lucha por salir adelante.",
-   "fecha": "2026-12-24T15:52:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/papa-noel-comenzo-su-recorrido-navideno-por-el-mundo-como-seguir-su-ubicacion-en-vivo-con-norad-y-google/",
-   "titulo": "Papá Noel comenzó su recorrido navideño por el mundo: cómo seguir su ubicación en vivo con NORAD y Google",
-   "resumen": "Dos plataformas gratuitas ofrecen mapas interactivos, actividades digitales y distintas opciones para consultar las paradas del trineo durante Nochebuena",
-   "fecha": "2026-12-24T15:51:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/felcv-difunde-afiche-busqueda-presunto-autor-feminicidio-mujer-tropico-cochabamba/202612241151451000954.html",
-   "titulo": "FELCV difunde afiche del presunto autor de feminicidio en el Trópico",
-   "resumen": "El buscado fue identificado como Elmer Escobar Churata, de 32 años, y fue visto por última vez en Valle Sacta. La Policía pide a quienes tengan información sobre su paradero comunicarse a las líneas 110, 911 o 77996263.",
-   "fecha": "2026-12-24T15:51:45+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/activan-fiscalizacion-presunta-filtracion-datos-personales-clientes-empresa-telefonica_1798127489",
-   "titulo": "Activan fiscalización tras presunta filtración de datos personales de clientes de empresa telefónica",
-   "resumen": "En un comunicado, la ATT informó que la labor comenzó en el marco de sus atribuciones, con el fin de “verificar los hechos, su alcance y las medidas de protección de información implementadas por el operador, así como analizar los aspectos regulatorios pertinentes conforme a la normativa vigente”",
-   "fecha": "2026-12-24T15:51:29+00:00",
-   "medio": "El Deber"
   }
  ]
 }
