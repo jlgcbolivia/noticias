@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:44:14.133201+00:00",
+ "actualizado": "2026-12-26T10:41:20.745922+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/hilary-swank-fue-mama-por-tercera-vez-a-los-52-anos-el-mejor-regalo-de-navidad/",
+   "titulo": "Hilary Swank fue mamá por tercera vez a los 52 años: \"El mejor regalo de Navidad\"",
+   "resumen": "La actriz, ganadora de dos Oscar, compartió la noticia el 25 de diciembre en sus redes sociales junto a una foto con su recién nacido en brazos",
+   "fecha": "2026-12-26T10:30:44+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/mega-millions-resultados-ganadores-del-25-de-diciembre-de-2026/",
    "titulo": "Mega Millions: resultados ganadores del 25 de diciembre de 2026",
@@ -1042,6 +1049,13 @@
    "resumen": "El vicepresidente Edmand Lara Montaño envió un mensaje a través de sus redes sociales a los buenos policías de Bolivia y les agradeció por su servicio a favor de la población. En su mensaje resaltó: “En esta Nochebuena quiero expresar mi admiración, respeto y profundo agradecimiento a todos los buenos policías de Bolivia, hombres y mujeres que, con vocación de servicio, sacrifican incluso su propia vida para proteger a nuestra patria y a…",
    "fecha": "2026-12-25T15:35:08+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1798212858",
+   "titulo": "Cara a cara",
+   "resumen": "Ese centralismo centenario recela de Santa Cruz y su protagonismo creciente en la esfera política nacional. Un protagonismo que trasciende a la figura del gobernador y se extiende a la presencia de ministros, legisladores y autoridades cruceñas con voz representativa",
+   "fecha": "2026-12-25T15:34:18+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/tres-incendios-reportaron-santa-cruz-otro-paz-nochebuena_1798212431",
@@ -3498,20 +3512,6 @@
    "titulo": "Trump promulga una ley agrícola que define la política del sector durante cinco años",
    "resumen": "La norma firmada el 23 de diciembre en Mar-a-Lago contempla subsidios, créditos, conservación, investigación, asistencia ante desastres e infraestructura para las zonas rurales del país durante la próxima década",
    "fecha": "2026-12-24T12:19:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/sin-maquillaje-con-mery-vaca-repris/",
-   "titulo": "Sin Maquillaje con Mery Vaca (Reprís)",
-   "resumen": "Sin Maquillaje de 08:00 a 09:00 🟣Sin Maquillaje con Mery Vaca (Reprís): SER PROTAGONISTA Y NARRADOR DE LA HISTORIA DEL SIGLO XXI Entrevistamos al expresidente Carlos Mesa para hablar de la Bolivia del Siglo XXI, la que él retrata en una serie de documentales que se estrena este domingo. 🎙️INVITADO: ➡️ CARLOS MESA GISBERT, expresidente de Bolivia e historiador #bolivia #noticias #información #analisis #OtroKanal",
-   "fecha": "2026-12-24T12:06:46+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/openai-reanudara-el-uso-interno-del-modelo-de-ia-cuyos-agentes-organizaron-una-boda-virtual/",
-   "titulo": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes organizaron una boda virtual",
-   "resumen": "La compañía afirmó que el informe final no detectó conducta maliciosa, aunque confirmó que un empleado habilitó una conexión parcial a internet sin las autorizaciones de seguridad requeridas",
-   "fecha": "2026-12-24T12:04:38+00:00",
    "medio": "Infobae"
   }
  ]
