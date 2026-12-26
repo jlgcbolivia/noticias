@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T03:52:26.224578+00:00",
+ "actualizado": "2026-12-26T04:52:52.698619+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/mega-millions-resultados-ganadores-del-25-de-diciembre-de-2026/",
+   "titulo": "Mega Millions: resultados ganadores del 25 de diciembre de 2026",
+   "resumen": "Enseguida los resultados del más reciente sorteo de Mega Millions y descubra si ha sido uno de los ganadores",
+   "fecha": "2026-12-26T04:31:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cultura/chocolatero-plata-siglo-xviii-revela-vinculos-historicos-entre-potosi-beni/202612260030481001021.html",
+   "titulo": "Un chocolatero de plata del siglo XVIII revela los vínculos históricos entre Potosí y Beni",
+   "resumen": "La singular pieza, resguardada en la Casa Nacional de Moneda, es una muestra de cómo el chocolate, considerado entonces un producto de lujo entre los sectores privilegiados de la sociedad potosina, también dejó huella en la orfebrería.",
+   "fecha": "2026-12-26T04:30:48+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cultura/cuspide-mundo-cerro-que-hunde-libro-interpela-realidad-potosi/202612260024001001019.html",
+   "titulo": "De la cúspide del mundo al cerro que se hunde: un libro interpela la realidad de Potosí",
+   "resumen": "En 2024, el docente y sociólogo Carlos Blanco llevó a un grupo de estudiantes a Potosí para visitar el archivo regional de la Corporación Minera de Bolivia (Comibol) y conocer de cerca la realidad minera y social de esa ciudad. La visita se convirtió en una oportunidad para observar, recoger testimonios y escribir sus impresiones.",
+   "fecha": "2026-12-26T04:24:00+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/tendencias/harry-potter-hbo-max-cuando-como-ver-proximos-capitulos/202612260013181001013.html",
+   "titulo": "Harry Potter en HBO Max: cuándo y cómo ver los próximos capítulos",
+   "resumen": "HBO Max busca que Harry Potter, fenómeno juvenil de los 2000, cautive a una nueva generación. Su regreso a la pantalla chica, este viernes de Navidad, llega con gran expectativa y elogios de la prensa especializada a su diseño. La serie Harry...",
+   "fecha": "2026-12-26T04:13:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/gallinate-municipios-eje-pagan-80-personal-salud-que-deberia-cubrir-nivel-central/202612260006111001017.html",
+   "titulo": "Gallinate: ‘Municipios del Eje pagan el 80% del personal de salud que debería cubrir el nivel central’",
+   "resumen": "El alcalde de Colcapirhua y secretario de Desarrollo Institucional, Administrativo y Financiero de Amdeco se refiere a la deuda histórica de ítems de salud. Afirma que los 350 comprometidos son un punto de partida frente a los 550 solicitados.",
+   "fecha": "2026-12-26T04:06:11+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/bolivia-supera-52-mil-casos-vih-transmisiones-aumentan-7-cada-ano/202612260001591001015.html",
+   "titulo": "Bolivia supera los 52 mil casos de VIH y transmisiones aumentan 7% cada año",
+   "resumen": "El Instituto para el Desarrollo Humano alertó que la población de entre 15 y 35 años concentra buena parte de los casos. Cochabamba supera los 5 mil y la transmisión también alcanza al área rural.",
+   "fecha": "2026-12-26T04:01:59+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/mas-de-500-vuelos-demorados-y-150000-viviendas-sin-luz-tras-el-fuerte-temporal-que-afecto-a-estados-unidos/",
    "titulo": "Más de 500 vuelos demorados y 150.000 viviendas sin luz tras el fuerte temporal que afectó a Estados Unidos",
@@ -3471,48 +3513,6 @@
    "resumen": "El grupo permanece incomunicado en Combinado del Este desde el 25 de febrero, sin visitas consulares y acusado de terrorismo por el régimen de La Habana, con riesgo de cadena perpetua",
    "fecha": "2026-12-24T11:34:51+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/guaira-busqueda-no-termina-seis-meses-despues-sismos_1798111856",
-   "titulo": "La Guaira: la búsqueda que no termina seis meses después de los sismos",
-   "resumen": "Seis meses después del doble terremoto en Venezuela que tuvo lugar el 24 de junio, La Guaira afronta la Navidad entre el duelo y la búsqueda bajo los escombros.",
-   "fecha": "2026-12-24T11:30:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/nueve-clubes-ratificaron-tecnicos-campana-2027_1798111840",
-   "titulo": "Nueve clubes ratificaron a sus técnicos para la campaña 2027",
-   "resumen": "Entre los que siguen está Leonardo Égüez en Guabirá; Blooming cambió y eligió a Cristian Díaz. Oriente todavía no definió si el paraguayo Gustavo Florentín seguirá o se marchará",
-   "fecha": "2026-12-24T11:30:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-promulga-ley-elegir-fiscal-general-activa-plazo-90-dias_1798111452",
-   "titulo": "Paz promulga la ley para elegir al Fiscal General y activa plazo de 90 días",
-   "resumen": "La norma establece una evaluación sobre 200 puntos, impugnaciones y una elección por dos tercios en la Asamblea Legislativa. Urioste seguirá como fiscal general interino y podrá postularse al cargo titular.",
-   "fecha": "2026-12-24T11:24:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/recuperan-restos-del-minero-fallecido-sorata",
-   "titulo": "Recuperan restos del minero fallecido en Sorata",
-   "resumen": "Personal de rescate de las FFAA y la Policía logró retirar esta madrugada del cuerpo sin vida del minero que quedó atrapado junto a sus 26 de sus compañeros en el interior de la mina San Lorenzo de Luriacani, en Sorata, La Paz, durante una riada que inundó las galerías. El trabajador falleció en el interior de la mina, de donde pretendio salir en medio de la riada que afectó a esa región del trópico de La Paz. Sus otros 26 compañeros fueron…",
-   "fecha": "2026-12-24T11:11:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/murio-un-hombre-tras-una-emergencia-medica-en-la-montana-rusa-hulk-de-universal-orlando/",
-   "titulo": "Murió un hombre tras una emergencia médica en la montaña rusa Hulk de Universal Orlando",
-   "resumen": "Joshua Salgado tenía 52 años y falleció luego de ser trasladado a un hospital; el informe forense aún no definió el origen del episodio",
-   "fecha": "2026-12-24T11:11:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/francisco-asis-santo-quiso-recrear-primera-navidad-termino-inventando-pesebre_1798110519",
-   "titulo": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-   "resumen": "Con pequeñas figuras de barro, madera o yeso, el ornamento recrea la escena del nacimiento de Jesús hace más de 2.000 años: José y María junto al niño, acostado en un comedero para animales, rodeados de pastores, Reyes Magos y animales.",
-   "fecha": "2026-12-24T11:08:39+00:00",
-   "medio": "El Deber"
   }
  ]
 }
