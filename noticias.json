@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T14:41:32.213170+00:00",
+ "actualizado": "2026-12-26T15:40:36.692571+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/reportan-un-incendio-en-una-vivienda-en-la-paz-FD25738591",
+   "titulo": "Reportan un incendio en una vivienda en La Paz",
+   "resumen": "Bomberos llegaron al lugar para evacuar a las personas y controlar el incendio",
+   "fecha": "2026-12-26T15:40:36.692571+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/al-menos-14-muertos-y-ocho-heridos-deja-incendio-en-ancianato-en-el-sur-de-brasil-OD25738503",
+   "titulo": "Al menos 14 muertos y ocho heridos deja incendio en ancianato en el sur de Brasil",
+   "resumen": "La localidad costera de 32.000 habitantes guardará siete días de luto oficial ante esta “tragedia”",
+   "fecha": "2026-12-26T15:40:36.692571+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/tarija/sedes-tarija-reporta-13-personas-fallecidas-ola-calor-bermejo-villa-montes_1798299267",
+   "titulo": "Sedes Tarija reporta 13 personas fallecidas por ola de calor en Bermejo y Villa Montes",
+   "resumen": "Según Cuevas, se reportaron el fallecimiento de ocho personas en Bermejo y cinco en Villa Montes. \"Los de Bermejo son de situación de calle que llegaron sin vida al hospital\", afirmó la autoridad sanitaria en contacto con EL DEBER.",
+   "fecha": "2026-12-26T15:34:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/puno-emergencia-huaico-san-gaban-74-muertos-57-heridos-decenas-desaparecidos-deslizamiento-thiuni/202612261133151001029.html",
+   "titulo": "Puno en emergencia por aluvión de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras deslizamiento en Thiuni",
+   "resumen": "El fenómeno afectó viviendas, cultivos y vehículos en la carretera Interoceánica PE-34B. Las lluvias mantienen inestable el terreno y obligan a reforzar las labores de búsqueda y rescate.",
+   "fecha": "2026-12-26T15:33:15+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/fiscalia-investiga-nuevo-caso-de-feminicidio-en-el-alto-cifra-nacional-asciende-a-91-victimas/",
+   "titulo": "Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).– El Ministerio Público investiga un nuevo caso de feminicidio en la ciudad de El Alto, donde Santusa T. A., de 44 años, perdió la vida de forma violenta. El principal sospechoso es Carlos G. Á., de 41 años. Con este hecho, la cifra de víctimas de feminicidio […] La entrada Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas se publicó primero en ABI .",
+   "fecha": "2026-12-26T15:24:06+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/control-social-tipuani-exige-mineros-cumplir-apoyo-prevenir-desastres-bloquearan-diesel/202612261116531001027.html",
+   "titulo": "Control Social de Tipuani exige a mineros cumplir apoyo para prevenir desastres o les bloquearán el diésel",
+   "resumen": "El pronunciamiento surge en medio de la emergencia que se ha registrado en el norte paceño, debido a las lluvias y crecidas de ríos que han afectado poblaciones como Tipuani.",
+   "fecha": "2026-12-26T15:16:53+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/un-excursionista-cayo-desde-9-metros-de-altura-en-california-tras-tomar-una-ruta-alternativa-que-chatgpt-le-sugirio-confie-en-ella/",
+   "titulo": "Un excursionista cayó desde 9 metros de altura en California tras tomar una ruta alternativa que ChatGPT le sugirió: \"Confié en ella\"",
+   "resumen": "Scott DeCordova sufrió fracturas y permaneció 12 días hospitalizado luego de perder el equilibrio durante el descenso del Carson Peak, una montaña del condado de Mono, donde voluntarios lo evacuaron en helicóptero",
+   "fecha": "2026-12-26T15:16:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pando/hallan-vida-conscripto-desaparecido-pando-cinco-dias-busqueda_1798298141",
+   "titulo": "Hallan con vida a conscripto desaparecido en Pando tras cinco días de búsqueda",
+   "resumen": "José Gabriel, de 18 años, fue encontrado el 25 de diciembre en Cobija. Su madre, Graciela Vilamani, confirmó a EL DEBER que el joven estaba bien y agradeció el apoyo recibido durante la búsqueda",
+   "fecha": "2026-12-26T15:15:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz/",
+   "titulo": "Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El gobernador de La Paz, Luis Revilla, hizo referencia este sábado a los factores que contribuyeron a la crecida de ríos y las inundaciones en el norte paceño. Entre ellos, mencionó el fenómeno del Súper Niño y la explotación minera. La autoridad departamental remarcó que el Súper […] La entrada Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz se publicó…",
+   "fecha": "2026-12-26T15:13:26+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/nino-golpea-latinoamerica-inundaciones-sequias-temperaturas-record_1798297723",
+   "titulo": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord",
+   "resumen": "",
+   "fecha": "2026-12-26T15:08:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/200-vuelos-cancelados-japon-debido-nieve_1798297632",
+   "titulo": "Más de 200 vuelos cancelados en Japón debido a la nieve",
+   "resumen": "Las nevadas en Japón ha obligado a las aerolíneas a cancelar más de 200 vuelos en pleno periodi de vacaciones. Japan Airlines anunció la cancelación de 109 vuelos con destino o procedentes de las prefecturas de Hokkaido, en el norte, y Tottori, en el oeste. All Nippon Airways canceló otros 95 vuelos.",
+   "fecha": "2026-12-26T15:07:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/actriz-hilary-swank-da-luz-tercer-hijo-52-anos_1798297202",
+   "titulo": "La actriz Hilary Swank da a luz a su tercer hijo a los 52 años",
+   "resumen": "La actriz, ganadora de dos premios Óscar, no ha revelado el nombre ni el sexo del bebé, fruto de su matrimonio con el empresario Philip Schneider, con quien se casó en agosto de 2018.",
+   "fecha": "2026-12-26T15:01:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-declarara-desastre-departamental-hay-dos-mil-familias-afectadas-9-muertos-riadas_1798297170",
+   "titulo": "La Paz declarará desastre departamental; hay más de dos mil familias afectadas y 9 muertos por riadas",
+   "resumen": "Entre las medidas de contingencia, la Gobernación de La Paz alista el traslado de comunidades enteras que quedaron inundadas por las riadas. Aún se busca personas desaparecidas y el Sedcam atiende casos de emergencia",
+   "fecha": "2026-12-26T14:59:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-familia-de-jacky-liang-el-chef-asesinado-en-el-metro-de-nueva-york-viaja-a-china-para-darle-la-noticia-a-su-madre/",
+   "titulo": "La familia de Jacky Liang, el chef asesinado en el metro de Nueva York, viaja a China para darle la noticia a su madre",
+   "resumen": "Los parientes se trasladarán a Guangdong para informar a la mujer de 75 años, que aún desconoce el ataque ocurrido en Brooklyn. En paralelo, un acusado de 17 años será juzgado como adulto y el entorno de la víctima prepara una fundación",
+   "fecha": "2026-12-26T14:50:06+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/tendencias/creadora-de-contenido-peruana-anuncia-que-llegara-a-bolivia-a-regalar-juguetes-para-los-ninos-CD25738129",
    "titulo": "Creadora de contenido peruana anuncia que llegará a Bolivia a regalar juguetes para los niños",
@@ -3415,104 +3513,6 @@
    "resumen": "Potosí, 24 de diciembre de 2026 (ABI).- Una mujer palliri que trabaja en las minas, niños y adolescentes que ingresan a los socavones, problemas de abastecimiento de agua y una ciudad que contrasta su riqueza histórica con las dificultades de sus habitantes forman parte de las reflexiones de un grupo de estudiantes de Sociología de […] La entrada De la cúspide del mundo al cerro que se hunde: un libro interpela la realidad de Potosí se publicó…",
    "fecha": "2026-12-24T14:12:27+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/defensa-prioriza-atencion-evacuacion-familias-damnificadas-inundaciones-tres-municipios-norte-paceno/202612241011121000947.html",
-   "titulo": "Defensa prioriza la atención de familias damnificadas por inundaciones en tres municipios del norte paceño",
-   "resumen": "Tipuani, Mapiri y Sorata continúan afectados por las inundaciones y el colapso de puentes. El ministro Ernesto Justiniano anunció que se dará prioridad a mujeres, niños y personas enfermas que necesitan salir de las comunidades con dificultades de acceso.",
-   "fecha": "2026-12-24T14:11:12+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/att-fiscaliza-presunta-filtraci%C3%B3n-de-datos-personales-de-clientes-de-una-telef%C3%B3nica",
-   "titulo": "ATT fiscaliza presunta filtración de datos personales de clientes de una telefónica",
-   "resumen": "La Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) informó que ha iniciado una fiscalización para verificar una presunta exposición de datos personales de clientes y exclientes de la empresa telefónica NUEVATEL PCS.",
-   "fecha": "2026-12-24T14:11:07+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://abi.bo/ministro-de-la-presidencia-ratifica-respeto-a-ley-de-imprenta-la-libertad-de-expresion-y-de-prensa/",
-   "titulo": "Ministro de la Presidencia ratifica respeto a Ley de Imprenta, la libertad de expresión y de prensa",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI).– El ministro de la Presidencia, Fernando Aramayo, ratificó este jueves que el Gobierno nacional respeta la Ley de Imprenta, la libertad de expresión y de prensa en el país. “Somos claros y categóricos, respetamos la Ley de Imprenta, la independencia de los órganos del poder público, la […] La entrada Ministro de la Presidencia ratifica respeto a Ley de Imprenta, la libertad de expresión y de prensa se…",
-   "fecha": "2026-12-24T14:05:51+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/este-jueves-instituciones-publicas-atienden-en-horario-continuo-por-nochebuena-el-viernes-es-feriado-nacional-HB25715200",
-   "titulo": "Este jueves instituciones públicas atienden en horario continuo por Nochebuena; el viernes es feriado nacional",
-   "resumen": "La disposición del Ministerio de Trabajo rige también para el jueves 31 de diciembre y el feriado de Año Nuevo; en el sector privado, la adecuación del horar...",
-   "fecha": "2026-12-24T14:05:27.625445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/anuncian-la-implementacion-de-un-sistema-digital-y-control-por-qr-para-los-visitantes-del-penal-de-palmasola-KB25715690",
-   "titulo": "Anuncian la implementación de un sistema digital y control por QR para los visitantes del penal de Palmasola",
-   "resumen": "Fue el gobernador del recinto quien confirmó el dato y aseguró que tiene como fin tener mayores datos del personal que ingresa y sale de esta cárcel",
-   "fecha": "2026-12-24T14:05:27.625445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/ladron-roba-un-celular-y-se-transfiere-bs-78000-de-las-cuentas-de-un-adulto-mayor-MB25714967",
-   "titulo": "Ladrón roba un celular y se transfiere Bs 78.000 de las cuentas de un adulto mayor",
-   "resumen": "El hecho se registró en la zona del Plan Tres Mil, donde familiares capturaron al presunto responsable luego de que vaciara las cuentas bancarias de la vícti...",
-   "fecha": "2026-12-24T14:05:27.625445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/insolito/bailarina-convulsiona-durante-el-espectaculo-de-medio-tiempo-de-un-juego-de-la-nba-NB25714779",
-   "titulo": "Bailarina convulsiona durante el espectáculo de medio tiempo de un juego de la NBA",
-   "resumen": "La joven sufrió una aparente convulsión en plena coreografía durante el partido entre Miami Heat y los Chicago Bulls",
-   "fecha": "2026-12-24T14:05:27.625445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/ronald-arnez-desafia-la-adrenalina-en-el-globo-de-la-muerte-durante-el-show-navideno-CB25715777",
-   "titulo": "Ronald Arnez desafía la adrenalina en el “Globo de la Muerte” durante el show navideño",
-   "resumen": "El presentador fue uno de los protagonistas del Circo Argentino que celebró con espectáculos, regalos y chocolatadas a los niños y niñas de Cochabamba",
-   "fecha": "2026-12-24T14:05:27.625445+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/colapso-un-deposito-en-construccion-en-texas-mato-a-tres-trabajadores-e-hirio-a-otros-tres-en-cuestion-de-segundos/",
-   "titulo": "Colapsó un depósito en construcción en Texas: mató a tres trabajadores e hirió a otros tres en cuestión de segundos",
-   "resumen": "El edificio, de casi 3.700 metros cuadrados, se vino abajo sobre la Autopista 83 Norte; el alcalde de Laredo declaró emergencia y la causa sigue sin determinarse",
-   "fecha": "2026-12-24T14:04:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/evaluacion-de-los-primeros-12-meses-de-gobierno-de-rodrigo-paz-repris-3/",
-   "titulo": "EVALUACIÓN DE LOS PRIMEROS 12 MESES DE GOBIERNO DE RODRIGO PAZ (Reprís)",
-   "resumen": "EVALUACIÓN DE LOS PRIMEROS 12 MESES DE GOBIERNO DE RODRIGO PAZ (Reprís) 🎙️ INVITADOS: ➡️ Javier Gómez, Economista ➡️ Jaime Coronado, Economista 🎙️ CONDUCE: ➡️ Eduardo Pando, Economista ¡Sigue toda nuestra programación en vivo a través de la señal de Otro Kanal!",
-   "fecha": "2026-12-24T14:03:21+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://abi.bo/ende-fortalece-la-integracion-fronteriza-con-infraestructura-electrica-hacia-extrema/",
-   "titulo": "ENDE fortalece la integración fronteriza con infraestructura eléctrica hacia Extrema",
-   "resumen": "Pando, 24 de diciembre de 2026 (ABI). – Con la construcción de infraestructura eléctrica en el tramo Vera Cruz–Extrema, en el departamento de Pando, la Empresa Nacional de Electricidad (ENDE) acompaña la puesta en marcha del Módulo Temporal Fronterizo Extrema–San Lorenzo, inaugurado el martes pasado como un paso clave para la integración entre Bolivia y […] La entrada ENDE fortalece la integración fronteriza con infraestructura eléctrica hacia…",
-   "fecha": "2026-12-24T13:58:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/sostenibilidad-y-negocios/etica-empresarial-naciones-unidas-impulsa-nuevas-herramientas-combatir-corrupcion_1798120664",
-   "titulo": "Ética empresarial: Naciones Unidas impulsa nuevas herramientas para combatir la corrupción",
-   "resumen": "Una nueva guía de ética y cumplimiento busca fortalecer la integridad empresarial y contribuir a mercados más transparentes y competitivos. En Bolivia, la acción colectiva del sector privado cobra especial relevancia",
-   "fecha": "2026-12-24T13:57:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/defensa-civil-continua-la-asistencia-en-tipuani-mapiri-y-sorata-tras-las-inundaciones-en-la-paz/",
-   "titulo": "Defensa Civil continúa la asistencia en Tipuani, Mapiri y Sorata tras las inundaciones en La Paz",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El Gobierno nacional informó que, a través del Viceministerio de Defensa Civil, continuará con las labores de asistencia a las familias afectadas por las inundaciones en el norte del departamento de La Paz. El ministro de Defensa, Ernesto Justiniano, afirmó que los municipios de Tipuani, Mapiri […] La entrada Defensa Civil continúa la asistencia en Tipuani, Mapiri y Sorata tras las inundaciones en La Paz…",
-   "fecha": "2026-12-24T13:55:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/sorata-defensa-confirma-recuperacion-del-cuerpo-de-un-minero-fallecido-en-la-mina-san-lorenzo-de-luriacani/?utm_source=rss&utm_medium=rss&utm_campaign=sorata-defensa-confirma-recuperacion-del-cuerpo-de-un-minero-fallecido-en-la-mina-san-lorenzo-de-luriacani",
-   "titulo": "Sorata: Defensa confirma recuperación del cuerpo de un minero fallecido en la mina San Lorenzo de Luriacani",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó la recuperación del cuerpo del minero que falleció durante la inundación de la mina San Lorenzo de Luriacani, municipio de Sorata, en el… The post Sorata: Defensa confirma recuperación del cuerpo de un minero fallecido en la mina San Lorenzo de Luriacani first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T13:55:02+00:00",
-   "medio": "Oxígeno"
   }
  ]
 }
