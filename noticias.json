@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:00:38.268533+00:00",
+ "actualizado": "2026-12-26T02:52:49.568867+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/reportan-incendio-en-el-centro-de-la-capital-crucena-FD25734551",
+   "titulo": "Reportan incendio en el centro de la capital cruceña",
+   "resumen": "Según el reporte preliminar, el fuego se originó al interior de un domicilio particular ubicado en la calle Ayacucho, a poca distancia de la Plaza principal",
+   "fecha": "2026-12-26T02:52:49.568867+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/la-piramide-de-kelsen/?utm_source=rss&utm_medium=rss&utm_campaign=la-piramide-de-kelsen",
+   "titulo": "La pirámide de Kelsen",
+   "resumen": "La obra más famosa de Kelsen es la Teoría pura del derecho, y en ella no aparece la palabra pirámide. Kelsen escribe sobre una «estructura jerárquica» y «estratos superpuestos», en… The post La pirámide de Kelsen first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-26T02:16:38+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://eldeber.com.bo/santa-cruz/incendio-inmueble-calle-ayacucho-preocupa-vecinos-centro-ciudad_1798249178",
    "titulo": "Incendio en un inmueble de la calle Ayacucho preocupa a vecinos del centro de la ciudad",
@@ -428,6 +442,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eju.tv/2026/12/siete-bebes-nacieron-entre-nochebuena-y-navidad-en-el-hospital-de-la-mujer-de-la-paz/",
+   "titulo": "Siete bebés nacieron entre Nochebuena y Navidad en el Hospital de la Mujer de La Paz",
+   "resumen": "",
+   "fecha": "2026-12-25T19:49:59+00:00",
+   "medio": "eju.tv"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/las-riadas-ya-dejan-nueve-fallecidos-en-la-paz-las-brigadas-se-movilizan-con-ayuda-MD25730590",
    "titulo": "Las riadas ya dejan nueve fallecidos en La Paz; las brigadas se movilizan con ayuda",
    "resumen": "Lodo, palizada y material de arrastre arrasaron zonas pobladas y actividades mineras que operan en las riberas de ríos como el Tipuani.",
@@ -512,11 +533,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eju.tv/2026/12/retienen-dos-horas-a-comision-de-ajam-que-investigaba-mineria-ilegal-en-pocoata/",
+   "titulo": "Retienen dos horas a comisión de AJAM que investigaba minería ilegal en Pocoata",
+   "resumen": "",
+   "fecha": "2026-12-25T19:39:09+00:00",
+   "medio": "eju.tv"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/trump-convoca-14-presidentes-escudo-americas-florida/202612251532571000998.html",
    "titulo": "Trump convoca a 14 presidentes del Escudo de las Américas en Florida",
    "resumen": "El presidente de EEUU, Donald Trump, convocó a los líderes del Escudo de las Américas a una cena el 29 de diciembre, a las 18:00, en Mar-a-Lago, Florida. La alianza, creada en marzo de 2026, coordina acciones contra el narcotráfico y el crimen...",
    "fecha": "2026-12-25T19:32:57+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eju.tv/2026/12/ypfb-refuerza-despachos-de-combustibles-para-garantizar-el-abastecimiento/",
+   "titulo": "YPFB refuerza despachos de combustibles para garantizar el abastecimiento",
+   "resumen": "",
+   "fecha": "2026-12-25T19:30:42+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/25/nuevas-leyes-y-cambios-en-eeuu-desde-enero-de-2027-aumentan-los-salarios-los-beneficios-fiscales-y-los-aportes-jubilatorios/",
@@ -573,6 +608,13 @@
    "resumen": "La actividad fue posible gracias al compromiso de voluntarios, colaboradores y personas de buen corazón que se sumaron a esta causa",
    "fecha": "2026-12-25T18:37:36+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/mi-teleferico-amplia-su-presencia-internacional-con-la-operacion-del-transmicable-de-bogota-desde-el-29-de-diciembre/",
+   "titulo": "Mi Teleférico amplía su presencia internacional con la operación del TransMiCable de Bogotá desde el 29 de diciembre",
+   "resumen": "",
+   "fecha": "2026-12-25T18:30:02+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://eldeber.com.bo/pais/caso-mariaca-encuentran-pruebas-allanamiento-seguencoma_1798223111",
@@ -3470,48 +3512,6 @@
    "titulo": "Una madre demandó a OpenAI porque ChatGPT diagnosticó un aborto, desafió a sus médicos y llevó su reducción de antidepresivos a una crisis suicida",
    "resumen": "La paciente de Ohio sostiene que el chatbot interpretó sus ecografías y dirigió la baja de su antidepresivo; reclama un monitor independiente y destruir modelos entrenados con sus datos",
    "fecha": "2026-12-24T11:02:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/rescatan-con-vida-a-26-mineros-que-estaban-atrapados-en-sorata-confirman-un-muerto-EA25708387",
-   "titulo": "Rescatan con vida a 26 mineros que estaban atrapados en Sorata; confirman un muerto",
-   "resumen": "Tras las labores ejecutadas a lo largo de la jornada, el personal de la Armada Boliviana logró concretar la salida de los trabajadores atrapados tras cerca d...",
-   "fecha": "2026-12-24T10:57:24.858710+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/recuperan-el-cuerpo-del-minero-fallecido-en-la-mina-de-sorata-y-se-anticipa-que-lo-trasladaran-a-el-alto-IB25713847",
-   "titulo": "Recuperan el cuerpo del minero fallecido en la mina de Sorata y se anticipa que lo trasladarán a El Alto",
-   "resumen": "El trabajador falleció en el interior de la mina San Lorenzo de Luriacani y su cuerpo será trasladado a El Alto",
-   "fecha": "2026-12-24T10:57:24.858710+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-diesel-baja-bs-049-y-desde-este-24-de-diciembre-cuesta-bs-1718-por-litro-CB25713735",
-   "titulo": "El diésel baja Bs 0,49 y desde este 24 de diciembre cuesta Bs 17,18 por litro",
-   "resumen": "La ANH informó que el nuevo precio rige desde las 00:00 de este 24 de diciembre en estaciones de servicio",
-   "fecha": "2026-12-24T10:57:24.858710+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/nochebuena-con-lluvia-o-calor-asi-estara-el-clima-en-santa-cruz-este-24-de-diciembre-JB25713912",
-   "titulo": "¿Nochebuena con lluvia o calor? Así estará el clima en Santa Cruz este 24 de diciembre",
-   "resumen": "Según el pronóstico del Senamhi, la capital cruceña tendrá una jornada marcada por las altas temperaturas y no se prevén lluvias",
-   "fecha": "2026-12-24T10:57:24.858710+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/rescatan-el-cuerpo-del-minero-que-falleci%C3%B3-luego-de-estar-atrapado-en-sorata",
-   "titulo": "Rescatan el cuerpo del minero que falleció luego de estar atrapado en Sorata",
-   "resumen": "Luego de varias horas de trabajo, se ha logrado rescatar el cuerpo del minero que falleció en un yacimiento de la comunidad San Lorenzo de Luriacani en Sorata. Según reportó red Uno, el fallecido es Juan Carlos Ramírez, cuyo cuerpo fue rescatado aún durante la noche. El ministro Ernesto Justiniano informó anteriormente que se había rescatado con vida a 26 mineros, mientras que uno había logrado salir antes y otro no lo había logrado. Los mineros…",
-   "fecha": "2026-12-24T10:50:36+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/mas-de-10000-demoras-y-456-vuelos-cancelados-por-la-tormenta-invernal-que-golpea-estados-unidos-en-navidad/",
-   "titulo": "Más de 10.000 demoras y 456 vuelos cancelados por la tormenta invernal que golpea Estados Unidos en Navidad",
-   "resumen": "Un sistema de baja presión que se extiende por más de 1.600 kilómetros afecta a unos 300 millones de personas en la semana de mayor movimiento del año, con vuelos cancelados, carreteras cortadas y estados de emergencia en varios estados",
-   "fecha": "2026-12-24T10:47:04+00:00",
    "medio": "Infobae"
   }
  ]
