@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:43:33.036270+00:00",
+ "actualizado": "2026-12-26T17:39:09.816950+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-investiga-nuevo-caso-de-feminicidio-en-el-alto-cifra-nacional-asciende-a-91-victimas-FD25739518",
+   "titulo": "Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas",
+   "resumen": "el hecho salió a la luz tras la denuncia de vecinos de la zona Mercedario, quienes alertaron sobre la presencia de un cuerpo sin vida en la vía pública",
+   "fecha": "2026-12-26T17:39:09.816950+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/la-paz-bomberos-controla-un-incendio-en-un-edificio-en-bajo-vino-tinto/",
+   "titulo": "La Paz: Bomberos controla un incendio en un edificio en Bajo Vino Tinto",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- Efectivos de Bomberos atendieron este sábado un incendio registrado en un edificio ubicado en la zona Bajo Vino Tinto, en la ciudad de La Paz. El fuego se inició cerca de las 10.00 en un inmueble situado en la avenida Baltazar de Salas y la calle Final […] La entrada La Paz: Bomberos controla un incendio en un edificio en Bajo Vino Tinto se publicó primero en ABI .",
+   "fecha": "2026-12-26T17:21:40+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/revilla-apunta-super-nino-explotacion-minera-crecida-rios-norte-paz/202612261316401001045.html",
+   "titulo": "Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz",
+   "resumen": "La autoridad departamental remarcó que el Súper Niño no solo golpea al departamento de La Paz, sino también a diferentes regiones de Latinoamérica, como Ecuador y Perú, donde se registraron pérdidas de vidas humanas y afectaciones por las intensas lluvias que provocaron inundaciones y avalanchas.",
+   "fecha": "2026-12-26T17:16:40+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/experimento-asfi-revela-como-confianza-puede-convertir-personas-victimas-estafas/202612261308261001043.html",
+   "titulo": "Experimento de la ASFI revela cómo la confianza puede convertir a las personas en víctimas de estafas",
+   "resumen": "En el experimento, se ofreció convertir 10 bolivianos en 100 dólares, y muchos accedieron sin preguntar de qué agencia o institución se trataba y ni siquiera pidieron explicación alguna. Incluso, algunas personas ni siquiera podían verificar si los billetes multiplicados eran reales o falsos.",
+   "fecha": "2026-12-26T17:08:26+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/sus-hijos-ya-tienen-un-techo-propio-2-318-madres-y-padres-solteros-se-benefician-con-viviendas-sociales/",
+   "titulo": "Sus hijos ya tienen un techo propio: 2.318 madres y padres solteros se benefician con viviendas sociales",
+   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- Un total de 2.318 madres y padres solteros se beneficiaron con viviendas sociales en Bolivia durante el primer año de gestión del ministro de Obras Públicas, Mauricio Zamora, informó esa cartera de Estado. Del total de beneficiarios, 1.918 son madres solteras y 400 padres solteros. Santa Cruz […] La entrada Sus hijos ya tienen un techo propio: 2.318 madres y padres solteros se benefician con viviendas…",
+   "fecha": "2026-12-26T17:03:56+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261226/hospitales-cinco-ciudades-reportan-nacimiento-18-bebes-navidad",
+   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
+   "resumen": "Un total de 18 bebés nacieron en establecimientos de salud de cinco ciudades de Bolivia durante las celebraciones de Nochebuena y Navidad. Los nacimientos se registraron en La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro. En La Paz, el Hospital de la Mujer reportó siete nacimientos, tres niñas y cuatro niños, entre el 24 y el 25 de diciembre. El personal médico atendió tres partos y cuatro cesáreas. Los recién nacidos se encuentran estables…",
+   "fecha": "2026-12-26T17:02:20+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/como-es-el-uss-hershel-woody-williams-el-buque-de-guerra-de-eeuu-que-fue-visto-frente-a-cuba/",
+   "titulo": "Cómo es el USS Hershel “Woody” Williams, el buque de guerra de EEUU que fue visto frente a Cuba",
+   "resumen": "La base flotante fue avistada el 24 de diciembre a unos 12 kilómetros de Playa Covarrubias, en la costa nororiental cubana, con al menos cinco helicópteros a bordo, en medio de la tensión entre Washington y La Habana",
+   "fecha": "2026-12-26T16:53:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/rescatan-perezoso-que-encontraba-vivienda-particular-santa-cruz/202612261251251001041.html",
+   "titulo": "Rescatan a un perezoso que se encontraba en una vivienda particular en Santa Cruz",
+   "resumen": "El animal silvestre fue encontrado en el patio del inmueble, por lo que los bomberos aplicaron los procedimientos correspondientes para ponerlo a salvo.",
+   "fecha": "2026-12-26T16:51:25+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/gac-aion-tienen-vehiculo-electrico-suv-hibrido-enchufable-vendidos-bolivia_1798303422",
+   "titulo": "GAC y AION tienen el vehículo eléctrico y el SUV híbrido enchufable más vendidos de Bolivia",
+   "resumen": "Las marcas, representadas oficialmente en Bolivia por VIAGGIO, también ocupan el segundo lugar en ventas de SUVs híbridos enchufables con la GAC S7",
+   "fecha": "2026-12-26T16:43:42+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/santa-cruz-bomberos-controlan-incendio-en-una-vivienda-de-la-calle-ayacucho-sin-heridos-DD25738568",
    "titulo": "Santa Cruz: Bomberos controlan incendio en una vivienda de la calle Ayacucho sin heridos",
@@ -41,6 +104,20 @@
    "resumen": "El creador de contenido Reciel Xarson viajó para un aumento pectoral, pero revisó su expediente y encontró que le pusieron prótesis mamarias de 300 ml",
    "fecha": "2026-12-26T16:43:33.036270+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/hospitales-cinco-ciudades-reportan-nacimiento-18-bebes-navidad/202612261242471001039.html",
+   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
+   "resumen": "En Cochabamba, la Maternidad Germán Urquidi y el Hospital Materno Infantil reportaron cuatro nacimientos. Entre ellos se encuentran gemelos, un niño y una niña, que nacieron mediante cesárea.",
+   "fecha": "2026-12-26T16:42:47+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/asamblea-legislativa-debe-cumplir-paso-elegir-nuevo-fiscal_1798303122",
+   "titulo": "La Asamblea Legislativa debe cumplir un paso más para elegir al nuevo fiscal",
+   "resumen": "La Comisión Mixta de Justicia de la Asamblea Legislativa debe cumplir 13 pasos en el proceso de selección de postulantes a fiscal general del Estado. Se prevé que la convocatoria se lanzará la primera quincena de enero",
+   "fecha": "2026-12-26T16:38:42+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/bomberos-colapsa-planta-alta-vivienda-incendio-centro-santa-cruz/202612261238171001037.html",
@@ -106,6 +183,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261226/fiscalia-investiga-nuevo-caso-feminicidio-alto-cifra-nacional-asciende",
+   "titulo": "Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas",
+   "resumen": "El Ministerio Público investiga un nuevo caso de feminicidio en la ciudad de El Alto, donde Santusa T. A., de 44 años, perdió la vida de forma violenta. El principal sospechoso es Carlos G. Á., de 41 años. Con este hecho, la cifra de víctimas de feminicidio en Bolivia asciende a 91 en lo que va de 2026, informó el fiscal departamental de La Paz, Gabriel Quiroga Vargas.",
+   "fecha": "2026-12-26T16:00:42+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/bomberos-colapsa-la-planta-alta-de-una-vivienda-por-un-incendio-en-el-centro-de-santa-cruz/",
    "titulo": "Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz",
    "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- El director departamental de Bomberos de la Policía en Santa Cruz, Kibert Rioja, informó este sábado que un incendio de magnitud ocasionó el colapso de la planta alta de una vivienda en la zona central de la ciudad de Santa Cruz. El hecho se registró a las […] La entrada Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz se publicó primero en ABI .",
@@ -118,6 +202,13 @@
    "resumen": "William Paul Lewis quedó detenido el 23 de diciembre. La víctima de 15 había desaparecido tras un partido de básquetbol en las afueras de Denver y su familia esperó más de cinco décadas por justicia",
    "fecha": "2026-12-26T15:57:07+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261226/avistan-buque-guerra-ee-uu-frente-costa-cuba",
+   "titulo": "Avistan buque de guerra de EE. UU. frente a la costa de Cuba",
+   "resumen": "Los pasajeros de un crucero avistaron el buque de guerra de la Marina de EEUU Hershel \"Woody\" Williams frente a la Costa de Cuba el 24 de diciembre, en medio de temores cada vez mayores en la isla ante una posible acción militar estadounidense. En la cubierta del buque se pueden observar varios helicópteros. En los últimos días EEUU ha llevado a cabo una serie de ejercicios en el Caribe, incluso cerca de su base naval en la bahía de Guantánamo.…",
+   "fecha": "2026-12-26T15:45:48+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/policial/fiscalia-registra-hecho-feminicidio-alto-suman-mas-90-casos-ano/202612261144311001031.html",
@@ -211,6 +302,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/deportes/villamil-busca-nuevo-destino-peru-aparece-opcion_1798297595",
+   "titulo": "Villamil busca nuevo destino y Perú aparece como una opción",
+   "resumen": "Alianza Lima, Sporting Cristal y Universitario de Deportes aparecen entre los clubes interesados en el mediocampista boliviano. Desde Ecuador señalan que Liga de Quito no lo tendría en sus planes para 2027 y busca una salida mediante una cesión u otra operación.",
+   "fecha": "2026-12-26T15:06:35+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/sociales/actriz-hilary-swank-da-luz-tercer-hijo-52-anos_1798297202",
    "titulo": "La actriz Hilary Swank da a luz a su tercer hijo a los 52 años",
    "resumen": "La actriz, ganadora de dos premios Óscar, no ha revelado el nombre ni el sexo del bebé, fruto de su matrimonio con el empresario Philip Schneider, con quien se casó en agosto de 2018.",
@@ -230,6 +328,13 @@
    "resumen": "Los parientes se trasladarán a Guangdong para informar a la mujer de 75 años, que aún desconoce el ataque ocurrido en Brooklyn. En paralelo, un acusado de 17 años será juzgado como adulto y el entorno de la víctima prepara una fundación",
    "fecha": "2026-12-26T14:50:06+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261226/diario-espanol-pais-destaca-iluminacion-navidena-del-cristo-concordia",
+   "titulo": "El diario español El País destaca la iluminación navideña del Cristo de la Concordia entre las postales del mundo",
+   "resumen": "El despliegue navideño en el Cristo de la Concordia de Cochabamba captó la atención de la prensa internacional. El prestigioso periódico español El País incluyó las imágenes del emblemático monumento boliviano en un video especial publicado este 25 de diciembre, titulado \"De las 50.000 bombillas del árbol del Rockefeller Center a las fiestas en guerra de Ucrania: las luces de Navidad por el mundo\".",
+   "fecha": "2026-12-26T14:42:50+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/tendencias/creadora-de-contenido-peruana-anuncia-que-llegara-a-bolivia-a-regalar-juguetes-para-los-ninos-CD25738129",
@@ -274,6 +379,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/futbol/acuerdo-salarial-dorny-romero-le-dice-adios-bolivar_1798294808",
+   "titulo": "Sin acuerdo salarial, Dorny Romero le dice adiós a Bolívar",
+   "resumen": "El delantero dominicano no aceptó la propuesta de reducción salarial presentada por la dirigencia celeste y decidió no continuar en el club. Su representante confirmó la desvinculación y adelantó que próximamente se conocerá el nuevo destino del goleador.",
+   "fecha": "2026-12-26T14:20:08+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/los-bomberos-de-estados-unidos-esperan-cuatro-anos-por-camiones-que-duplicaron-su-precio-desde-la-pandemia/",
    "titulo": "Los bomberos de Estados Unidos esperan cuatro años por camiones que duplicaron su precio desde la pandemia",
    "resumen": "Fabricantes que concentran el 70% del mercado enfrentan demandas judiciales, una caída del 20% en su producción y flotas agotadas que en algunos casos obligaron a usar camionetas SUV para atender emergencias",
@@ -307,6 +419,13 @@
    "resumen": "Los 16 equipos de la División Profesional podrían estar sujetos a un nuevo mecanismo de fiscalización económica. La propuesta contempla sanciones progresivas para las instituciones que incumplan con el pago de salarios, desde llamados de atención hasta la pérdida de puntos y la prohibición de inscribir futbolistas.",
    "fecha": "2026-12-26T14:02:14+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261226/pleno-acercamiento-ee-uu-trump-invita-rodrigo-paz-cumbre-seguridad",
+   "titulo": "En pleno acercamiento con EE. UU., Trump invita a Rodrigo Paz a cumbre de seguridad",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, convocó a 14 jefes de Estado y de Gobierno de América Latina, entre ellos el mandatario boliviano Rodrigo Paz, a una cena oficial prevista para el próximo 29 de diciembre en Mar-a-Lago, Palm Beach, Florida. El encuentro forma parte de la iniciativa Escudo de las Américas, impulsada por Washington para fortalecer la cooperación regional en la lucha contra el narcotráfico y el crimen organizado…",
+   "fecha": "2026-12-26T14:02:13+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/subsidiaria-de-ypfb-mantiene-certificaciones-internacionales-para-sus-operaciones-hidrocarburiferas/",
@@ -379,6 +498,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261226/espinoza-verdadera-prueba-del-regimen-economico-sera-precio-gasolina",
+   "titulo": "Espinoza: la verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos",
+   "resumen": "El exministro de Economía Gabriel Espinoza sostuvo que el nuevo régimen económico todavía debe superar una prueba decisiva: la aplicación de medidas que fueron postergadas durante la transición cambiaria, entre ellas el ajuste del precio de la gasolina, la eliminación de los topes a las tasas de interés y la adopción de medidas referidas a los ingresos fiscales.",
+   "fecha": "2026-12-26T13:35:08+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/espinoza-verdadera-prueba-regimen-economico-sera-precio-gasolina-eliminar-topes-tasas-medidas-ingresos/202612260924581001025.html",
    "titulo": "Espinoza: la verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos",
    "resumen": "En su documento de trabajo titulado Unificar por convergencia: diseño, secuencia y economía política de la salida del tipo de cambio administrado en Bolivia (2025–2026) , Espinoza reveló que parte del ajuste económico quedó diferido por situaciones como los bloqueos de caminos.",
@@ -405,6 +531,13 @@
    "resumen": "\"Aún hoy vemos las trágicas consecuencias de esta profecía en las persecuciones contra los cristianos y en las heridas de muchos pueblos. ¡Cuántas veces, de hecho, se pide la paz, pero se quiere la guerra! ¡Cuántas veces se promete el bien de todos, pero se favorecen los intereses de unos pocos!\", denunció.",
    "fecha": "2026-12-26T13:05:06+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261226/reforma-judicial-sera-anunciada-4-enero-magistrada-del-tsj",
+   "titulo": "Reforma judicial será anunciada el 4 de enero, según magistrada del TSJ",
+   "resumen": "La estrategia para impulsar una reforma judicial será anunciada el próximo 4 de enero, durante la inauguración del año judicial, informó Miriam Rosell, magistrada titular del Tribunal Supremo de Justicia (TSJ) en representación de Santa Cruz. \"El presidente Rodrigo Paz va a anunciar (la reforma judicial) el 4 de enero, en la inauguración del año judicial, junto con el presidente del Tribunal Supremo de Justicia. Cuando vamos a empezar a trabajar…",
+   "fecha": "2026-12-26T13:03:06+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/controlan-incendio-calle-ayacucho-vecino-sufrio-intoxicacion-rescataron-dos-animales_1798289738",
@@ -454,6 +587,13 @@
    "resumen": "El exministro de Economía Gabriel Espinoza sostuvo que el nuevo régimen económico todavía debe superar una prueba decisiva: la aplicación de medidas que fueron postergadas durante la transición cambiaria, entre ellas el ajuste del precio de la gasolina, la eliminación de los topes a las tasas de interés y la adopción de medidas referidas a los ingresos fiscales.",
    "fecha": "2026-12-26T12:16:53+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261226/incendio-inmueble-del-centro-santa-cruz-moviliza-bomberos",
+   "titulo": "Incendio en un inmueble del centro de Santa Cruz moviliza a los bomberos",
+   "resumen": "Un aparatoso incendio en el segundo piso de una vivienda ubicada en la calle Ayacucho, centro de la ciudad, amenaza con extenderse a las casas aledañas. Los vecinos claman por ayuda urgente de los bomberos. Las imágenes de video grabadas por un vecino muestra cómo se consume la segunda planta de la vivienda en la que se ubica una imprenta mientras otros vecinos intenta, infructuosamente, apagar las llamas con extintores. Otros vecinos llaman de…",
+   "fecha": "2026-12-26T12:13:43+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/ordenan-liberar-en-24-horas-a-dos-cubanos-detenidos-en-florida-sin-derecho-a-fianza-pese-a-tener-parole/",
@@ -3373,146 +3513,6 @@
    "resumen": "En un comunicado, la ATT informó que la labor comenzó en el marco de sus atribuciones, con el fin de “verificar los hechos, su alcance y las medidas de protección de información implementadas por el operador, así como analizar los aspectos regulatorios pertinentes conforme a la normativa vigente”",
    "fecha": "2026-12-24T15:51:29+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/legislativo-de-la-paz-declara-emergencia-y-duelo-por-muertes-y-afectaciones-ante-lluvias-y-sequias/",
-   "titulo": "Legislativo de La Paz declara emergencia y duelo por muertes y afectaciones ante lluvias y sequias",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – La Asamblea Legislativa Departamental de La Paz (ALDLP) declaró emergencia y duelo departamental por las muertes y afectaciones ocasionadas por las lluvias, riadas y sequias en diferentes municipios paceños. Además, la instancia legislativa dio curso a transferencias de recursos para la atención de las emergencias. “La […] La entrada Legislativo de La Paz declara emergencia y duelo por muertes y…",
-   "fecha": "2026-12-24T15:47:55+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/detective-dumbledore-lugares-nunca-antes-vistos-hogwarts-sorpresas-trae-nueva-serie-harry-potter_1798127041",
-   "titulo": "El \"detective\" Dumbledore y lugares nunca antes vistos de Hogwarts: qué sorpresas trae la nueva serie de Harry Potter",
-   "resumen": "Los dos primeros episodios estarán disponibles para su reproducción en streaming en todo el mundo exactamente a la misma hora en HBO Max, a partir de las 08:00 (GMT) del día de Navidad.",
-   "fecha": "2026-12-24T15:44:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/liberan-a-inmigrantes-detenidos-en-el-centro-krome-de-miami-dade-tras-la-protesta-sos/",
-   "titulo": "Liberan a inmigrantes detenidos en el centro Krome de Miami-Dade tras la protesta “SOS”",
-   "resumen": "Una coalición de ocho organizaciones presentó una queja formal ante el DHS por reclusión prolongada, negligencia médica y posibles violaciones al debido proceso en instalaciones migratorias de Florida",
-   "fecha": "2026-12-24T15:43:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/que-deben-hacer-los-pasajeros-ante-retrasos-o-cancelaciones-de-vuelos-por-navidad-en-estados-unidos/",
-   "titulo": "Qué deben hacer los pasajeros ante retrasos o cancelaciones de vuelos por Navidad en Estados Unidos",
-   "resumen": "Las aplicaciones oficiales permiten revisar cambios, mientras especialistas aconsejan rapidez, flexibilidad y consultas previas sobre rutas disponibles durante una tormenta invernal",
-   "fecha": "2026-12-24T15:42:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/att-activa-fiscalizacion-tras-presunta-filtracion-de-datos-personales-de-clientes-de-empresa-telefonica/",
-   "titulo": "ATT activa fiscalización tras presunta filtración de datos personales de clientes de empresa telefónica",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – La Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) activó un proceso de fiscalización luego de conocer una presunta exposición de datos personales de clientes y exclientes de Nuevatel PCS de Bolivia S.A. En un comunicado, la institución informó que la labor comenzó en […] La entrada ATT activa fiscalización tras presunta filtración de datos personales de clientes de…",
-   "fecha": "2026-12-24T15:30:46+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/bdp-obtiene-sello-internacional-por-sus-avances-en-igualdad-de-genero/",
-   "titulo": "BDP obtiene sello internacional por sus avances en igualdad de género",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – El Banco de Desarrollo Productivo (BDP) obtuvo el Sello de Igualdad de Género para Instituciones Financieras Públicas (SIG-IF), en categoría Bronce, un reconocimiento internacional promovido por el Programa de las Naciones Unidas para el Desarrollo (PNUD) y el Banco de Desarrollo de América Latina y el […] La entrada BDP obtiene sello internacional por sus avances en igualdad de género se publicó primero…",
-   "fecha": "2026-12-24T15:30:20+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/fbf-propone-3-torneos-temporada-2027/202612241129181000952.html",
-   "titulo": "La FBF propone 3 torneos para la temporada 2027",
-   "resumen": "La Federación Boliviana de Fútbol (FBF) planteó la disputa de tres campeonatos oficiales para la gestión 2027, además de establecer los requisitos obligatorios que deberán cumplir los clubes para ser admitidos en la máxima categoría. De...",
-   "fecha": "2026-12-24T15:29:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/andres-moreno-nueva-apuesta-blooming_1798126118",
-   "titulo": "Andrés Moreno, la nueva apuesta de Blooming",
-   "resumen": "El futbolista cruceño continuará su carrera en la academia celeste después de su salida del conjunto azucarero. En la temporada 2026 disputó 31 partidos y marcó dos goles.",
-   "fecha": "2026-12-24T15:28:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/china-yiwu-capital-mundial-adornos-navidenos-fiestas-preparan-todo-ano_1798126076",
-   "titulo": "China: En Yiwu, la capital mundial de los adornos navideños, las fiestas se preparan todo el año",
-   "resumen": "Situada en el este de China, esta localidad es responsable de la fabricación de “aproximadamente el 80 % de los artículos navideños del mundo”. Allí, ya están preparando la Navidad 2027.",
-   "fecha": "2026-12-24T15:27:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senamhi-preve-que-lluvias-persistan-norte-paz-proxima-semana/202612241126221000951.html",
-   "titulo": "Senamhi prevé que las lluvias persistan en el norte de La Paz hasta la próxima semana",
-   "resumen": "El ingreso de humedad desde el norte de la Amazonía mantendrá las precipitaciones y tormentas en estas regiones, aunque con menor intensidad que en los últimos días. Las lluvias ya dejaron ocho fallecidos, 700 familias damnificadas y pérdidas de cultivos en distintas localidades paceñas.",
-   "fecha": "2026-12-24T15:26:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/att-inicia-fiscalizacion-a-empresa-telefonica-tras-denuncia-de-presunta-filtracion-masiva-de-datos/?utm_source=rss&utm_medium=rss&utm_campaign=att-inicia-fiscalizacion-a-empresa-telefonica-tras-denuncia-de-presunta-filtracion-masiva-de-datos",
-   "titulo": "ATT inicia fiscalización a empresa telefónica tras denuncia de presunta filtración masiva de datos",
-   "resumen": "La Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) anunció el inicio de un proceso de fiscalización contra la operadora Nuevatel PCS de Bolivia S.A. (Viva) luego de… The post ATT inicia fiscalización a empresa telefónica tras denuncia de presunta filtración masiva de datos first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T15:25:14+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/intensifican-controles-sanitarios-mercados_1798125714",
-   "titulo": "Intensifican los controles sanitarios en los mercados",
-   "resumen": "El director municipal de Mercados, Guillermo Capobianco, informó que los controles se realizan de manera coordinada con Defensa al Consumidor y el área de Inocuidad Alimentaria",
-   "fecha": "2026-12-24T15:21:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/investigan-violento-robo-de-us-20000-y-bs-60000-de-un-domicilio-en-la-paz",
-   "titulo": "Investigan violento robo de $us 20.000 y Bs 60.000 de un domicilio en La Paz",
-   "resumen": "La Fuerza Especial de Lucha Contra el Crimen (FELCC) investiga un violento robo registrado en un domicilio de avenida Buenos Aires de la ciudad de La Paz, donde aproximadamente cuatro personas ingresaron por la fuerza, redujeron a los ocupantes y sustrajeron 20.000 dólares, 60.000 bolivianos y varias joyas. El jefe de la FELCC, coronel Jorge Sologuren, informó que los autores ingresaron al inmueble con barbijos y los rostros cubiertos. Uno de…",
-   "fecha": "2026-12-24T15:21:11+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/consejos-uso-pirotecnia-garrafas-fiestas-fin-ano_1798125409",
-   "titulo": "Consejos para el uso de pirotecnia y garrafas por fiestas de fin de año",
-   "resumen": "El integrante de la Dirección Departamental de Bomberos, teniente Carlos Espinoza, dijo que la manipulación de la pirotecnia o cohetes, sin importar el tamaño que tengan, debe ser supervisada por los padres de familia para evitar accidentes",
-   "fecha": "2026-12-24T15:16:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/audiencia-virtual-spencer-busca-salir-carcel-ser-detenido-violencia_1798125101",
-   "titulo": "En audiencia virtual, Spencer busca salir de la cárcel tras ser detenido por violencia",
-   "resumen": "La defensa del presidente del Consejo de la Magistratura apeló a la detención preventiva que le impuso la justicia, luego de la denuncia por violencia intrafamiliar",
-   "fecha": "2026-12-24T15:11:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/hablemos-del-pais-19/",
-   "titulo": "HABLEMOS DEL PAÍS",
-   "resumen": "¿QUIÉN PAGA LOS COSTOS QUE NO VEMOS DE LA AGRICULTURA? (REPRÍS) Invitado: Mario Vargas, Investigador de CIPCA ¡Sigue toda nuestra programación en vivo a través de la señal de Otro Kanal!",
-   "fecha": "2026-12-24T15:06:44+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/carriles-exclusivos-transporte-publico-avenida-grigota-garantiza-fluidez-transito_1798124736",
-   "titulo": "Carriles exclusivos para el transporte público en la avenida Grigotá garantiza la fluidez del tránsito",
-   "resumen": "Según explicaron, la medida se aplica entre el primero y segundo anillo durante las fiestas de fin de año, priorizando la seguridad de los pasajeros y el ordenamiento de la circulación vehicular",
-   "fecha": "2026-12-24T15:05:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/bomberos-brinda-recomendaciones-en-el-uso-de-pirotecnia-y-garrafas-por-fiestas-de-fin-de-ano/",
-   "titulo": "Bomberos brinda recomendaciones en el uso de pirotecnia y garrafas por fiestas de fin de año",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Durante las celebraciones por las fiestas de fin de año, Bomberos recomendó a la población tener precaución a la hora de manipular juegos pirotécnicos y con las garrafas de Gas Licuado de Petróleo (GLP), al preparar los alimentos. El integrante de la Dirección Departamental de Bomberos, […] La entrada Bomberos brinda recomendaciones en el uso de pirotecnia y garrafas por fiestas de fin de año se publicó…",
-   "fecha": "2026-12-24T15:03:37+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-angeles-comenzara-a-multar-con-camaras-a-quienes-excedan-el-limite-de-velocidad/",
-   "titulo": "Los Ángeles comenzará a multar con cámaras a quienes excedan el límite de velocidad",
-   "resumen": "Las primeras 26 unidades del programa municipal concluyeron su etapa de advertencias y aplicarán sanciones de entre USD 50 y USD 500 desde el 26 de diciembre",
-   "fecha": "2026-12-24T15:03:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/ministerio-de-produccion-sostenible-estrena-plataforma-trabaja-con-nosotros-para-convocatorias-laborales/",
-   "titulo": "Ministerio de Producción Sostenible estrena plataforma “Trabaja con nosotros” para convocatorias laborales",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Desde este jueves, la ciudadanía podrá acceder a “Trabaja con nosotros”, la nueva plataforma digital del Ministerio de Producción Sostenible, Medio Ambiente y Agua, que permitirá conocer las oportunidades laborales disponibles en esta institución y realizar postulaciones de manera sencilla, sin necesidad de acudir a sus […] La entrada Ministerio de Producción Sostenible estrena plataforma “Trabaja con…",
-   "fecha": "2026-12-24T14:58:00+00:00",
-   "medio": "ABI"
   }
  ]
 }
