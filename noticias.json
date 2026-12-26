@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:49:11.778008+00:00",
+ "actualizado": "2026-12-26T14:41:32.213170+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,104 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/tendencias/creadora-de-contenido-peruana-anuncia-que-llegara-a-bolivia-a-regalar-juguetes-para-los-ninos-CD25738129",
+   "titulo": "Creadora de contenido peruana anuncia que llegará a Bolivia a regalar juguetes para los niños",
+   "resumen": "Karolina Karley se hizo famosa por entregar juguetes a los niños. Además, regala víveres y canastones en la época de fin de año",
+   "fecha": "2026-12-26T14:41:32.213170+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/avengers-doomsday-supera-los-usd-1277-millones-y-prepara-el-camino-para-la-proxima-pelicula-de-marvel/",
+   "titulo": "\"Avengers: Doomsday\" supera los USD 1.277 millones y prepara el camino para la próxima película de Marvel",
+   "resumen": "La producción reúne a figuras de distintas generaciones de superhéroes, incorpora a Robert Downey Jr. como Doctor Doom y conecta las historias de los Vengadores, los X-Men y los Cuatro Fantásticos",
+   "fecha": "2026-12-26T14:35:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/gobernacion-despliega-maquinaria-pesada-para-atender-emergencia-por-desborde-del-rio-boopi-en-la-asunta/",
+   "titulo": "Gobernación despliega maquinaria pesada para atender emergencia por desborde del río Boopi en La Asunta",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).– La Gobernación de La Paz movilizó maquinaria pesada y personal operativo hasta la comunidad Quinuni Palmeras, en el municipio de La Asunta, provincia Sud Yungas, para atender las emergencias ocasionadas por el desborde del río Boopi, que provocó el descenso de mazamorra y lodo, además de interrumpir […] La entrada Gobernación despliega maquinaria pesada para atender emergencia por desborde del río Boopi en…",
+   "fecha": "2026-12-26T14:35:05+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/sube-14-numero-muertos-incendio-residencia-ancianos-brasil_1798295640",
+   "titulo": "Sube a 14 el número de muertos por el incendio en una residencia de ancianos en Brasil",
+   "resumen": "El siniestro afectó a la residencia de ancianos Lirio do Campo, un establecimiento que albergaba a personas mayores, muchas de ellas con dificultades de movilidad, lo que dificultó la evacuación.",
+   "fecha": "2026-12-26T14:34:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/always-ready-potencia-ofensiva-llegada-alex-caceres_1798295253",
+   "titulo": "Always Ready potencia su ofensiva con la llegada de Alex Cáceres",
+   "resumen": "El atacante paraguayo es una de las nuevas incorporaciones del campeón boliviano. Con pasado en Wilstermann y GV San José, llega después de registrar 19 goles en 30 partidos durante la temporada 2026.",
+   "fecha": "2026-12-26T14:27:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/persecucion-en-tennessee-un-camion-robado-huyo-a-mas-de-145-kmh-por-seis-condados-y-dejo-tres-heridos/",
+   "titulo": "Persecución en Tennessee: un camión robado huyó a más de 145 km/h por seis condados y dejó tres heridos",
+   "resumen": "Shannon Cline, de 33 años, fue arrestado en la víspera de Navidad luego de una fuga en un Kenworth robado que dejó dos heridos y varios vehículos policiales dañados.",
+   "fecha": "2026-12-26T14:26:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/los-bomberos-de-estados-unidos-esperan-cuatro-anos-por-camiones-que-duplicaron-su-precio-desde-la-pandemia/",
+   "titulo": "Los bomberos de Estados Unidos esperan cuatro años por camiones que duplicaron su precio desde la pandemia",
+   "resumen": "Fabricantes que concentran el 70% del mercado enfrentan demandas judiciales, una caída del 20% en su producción y flotas agotadas que en algunos casos obligaron a usar camionetas SUV para atender emergencias",
+   "fecha": "2026-12-26T14:18:30+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/alto-registra-nuevo-feminicidio-bolivia-suma-91-victimas-2026_1798294581",
+   "titulo": "El Alto registra un nuevo feminicidio y Bolivia suma 91 víctimas en 2026",
+   "resumen": "Santusa T. A., de 44 años, fue hallada sin vida en la vía pública. La Fiscalía investiga a Carlos G. Á., de 41 años, como presunto autor del crimen ocurrido el 23 de diciembre",
+   "fecha": "2026-12-26T14:16:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/26/una-persona-murio-en-un-tiroteo-el-dia-de-navidad-en-una-casa-del-condado-de-gwinnett/",
+   "titulo": "Una persona murió en un tiroteo el día de Navidad en una casa del condado de Gwinnett",
+   "resumen": "La Policía investiga el hecho y asegura que no hay riesgo activo para los vecinos en Lawrenceville",
+   "fecha": "2026-12-26T14:12:14+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/paraguay-evacua-poblacion-surena-ciudad-cercana-argentina-temor-inundaciones_1798294179",
+   "titulo": "Paraguay evacúa a población de sureña ciudad cercana a Argentina por temor a inundaciones",
+   "resumen": "El titular del Centro de Coordinación de Apoyo Militar (Cecam), el general Manuel Rodríguez, dijo que la medida busca \"salvar las vidas\" de unas 2.000 familias y es de carácter \"voluntaria\", si bien el Estado paraguayo espera trasladar a refugios en la ciudad de Villeta, del departamento Central, a casi todos los habitantes de Alberdi.",
+   "fecha": "2026-12-26T14:09:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/futbol-boliviano-apunta-castigar-atrasos-salariales-2027_1798293734",
+   "titulo": "El fútbol boliviano apunta a castigar los atrasos salariales desde 2027",
+   "resumen": "Los 16 equipos de la División Profesional podrían estar sujetos a un nuevo mecanismo de fiscalización económica. La propuesta contempla sanciones progresivas para las instituciones que incumplan con el pago de salarios, desde llamados de atención hasta la pérdida de puntos y la prohibición de inscribir futbolistas.",
+   "fecha": "2026-12-26T14:02:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/subsidiaria-de-ypfb-mantiene-certificaciones-internacionales-para-sus-operaciones-hidrocarburiferas/",
+   "titulo": "Subsidiaria de YPFB mantiene certificaciones internacionales para sus operaciones hidrocarburíferas",
+   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- YPFB Andina S.A., empresa subsidiaria de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), mantiene desde 2004 sus certificaciones internacionales bajo las normas ISO 9001, ISO 14001 e ISO 45001, relacionadas con calidad, salud, seguridad y medio ambiente (HSEQ) en sus operaciones de Exploración y Producción. Asimismo, cuenta con la […] La entrada Subsidiaria de YPFB mantiene certificaciones…",
+   "fecha": "2026-12-26T13:53:13+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/control-social-de-tipuani-exige-mineros-cumplir-apoyo-para-prevenir-desastres-o-les-bloquear%C3%A1n",
+   "titulo": "Control Social de Tipuani exige a mineros cumplir apoyo para prevenir desastres o les bloquearán el diésel",
+   "resumen": "La presidenta de Control Social de Tipuani, Claudia Pérez, exigió a las cooperativas mineras cumplir los compromisos de apoyo económico y provisión de maquinaria para ejecutar trabajos de protección frente a las crecidas del río y prevenir nuevos desastres en las poblaciones del municipio. Advirtió que los vecinos podrían impedir el paso de diésel destinado a las cooperativas que no contribuyan a las labores de emergencia.",
+   "fecha": "2026-12-26T13:53:05+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/fiscalia-descarta-secuestro-dos-mujeres-tropico-procesa-simulacion-delito_1798293161",
+   "titulo": "Fiscalía descarta secuestro de dos mujeres en el Trópico y las procesa por simulación de delito",
+   "resumen": "Las mujeres admitieron que fingieron el rapto tras una pelea y el consumo de bebidas alcohólicas. La falsa denuncia movilizó a la Policía y la Fiscalía, que ahora también investigan al hermano que reportó el supuesto secuestro",
+   "fecha": "2026-12-26T13:52:41+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/mundo/ecuador-peru-y-paraguay-azotados-por-las-fuertes-lluvias-asociadas-a-el-nino-ID25737483",
    "titulo": "Ecuador, Perú y Paraguay, azotados por las fuertes lluvias asociadas a El Niño",
    "resumen": "Los deslizamientos en la zona costera de la provincia de Esmeraldas, en el noroeste de Ecuador, destruyeron viviendas y sepultaron personas",
@@ -23,10 +121,24 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/nueva-york-promulga-la-ley-de-centros-de-datos-mas-estricta-de-estados-unidos-y-congela-nuevos-proyectos-hasta-finales-de-2027/",
-   "titulo": "Nueva York promulgó la ley de centros de datos más estricta de Estados Unidos y congela nuevos proyectos hasta finales de 2027",
+   "titulo": "Nueva York promulga la ley de centros de datos más estricta de Estados Unidos y congela nuevos proyectos hasta finales de 2027",
    "resumen": "Kathy Hochul firmó la regulación que exige energía renovable, audiencias comunitarias y fondos de compensación para las localidades que reciban grandes instalaciones de cómputo",
    "fecha": "2026-12-26T13:44:17+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/j-k-rowling-defiende-eleccion-paapa-essiedu-snape-serie-harry-potter_1798292553",
+   "titulo": "J.K. Rowling defiende la elección de Paapa Essiedu como Snape en la serie de Harry Potter",
+   "resumen": "La serie de 'Harry Potter y la piedra filosofal' se estrenó este viernes en HBO con los dos primeros capítulos y un elenco completamente renovado. Rowling también tildó en redes como \"increíblemente talentoso\" al joven actor Dominic McLaughlin como el nuevo Harry Potter, y calificó de \"excepcional\" el trabajo de la actriz Arabella Stanton en el papel de la niña Hermione Granger.",
+   "fecha": "2026-12-26T13:42:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-paso-navidad-recibir-regalos-sigue-lleno-incertidumbre_1798292496",
+   "titulo": "Oriente pasó una Navidad sin recibir regalos y sigue lleno de incertidumbre",
+   "resumen": "La incertidumbre continúa rondando las arcas albiverdes, que tienen más dudas que certezas de cara al 2027. Las deudas salariales, la falta de respuestas de la dirigencia, el futuro de Gustavo Florentín y el bloqueo en el sistema Comet son algunos de los problemas que siguen sin resolverse.",
+   "fecha": "2026-12-26T13:41:36+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/fbf-tiene-nueva-fecha-revelar-fallo-villegas_1798292335",
@@ -3401,118 +3513,6 @@
    "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó la recuperación del cuerpo del minero que falleció durante la inundación de la mina San Lorenzo de Luriacani, municipio de Sorata, en el… The post Sorata: Defensa confirma recuperación del cuerpo de un minero fallecido en la mina San Lorenzo de Luriacani first appeared on Oxígeno Digital .",
    "fecha": "2026-12-24T13:55:02+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/sostenibilidad-y-negocios/igualdad-genero-potencial-economico-bolivia-aun-no-aprovecha-plenamente_1798120326",
-   "titulo": "Igualdad de género: el potencial económico que Bolivia aún no aprovecha plenamente",
-   "resumen": "En Bolivia, la brecha de ingresos laborales entre hombres y mujeres alcanza el 31,6%, superando el promedio latinoamericano del 22,8%. Frente a este escenario, el sector empresarial tiene la oportunidad de impulsar una transformación que contribuya a la competitividad y al desarrollo económico del país",
-   "fecha": "2026-12-24T13:52:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/trasladan-paz-cuerpo-minero-fallecido-sorata/202612240950361000945.html",
-   "titulo": "Trasladan a La Paz el cuerpo del minero fallecido en Sorata",
-   "resumen": "El trabajador fue evacuado por vía aérea desde la zona de la emergencia hasta Guanay, desde donde se realizará su traslado a la ciudad de La Paz. El ministro de Defensa, Ernesto Justiniano, también confirmó que los otros 26 mineros fueron rescatados con vida y comprometió apoyo a la familia del fallecido.",
-   "fecha": "2026-12-24T13:50:36+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/lara-dice-sentirse-humillado-por-paz-pero-dice-insistira-en-dialogar-porque-el-pueblo-lo-vale/?utm_source=rss&utm_medium=rss&utm_campaign=lara-dice-sentirse-humillado-por-paz-pero-dice-insistira-en-dialogar-porque-el-pueblo-lo-vale",
-   "titulo": "Lara dice sentirse humillado por Paz, pero dice insistirá en dialogar “porque el pueblo lo vale”",
-   "resumen": "El vicepresidente del Estado, Edmand Lara, afirmó que se siente “humillado” por el presidente Rodrigo Paz; sin embargo, aseveró que insistirá en dialogar con el Jefe de Estado porque “el… The post Lara dice sentirse humillado por Paz, pero dice insistirá en dialogar “porque el pueblo lo vale” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T13:49:11+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/presidente-de-diputados-verifica-avances-en-envibol-y-participa-en-agasajo-navideno-a-ninos-en-chuquisaca/",
-   "titulo": "Presidente de Diputados verifica avances en Envibol y participa en agasajo navideño a niños en Chuquisaca",
-   "resumen": "La Paz, 23 de diciembre de 2026 (ABI).– El presidente de la Cámara de Diputados, Roberto Julio Castro Salazar, visitó las instalaciones de la Empresa Pública Productiva Envases de Vidrio de Bolivia (Envibol), en el marco de una jornada de coordinación y fortalecimiento interinstitucional. Además, participó en un agasajo navideño a niñas y niños del […] La entrada Presidente de Diputados verifica avances en Envibol y participa en agasajo navideño…",
-   "fecha": "2026-12-24T13:44:46+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cultura/navidad-libros-bolivia-regalar-conocer-pais/202612240939191000943.html",
-   "titulo": "Navidad: libros sobre Bolivia para regalar y conocer el país",
-   "resumen": "La iniciativa, denominada “Un libro, un regalo” y acompañada por el mensaje “Regala cultura, comparte historias”, reúne títulos sobre historia, arte, literatura, tradiciones y patrimonio boliviano, con opciones para acercarse a distintos momentos, personajes y expresiones de la identidad nacional.",
-   "fecha": "2026-12-24T13:39:19+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/muere-joven-19-anos-ser-golpeado-luego-ser-sorprendido-abusando-menor_1798119497",
-   "titulo": "Muere joven de 19 años tras ser golpeado por cometer vejamen sexual",
-   "resumen": "El hecho se registró en El Alto, departamento de La Paz. El agresor aprovechó la breve ausencia de los padres de una niña para realizar toques impúdicos a la pequeña",
-   "fecha": "2026-12-24T13:38:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/paz-promulga-ley-para-la-seleccion-y-designacion-del-fiscal-general-del-estado/",
-   "titulo": "Paz promulga ley para la selección y designación del Fiscal General del Estado",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – Una vez concluida la etapa legislativa, el presidente Rodrigo Paz promulgó el miércoles la “Ley para la Selección y Designación de la o el Fiscal General del Estado”, que establece una serie de etapas y procedimientos para elegir a la máxima autoridad del Ministerio Público. La […] La entrada Paz promulga ley para la selección y designación del Fiscal General del Estado se publicó primero en ABI .",
-   "fecha": "2026-12-24T13:36:01+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/la-anh-actualiza-el-precio-del-litro-de-diesel-y-baja-a-bs-1718-en-el-pais/?utm_source=rss&utm_medium=rss&utm_campaign=la-anh-actualiza-el-precio-del-litro-de-diesel-y-baja-a-bs-1718-en-el-pais",
-   "titulo": "La ANH actualiza el precio del litro de diésel y baja a Bs 17,18 en el país",
-   "resumen": "El precio del diésel en Bolivia volvió a bajar y ahora el litro del carburante se encuentra a Bs 17,18, de acuerdo con la última actualización difundida este jueves por… The post La ANH actualiza el precio del litro de diésel y baja a Bs 17,18 en el país first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T13:36:00+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/eeuu-juzgara-marset-enero-cuatro-cargos-incluido-narcoterrorismo/202612240935221000941.html",
-   "titulo": "EEUU juzgará a Marset en enero por cuatro cargos, incluido narcoterrorismo",
-   "resumen": "El 11 de enero de 2027, Sebastián Marset comenzará a ser juzgado ante el Tribunal Federal del Distrito Este de Virginia, en EEUU, acusado de narcotráfico, lavado de activos y narcoterrorismo. A pocas semanas del juicio, la Fiscalía presentó la...",
-   "fecha": "2026-12-24T13:35:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/sorata-defensa-confirma-recuperacion-del-cuerpo-de-un-minero-fallecido-en-luriacani-tras-riada/",
-   "titulo": "Sorata: Defensa confirma recuperación del cuerpo de un minero fallecido en Luriacani tras riada",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI).– El ministro de Defensa, Ernesto Justiniano, confirmó la recuperación del cuerpo del minero que falleció durante la inundación de la mina San Lorenzo de Luriacani, municipio de Sorata, en el norte del departamento de La Paz. El trabajador fue evacuado en helicóptero hacia Guanay y posteriormente será […] La entrada Sorata: Defensa confirma recuperación del cuerpo de un minero fallecido en Luriacani tras…",
-   "fecha": "2026-12-24T13:33:50+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-estadounidenses-gastaron-mas-en-navidad-las-compras-por-internet-fueron-las-que-mas-crecieron/",
-   "titulo": "Los estadounidenses gastaron más en Navidad: las compras por internet fueron las que más crecieron",
-   "resumen": "El desembolso minorista registró un avance interanual de 5% durante las siete semanas previas a las fiestas, mientras que los establecimientos digitales alcanzaron un incremento de 9,8%",
-   "fecha": "2026-12-24T13:25:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-sierra-falta-puesta-vigencia-carta-organica_1798118649",
-   "titulo": "Santa Cruz de la Sierra: ¿Qué falta para la puesta en vigencia de la Carta Orgánica?",
-   "resumen": "La construcción de la Carta Orgánica de Santa Cruz de la Sierra ingresó en su etapa final y el Concejo Municipal prevé aprobar el documento en unos días",
-   "fecha": "2026-12-24T13:24:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/40-horas-angustia-26-mineros-regresan-casa-navidad_1798118536",
-   "titulo": "Tras más de 40 horas de angustia, 26 mineros regresan a casa para Navidad",
-   "resumen": "El rescate en Sorata terminó en medio de lágrimas y abrazos. Dos trabajadores necesitaron atención médica y el Gobierno anunció que coordinará ayuda para las familias damnificadas por las inundaciones en el norte paceño.",
-   "fecha": "2026-12-24T13:22:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/finaliza-busqueda-sorata-rescate-cuerpo-minero/202612240920131000939.html",
-   "titulo": "Finaliza búsqueda en Sorata con el rescate del cuerpo de un minero",
-   "resumen": "El ministro de Defensa, Ernesto Justiniano, confirmó la recuperación del cuerpo del minero que falleció durante la inundación de la mina San Lorenzo de Luriacani, en el norte del departamento de La Paz. El trabajador fue evacuado en helicóptero...",
-   "fecha": "2026-12-24T13:20:13+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/quiza-celebremos-estamos-vivos-navidad-guaira-zona-devastada-dos-terremotos-venezuela_1798118335",
-   "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-   "resumen": "Mientras los mercados navideños iluminan las ciudades europeas y las familias latinoamericanas ultiman los preparativos para la cena de Nochebuena, en La Guaira, en el norte de Venezuela, la Navidad llega este año marcada por el duelo.",
-   "fecha": "2026-12-24T13:18:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/murio-eddie-smith-el-primo-de-alex-murdaugh-acusado-de-lavarle-dinero-antes-del-nuevo-juicio-por-asesinato/",
-   "titulo": "Murió Eddie Smith, el primo de Alex Murdaugh acusado de lavarle dinero, antes del nuevo juicio por asesinato",
-   "resumen": "Había sido señalado como posible testigo de la fiscalía en 2023 y nunca declaró; sus cargos quedaron sin resolver a 15 semanas del nuevo juicio",
-   "fecha": "2026-12-24T13:16:10+00:00",
-   "medio": "Infobae"
   }
  ]
 }
