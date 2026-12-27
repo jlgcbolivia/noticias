@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T22:43:32.666854+00:00",
+ "actualizado": "2026-12-27T23:39:18.031706+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,41 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/militares-retiran-escombros-y-ayudan-a-familias-afectadas-tras-tragedia-en-camiri-JF25755297",
+   "titulo": "Militares retiran escombros y ayudan a familias afectadas tras tragedia en Camiri",
+   "resumen": "Veinte soldados del Regimiento Avaroa trabajan en Alto San Francisco y Zanja Coronación, mientras Defensa Civil y la Alcaldía evalúan los daños para asistir ...",
+   "fecha": "2026-12-27T23:39:18.031706+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/agrupacion-hiru-hichu-sufre-un-accidente-de-transito-en-la-carretera-la-paz-desaguadero/",
+   "titulo": "Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Este domingo, los integrantes de la agrupación Hiru Hichu sufrieron un accidente de tránsito en la carretera que conecta La Paz con Desaguadero. «¿Qué se supone que debemos hacer con los choferes que manejan borrachos? Acabamos de sufrir un accidente», reportó el grupo a través de sus […] La entrada Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero se publicó primero…",
+   "fecha": "2026-12-27T23:26:09+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/alerta-naranja-en-vigencia-hasta-el-4-de-enero/",
+   "titulo": "Alerta naranja en vigencia hasta el 4 de enero",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- Bolivia mantiene vigente la alerta naranja por lluvias, inundaciones, desbordes de ríos, riadas y deslizamientos hasta el 4 de enero de 2027, debido al riesgo de nuevas precipitaciones y mayores afectaciones en distintas regiones del país. El monitoreo nacional reporta daños en 17 municipios, además de 760 […] La entrada Alerta naranja en vigencia hasta el 4 de enero se publicó primero en ABI .",
+   "fecha": "2026-12-27T23:03:39+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/maximos-septiembre-caida-diciembre-asi-movio-dolar-2026_1798412183",
+   "titulo": "De los máximos de septiembre a la caída de diciembre: así se movió el dólar en 2026",
+   "resumen": "La divisa llegó a Bs 12,26 en el mercado oficial durante septiembre y cerró diciembre en Bs 11,68. La evolución de las reservas, el ingreso de dólares y la política cambiaria marcarán el próximo año.",
+   "fecha": "2026-12-27T22:56:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/seis-departamentos-alerta-pronostico-tormentas-electricas-lluvias_1798412149",
+   "titulo": "Seis departamentos, bajo alerta tras pronóstico de tormentas eléctricas y lluvias",
+   "resumen": "Defensa Civil advierte sobre precipitaciones moderadas y temporalmente fuertes, acompañadas de descargas eléctricas, desde este domingo hasta la madrugada del lunes.",
+   "fecha": "2026-12-27T22:55:49+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/los-abrazo-hasta-el-final-el-doloroso-adios-a-maria-fernanda-y-sus-tres-hijos-de-7-6-y-4-anos-de-edad-en-camiri-PF25754478",
    "titulo": "Los abrazó hasta el final: el doloroso adiós a Maria Fernanda y sus tres hijos de 7, 6 y 4 años de edad en Camiri",
@@ -37,7 +72,7 @@
   },
   {
    "url": "https://abi.bo/bolivia-enfrenta-emergencias-por-fenomenos-climaticos-que-dejan-fallecidos-desaparecidos-damnificadas-y-danos-materiales/",
-   "titulo": "Fenómenos climáticos golpean a Bolivia y dejan fallecidos, desaparecidos y daños en varias regiones",
+   "titulo": "Fenómenos climáticos golpean a Bolivia y dejan fallecidos, desaparecidos, damnificados y daños materiales",
    "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- Las intensas lluvias, riadas, inundaciones, deslizamientos y temperaturas extremas golpean a diferentes regiones de Bolivia y dejan personas fallecidas, desaparecidas, familias damnificadas, viviendas destruidas y daños en la infraestructura vial y productiva. Ante esta situación, el Gobierno nacional activó planes de contingencia y desplegó brigadas médicas, ayuda […] La entrada Fenómenos climáticos…",
    "fecha": "2026-12-27T22:36:10+00:00",
    "medio": "ABI"
@@ -3478,41 +3513,6 @@
    "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- El Gobierno Autónomo Departamental de La Paz, a través del Servicio Departamental de Caminos (Sedcam), movilizó maquinaria pesada y personal operativo para atender el derrumbe registrado en el tramo Santa Rosa–Colopampa, en el municipio de La Asunta, ubicado en la provincia Sud Yungas, que provocó la interrupción […] La entrada Derrumbe bloquea el tramo Santa Rosa–Colopampa; Sedcam atiende la emergencia en…",
    "fecha": "2026-12-25T20:26:54+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/avalancha-lodo-peru-deja-73-muertos-menos-60-desaparecidos/202612251622391001000.html",
-   "titulo": "Avalancha de lodo en Perú deja 73 muertos y al menos 60 desaparecidos",
-   "resumen": "El alud de lodo y rocas que cayó el lunes sobre una carretera del sur de los Andes peruanos ya deja 73 muertos y 71 heridos, informaron este viernes autoridades locales, que pidieron más apoyo estatal para atender a los afectados y buscar a...",
-   "fecha": "2026-12-25T20:22:39+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/trump-arremete-democratas-inmigrantes-felicitacion-navidad_1798229933",
-   "titulo": "Trump arremete contra demócratas e inmigrantes en su felicitación de Navidad",
-   "resumen": "Trump aseguró a los estadounidenses que es un honor ser su presidente en un momento \"sin precedentes\" en la historia del país: \"Estados Unidos vuelve a ser grande\"",
-   "fecha": "2026-12-25T20:18:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/ypfb-distrito-comercial-santa-cruz-garantiza-abastecimiento-de-gasolina-para-el-feriado-y-fin-de-semana/",
-   "titulo": "YPFB Distrito Comercial Santa Cruz garantiza abastecimiento de gasolina para el feriado y fin de semana",
-   "resumen": "Santa Cruz, 25 de diciembre de 2026 (ABI). – Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), a través de su Distrito Comercial Santa Cruz (DCOR), informó que está garantizado el abastecimiento de gasolina en el departamento para cubrir la demanda generada por el feriado y fin de semana. De acuerdo con el informe de la DCOR, para […] La entrada YPFB Distrito Comercial Santa Cruz garantiza abastecimiento de gasolina para el feriado y fin de…",
-   "fecha": "2026-12-25T20:10:44+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tome-previsiones-abc-anuncia-cortes-ruta-valles-crucenos-este-sabado_1798229386",
-   "titulo": "¡Tome sus previsiones! la ABC anuncia cortes en la ruta a los valles cruceños para este sábado",
-   "resumen": "Los cortes de ruta se ejecutarán en dos periodos. Uno durante la mañana y otro por la tarde. Pidieron a los conductores manejar con precaución para evitar siniestros viales.",
-   "fecha": "2026-12-25T20:09:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ypfb-programa-2-8-millones-litros-gasolina-feriado-fin-semana-santa-cruz_1798228926",
-   "titulo": "YPFB programa más de 2,8 millones de litros de gasolina para el feriado y el fin de semana en Santa Cruz",
-   "resumen": "La estatal prevé despachar un volumen similar este sábado para atender la demanda hasta el domingo. Desde el lunes retomará la programación habitual.",
-   "fecha": "2026-12-25T20:02:06+00:00",
-   "medio": "El Deber"
   }
  ]
 }
