@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:50:11.356079+00:00",
+ "actualizado": "2026-12-27T19:43:32.869773+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/deslizamiento-de-tierra-por-el-nino-provoco-derrame-de-petroleo-en-rio-de-norte-de-ecuador-CF25752725",
+   "titulo": "Deslizamiento de tierra por El Niño provocó derrame de petróleo en río de norte de Ecuador",
+   "resumen": "El Ministerio de Ambiente y Energía informó este domingo de que ha realizado inspecciones terrestres y sobrevuelos para identificar posibles daños en las áre...",
+   "fecha": "2026-12-27T19:43:32.869773+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-entre-la-terapia-intensiva-y-el-espejismo-de-la-recuperacion-JF25752568",
+   "titulo": "Bolivia 2026: Entre la terapia intensiva y el espejismo de la recuperación",
+   "resumen": "Mucha patria en los discursos, poca economía en los resultados",
+   "fecha": "2026-12-27T19:43:32.869773+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/manchester-vence-al-nottingham-y-sale-de-la-zona-de-descenso-en-la-premier-BF25752542",
+   "titulo": "Manchester vence al Nottingham y sale de la zona de descenso en la Premier",
+   "resumen": "El Manchester United del entrenador argentino Mauricio Pochettino pasó de ser colista a salir de los puestos de descenso gracias a su victoria 2-0 sobre el Nottingham Forest, este domingo en la jornada 17 de la Premier League. Después de haber pasado el día de Navidad en el último puesto de la liga ...",
+   "fecha": "2026-12-27T19:43:32.869773+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/con-govea-maraude-y-paniagua-a-la-cabeza-bolivia-dio-a-conocer-sus-convocados-para-el-sudamericano-sub-20/?utm_source=rss&utm_medium=rss&utm_campaign=con-govea-maraude-y-paniagua-a-la-cabeza-bolivia-dio-a-conocer-sus-convocados-para-el-sudamericano-sub-20",
+   "titulo": "Con Govea, Maraude y Paniagua a la cabeza, Bolivia dio a conocer sus convocados para el Sudamericano Sub-20",
+   "resumen": "Con el arquero Gerónimo Govea, el mediocampista Jesús Maraude y el delantero Moisés Paniagua como sus máximas figuras, Bolivia dio a conocer este domingo la lista de convocados para el… The post Con Govea, Maraude y Paniagua a la cabeza, Bolivia dio a conocer sus convocados para el Sudamericano Sub-20 first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-27T19:38:05+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/manchester-united-respira-victoria-clave-nottingham-forest_1798400080",
+   "titulo": "El Manchester United respira con una victoria clave ante el Nottingham Forest",
+   "resumen": "El Manchester United logró una victoria clave ante el Nottingham Forest (2-0), gracias a dos goles en apenas cuatro minutos, y salió provisionalmente de la zona de descenso. Bruno Fernandes fue protagonista con dos asistencias desde el córner, que aprovecharon Yuri Tielemans y Marcus Rashford para sentenciar el encuentro.",
+   "fecha": "2026-12-27T19:34:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/150-efectivos-desplazados-atender-damnificados-norte-paz_1798399885",
+   "titulo": "Más de 150 efectivos son desplazados para atender a damnificados en el norte de La Paz",
+   "resumen": "El Viceministerio de Defensa Civil moviliza personal, helicópteros y maquinaria para atender a 760 familias afectadas por las riadas. La Administradora Boliviana de Carreteras (ABC) trabaja para liberar el paso en la carretera Cochabamba-Santa Cruz.",
+   "fecha": "2026-12-27T19:31:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/soria-toma-mando-aurora-suma-alaniz-acosta_1798399522",
+   "titulo": "Soria toma el mando de Aurora y suma a Alaniz y Acosta",
+   "resumen": "El Equipo del Pueblo confirmó a Mauricio Soria como su nuevo director técnico y sumó a los atacantes uruguayos Martín Alaniz y Nahuel Acosta, con quienes el entrenador coincidió en Blooming durante la temporada 2025.",
+   "fecha": "2026-12-27T19:25:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hallan-vida-madre-tres-hijos-abrazados-escombros-casa-camiri_1798399303",
+   "titulo": "Hallan sin vida a una madre y sus tres hijos abrazados entre los escombros de su casa en Camiri",
+   "resumen": "La vivienda se desplomó durante la madrugada a consecuencia de las intensas lluvias. Los familiares encontraron los cuatro cuerpos cerca de las 11:00 de este domingo.",
+   "fecha": "2026-12-27T19:21:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/ministerio-de-salud-reporta-10-personas-fallecidas-a-causa-de-las-riadas/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-salud-reporta-10-personas-fallecidas-a-causa-de-las-riadas",
+   "titulo": "Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas",
+   "resumen": "La ministra de Salud, Marcela Flores, informó este domingo que se registraron 10 personas fallecidas a causa de la crecida de ríos provocada por las intensas lluvias en el país.… The post Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-27T19:20:31+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/riadas-calor-dejan-fallecidos-bolivia-gobierno-despliega-asistencia-recomienda-medidas-cuidado/202612271502531001091.html",
+   "titulo": "Riadas y el calor dejan fallecidos en Bolivia: Gobierno despliega asistencia y recomienda medidas de cuidado",
+   "resumen": "El viceministro de Defensa Civil, Roberto Rivero, informó que más de 150 efectivos trabajan en el norte de La Paz, donde se brinda atención prioritaria a 760 familias damnificadas por las riadas.",
+   "fecha": "2026-12-27T19:02:53+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/tragedia-chuquisaca-crecida-rio-chico-arrastra-nino-hombre_1798397858",
+   "titulo": "Tragedia en Chuquisaca: la crecida del río Chico arrastra a un niño y a un hombre",
+   "resumen": "La riada sorprendió a una familia que se bañaba en el río y a un hombre que intentaba poner a salvo a sus familiares. El hecho ocurrió el sábado en el municipio de Las Carreras",
+   "fecha": "2026-12-27T18:57:38+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/hallan-sin-vida-a-una-madre-y-sus-tres-hijos-tras-deslizamiento-de-mazamorra-en-camiri-DF25751983",
    "titulo": "Hallan sin vida a una madre y sus tres hijos tras deslizamiento de mazamorra en Camiri",
@@ -3436,83 +3513,6 @@
    "resumen": "Durante la jornada, la Policía recibió 38.894 llamadas a sus líneas de atención, relacionadas principalmente con perturbaciones a la tranquilidad (2.725), riñas y agresiones entre ciudadanos (1.785) y violencia intrafamiliar (788).",
    "fecha": "2026-12-25T16:35:58+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/fenomeno-nino-llama-asi-incluso-ingles-cual-vinculo-navidad_1798216248",
-   "titulo": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
-   "resumen": "Este fenómeno produce un calentamiento anómalo de las aguas superficiales en la región ecuatorial del océano Pacífico. El impacto varía según la intensidad y la ubicación: en América del Sur; por ejemplo, provoca precipitaciones por encima de la media en el sur y sureste de Brasil, y sequía en zonas del norte y noreste",
-   "fecha": "2026-12-25T16:30:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/como-practicas-laboratorio-desarrollan-criterio-cientifico-estudiantes-bioquimica-farmacia/202612251228241000993.html",
-   "titulo": "Cómo las prácticas de laboratorio desarrollan el criterio científico en estudiantes de Bioquímica y Farmacia",
-   "resumen": "En Bioquímica y Farmacia, obtener un resultado no siempre significa que un procedimiento haya salido bien. Es necesario analizar los datos, identificar posibles errores y determinar qué debe corregirse. Esta capacidad de razonar con evidencia...",
-   "fecha": "2026-12-25T16:28:24+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/cambian-los-impuestos-en-eeuu-quienes-pagaran-menos-y-quienes-tendran-mayores-descuentos-en-2027/",
-   "titulo": "Cambian los impuestos en EEUU: quiénes pagarán menos y quiénes tendrán mayores descuentos en 2027",
-   "resumen": "El Servicio de Impuestos Internos anunció nuevos montos para las deducciones, los tramos tributarios y el beneficio destinado a familias con hijos",
-   "fecha": "2026-12-25T16:25:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/mufasa-bioparque-vesty-pakos-ser-rescatado-octubre/202612251223361000991.html",
-   "titulo": "Mufasa ya está en el bioparque Vesty Pakos tras ser rescatado en octubre",
-   "resumen": "Mufasa, un puma macho de entre cuatro y cinco meses de edad, rescatado en octubre en el municipio de Concepción, en Santa Cruz, ya se encuentra en La Paz para su custodia en el Bioparque Municipal Vesty Pakos. De acuerdo con un reporte...",
-   "fecha": "2026-12-25T16:23:36+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/elevan-73-muertos-gran-alud-sur-peru-deja-71-heridos_1798215713",
-   "titulo": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
-   "resumen": "El alcalde electo del distrito de San Gabán, donde ocurrió la tragedia, Antonio Escobar, indicó en el medio local Canal N, que los equipos de rescatistas han encontrado en las últimas horas nueve cuerpos más, después de que el último reporte oficial de este jueves diera 65 muertos.",
-   "fecha": "2026-12-25T16:21:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/familiares-buscan-persona-tercera-desaparecida_1798215196",
-   "titulo": "Familiares buscan a una persona de la tercera edad desaparecida",
-   "resumen": "De acuerdo con la denuncia presentada en la Policía, don Edgar Fernando no llevaba su teléfono móvil cuando salió de su vivienda, ubicada en el condominio Sevilla Pinatar. Tampoco se sabe si salió acompañado. El vehículo que conducía es un Kia Picanto, con placa 1715BSS.",
-   "fecha": "2026-12-25T16:13:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/harry-potter-ver-serie-boicotear-rompecabezas-fans_1798214334",
-   "titulo": "Harry Potter: Ver la serie o boicotear, el rompecabezas de los fans",
-   "resumen": "La serie de Harry Potter es uno de los estrenos televisivos más importantes de este fin de año. Más de 15 años después de la última película, la serie llega con ocho episodios para su primera temporada.",
-   "fecha": "2026-12-25T15:58:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261225/samuel-doria-medina-entrega-regalos-ninos-cancer-les-da-mensaje-optimismo",
-   "titulo": "Samuel Doria Medina entrega regalos a niños con cáncer y les da un mensaje de optimismo",
-   "resumen": "El líder de Unidad Nacional y empresario Samuel Doria Medina, quien enfrenta una batalla contra el cáncer, se mostró empático con los niños con cáncer y les entregó regalos en los hospitales oncológicos de La Paz, Cochabamba y Santa Cruz, según publicó en sus redes sociales. En el Oncológico Pedriático de Cochabamba son atendidos más de 60 niños, niñas y adolescentes desde los cero a los 18 años. 15 de ellos están internados y los demás en…",
-   "fecha": "2026-12-25T15:58:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/navidad-llego-dos-nuevos-nacimientos-santa-cruz_1798214277",
-   "titulo": "Navidad llegó con dos nuevos nacimientos en Santa Cruz",
-   "resumen": "Una niña y un niño nacieron en Nochebuena en el hospital Percy Boland. Sus madres todavía no definieron los nombres que llevarán los pequeños.",
-   "fecha": "2026-12-25T15:57:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/fab-prosigue-labores-de-rescate-y-asistencia-en-el-norte-de-la-paz-tras-desastres-naturales/",
-   "titulo": "FAB prosigue labores de rescate y asistencia en el norte de La Paz tras desastres naturales",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- Ante los desastres naturales ocurridos en el norte de La Paz y tras operaciones de ayuda, la Fuerza Aérea Boliviana (FAB) informó que personal especializado continúa desplegado en las zonas afectadas y seguirá desarrollando tareas de búsqueda, rescate y asistencia humanitaria. El 24 de diciembre, la institución […] La entrada FAB prosigue labores de rescate y asistencia en el norte de La Paz tras desastres…",
-   "fecha": "2026-12-25T15:57:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusan-a-preparadora-de-impuestos-de-participar-en-un-presunto-fraude-de-usd-55-millones-en-eeuu/",
-   "titulo": "Acusan a preparadora de impuestos de participar en un presunto fraude de USD 5,5 millones en EEUU",
-   "resumen": "Juana Cordero comparecerá el 27 de enero en un caso de identidades robadas y ayudas por la pandemia que ya tiene una culpable confesa",
-   "fecha": "2026-12-25T15:53:02+00:00",
-   "medio": "Infobae"
   }
  ]
 }
