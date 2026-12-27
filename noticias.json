@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T07:57:40.969051+00:00",
+ "actualizado": "2026-12-27T08:50:16.910112+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -71,11 +71,32 @@
    "medio": "eju.tv"
   },
   {
+   "url": "https://eldeber.com.bo/pais/paz-declara-estado-desastre-hay-9-muertos-nino-esta-desaparecido_1798342062",
+   "titulo": "La Paz se declara en estado de desastre; hay 9 muertos y un niño está desaparecido",
+   "resumen": "El fenónemo del Súper Niño golpea fuerte al norte de La Paz donde se reportan nueve decesos, más de 2.000 familias que perdieron sus casas, sembradíos y ganado. El presidente Rodrigo Paz sigue de cerca la situación de emergencia",
+   "fecha": "2026-12-27T03:27:42+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eju.tv/2026/12/bolivia-expresa-su-solidaridad-con-paraguay-ante-la-emergencia-por-inundaciones-historicas/",
    "titulo": "Bolivia expresa su solidaridad con Paraguay ante la emergencia por inundaciones históricas",
    "resumen": "",
    "fecha": "2026-12-27T03:20:27+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/lluvia-llego-chaco-13-muertes-ola-calor_1798341571",
+   "titulo": "La lluvia llegó al Chaco tras 13 muertes en la ola de calor",
+   "resumen": "El Sedes reportó ayer ocho decesos en Bermejo y cinco en Villa Montes, donde el termómetro marcó 44 °C en Nochebuena. El temporal frenó el cruce en chalanas a Argentina. En Calderas, los regantes rezarán hoy para que llueva.",
+   "fecha": "2026-12-27T03:19:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fuego-destruye-vivienda-piden-precauciones-festejos_1798340698",
+   "titulo": "Fuego destruye una vivienda y piden precauciones en festejos",
+   "resumen": "Un vecino sufrió una intoxicación por humo y los rescatistas. Hubo tres incendios en Nochebuena que pueden estar vinculados a las malas conexiones eléctricas. Bomberos piden evitar fuegos artificiales",
+   "fecha": "2026-12-27T03:04:58+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/gobierno-desmiente-version-que-levantaria-enero-subvencion-gasolina/202612262258561001072.html",
@@ -309,10 +330,24 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/pais/nueve-menores-140-decesos-mineros_1798326228",
+   "titulo": "Nueve menores entre los 140 decesos de mineros",
+   "resumen": "Las leyes prohíben el trabajo de menores en las minas. Adolescentes “heredan” el lugar de sus padres fallecidos",
+   "fecha": "2026-12-26T23:03:48+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/norte-paz-agua-tarija-golpeada-calor-dijo-rodrigo-paz-respecto_1798325857",
    "titulo": "El norte de La Paz bajo el agua y Tarija golpeada por el calor: ¿qué dijo Rodrigo Paz al respecto?",
    "resumen": "Mientras en el sur del país 13 personas fallecieron en medio de las temperaturas extremas, en el norte de La Paz las lluvias y riadas dejaron familias damnificadas y comunidades inundadas. El presidente Rodrigo Paz se pronunció sobre ambas situaciones.",
    "fecha": "2026-12-26T22:57:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bonanza-minera-potosi-contrasta-falta-agua-escaso-pago-tributos_1798325852",
+   "titulo": "Bonanza minera en Potosí contrasta con falta de agua y escaso pago de tributos",
+   "resumen": "Por cada $us 1.000 recaudados en impuestos mineros en Potosí, las cooperativas aportan 33 centavos de dólar. El auge se atribuye al incremento de los precios internacionales. Mientras tanto, en la capital de la Villa Imperial escasea el agua",
+   "fecha": "2026-12-26T22:57:32+00:00",
    "medio": "El Deber"
   },
   {
@@ -365,6 +400,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/economia/solo-3-2-pequenas-empresas-logra-vender-acceder-creditos_1798324754",
+   "titulo": "Solo un 3,2% de pequeñas empresas logra vender más y acceder a créditos",
+   "resumen": "Mantener una empresa formal implica asumir costos laborales, tributarios y administrativos que no todos los negocios pueden sostener. Un estudio de Fundación Milenio identifica las barreras que frenan el crecimiento",
+   "fecha": "2026-12-26T22:39:14+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/no-vamos-a-dejarlas-solas-presidente-paz-expresa-solidaridad-con-familias-afectadas-por-riadas-en-la-paz-y-lamenta-13-fallecidos-en-bermejo-y-villa-montes/",
    "titulo": "No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por riadas en La Paz y lamenta 13 fallecidos en Bermejo y Villa Montes",
    "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El presidente del Estado, Rodrigo Paz Pereira, expresó este sábado su solidaridad con las familias afectadas por las riadas en el norte del departamento de La Paz y aseguró que el Gobierno moviliza ayuda humanitaria para atender a las comunidades damnificadas. Asimismo, expresó sus condolencias por la […] La entrada No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por…",
@@ -393,6 +435,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/telemedicina-atendio-350-pacientes-reorganizan-sistema-referencia_1798323772",
+   "titulo": "Telemedicina atendió a 350 pacientes y reorganizan el sistema de referencia",
+   "resumen": "La Gobernación implementó el servicio como parte de una estrategia de reorganización del sistema sanitario, que también contempla la creación de un Centro Departamental de Inteligencia Sanitaria. Buscan acabar con las filas",
+   "fecha": "2026-12-26T22:22:52+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-faa-propone-proteger-de-divulgacion-publica-los-riesgos-que-las-aerolineas-informan-voluntariamente/",
    "titulo": "La FAA propone proteger de divulgación pública los riesgos que las aerolíneas informan voluntariamente",
    "resumen": "La iniciativa abarcaría reportes sobre incidentes, auditorías y controles operativos, aunque excluiría posibles delitos, abuso de sustancias y falsificaciones deliberadas",
@@ -404,6 +453,27 @@
    "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones y mensajes de Trump sobre el gobierno comunista de la isla",
    "resumen": "Imágenes de video del barco USS Hershel \"Woody\" Williams fueron registradas el jueves por pasajeros de un crucero a 12 kilómetros de Playa Covarrubias, a unas 10 horas en auto de la capital cubana.",
    "fecha": "2026-12-26T22:18:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/somos-santuario-grupos-criminales_1798323368",
+   "titulo": "¿Somos un santuario de grupos criminales?",
+   "resumen": "",
+   "fecha": "2026-12-26T22:16:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/2027-ano-definicion-politica_1798323283",
+   "titulo": "2027: el año de la definición política",
+   "resumen": "",
+   "fecha": "2026-12-26T22:14:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/despues-excepcion-decepcion_1798323124",
+   "titulo": "Después de la excepción, la decepción",
+   "resumen": "",
+   "fecha": "2026-12-26T22:12:04+00:00",
    "medio": "El Deber"
   },
   {
@@ -421,10 +491,31 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/suenos-sovieticos_1798322271",
+   "titulo": "Sueños soviéticos",
+   "resumen": "",
+   "fecha": "2026-12-26T21:57:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/carrera-singularidad_1798322109",
+   "titulo": "La carrera hacia la singularidad",
+   "resumen": "",
+   "fecha": "2026-12-26T21:55:09+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/liverpool-estrella-hull-deja-escapar-dos-puntos-boxing-day_1798321715",
    "titulo": "El Liverpool se estrella en Hull y deja escapar dos puntos en el Boxing Day",
    "resumen": "El Liverpool dejó escapar dos puntos ante el Hull (1-1) pese al recital de Rio Ngumoha y al gol de Alexis Mac Allister. John Egan castigó un desajuste defensivo de los ‘reds’, que desperdiciaron numerosas ocasiones y se alejaron de su objetivo de presionar al Arsenal.",
    "fecha": "2026-12-26T21:48:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1798321357",
+   "titulo": "Cara a Cara",
+   "resumen": "",
+   "fecha": "2026-12-26T21:42:37+00:00",
    "medio": "El Deber"
   },
   {
@@ -460,6 +551,13 @@
    "titulo": "La Paz se declara en estado de desastre: hay casi 2.000 familias afectadas por las lluvias e inundaciones",
    "resumen": "La medida fue anunciada por el gobernador Luis Revilla este sábado, tras confirmarse nueve fallecidos y cerca de 2.000 familias damnificadas. Siete municipios enfrentan las consecuencias de las intensas precipitaciones y los desbordes de ríos.",
    "fecha": "2026-12-26T21:25:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/tregua-naturaleza_1798319813",
+   "titulo": "Una tregua con la naturaleza",
+   "resumen": "",
+   "fecha": "2026-12-26T21:16:53+00:00",
    "medio": "El Deber"
   },
   {
@@ -3415,104 +3513,6 @@
    "resumen": "El senador del Partido Demócrata Cristiano (PDC), Víctor Quispe, planteó la necesidad de impulsar una nueva legislación para regular las noticias que se difunden en redes sociales. Hizo esta propuesta ante la proliferación de contenidos...",
    "fecha": "2026-12-24T22:58:13+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/potosi/identifican-uruguayo-presunto-autor-robo-bs-2-millones-boda-ano_1798153086",
-   "titulo": "Identifican a un uruguayo como presunto autor del robo de más de Bs 2 millones en la ‘boda del año’",
-   "resumen": "Las cámaras de seguridad instaladas en la vivienda de Maguiver Choque permitieron avanzar en la investigación. La Fiscalía confirmó que el sospechoso es un extranjero que obtuvo la ciudadanía boliviana, pero aún debe corroborar su participación",
-   "fecha": "2026-12-24T22:58:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-llama-a-las-familias-bolivianas-a-celebrar-la-navidad-con-fe-esperanza-y-unidad/?utm_source=rss&utm_medium=rss&utm_campaign=paz-llama-a-las-familias-bolivianas-a-celebrar-la-navidad-con-fe-esperanza-y-unidad",
-   "titulo": "Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad",
-   "resumen": "En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz, expresó sus deseos de paz, cariño y esperanza e invitó a… The post Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T22:53:02+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/senador-del-pdc-plantea-normar-las-noticias-en-redes-sociales",
-   "titulo": "Senador del PDC plantea normar las noticias en redes sociales",
-   "resumen": "El senador del Partido Demócrata Cristiano (PDC), Víctor Quispe, planteó la necesidad de impulsar una nueva legislación para regular las noticias que se difunden en redes sociales. Hizo esta propuesta ante la proliferación de contenidos difundidos por personas que, según afirmó, se presentan como medios de comunicación sin contar con acreditación.",
-   "fecha": "2026-12-24T22:52:10+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/subsecretario-de-estado-de-eeuu-se-refiere-al-rescate-de-mineros-en-bolivia-DC25724304",
-   "titulo": "Subsecretario de Estado de EEUU se refiere al rescate de mineros en Bolivia",
-   "resumen": "“Fue una operación especialmente complicada porque las fuertes lluvias habían destruido puentes y carreteras en la zona”, dijo Christopher Landau, a tiempo d...",
-   "fecha": "2026-12-24T22:50:01.395254+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/el-alto-muere-hombre-golpeado-tras-ser-acusado-de-abusar-de-una-nina-de-cuatro-anos-KC25722855",
-   "titulo": "El Alto: Muere hombre golpeado tras ser acusado de abusar de una niña de cuatro años",
-   "resumen": "El hombre permaneció varios días internado debido a las lesiones que sufrió tras ser agredido por varias personas. La Defensoría de la Niñez y Adolescencia c...",
-   "fecha": "2026-12-24T22:50:01.395254+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/ataque-armado-a-comerciantes-de-castana-en-pando-deja-un-muerto-y-tres-heridos-DC25723462",
-   "titulo": "Ataque armado a comerciantes de castaña en Pando deja un muerto y tres heridos",
-   "resumen": "Las personas heridas fueron trasladadas a un centro de salud, donde reciben atención médica",
-   "fecha": "2026-12-24T22:50:01.395254+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sale-a-la-luz-un-video-del-robo-a-la-casa-del-novio-de-la-boda-del-ano-FC25722142",
-   "titulo": "Sale a la luz un video del robo a la casa del novio de la ‘boda del año’",
-   "resumen": "El robo ocurrió la noche del sábado mientras que los novios, Maguiver Choque Serrano y María Sullca Mamani, celebraban su boda que se viralizó y fue conocida...",
-   "fecha": "2026-12-24T22:50:01.395254+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/papa-leon-xiv-que-la-paz-de-la-navidad-se-difunda-en-todo-el-mundo-AC25724455",
-   "titulo": "Papa León XIV: “Que la paz de la Navidad se difunda en todo el mundo”",
-   "resumen": "León XIV ha inaugurado la Navidad, su segunda como Papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basí...",
-   "fecha": "2026-12-24T22:50:01.395254+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/trump-decidira-en-las-proximas-semanas-si-es-necesaria-una-intervencion-militar-en-cuba-PC25723491",
-   "titulo": "Trump decidirá “en las próximas semanas” si es necesaria una intervención militar en Cuba",
-   "resumen": "Los rumores de una acción militar han aumentado a medida que se acerca el 3 de enero, fecha en que la oposición demócrata asumirá el control del Congreso y p...",
-   "fecha": "2026-12-24T22:50:01.395254+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/belen-celebra-navidad-esperanza-dias-mejores",
-   "titulo": "Belén celebra la Navidad con la esperanza de días mejores",
-   "resumen": "La ciudad de Belén celebra este jueves la Navidad con la esperanza de un futuro mejor, después de años de guerra en Oriente Medio, mientras el papa León XIV se prepara para presidir la misa de Nochebuena en la basílica de San Pedro. Para celebrar esta festividad, que para los cristianos tiene un mensaje de esperanza, el patriarca latino de Jerusalén oficiará la misa de medianoche en la iglesia de la Natividad de Belén, construida en el lugar…",
-   "fecha": "2026-12-24T22:48:59+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/leon-xiv-pide-paz-navidad-pueda-crecer-difundirse-todo-mundo_1798151831",
-   "titulo": "León XIV pide que “la paz de la Navidad pueda crecer y difundirse” en todo el mundo",
-   "resumen": "En su segunda misa de Nochebuena como pontífice, el Papa recordó que la paz debe llegar especialmente a los lugares donde la humanidad está herida o amenazada.",
-   "fecha": "2026-12-24T22:37:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/alto-hallan-cadaver-mujer-via-publica/202612241833591000971.html",
-   "titulo": "El Alto: Hallan el cadáver de una mujer en vía pública",
-   "resumen": "El director de la Fuerza Especial de Lucha Contra la Violencia (FELCV) de El Alto, Wilson Méndez, informó que este miércoles 23 de diciembre se realizó el levantamiento legal del cadáver de una mujer que fue encontrada sin vida en la vía pública,...",
-   "fecha": "2026-12-24T22:33:59+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/papa-leon-xiv-esta-noche-santa-nos-recuerda-no-estamos-solos-senor-esta-nosotros_1798151504",
-   "titulo": "Papa León XIV: “Esta noche santa nos recuerda que ya no estamos solos. El Señor está con nosotros”",
-   "resumen": "En su homilía de la misa de Gallo, León XIV dijo que el nacimiento de Jesús representa una respuesta a las dificultades de la humanidad e invitó a construir esperanza y fraternidad.",
-   "fecha": "2026-12-24T22:31:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/una-nina-de-7-anos-sobrevivio-al-tiroteo-de-oregon-su-familia-ahora-lleva-a-juicio-a-la-madre-del-atacante/",
-   "titulo": "Una niña de 7 años sobrevivió al tiroteo de Oregón. Su familia ahora lleva a juicio a la madre del atacante",
-   "resumen": "La acción civil presentada esta semana reclama USD 100 millones a Shauntai Nickerson, quien entregó la escopeta a su hijo sin asegurarla y lo dejaba solo con acceso irrestricto a redes sociales violentas",
-   "fecha": "2026-12-24T22:28:28+00:00",
-   "medio": "Infobae"
   }
  ]
 }
