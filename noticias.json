@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T02:00:29.447754+00:00",
+ "actualizado": "2026-12-27T02:54:40.346608+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,25 @@
  },
  "noticias": [
   {
+   "url": "https://eldeber.com.bo/pais/paz-encara-recuperacion-siete-municipios-golpeados-lluvias-inundaciones-riadas_1798339722",
+   "titulo": "La Paz encara la recuperación de municipios golpeados por lluvias, inundaciones y riadas",
+   "resumen": "Las inundaciones dejaron nueve fallecidos y cerca de 2.000 familias damnificadas. La Gobernación despliega maquinaria, distribuye alimentos y materiales, mientras se trabaja para recuperar los caminos.",
+   "fecha": "2026-12-27T02:49:00+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/la-paz-pide-ayuda-urgente-al-gobierno-central-tras-declarar-desastre-por-riadas-ME25743807",
    "titulo": "La Paz pide ayuda urgente al Gobierno central tras declarar desastre por riadas",
    "resumen": "La Gobernación pidió a los municipios concluir con urgencia el relevamiento de daños y el registro de familias damnificadas para canalizar la asistencia a tr...",
    "fecha": "2026-12-27T02:00:29.447754+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/capturan-hombre-fingio-ser-cliente-robar-joyas-negocio-santa-cruz_1798336578",
+   "titulo": "Capturan a un hombre que fingió ser un cliente para robar joyas en un negocio de Santa Cruz",
+   "resumen": "El sujeto se hizo pasar por un cliente interesado en comprar poleras para distraer a la trabajadora y llevarse varias joyas. Tras ser capturado, fue trasladado a dependencias policiales.",
+   "fecha": "2026-12-27T01:58:18+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/mundo/cinco-paises-sudamerica-enfrentan-emergencias-nino-reportan-muertos-miles-damnificados/202612262152131001066.html",
@@ -37,6 +51,13 @@
   },
   {
    "url": "https://erbol.com.bo/seguridad/gobierno-desmiente-versi%C3%B3n-de-que-levantar%C3%ADa-en-enero-la-subvenci%C3%B3n-la-gasolina",
+   "titulo": "Gobierno desmiente versión de que levantaría en enero la subvención a la gasolina",
+   "resumen": "El Gobierno, mediante diferentes cuentas en redes sociales, ha desmentido una versión de que levantaría la subvención a la gasolina en enero de 2027. Diferentes ministerios compartieron la publicación en la cual se califica como \"falso\" el dato de que estaría subiendo el precio de la gasolina a Bs 19 desde el 12 de enero. Actualmente la gasolina en Bolivia tiene un precio subvencionado de Bs 6,96, sin embargo, esto implica una presión sobre las…",
+   "fecha": "2026-12-27T01:37:25+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-desmiente-versi%C3%B3n-de-que-levantar%C3%ADa-en-enero-la-subvenci%C3%B3n-la-gasolina",
    "titulo": "Gobierno desmiente versión de que levantaría en enero la subvención a la gasolina",
    "resumen": "El Gobierno, mediante diferentes cuentas en redes sociales, ha desmentido una versión de que levantaría la subvención a la gasolina en enero de 2027. Diferentes ministerios compartieron la publicación en la cual se califica como \"falso\" el dato de que estaría subiendo el precio de la gasolina a Bs 19 desde el 12 de enero. Actualmente la gasolina en Bolivia tiene un precio subvencionado de Bs 6,96, sin embargo, esto implica una presión sobre las…",
    "fecha": "2026-12-27T01:37:25+00:00",
@@ -3492,27 +3513,6 @@
    "resumen": "El presidente Rodrigo Paz promulgó el miércoles la Ley 1816 que sienta las bases para elegir al fiscal general del Estado, pero la Asamblea Legislativa Plurinacional, encargada de ese proceso, está de vacaciones. El fiscal interino José Armando Urioste juró el cargo el lunes 5 de octubre cuando fue posesionado por el vicepresidente Edmand Lara y, por mandato de la ley, debe cumplir funciones durante 90 días, es decir, hasta el 3 de enero. El…",
    "fecha": "2026-12-24T20:28:44+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/chatbots-ia-dejan-dar-consejos-medicos-seguros-cuando-pacientes-rebaten_1798144014",
-   "titulo": "Los chatbots de IA dejan de dar consejos médicos seguros cuando los pacientes los rebaten",
-   "resumen": "Este comportamiento podría poner en peligro a los usuarios, advierten los responsables del trabajo que publica la revista Science, quienes describen que estas herramientas parecen centrarse más en ser complacientes que en basarse en la evidencia.",
-   "fecha": "2026-12-24T20:26:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/organizaciones-de-la-prensa-piden-al-tcp-restablecer-el-orden-legal-tras-fallo-contra-tres",
-   "titulo": "Organizaciones de la prensa piden al TCP restablecer el orden legal tras fallo contra tres medios",
-   "resumen": "Al menos 20 organizaciones nacionales de la prensa y la comunicación exigieron al Tribunal Constitucional Plurinacional (TCP) restablecer el orden legal, tras rechazar la resolución de la Sala Constitucional Segunda de Santa Cruz que ordenó a ANF, Brújula Digital y Correo del Sur rectificar publicaciones observadas por el empresario Diego Andrés Justiniano Pinto.",
-   "fecha": "2026-12-24T20:24:59+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/riadas-inundaciones-paz-declara-emergencia-90-dias-duelo_1798143434",
-   "titulo": "Tras las riadas e inundaciones, La Paz declara emergencia y 90 días de duelo",
-   "resumen": "Las inundaciones dejaron siete fallecidos y alrededor de 700 damnificados. La Asamblea también exhortó a la Gobernación a ejecutar Bs 133 millones para atender a los municipios afectados.",
-   "fecha": "2026-12-24T20:17:14+00:00",
-   "medio": "El Deber"
   }
  ]
 }
