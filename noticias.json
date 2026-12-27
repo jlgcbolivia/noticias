@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:51:07.843521+00:00",
+ "actualizado": "2026-12-27T14:42:43.518700+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,97 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-moviliza-aviones-militares-cerca-de-cuba-que-advierte-que-no-se-rendira-ante-una-agresion-JE25749101",
+   "titulo": "EEUU moviliza aviones militares cerca de Cuba, que advierte que no se rendirá ante una agresión",
+   "resumen": "Los movimientos de aeronaves se producen en un contexto de crecientes especulaciones sobre una posible operación estadounidense en la isla",
+   "fecha": "2026-12-27T14:42:43.518700+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/gobernacion-despliega-maquinaria-para-limpiar-mazamorras-en-el-tramo-tipuani-chima/",
+   "titulo": "Gobernación despliega maquinaria para limpiar mazamorras en el tramo Tipuani–Chima",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- La Gobernación de La Paz desplegó maquinaria pesada y personal operativo para realizar trabajos de limpieza de mazamorras en el tramo Tipuani–Chima, sector Rinconada, en la provincia Larecaja, afectado por las intensas precipitaciones pluviales. El gobernador de La Paz, Luis Revilla, informó que se movilizaron equipos de […] La entrada Gobernación despliega maquinaria para limpiar mazamorras en el tramo…",
+   "fecha": "2026-12-27T14:37:23+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/tras-caida-de-una-mazamorra-la-abc-cierra-la-circulacion-vehicular-en-la-doble-via-el-sillar/",
+   "titulo": "Tras caída de una mazamorra, la ABC cierra la circulación vehicular en la doble vía El Sillar",
+   "resumen": "Cochabamba, 27 de diciembre de 2026 (ABI).- La Administradora Boliviana de Carreteras (ABC) informó este domingo sobre el cierre de la circulación vehicular en la doble vía El Sillar, de la carretera nueva Cochabamba–Santa Cruz, debido a la caída de una mazamorra que interrumpió el tránsito en el sector del puente Antahuacana. La ABC activó […] La entrada Tras caída de una mazamorra, la ABC cierra la circulación vehicular en la doble vía El…",
+   "fecha": "2026-12-27T14:35:30+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/lluvias-provocan-riadas-inundaciones-y-deslizamiento-en-cinco-departamentos-del-pais/",
+   "titulo": "Lluvias provocan riadas, inundaciones y deslizamiento en cinco departamentos del país",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Las intensas lluvias registradas durante el fin de semana provocaron riadas, inundaciones y deslizamientos en los departamentos de Chuquisaca, La Paz, Santa Cruz, Cochabamba y Tarija, con afectaciones a viviendas, unidades educativas, áreas de cultivo y carreteras. Entre las emergencias reportadas, dos personas permanecen desaparecidas luego de […] La entrada Lluvias provocan riadas, inundaciones y…",
+   "fecha": "2026-12-27T14:27:46+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/loza-%E2%80%9Csi-sube-la-gasolina-estar%C3%ADamos-en-puertas-de-cerrar-la-gobernaci%C3%B3n%E2%80%9D",
+   "titulo": "Loza: “si sube la gasolina estaríamos en puertas de cerrar la Gobernación”",
+   "resumen": "Ante la situación económica y la falta de asignación de recursos, el gobernador Leonardo Loza manifestó la posibilidad de que cierre la Gobernación de Cochabamba, en particular si es que sube el precio de la gasolina. “Aparte del costo del combustible del diésel, peor todavía si sube gasolina, en realidad estaríamos a puertas de cerrar nuestra Gobernación”, dijo Loza en el programa radial de Evo Morales. Criticó la política económica del…",
+   "fecha": "2026-12-27T14:19:21+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/estados-unidos-activo-por-tercera-noche-consecutiva-una-zona-de-advertencia-aerea-entre-cayo-hueso-y-la-habana/",
+   "titulo": "Estados Unidos activó por tercera noche consecutiva una zona de advertencia aérea entre Cayo Hueso y La Habana",
+   "resumen": "El aviso rige desde las 23:01 de este domingo hasta las 06:59 del lunes en el estrecho de Florida",
+   "fecha": "2026-12-27T14:12:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/nueva-york-exigira-a-los-grandes-desarrolladores-de-inteligencia-artificial-que-informen-incidentes-graves-en-72-horas/",
+   "titulo": "Nueva York exigirá a los grandes desarrolladores de inteligencia artificial que informen incidentes graves en 72 horas",
+   "resumen": "Una ley estatal obliga a publicar protocolos de seguridad y prevé multas de hasta USD 3 millones; rige desde el viernes 1 de enero",
+   "fecha": "2026-12-27T14:12:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/un-hombre-disparo-dentro-de-un-centro-comercial-de-nueva-jersey-desato-panico-y-escapo-sin-dejar-heridos/",
+   "titulo": "Un hombre disparó dentro de un centro comercial de Nueva Jersey: desató pánico y escapó sin dejar heridos",
+   "resumen": "La Policía Estatal informó que el hecho ocurrió el sábado por la noche en el American Dream Mall de East Rutherford. Tres sospechosos huyeron y aún no hay detenidos por el caso",
+   "fecha": "2026-12-27T14:10:50+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/34-videojuegos-marcaran-2027-vuelven-god-of-war-final-fantasy-kingdom-hearts_1798380406",
+   "titulo": "Los 34 videojuegos que marcarán 2027: vuelven God of War, Final Fantasy y Kingdom Hearts",
+   "resumen": "En el primer trimestre llegarán 'Stranger than Heaven' (15 de enero), 'Persona 4 R (Persona 4 Revival)' (18 de febrero), 'Eternal Anima' (4 de marzo), 'Kirby and the World Beyond' (4 de marzo) o 'Clutch' (8 de marzo).",
+   "fecha": "2026-12-27T14:07:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/tragedia-municipio-carreras-crecida-rio-arrastra-nino-adulto-mayor/202612271005021001080.html",
+   "titulo": "Tragedia en el municipio de Las Carreras: la crecida del río arrastra a un niño y a un adulto mayor",
+   "resumen": "La repentina crecida del río Chico arrastró a un niño de dos años y medio que se encontraba con su familia en el lugar.",
+   "fecha": "2026-12-27T14:05:02+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senamhi-activa-alerta-naranja-lluvias-tormentas-electricas-siete-departamentos/202612270956551001078.html",
+   "titulo": "Senamhi activa alerta naranja por lluvias y tormentas eléctricas en siete departamentos",
+   "resumen": "En Cochabamba, las provincias Chapare, Tiraque y Carrasco podrían registrar acumulados de entre 60 y 90 milímetros, mientras que en Campero, Mizque y el norte de Ayopaya se prevén entre 30 y 60 milímetros.",
+   "fecha": "2026-12-27T13:56:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/futbol-sudamericano-elige-mejor-entrenador-2026-cuatro-candidatos-sobresalen_1798379738",
+   "titulo": "El fútbol sudamericano elige a su mejor entrenador de 2026: cuatro candidatos sobresalen",
+   "resumen": "Arruabarrena, Scaloni, Abel Ferreira y Joaquín Papa encabezan las preferencias en la encuesta ‘América le Responde a El País’ para elegir al mejor entrenador del continente en 2026. El ganador se conocerá el próximo 31 de diciembre.",
+   "fecha": "2026-12-27T13:55:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-tendra-11-feriados-2027-seis-permitiran-fines-semana-largos_1798379619",
+   "titulo": "Bolivia tendrá 11 feriados en 2027: seis permitirán fines de semana largos",
+   "resumen": "Año Nuevo, Carnaval, Viernes Santo y el Día de la Independencia serán algunas de las fechas que permitirán organizar descansos extendidos",
+   "fecha": "2026-12-27T13:53:39+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/bolivia-bajo-los-efectos-de-el-nino-lluvias-vientos-y-calor-extremo-azotan-al-pais-GE25748583",
    "titulo": "Bolivia bajo los efectos de El Niño: lluvias, vientos y calor extremo azotan al país",
@@ -3422,97 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-25T02:40:06+00:00",
    "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/trump-convoco-a-los-lideres-del-escudo-de-las-americas-a-una-cumbre-en-mar-a-lago-antes-de-fin-de-ano/",
-   "titulo": "Trump convocó a los líderes del Escudo de las Américas a una cumbre en Mar-a-Lago antes de fin de año",
-   "resumen": "",
-   "fecha": "2026-12-25T02:22:14+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/rodrigo-paz-manda-un-mensaje-de-unidad-para-bolivia-por-navidad-y-resalta-el-rescate-de-los-26-mineros/",
-   "titulo": "Rodrigo Paz manda un mensaje de unidad para Bolivia por Navidad y resalta el rescate de los 26 mineros",
-   "resumen": "",
-   "fecha": "2026-12-25T02:09:33+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/evo-morales-dice-que-seguira-en-la-lucha-para-salvar-bolivia-una-vez-mas/",
-   "titulo": "Evo Morales dice que seguirá en la lucha para “salvar Bolivia una vez más”",
-   "resumen": "",
-   "fecha": "2026-12-25T02:05:25+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/calendario-lunar-estados-unidos-cuando-es-la-proxima-luna-llena-de-diciembre-2026/",
-   "titulo": "Calendario lunar Estados Unidos: cuándo es la próxima luna llena de diciembre 2026",
-   "resumen": "En los siguientes días, el satélite natural más cercano al planeta adornará el firmamento con esas fases",
-   "fecha": "2026-12-25T01:16:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/picana-lechon-o-pollo-relleno-cual-es-el-plato-favorito-para-esta-navidad-en-bolivia-IC25725418",
-   "titulo": "Picana, lechón o pollo relleno: ¿Cuál es el plato favorito para esta Navidad en Bolivia?",
-   "resumen": "Todo listo para recibir la Navidad en familia y deleitando el paladar con preparaciones especiales para este momento de esperanza",
-   "fecha": "2026-12-25T01:09:41.360014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/una-vivienda-se-incendia-en-el-plan-autopista-de-la-paz-presumen-fuga-de-gas-CC25725117",
-   "titulo": "Una vivienda se incendia en el Plan Autopista de La Paz; presumen fuga de gas",
-   "resumen": "Un equipo de Bomberos llegó hasta la vivienda para controlar el fuego. Los vecinos señalaron que hubo fuga de GLP",
-   "fecha": "2026-12-25T01:09:41.360014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/hasta-que-hora-habra-salidas-de-buses-desde-las-terminales-de-la-paz-y-cochabamba-en-nochebuena-AC25725072",
-   "titulo": "¿Hasta qué hora habrá salidas de buses desde las terminales de La Paz y Cochabamba en Nochebuena?",
-   "resumen": "Los operadores de las terminales terrestres señalaron que este 24 de diciembre se registró una baja afluencia de pasajeros; sin embargo, las operaciones son ...",
-   "fecha": "2026-12-25T01:09:41.360014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/embajada-de-eeuu-en-bolivia-este-ano-nuestros-dos-paises-fortalecieron-su-amistad-y-su-cooperacion-GC25725003",
-   "titulo": "Embajada de EEUU en Bolivia: “Este año, nuestros dos países fortalecieron su amistad y su cooperación”",
-   "resumen": "La encargada de Negocios de la Embajada de Estados Unidos, Amanda Porter, envió un saludo navideño al pueblo boliviano. “Feliz Navidad y felices fiestas, Bol...",
-   "fecha": "2026-12-25T01:09:41.360014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/juguetes-con-ia-entre-los-regalos-mas-buscados-para-los-ninos-en-esta-navidad-HC25725435",
-   "titulo": "Juguetes con IA, entre los regalos más buscados para los niños en esta Navidad",
-   "resumen": "Los muñecos incorporan IA a través de una aplicación móvil supervisada y controlada por los padres",
-   "fecha": "2026-12-25T01:09:41.360014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/gustavo-quinteros-regresa-como-tecnico-de-velez-sarsfield-tras-su-primer-ciclo-exitoso-CC25720367",
-   "titulo": "Gustavo Quinteros regresa como técnico de Vélez Sarsfield tras su primer ciclo exitoso",
-   "resumen": "El entrenador Gustavo Quinteros tendrá su segundo ciclo al mando de Vélez Sarsfield. El ‘Facha’ es querido por los hinchas del ‘Fortín’ porque les regaló un título en 2024. “Hay historias que merecen otro capítulo. Bienvenido, profesor” es la frase que acompaña el emotivo video que muestra los momen...",
-   "fecha": "2026-12-25T01:09:41.360014+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/evo-reitero-nuestro-firme-compromiso-de-seguir-en-la-lucha-para-salvar-bolivia-una-vez-mas/?utm_source=rss&utm_medium=rss&utm_campaign=evo-reitero-nuestro-firme-compromiso-de-seguir-en-la-lucha-para-salvar-bolivia-una-vez-mas",
-   "titulo": "Evo: “Reitero nuestro firme compromiso de seguir en la lucha para salvar Bolivia una vez más”",
-   "resumen": "A través de sus cuentas en las redes sociales, el expresidente Evo Morales aseguró “mantener” su “compromiso de seguir en la lucha para salvar Bolivia una vez más”. En su… The post Evo: “Reitero nuestro firme compromiso de seguir en la lucha para salvar Bolivia una vez más” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-25T00:56:29+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/trump-convoco-a-los-lideres-del-escudo-de-las-americas-a-una-cumbre-en-mar-a-lago-antes-de-fin-de-ano/",
-   "titulo": "Trump convocó a los líderes del Escudo de las Américas a una cumbre en Mar-a-Lago antes de fin de año",
-   "resumen": "La Casa Blanca remitió citaciones a catorce jefes de Estado o de Gobierno de países aliados para la actividad de cooperación regional contra el narcotráfico y el crimen organizado transnacional",
-   "fecha": "2026-12-25T00:46:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/jueza-anez-ingresa-palmasola-cuestiona-juez-va-animar-soltar-alguien-si-van-meter-preso_1798158435",
-   "titulo": "Jueza Áñez ingresa a Palmasola y cuestiona: “¿Qué juez se va a animar a soltar a alguien si lo van a meter preso?”",
-   "resumen": "Carla Lorena Áñez fue trasladada al penal cruceño pasadas las 18:30 de este jueves. Cumplirá 30 días de detención preventiva por los presuntos delitos de consorcio judicial y tráfico de influencias, mientras avanza la investigación",
-   "fecha": "2026-12-25T00:27:15+00:00",
-   "medio": "El Deber"
   }
  ]
 }
