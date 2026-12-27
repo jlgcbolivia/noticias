@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T03:55:33.225136+00:00",
+ "actualizado": "2026-12-27T04:55:52.268195+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.opinion.com.bo/mundo/incendio-asilo-brasil-deja-14-adultos-mayores-muertos/202612270047041001074.html",
+   "titulo": "Incendio en asilo de Brasil deja 14 adultos mayores muertos",
+   "resumen": "El fuego consumió una residencia en Santa Catarina. Siete personas fueron hospitalizadas y el gobierno estatal decretó siete días de luto.",
+   "fecha": "2026-12-27T04:47:04+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/resultados-de-powerball-todos-los-numeros-ganadores-del-26-de-diciembre-del-2026/",
+   "titulo": "Resultados de Powerball: todos los números ganadores del 26 de diciembre del 2026",
+   "resumen": "Como cada sábado, esta lotería estadounidense publicó los resultados ganadores su más reciente sorteo millonario",
+   "fecha": "2026-12-27T04:31:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/coca-oraciones-palabras-aliento-mineros-sorata-resistieron-mas-40-horas-tierra/202612261653521001053.html",
+   "titulo": "Con coca, oraciones y palabras de aliento, los mineros de Sorata resistieron más de 40 horas bajo tierra",
+   "resumen": "Los mineros atrapados por una riada en Sorata soportaron el frío, la falta de alimentos y el miedo a morir en el interior de la mina San Lorenzo. Compartieron hojas de coca, rezaron y se dieron palabras de aliento mientras esperaban ayuda. La experiencia llevó a algunos a cuestionarse si volverán a trabajar en la mina.",
+   "fecha": "2026-12-27T04:05:52+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/estigma-discriminacion-alejan-personas-vih-diagnostico-tratamiento-oportunos/202612262239331001068.html",
+   "titulo": "Estigma y discriminación alejan a personas con VIH del diagnóstico y tratamiento oportunos",
+   "resumen": "El director del IpDH, Edgar Valdez, advirtió que el miedo a ser discriminados y a revelar su diagnóstico lleva a algunos pacientes a postergar la atención médica.",
+   "fecha": "2026-12-27T04:05:37+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/cochabamba-necesita-550-items-salud-gobierno-comprometio-inicialmente-350/202612270005361001070.html",
+   "titulo": "Cochabamba necesita 550 ítems de salud, pero el Gobierno comprometió inicialmente 350",
+   "resumen": "Nelson Gallinate informó que los nuevos cargos serán convocados mediante un proceso de selección que comenzará en el ámbito provincial el 3 de enero.",
+   "fecha": "2026-12-27T04:05:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/tendencias/one-punch-man-regresa-9-enero-segunda-parte-temporada-3/202612252119541001011.html",
+   "titulo": "“One-Punch Man” regresa el 9 de enero con la segunda parte de su temporada 3",
+   "resumen": "La segunda parte de la temporada 3 de One-Punch Man se estrenará el 9 de enero de 2027, el mismo día que en Japón, informó en exclusiva Variety. La serie sigue a Saitama, un héroe capaz de derrotar a cualquier rival de un golpe. La primera...",
+   "fecha": "2026-12-27T04:05:24+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/cada-hora-bolivia-registra-denuncia-delitos-libertad-sexual/202612261719221001054.html",
+   "titulo": "Cada hora, Bolivia registra una denuncia por delitos contra la libertad sexual",
+   "resumen": "El país registró 6.525 denuncias entre enero y septiembre de 2026, lo que representa un promedio de casi 24 reportes diarios. El abuso sexual concentra la mayor cantidad de registros, seguido de violación.",
+   "fecha": "2026-12-27T04:05:21+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eju.tv/2026/12/la-paz-encara-la-recuperacion-de-municipios-golpeados-por-lluvias-inundaciones-y-riadas/",
+   "titulo": "La Paz encara la recuperación de municipios golpeados por lluvias, inundaciones y riadas",
+   "resumen": "",
+   "fecha": "2026-12-27T04:00:24+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://eju.tv/2026/12/bolivia-expresa-su-solidaridad-con-paraguay-ante-la-emergencia-por-inundaciones-historicas/",
    "titulo": "Bolivia expresa su solidaridad con Paraguay ante la emergencia por inundaciones históricas",
@@ -3457,62 +3513,6 @@
    "resumen": "El cambio se produce después de que numerosas salas de cine del país cancelaran el pasado fin de semana los pases anticipados de 'Dune: Parte tres' y de que la cuenta oficial de la película en la red social Weibo anunciara la suspensión del estreno de presentación en Pekín y de los actos promocionales con su director, el canadiense Denis Villeneuve.",
    "fecha": "2026-12-24T22:25:32+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/paz-hoy-dia-renace-nuestro-nino-dios",
-   "titulo": "Paz: “Hoy día renace nuestro Niño Dios”",
-   "resumen": "En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz Pereira, expresó sus deseos de paz, cariño y esperanza e invitó a compartir esta fecha con los seres queridos, sin olvidar a quienes ya partieron. “Les quiero transmitir todo mi cariño a todas sus familias, que tengan una noche con los presentes y los ausentes, porque hay muchos ausentes que ya partieron, pero van a estar en su…",
-   "fecha": "2026-12-24T22:24:11+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/presidente-paz-pide-familias-bolivianas-celebrar-navidad-fe-unidad/202612241823231000969.html",
-   "titulo": "Presidente Paz pide a las familias bolivianas celebrar la Navidad con fe y unidad",
-   "resumen": "En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz Pereira, expresó sus deseos de paz, cariño y esperanza e invitó a compartir esta fecha con los seres queridos, sin olvidar a...",
-   "fecha": "2026-12-24T22:23:23+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/dwayne-johnson-fue-divertido-conectar-lado-femenino-jumanji_1798150771",
-   "titulo": "Para Dwayne Johnson fue \"muy divertido\" conectar con su lado femenino en 'Jumanji'",
-   "resumen": "Johnson interpreta a varios personajes en esta entrega: su personaje en las anteriores películas, que es un avatar del videojuego de Jumanji llamado Dr. Smolder Bravestone; a Spencer, un joven que juega al videojuego y quien suele adquirir su avatar, y a su madre, Janice.",
-   "fecha": "2026-12-24T22:19:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/primera-dama-impulsa-ayuda-humanitaria-para-familias-afectadas-por-riadas-en-el-norte-de-la-paz/",
-   "titulo": "Primera Dama impulsa ayuda humanitaria para familias afectadas por riadas en el norte de La Paz",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – En medio de la emergencia que golpea al norte de La Paz, la primera dama del país, Bibi Urquidi, impulsa desde el Despacho de Gestión Social el envío de ayuda humanitaria para atender las necesidades más urgentes de las familias afectadas por las riadas. Su pronunciamiento […] La entrada Primera Dama impulsa ayuda humanitaria para familias afectadas por riadas en el norte de La Paz se publicó primero en…",
-   "fecha": "2026-12-24T22:16:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/lara-alerta-que-el-gobierno-busca-regular-las-redes-sociales-y-ve-intento-de-silenciar-la-libertad-de-expresion/?utm_source=rss&utm_medium=rss&utm_campaign=lara-alerta-que-el-gobierno-busca-regular-las-redes-sociales-y-ve-intento-de-silenciar-la-libertad-de-expresion",
-   "titulo": "Lara alerta que el Gobierno busca regular las redes sociales y ve intento de “silenciar la libertad de expresión”",
-   "resumen": "El vicepresidente del Estado, Edmand Lara, a través de un comunicado, alertó que el Gobierno y “legisladores afines” buscan regular las redes sociales en el país y alertó respecto a… The post Lara alerta que el Gobierno busca regular las redes sociales y ve intento de “silenciar la libertad de expresión” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T22:14:52+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/nasa-comparte-exclusiva-imagen-cumulo-estelar-arbol-navidad-visperas-fiestas_1798150486",
-   "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
-   "resumen": "Esta formación cósmica está compuesta de gas y polvo interestelar en la región NGC 2264, también conocida como el Cúmulo Estelar del Árbol de Navidad, en la constelación de Monoceros o El Unicornio, que forma parte de la galaxia Vía Láctea.",
-   "fecha": "2026-12-24T22:14:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/liberaron-a-una-mujer-condenada-por-un-doble-asesinato-en-illinois-tras-la-orden-de-un-nuevo-juicio/",
-   "titulo": "Liberaron a una mujer condenada por un doble asesinato en Illinois tras la orden de un nuevo juicio",
-   "resumen": "Bethany McKee cumplió 14 años por la muerte de dos jóvenes de 22 en el caso de la calle Hickory, y su nuevo juicio seguía pendiente",
-   "fecha": "2026-12-24T22:11:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-agente-que-aplico-tres-descargas-de-taser-a-una-mujer-de-70-anos-no-habia-completado-su-certificacion-en-oklahoma/",
-   "titulo": "El agente que aplicó tres descargas de táser a una mujer de 70 años no había completado su certificación en Oklahoma",
-   "resumen": "El FBI investiga posibles infracciones federales en la detención de tránsito de Howe, que derivó en la suspensión de la fuerza local y la renuncia de sus cuatro miembros",
-   "fecha": "2026-12-24T22:09:57+00:00",
-   "medio": "Infobae"
   }
  ]
 }
