@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T12:56:10.577667+00:00",
+ "actualizado": "2026-12-27T13:51:07.843521+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,81 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/sociedad/bolivia-bajo-los-efectos-de-el-nino-lluvias-vientos-y-calor-extremo-azotan-al-pais-GE25748583",
+   "titulo": "Bolivia bajo los efectos de El Niño: lluvias, vientos y calor extremo azotan al país",
+   "resumen": "La tarde del sábado, vientos huracanados llegaron hasta Yacuiba y Bermejo, dejando varios árboles caídos, además, se registraron lluvias en diferentes puntos...",
+   "fecha": "2026-12-27T13:51:07.843521+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/cae-mazamorra-en-el-sillar-e-interrumpe-la-circulacion-en-la-carretera-cochabamba-santa-cruz-AE25748989",
+   "titulo": "Cae mazamorra en El Sillar e interrumpe la circulación en la carretera Cochabamba–Santa Cruz",
+   "resumen": "La ABC piden a los transportistas y pasajeros tomar sus previsiones y evitar acercarse al sector afectado hasta que se habilite nuevamente la vía",
+   "fecha": "2026-12-27T13:51:07.843521+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/senamhi-activa-alerta-naranja-por-lluvias-y-tormentas-electricas-en-siete-departamentos-PE25748722",
+   "titulo": "Senamhi activa alerta naranja por lluvias y tormentas eléctricas en siete departamentos",
+   "resumen": "De acuerdo con el Aviso Meteorológico, las precipitaciones podrían alcanzar acumulados de entre 60 y 90 milímetros en algunas regiones de La Paz, Cochabamba,...",
+   "fecha": "2026-12-27T13:51:07.843521+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/tragedia-en-el-municipio-de-las-carreras-la-crecida-del-r%C3%ADo-arrastra-un-ni%C3%B1o-y-un-adulto-mayor",
+   "titulo": "Tragedia en el municipio de Las Carreras: la crecida del río arrastra a un niño y a un adulto mayor",
+   "resumen": "Iván Ramos - Periodismo que Cuenta Una intensa lluvia sorprendió el sábado al municipio de Las Carreras, en Chuquisaca, después de varios días de sequía. La repentina crecida del río Chico arrastró a un niño de dos años y medio que se encontraba con su familia en el lugar. Cerca de una hora después, un adulto mayor también fue sorprendido por la fuerza del agua cuando estaba en su vehículo, cercaal límite con Tarija. El Senamhi emitió una alerta…",
+   "fecha": "2026-12-27T13:39:58+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/miguelito-figura-cotoca-vivio-fiesta-solidaria_1798378428",
+   "titulo": "Con Miguelito como figura, Cotoca vivió una fiesta solidaria",
+   "resumen": "El futbolista del Santos de Brasil y de la selección boliviana fue la principal atracción del encuentro solidario ‘Un gol por una sonrisa’, que reunió a varias figuras del fútbol nacional y permitió recolectar juguetes para niños.",
+   "fecha": "2026-12-27T13:33:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/escalada-crimen-organizado-amenaza-fuerza-publica-sociedad-bolivia_1798377998",
+   "titulo": "La escalada del crimen organizado amenaza a la fuerza pública y a la sociedad en Bolivia",
+   "resumen": "Tres recientes asesinatos por encargo ocurridos en un solo día en zonas fronterizas con Brasil han encendido otra vez la alarma de la inseguridad debido a la ausencia de la fuerza pública y a la violencia con la que se cometieron estos crímenes.",
+   "fecha": "2026-12-27T13:26:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/cuba-presion-posible-intervencion-estados-unidos/202612270924551001076.html",
+   "titulo": "Cuba bajo presión por posible intervención de Estados Unidos",
+   "resumen": "Este sábado el presidente cubano Miguel Diaz-Canel dijo que Cuba estaba plenamente consciente “de los retos que estamos enfrentando y del peligro latente de agresión al país, para lo cual nos hemos venido preparando porque aquí no habrá rendición ni sorpresas”.",
+   "fecha": "2026-12-27T13:24:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/iglesia-alerta-sobre-la-disgregaci%C3%B3n-familiar-%E2%80%9Cmatrimonios-hasta-que-el-whatsapp-nos-separe%E2%80%9D-y",
+   "titulo": "Iglesia alerta sobre la disgregación familiar: “matrimonios hasta que el WhatsApp nos separe” y padrinos de TikTok",
+   "resumen": "El obispo del Ordinariato Castrense de Bolivia, monseñor Pedro Fuentes, alertó sobre la disgregación de las familias, la naturalización del divorcio y la pérdida de valores y compromisos en los matrimonios. Durante su homilía de este domingo, cuestionó que algunas parejas asuman el matrimonio sin disposición a renunciar a hábitos individuales y que los padrinos se concentren más en las apariencias que en acompañar a los esposos. “Se ha…",
+   "fecha": "2026-12-27T13:23:42+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/padre-me-robo-buen-nombre-me-dejo-solo-fama-vacia-ser-hijo-verdadera-historia-christopher-robin-nino-inspiro-libros-winnie-the-pooh_1798376494",
+   "titulo": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
+   "resumen": "El novelista y dramaturgo británico A.A. Milne no tendría que haberse preocupado: el primer libro de la saga se publicó hace 100 años e introdujo un elenco de personajes modelados en el hijo del autor y los peluches con los que jugaba: el amoroso oso fanático de la miel Winnie the Pooh, el nervioso Piglet, el hiperactivo Tigger y el pesimista Ígor, entre otros.",
+   "fecha": "2026-12-27T13:01:34+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://futbol.unitel.bo/manchester-city-vence-2-1-al-newcastle-y-cierra-el-boxing-day-acechando-al-arsenal-AE25743407",
    "titulo": "Manchester City vence 2-1 al Newcastle y cierra el Boxing Day acechando al Arsenal",
    "resumen": "Manchester City y Brighton, segundo y tercero de la Premier League, ganaron en sus respectivas visitas al Newcastle por 2-1 y al Fulham por 4-0 este sábado en la 17ª jornada y presionan al líder Arsenal. Antes de que los Gunners visiten el domingo al Crystal Palace (19º), su ventaja en cabeza de la ...",
    "fecha": "2026-12-27T12:56:10.577667+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/estados-unidos-afirma-gobierno-cubano-tambalea-pierde-apoyo-internacional_1798376026",
+   "titulo": "Estados Unidos afirma que el Gobierno cubano “se tambalea” y que pierde apoyo internacional",
+   "resumen": "Trump evalúa si recurre a la fuerza contra la isla. En Nochebuena, pasajeros de un crucero filmaron un buque de guerra de EEUU a 12 kilómetros de la costa cubana",
+   "fecha": "2026-12-27T12:53:46+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/entretenimiento/2026/12/27/los-estrenos-de-streaming-para-la-semana-de-ano-nuevo-frankenstein-the-twin-y-todas-las-novedades-de-las-plataformas/",
@@ -64,6 +134,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/rfi/nino-provoca-decenas-muertos-latinoamerica-medio-festividades-fin-ano_1798372391",
+   "titulo": "El Niño provoca decenas de muertos en Latinoamérica en medio de las festividades de fin de año",
+   "resumen": "",
+   "fecha": "2026-12-27T11:53:11+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/entretenimiento/2026/12/27/olivia-rodrigo-tuvo-el-album-con-mas-semanas-en-el-primer-puesto-de-estados-unidos-en-2026/",
    "titulo": "Olivia Rodrigo tuvo el álbum con más semanas en el primer puesto de Estados Unidos en 2026",
    "resumen": "La cantante superó el récord de su debut, “SOUR”, y su disco encabezó listas en más de 20 países",
@@ -83,6 +160,13 @@
    "resumen": "",
    "fecha": "2026-12-27T11:00:37+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/ejercito-estadounidense-envia-florida-aviones-cisterna-plena-tension-cuba_1798368813",
+   "titulo": "El ejército estadounidense envía a Florida aviones cisterna en plena tensión con Cuba",
+   "resumen": "Los movimientos aéreos estadounidenses se producen en medio de crecientes especulaciones sobre una posible operación estadounidense en la isla, que lleva décadas sometida a un embargo y se enfrenta a una grave crisis económica y energética.",
+   "fecha": "2026-12-27T10:53:33+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/atrapan-a-una-mujer-con-camara-oculta-y-auricular-en-su-examen-de-manejo-en-miami-beach-es-el-segundo-caso-en-menos-de-dos-semanas/",
@@ -1093,6 +1177,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/deportes/verde-comenzara-este-lunes-preparacion-sudamericano-sub-20_1798304796",
+   "titulo": "La Verde comenzará este lunes su preparación para el Sudamericano Sub-20",
+   "resumen": "La Verde comenzará sus trabajos este lunes 28 de diciembre en Santa Cruz, con una preselección de 33 futbolistas. Gabriel Ramírez, asistente técnico de Óscar Villegas, confirmó a DIEZ que está todo definido para el arranque de la preparación.",
+   "fecha": "2026-12-26T17:06:36+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/sus-hijos-ya-tienen-un-techo-propio-2-318-madres-y-padres-solteros-se-benefician-con-viviendas-sociales/",
    "titulo": "Sus hijos ya tienen un techo propio: 2.318 madres y padres solteros se benefician con viviendas sociales",
    "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- Un total de 2.318 madres y padres solteros se beneficiaron con viviendas sociales en Bolivia durante el primer año de gestión del ministro de Obras Públicas, Mauricio Zamora, informó esa cartera de Estado. Del total de beneficiarios, 1.918 son madres solteras y 400 padres solteros. Santa Cruz […] La entrada Sus hijos ya tienen un techo propio: 2.318 madres y padres solteros se benefician con viviendas…",
@@ -1391,6 +1482,13 @@
    "titulo": "Villamil busca nuevo destino y Perú aparece como una opción",
    "resumen": "Alianza Lima, Sporting Cristal y Universitario de Deportes aparecen entre los clubes interesados en el mediocampista boliviano. Desde Ecuador señalan que Liga de Quito no lo tendría en sus planes para 2027 y busca una salida mediante una cesión u otra operación.",
    "fecha": "2026-12-26T15:06:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/va-santos-futuro-miguelito-genera-expectativa-brasil_1798297505",
+   "titulo": "¿Se va de Santos? El futuro de Miguelito genera expectativa en Brasil",
+   "resumen": "El atacante boliviano no atraviesa su mejor momento en el equipo paulista y su futuro comienza a generar movimiento en el mercado de pases. Desde Brasil señalan que varios clubes siguen sus pasos y que São Paulo tomó fuerza en las últimas horas como posible destino.",
+   "fecha": "2026-12-26T15:05:05+00:00",
    "medio": "El Deber"
   },
   {
@@ -3415,104 +3513,6 @@
    "resumen": "Carla Lorena Áñez fue trasladada al penal cruceño pasadas las 18:30 de este jueves. Cumplirá 30 días de detención preventiva por los presuntos delitos de consorcio judicial y tráfico de influencias, mientras avanza la investigación",
    "fecha": "2026-12-25T00:27:15+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/adrian-estacio-despide-the-strongest/202612242019551000979.html",
-   "titulo": "Adrián Estacio se despide de The Strongest",
-   "resumen": "El delantero colombiano Adrián Estacio se despidió de The Strongest con un mensaje en redes sociales. Cierra así una temporada en la que fue el mejor delantero del equipo atigrado. El club y el jugador no llegaron a un acuerdo para renovar. En...",
-   "fecha": "2026-12-25T00:19:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eju.tv/2026/12/julio-cesar-baldivieso-es-anunciado-como-nuevo-director-tecnico-de-real-oruro/",
-   "titulo": "Julio César Baldivieso es anunciado como nuevo director técnico de Real Oruro",
-   "resumen": "",
-   "fecha": "2026-12-25T00:13:43+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/rodrigo-paz-promulga-ley-elegir-fiscal-90-dias_1798156495",
-   "titulo": "Rodrigo Paz promulga la ley para elegir al Fiscal en 90 días",
-   "resumen": "José Armando Urioste podrá postularse para asumir la titularidad del Ministerio Público en 2027",
-   "fecha": "2026-12-24T23:54:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/riadas-dejan-nueve-muertos-comunidades-aisladas-paz_1798156357",
-   "titulo": "Riadas dejan nueve muertos y comunidades aisladas en La Paz",
-   "resumen": "El Gobierno prioriza la evacuación de mujeres, niños y enfermos de las poblaciones incomunicadas. El colapso de puentes dificulta la asistencia humanitaria. Defensa ampliará las operaciones aéreas",
-   "fecha": "2026-12-24T23:52:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/robo-millonario-en-la-boda-del-ano-policia-identifica-a-alguien-del-circulo-intimo-del-novio/",
-   "titulo": "Robo millonario en la ‘boda del año’: Policía identifica a alguien del círculo íntimo del novio",
-   "resumen": "",
-   "fecha": "2026-12-24T23:51:56+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/hallan-bs-200-000-armas-celulares-abra_1798156127",
-   "titulo": "Hallan unos Bs 200.000; armas y celulares en El Abra",
-   "resumen": "En la cárcel cochabambina donde está el exfiscal Alberto Zeballos la Policía practicó una requisa",
-   "fecha": "2026-12-24T23:48:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/fallo-constitucional-ordena-rectificar-publicaciones-a-tres-medios-y-desata-alerta-de-gremios-de-prensa-MC25724901",
-   "titulo": "Fallo constitucional ordena rectificar publicaciones a tres medios y desata alerta de gremios de prensa",
-   "resumen": "La Sala Constitucional Segunda de Santa Cruz emitió un fallo ordenando rectificar notas difundidas el 3 y 4 de diciembre por Correo del Sur, Brújula Digital ...",
-   "fecha": "2026-12-24T23:45:17.226617+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/procesion-del-nino-jesus-marca-la-antesala-a-la-misa-de-gallo-en-visperas-de-navidad-OC25724381",
-   "titulo": "Procesión del Niño Jesús marca la antesala a la Misa de Gallo en vísperas de Navidad",
-   "resumen": "Familias, niños vestidos de ángeles y fieles recorrieron las principales calles de La Paz hasta llegar a la plaza Murillo, en una manifestación de fe que ant...",
-   "fecha": "2026-12-24T23:45:17.226617+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/comandante-en-jefe-de-las-ffaa-ingreso-a-la-mina-para-rescatar-a-mineros-atrapados-en-sorata-KC25724358",
-   "titulo": "Comandante en jefe de las FFAA ingresó a la mina para rescatar a mineros atrapados en Sorata",
-   "resumen": "“No hay visibilidad, entonces él tiene una linterna, es el que va a guiarnos. Dos se quedan afuera, pero están listos para cualquier emergencia”, así instruí...",
-   "fecha": "2026-12-24T23:45:17.226617+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/robo-millonario-en-la-boda-del-ano-policia-identifica-a-alguien-del-circulo-intimo-del-novio-EC25724404",
-   "titulo": "Robo millonario en la ‘boda del año’: Policía identifica a alguien del círculo íntimo del novio",
-   "resumen": "El comandante departamental de la Policía de Potosí, Franklin Villazón, indicó que otro de los delicuentes tiene un “amplio prontuario policial”",
-   "fecha": "2026-12-24T23:45:17.226617+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/san-juan-fc-anuncio-a-murillo-y-a-los-ribera-como-sus-primeros-refuerzos-LC25722900",
-   "titulo": "San Juan FC anunció a Murillo y a los Ribera como sus primeros refuerzos",
-   "resumen": "El club San Juan FC dio a conocer este 24 de diciembre a las primeras incorporaciones para afrontar su primera temporada como miembro de la División Profesional en 2027. El club norteño reforzó la zona del mediocampo con la contratación de los nacionales Carlos Ribera y Alexis Ribera, además del col...",
-   "fecha": "2026-12-24T23:45:17.226617+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/wilstermann-cierra-el-caso-de-pochi-chavez-y-ya-puede-habilitar-refuerzos-para-2027-AC25721427",
-   "titulo": "Wilstermann cierra el caso de ‘Pochi’ Chávez y ya puede habilitar refuerzos para 2027",
-   "resumen": "Los hinchas de Wilstermann tuvieron su regalo navideño por adelantado. Se confirmó en esta jornada que la FIFA levantó todas las sanciones que impedían inscribir nuevos jugadores para la temporada 2027. La dirigencia del Rojo le ganó la demanda al exjugador y exentrenador Cristian ‘Pochi’ Chávez, qu...",
-   "fecha": "2026-12-24T23:45:17.226617+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/investigan-30-viajes-exterior-jueza-carla-lorena-anez_1798155912",
-   "titulo": "Investigan los 30 viajes al exterior de la jueza Carla Lorena Áñez",
-   "resumen": "La última ausencia de la jueza se prolongó por 74 días. El Consejo de la Magistratura observó los permisos otorgados por las exautoridades judiciales Quezada y Saucedo y no por la sala plena del TDJ",
-   "fecha": "2026-12-24T23:45:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/subsecretario-de-eeuu-destaca-el-complejo-rescate-de-los-26-mineros-en-sorata/",
-   "titulo": "Subsecretario de EEUU destaca el complejo rescate de los 26 mineros en Sorata",
-   "resumen": "",
-   "fecha": "2026-12-24T23:44:31+00:00",
-   "medio": "eju.tv"
   }
  ]
 }
