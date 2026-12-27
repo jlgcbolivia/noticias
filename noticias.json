@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:43:32.869773+00:00",
+ "actualizado": "2026-12-27T20:42:32.187310+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/velasco-santa-cruz-en-alerta-tras-tragedia-en-camiri-y-desborde-de-rios-en-comarapa-GF25753225",
+   "titulo": "Velasco: “Santa Cruz en alerta”, tras tragedia en Camiri y desborde de ríos en Comarapa",
+   "resumen": "Una madre y sus tres hijos fallecieron cuando su vivienda se derrumbó producto de una mazamorra que cayó en Camiri",
+   "fecha": "2026-12-27T20:42:32.187310+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/se-puede-circular-por-la-ruta-nueva-santa-cruz-cochabamba-pese-a-los-derrumbes-esto-dice-la-abc-KF25753595",
+   "titulo": "¿Se puede circular por la ruta nueva Santa Cruz – Cochabamba pese a los derrumbes? Esto dice la ABC",
+   "resumen": "Algunas zonas fueron habilitadas, sin embargo, se anunció una restricción vehicular temporal debido a nuevos derrumbes registrados en seis puntos",
+   "fecha": "2026-12-27T20:42:32.187310+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/solo-el-21-del-parque-automotar-nacional-adquirio-el-soat-se-anuncian-controles-desde-el-1-de-enero-AF25753443",
+   "titulo": "Solo el 21% del parque automotar nacional adquirió el SOAT; se anuncian controles desde el 1 de enero",
+   "resumen": "UniVida informó que se vendieron más de 350.000 pólizas a nivel nacional y advirtió que los controles comenzarán desde el 1 de enero de 2027",
+   "fecha": "2026-12-27T20:42:32.187310+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/evo-morales-denuncia-sabotaje-del-gobierno-tras-corte-de-luz-en-su-programa-dominical-AF25753030",
+   "titulo": "Evo Morales denuncia “sabotaje” del Gobierno tras corte de luz en su programa dominical",
+   "resumen": "Según el expresidente “no es la primera vez” que ocurre algo similar en uno de sus programas y acusó al Gobierno de estar detrás",
+   "fecha": "2026-12-27T20:42:32.187310+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-paz-embarrancamiento-cerca-de-la-asunta-deja-al-menos-un-fallecido-y-varios-heridos-NF25752825",
+   "titulo": "La Paz: Embarrancamiento cerca de La Asunta deja al menos un fallecido y varios heridos",
+   "resumen": "El accidente se registró este sábado en Villa Esperanza, departamento de La Paz. Voluntarios del grupo SAR y vecinos auxiliaron a los pasajeros mientras se s...",
+   "fecha": "2026-12-27T20:42:32.187310+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/al-nassr-sufre-una-derrota-ante-al-wasl-sin-la-presencia-de-cristiano-ronaldo-BF25752407",
+   "titulo": "Al-Nassr sufre una derrota ante Al-Wasl sin la presencia de Cristiano Ronaldo",
+   "resumen": "El Al-Nassr no pudo superar al Al-Wasl en la sexta jornada de la Liga de Campeones Asiática en un duelo en el que no contó con dos de sus principales estrellas, los portugueses João Félix, ni Cristiano Ronaldo, este último por molestias. Los visitantes se adelantaron en los primeros compases con un ...",
+   "fecha": "2026-12-27T20:42:32.187310+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/miles-evacuados-localidades-noreste-argentina-subidas-nivel-rios_1798403734",
+   "titulo": "Miles de evacuados en localidades del noreste de Argentina por subidas en el nivel de ríos",
+   "resumen": "Cinco provincias permanecen en alerta y debieron trasladar a unos 10.000 habitantes de zonas costeras para evitar complicaciones por anegamientos que en algunos casos ya superaron por tres metros la marca de evacuación, según informa la Prefectura Naval Argentina.",
+   "fecha": "2026-12-27T20:35:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/como-es-el-despliegue-militar-de-eeuu-cerca-de-cuba-que-incluye-a-las-fuerzas-especiales-que-capturaron-a-nicolas-maduro/",
+   "titulo": "Cómo es el despliegue militar de EEUU cerca de Cuba que incluye a las fuerzas especiales que capturaron a Nicolás Maduro",
+   "resumen": "El movimiento comprende aviones de reabastecimiento en vuelo, helicópteros de operaciones especiales, unidades de búsqueda y rescate y una plataforma naval preparada para apoyar misiones anfibias",
+   "fecha": "2026-12-27T20:27:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/agua-potable-electricidad-brigadas-medicas-buscan-llegar-comunidades-aisladas-paz_1798402198",
+   "titulo": "Sin agua potable ni electricidad: brigadas médicas buscan llegar a comunidades aisladas en La Paz",
+   "resumen": "Los equipos de salud enfrentan dificultades para llegar a las comunidades afectadas. Una barcaza volcada también obstaculizó el ingreso a San Juanito, donde hay familias sin servicios básicos.",
+   "fecha": "2026-12-27T20:09:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/bomberos-rescatan-a-una-mujer-de-un-rio-en-la-zona-de-seguencoma/",
+   "titulo": "Bomberos rescatan a una mujer de un río en la zona de Següencoma",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- Personal de la Brigada BERSA de Bomberos “Antofagasta” de la Zona Sur realizó este domingo un operativo de rescate de una mujer que cayó a un río en la zona de Següencoma, de la ciudad de La Paz. Los efectivos se movilizaron hasta inmediaciones de la avenida […] La entrada Bomberos rescatan a una mujer de un río en la zona de Següencoma se publicó primero en ABI .",
+   "fecha": "2026-12-27T19:51:41+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/bomberos-rescatan-una-mujer-del-interior-de-un-r%C3%ADo-en-la-zona-sur-de-la-paz",
+   "titulo": "Bomberos rescatan a una mujer del interior de un río en la zona Sur de La Paz",
+   "resumen": "Efectivos de Bomberos Antofagasta de la Zona Sur rescataron este domingo a una mujer que se encontraba en el interior del río en inmediaciones de la avenida Costanera, a la altura del Club Hípico Los Sargentos, en la zona de Següencoma de la ciudad de La Paz. Según un reporte del Comando de la Policía de La Paz, los efectivos utilizaron escaleras, cuerdas y arneses de seguridad para extraer a la mujer y ponerla a salvo en una plataforma segura.…",
+   "fecha": "2026-12-27T19:47:56+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/deslizamiento-de-tierra-por-el-nino-provoco-derrame-de-petroleo-en-rio-de-norte-de-ecuador-CF25752725",
    "titulo": "Deslizamiento de tierra por El Niño provocó derrame de petróleo en río de norte de Ecuador",
@@ -34,6 +111,13 @@
    "resumen": "El Manchester United del entrenador argentino Mauricio Pochettino pasó de ser colista a salir de los puestos de descenso gracias a su victoria 2-0 sobre el Nottingham Forest, este domingo en la jornada 17 de la Premier League. Después de haber pasado el día de Navidad en el último puesto de la liga ...",
    "fecha": "2026-12-27T19:43:32.869773+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/la-ex-vocera-de-la-casa-blanca-dijo-que-trump-podria-estar-considerando-una-operacion-militar-en-cuba-similar-a-la-captura-de-maduro/",
+   "titulo": "La ex vocera de la Casa Blanca dijo que Trump podría estar considerando una operación militar en Cuba similar a la captura de Maduro",
+   "resumen": "Karoline Leavitt sostuvo que el régimen atraviesa su momento de mayor debilidad en siete décadas: “Cuba ha sido un Estado comunista fallido y nunca ha estado tan cerca de un verdadero colapso como hoy”",
+   "fecha": "2026-12-27T19:42:28+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://oxigeno.bo/con-govea-maraude-y-paniagua-a-la-cabeza-bolivia-dio-a-conocer-sus-convocados-para-el-sudamericano-sub-20/?utm_source=rss&utm_medium=rss&utm_campaign=con-govea-maraude-y-paniagua-a-la-cabeza-bolivia-dio-a-conocer-sus-convocados-para-el-sudamericano-sub-20",
@@ -195,6 +279,13 @@
    "resumen": "La psiquiatra Agustina Cosachov cuestionó la sentencia que la condenó a nueve años de prisión por la muerte de Diego Maradona y advirtió de las posibles consecuencias para ejercer la medicina en Argentina, en una publicación el sábado en su cuenta de Instagram. “Este fallo es totalmente injusto. Me ...",
    "fecha": "2026-12-27T17:38:31.590671+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/desate-oleada-furia-internet-simple-hecho-admitir-disfruto-aplaudiendo-cuando-aterriza-avion_1798391839",
+   "titulo": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
+   "resumen": "Algunos en redes sociales consideraron el ritual encantador. Otros se horrorizaron. Uno se sintió tan ofendido por mi confesión que anunció públicamente ―‍y de forma muy grosera―‍ que dejaría de seguirme.",
+   "fecha": "2026-12-27T17:17:19+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eju.tv/2026/12/temor-a-ser-aprehendidos-podria-condicionar-decisiones-judiciales/",
@@ -482,6 +573,13 @@
    "resumen": "AGENCIA DE NOTICIAS AMBIENTALES “Guardianes del río Taquiña”, así se denominan los activistas, voluntarios y ambientalistas de la iniciativa ciudadana de la Plataforma para la Conservación de las Áreas Protegidas y Ecosistemas Estratégicos en Cochabamba, con el propósito de realizar acciones locales para fortalecer la conservación en el río Taquiña en el municipio Tiquipaya.",
    "fecha": "2026-12-27T14:55:40+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/decadas-restricciones-iran-anuncia-tramitacion-carnes-conducir-motos-mujeres_1798382585",
+   "titulo": "Tras décadas de restricciones Irán anuncia la tramitación de carnés de conducir motos a mujeres",
+   "resumen": "Entre los requisitos también figuran el cumplimiento de las normas de vestimenta islámica, que cada vez más iraníes desafían desde la muerte de la joven Mahsa Amini, en septiembre de 2022, mientras se encontraba detenida.",
+   "fecha": "2026-12-27T14:43:05+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/mundo/eeuu-moviliza-aviones-militares-cerca-de-cuba-que-advierte-que-no-se-rendira-ante-una-agresion-JE25749101",
@@ -3415,104 +3513,6 @@
    "resumen": "Una coincidencia de ADN analizada por un laboratorio de Texas llevó a los investigadores hasta una residencia para adultos mayores en Denver, 56 años después del crimen",
    "fecha": "2026-12-25T17:01:56+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/terminal-bimodal-mantiene-operaciones-navidad-registra-flujo-moderado-viajeros_1798217998",
-   "titulo": "La Terminal Bimodal mantiene sus operaciones en Navidad, pero registra un flujo moderado de viajeros",
-   "resumen": "Las salidas hacia distintos destinos se desarrollan sin inconvenientes, aunque el movimiento de pasajeros es menor al habitual. La atención se mantendrá el 31 de diciembre hasta el mediodía y se suspenderá el 1 de enero.",
-   "fecha": "2026-12-25T16:59:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/tres-medios-rectifican-publicaciones-diego-justiniano-cumplimiento-fallo-constitucional/202612251258091000997.html",
-   "titulo": "Tres medios rectifican publicaciones sobre Diego Justiniano en cumplimiento de fallo constitucional",
-   "resumen": "Los medios de comunicación Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificaron publicaciones sobre el empresario Diego Andrés Justiniano Pinto, en cumplimiento del fallo de la Sala Constitucional Segunda de Santa...",
-   "fecha": "2026-12-25T16:58:09+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/mas-de-60-camiones-retiran-3-500-toneladas-de-residuos-acumulados-en-el-alto/",
-   "titulo": "Más de 60 camiones retiran 3.500 toneladas de residuos acumulados en El Alto",
-   "resumen": "El Alto, 25 de diciembre de 2026 (ABI). – El alcalde de El Alto, Eliser Roca, informó que un total de 67 camiones recogieron de las calles de la ciudad al menos 3.500 toneladas de residuos acumulados mientras se normaliza el servicio en los 14 distritos. “¡El recojo de basura se restablece en El Alto! […] La entrada Más de 60 camiones retiran 3.500 toneladas de residuos acumulados en El Alto se publicó primero en ABI .",
-   "fecha": "2026-12-25T16:56:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/grupos-legales-demandaron-a-la-administracion-trump-por-plazos-de-10-dias-para-defensas-en-tribunales-de-inmigracion/",
-   "titulo": "Grupos legales demandaron a la administración Trump por plazos de 10 días para presentar defensas en tribunales de inmigración",
-   "resumen": "La acción federal presentada en Washington busca suspender una directiva de la Oficina Ejecutiva para la Revisión de Casos de Inmigración (EOIR) que redujo el tiempo para entregar documentos y pruebas en los trámites",
-   "fecha": "2026-12-25T16:55:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/obstaculizan-inspeccion-por-presunta-mineria-ilegal-en-chayanta-autoridades-denuncian-bloqueo-de-salida/",
-   "titulo": "Obstaculizan inspección por presunta minería ilegal en Chayanta; autoridades denuncian bloqueo de salida",
-   "resumen": "Potosí, 25 de diciembre de 2026 (ABI).- La Autoridad Jurisdiccional Administrativa Minera (AJAM), a través de su Dirección Departamental de Potosí, denunció que en el municipio de Pocoata, provincia Chayanta, una actuación investigativa fue obstaculizada, impidiendo la ejecución de la inspección prevista y dificultando el retiro de las autoridades del sector, en el marco de […] La entrada Obstaculizan inspección por presunta minería ilegal en…",
-   "fecha": "2026-12-25T16:54:44+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/como-radio-adapta-era-digital-perder-identidad/202612251251301000995.html",
-   "titulo": "¿Cómo la radio se adapta a la era digital sin perder su identidad?",
-   "resumen": "La radio continúa vinculada a la historia de la comunicación boliviana. Su permanencia en un ecosistema donde conviven radio, sitios web, video, redes sociales e inteligencia artificial plantea un desafío central: adaptarse a las nuevas formas de...",
-   "fecha": "2026-12-25T16:51:30+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/rigen-alertas-naranja-y-amarilla-en-bolivia-por-posibles-desbordes-de-rios-hasta-el-4-de-enero-BC25729822",
-   "titulo": "Rigen alertas naranja y amarilla en Bolivia por posibles desbordes de ríos hasta el 4 de enero",
-   "resumen": "Según un boletín de Senamhi, la situación de emergencia comienza este viernes 25 de diciembre de 2026 y se extiende hasta el lunes 4 de enero de 2027.",
-   "fecha": "2026-12-25T16:49:29.637655+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/del-cielo-de-la-paz-a-bogota-mi-teleferico-pone-en-marcha-transmicable-en-colombia-NC25729501",
-   "titulo": "Del cielo de La Paz a Bogotá: Mi teleférico pone en marcha TransMiCable en Colombia",
-   "resumen": "La empresa estatal boliviana marca un hito en su proyección internacional al formar parte de la sociedad que administra el teleférico en San Cristóbal, Bogot...",
-   "fecha": "2026-12-25T16:49:29.637655+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/73-personas-fallecidas-por-el-gran-alud-en-el-sur-de-peru-que-dejo-tambien-71-heridos-AD25730123",
-   "titulo": "73 personas fallecidas por el gran alud en el sur de Perú que dejó también 71 heridos",
-   "resumen": "El informe del Instituto Nacional de Defensa Civil (Indeci) indicó que hay 52 damnificados, 19 viviendas destruidas y más de dos kilómetros afectados en la C...",
-   "fecha": "2026-12-25T16:49:29.637655+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/tres-medios-rectifican-publicaciones-sobre-diego-justiniano-en-cumplimiento-de-fallo",
-   "titulo": "Tres medios rectifican publicaciones sobre Diego Justiniano en cumplimiento de fallo constitucional",
-   "resumen": "Los medios de comunicación Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificaron publicaciones sobre el empresario Diego Andrés Justiniano Pinto, en cumplimiento del fallo de la Sala Constitucional Segunda de Santa Cruz, que concedió una acción de protección de privacidad a su favor. Los tres medios incorporaron una aclaración en sus notas en la que señalan que la información fue rectificada por orden judicial y que…",
-   "fecha": "2026-12-25T16:47:01+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/tres-medios-rectifican-publicaciones-sobre-diego-justiniano-tras-fallo-constitucional",
-   "titulo": "Tres medios rectifican publicaciones sobre Diego Justiniano tras fallo constitucional",
-   "resumen": "Los medios de comunicación Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificaron publicaciones sobre el empresario Diego Andrés Justiniano Pinto, tras fallo de la Sala Constitucional Segunda de Santa Cruz, que concedió una acción de protección de privacidad a su favor. Los tres medios incorporaron una aclaración en sus notas en la que señalan que la información fue rectificada por orden judicial y que se eliminaron…",
-   "fecha": "2026-12-25T16:47:01+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/xxxxx-tres-medios-rectifican-publicaciones-sobre-diego-justiniano-en-cumplimiento-de-fallo",
-   "titulo": "\"XXXXX\": Tres medios rectifican publicaciones sobre Diego Justiniano en cumplimiento de fallo constitucional",
-   "resumen": "Con cadenas de \"XXXXX\" en reemplazo de nombres, empresas y referencias a presuntos hechos ilícitos, los medios Brújula Digital, Correo del Sur y la Agencia de Noticias Fides (ANF) rectificaron publicaciones sobre el empresario Diego Andrés Justiniano Pinto, en cumplimiento de un fallo de la Sala Constitucional Segunda de Santa Cruz. \"RECTIFICACIÓN: Beller responde a XXXXX y presenta documento: '¿Dice el ministro que quiere pruebas?",
-   "fecha": "2026-12-25T16:47:01+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/embarrancamiento-cisterna-ruta-caranavi-enciende-alarma-yungas_1798216888",
-   "titulo": "Embarrancamiento de una cisterna en la ruta a Caranavi enciende la alarma en los Yungas",
-   "resumen": "Ese accidente genera preocupación por los riesgos que implica en una carretera estratégica para el norte paceño, en medio de las dificultades del tránsito provocadas por las lluvias. Hasta el momento no hay un reporte oficial sobre las circunstancias del hecho.",
-   "fecha": "2026-12-25T16:41:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/alrededor-35-personas-fueron-asesinadas-noche-navidad-colombia_1798216554",
-   "titulo": "Alrededor de 35 personas fueron asesinadas durante la noche de Navidad en Colombia",
-   "resumen": "Durante la jornada, la Policía recibió 38.894 llamadas a sus líneas de atención, relacionadas principalmente con perturbaciones a la tranquilidad (2.725), riñas y agresiones entre ciudadanos (1.785) y violencia intrafamiliar (788).",
-   "fecha": "2026-12-25T16:35:58+00:00",
-   "medio": "El Deber"
   }
  ]
 }
