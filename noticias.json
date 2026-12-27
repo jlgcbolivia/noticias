@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T11:45:57.951326+00:00",
+ "actualizado": "2026-12-27T12:56:10.577667+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://futbol.unitel.bo/manchester-city-vence-2-1-al-newcastle-y-cierra-el-boxing-day-acechando-al-arsenal-AE25743407",
+   "titulo": "Manchester City vence 2-1 al Newcastle y cierra el Boxing Day acechando al Arsenal",
+   "resumen": "Manchester City y Brighton, segundo y tercero de la Premier League, ganaron en sus respectivas visitas al Newcastle por 2-1 y al Fulham por 4-0 este sábado en la 17ª jornada y presionan al líder Arsenal. Antes de que los Gunners visiten el domingo al Crystal Palace (19º), su ventaja en cabeza de la ...",
+   "fecha": "2026-12-27T12:56:10.577667+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/entretenimiento/2026/12/27/los-estrenos-de-streaming-para-la-semana-de-ano-nuevo-frankenstein-the-twin-y-todas-las-novedades-de-las-plataformas/",
+   "titulo": "Los estrenos de streaming para la semana de Año Nuevo: “Frankenstein”, “The Twin” y todas las novedades de las plataformas",
+   "resumen": "Netflix, HBO, Paramount+, Apple TV+, Prime Video y Hulu renuevan sus catálogos con películas, series, documentales y especiales entre el 28 de diciembre y el 3 de enero",
+   "fecha": "2026-12-27T12:44:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/nino-deja-300-muertos-sudamerica-aludes-crecidas_1798374980",
+   "titulo": "El Niño deja más de 300 muertos en Sudamérica tras aludes y crecidas",
+   "resumen": "Los deslizamientos en Perú y Ecuador elevaron el saldo fatal al cierre de diciembre. Paraguay declaró catástrofe climática por 120 días, mientras miles de familias en la región enfrentan inundaciones, daños viales y pérdidas aún sin cifra consolidada",
+   "fecha": "2026-12-27T12:36:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/abandono-y-fraude-en-massachusetts-acusan-a-una-pareja-de-dejar-morir-a-una-anciana-de-99-anos-mientras-cobraba-a-medicaid-horas-que-nunca-presto/",
+   "titulo": "Abandono y fraude en Massachusetts: acusan a una pareja de dejar morir a una anciana de 99 años mientras cobraba a Medicaid horas que nunca prestó",
+   "resumen": "Según la fiscalía estatal, la mujer se fracturó la cadera y no recibió atención médica; las planillas de horas incluían días posteriores a su muerte",
+   "fecha": "2026-12-27T12:30:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/cuba-bajo-presi%C3%B3n-por-posible-intervenci%C3%B3n-de-estados-unidos",
+   "titulo": "Cuba bajo presión por posible intervención de Estados Unidos",
+   "resumen": "¿Estados Unidos invadirá Cuba? ¿Las Fuerzas Armadas de Cuba están preparadas para resistir una operación de guerra de la primera potencia del mundo? ¿Si hay una operación militar coincidirá con el aniversario 68 de la llegada al poder en Cuba de Fidel Castro el primero de enero de 1959? El jueves el presidente de Estados Unidos Donald Trump le dijo a la cadena de televisión NBC que no sabía si esa operación (la intervención militar) es necesaria…",
+   "fecha": "2026-12-27T12:18:42+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/condenaron-a-30-meses-de-prision-a-un-empresario-de-georgia-por-estafar-a-un-anciano-con-una-falsa-herencia/",
+   "titulo": "Condenaron a 30 meses de prisión a un empresario de Georgia por estafar a un anciano con una falsa herencia",
+   "resumen": "Un tribunal federal de Nueva York impuso además una devolución de USD 2 millones a la sucesión del hombre de 80 años, fallecido antes de conocerse la resolución judicial",
+   "fecha": "2026-12-27T12:18:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/el-papa-pide-paz-y-serenidad-para-todas-las-familias-del-mundo",
+   "titulo": "El Papa pide paz y serenidad para todas las familias del mundo",
+   "resumen": "EUROPA PRESS El Papa León XIV ha dedicado este domingo, festividad de la Sagrada Familia, \"un pensamiento especial a las familias y a todas las familias del mundo\" para que \"pueda reinar la paz y la serenidad en estos días de fiesta y siempre\", tras el rezo del Ángelus. \"Nuestras casas son un lugar privilegiado de la presencia de Dios, en el que Jesús vuelve a nacer cada día\", ha expresado el Pontífice durante la catequesis previa al rezo del…",
+   "fecha": "2026-12-27T12:04:14+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/entretenimiento/2026/12/27/olivia-rodrigo-tuvo-el-album-con-mas-semanas-en-el-primer-puesto-de-estados-unidos-en-2026/",
+   "titulo": "Olivia Rodrigo tuvo el álbum con más semanas en el primer puesto de Estados Unidos en 2026",
+   "resumen": "La cantante superó el récord de su debut, “SOUR”, y su disco encabezó listas en más de 20 países",
+   "fecha": "2026-12-27T11:52:33+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/una-adolescente-de-16-anos-fue-acusada-de-matar-a-su-padre-la-noche-de-navidad-en-miami-dade/",
    "titulo": "Una adolescente de 16 años fue acusada de matar a su padre la noche de Navidad en Miami-Dade",
@@ -40,6 +96,13 @@
    "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
    "resumen": "Parece una escena doméstica corriente, salvo por un detalle: los hombres son jóvenes delincuentes que cumplen condenas de prisión y la casa forma parte de una cárcel de régimen abierto situada a las afueras de Stuttgart, en Alemania.",
    "fecha": "2026-12-27T10:47:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/superpotencias-mundo-fragiles-parecen_1798347765",
+   "titulo": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
+   "resumen": "El canciller de Alemania Occidental, Helmut Kohl, estaba tan seguro de que no iba a ocurrir nada especial ese día que partió de visita a Polonia",
+   "fecha": "2026-12-27T05:02:45+00:00",
    "medio": "El Deber"
   },
   {
@@ -1658,6 +1721,13 @@
    "resumen": "Ubicado en los Alpes suizos, el sistema transporta hasta 60 pasajeros por viaje y alcanza una estación situada a 1.849 metros de altitud",
    "fecha": "2026-12-26T12:41:16+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/peggy-guggenheim-heredera-escandalizo-alta-sociedad-transformo-arte-moderno_1798288648",
+   "titulo": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
+   "resumen": "La nueva galería de Londres se llamaba Guggenheim Jeune, lo que resaltaba la posición de Peggy como la miembro más joven de la familia en el mundo del arte.",
+   "fecha": "2026-12-26T12:37:28+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-registra-hecho-de-feminicidio-en-el-alto-y-suman-m%C3%A1s-de-90-casos-este-a%C3%B1o",
@@ -3442,76 +3512,6 @@
    "titulo": "Subsecretario de EEUU destaca el complejo rescate de los 26 mineros en Sorata",
    "resumen": "",
    "fecha": "2026-12-24T23:44:31+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/la-excavacion-para-el-nuevo-salon-de-baile-de-la-casa-blanca-dejo-a-la-vista-el-bunker-presidencial-utilizado-durante-el-11-s/",
-   "titulo": "La excavación para el nuevo salón de baile de la Casa Blanca dejó a la vista el búnker presidencial utilizado durante el 11-S",
-   "resumen": "Un análisis de más de 300 imágenes permitió identificar el contorno del PEOC bajo el Ala Este, cuya ubicación precisa había permanecido reservada durante ocho décadas, según la investigación del diario",
-   "fecha": "2026-12-24T23:41:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/navidad-ano-nuevo-impulsan-turismo-cierre-ano-complejo_1798155633",
-   "titulo": "Navidad y Año Nuevo impulsan el turismo al cierre de un año complejo",
-   "resumen": "El sector espera que las fiestas de fin de año dinamicen los viajes, aunque estima que la demanda aún está por debajo de años anteriores. Los bloqueos y la escasez de combustibles golpearon al turismo esta gestión.",
-   "fecha": "2026-12-24T23:40:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/diesel-baja-segunda-vez-litro-comercializa-bs-17-18-bolivia_1798155279",
-   "titulo": "El diésel baja por segunda vez y el litro se comercializa en Bs 17,18 en Bolivia",
-   "resumen": "La Agencia Nacional de Hidrocarburos (ANH) informó que la nueva tarifa rige desde el jueves 24 de diciembre en todas las estaciones de servicio y puntos de venta de combustibles líquidos del país. La demanda aumenta por el fin de semana largo",
-   "fecha": "2026-12-24T23:34:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/navidad-celebracion-ilumina-mundo-magia-colores_1798154971",
-   "titulo": "Navidad: una celebración que ilumina al mundo con magia y colores",
-   "resumen": "Un recorrido visual para ver cómo se vive la tradicional fiesta en distintos países",
-   "fecha": "2026-12-24T23:29:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/canciller-manda-un-mensaje-por-navidad-y-reconoce-que-los-bolivianos-en-el-exterior-llevan-a-bolivia-al-mundo/",
-   "titulo": "Canciller manda un mensaje por Navidad y reconoce que los bolivianos en el exterior llevan a Bolivia al mundo",
-   "resumen": "",
-   "fecha": "2026-12-24T23:28:39+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://oxigeno.bo/un-pais-muchas-respuestas/?utm_source=rss&utm_medium=rss&utm_campaign=un-pais-muchas-respuestas",
-   "titulo": "Un país, muchas respuestas",
-   "resumen": "¿Qué revela un año de conversaciones cuando las palabras dejan de estar dispersas? Entre octubre de 2025 y diciembre de 2026, personas con experiencias, intereses y convicciones diferentes se sentaron… The post Un país, muchas respuestas first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T23:28:15+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eju.tv/2026/12/santa-cruz-policia-refuerza-la-seguridad-en-palmasola-con-nuevos-escaneres-para-detectar-el-ingreso-de-objetos-prohibidos/",
-   "titulo": "Santa Cruz: Policía refuerza la seguridad en Palmasola con nuevos escáneres para detectar el ingreso de objetos prohibidos",
-   "resumen": "",
-   "fecha": "2026-12-24T23:26:19+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/navidad-momento-reencuentro-llena-esperanza-familias_1798154671",
-   "titulo": "Navidad, momento de reencuentro que llena de esperanza a las familias",
-   "resumen": "En los hogares y barrios, las familias mantienen viva la fe y las tradiciones navideñas en torno al pesebre. La Iglesia invita a vivir esta celebración en familia, en un ambiente de paz y reconciliación.",
-   "fecha": "2026-12-24T23:24:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pando/emboscada-tiros-comerciantes-castana-pando-deja-muerto-tres-heridos_1798154656",
-   "titulo": "Emboscada a tiros a comerciantes de castaña en Pando deja un muerto y tres heridos",
-   "resumen": "Las cuatro víctimas retornaban a Cobija tras comercializar castaña cuando fueron interceptadas por dos sujetos armados en la carretera Mukden-Cobija",
-   "fecha": "2026-12-24T23:24:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/jueza-anez-antes-de-entrar-a-prision-quien-se-animara-a-soltar-a-alguien-si-lo-van-a-meter-preso/",
-   "titulo": "Jueza Áñez antes de entrar a prisión: “¿Quién se animará a soltar a alguien si lo van a meter preso?”",
-   "resumen": "",
-   "fecha": "2026-12-24T23:22:12+00:00",
    "medio": "eju.tv"
   }
  ]
