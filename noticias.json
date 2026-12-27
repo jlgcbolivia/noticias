@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T20:42:32.187310+00:00",
+ "actualizado": "2026-12-27T21:39:32.678381+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/velasco-lamenta-muerte-de-una-madre-y-sus-tres-hijos-en-camiri-no-existen-palabras-para-expresar-esta-tristeza-DF25754412",
+   "titulo": "Velasco lamenta muerte de una madre y sus tres hijos en Camiri: “No existen palabras para expresar esta tristeza”",
+   "resumen": "El gobernador cruceño lamentó la tragedia ocurrida tras el derrumbe de una vivienda por las intensas lluvias y envió su solidaridad a los familiares de las v...",
+   "fecha": "2026-12-27T21:39:32.678381+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/desborde-en-comarapa-y-taponamiento-de-valvula-en-la-represa-ponen-en-alerta-a-los-valles-crucenos-GF25753511",
+   "titulo": "Desborde en Comarapa y taponamiento de válvula en la represa ponen en alerta a los Valles Cruceños",
+   "resumen": "El asambleísta Noel Soto advirtió sobre daños en cultivos, animales y reparticiones públicas, y recordó una minuta de agosto sin respuesta favorable. El gobe...",
+   "fecha": "2026-12-27T21:39:32.678381+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/agotamiento-calor-golpe-calor-diferenciarlos-cuando-acudir-medico_1798406693",
+   "titulo": "Agotamiento por calor y golpe de calor: ¿cómo diferenciarlos y cuándo acudir al médico?",
+   "resumen": "El agotamiento puede evolucionar hacia un golpe de calor, una emergencia médica que puede elevar la temperatura corporal hasta los 40 grados.",
+   "fecha": "2026-12-27T21:24:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/arsenal-vuelve-tropezar-aumenta-dudas-liderato_1798406047",
+   "titulo": "El Arsenal vuelve a tropezar y aumenta las dudas sobre su liderato",
+   "resumen": "El Arsenal dejó escapar dos puntos en su visita al Crystal Palace (1-1) y volvió a evidenciar sus dificultades para sostener el ritmo en la Premier League. Kai Havertz adelantó a los de Mikel Arteta con un gol polémico, pero Disasi igualó de cabeza en el minuto 80. El líder suma su quinto empate en las últimas siete jornadas y ve reducido su margen de ventaja a cuatro puntos.",
+   "fecha": "2026-12-27T21:14:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/antoinette-van-dijk-alonso-indacochea-dieron-si_1798405569",
+   "titulo": "Antoinette Van Dijk y Alonso Indacochea se dieron el sí",
+   "resumen": "La reconocida modelo y empresaria y el destacado abogado llegaron al altar este fin de semana para celebrar su historia de amor, que hicieron pública a finales de 2024",
+   "fecha": "2026-12-27T21:06:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/camiri-comarapa-jp-velasco-anuncia-ayuda-municipios-golpeados-lluvias_1798404986",
+   "titulo": "Camiri y Comarapa: JP Velasco anuncia ayuda para los municipios golpeados por las lluvias",
+   "resumen": "Las precipitaciones provocaron inundaciones, derrumbes, daños en viviendas y pérdidas agrícolas. Una familia de cuatro integrantes perdió la vida en Camiri.",
+   "fecha": "2026-12-27T20:56:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/cochabamba-santa-cruz-liberan-vias-en-san-jacinto-locotal-y-reabren-un-carril-en-el-puente-antahuacana/",
+   "titulo": "Cochabamba-Santa Cruz: Liberan vías en San Jacinto-Locotal y reabren un carril en el puente Antahuacana",
+   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- Tras desplegar maquinaria pesada en la carretera Cochabamba-Santa Cruz, la Administradora Boliviana de Carreteras (ABC) rehabilitó este domingo la circulación con precaución en ambos sentidos del sector San Jacinto-Locotal y en un carril del puente Antahuacana, luego de que ambos puntos fueran afectados por un deslizamiento y […] La entrada Cochabamba-Santa Cruz: Liberan vías en San Jacinto-Locotal y…",
+   "fecha": "2026-12-27T20:50:10+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/santa-cruz-en-alerta-fallecen-una-madre-y-sus-tres-hijos-tras-el-derrumbe-de-su-vivienda-en-camiri-por-las-lluvias/",
+   "titulo": "Santa Cruz en alerta: fallecen una madre y sus tres hijos tras el derrumbe de su vivienda en Camiri por las lluvias",
+   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- La Gobernación de Santa Cruz informó este domingo que se mantiene la alerta en el departamento debido a las intensas lluvias y crecidas de ríos. Asimismo, confirmó el fallecimiento de una madre y sus tres hijos en el municipio de Camiri, tras el derrumbe de su vivienda […] La entrada Santa Cruz en alerta: fallecen una madre y sus tres hijos tras el derrumbe de su vivienda en Camiri por las lluvias se…",
+   "fecha": "2026-12-27T20:47:18+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/velasco-santa-cruz-en-alerta-tras-tragedia-en-camiri-y-desborde-de-rios-en-comarapa-GF25753225",
    "titulo": "Velasco: “Santa Cruz en alerta”, tras tragedia en Camiri y desborde de ríos en Comarapa",
@@ -62,6 +118,13 @@
    "resumen": "Cinco provincias permanecen en alerta y debieron trasladar a unos 10.000 habitantes de zonas costeras para evitar complicaciones por anegamientos que en algunos casos ya superaron por tres metros la marca de evacuación, según informa la Prefectura Naval Argentina.",
    "fecha": "2026-12-27T20:35:50+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/sudan-declaro-a-etiopia-estado-agresor-por-los-ataques-de-grupos-paramilitares-lanzados-desde-su-territorio/",
+   "titulo": "Sudán declaró a Etiopía “Estado agresor” por los ataques de grupos paramilitares lanzados desde su territorio",
+   "resumen": "El gobierno de Abdelfattah al Burhan aseguró tener pruebas de la responsabilidad del país vecino y pidió una intervención urgente de Naciones Unidas y la Unión Africana",
+   "fecha": "2026-12-27T20:30:53+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/como-es-el-despliegue-militar-de-eeuu-cerca-de-cuba-que-incluye-a-las-fuerzas-especiales-que-capturaron-a-nicolas-maduro/",
@@ -194,6 +257,13 @@
    "titulo": "Nueva York podría perder 190.000 empleos si se cumple el peor escenario económico del contralor",
    "resumen": "El informe de Mark Levine modela una recesión prolongada hasta 2030, con menor recaudación fiscal y reservas municipales que rondan los USD 2.000 millones",
    "fecha": "2026-12-27T18:49:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-gobernador-del-banco-de-israel-renuncio-dos-anos-antes-de-terminar-su-mandato-y-alerto-sobre-el-costo-de-la-guerra/",
+   "titulo": "El gobernador del Banco de Israel renunció dos años antes de terminar su mandato y alertó sobre el costo de la guerra",
+   "resumen": "En una carta al primer ministro Gadi Eisenkot, Amir Yaron advirtió sobre el endeudamiento, el aumento del presupuesto militar, la baja productividad y los riesgos de un mayor aislamiento internacional",
+   "fecha": "2026-12-27T18:29:13+00:00",
    "medio": "Infobae"
   },
   {
@@ -386,6 +456,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-regimen-de-iran-advirtio-que-continuara-con-su-programa-nuclear-con-mas-fuerza-que-antes/",
+   "titulo": "El régimen de Irán advirtió que continuará con su programa nuclear “con más fuerza que antes”",
+   "resumen": "Mohammad Eslami, director de la Organización de la Energía Atómica persa, negó que Teherán esté negociand la salida de su uranio enriquecido del país: “La transferencia de este material no está en absoluto sobre la mesa”",
+   "fecha": "2026-12-27T16:26:00+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://abi.bo/bolivia-establece-requisitos-y-metas-de-gestion-para-la-designacion-de-embajadores/",
    "titulo": "Bolivia establece requisitos y metas de gestión para la designación de embajadores",
    "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Bolivia avanza hacia una nueva etapa de su política exterior con la implementación de requisitos de competencia, lineamientos institucionales y metas de gestión que deberán cumplir los embajadores designados para representar al país en el exterior, informó el ministro de la Presidencia, Fernando Aramayo Carrasco. La autoridad […] La entrada Bolivia establece requisitos y metas de gestión para la…",
@@ -405,6 +482,13 @@
    "resumen": "En la requisa del motorizado, los efectivos encontraron 20 paquetes que contenían una hierba verduzca que, sometida a una prueba de campo, dio positivo para marihuana.",
    "fecha": "2026-12-27T16:09:44+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/evacuaron-un-tren-en-dinamarca-por-una-posible-amenaza-terrorista-y-detuvieron-a-un-pasajero/",
+   "titulo": "Evacuaron un tren en Dinamarca por una posible amenaza terrorista y detuvieron a un pasajero",
+   "resumen": "La policía danesa arrestó al sospechoso en Hørning y anunció que sería imputado por amenazas, mientras investigaba el episodio en el este de Jutlandia y aseguró que no había peligro para las personas",
+   "fecha": "2026-12-27T16:06:32+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/pais/lluvias-provocan-riadas-inundaciones-deslizamiento-cinco-departamentos-pais/202612271204511001087.html",
@@ -433,6 +517,13 @@
    "resumen": "Las autoridades recomiendan a transportistas, pasajeros y usuarios de la vía tomar previsiones, evitar aproximarse al lugar y mantenerse atentos a los comunicados oficiales sobre la rehabilitación del tránsito.",
    "fecha": "2026-12-27T15:58:43+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/por-que-los-artropodos-prehistoricos-alcanzaron-tamanos-gigantescos-un-estudio-cuestiona-la-teoria-del-oxigeno/",
+   "titulo": "Por qué los artrópodos prehistóricos alcanzaron tamaños gigantescos: un estudio cuestiona la teoría del oxígeno",
+   "resumen": "El análisis de icnofósiles indica que la fauna de esa era estaba dominada por especies pequeñas, cuyas marcas conservadas permiten reconstruir con mayor precisión sus hábitats y comportamientos en distintos ambientes",
+   "fecha": "2026-12-27T15:57:43+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/pais/poblaciones-larecaja-estan-aisladas-deslizamientos-mazamorras_1798386978",
@@ -502,6 +593,13 @@
    "titulo": "El noreste estadounidense se enfrenta a fuertes lluvias y zonas con nevadas tras la tormenta navideña",
    "resumen": "Las intensas precipitaciones invernales y vientos de 90 kilómetros por hora amenazan con desatar severas demoras en aeropuertos clave de la región atlántica, obligando a las autoridades a sumar precauciones",
    "fecha": "2026-12-27T15:24:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/ucrania-ataco-una-fabrica-rusa-con-un-misil-balistico-de-produccion-nacional-habra-mas/",
+   "titulo": "Ucrania atacó una fábrica rusa con un misil balístico de producción nacional: \"¡Habrá más!\"",
+   "resumen": "La planta Elektrodetal, que fabrica piezas para los misiles Iskander-K y Kinzhal, fue atacada con el proyectil FP-7 en una operación coordinada. Zelensky la describió como un hito en la historia militar del país",
+   "fecha": "2026-12-27T15:18:59+00:00",
    "medio": "Infobae"
   },
   {
@@ -575,6 +673,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/tragedia-en-camerun-al-menos-nueve-jovenes-murieron-en-una-estampida-antes-de-un-concierto/",
+   "titulo": "Tragedia en Camerún: al menos 20 muertos en una estampida antes de un concierto",
+   "resumen": "La avalancha ocurrió cuando miles de personas intentaban entrar al Estadio Militar para ver al rapero Tiakola, cuyo espectáculo fue cancelado antes de su salida al escenario, las víctimas tenían entre 15 y 24 años",
+   "fecha": "2026-12-27T14:46:27+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/rfi/decadas-restricciones-iran-anuncia-tramitacion-carnes-conducir-motos-mujeres_1798382585",
    "titulo": "Tras décadas de restricciones Irán anuncia la tramitación de carnés de conducir motos a mujeres",
    "resumen": "Entre los requisitos también figuran el cumplimiento de las normas de vestimenta islámica, que cada vez más iraníes desafían desde la muerte de la joven Mahsa Amini, en septiembre de 2022, mientras se encontraba detenida.",
@@ -615,6 +720,13 @@
    "resumen": "Las intensas lluvias provocaron el desborde del río y el ingreso de agua y lodo a sectores urbanos y agrícolas",
    "fecha": "2026-12-27T14:33:11+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/hezbollah-advirtio-que-la-muerte-de-su-jefe-del-estado-mayor-traera-consecuencias-peligrosas-para-libano-y-la-region/",
+   "titulo": "Hezbollah amenazó con “consecuencias peligrosas” para Líbano y la región por la muerte de su jefe del Estado Mayor",
+   "resumen": "Ali Damoush, jefe del consejo ejecutivo del grupo terrorista, lanzó esa amenaza durante el funeral en Beirut de Abu Issa, quien fue abatido el sábado en un bombardeo israelí",
+   "fecha": "2026-12-27T14:31:08+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/lluvias-provocan-riadas-inundaciones-y-deslizamiento-en-cinco-departamentos-del-pais/",
@@ -827,6 +939,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/como-los-antiguos-mesopotamicos-construyeron-redes-que-conectaron-al-mundo/",
+   "titulo": "Cómo los antiguos mesopotámicos construyeron redes que conectaron al mundo",
+   "resumen": "Los autores, Giacomo Benati y Sergi Lozano, reunieron cerca de 1.000 sitios geolocalizados y reconstruyeron cauces, pasos montañosos y corredores históricos para seguir los desplazamientos entre asentamientos del período de Uruk antiguo",
+   "fecha": "2026-12-27T13:13:24+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/bbc/padre-me-robo-buen-nombre-me-dejo-solo-fama-vacia-ser-hijo-verdadera-historia-christopher-robin-nino-inspiro-libros-winnie-the-pooh_1798376494",
    "titulo": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
    "resumen": "El novelista y dramaturgo británico A.A. Milne no tendría que haberse preocupado: el primer libro de la saga se publicó hace 100 años e introdujo un elenco de personajes modelados en el hijo del autor y los peluches con los que jugaba: el amoroso oso fanático de la miel Winnie the Pooh, el nervioso Piglet, el hiperactivo Tigger y el pesimista Ígor, entre otros.",
@@ -855,11 +974,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/corea-del-sur-inicio-la-construccion-de-su-primer-submarino-nuclear-y-afirmo-que-puede-defenderse-sola-de-kim-jong-un/",
+   "titulo": "Corea del Sur inició la construcción de su primer submarino nuclear y afirmó que puede defenderse sola del régimen de Kim Jong-un",
+   "resumen": "El mandatario Lee Jae Myung confirmó la fabricación del navío atómico hacia la próxima década, buscando garantizar la seguridad nacional frente a Pyongyang sin depender de la ayuda de socios internacionales",
+   "fecha": "2026-12-27T12:37:42+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/nino-deja-300-muertos-sudamerica-aludes-crecidas_1798374980",
    "titulo": "El Niño deja más de 300 muertos en Sudamérica tras aludes y crecidas",
    "resumen": "Los deslizamientos en Perú y Ecuador elevaron el saldo fatal al cierre de diciembre. Paraguay declaró catástrofe climática por 120 días, mientras miles de familias en la región enfrentan inundaciones, daños viales y pérdidas aún sin cifra consolidada",
    "fecha": "2026-12-27T12:36:20+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/israel-lanzo-una-nueva-oleada-de-bombardeos-contra-hezbollah-un-dia-despues-de-abatir-al-jefe-militar-del-grupo-terrorista/",
+   "titulo": "Israel lanzó una nueva oleada de bombardeos contra Hezbollah un día después de abatir al jefe militar del grupo terrorista",
+   "resumen": "Las FDI informaron que desmantelaron una instalación de almacenamiento de armas y un sitio utilizado previamente por la organización extremista libanesa para la producción de armamento",
+   "fecha": "2026-12-27T12:35:22+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/abandono-y-fraude-en-massachusetts-acusan-a-una-pareja-de-dejar-morir-a-una-anciana-de-99-anos-mientras-cobraba-a-medicaid-horas-que-nunca-presto/",
@@ -890,6 +1023,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/putin-dijo-que-hay-cierta-quimica-en-la-relacion-con-trump-confio-en-el-y-espero-que-el-tambien-confie-en-mi/",
+   "titulo": "Putin dijo que hay “cierta química” en la relación con Trump: “Confío en él y espero que él también confíe en mí”",
+   "resumen": "El líder ruso expresó confianza en que ese vínculo dé resultados concretos para terminar la guerra en Ucrania. El sábado Volodimir Zelensky había acusado al jefe del Kremlin de sabotear los esfuerzos diplomáticos tras la nueva ola de ataques de Moscú",
+   "fecha": "2026-12-27T11:53:37+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/rfi/nino-provoca-decenas-muertos-latinoamerica-medio-festividades-fin-ano_1798372391",
    "titulo": "El Niño provoca decenas de muertos en Latinoamérica en medio de las festividades de fin de año",
    "resumen": "",
@@ -901,6 +1041,13 @@
    "titulo": "Olivia Rodrigo tuvo el álbum con más semanas en el primer puesto de Estados Unidos en 2026",
    "resumen": "La cantante superó el récord de su debut, “SOUR”, y su disco encabezó listas en más de 20 países",
    "fecha": "2026-12-27T11:52:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/los-serbios-votan-por-su-futuro-presidente-a-la-sombra-de-la-mortal-explosion-en-una-fabrica-y-el-fin-de-la-era-vucic/",
+   "titulo": "Los serbios votan a su futuro presidente: los estudiantes buscan abrir una nueva etapa y dejar atrás la era de Vucic",
+   "resumen": "La elección, con solo tres candidatos presidenciales, la cifra más baja en casi 25 años, llega tras la caída electoral del partido que dominó la política del país durante más de una década y la suspensión de las propagandas por la tragedia de Baric",
+   "fecha": "2026-12-27T11:22:42+00:00",
    "medio": "Infobae"
   },
   {
@@ -932,11 +1079,32 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/un-ataque-ruso-dejo-sin-electricidad-a-mas-de-50000-hogares-en-la-region-ucraniana-de-zaporizhzhia/",
+   "titulo": "Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zaporizhzhia",
+   "resumen": "Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial",
+   "fecha": "2026-12-27T10:50:54+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/bbc/curiosa-prision-alemania-rejas-muros-donde-familia-convive-jovenes-delincuentes_1798368479",
    "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
    "resumen": "Parece una escena doméstica corriente, salvo por un detalle: los hombres son jóvenes delincuentes que cumplen condenas de prisión y la casa forma parte de una cárcel de régimen abierto situada a las afueras de Stuttgart, en Alemania.",
    "fecha": "2026-12-27T10:47:59+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/",
+   "titulo": "Eisenkot liderará una junta del Consejo de Seguridad israelí tras las protestas en Tel Aviv que dejaron 100 detenidos",
+   "resumen": "El primer ministro de Israel convocó para este domingo la reunión especial ante los disturbios de las últimas manifestaciones en el país tanto a favor y en contra del nuevo Gobierno. El mandatario cuestionó una campaña de desinformación que apunta a su administración",
+   "fecha": "2026-12-27T07:05:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/a-12-meses-de-las-protestas-como-la-guardia-revolucionaria-consolido-el-control-en-el-ano-mas-turbulento-de-iran/",
+   "titulo": "A 12 meses de las protestas, cómo la Guardia Revolucionaria consolidó el control en el año más turbulento de Irán",
+   "resumen": "En medio de la guerra con Estados Unidos e Israel, y tras la muerte del líder supremo Ali Khamenei, el aparato de seguridad transformó la crisis en cohesión antes de que las calles volvieran a encenderse",
+   "fecha": "2026-12-27T07:00:00+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/bbc/superpotencias-mundo-fragiles-parecen_1798347765",
@@ -951,6 +1119,13 @@
    "resumen": "El fuego consumió una residencia en Santa Catarina. Siete personas fueron hospitalizadas y el gobierno estatal decretó siete días de luto.",
    "fecha": "2026-12-27T04:47:04+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/dinamarca-creara-a-los-rangers-una-unidad-en-sus-fuerzas-armadas-para-reforzar-la-defensa-y-capacidad-en-groenlandia/",
+   "titulo": "Dinamarca creará a los “Rangers”, una unidad en sus Fuerzas Armadas para reforzar la defensa y capacidad en Groenlandia",
+   "resumen": "“Nos permitirá contar con más ‘ojos y oídos’ en zonas remotas” de la isla, aseguró el ministro de Defensa danés, Jeppe Bruus tras el anuncio del nuevo cuerpo que tendrá tareas de vigilancia y patrullaje",
+   "fecha": "2026-12-27T04:39:10+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/resultados-de-powerball-todos-los-numeros-ganadores-del-26-de-diciembre-del-2026/",
@@ -1080,8 +1255,8 @@
   },
   {
    "url": "https://www.infobae.com/america/mundo/2026/12/27/el-aeropuerto-de-beirut-suspendera-los-vuelos-de-este-domingo-durante-horas-tras-las-protestas-de-hezbollah/",
-   "titulo": "El aeropuerto de Beirut suspenderá los vuelos de este domingo durante horas tras las protestas de Hezbollah",
-   "resumen": "La aerolínea Middle East Airlines canceló 36 vuelos con origen o destino a la capital de Líbano a última hora del sábado. Otros vuelos previstos antes de la interrupción anunciada también figuraban como cancelados en los paneles de información",
+   "titulo": "El aeropuerto de Beirut reanudó sus vuelos de este domingo tras el levantamiento de las protestas de Hezbollah",
+   "resumen": "La aerolínea Middle East Airlines canceló 36 viajes con origen o destino a la capital de Líbano a última hora del sábado antes de que el grupo terrorista anunciara el fin de los cortes que interrumpían las actividades en la terminal aérea",
    "fecha": "2026-12-27T01:51:03+00:00",
    "medio": "Infobae"
   },
@@ -1248,7 +1423,7 @@
   },
   {
    "url": "https://www.infobae.com/america/mundo/2026/12/26/nueva-jornada-de-disturbios-y-protestas-contra-el-gobierno-de-eisenkot-en-israel-al-menos-13-policias-heridos-y-varios-detenidos/",
-   "titulo": "Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 31 policías heridos y 29 detenidos",
+   "titulo": "Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 31 policías heridos y 100 detenidos",
    "resumen": "La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv",
    "fecha": "2026-12-26T23:34:28+00:00",
    "medio": "Infobae"
@@ -3338,181 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-25T19:39:09+00:00",
    "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/trump-convoca-14-presidentes-escudo-americas-florida/202612251532571000998.html",
-   "titulo": "Trump convoca a 14 presidentes del Escudo de las Américas en Florida",
-   "resumen": "El presidente de EEUU, Donald Trump, convocó a los líderes del Escudo de las Américas a una cena el 29 de diciembre, a las 18:00, en Mar-a-Lago, Florida. La alianza, creada en marzo de 2026, coordina acciones contra el narcotráfico y el crimen...",
-   "fecha": "2026-12-25T19:32:57+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eju.tv/2026/12/ypfb-refuerza-despachos-de-combustibles-para-garantizar-el-abastecimiento/",
-   "titulo": "YPFB refuerza despachos de combustibles para garantizar el abastecimiento",
-   "resumen": "",
-   "fecha": "2026-12-25T19:30:42+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/nuevas-leyes-y-cambios-en-eeuu-desde-enero-de-2027-aumentan-los-salarios-los-beneficios-fiscales-y-los-aportes-jubilatorios/",
-   "titulo": "Nuevas leyes y cambios en EEUU desde enero de 2027: aumentan los salarios, los beneficios fiscales y los aportes jubilatorios",
-   "resumen": "Las disposiciones alcanzarán a trabajadores, contribuyentes y familias, con nuevas condiciones que comenzarán a aplicarse durante el primer día del año",
-   "fecha": "2026-12-25T19:28:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/hoteles-preven-cerrar-2026-ocupacion-55-operan-limite-costos_1798226726",
-   "titulo": "Hoteles prevén cerrar 2026 con una ocupación de hasta el 55% y operan al límite de sus costos",
-   "resumen": "El sector atribuye el resultado a los bloqueos, la falta de conectividad aérea y la incertidumbre económica. Aunque los feriados largos generaron movimiento turístico, las pérdidas de la gestión frenaron nuevas inversiones y mantienen las expectativas puestas en la recuperación de 2027.",
-   "fecha": "2026-12-25T19:25:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/el-mensaje-navideno-de-donald-trump-con-criticas-a-las-ciudades-gobernadas-por-democratas-no-tenemos-otra-opcion/",
-   "titulo": "El mensaje navideño de Donald Trump con críticas a las ciudades gobernadas por demócratas: \"No tenemos otra opción\"",
-   "resumen": "El mandatario aseguró en Truth Social que podría reducir la violencia en Nueva York, Chicago y Los Ángeles en semanas o meses si las autoridades locales permiten una intervención federal",
-   "fecha": "2026-12-25T19:04:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/este-sabado-habra-atencion-especial-perdonazo-tributario-municipal_1798225333",
-   "titulo": "Este sábado habrá atención especial por el Perdonazo Tributario municipal",
-   "resumen": "La Dirección de Administración Tributaria atenderá de manera excepcional este sábado 26 de diciembre en la Quinta Municipal, para que los contribuyentes puedan acceder a los descuentos establecidos por el 'perdonazo'.",
-   "fecha": "2026-12-25T19:02:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/retienen-funcionarios-ajam-inspeccion-mineria-ilegal-chayanta_1798225012",
-   "titulo": "Retienen a funcionarios de AJAM durante inspección a minería ilegal en Chayanta",
-   "resumen": "Las autoridades originarias manifestaron que no permitirían el ingreso de personas para futuras actuaciones investigativas sin una previa coordinación y comunicación con sus representantes.",
-   "fecha": "2026-12-25T18:56:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/policia-emite-seis-recomendaciones-para-cuidar-de-la-familia-en-fiestas-de-navidad-y-ano-nuevo/",
-   "titulo": "Policía emite seis recomendaciones para cuidar de la familia en fiestas de Navidad y Año Nuevo",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI). – La Policía Boliviana emitió al menos seis recomendaciones para cuidar de uno mismo y de la familia durante las fiestas de Navidad y Año Nuevo. “Disfruta de estas fiestas en familia y con responsabilidad, siguiendo estas recomendaciones”, instó. Insistió: “disfrutemos estas celebraciones con responsabilidad y precaución. […] La entrada Policía emite seis recomendaciones para cuidar de la familia en fiestas…",
-   "fecha": "2026-12-25T18:56:19+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tragedia-tipuani-vuelco-canoa-deja-muertos-desaparecidos_1798224093",
-   "titulo": "Tragedia en Tipuani: Vuelco de una canoa deja muertos y desaparecidos",
-   "resumen": "El accidente se registró en el norte de esta población paceña, una zona afectada desde el 22 de diciembre por las riadas",
-   "fecha": "2026-12-25T18:41:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/llega-esperanza-proyecto-lumen-reparte-1-500-almuerzos-familias-vulnerabilidad_1798223856",
-   "titulo": "Llega la esperanza: Proyecto Lumen reparte 1.500 almuerzos a familias en vulnerabilidad",
-   "resumen": "La actividad fue posible gracias al compromiso de voluntarios, colaboradores y personas de buen corazón que se sumaron a esta causa",
-   "fecha": "2026-12-25T18:37:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/mi-teleferico-amplia-su-presencia-internacional-con-la-operacion-del-transmicable-de-bogota-desde-el-29-de-diciembre/",
-   "titulo": "Mi Teleférico amplía su presencia internacional con la operación del TransMiCable de Bogotá desde el 29 de diciembre",
-   "resumen": "",
-   "fecha": "2026-12-25T18:30:02+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/caso-mariaca-encuentran-pruebas-allanamiento-seguencoma_1798223111",
-   "titulo": "Caso Mariaca: encuentran más pruebas durante un allanamiento en Següencoma",
-   "resumen": "Las acciones investigativas han supuesto el registro de más de 30 allanamientos a escala nacional, el secuestro de casi medio centenar de vehículos y la incautación de sumas millonarias de dinero en efectivo",
-   "fecha": "2026-12-25T18:25:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/concejo-obsequia-regalos-ninos-internados-hospital-villa-primero-mayo_1798222791",
-   "titulo": "Concejo obsequia regalos a niños internados en el Hospital de la Villa Primero de Mayo",
-   "resumen": "La titular del legislativo municipal cruceño también se trasladó a otros barrios de la capital",
-   "fecha": "2026-12-25T18:19:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/feriado-orillas-pirai-familias-disfrutan-rio-navidad_1798222335",
-   "titulo": "Feriado a orillas del Piraí: familias disfrutan del río en Navidad",
-   "resumen": "Desde tempranas horas, grupos de amigos y familias llegaron hasta el río para pasar el día en contacto con la naturaleza.",
-   "fecha": "2026-12-25T18:12:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/alto-refuerzan-labores-recogida-basura-67-camiones_1798222268",
-   "titulo": "El Alto: refuerzan las labores de recojo de basura con 67 camiones",
-   "resumen": "El recojo de basura se restablece paulatinamente y de forma progresiva. “Se prevé que hasta el lunes se concluya con esta tarea”, explicaron desde el gobierno municipal",
-   "fecha": "2026-12-25T18:11:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/maquillaje-perfumes-y-productos-de-cuidado-personal-que-cambiara-en-tres-estados-de-eeuu-en-2027/",
-   "titulo": "Maquillaje, perfumes y productos de cuidado personal: qué cambiará en tres estados de EEUU en 2027",
-   "resumen": "Las nuevas disposiciones establecen límites para determinados componentes químicos y obligan a fabricantes y comercios a adaptar sus fórmulas y existencias",
-   "fecha": "2026-12-25T18:01:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/nino-provoca-inundaciones-deslizamientos-ocho-provincias-ecuador-navidad_1798221613",
-   "titulo": "El Niño provoca inundaciones y deslizamientos en ocho provincias de Ecuador en Navidad",
-   "resumen": "En la provincia costera de Esmeraldas, fronteriza con Colombia, la secretaria nacional de Gestión de Riesgos, Carolina Lozano, informó este viernes de que las lluvias han provocado el colapso de una vivienda, el cierre de varias carreteras y daños en los servicios básicos.",
-   "fecha": "2026-12-25T18:01:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/la-magistratura-investiga-los-viajes-de-la-jueza-anez-y-revisa-sus-decisiones-LC25729983",
-   "titulo": "La Magistratura investiga los viajes de la jueza Áñez y revisa sus decisiones",
-   "resumen": "Para el Consejo de la Magistratura, no se cumplieron los procedimientos para aprobar una ausencia de al menos tres meses. Además, se indaga el juzgado que ad...",
-   "fecha": "2026-12-25T17:44:38.453329+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/familias-aprovechan-el-feriado-de-navidad-en-el-rio-en-plazas-y-degustando-la-tradicional-picana-DD25730461",
-   "titulo": "Familias aprovechan el feriado de Navidad en el río, en plazas y degustando la tradicional picana",
-   "resumen": "En Santa Cruz se refrescaron en el río Piraí, en La Paz los niños estrenaron juguetes en la Plaza Villarroel y en Cochabamba no faltó la tradicional picana n...",
-   "fecha": "2026-12-25T17:44:38.453329+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/siete-bebes-nacieron-entre-nochebuena-y-navidad-en-el-hospital-de-la-mujer-de-la-paz-AD25730426",
-   "titulo": "Siete bebés nacieron entre Nochebuena y Navidad en el Hospital de la Mujer de La Paz",
-   "resumen": "Nuevas vidas han llegado al mundo en estas fechas festivas. El Hospital de la Mujer prevé algunos partos más durante esta jornada",
-   "fecha": "2026-12-25T17:44:38.453329+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/arrestaron-a-un-hombre-por-el-disparo-que-hirio-a-un-nino-de-5-anos-en-miami-dade/",
-   "titulo": "Arrestaron a un hombre por el disparo que hirió a un niño de 5 años en Miami-Dade",
-   "resumen": "El acusado, de 37 años, estaba bajo libertad condicional federal y tenía prohibido portar armas",
-   "fecha": "2026-12-25T17:30:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/rescataron-26-mineros-riadas-dejaron-norte-paceno-aislado-golpeado_1798219316",
-   "titulo": "Rescataron a los 26 mineros, pero las riadas dejaron al norte paceño aislado y golpeado",
-   "resumen": "El rescate de 26 mineros no termina con la emergencia, porque las crecidas de ríos golpearon principalmente a los municipios de Irupana, La Asunta y sectores de Palos Blancos.",
-   "fecha": "2026-12-25T17:21:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/fab-mantiene-operativos-lleva-ayuda-comunidades-norte-paceno-mientras-centra-rescate-busqueda-menor_1798218398",
-   "titulo": "FAB mantiene operativos y lleva ayuda a comunidades del norte paceño, mientras centra rescate en la búsqueda de una menor",
-   "resumen": "Tras las riadas y el rescate de los trabajadores mineros en Sorata, las operaciones continúan en Tipuani, Mapiri y otras poblaciones golpeadas por las inundaciones. Las comunidades enfrentan dificultades de acceso y requieren asistencia humanitaria.",
-   "fecha": "2026-12-25T17:06:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/mufasa-puma-rescatado-concepcion-encuentra-nuevo-hogar-bioparque-municipal-vesty-pakos_1798218275",
-   "titulo": "Mufasa, un puma de rescatado en Concepción, encuentra un nuevo hogar en el Bioparque Municipal Vesty Pakos",
-   "resumen": "Camila Serrate Roca, profesional veterinaria del Gobierno de Santa Cruz, acompañó en todo momento al felino. Destacan la coordinación entre las gobernaciones de La Paz y Santa Cruz",
-   "fecha": "2026-12-25T17:04:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/arrestan-a-un-hombre-de-75-anos-por-el-asesinato-de-una-nina-de-15-en-colorado-en-1970/",
-   "titulo": "Arrestan a un hombre de 75 años por el asesinato de una niña de 15 en Colorado en 1970",
-   "resumen": "Una coincidencia de ADN analizada por un laboratorio de Texas llevó a los investigadores hasta una residencia para adultos mayores en Denver, 56 años después del crimen",
-   "fecha": "2026-12-25T17:01:56+00:00",
-   "medio": "Infobae"
   }
  ]
 }
