@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T23:38:49.906775+00:00",
+ "actualizado": "2026-12-27T01:06:40.152743+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,62 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-cita-como-testigo-al-diputado-lopez-en-caso-contra-el-exfiscal-mariaca-DE25743918",
+   "titulo": "Fiscalía cita como testigo al diputado López en caso contra el exfiscal Mariaca",
+   "resumen": "Rafael López deberá declarar ante una comisión de fiscales en la investigación que se sigue en contra de Roger Mariaca por presuntos delitos de tráfico de su...",
+   "fecha": "2026-12-27T01:06:40.152743+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/entre-aplausos-y-carino-miguelito-terceros-recibe-el-apoyo-de-cotoca-en-partido-benefico-HE25743499",
+   "titulo": "Entre aplausos y cariño: Miguelito Terceros recibe el apoyo de Cotoca en partido benéfico",
+   "resumen": "Miguelito Terceros participó este sábado en el partido benéfico “Un gol por una sonrisa”, realizado en el municipio de Cotoca. El jugador del Santos de Brasil y de la selección boliviana se llevó el cariño de todos los presentes; los niños le pidieron autógrafos y se tomaron fotografías. “Se nota to...",
+   "fecha": "2026-12-27T01:06:40.152743+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/detuvieron-al-grinch-en-nueva-york-la-divertida-campana-policial-para-alertar-sobre-robos-durante-las-fiestas/",
+   "titulo": "Detuvieron al Grinch en Nueva York: la divertida campaña policial para alertar sobre robos durante las fiestas",
+   "resumen": "Las autoridades de la ciudad recurrieron a un personaje navideño para pedir a residentes y turistas que mantengan sus pertenencias cerca y estén atentos a los carteristas",
+   "fecha": "2026-12-27T01:00:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/viajar-bolivia-feriado-estas-rutas-requieren-mayor-precaucion_1798331669",
+   "titulo": "Viajar por Bolivia en el feriado: estas son las rutas que requieren mayor precaución",
+   "resumen": "La ABC reporta que la red vial está habilitada en los nueve departamentos, pero advierte sobre sectores con riesgo de derrumbes, trabajos de estabilización y restricciones por obras. Las lluvias elevan la vigilancia en las carreteras.",
+   "fecha": "2026-12-27T00:34:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/mas-de-400-mujeres-recolectoras-sostienen-una-red-de-reciclaje-liderada-en-el-alto/",
+   "titulo": "Más de 400 mujeres recolectoras sostienen una red de reciclaje liderada en El Alto",
+   "resumen": "El Alto 26 de diciembre de 2026 (ABI).- Cada bolsa plástica que una mujer recoge en las calles de El Alto puede convertirse en una oportunidad para llevar ingresos a su hogar. Esa es parte de la apuesta de Warmis Recicbol, una asociación que nació con cinco mujeres en la zona de Ventilla y que, […] La entrada Más de 400 mujeres recolectoras sostienen una red de reciclaje liderada en El Alto se publicó primero en ABI .",
+   "fecha": "2026-12-27T00:30:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/millones-estadounidenses-enfrentaran-paso-otra-tormenta-invernal_1798330115",
+   "titulo": "Millones de estadounidenses enfrentarán el paso de otra tormenta invernal",
+   "resumen": "La costa este de Estados Unidos se prepara para otro temporal que podría provocar inundaciones, nevadas y nuevas interrupciones en los vuelos, mientras las autoridades piden extremar precauciones.",
+   "fecha": "2026-12-27T00:09:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/cuba-rechaza-ser-amenaza-advierte-pretexto-posible-agresion-militar-eeuu_1798329828",
+   "titulo": "Cuba rechaza ser una \"amenaza\" y advierte pretexto para \"posible agresión militar\" de EEUU",
+   "resumen": "La advertencia surge después de que Donald Trump señalara que su Gobierno evaluará si recurre a la fuerza militar contra Cuba. La Habana denuncia una creciente política de hostilidad.",
+   "fecha": "2026-12-27T00:03:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/fallecido-varios-heridos-deja-accidente-transito-asunta_1798328656",
+   "titulo": "Un accidente de tránsito en La Asunta deja un fallecido y varios heridos",
+   "resumen": "El hecho ocurrió en el sector de Villa Esperanza, en La Asunta. Testigos solicitaron el envío de más ambulancias para auxiliar a las personas afectadas.",
+   "fecha": "2026-12-26T23:45:51+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/riadas-en-el-norte-paceno-y-13-muertos-por-ola-de-calor-en-tarija-paz-compromete-mas-ayuda-ante-el-supernino-GE25743014",
    "titulo": "Riadas en el norte paceño y 13 muertos por ola de calor en Tarija: Paz compromete más ayuda ante el “superniño”",
@@ -48,6 +104,13 @@
    "resumen": "Dorny Romero, delantero dominicano, cerró su etapa con Bolívar y en los próximos días oficializará dónde continuará su carrera deportiva. Romero se convirtió en la cuarta baja confirmada del club paceño. El representante del caribeño, Silvio Fontana, confirmó la salida del delantero, quien cumplió s...",
    "fecha": "2026-12-26T23:38:49.906775+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/senamhi-activa-alerta-naranja-por-lluvias-y-tormentas-electricas-en-siete-departamentos/",
+   "titulo": "Senamhi activa alerta naranja por lluvias y tormentas eléctricas en siete departamentos",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió una alerta meteorológica de prioridad naranja por lluvias moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas, que afectarán a siete departamentos del país desde la madrugada de este domingo 27 hasta la madrugada del lunes 28 de […] La entrada Senamhi activa alerta naranja por lluvias y tormentas eléctricas en…",
+   "fecha": "2026-12-26T23:36:33+00:00",
+   "medio": "ABI"
   },
   {
    "url": "https://www.opinion.com.bo/pais/vamos-dejarlas-solas-presidente-paz-expresa-solidaridad-familias-afectadas-riadas-paz-lamenta-13-fallecidos-bermejo-villa-montes/202612261916341001062.html",
@@ -3450,69 +3513,6 @@
    "resumen": "Katherine “Katie” Timmerman, de 26 años, viajaba desde Washington hacia Utah cuando un agente de Burns se acercó a ella en el estacionamiento de una tienda. Se desconoce qué motivó ese contacto ni las circunstancias que derivaron en el uso de fuerza letal",
    "fecha": "2026-12-24T19:43:05+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-acusado-por-el-secuestro-de-una-madre-de-florida-podria-enfrentar-la-pena-de-muerte-el-juicio-sera-en-2028/",
-   "titulo": "El acusado por el secuestro de una madre de Florida podría enfrentar la pena de muerte: el juicio será en 2028",
-   "resumen": "Un magistrado federal rechazó solicitud defensiva; familiares esperan avances procesales tras hallazgo corporal, mientras fiscales preparan argumentos ante eventual condena capital, según documentos judiciales, si jurado determina culpabilidad",
-   "fecha": "2026-12-24T19:33:21+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/vas-usar-pirotecnia-navidad-bomberos-alertan-riesgos-pirotecnia_1798140705",
-   "titulo": "¿Vas a usar pirotecnia en Navidad? Bomberos alertan sobre los riesgos de su manejo",
-   "resumen": "Bomberos emitieron recomendaciones para el uso responsable de pirotecnia durante las fiestas de fin de año y remarcaron que estos artefactos no solo ponen en riesgo a los niños, sino que también afectan a los animales por los fuertes estruendos.",
-   "fecha": "2026-12-24T19:31:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/la-gobernacion-crucena-cambia-su-imagen-institucional-y-se-denomina-gobierno-de-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=la-gobernacion-crucena-cambia-su-imagen-institucional-y-se-denomina-gobierno-de-santa-cruz",
-   "titulo": "La Gobernación cruceña cambia su imagen institucional y se denomina “Gobierno de Santa Cruz”",
-   "resumen": "La Gobernación cruceña decidió cambiar su imagen institucional y, ahora, adoptó el denominativo de “Gobierno de Santa Cruz” como una forma de consolidar su visión autonómica. “La visión es mostrar… The post La Gobernación cruceña cambia su imagen institucional y se denomina “Gobierno de Santa Cruz” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T19:28:50+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/el-irs-cambia-las-condiciones-del-credito-tributario-por-hijos-y-otros-tres-beneficios-fiscales-en-eeuu/",
-   "titulo": "El IRS cambia las condiciones del Crédito Tributario por Hijos y otros tres beneficios fiscales en EEUU",
-   "resumen": "La nueva disposición establece un requisito de ciudadanía o situación migratoria para recibir el dinero adicional durante la próxima temporada de declaraciones",
-   "fecha": "2026-12-24T19:26:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/vivo-papa-noel-recorre-mundo-asi-puedes-seguir-ruta-tiempo-real_1798140270",
-   "titulo": "EN VIVO | Papá Noel recorre el mundo: así puedes seguir su ruta en tiempo real",
-   "resumen": "Google habilitó una plataforma interactiva que permite seguir en tiempo real el viaje de Papá Noel, conocer los países que ya visitó y ver cuándo se acerca a tu país.",
-   "fecha": "2026-12-24T19:25:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/en-sucre-alcaldesa-tardio-entrega-tres-nuevos-carros-basureros/",
-   "titulo": "En Sucre, alcaldesa Tardío entrega tres nuevos carros basureros",
-   "resumen": "Sucre, 24 de diciembre de 2026 (ABI).– La alcaldesa de Sucre, Fátima Tardío, entregó este jueves tres nuevos carros basureros con el fin de renovar el equipamiento municipal y fortalecer el servicio de aseo urbano. “Que mejor regalo, un sistema de recojo de basura de alto nivel, tecnologizado, moderno, disciplinado, sin lugar a dudas, genera […] La entrada En Sucre, alcaldesa Tardío entrega tres nuevos carros basureros se publicó primero en ABI .",
-   "fecha": "2026-12-24T19:12:16+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/un-brasileno-fue-condenado-en-florida-por-vender-credenciales-falsas-que-prometian-proteccion-contra-la-deportacion/",
-   "titulo": "Un brasileño fue condenado en Florida por vender credenciales falsas que prometían protección contra la deportación",
-   "resumen": "El acusado cobraba hasta USD 450 por certificados con emblemas oficiales, engañaba a inmigrantes y se presentaba como representante de organismos federales estadounidenses",
-   "fecha": "2026-12-24T19:07:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/atraparon-en-alabama-al-hombre-acusado-de-matar-a-su-pareja-en-un-estacionamiento-de-miami-dade/",
-   "titulo": "Atraparon en Alabama al hombre acusado de matar a su pareja en un estacionamiento de Miami-Dade",
-   "resumen": "Los detectives de homicidios identificaron a David Anthony Rivas un día después de que apareciera el cuerpo de Margueda Ponthieux en el complejo Point Ives; enfrentará un cargo de homicidio en segundo grado",
-   "fecha": "2026-12-24T19:01:49+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/opinion/%E2%80%9Chacia-el-atl%C3%A1ntico%E2%80%9D-una-idea-irrealizable-de-paz",
-   "titulo": "“Hacia el Atlántico”, una idea irrealizable de Paz",
-   "resumen": "Manuel Morales Álvarez La vieja aspiración boliviana de llegar al Atlántico por la hidrovía Paraguay-Paraná ha vuelto al debate con la reunión de Urupabol en Tarija, donde la alianza entre Uruguay, Paraguay y Bolivia, desatendida durante décadas, reaparece de la mano del presidente Rodrigo Paz. Sin embargo, entre el discurso y la posibilidad real de exportar por esa vía media una distancia que el país todavía está lejos de recorrer.",
-   "fecha": "2026-12-24T18:55:46+00:00",
-   "medio": "Erbol"
   }
  ]
 }
