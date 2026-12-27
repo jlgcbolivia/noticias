@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T14:42:43.518700+00:00",
+ "actualizado": "2026-12-27T15:40:44.086260+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,111 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/sociedad/chuquisaca-riada-en-las-carreras-deja-un-adulto-fallecido-y-un-nino-desaparecido-BE25749293",
+   "titulo": "Chuquisaca: Riada en Las Carreras deja un adulto fallecido y un niño desaparecido",
+   "resumen": "Las lluvias intensas tras una prolongada sequía provocaron una crecida súbita la tarde del sábado en la región de los Cintis, Chuquisaca. Equipos de rescate ...",
+   "fecha": "2026-12-27T15:40:44.086260+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/atencion-mamas-conoce-el-nuevo-punto-de-distribucion-de-subsidio-y-las-agencias-que-cierran-en-santa-cruz-NE25749631",
+   "titulo": "¡Atención, mamás! Conoce el nuevo punto de distribución de subsidio y las agencias que cierran en Santa Cruz",
+   "resumen": "Desde este lunes 28 de diciembre entra en funcionamiento un nuevo punto frente al Mercado Nuevo Los Pozos",
+   "fecha": "2026-12-27T15:40:44.086260+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/embajada-de-eeuu-en-bolivia-este-ano-nuestros-dos-paises-fortalecieron-su-amistad-y-su-cooperacion-GC25725003",
+   "titulo": "Embajada de EEUU en Bolivia: “Este año, nuestros dos países fortalecieron su amistad y su cooperación”",
+   "resumen": "La encargada de Negocios de la Embajada de Estados Unidos, Amanda Porter, envió un saludo navideño al pueblo boliviano. “Feliz Navidad y felices fiestas, Bol...",
+   "fecha": "2026-12-27T15:40:44.086260+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/la-verde-ya-tiene-sus-elegidos-para-encarar-el-sudamericano-sub-20/",
+   "titulo": "La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– La selección boliviana masculina Sub-20 tiene definida la nómina de futbolistas con los que comenzará su preparación para el Campeonato Sudamericano de la categoría, que se disputará en Colombia del 22 de enero al 7 de febrero de 2027, informó este domingo la Federación Boliviana de Fútbol […] La entrada La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20 se publicó primero en ABI .",
+   "fecha": "2026-12-27T15:27:12+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/searpi-reporta-rebalses-rios-comarapa-negros-mantiene-alerta-crecidas-yapacani-camiri_1798385156",
+   "titulo": "Searpi reporta rebalses de ríos en Comarapa y Los Negros y mantiene alerta por crecidas en Yapacaní y Camiri",
+   "resumen": "Comarapa, Camiri y municipios de la provincia Ichilo registraron lluvias intensas. El director de Searpi advierte que las precipitaciones continuarán y pide mantener precauciones",
+   "fecha": "2026-12-27T15:25:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/el-noreste-estadounidense-se-enfrenta-a-fuertes-lluvias-y-zonas-con-nevadas-tras-la-tormenta-navidena/",
+   "titulo": "El noreste estadounidense se enfrenta a fuertes lluvias y zonas con nevadas tras la tormenta navideña",
+   "resumen": "Las intensas precipitaciones invernales y vientos de 90 kilómetros por hora amenazan con desatar severas demoras en aeropuertos clave de la región atlántica, obligando a las autoridades a sumar precauciones",
+   "fecha": "2026-12-27T15:24:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/fuerte-riada-devasta-rio-grande-arrasa-viviendas-cultivos_1798384540",
+   "titulo": "Fuerte riada devasta Río Grande y arrasa con viviendas y cultivos",
+   "resumen": "Los pobladores reportan que muchas familias se quedaron solo con la ropa que llevan puesta. Hay miedo y desesperación",
+   "fecha": "2026-12-27T15:15:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/puede-trump-ordenar-ataque-cuba-autorizacion-congreso_1798384422",
+   "titulo": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
+   "resumen": "El Artículo 1 de la Constitución estadounidense establece que solo el Congreso tiene la facultad de declarar la guerra a otro país, pero el Artículo 2 dota al presidente de amplias atribuciones militares y de política exterior como comandante en jefe de las Fuerzas Armadas.",
+   "fecha": "2026-12-27T15:13:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/aumento-fraudes-digitales-bcb-autoriza-bloqueo-preventivo-instrumentos-pagos/202612271111551001083.html",
+   "titulo": "Ante aumento de fraudes digitales, el BCB autoriza el bloqueo preventivo de instrumentos de pagos",
+   "resumen": "La medida se adopta en un contexto de creciente preocupación por la seguridad de las operaciones financieras electrónicas en Bolivia.",
+   "fecha": "2026-12-27T15:11:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/deporte/gabriel-ramirez-dirigir%C3%A1-la-selecci%C3%B3n-sub-20",
+   "titulo": "Gabriel Ramirez dirigirá la selección Sub-20",
+   "resumen": "La Federación Boliviana de Fútbol (FBF) publicó este domingo la nómina de 33 futbolistas para el último miniciclo de la Selección Sub-20. El grupo se prepara para el Sudamericano de Colombia, que se juega del 22 de enero al 7 de febrero de 2027. La novedad es que la lista indica como director técnico a Gabriel Ramírez y no a Óscar Villegas, seleccionador de la absoluta. Villegas asumió a mediados de 2024 y dirigía tanto a la Absoluta como a las…",
+   "fecha": "2026-12-27T15:06:56+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/caida-mazamorra-abc-cierra-circulacion-vehicular-doble-via-sillar_1798383895",
+   "titulo": "Por caída de mazamorra, la ABC cierra la circulación vehicular en la doble vía El Sillar",
+   "resumen": "La Administradora Boliviana de Carreteras (ABC) informó que el evento provocó el corte de la circulación vehicular en este tramo, mientras se moviliza maquinaria pesada para realizar los trabajos de limpieza y despejar la plataforma.",
+   "fecha": "2026-12-27T15:05:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/loza-sube-gasolina-estariamos-puertas-cerrar-gobernacion/202612271103221001082.html",
+   "titulo": "Loza: “si sube la gasolina estaríamos en puertas de cerrar la Gobernación”",
+   "resumen": "“Aparte del costo del combustible del diésel, peor todavía si sube gasolina, en realidad estaríamos a puertas de cerrar nuestra Gobernación”, dijo Loza en el programa radial de Evo Morales.",
+   "fecha": "2026-12-27T15:03:22+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/ypfb-corporacion-fortalece-la-gestion-ambiental-a-traves-de-los-avances-de-su-subsidiaria-ypfb-andina/",
+   "titulo": "YPFB Corporación fortalece la gestión ambiental a través de los avances de su subsidiaria YPFB Andina",
+   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- YPFB Andina S.A., subsidiaria de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), alcanzó un nivel avanzado de madurez documental en la gestión y el reporte de emisiones de metano, según el informe “Madurez Documental del Reporte Corporativo sobre Metano 2026”, elaborado por el Observatorio de Emisiones de Metano de […] La entrada YPFB Corporación fortalece la gestión ambiental a través de los…",
+   "fecha": "2026-12-27T15:01:28+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/umopar-secuestra-20-paquetes-con-marihuana-y-aprehende-a-una-persona-en-san-matias/",
+   "titulo": "UMOPAR secuestra 20 paquetes con marihuana y aprehende a una persona en San Matías",
+   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- Efectivos de la Unidad Móvil de Patrullaje Rural (UMOPAR) reportaron el secuestro de marihuana y la aprehensión de una persona en el municipio de San Matías, departamento de Santa Cruz. Durante un operativo de control e interdicción al narcotráfico, personal de UMOPAR San Matías, en coordinación con […] La entrada UMOPAR secuestra 20 paquetes con marihuana y aprehende a una persona en San Matías se…",
+   "fecha": "2026-12-27T14:57:27+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/forestaci%C3%B3n-de-la-cuenca-taqui%C3%B1a-que-brinda-vida-y-seguridad-es-la-propuesta-ganadora",
+   "titulo": "Forestación de la cuenca Taquiña que brinda vida y seguridad, es la propuesta ganadora en Cochabamba",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES “Guardianes del río Taquiña”, así se denominan los activistas, voluntarios y ambientalistas de la iniciativa ciudadana de la Plataforma para la Conservación de las Áreas Protegidas y Ecosistemas Estratégicos en Cochabamba, con el propósito de realizar acciones locales para fortalecer la conservación en el río Taquiña en el municipio Tiquipaya.",
+   "fecha": "2026-12-27T14:55:40+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://unitel.bo/noticias/mundo/eeuu-moviliza-aviones-militares-cerca-de-cuba-que-advierte-que-no-se-rendira-ante-una-agresion-JE25749101",
    "titulo": "EEUU moviliza aviones militares cerca de Cuba, que advierte que no se rendirá ante una agresión",
    "resumen": "Los movimientos de aeronaves se producen en un contexto de crecientes especulaciones sobre una posible operación estadounidense en la isla",
@@ -29,11 +134,25 @@
    "medio": "ABI"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/monsenor-gualberti-llama-estado-priorizar-familia-politicas-educacion-salud-trabajo-vivienda_1798382200",
+   "titulo": "Monseñor Gualberti llama al Estado a priorizar a la familia con políticas de educación, salud, trabajo y vivienda",
+   "resumen": "El arzobispo emérito de Santa Cruz, monseñor Sergio Gualberti, advirtió que, “si la familia está en peligro, también peligra la sociedad” y recordó que las autoridades tienen la responsabilidad de garantizar condiciones dignas para los hogares.",
+   "fecha": "2026-12-27T14:36:52+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/tras-caida-de-una-mazamorra-la-abc-cierra-la-circulacion-vehicular-en-la-doble-via-el-sillar/",
    "titulo": "Tras caída de una mazamorra, la ABC cierra la circulación vehicular en la doble vía El Sillar",
    "resumen": "Cochabamba, 27 de diciembre de 2026 (ABI).- La Administradora Boliviana de Carreteras (ABC) informó este domingo sobre el cierre de la circulación vehicular en la doble vía El Sillar, de la carretera nueva Cochabamba–Santa Cruz, debido a la caída de una mazamorra que interrumpió el tránsito en el sector del puente Antahuacana. La ABC activó […] La entrada Tras caída de una mazamorra, la ABC cierra la circulación vehicular en la doble vía El…",
    "fecha": "2026-12-27T14:35:30+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/crecida-rio-comarapa-inunda-viviendas-cultivos-unidad-educativa_1798381991",
+   "titulo": "Crecida del río en Comarapa inunda viviendas, cultivos y una unidad educativa",
+   "resumen": "Las intensas lluvias provocaron el desborde del río y el ingreso de agua y lodo a sectores urbanos y agrícolas",
+   "fecha": "2026-12-27T14:33:11+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/lluvias-provocan-riadas-inundaciones-y-deslizamiento-en-cinco-departamentos-del-pais/",
@@ -55,6 +174,13 @@
    "resumen": "El aviso rige desde las 23:01 de este domingo hasta las 06:59 del lunes en el estrecho de Florida",
    "fecha": "2026-12-27T14:12:58+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/ola-calor-asociada-nino-deja-13-muertos-dos-regiones-bolivia-mientras-paz-lluvias-causan-muerte-9-personas_1798380756",
+   "titulo": "Ola de calor asociada a El Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+   "resumen": "El presidente de Bolivia, Rodrigo Paz, les expresó sus condolencias a los familiares de las personas que fallecieron \"en medio de las temperaturas extremas asociadas al Super Niño\".",
+   "fecha": "2026-12-27T14:12:36+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/nueva-york-exigira-a-los-grandes-desarrolladores-de-inteligencia-artificial-que-informen-incidentes-graves-en-72-horas/",
@@ -3387,132 +3513,6 @@
    "resumen": "El sheriff del condado de Nassau afirmó que la dosis en la sangre de la niña alcanzaba para matar a seis adultos; el padre no enfrenta ese cargo",
    "fecha": "2026-12-25T12:51:21+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/senamhi-activa-alertas-riesgo-desbordes-ocho-departamentos-4-enero_1798202606",
-   "titulo": "Senamhi activa alertas por riesgo de desbordes en ocho departamentos hasta el 4 de enero",
-   "resumen": "Las advertencias amarilla y naranja alertan sobre crecidas repentinas y progresivas de ríos, posibles inundaciones y formación de zonas pantanosas durante las fiestas de fin de año. El trópico de Cochabamba, el norte de La Paz y varias regiones de Santa Cruz están entre las zonas de mayor atención.",
-   "fecha": "2026-12-25T12:43:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/que-estara-abierto-y-cerrado-en-eeuu-por-navidad-de-2026-horarios-de-oficinas-postales-bancos-supermercados-y-mas/",
-   "titulo": "¿Qué estará abierto y cerrado en EEUU por Navidad de 2026? Horarios de oficinas postales, bancos, supermercados y más",
-   "resumen": "El feriado modifica la atención presencial, la entrega de correspondencia y el procesamiento de determinadas operaciones financieras en todo el país",
-   "fecha": "2026-12-25T12:41:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261225/china-llama-estados-unidos-dejar-amenazar-cuba",
-   "titulo": "China llama a Estados Unidos a dejar de amenazar a Cuba",
-   "resumen": "El Gobierno de China instó este viernes a Washington a poner fin \"de inmediato\" a las amenazas militares contra Cuba, ante la escalada de tensión desencadenada por las recientes advertencias de autoridades estadounidenses sobre un posible uso de la fuerza. Pekín señaló que \"seguirá apoyando firmemente\" la soberanía de la isla. El portavoz de la cancillería china, Guo Jiakun, sostuvo que el uso de la fuerza o la amenaza de recurrir a ella en las…",
-   "fecha": "2026-12-25T12:38:49+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/verdadera-historia-nicolas-flamel-piedra-filosofal-mayores-leyendas-quimica_1798201899",
-   "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
-   "resumen": "Los primeros escritos alquímicos aparecieron hace unos 2.000 años en el antiguo Egipto. Mediante copias y traducciones, se extendieron a Europa en el siglo XII con la conquista islámica. Se cree que la palabra \"alquimia\" es un híbrido árabe-griego, con un significado incierto: podría referirse a la fusión o a Egipto",
-   "fecha": "2026-12-25T12:31:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-pide-unidad-resalta-rescate-26-mineros-mensaje-navidad/202612250829591000981.html",
-   "titulo": "Paz pide unidad y resalta el rescate de los 26 mineros en su mensaje de Navidad",
-   "resumen": "El presidente Rodrigo Paz destacó el rescate de los 26 mineros atrapados en Sorota y llamó a la unidad y la esperanza de los bolivianos, en su mensaje navideño, en el que también recordó a las víctimas de los desastres ocurridos en esa región....",
-   "fecha": "2026-12-25T12:29:59+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/avengers-gollum-scorsese-sean-baker-greta-gerwig-22-titulos-cine-2027_1798201597",
-   "titulo": "De Avengers a Gollum, Scorsese, Sean Baker o Greta Gerwig: 22 títulos de cine para 2027",
-   "resumen": "",
-   "fecha": "2026-12-25T12:26:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261225/envian-mes-al-penal-palmasola-jueza-carla-lorena-anez",
-   "titulo": "Envían por un mes al penal de Palmasola a la jueza Carla Lorena Áñez",
-   "resumen": "La Justicia determinó ayer jueves la reclusión preventiva de la jueza Carla Lorena Áñez por un lapso de 30 días, tras una audiencia de medidas cautelares que se llevó adelante en el Juzgado 6º de Instrucción, según un reporte de Unitel. El fiscal Sergio Toro confirmó la determinación de la autoridad judicial, aunque señaló que en primera instancia se había solicitado la reclusión preventiva por 180 días. La audiencia de medidas cautelares se…",
-   "fecha": "2026-12-25T12:22:51+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/papa-leon-xiv-felicita-navidad-mundo-diez-idiomas-espanol-chino-latin_1798201236",
-   "titulo": "Papa León XIV felicita la Navidad al mundo en diez idiomas: del español hasta el chino y latín",
-   "resumen": "\"¡Feliz Navidad! Que la paz de Cristo reine en sus corazones y en sus familias\", proclamó el pontífice estadounidense desde el balcón central de la basílica de San Pedro ante miles de fieles llegados a la plaza vaticana para recibir la bendición papal.",
-   "fecha": "2026-12-25T12:20:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/leon-xiv-alerta-urbi-et-orbi-aumento-violencia-jovenes-egoismo_1798200893",
-   "titulo": "León XIV alerta en el Urbi et Orbi del aumento de la violencia entre jóvenes y el egoísmo",
-   "resumen": "León XIV explicó que la Navidad conmemora el nacimiento de Jesús en la oscuridad de la noche para \"iluminar las tinieblas\" del mundo pero, avisó, \"la oscuridad nos envuelve aún\".",
-   "fecha": "2026-12-25T12:14:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-subira-usd-200000-el-minimo-para-obtener-la-green-card-por-inversion-desde-el-1-de-enero/",
-   "titulo": "Estados Unidos subirá USD 200.000 el mínimo para obtener la green card por inversión desde el 1 de enero",
-   "resumen": "El monto estándar llegará a USD 1,25 millones y se ajusta por inflación cada cinco años; en zonas rurales o de alto desempleo será de USD 937.500",
-   "fecha": "2026-12-25T11:29:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/orlando-health-confirmo-que-un-ciberataque-con-una-herramienta-de-ia-lleva-cinco-dias-afectando-sus-sistemas/",
-   "titulo": "Orlando Health confirmó que un ciberataque con una herramienta de IA lleva cinco días afectando sus sistemas",
-   "resumen": "El hospital enfrenta tres demandas colectivas y no aclaró si hubo robo de datos de pacientes, mientras el FBI advierte que la herramienta sigue circulando",
-   "fecha": "2026-12-25T10:48:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/abusador-detenido-despues-victima-hiciera-senales-extrano-mientras-compras_1798193967",
-   "titulo": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-   "resumen": "Kristiyan Georgiev, un hombre controlador y abusivo, fue encarcelado después de que su víctima alertara en secreto a una desconocida sobre su situación durante un día de compras.",
-   "fecha": "2026-12-25T10:19:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/china-defiende-cuba-frente-donald-trump-mientras-trinidad-tobago-rompe-relaciones-isla_1798189312",
-   "titulo": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
-   "resumen": "Después de las declaraciones de Donald Trump acerca de la posibilidad de una intervención militar en Cuba, China afirmó este viernes que Washington debe poner fin a sus amenazas contra la isla. El jueves, Trinidad y Tobago rompió las relaciones diplomáticas de más de cinco décadas con Cuba.",
-   "fecha": "2026-12-25T09:01:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/estados-unidos-llamo-a-fortalecer-la-relacion-con-venezuela-en-2027-y-avanzar-con-plan-de-tres-fases-para-el-pais/",
-   "titulo": "Estados Unidos llamó a fortalecer la relación con Venezuela en 2027 y avanzar con plan de tres fases para el país",
-   "resumen": "El diplomático John Barrett señaló en un mensaje de Nochebuena que Washington busca fortalecer los vínculos bilaterales y ejecutar las tres etapas diseñadas por Donald Trump y Marco Rubio para el país suramericano",
-   "fecha": "2026-12-25T07:25:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/los-viajeros-de-eeuu-sufren-retrasos-en-aeropuertos-y-carreteras-inundadas-por-el-mal-tiempo-durante-la-nochebuena/",
-   "titulo": "Los viajeros de EEUU sufren retrasos en aeropuertos y carreteras inundadas por el mal tiempo durante la Nochebuena",
-   "resumen": "Se cerraron rutas en zonas rurales de Georgia y Alabama debido a las fuertes lluvias, y algunas personas quedaron atrapadas en sus hogares o vehículos. En Minnesota, un avión que transportaba a 196 personas se salió de la superficie pavimentada y la situación obligó al cierre de una pista adyacente",
-   "fecha": "2026-12-25T05:00:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261224/leon-xiv-que-paz-navidad-se-extienda-mundo",
-   "titulo": "León XIV: que la \"paz de la Navidad\" se extienda por el mundo",
-   "resumen": "El papa León XIV presidió este jueves su segunda misa de Nochebuena como pontífice y, durante su homilía, destacó el valor \"purificador\" de la Navidad para augurar que la paz \"crezca y se difunda\" en todo el mundo y en la humanidad, sobre todo allá donde esté herida o amenazada. \"Dejemos que el Signo que nos ha dado Dios en esta Noche Santa purifique nuestros ojos y nuestro corazón (...) Que nos ayude la Virgen Santa, silenciosa y amorosa…",
-   "fecha": "2026-12-25T03:27:09+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/paz-llama-la-unidad-del-pa%C3%ADs-y-destaca-el-rescate-de-los-26-mineros-en-su-mensaje-navide%C3%B1o",
-   "titulo": "Paz llama a la unidad del país y destaca el rescate de los 26 mineros en su mensaje navideño",
-   "resumen": "El presidente Rodrigo Paz destacó el rescate de los 26 mineros atrapados en Sorota y llamó a la unidad y la esperanza de los bolivianos, en su mensaje navideño, en el que también recordó a las víctimas de los desastres ocurridos en esa región. “26 hombres mineros atrapados supieron estar en unidad y unas Fuerzas Armadas, una Policía boliviana, la institucionalidad del Gobierno lograron trabajar junto a las familias, cooperativistas, vecinos, los…",
-   "fecha": "2026-12-25T03:15:09+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eju.tv/2026/12/una-fuerte-tormenta-interrumpe-los-viajes-de-vacaciones-en-estados-unidos/",
-   "titulo": "Una fuerte tormenta interrumpe los viajes de vacaciones en Estados Unidos",
-   "resumen": "",
-   "fecha": "2026-12-25T02:40:06+00:00",
-   "medio": "eju.tv"
   }
  ]
 }
