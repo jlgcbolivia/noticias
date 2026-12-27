@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T10:42:28.872613+00:00",
+ "actualizado": "2026-12-27T11:45:57.951326+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,34 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/una-adolescente-de-16-anos-fue-acusada-de-matar-a-su-padre-la-noche-de-navidad-en-miami-dade/",
+   "titulo": "Una adolescente de 16 años fue acusada de matar a su padre la noche de Navidad en Miami-Dade",
+   "resumen": "La joven fue arrestada tras el ataque realizado con un arma blanca, en el que su madre y una hermana menos sufrieron lesiones y fueron hospitalizadas en condición estable",
+   "fecha": "2026-12-27T11:09:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2026/12/tipuani-no-pierde-la-esperanza-de-hallar-al-pequeno-liam-desaparecido-en-la-riada-de-chima/",
+   "titulo": "Tipuani no pierde la esperanza de hallar al pequeño Liam, desaparecido en la riada de Chima",
+   "resumen": "",
+   "fecha": "2026-12-27T11:00:37+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/atrapan-a-una-mujer-con-camara-oculta-y-auricular-en-su-examen-de-manejo-en-miami-beach-es-el-segundo-caso-en-menos-de-dos-semanas/",
+   "titulo": "Atrapan a una mujer con cámara oculta y auricular en su examen de manejo en Miami Beach: es el segundo caso en menos de dos semanas",
+   "resumen": "Pagó USD 700 a una escuela que le aseguró que los aparatos eran legales, mientras el recaudador del condado promete ir tras quienes lucran con el esquema",
+   "fecha": "2026-12-27T10:53:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/curiosa-prision-alemania-rejas-muros-donde-familia-convive-jovenes-delincuentes_1798368479",
+   "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
+   "resumen": "Parece una escena doméstica corriente, salvo por un detalle: los hombres son jóvenes delincuentes que cumplen condenas de prisión y la casa forma parte de una cárcel de régimen abierto situada a las afueras de Stuttgart, en Alemania.",
+   "fecha": "2026-12-27T10:47:59+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://www.opinion.com.bo/mundo/incendio-asilo-brasil-deja-14-adultos-mayores-muertos/202612270047041001074.html",
    "titulo": "Incendio en asilo de Brasil deja 14 adultos mayores muertos",
@@ -3485,34 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-24T23:22:12+00:00",
    "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/att-fiscaliza-presunta-filtracion-datos-personales-clientes-telefonica/202612241921461000977.html",
-   "titulo": "ATT fiscaliza presunta filtración de datos personales de clientes de una telefónica",
-   "resumen": "La Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes (ATT) informó que ha iniciado una fiscalización para verificar una presunta exposición de datos personales de clientes y exclientes de la empresa telefónica NUEVATEL...",
-   "fecha": "2026-12-24T23:21:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tenemos-fe-podemos-construir-futuro-mejor-mensaje-navideno-velasco-aguirre_1798153644",
-   "titulo": "“Tenemos fe de que podemos construir un futuro mejor”: el mensaje navideño de Velasco y Aguirre",
-   "resumen": "Las autoridades de Santa Cruz destacaron los desafíos que esperan para 2027 y reafirmaron su compromiso de trabajar en salud, agua y caminos para mejorar la calidad de vida de los cruceños.",
-   "fecha": "2026-12-24T23:07:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/sucre-alcaldesa-tardio-entrega-tres-nuevos-carros-basureros/202612241906591000975.html",
-   "titulo": "En Sucre, alcaldesa Tardío entrega tres nuevos carros basureros",
-   "resumen": "La alcaldesa de Sucre, Fátima Tardío, entregó este jueves tres nuevos carros basureros con el fin de renovar el equipamiento municipal y fortalecer el servicio de aseo urbano. “Que mejor regalo, un sistema de recojo de basura de alto nivel,...",
-   "fecha": "2026-12-24T23:06:59+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senador-pdc-propone-regular-noticias-redes-sociales/202612241858131000973.html",
-   "titulo": "Senador del PDC propone regular las noticias en redes sociales",
-   "resumen": "El senador del Partido Demócrata Cristiano (PDC), Víctor Quispe, planteó la necesidad de impulsar una nueva legislación para regular las noticias que se difunden en redes sociales. Hizo esta propuesta ante la proliferación de contenidos...",
-   "fecha": "2026-12-24T22:58:13+00:00",
-   "medio": "Opinión"
   }
  ]
 }
