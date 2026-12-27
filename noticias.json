@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T02:54:40.346608+00:00",
+ "actualizado": "2026-12-27T03:55:33.225136+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,39 @@
  },
  "noticias": [
   {
+   "url": "https://eju.tv/2026/12/bolivia-expresa-su-solidaridad-con-paraguay-ante-la-emergencia-por-inundaciones-historicas/",
+   "titulo": "Bolivia expresa su solidaridad con Paraguay ante la emergencia por inundaciones históricas",
+   "resumen": "",
+   "fecha": "2026-12-27T03:20:27+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-desmiente-version-que-levantaria-enero-subvencion-gasolina/202612262258561001072.html",
+   "titulo": "Gobierno desmiente versión de que levantaría en enero la subvención a la gasolina",
+   "resumen": "Diferentes ministerios compartieron la publicación en la cual se califica como \"falso\" el dato de que estaría subiendo el precio de la gasolina a Bs 19 desde el 12 de enero.",
+   "fecha": "2026-12-27T02:58:56+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/paz-encara-recuperacion-siete-municipios-golpeados-lluvias-inundaciones-riadas_1798339722",
    "titulo": "La Paz encara la recuperación de municipios golpeados por lluvias, inundaciones y riadas",
    "resumen": "Las inundaciones dejaron nueve fallecidos y cerca de 2.000 familias damnificadas. La Gobernación despliega maquinaria, distribuye alimentos y materiales, mientras se trabaja para recuperar los caminos.",
    "fecha": "2026-12-27T02:49:00+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/miguel-diaz-canel-lanzo-una-advertencia-a-eeuu-aqui-no-va-a-haber-rendicion-ni-sorpresas/",
+   "titulo": "Miguel Díaz-Canel lanzó una advertencia a EEUU: «Aquí no va a haber rendición ni sorpresas»",
+   "resumen": "",
+   "fecha": "2026-12-27T02:45:11+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/aplausos-y-carino-miguelito-terceros-recibe-el-apoyo-de-cotoca-en-partido-benefico/",
+   "titulo": "Aplausos y cariño: Miguelito Terceros recibe el apoyo de Cotoca en partido benéfico",
+   "resumen": "",
+   "fecha": "2026-12-27T02:04:57+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://unitel.bo/noticias/sociedad/la-paz-pide-ayuda-urgente-al-gobierno-central-tras-declarar-desastre-por-riadas-ME25743807",
@@ -43,6 +71,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-aeropuerto-de-beirut-suspendera-los-vuelos-de-este-domingo-durante-horas-tras-las-protestas-de-hezbollah/",
+   "titulo": "El aeropuerto de Beirut suspenderá los vuelos de este domingo durante horas tras las protestas de Hezbollah",
+   "resumen": "La aerolínea Middle East Airlines canceló 36 vuelos con origen o destino a la capital de Líbano a última hora del sábado. Otros vuelos previstos antes de la interrupción anunciada también figuraban como cancelados en los paneles de información",
+   "fecha": "2026-12-27T01:51:03+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/policial/reportan-accidente-transito-que-deja-fallecido-varios-heridos-asunta/202612262138201001064.html",
    "titulo": "Reportan accidente de tránsito que deja un fallecido y varios heridos en La Asunta en La Paz",
    "resumen": "Un automóvil Ipsum de color blanco, procedente de La Calzada, se dirigía hacia La Asunta cuando sufrió el accidente durante el trayecto. El vehículo transportaba al menos cinco personas.",
@@ -62,6 +97,13 @@
    "resumen": "El Gobierno, mediante diferentes cuentas en redes sociales, ha desmentido una versión de que levantaría la subvención a la gasolina en enero de 2027. Diferentes ministerios compartieron la publicación en la cual se califica como \"falso\" el dato de que estaría subiendo el precio de la gasolina a Bs 19 desde el 12 de enero. Actualmente la gasolina en Bolivia tiene un precio subvencionado de Bs 6,96, sin embargo, esto implica una presión sobre las…",
    "fecha": "2026-12-27T01:37:25+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eju.tv/2026/12/la-paz-pide-ayuda-urgente-al-gobierno-central-tras-declarar-desastre-por-riadas/",
+   "titulo": "La Paz pide ayuda urgente al Gobierno central tras declarar desastre por riadas",
+   "resumen": "",
+   "fecha": "2026-12-27T01:36:10+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://oxigeno.bo/gobernacion-declara-desastre-en-la-paz-riadas-dejan-nueve-fallecidos-y-cerca-de-2-000-familias-damnificadas/?utm_source=rss&utm_medium=rss&utm_campaign=gobernacion-declara-desastre-en-la-paz-riadas-dejan-nueve-fallecidos-y-cerca-de-2-000-familias-damnificadas",
@@ -134,6 +176,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-ejercito-israeli-abatio-en-gaza-al-jefe-del-cuartel-general-de-hamas-para-cisjordania-durante-un-ataque-aereo/",
+   "titulo": "El Ejército israelí abatió en Gaza al jefe del cuartel general de Hamas para Cisjordania durante un ataque aéreo",
+   "resumen": "Las FDI indicaron que Shakeeb Owewi impulsó planes de ataques contra soldados y civiles israelíes e intentó recomponer la capacidad militar del grupo terrorista en el enclave palestino",
+   "fecha": "2026-12-27T00:03:48+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/fallecido-varios-heridos-deja-accidente-transito-asunta_1798328656",
    "titulo": "Un accidente de tránsito en La Asunta deja un fallecido y varios heridos",
    "resumen": "El hecho ocurrió en el sector de Villa Esperanza, en La Asunta. Testigos solicitaron el envío de más ambulancias para auxiliar a las personas afectadas.",
@@ -181,6 +230,13 @@
    "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió una alerta meteorológica de prioridad naranja por lluvias moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas, que afectarán a siete departamentos del país desde la madrugada de este domingo 27 hasta la madrugada del lunes 28 de […] La entrada Senamhi activa alerta naranja por lluvias y tormentas eléctricas en…",
    "fecha": "2026-12-26T23:36:33+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/nueva-jornada-de-disturbios-y-protestas-contra-el-gobierno-de-eisenkot-en-israel-al-menos-13-policias-heridos-y-varios-detenidos/",
+   "titulo": "Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 31 policías heridos y 29 detenidos",
+   "resumen": "La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv",
+   "fecha": "2026-12-26T23:34:28+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/pais/vamos-dejarlas-solas-presidente-paz-expresa-solidaridad-familias-afectadas-riadas-paz-lamenta-13-fallecidos-bermejo-villa-montes/202612261916341001062.html",
@@ -309,6 +365,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del-grupo-terrorista-hezbollah-cerca-de-beirut/",
+   "titulo": "El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista Hezbollah cerca de Beirut",
+   "resumen": "El bombardeo estuvo dirigido a Bilal Abu Isa, quien se encontraba en un apartamento que utilizaba como escondite en la zona de Monte Líbano",
+   "fecha": "2026-12-26T21:42:08+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/anh-activa-controles-pais-ypfb-promete-gasolina-feriado-largo_1798321314",
    "titulo": "ANH activa controles en el país y YPFB promete gasolina para el feriado largo",
    "resumen": "La estatal programó más de 2,8 millones de litros de gasolina para Santa Cruz durante la jornada de Navidad y un volumen similar para el sábado. El ente regulador reforzó la fiscalización en los nueve departamentos para evitar interrupciones y especulación.",
@@ -356,6 +419,13 @@
    "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- La Agencia Nacional de Hidrocarburos (ANH) ejecutó un operativo de control a nivel nacional para verificar las condiciones de abastecimiento y comercialización de combustibles en las estaciones de servicio, en el marco de las acciones dispuestas para garantizar el suministro durante los feriados de Navidad y Año […] La entrada ANH despliega operativo nacional para verificar el abastecimiento de…",
    "fecha": "2026-12-26T21:03:25+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/eisenkot-denuncio-una-campana-de-desinformacion-en-contra-de-su-gobierno-son-mentiras-destinadas-a-incendiar-las-calles/",
+   "titulo": "Eisenkot denunció una campaña de desinformación en contra de su gobierno: “Son mentiras destinadas a incendiar las calles”",
+   "resumen": "“Se trata de una amenaza directa e inmediata a la estabilidad de nuestra sociedad”, afirmó el primer ministro israelí, en medio de las crecientes protestas en contra de su administración",
+   "fecha": "2026-12-26T20:57:57+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/mundo/diaz-canel-asegura-no-habra-rendicion-sorpresas-cuba-amenazas-ee-uu_1798318647",
@@ -449,6 +519,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/netanyahu-participo-de-forma-virtual-en-las-protestas-contra-el-gobierno-de-eisenkot-en-israel-el-pais-esta-en-peligro/",
+   "titulo": "Netanyahu participó de forma virtual en las protestas contra el gobierno de Eisenkot en Israel: \"El país está en peligro\"",
+   "resumen": "El ex primer ministro se dirigió por transmisión remota a miles de manifestantes en Tel Aviv, acusó al gobierno de suprimir la protesta y prometió continuar la lucha sin violencia",
+   "fecha": "2026-12-26T20:10:34+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/estamos-comprando-viveres-salario-lara-lanza-campana-afectados-tipuani/202612261600411001050.html",
    "titulo": "\"Estamos comprando víveres con el salario\": Lara lanza campaña para afectados en Tipuani",
    "resumen": "Según el Vicepresidente, varias familias se encuentran sin electricidad, agua potable ni alimentos, mientras que algunas perdieron sus viviendas y pertenencias.",
@@ -538,6 +615,13 @@
    "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- Efectivos de la Fuerza Especial de Lucha Contra el Narcotráfico (FELCN) procedieron a la destrucción e incineración de sustancias controladas secuestradas durante operativos realizados en los departamentos de Santa Cruz y Potosí. La Dirección Departamental de la FELCN de Santa Cruz llevó adelante el procedimiento en cumplimiento […] La entrada En Santa Cruz y Potosí, FELCN incinera sustancias…",
    "fecha": "2026-12-26T19:20:54+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/mas-de-60-esquiadores-quedaron-atrapados-en-un-teleferico-averiado-en-turquia/",
+   "titulo": "Más de 60 esquiadores quedaron atrapados en un teleférico averiado en Turquía",
+   "resumen": "La avería ocurrió en la primera zona hotelera del monte turco, donde los pasajeros quedaron suspendidos en las sillas hasta la llegada de los equipos de rescate",
+   "fecha": "2026-12-26T19:16:32+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/reyes-villa-destaca-que-la-decoracion-navidena-de-cochabamba-resalte-a-nivel-internacional/",
@@ -722,6 +806,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/cazas-polacos-interceptaron-un-avion-militar-ruso-en-aguas-internacionales-del-baltico/",
+   "titulo": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico",
+   "resumen": "Varsovia calificó el incidente como una nueva provocación de Moscú en un momento de creciente tensión con la OTAN",
+   "fecha": "2026-12-26T17:24:15+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://abi.bo/la-paz-bomberos-controla-un-incendio-en-un-edificio-en-bajo-vino-tinto/",
    "titulo": "La Paz: Bomberos controla un incendio en un edificio en Bajo Vino Tinto",
    "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- Efectivos de Bomberos atendieron este sábado un incendio registrado en un edificio ubicado en la zona Bajo Vino Tinto, en la ciudad de La Paz. El fuego se inició cerca de las 10.00 en un inmueble situado en la avenida Baltazar de Salas y la calle Final […] La entrada La Paz: Bomberos controla un incendio en un edificio en Bajo Vino Tinto se publicó primero en ABI .",
@@ -734,6 +825,13 @@
    "resumen": "La autoridad departamental remarcó que el Súper Niño no solo golpea al departamento de La Paz, sino también a diferentes regiones de Latinoamérica, como Ecuador y Perú, donde se registraron pérdidas de vidas humanas y afectaciones por las intensas lluvias que provocaron inundaciones y avalanchas.",
    "fecha": "2026-12-26T17:16:40+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/al-menos-dos-muertos-y-24-heridos-por-la-caida-de-fragmentos-de-un-misil-lanzado-por-los-huties-contra-riad/",
+   "titulo": "Al menos dos muertos y 24 heridos por la caída de fragmentos de un misil lanzado por los hutíes contra Riad",
+   "resumen": "Las dos víctimas mortales son de nacionalidad egipcia y siria, entre los heridos figuran ocho ciudadanos saudíes y 16 extranjeros de nacionalidades yemení, siria, egipcia, bangladesí, filipina, india y etíope",
+   "fecha": "2026-12-26T17:14:57+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/pais/experimento-asfi-revela-como-confianza-puede-convertir-personas-victimas-estafas/202612261308261001043.html",
@@ -762,6 +860,20 @@
    "resumen": "Nace con garras en las alas, trepa a los árboles, nada antes de poder volar y es la única entre las aves que existen hoy que digiere su alimento mediante un proceso de fermentación similar al de las vacas.",
    "fecha": "2026-12-26T17:01:57+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/hallan-un-esqueleto-de-294-millones-de-anos-que-revela-como-vivian-los-vertebrados-antes-de-los-dinosaurios/",
+   "titulo": "Hallan un esqueleto de 294 millones de años que revela cómo vivían los vertebrados antes de los dinosaurios",
+   "resumen": "El descubrimiento, publicado en Communications Biology, surgió de cinco años de excavaciones en Turingia y plantea nuevas preguntas sobre quién construyó la cavidad: al menos dos especies del sitio, Martensius y Orobates, son candidatas",
+   "fecha": "2026-12-26T17:01:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-brote-de-ebola-en-la-republica-democratica-del-congo-supero-los-7000-muertos-desde-mayo/",
+   "titulo": "El brote de ébola en la República Democrática del Congo superó los 7.000 muertos desde mayo",
+   "resumen": "El INSP notificó 13.946 infecciones, incluidos 71 diagnósticos y 43 decesos en la última jornada, mientras la letalidad alcanzó el 50,3 % y 874 personas permanecen hospitalizadas o aisladas en el país",
+   "fecha": "2026-12-26T17:01:12+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/como-es-el-uss-hershel-woody-williams-el-buque-de-guerra-de-eeuu-que-fue-visto-frente-a-cuba/",
@@ -946,6 +1058,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/finlandia-advirtio-que-no-se-puede-descartar-ningun-escenario-tras-las-recientes-incursiones-rusas/",
+   "titulo": "Finlandia advirtió que no se puede descartar \"ningún escenario\" tras las recientes incursiones rusas",
+   "resumen": "El ministro de Defensa sostuvo que la conducta \"agresiva\" de Moscú obliga a considerar todas las hipótesis, luego de la violación del espacio aéreo por parte de un misil ruso y posteriormente por un avión militar",
+   "fecha": "2026-12-26T15:37:05+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/tarija/sedes-tarija-reporta-13-personas-fallecidas-ola-calor-bermejo-villa-montes_1798299267",
    "titulo": "Sedes Tarija reporta 13 personas fallecidas por ola de calor en Bermejo y Villa Montes",
    "resumen": "Según Cuevas, se reportaron el fallecimiento de ocho personas en Bermejo y cinco en Villa Montes. \"Los de Bermejo son de situación de calle que llegaron sin vida al hospital\", afirmó la autoridad sanitaria en contacto con EL DEBER.",
@@ -993,6 +1112,13 @@
    "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El gobernador de La Paz, Luis Revilla, hizo referencia este sábado a los factores que contribuyeron a la crecida de ríos y las inundaciones en el norte paceño. Entre ellos, mencionó el fenómeno del Súper Niño y la explotación minera. La autoridad departamental remarcó que el Súper […] La entrada Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz se publicó…",
    "fecha": "2026-12-26T15:13:26+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/ameland-la-isla-neerlandesa-de-playas-y-dunas-dentro-del-mar-de-frisia/",
+   "titulo": "Ameland, la isla neerlandesa de playas y dunas dentro del mar de Frisia",
+   "resumen": "Con cuatro pueblos, 27 kilómetros de costa y acceso en ferry desde Holwerd, el territorio forma parte del área protegida del mar de Frisia",
+   "fecha": "2026-12-26T15:11:10+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/mundo/nino-golpea-latinoamerica-inundaciones-sequias-temperaturas-record_1798297723",
@@ -1107,6 +1233,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-registro-perdido-de-spitsbergen-pone-en-duda-la-presencia-del-megalodon-en-latitudes-polares/",
+   "titulo": "El registro perdido de Spitsbergen pone en duda la presencia del megalodón en latitudes polares",
+   "resumen": "La especie alcanzó hasta 24 metros de longitud y pudo conservar calor corporal por su tamaño, pero la mayoría de sus restos conocidos procede de regiones tropicales y de mares más al norte",
+   "fecha": "2026-12-26T14:16:21+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/26/una-persona-murio-en-un-tiroteo-el-dia-de-navidad-en-una-casa-del-condado-de-gwinnett/",
    "titulo": "Una persona murió en un tiroteo el día de Navidad en una casa del condado de Gwinnett",
    "resumen": "La Policía investiga el hecho y asegura que no hay riesgo activo para los vecinos en Lawrenceville",
@@ -1119,6 +1252,27 @@
    "resumen": "El titular del Centro de Coordinación de Apoyo Militar (Cecam), el general Manuel Rodríguez, dijo que la medida busca \"salvar las vidas\" de unas 2.000 familias y es de carácter \"voluntaria\", si bien el Estado paraguayo espera trasladar a refugios en la ciudad de Villeta, del departamento Central, a casi todos los habitantes de Alberdi.",
    "fecha": "2026-12-26T14:09:43+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/zelensky-acuso-a-putin-de-sabotear-la-diplomacia-con-un-nuevo-ataque-masivo-sobre-kiev-al-terminar-la-tregua-navidena/",
+   "titulo": "Zelensky acusó a Putin de sabotear la diplomacia con un nuevo ataque masivo sobre Kiev al terminar la tregua navideña",
+   "resumen": "El presidente ucraniano denunció que Rusia lanzó misiles y drones contra infraestructura energética e hídrica menos de una hora después del fin del cese del fuego, dejando 3.000 edificios sin calefacción",
+   "fecha": "2026-12-26T14:08:34+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/irak-prometio-responder-con-mano-de-hierro-tras-las-amenazas-de-un-grupo-proirani-contra-la-embajada-de-eeuu/",
+   "titulo": "Irak prometió responder “con mano de hierro” tras las amenazas de un grupo proiraní contra la embajada de EEUU",
+   "resumen": "Kataeb Hezbollah había advertido a los residentes que se alejen de la sede diplomática estadounidense e instó a los depositantes de un banco vinculado al primer ministro iraquí a retirar sus fondos en 72 horas",
+   "fecha": "2026-12-26T14:07:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/ciencia-america/2026/12/25/el-esqueleto-mas-completo-de-un-triceratops-gigante-confirma-que-eran-una-amenaza-real-para-el-t-rex/",
+   "titulo": "El esqueleto más completo de un Triceratops gigante confirma que eran una amenaza real para el T. rex",
+   "resumen": "Un equipo internacional liderado desde Milán y Baviera recurrió a escaneo 3D y análisis microscópico de tejido óseo para reconstruir al espécimen con mayor precisión que cualquier otro estudio previo sobre la especie",
+   "fecha": "2026-12-26T14:04:52+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/deportes/futbol-boliviano-apunta-castigar-atrasos-salariales-2027_1798293734",
@@ -1177,6 +1331,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/los-estudiantes-serbios-buscan-hacer-historia-en-las-elecciones-y-afianzar-el-cambio-politico-tras-la-era-de-vucic/",
+   "titulo": "Los estudiantes serbios buscan hacer historia en las elecciones y afianzar el cambio político tras la era de Vucic",
+   "resumen": "La más reciente encuesta da un 76 % de los votos al candidato de la Lista de Estudiantes, Radomir Saicic, un prestigioso profesor de Química de 65 años y sin experiencia política",
+   "fecha": "2026-12-26T13:42:26+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/oriente-paso-navidad-recibir-regalos-sigue-lleno-incertidumbre_1798292496",
    "titulo": "Oriente pasó una Navidad sin recibir regalos y sigue lleno de incertidumbre",
    "resumen": "La incertidumbre continúa rondando las arcas albiverdes, que tienen más dudas que certezas de cara al 2027. Las deudas salariales, la falta de respuestas de la dirigencia, el futuro de Gustavo Florentín y el bloqueo en el sistema Comet son algunos de los problemas que siguen sin resolverse.",
@@ -1212,11 +1373,32 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/corea-del-sur-investiga-un-ciberataque-con-inteligencia-artificial-contra-su-portal-de-aduanas/",
+   "titulo": "Corea del Sur investiga un ciberataque con inteligencia artificial contra su portal de aduanas",
+   "resumen": "El Servicio de Aduanas informó que la intrusión podría haber expuesto datos personales de unas 860.000 personas, incluidos nombres, fechas de nacimiento y parte de números de pasaporte",
+   "fecha": "2026-12-26T13:30:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/los-terroristas-de-boko-haram-lanzaron-un-nuevo-ataque-en-chad-cerca-de-la-frontera-con-nigeria-al-menos-56-militares-muertos/",
+   "titulo": "Los terroristas de Boko Haram lanzaron un nuevo ataque en Chad, cerca de la frontera con Nigeria: al menos 56 militares muertos",
+   "resumen": "El atentado, que fue repudiado por la Unión Africana, también dejó 145 efectivos heridos",
+   "fecha": "2026-12-26T13:27:11+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/espinoza-verdadera-prueba-regimen-economico-sera-precio-gasolina-eliminar-topes-tasas-medidas-ingresos/202612260924581001025.html",
    "titulo": "Espinoza: la verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos",
    "resumen": "En su documento de trabajo titulado Unificar por convergencia: diseño, secuencia y economía política de la salida del tipo de cambio administrado en Bolivia (2025–2026) , Espinoza reveló que parte del ajuste económico quedó diferido por situaciones como los bloqueos de caminos.",
    "fecha": "2026-12-26T13:24:58+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-israeli-intercepto-globos-procedentes-de-egipto-para-impedir-el-contrabando-de-mercancias-hacia-la-franja-de-gaza/",
+   "titulo": "El Ejército israelí interceptó globos procedentes de Egipto para impedir el contrabando de mercancías hacia la Franja de Gaza",
+   "resumen": "Las fuerzas de seguridad siguieron los artefactos hasta su aterrizaje cerca del kibutz de Nahal Oz y los neutralizaron, sin que las autoridades detallaran la carga ni el número de dispositivos",
+   "fecha": "2026-12-26T13:24:18+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/cochabamba/lluvias-descenso-temperaturas-marcaran-clima-cochabamba-fin-semana/202612260912141001023.html",
@@ -1247,6 +1429,13 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-grupo-terrorista-hezbollah-retomo-las-protestas-en-libano-y-bloqueo-la-carretera-al-aeropuerto-internacional-de-beirut/",
+   "titulo": "El grupo terrorista Hezbollah retomó las protestas en Líbano y bloqueó la carretera al aeropuerto internacional de Beirut",
+   "resumen": "La milicia chií interrumpió una tregua de dos días que había decretado por las festividades navideñas y volvió a cortar el acceso a la terminal aérea",
+   "fecha": "2026-12-26T12:56:59+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/controlan-incendio-calle-ayacucho-vecino-sufrio-intoxicacion-rescataron-dos-animales_1798289738",
    "titulo": "Controlan incendio en la calle Ayacucho: un vecino sufrió intoxicación y rescataron dos animales",
    "resumen": "Los equipos de emergencia utilizaron entre 10.000 y 12.000 litros de agua para controlar el fuego y enfriar la estructura. Un vecino sufrió una intoxicación por humo y fue atendido. Bomberos advierten que el incendio pudo comprometer una imprenta ubicada en la planta baja, donde se almacenaba alcohol isopropil",
@@ -1272,6 +1461,13 @@
    "titulo": "Condenan a 10 años de prisión a un estafador de Texas que ocultó un fraude de USD 2,7 millones y apostó el dinero de sus víctimas en casinos",
    "resumen": "Un juez federal rechazó el acuerdo de la fiscalía y casi duplicó la pena prevista para Sean Christopher Sladek, quien ya había sido sentenciado en 2017 por un esquema idéntico",
    "fecha": "2026-12-26T12:45:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/como-es-el-cabrio-bahn-el-primer-teleferico-descapotable-del-mundo/",
+   "titulo": "Cómo es el Cabrio-Bahn, el primer teleférico descapotable del mundo",
+   "resumen": "Ubicado en los Alpes suizos, el sistema transporta hasta 60 pasajeros por viaje y alcanza una estación situada a 1.849 metros de altitud",
+   "fecha": "2026-12-26T12:41:16+00:00",
    "medio": "Infobae"
   },
   {
@@ -1307,6 +1503,13 @@
    "titulo": "Ordenan liberar en 24 horas a dos cubanos detenidos en Florida sin derecho a fianza pese a tener parole",
    "resumen": "La jueza Sheri Polster Chappell falló a favor de ambos migrantes después de que el Gobierno de Estados Unidos admitiera por escrito que su propia postura contradice un precedente vinculante",
    "fecha": "2026-12-26T12:13:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/china-concluyo-la-segunda-operacion-de-control-maritimo-al-este-de-taiwan-y-advirtio-que-mantendra-la-presion-en-la-zona/",
+   "titulo": "China concluyó la segunda operación de control marítimo al este de Taiwán y advirtió que mantendrá la presión en la zona",
+   "resumen": "El despliegue de cuatro días, que incluyó la inspección de más de 200 buques en tránsito y simulacros de rescate, fue rechazado por Taipéi como una violación de su soberanía",
+   "fecha": "2026-12-26T12:08:56+00:00",
    "medio": "Infobae"
   },
   {
@@ -1356,6 +1559,13 @@
    "titulo": "La tormenta invernal dejó inundaciones, cortes de luz y caos aéreo en la Navidad de Estados Unidos",
    "resumen": "El temporal se extendió desde el Medio Oeste hasta la costa del Pacífico, con récords históricos de lluvia en Nueva York y emergencias declaradas en Georgia, Alabama y Florida",
    "fecha": "2026-12-26T11:15:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/26/las-fuerzas-armadas-de-ucrania-acusaron-a-rusia-de-violar-la-tregua-navidena-7383-veces/",
+   "titulo": "Las Fuerzas Armadas de Ucrania acusaron a Rusia de haber violado la tregua navideña 7.383 veces",
+   "resumen": "El alto el fuego de 48 horas, negociado entre Kiev y Moscú con intervención estadounidense, dejó un saldo de al menos dos civiles muertos y 15 heridos antes de que nuevos ataques sacudieran la capital ucraniana",
+   "fecha": "2026-12-26T10:52:12+00:00",
    "medio": "Infobae"
   },
   {
@@ -3303,216 +3513,6 @@
    "resumen": "El FBI investiga posibles infracciones federales en la detención de tránsito de Howe, que derivó en la suspensión de la fuerza local y la renuncia de sus cuatro miembros",
    "fecha": "2026-12-24T22:09:57+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/singapur-llevara-a-juicio-a-megaspeed-la-empresa-vinculada-al-presunto-desvio-de-chips-de-nvidia-hacia-china/",
-   "titulo": "Singapur llevará a juicio a Megaspeed, la empresa vinculada al presunto desvío de chips de Nvidia hacia China",
-   "resumen": "La firma de computación en la nube comparecerá ante los tribunales de la ciudad-Estado el 28 de diciembre por dos cargos vinculados al manejo de fondos de presunto origen ilícito",
-   "fecha": "2026-12-24T22:05:29+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261224/gobierno-australia-desconecta-servicios-linea-ciberataques",
-   "titulo": "Gobierno de Australia desconecta servicios en línea por ciberataques",
-   "resumen": "Varios servicios gubernamentales de Australia fueron desconectados el jueves hasta después de Año Nuevo, tras advertencias de que la reducción de personal durante las fiestas podría dejarlos más vulnerables después de una oleada de ciberataques que afectó a millones de personas. Desde la noche del miércoles, no estaban disponibles servicios del regulador financiero, los ministerios de Trabajo y de Finanzas y la oficina tributaria de Australia,…",
-   "fecha": "2026-12-24T21:58:47+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/la-paz-concejal-denuncia-que-la-alcaldia-incrementa-las-tarifas-de-parques-hasta-en-250/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-concejal-denuncia-que-la-alcaldia-incrementa-las-tarifas-de-parques-hasta-en-250",
-   "titulo": "La Paz: Concejal denuncia que la Alcaldía incrementa las tarifas de parques hasta en 250%",
-   "resumen": "El concejal de La Paz Fernando Ruiz Saldias denunció un incremento de los precios de distintos servicios en parques municipales durante la gestión del alcalde César Dockweiler y anunció que… The post La Paz: Concejal denuncia que la Alcaldía incrementa las tarifas de parques hasta en 250% first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-24T21:55:51+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/julio-cesar-baldivieso-dirigira-real-oruro-estos-refuerzos-2027_1798148814",
-   "titulo": "Julio César Baldivieso dirigirá a Real Oruro: estos son sus refuerzos para 2027",
-   "resumen": "El Rojo Carmesí confirmó diez incorporaciones, nueve renovaciones y mantiene negociaciones avanzadas con otros siete futbolistas. Conocé cómo se está conformando el plantel orureño.",
-   "fecha": "2026-12-24T21:46:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/luriacani-esta-aislada-efecto-riada-del-lunes",
-   "titulo": "Luriacani está aislada por efecto de la riada del lunes",
-   "resumen": "La comunidad de Luriacani, en el municipio paceño de Sorata, quedó aislada tras las riadas que destruyeron el puente que conectaba a sus habitantes con otras poblaciones y dejaron intransitable otro camino de acceso al lugar. La situación genera preocupación entre los comunarios, que temen quedarse sin alimentos y no pueden trasladar su producción agrícola. “Nosotros estamos aislados, no tenemos acceso hacia Guanay, tampoco tenemos acceso a…",
-   "fecha": "2026-12-24T21:45:20+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-manda-un-mensaje-de-unidad-por-navidad-y-destaca-el-rescate-de-los-mineros-en-sorata-DC25722809",
-   "titulo": "Rodrigo Paz manda un mensaje de unidad por Navidad y destaca el rescate de los mineros en Sorata",
-   "resumen": "El mandatario recordó a las víctimas de los desastres en La Paz y destacó el rescate de los 26 mineros que quedaron atrapados en una mina tras una riada",
-   "fecha": "2026-12-24T21:44:51.304614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/dictan-30-dias-de-detencion-preventiva-para-la-jueza-carla-lorena-anez-KC25722967",
-   "titulo": "Dictan 30 días de detención preventiva para la jueza Carla Lorena Añez",
-   "resumen": "La Fiscalía confirmó que la jueza será recluida en la cárcel de Palmasola, mientras se llevan adelante las investigaciones en su contra por los presuntos del...",
-   "fecha": "2026-12-24T21:44:51.304614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/sale-a-la-luz-un-nuevo-video-del-robo-a-la-casa-del-novio-de-la-boda-del-ano-FC25722142",
-   "titulo": "Sale a la luz un nuevo video del robo a la casa del novio de la ‘boda del año’",
-   "resumen": "El robo ocurrió la noche del sábado mientras que los novios, Maguiver Choque Serrano y María Sullca Mamani, celebraban su boda que se viralizó y fue conocida...",
-   "fecha": "2026-12-24T21:44:51.304614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tome-sus-previsiones-asi-estaran-las-temperaturas-en-santa-cruz-para-el-feriado-largo-de-navidad-GC25722455",
-   "titulo": "Tome sus previsiones: Así estarán las temperaturas en Santa Cruz para el feriado largo de Navidad",
-   "resumen": "El calor y las lluvias se harán presentes durante el último fin de semana de 2026, según el pronóstico del especialista Luis Alberto Alpire, quien también ad...",
-   "fecha": "2026-12-24T21:44:51.304614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/juzgado-posterga-para-el-29-de-diciembre-la-audiencia-de-carlos-spencer-DC25722313",
-   "titulo": "Juzgado posterga para el 29 de diciembre la audiencia de Carlos Spencer",
-   "resumen": "El abogado Alberto Cornejo manifestó que la defensa solicitará medidas menos gravosas contra el magistrado Carlos Spencer",
-   "fecha": "2026-12-24T21:44:51.304614+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/presidente-paz-llama-a-las-familias-bolivianas-a-celebrar-la-navidad-con-fe-esperanza-y-unidad/",
-   "titulo": "Presidente Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad",
-   "resumen": "La Paz, 24 de diciembre de 2026 (ABI). – En un mensaje dirigido a las familias bolivianas por la celebración de Navidad, el presidente del Estado, Rodrigo Paz Pereira, expresó sus deseos de paz, cariño y esperanza e invitó a compartir esta fecha con los seres queridos, sin olvidar a quienes ya partieron. “Les quiero […] La entrada Presidente Paz llama a las familias bolivianas a celebrar la Navidad con fe, esperanza y unidad se publicó primero…",
-   "fecha": "2026-12-24T21:39:26+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-va-palmasola-30-dias-presunto-consorcio-judicial_1798148238",
-   "titulo": "Jueza Áñez va a Palmasola por 30 días por presunto consorcio judicial",
-   "resumen": "El juez Helver Cabrera dispuso la detención preventiva de Carla Lorena Áñez, aunque la Fiscalía había solicitado 180 días. La jueza es investigada por presuntos acuerdos con Álvaro Gutiérrez para favorecer resoluciones judiciales",
-   "fecha": "2026-12-24T21:37:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/ley-1813-amplian-junio-2027-plazo-regularizar-deudas-tributarias/202612241734581000967.html",
-   "titulo": "Ley 1813: amplían hasta junio de 2027 el plazo para regularizar deudas tributarias",
-   "resumen": "El presidente del Estado, Rodrigo Paz, promulgó la Ley 1813 que amplía hasta el 30 de junio de 2027 el plazo para que los contribuyentes puedan regularizar sus deudas tributarias. “Se amplía hasta el 30 de junio de 2027, el plazo para la...",
-   "fecha": "2026-12-24T21:34:58+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/alto-tarija-marcan-record-calor-diciembre/202612241728551000965.html",
-   "titulo": "El Alto y Tarija marcan récord de calor en diciembre",
-   "resumen": "El Alto y Tarija registraron temperaturas máximas históricas este mes, al igual que la localidad de Tarapaya, en Potosí, debido al ascenso de temperaturas que se presenta desde hace dos semanas en gran parte del territorio nacional, informó Jaime...",
-   "fecha": "2026-12-24T21:28:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/conoce-opciones-disfrutar-este-feriado-navidad_1798147628",
-   "titulo": "Conoce las opciones para disfrutar este feriado de Navidad",
-   "resumen": "Las propuestas van desde actividades al aire libre, hasta eventos culturales y recreativos. Algunas tienen acceso gratuito y otras un precio módico por persona.",
-   "fecha": "2026-12-24T21:27:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/quiero-desearles-mayor-esperanzas-bolivia-este-unida-mensaje-navideno-rodrigo-paz_1798147548",
-   "titulo": "\"Quiero desearles la mayor de las esperanzas y una Bolivia que esté unida\": el mensaje navideño de Rodrigo Paz",
-   "resumen": "El presidente de Bolivia habló del dolor por las pérdidas humanas en La Paz, pero también destacó la fe y el trabajo conjunto que permitió salvar 26 vidas.",
-   "fecha": "2026-12-24T21:25:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/papa-leon-celebra-misa-nochebuena-verlo-bolivia_1798147151",
-   "titulo": "El papa León celebra la misa de Nochebuena: ¿cómo verlo desde Bolivia?",
-   "resumen": "La ceremonia comenzó a las 22:00 (hora del Vaticano), 17:00 en Bolivia, en la Basílica de San Pedro. El pontífice también tiene previstas otras celebraciones para Navidad y Año Nuevo.",
-   "fecha": "2026-12-24T21:19:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/clint-eastwood-tiene-cruz-cementerio-sad-hill-inscripcion-poncho-sombrero_1798146914",
-   "titulo": "Clint Eastwood ya tiene su cruz en el cementerio Sad Hill: inscripción, poncho y sombrero",
-   "resumen": "La Asociación Cultural Sad Hill, impulsora de la revitalización del camposanto, colocó una lápida dedicada a al actor y director de cine estadounidense. Una cruz de madera con la inscripción con su nombre y las fechas 1930-2026, que cubrieron con el mítico poncho 'estilo Eastwood' junto con el no menos emblemático sombrero y un rifle.",
-   "fecha": "2026-12-24T21:15:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/cochabamba/rescatan-dos-mujeres-reportadas-secuestradas-tropico-aprehenden-sospechoso_1798146877",
-   "titulo": "Rescatan a dos mujeres reportadas como secuestradas en el Trópico y aprehenden a un sospechoso",
-   "resumen": "Las víctimas, de 29 y 24 años, fueron encontradas en San Gabriel, Villa Tunari, en menos de 24 horas. La Policía investiga videos en los que aparecen maniatadas",
-   "fecha": "2026-12-24T21:14:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/calor-bate-records-alto-tarapaya-tarija",
-   "titulo": "El calor bate récords en El Alto, Tarapaya y Tarija",
-   "resumen": "El Alto y Tarija registraron temperaturas máximas históricas este mes, al igual que la localidad de Tarapaya, en Potosí, debido al ascenso de temperaturas que se presenta desde hace dos semanas en gran parte del territorio nacional, informó Jaime Llanque, pronosticador del Servicio Nacional de Meteorología e Hidrología (Senamhi). Según el especialista, El Alto alcanzó los 22,7 grados centígrados el día 13, superando su anterior registro de…",
-   "fecha": "2026-12-24T21:06:27+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/24/los-fiscales-en-el-caso-de-lindsay-clancy-quieren-prohibir-las-transmisiones-en-vivo-y-la-ropa-rosa/",
-   "titulo": "Los fiscales en el caso de Lindsay Clancy quieren prohibir las transmisiones en vivo y la ropa rosa",
-   "resumen": "El pedido se fundamenta en los incidentes de seguridad, la exposición mediática y el presunto acoso a integrantes del proceso durante el primer juicio",
-   "fecha": "2026-12-24T20:59:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/rosalia-dona-zapatillas-ballet-gira-lux-subasta-benefica-navidena_1798145618",
-   "titulo": "Rosalía dona sus zapatillas de ballet de la gira 'Lux' a una subasta benéfica navideña",
-   "resumen": "Las puntas de ballet clásico (símbolo característico de la gira) de Rosalía, quien ya donó en años anteriores objetos a esta subasta benéfica que recauda fondos para repartir juguetes entre niños vulnerables, están firmadas y dedicadas por la artista con un \"con amor\", según explicó la organización.",
-   "fecha": "2026-12-24T20:53:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/caso-mariaca-fiscalia-y-policia-allanan-un-edificio-en-la-zona-sur-de-la-ciudad-de-la-paz-GC25722253",
-   "titulo": "Caso Mariaca: Fiscalía y Policía allanan un edificio en la zona sur de la ciudad de La Paz",
-   "resumen": "El exfiscal general del Estado, Roger Mariaca, cumple detención preventiva en la cárcel de Cantumarca, en Potosí, mientras avanzan las investigaciones por lo...",
-   "fecha": "2026-12-24T20:48:04.444264+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/se-aceleran-las-ultimas-compras-navidenas-en-bolivia-EC25721467",
-   "titulo": "Se aceleran las últimas compras navideñas en Bolivia",
-   "resumen": "La gente llegó este jueves a los mercados en busca de juguetes, ropa y hasta comida para celebrar la Navidad este 2026",
-   "fecha": "2026-12-24T20:48:04.444264+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/productores-senalan-que-reduccion-del-precio-del-diesel-es-insuficiente-y-advierten-incertidumbre-LC25721785",
-   "titulo": "Productores señalan que reducción del precio del diésel es insuficiente y advierten incertidumbre",
-   "resumen": "Para el analista energético José Padilla, si bien hay una baja del precio del petróleo, la medida es política, por las fiestas de fin de año. Los cisterneros...",
-   "fecha": "2026-12-24T20:48:04.444264+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/familias-damnificadas-por-las-riadas-en-cinco-municipios-pacenos-aun-esperan-ayuda-GC25721698",
-   "titulo": "Familias damnificadas por las riadas en cinco municipios paceños aún esperan ayuda",
-   "resumen": "Las inundaciones afectaron a comunidades de Tipuani, La Asunta, Mapiri, Guanay y Sorata. Los pobladores denuncian que el nivel del agua continúa elevado y va...",
-   "fecha": "2026-12-24T20:48:04.444264+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/como-estan-las-carreteras-a-horas-de-navidad-este-es-el-reporte-de-las-autoridades-OC25721719",
-   "titulo": "¿Cómo están las carreteras a horas de Navidad? Este es el reporte de las autoridades",
-   "resumen": "La ABC informó que todas las rutas del país están expeditas para Navidad y Año Nuevo, levantó las restricciones en tramos en construcción hasta el 3 de enero",
-   "fecha": "2026-12-24T20:48:04.444264+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/encuentran-a-las-dos-mujeres-reportadas-como-secuestradas-en-el-tropico-de-cochabamba-OC25721681",
-   "titulo": "Encuentran a las dos mujeres reportadas como secuestradas en el trópico de Cochabamba",
-   "resumen": "En redes sociales circularon videos de ellas siendo amedrentadas, y aparentemente junto a armas de fuego y droga",
-   "fecha": "2026-12-24T20:48:04.444264+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/villa-montes-registro-44-c-nochebuena-ubico-ciudades-calientes-mundo_1798144686",
-   "titulo": "¡Qué calor! Villa Montes registró 44°C este jueves y se ubicó entre las ciudades más calientes del mundo",
-   "resumen": "Este jueves, el municipio tarijeño, de la región del Chaco, alcanzó la cuarta temperatura máxima más alta del registro internacional, con 44°C. La sensación térmica de este jueves fue superior a 47 °C. Santa Cruz no se queda atrás, San José de Chiquitos y San Matías también figuran entre los lugares con mayor temperatura promedio.",
-   "fecha": "2026-12-24T20:38:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261224/ley-1816-elegir-al-fiscal-general-esta-vigente",
-   "titulo": "La Ley 1816 para elegir al Fiscal General está vigente",
-   "resumen": "El presidente Rodrigo Paz promulgó el miércoles la Ley 1816 que sienta las bases para elegir al fiscal general del Estado, pero la Asamblea Legislativa Plurinacional, encargada de ese proceso, está de vacaciones. El fiscal interino José Armando Urioste juró el cargo el lunes 5 de octubre cuando fue posesionado por el vicepresidente Edmand Lara y, por mandato de la ley, debe cumplir funciones durante 90 días, es decir, hasta el 3 de enero. El…",
-   "fecha": "2026-12-24T20:28:44+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
