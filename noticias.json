@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T17:38:31.590671+00:00",
+ "actualizado": "2026-12-27T18:50:11.356079+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/hallan-sin-vida-a-una-madre-y-sus-tres-hijos-tras-deslizamiento-de-mazamorra-en-camiri-DF25751983",
+   "titulo": "Hallan sin vida a una madre y sus tres hijos tras deslizamiento de mazamorra en Camiri",
+   "resumen": "Las intensas lluvias registradas desde la madrugada del sábado provocaron el deslizamiento en el barrio San Francisco. Vecinos y personal municipal continúan...",
+   "fecha": "2026-12-27T18:50:11.356079+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/sequia-afecta-a-110-municipios-de-seis-departamentos-del-pais-reporta-defensa-civil-EF25751454",
+   "titulo": "Sequía afecta a 110 municipios de seis departamentos del país, reporta Defensa Civil",
+   "resumen": "El viceministro Roberto Rivero informó que el Gobierno despliega personal para asistir a las regiones golpeadas por la falta de agua",
+   "fecha": "2026-12-27T18:50:11.356079+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/nueva-york-podria-perder-190000-empleos-si-se-cumple-el-peor-escenario-economico-del-contralor/",
+   "titulo": "Nueva York podría perder 190.000 empleos si se cumple el peor escenario económico del contralor",
+   "resumen": "El informe de Mark Levine modela una recesión prolongada hasta 2030, con menor recaudación fiscal y reservas municipales que rondan los USD 2.000 millones",
+   "fecha": "2026-12-27T18:49:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/despliega-mas-de-150-efectivos-para-atender-a-familias-damnificadas-en-el-norte-de-la-paz-y-la-abc-trabaja-para-habilitar-la-via-cochabamba-santa-cruz/",
+   "titulo": "Despliegan más de 150 efectivos para atender a familias damnificadas en el norte de La Paz y la ABC trabaja para habilitar la vía Cochabamba-Santa Cruz",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- El Viceministerio de Defensa Civil desplegó más de 150 efectivos, helicópteros y maquinaria para brindar asistencia humanitaria a 760 familias damnificadas por las riadas en el norte de La Paz. Entretanto, la Administradora Boliviana de Carreteras (ABC) ejecuta trabajos para habilitar la circulación vehicular en la carretera […] La entrada Despliegan más de 150 efectivos para atender a familias…",
+   "fecha": "2026-12-27T18:26:12+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/los-angeles-prohibe-al-publico-comprar-o-manipular-aves-vivas-tras-detectar-gripe-aviar-en-cinco-mercados/",
+   "titulo": "Los Ángeles prohíbe al público comprar o manipular aves vivas tras detectar gripe aviar en cinco mercados",
+   "resumen": "La orden sanitaria mantiene abiertos los comercios para venta alimentaria, exige protección laboral y responde a hallazgos recientes del virus H5N1 en California",
+   "fecha": "2026-12-27T18:12:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/salud-pide-reconocer-sintomas-de-agotamiento-por-calor-para-evitar-complicaciones-graves/",
+   "titulo": "Salud pide identificar síntomas de agotamiento por calor para evitar complicaciones graves",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Ante las altas temperaturas registradas en distintas regiones del país, especialmente en el Chaco tarijeño, el Ministerio de Salud y Deportes recomendó a la población reconocer los primeros síntomas del agotamiento por calor y diferenciarlos de los signos de un golpe de calor, una condición grave que […] La entrada Salud pide identificar síntomas de agotamiento por calor para evitar complicaciones graves…",
+   "fecha": "2026-12-27T18:10:21+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/trump-anuncio-que-prohibira-los-envios-de-dinero-desde-estados-unidos-a-somalia-por-vinculos-con-el-terrorismo/",
+   "titulo": "Trump anunció que prohibirá los envíos de dinero desde Estados Unidos a Somalia por vínculos con el terrorismo",
+   "resumen": "El mandatario republicano aseguró que parte de los fondos enviados por inmigrantes termina en manos de delincuentes y dijo que formalizará la decisión mediante una orden ejecutiva \"para detener a estos estafadores y proteger la seguridad nacional\"",
+   "fecha": "2026-12-27T18:04:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/ministerio-de-salud-reporta-10-personas-fallecidas-a-causa-de-las-riadas/",
+   "titulo": "Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- La ministra de Salud, Marcela Flores, informó este domingo que se registraron 10 personas fallecidas a causa de la crecida de ríos provocada por las intensas lluvias en el país. Además, la autoridad se refirió a los casos de fallecimientos relacionados con la ola de calor. “Tenemos […] La entrada Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas se publicó primero en ABI .",
+   "fecha": "2026-12-27T18:00:13+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/felcn-secuestra-225-paquetes-marihuana-san-matias-san-ignacio_1798394134",
+   "titulo": "Felcn secuestra 225 paquetes de marihuana en San Matías y San Ignacio",
+   "resumen": "En uno de los operativos, un conductor fue aprehendido tras el hallazgo de 20 paquetes en una vagoneta. En el otro, se decomisaron 205 paquetes durante un control vehicular",
+   "fecha": "2026-12-27T17:55:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/riadas-y-el-calor-dejan-fallecidos-en-bolivia-gobierno-despliega-asistencia-y-recomienda",
+   "titulo": "Riadas y el calor dejan fallecidos en Bolivia: Gobierno despliega asistencia y recomienda medidas de cuidado",
+   "resumen": "Luego de registrar más de 10 fallecidos como efecto de los fenómenos del clima en el marco del Súper Niño, el Gobierno informó que mantiene el despliegue de personal y recursos para atender las emergencias provocadas por las riadas y la sequía, mientras recomendó a la población adoptar medidas de prevención ante las temperaturas extremas y el riesgo de enfermedades transmitidas por vectores. El viceministro de Defensa Civil, Roberto Rivero,…",
+   "fecha": "2026-12-27T17:54:06+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/salud-reporta-14-decesos-efectos-super-nino-paz-tarija_1798393834",
+   "titulo": "Salud reporta 14 decesos por efectos del Súper Niño en La Paz y Tarija",
+   "resumen": "El Gobierno señala que los efectos del Súper Niño apenas comienzan en Bolivia y la situación de emergencia permanecerá hasta marzo o abril, alerta el incremento de cinco enfermedades entre ellos dengue, malaria y chikunguña",
+   "fecha": "2026-12-27T17:50:34+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/gobierno-senala-que-son-10-fallecidos-y-760-familias-daminificadas-en-la-paz-a-causa-de-las-riadas-DF25751064",
    "titulo": "Gobierno señala que son 10 fallecidos y 760 familias daminificadas en La Paz a causa de las riadas",
@@ -232,6 +309,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/tendencias/viral/20261227/pedazo-cielo-ojos-nina-totora",
+   "titulo": "Un pedazo de cielo en los ojos de una niña de Totora",
+   "resumen": "En Totora, el reparto de regalos navideños tiene una escena que se repite cada año: largas filas de madres con sus aguayos, niños inquietos que esperan un juguete y autoridades que cumplen con el protocolo de diciembre. Pero esta vez, entre la gente, algo rompió por unos instantes la rutina. No fue un discurso ni un gesto de las autoridades. Fue la mirada de una pequeña. Una mujer sostenía en brazos a su bebé, vestida con un conjunto rosado y un…",
+   "fecha": "2026-12-27T15:40:26+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/la-verde-ya-tiene-sus-elegidos-para-encarar-el-sudamericano-sub-20/",
    "titulo": "La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20",
    "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– La selección boliviana masculina Sub-20 tiene definida la nómina de futbolistas con los que comenzará su preparación para el Campeonato Sudamericano de la categoría, que se disputará en Colombia del 22 de enero al 7 de febrero de 2027, informó este domingo la Federación Boliviana de Fútbol […] La entrada La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20 se publicó primero en ABI .",
@@ -272,6 +356,13 @@
    "resumen": "La medida se adopta en un contexto de creciente preocupación por la seguridad de las operaciones financieras electrónicas en Bolivia.",
    "fecha": "2026-12-27T15:11:55+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261227/aumento-fraudes-digitales-bcb-autoriza-bloqueo-preventivo-instrumentos",
+   "titulo": "Ante aumento de fraudes digitales, el BCB autoriza el bloqueo preventivo de instrumentos de pagos",
+   "resumen": "El Banco Central de Bolivia (BCB) aprobó, mediante la Resolución de Directorio N.º 174/2026, modificaciones al Reglamento de Servicios de Pago, Instrumentos Electrónicos de Pago, Compensación y Liquidación (el Reglamento), orientadas a fortalecer los mecanismos de prevención y respuesta frente al fraude financiero digital. La medida se adopta en un contexto de creciente preocupación por la seguridad de las operaciones financieras electrónicas en…",
+   "fecha": "2026-12-27T15:10:36+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://erbol.com.bo/deporte/gabriel-ramirez-dirigir%C3%A1-la-selecci%C3%B3n-sub-20",
@@ -358,11 +449,39 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261227/reforma-judicial-30-anos-promesas-incumplidas",
+   "titulo": "Reforma judicial: 30 años de promesas incumplidas",
+   "resumen": "Bolivia lleva más de tres décadas intentando reformar su sistema judicial. Cambió su estructura institucional, creó tribunales, modificó los mecanismos de designación e incorporó la elección popular de magistrados. Sin embargo, la retardación de justicia, la corrupción, la falta de independencia y la desconfianza ciudadana persisten. El abogado y analista político Paúl Coca, en entrevista con Los Tiempos, identifica el problema estructural: “El…",
+   "fecha": "2026-12-27T14:26:46+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261227/ponen-duda-independencia-judicial-pais",
+   "titulo": "ponen en duda la Independencia judicial en el país",
+   "resumen": "Dos hechos ocurridos la semana pasada han recordado un tema pendiente que Bolivia viene arrastrando desde hace varias décadas: la necesidad de una reforma urgente para dotar a Bolivia de un sistema judicial independiente. Y ha develado además el riesgo constante de sometimiento de la justicia al poder político. El primero de estos dos acontecimientos fue la declaración del presidente del Estado, Rodrigo Paz, quien aseguró en una entrevista que…",
+   "fecha": "2026-12-27T14:19:34+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/loza-%E2%80%9Csi-sube-la-gasolina-estar%C3%ADamos-en-puertas-de-cerrar-la-gobernaci%C3%B3n%E2%80%9D",
    "titulo": "Loza: “si sube la gasolina estaríamos en puertas de cerrar la Gobernación”",
    "resumen": "Ante la situación económica y la falta de asignación de recursos, el gobernador Leonardo Loza manifestó la posibilidad de que cierre la Gobernación de Cochabamba, en particular si es que sube el precio de la gasolina. “Aparte del costo del combustible del diésel, peor todavía si sube gasolina, en realidad estaríamos a puertas de cerrar nuestra Gobernación”, dijo Loza en el programa radial de Evo Morales. Criticó la política económica del…",
    "fecha": "2026-12-27T14:19:21+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261227/reformas-pendientes-sistema-justicia",
+   "titulo": "las Reformas pendientes en el sistema de justicia",
+   "resumen": "En Bolivia, la independencia judicial, la selección meritocrática de magistrados, una carrera judicial institucionalizada y un presupuesto suficiente son algunas de las propuestas de cambio en la justicia que se repiten en al menos las dos últimas décadas. Sin embargo, los intentos impulsados por distintos gobiernos y sectores de la sociedad civil terminaron bloqueados, desvirtuados o sin aplicación estructural. La crisis de la justicia…",
+   "fecha": "2026-12-27T14:17:22+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261227/division-profesional-ya-se-conoce-modalidad-torneos-2027",
+   "titulo": "División Profesional: ya se conoce la modalidad de los torneos de 2027",
+   "resumen": "El Consejo de la División Profesional aprobó que, en 2027, los clubes afiliados disputen dos torneos, la Copa y el Campeonato, en tanto que la Comisión de Competiciones propuso la creación de la Supercopa, planteamiento que será definido en una nueva reunión que se llevará a efecto el viernes 15 de enero. La Copa comenzará el viernes 29 de enero y se extenderá hasta mayo; en la primera fase, los 16 equipos fueron divididos en dos grupos de ocho.…",
+   "fecha": "2026-12-27T14:13:56+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/estados-unidos-activo-por-tercera-noche-consecutiva-una-zona-de-advertencia-aerea-entre-cayo-hueso-y-la-habana/",
@@ -386,11 +505,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/deportes/multideportivo/20261227/boliviana-francielly-victoria-ruiz-brilla-es-campeona-mundial-jiu",
+   "titulo": "La boliviana Francielly Victoria Ruiz brilla y es campeona mundial de jiu-jitsu a sus 11 años",
+   "resumen": "Tiene 11 años, títulos mundiales en sus manos y un apodo que ya la identifica en el tatami, “La Brava”. Francielly Victoria Ruiz Lima atraviesa uno de los capítulos más emotivos de una carrera que recién comienza, pero que ya la puso en lo más alto del jiu-jitsu mundial, un deporte que forma parte del arte marcial japonés de combate cuerpo a cuerpo sin armas. Conquistó dos títulos: en Abu Dabi y Brasil.",
+   "fecha": "2026-12-27T14:11:52+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/un-hombre-disparo-dentro-de-un-centro-comercial-de-nueva-jersey-desato-panico-y-escapo-sin-dejar-heridos/",
    "titulo": "Un hombre disparó dentro de un centro comercial de Nueva Jersey: desató pánico y escapó sin dejar heridos",
    "resumen": "La Policía Estatal informó que el hecho ocurrió el sábado por la noche en el American Dream Mall de East Rutherford. Tres sospechosos huyeron y aún no hay detenidos por el caso",
    "fecha": "2026-12-27T14:10:50+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/sociales/20261227/jci-cochabamba-inicia-nueva-gestion-rumbo-sus-bodas-titanio",
+   "titulo": "JCI Cochabamba inicia una nueva gestión rumbo a sus Bodas de Titanio",
+   "resumen": "La Cámara Junior de Cochabamba (Junior Chamber International) celebró su solemne ceremonia de transmisión de mando el 19 de diciembre, en el salón de eventos La Mansión. Miguel Osvaldo Montenegro Turello transfirió la presidencia a Paulo Sergio Mendoza Tames, quien liderará la gestión 2027, año en que la institución conmemorará sus 70 años de fundación. La ceremonia incluyó la posesión de la nueva directiva, reafirmando el compromiso…",
+   "fecha": "2026-12-27T14:09:21+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/cultura-y-entretenimiento/34-videojuegos-marcaran-2027-vuelven-god-of-war-final-fantasy-kingdom-hearts_1798380406",
@@ -421,6 +554,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/tendencias/medio-ambiente/20261227/2026-representa-retroceso-efectiva-conservacion-biodiversidad",
+   "titulo": "2026 representa el retroceso hacia una efectiva conservación de la biodiversidad de Bolivia y la Meta 30×30",
+   "resumen": "El año 2026 representó el retroceso hacia una meta efectiva de conservación de la biodiversidad de Bolivia y la Meta 30×30, asumida por el Estado boliviano durante la 15.ª Conferencia de las Partes del Convenio sobre la Diversidad Biológica de la ONU (COP15), celebrada en Montreal, Canadá, en diciembre de 2022, para la conservación efectiva de al menos el 30% las áreas protegidas y ecosistemas estratégicos del país al 2030.",
+   "fecha": "2026-12-27T13:53:59+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/bolivia-tendra-11-feriados-2027-seis-permitiran-fines-semana-largos_1798379619",
    "titulo": "Bolivia tendrá 11 feriados en 2027: seis permitirán fines de semana largos",
    "resumen": "Año Nuevo, Carnaval, Viernes Santo y el Día de la Independencia serán algunas de las fechas que permitirán organizar descansos extendidos",
@@ -449,11 +589,32 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261227/ministerio-trabajo-da-giro-luego-90-anos-sello-obrero",
+   "titulo": "El Ministerio de Trabajo da un giro luego de 90 años con sello obrero",
+   "resumen": "El presidente Rodrigo Paz posesionó este mes al empresario Pablo Óscar Camacho García como ministro de Trabajo. Hasta ese momento, él dirigía la Oficina Técnica para el Fortalecimiento de la Empresa Pública (OFEP) y, en el sector privado, presidió la Cámara Nacional de Industrias (CNI) entre 2022 y 2025. Es el tercer titular de esta cartera en el Gobierno de Paz; su llegada ocurre 90 años después de la creación del Ministerio y 74 tras la…",
+   "fecha": "2026-12-27T13:42:42+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://erbol.com.bo/gente/tragedia-en-el-municipio-de-las-carreras-la-crecida-del-r%C3%ADo-arrastra-un-ni%C3%B1o-y-un-adulto-mayor",
    "titulo": "Tragedia en el municipio de Las Carreras: la crecida del río arrastra a un niño y a un adulto mayor",
    "resumen": "Iván Ramos - Periodismo que Cuenta Una intensa lluvia sorprendió el sábado al municipio de Las Carreras, en Chuquisaca, después de varios días de sequía. La repentina crecida del río Chico arrastró a un niño de dos años y medio que se encontraba con su familia en el lugar. Cerca de una hora después, un adulto mayor también fue sorprendido por la fuerza del agua cuando estaba en su vehículo, cercaal límite con Tarija. El Senamhi emitió una alerta…",
    "fecha": "2026-12-27T13:39:58+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261227/calor-extremo-lluvias-golpean-al-pais-paz-declaro-desastre-hay-13",
+   "titulo": "Calor extremo y lluvias golpean al país, La Paz declaró desastre y hay 13 fallecidos en Tarija",
+   "resumen": "Lluvias y calor extremo azotan varias regiones del país y los pronósticos del tiempo para los próximos días anuncian que esa situación puede empeorarse. La Gobernación de La Paz declaró estado de desastre en todo el departamento debido a la magnitud de las emergencias provocadas por las intensas lluvias, desbordes de ríos e inundaciones. Hasta ayer había nueve personas fallecidas y cerca de 2.000 familias damnificadas.",
+   "fecha": "2026-12-27T13:39:22+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261227/familias-personas-desaparecidas-trazan-camino-seguir",
+   "titulo": "Las familias de las personas desaparecidas trazan el camino a seguir",
+   "resumen": "Ayeshah Jammeh tenía 13 años cuando su padre fue desaparecido en Gambia, en 2005. Su tía fue la única familiar que se atrevió a preguntar dónde estaba. También fue desaparecida. A casi 7000 kilómetros de distancia, al otro lado del Atlántico, unos soldados mataron al padre de Martha Giraldo en Colombia en 2006. Al día siguiente, los medios de comunicación lo presentaron como un guerrillero dado de baja en combate. Era campesino. Ninguna de las…",
+   "fecha": "2026-12-27T13:36:52+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/miguelito-figura-cotoca-vivio-fiesta-solidaria_1798378428",
@@ -3352,167 +3513,6 @@
    "resumen": "Juana Cordero comparecerá el 27 de enero en un caso de identidades robadas y ayudas por la pandemia que ya tiene una culpable confesa",
    "fecha": "2026-12-25T15:53:02+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/luriacani-activa-el-recuento-de-los-danos-tras-el-rescate-de-los-26-mineros-la-prioridad-es-reponer-el-camino-y-la-electricidad-CC25729281",
-   "titulo": "Luriacani activa el recuento de los daños tras el rescate de los 26 mineros; la prioridad es reponer el camino y la electricidad",
-   "resumen": "El alcalde de Sorata, Eustaquio Huayta, expresó su confianza en que las instancias gubernamentales continúen brindando el apoyo necesario para atender la eme...",
-   "fecha": "2026-12-25T15:49:49.792232+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/monsenor-leigue-pide-celebrar-por-la-vida-y-no-por-lo-material-las-personas-que-estaban-en-la-mina-se-imaginan-esa-alegria-que-van-vivir-BC25729484",
-   "titulo": "Monseñor Leigue pide celebrar por la vida y no por lo material, “las personas que estaban en la mina, ¿se imaginan esa alegría que van vivir?”",
-   "resumen": "El arzobispo cruceño tomó como ejemplo el rescate de los mineros en Sorata, asegurando que ellos sin duda están agradecidos por poder estar con vida tras un ...",
-   "fecha": "2026-12-25T15:49:49.792232+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/maquinaria-opera-en-el-derrumbe-en-la-asunta-la-prioridad-es-recuperar-la-transitabilidad-dice-revilla-JC25729099",
-   "titulo": "Maquinaria opera en el derrumbe en La Asunta: “La prioridad es recuperar la transitabilidad”, dice Revilla",
-   "resumen": "El gobernador Luis Revilla explicó que las condiciones del terreno continúan siendo inestables debido a los constantes desprendimientos de material y al arra...",
-   "fecha": "2026-12-25T15:49:49.792232+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/dia-del-recalentado-las-familias-vuelven-a-disfrutar-sus-platos-favoritos-este-25-de-diciembre-LC25729332",
-   "titulo": "¡Día del Recalentado! Las familias vuelven a disfrutar sus platos favoritos este 25 de diciembre",
-   "resumen": "Picana, lechón al horno, pernil y pollo relleno son algunos de los platillos que se hacen sentir en esta jornada de recalentado",
-   "fecha": "2026-12-25T15:49:49.792232+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/anh-ordena-aumentar-despachos-combustibles-glp-fiestas-fin-ano_1798213648",
-   "titulo": "ANH ordena aumentar los despachos de combustibles y GLP para las fiestas de fin de año",
-   "resumen": "La estatal petrolera deberá reforzar la distribución y mantener reservas suficientes para cubrir la demanda de Navidad y Año Nuevo. La entidad reguladora anunció controles en los nueve departamentos.",
-   "fecha": "2026-12-25T15:47:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/estaba-preso-por-fraude-y-volvio-a-estafar-a-adultos-mayores-desde-su-celda-un-inmigrante-recibio-otros-54-meses-de-prision/",
-   "titulo": "Estaba preso por fraude y volvió a estafar a adultos mayores desde su celda: un inmigrante recibió otros 54 meses de prisión",
-   "resumen": "Sumit Kumar Singh admitió que utilizó un teléfono de contrabando para coordinar con cómplices una maniobra que incluyó a una mujer de 93 años, engañada para enviar un cheque de USD 45.000",
-   "fecha": "2026-12-25T15:47:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/mi-teleferico-amplia-su-presencia-internacional-con-la-operacion-del-transmicable-de-bogota-desde-el-29-de-diciembre/",
-   "titulo": "Mi Teleférico amplía su presencia internacional con la operación del TransMiCable de Bogotá desde el 29 de diciembre",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).– A partir del martes 29 de diciembre, TransMiCable de San Cristóbal, en Bogotá – Colombia, entrará en operación comercial bajo la responsabilidad de la sociedad Gran Américas Mi Teleférico San Cristóbal S.A.S., de la cual forma parte la empresa estatal de transporte por cable Mi Teleférico, marcando […] La entrada Mi Teleférico amplía su presencia internacional con la operación del TransMiCable de Bogotá…",
-   "fecha": "2026-12-25T15:44:52+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261225/lara-envia-felicitaciones-buenos-policias-nochebuena",
-   "titulo": "Lara envía felicitaciones a los buenos policías en Nochebuena",
-   "resumen": "El vicepresidente Edmand Lara Montaño envió un mensaje a través de sus redes sociales a los buenos policías de Bolivia y les agradeció por su servicio a favor de la población. En su mensaje resaltó: “En esta Nochebuena quiero expresar mi admiración, respeto y profundo agradecimiento a todos los buenos policías de Bolivia, hombres y mujeres que, con vocación de servicio, sacrifican incluso su propia vida para proteger a nuestra patria y a…",
-   "fecha": "2026-12-25T15:35:08+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1798212858",
-   "titulo": "Cara a cara",
-   "resumen": "Ese centralismo centenario recela de Santa Cruz y su protagonismo creciente en la esfera política nacional. Un protagonismo que trasciende a la figura del gobernador y se extiende a la presencia de ministros, legisladores y autoridades cruceñas con voz representativa",
-   "fecha": "2026-12-25T15:34:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tres-incendios-reportaron-santa-cruz-otro-paz-nochebuena_1798212431",
-   "titulo": "Tres incendios se reportaron en Santa Cruz y otro en La Paz en Nochebuena",
-   "resumen": "Los siniestros en la capital cruceña dejaron daños materiales, sin personas heridas. En el Plan Autopista paceño, una mujer resultó afectada y fue evacuada a un hospital.",
-   "fecha": "2026-12-25T15:27:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/sector-abra-de-las-brujas-del-tramo-santa-barbara-caranavi-quiquibey-permanece-intransitable-por-trabajos-de-limpieza/",
-   "titulo": "Sector Abra de las Brujas del tramo Santa Bárbara – Caranavi – Quiquibey permanece intransitable por trabajos de limpieza",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- La Administradora Boliviana de Carreteras (ABC) informó que hasta este viernes 25 de diciembre el tramo Santa Bárbara – Caranavi – Quiquibey, sector Abra de las Brujas, se encuentra intransitable debido a trabajos de limpieza. “Los trabajos se ejecutarán del 24 al 25 de diciembre, durante este […] La entrada Sector Abra de las Brujas del tramo Santa Bárbara – Caranavi – Quiquibey permanece intransitable…",
-   "fecha": "2026-12-25T15:26:09+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261225/despierta-hombre-leon-xiv-aboga-dignidad-paz-crisis-mundo",
-   "titulo": "“¡Despierta, hombre!”: León XIV aboga por la dignidad y la paz ante las crisis en el mundo",
-   "resumen": "En su mensaje por la fiesta de la Navidad, el papa León XIV exhortó a recuperar la humanidad, la plena dignidad y la responsabilidad frente a la oscuridad de la guerra que afligen a Ucrania, Gaza, Sudán y a tantos otros pueblos, frente a la violencia, la pobreza y el abandono de millones de personas en el mundo. Esta jornada, como es costumbre, el sumo pontífice recorrió en el papamóvil toda la Plaza de San Pedro, ocupada por una multitud de más…",
-   "fecha": "2026-12-25T15:22:59+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261225/alerta-naranja-amarilla-bolivia-senamhi-advierte-posibles-desbordes-rios",
-   "titulo": "Alerta naranja y amarilla en Bolivia: Senamhi advierte posibles desbordes de ríos",
-   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió un aviso de alerta naranja y otro de alerta amarilla por posibles desbordes de ríos en los nueve departamentos del país. De acuerdo con el reporte, el evento inicia este viernes 25 de diciembre de 2026 y se extiende hasta el lunes 4 de enero de 2027.",
-   "fecha": "2026-12-25T15:15:47+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/alerta-amarilla-bolivia-senamhi-advierte-posibles-desbordes-rios-9-departamentos/202612251110481000988.html",
-   "titulo": "Alerta naranja y amarilla en Bolivia por posibles desbordes de ríos hasta el 4 de enero",
-   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió un aviso de alerta naranja y otro de alerta amarilla por posibles desbordes de ríos en los nueve departamentos del país. De acuerdo con el reporte, el evento inicia este...",
-   "fecha": "2026-12-25T15:10:48+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/policia-recomienda-evitar-excesos-tomar-precauciones-fiestas/202612251106521000986.html",
-   "titulo": "Policía pide evitar excesos y reforzar las medidas de seguridad durante las fiestas de fin de año",
-   "resumen": "La Policía exhorta a la población a asumir medidas de prevención durante Navidad y Año Nuevo, como evitar conducir bajo influencia del alcohol, cuidar las pertenencias, proteger a los niños y prevenir accidentes por el uso de pirotecnia y conexiones eléctricas.",
-   "fecha": "2026-12-25T15:06:52+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/pacientes-vih-enfrentan-dificultades-acceder-medicamentos-tratamientos/202612251105361000985.html",
-   "titulo": "Pacientes con VIH enfrentan dificultades para acceder a medicamentos y tratamientos",
-   "resumen": "El director del IpDH, Edgar Valdez, alertó sobre problemas en el abastecimiento de antirretrovirales, entregas de medicamentos para periodos de 15 días y dificultades de acceso a los servicios de salud.",
-   "fecha": "2026-12-25T15:05:36+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/cantante-iciar-diaz-unio-bolivia-brasil_1798210667",
-   "titulo": "La cantante Iciar Díaz unió a Bolivia y Brasil",
-   "resumen": "La reconocida diseñadora Rosita Hurtado acompañó el proyecto con su colección Aire",
-   "fecha": "2026-12-25T14:57:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/mi-teleferico-garantiza-sus-operaciones-durante-las-fiestas-de-navidad-y-ano-nuevo/",
-   "titulo": "Mi Teleférico garantiza sus operaciones durante las fiestas de Navidad y Año Nuevo",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).– Con el propósito de garantizar la movilidad de la población paceña y alteña durante las celebraciones de Navidad y Año Nuevo, Mi Teleférico comunica que mantendrá sus operaciones comerciales este feriado 25 de diciembre de 2026 y el 1 de enero de 2027, mientras que las jornadas […] La entrada Mi Teleférico garantiza sus operaciones durante las fiestas de Navidad y Año Nuevo se publicó primero en ABI .",
-   "fecha": "2026-12-25T14:57:06+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/mufasa-el-puma-rescatado-en-octubre-ya-esta-bajo-custodia-en-el-bioparque-vesty-pakos-de-la-paz/",
-   "titulo": "Mufasa, el puma rescatado en octubre, ya está bajo custodia en el bioparque Vesty Pakos de La Paz",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- Mufasa, un puma macho de entre cuatro y cinco meses de edad, rescatado en octubre en el municipio de Concepción, en Santa Cruz, ya se encuentra en La Paz para su custodia en el Bioparque Municipal Vesty Pakos. De acuerdo con un reporte oficial, el traslado fue […] La entrada Mufasa, el puma rescatado en octubre, ya está bajo custodia en el bioparque Vesty Pakos de La Paz se publicó primero en ABI .",
-   "fecha": "2026-12-25T14:54:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/secuestro-video-amenazas-caso-dos-mujeres-rescatadas-tropico/202612251052281000983.html",
-   "titulo": "Secuestro, video y amenazas, el caso de dos mujeres rescatadas en el Trópico",
-   "resumen": "Las víctimas, de 29 y 24 años, denunciaron que fueron retenidas por la fuerza en el Trópico de Cochabamba. La Policía logró rescatarlas en menos de 24 horas y arrestó a un hombre con fines investigativos. Un video muestra a ambas de rodillas frente a bolsas con una sustancia controlada, mientras son obligadas a pesarla.",
-   "fecha": "2026-12-25T14:52:28+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/el-papa-reza-por-gaza-ucrania-y-sudan-en-su-bendicion-navidena-DC25728803",
-   "titulo": "El papa reza por Gaza, Ucrania y Sudán en su bendición navideña",
-   "resumen": "Luego de dos navidades sin festejos, en 2023 y 2024, debido a la guerra en la Franja de Gaza, las celebraciones se retomaron apenas el año pasado en Belén",
-   "fecha": "2026-12-25T14:51:38.618794+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/las-ciudades-de-el-alto-y-tarija-registraron-records-de-temperatura-alta-en-diciembre-JC25728634",
-   "titulo": "Las ciudades de El Alto y Tarija registraron récords de temperatura alta en diciembre",
-   "resumen": "Otras localidades de Oruro, Potosí, Cochabamba, Santa Cruz, Trinidad y Cobija también registraron temperaturas cercanas a sus valores históricos",
-   "fecha": "2026-12-25T14:51:38.618794+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/cae-la-demanda-de-pasajes-en-la-bimodal-en-navidad-y-las-rutas-estan-expeditas-en-santa-cruz-BC25728786",
-   "titulo": "Cae la demanda de pasajes en la Bimodal en Navidad y las rutas están expeditas en Santa Cruz",
-   "resumen": "Tras la alta demanda del jueves, este feriado bajó el movimiento de viajeros en la Terminal Bimodal, donde se ofertan pasajes a Cochabamba desde Bs 150 y a L...",
-   "fecha": "2026-12-25T14:51:38.618794+00:00",
-   "medio": "Unitel"
   }
  ]
 }
