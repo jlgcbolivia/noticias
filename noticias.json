@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T15:40:44.086260+00:00",
+ "actualizado": "2026-12-27T16:44:03.922967+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,146 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/incendio-en-un-edificio-del-centro-cruceno-provoca-el-colapso-del-techo-GF25750042",
+   "titulo": "Incendio en un edificio del centro cruceño provoca el colapso del techo",
+   "resumen": "El fuego se registró en un inmueble de la calle Boquerón. Bomberos de la Policía y voluntarios controlaron las llamas mientras se investigan las causas del s...",
+   "fecha": "2026-12-27T16:44:03.922967+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/si-la-familia-esta-en-peligro-tambien-peligra-la-sociedad-monsenor-gualberti-llama-a-priorizar-a-la-familia-NF25750580",
+   "titulo": "“Si la familia está en peligro, también peligra la sociedad”: Monseñor Gualberti llama a priorizar a la familia",
+   "resumen": "El Arzobispo Emérito de Santa Cruz, advirtió que “si la familia está en peligro, también peligra la sociedad” y recordó que las autoridades tienen la respons...",
+   "fecha": "2026-12-27T16:44:03.922967+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/bolivia-tendra-11-feriados-para-el-2027-cuando-seran-MF25750792",
+   "titulo": "Bolivia tendrá 11 feriados para el 2027: ¿Cuándo serán?",
+   "resumen": "De los 11 feriados nacionales del calendario habitual, seis caerán en viernes o lunes. Carnaval ofrecerá el descanso más extenso, con cuatro días",
+   "fecha": "2026-12-27T16:44:03.922967+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/es-totalmente-injusto-dice-psiquiatra-condenada-por-muerte-de-diego-maradona-MF25750837",
+   "titulo": "“Es totalmente injusto”, dice psiquiatra condenada por muerte de Diego Maradona",
+   "resumen": "La psiquiatra Agustina Cosachov cuestionó la sentencia que la condenó a nueve años de prisión por la muerte de Diego Maradona y advirtió de las posibles consecuencias para ejercer la medicina en Argentina, en una publicación el sábado en su cuenta de Instagram. “Este fallo es totalmente injusto. Me ...",
+   "fecha": "2026-12-27T16:44:03.922967+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eju.tv/2026/12/lluvias-provocan-riadas-inundaciones-y-deslizamiento-en-cinco-departamentos-del-pais/",
+   "titulo": "Lluvias provocan riadas, inundaciones y deslizamiento en cinco departamentos del país",
+   "resumen": "",
+   "fecha": "2026-12-27T16:43:00+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/searpi-reporta-rebalses-de-rios-en-comarapa-y-los-negros-y-mantiene-alerta-por-crecidas-en-yapacani-y-camiri/",
+   "titulo": "Searpi reporta rebalses de ríos en Comarapa y Los Negros y mantiene alerta por crecidas en Yapacaní y Camiri",
+   "resumen": "",
+   "fecha": "2026-12-27T16:42:45+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/analistas-hay-que-profesionalizar-la-cancilleria/",
+   "titulo": "Analistas: ‘Hay que profesionalizar la Cancillería’",
+   "resumen": "",
+   "fecha": "2026-12-27T16:42:21+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/alp-no-garantiza-transparencia-en-eleccion-de-nuevo-fiscal-general/",
+   "titulo": "ALP no garantiza transparencia en elección de nuevo fiscal general",
+   "resumen": "",
+   "fecha": "2026-12-27T16:42:16+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/regreso-sonado-joao-pedro-marca-tres-goles-devuelve-chelsea-pelea-europea_1798389405",
+   "titulo": "Un regreso soñado: Joao Pedro marca tres goles y devuelve al Chelsea a la pelea europea",
+   "resumen": "El delantero brasileño regresó a la titularidad después de casi tres meses de ausencia y respondió con un triplete en la goleada 3-0 del Chelsea sobre el Coventry. Sin embargo, encendió las alarmas al retirarse con molestias físicas. El equipo de Xabi Alonso volvió al triunfo y quedó a dos puntos de la zona europea.",
+   "fecha": "2026-12-27T16:36:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/felcn-secuestra-mas-de-220-paquetes-con-droga-en-operativos-en-cochabamba-santa-cruz-y-potosi/",
+   "titulo": "FELCN secuestra más de 220 paquetes con droga en operativos en Cochabamba, Santa Cruz y Potosí",
+   "resumen": "Cochabamba, 27 de diciembre de 2026 (ABI).- La Fuerza Especial de Lucha Contra el Narcotráfico (FELCN) informó este domingo sobre el secuestro de más de 220 paquetes con marihuana en distintos operativos realizados en los departamentos de Cochabamba, Santa Cruz y Potosí. En Cochabamba, durante un control vehicular, efectivos de UMOPAR Locotal identificaron a una […] La entrada FELCN secuestra más de 220 paquetes con droga en operativos en…",
+   "fecha": "2026-12-27T16:36:31+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/bolivia-establece-requisitos-y-metas-de-gestion-para-la-designacion-de-embajadores/",
+   "titulo": "Bolivia establece requisitos y metas de gestión para la designación de embajadores",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Bolivia avanza hacia una nueva etapa de su política exterior con la implementación de requisitos de competencia, lineamientos institucionales y metas de gestión que deberán cumplir los embajadores designados para representar al país en el exterior, informó el ministro de la Presidencia, Fernando Aramayo Carrasco. La autoridad […] La entrada Bolivia establece requisitos y metas de gestión para la…",
+   "fecha": "2026-12-27T16:21:46+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/denuncias-delitos-propiedad-suben-289-bolivia-superan-17400/202612271213071001056.html",
+   "titulo": "Las denuncias por delitos contra la propiedad suben 2,89% en Bolivia y superan las 17 mil",
+   "resumen": "Entre enero y septiembre de 2026 se registraron 17.437 denuncias por delitos contra la propiedad, frente a las 16.947 reportadas en el mismo periodo de 2025. El robo concentra la mayor cantidad de casos, mientras que Santa Cruz y Cochabamba encabezan los registros a nivel nacional.",
+   "fecha": "2026-12-27T16:13:07+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/umopar-secuestra-20-paquetes-marihuana-aprehende-persona-san-matias/202612271209441001089.html",
+   "titulo": "Umopar secuestra 20 paquetes con marihuana y aprehende a una persona en San Matías",
+   "resumen": "En la requisa del motorizado, los efectivos encontraron 20 paquetes que contenían una hierba verduzca que, sometida a una prueba de campo, dio positivo para marihuana.",
+   "fecha": "2026-12-27T16:09:44+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/lluvias-provocan-riadas-inundaciones-deslizamiento-cinco-departamentos-pais/202612271204511001087.html",
+   "titulo": "Lluvias provocan riadas, inundaciones y deslizamiento en cinco departamentos del país",
+   "resumen": "En Cochabamba, la caída de una mazamorra en el sector de El Sillar, a la altura del puente Antahuanca, interrumpió la circulación vehicular en la carretera nueva que conecta con Santa Cruz.",
+   "fecha": "2026-12-27T16:04:51+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/una-nueva-ley-exige-respiradores-especializados-para-los-bomberos-forestales-tras-decadas-de-exposicion-sin-limites-legales-al-humo-cancerigeno/",
+   "titulo": "Una nueva ley exige respiradores especializados para los bomberos forestales: tras décadas de exposición sin límites legales al humo cancerígeno",
+   "resumen": "La legislación bipartidista incluye a los contratistas indocumentados y fija un plazo de un año para establecer los primeros estándares federales de salud en la línea de fuego",
+   "fecha": "2026-12-27T16:00:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/27/un-repartidor-de-21-anos-fue-baleado-en-un-aparente-intento-de-robo-en-manhattan/",
+   "titulo": "Un repartidor de 21 años fue baleado en un aparente intento de robo en Manhattan",
+   "resumen": "La víctima, que entregaba productos para una juguería de Hudson Heights, fue atacada en el abdomen por dos hombres el sábado y permanece hospitalizada en estado estable",
+   "fecha": "2026-12-27T15:59:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/derrumbes-sillar-cortan-carretera-cochabamba-danta-cruz/202612271158431001085.html",
+   "titulo": "Derrumbes en El Sillar cortan la carretera Cochabamba – Santa Cruz",
+   "resumen": "Las autoridades recomiendan a transportistas, pasajeros y usuarios de la vía tomar previsiones, evitar aproximarse al lugar y mantenerse atentos a los comunicados oficiales sobre la rehabilitación del tránsito.",
+   "fecha": "2026-12-27T15:58:43+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/poblaciones-larecaja-estan-aisladas-deslizamientos-mazamorras_1798386978",
+   "titulo": "Poblaciones de Larecaja están aisladas por deslizamientos y mazamorras",
+   "resumen": "La Gobernación de La Paz declaró “estado de desastre” por la magnitud de las afectaciones provocadas por el fenómeno del Súper Niño que golpea a tres provincias del norte de La Paz",
+   "fecha": "2026-12-27T15:56:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/impacto-aves-obliga-boa-suspender-ajustar-vuelos_1798386820",
+   "titulo": "Impacto de aves obliga a BoA a suspender y ajustar sus vuelos",
+   "resumen": "El vuelo OB600 cubría la ruta Cochabamba-La Paz. La aerolínea informó que no hubo pasajeros ni tripulantes afectados y que la aeronave será sometida a inspecciones técnicas",
+   "fecha": "2026-12-27T15:53:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/paraguay-refuerza-diques-vertedero-evitar-contaminacion-rio-crecido-nino_1798386656",
+   "titulo": "Paraguay refuerza diques de vertedero para evitar contaminación de río crecido por El Niño",
+   "resumen": "Los trabajos se centraban en elevar el muro que protege la laguna de lixiviados, un líquido oscuro y de olor fuerte que resulta de la basura en descomposición, y que podría provocar contaminar el río si llegara a filtrarse.",
+   "fecha": "2026-12-27T15:51:01+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/chuquisaca-riada-en-las-carreras-deja-un-adulto-fallecido-y-un-nino-desaparecido-BE25749293",
    "titulo": "Chuquisaca: Riada en Las Carreras deja un adulto fallecido y un niño desaparecido",
@@ -264,6 +404,13 @@
    "titulo": "Con Miguelito como figura, Cotoca vivió una fiesta solidaria",
    "resumen": "El futbolista del Santos de Brasil y de la selección boliviana fue la principal atracción del encuentro solidario ‘Un gol por una sonrisa’, que reunió a varias figuras del fútbol nacional y permitió recolectar juguetes para niños.",
    "fecha": "2026-12-27T13:33:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/nacional-potosi-apuesta-continuidad-seis-jugadores_1798378246",
+   "titulo": "Nacional Potosí apuesta por la continuidad de seis jugadores",
+   "resumen": "El conjunto de la Villa Imperial continúa definiendo su plantel para la próxima temporada. Mirko Tomianovic, Kevin Bailaba, Elder Arauz, José Orellana, Luis Pavia y Óscar Baldomar llegaron a un acuerdo para continuar en el club.",
+   "fecha": "2026-12-27T13:30:46+00:00",
    "medio": "El Deber"
   },
   {
@@ -3366,153 +3513,6 @@
    "resumen": "Entre tradiciones, la ilusión de sus hijas y la gratitud a Dios, ellos disfrutan en familia",
    "fecha": "2026-12-25T14:28:58+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/un-segundo-juez-freno-la-regla-que-quitaria-la-ayuda-de-vivienda-a-familias-con-estatus-migratorio-mixto/",
-   "titulo": "Un segundo juez frenó la regla que quitaría la ayuda de vivienda a familias con estatus migratorio mixto",
-   "resumen": "La orden de Los Ángeles vale solo en su distrito y se suma al bloqueo nacional de Boston. HUD apelará y calcula que la medida alcanzaría a casi 80.000 personas",
-   "fecha": "2026-12-25T14:27:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/bolivia-pone-bosques-mercado-internacional-creditos-carbono_1798208579",
-   "titulo": "Bolivia pone sus bosques en el mercado internacional de créditos de carbono",
-   "resumen": "La Ley 1818 habilita la comercialización de créditos de carbono y otros mecanismos de financiamiento ambiental. El Gobierno apunta a atraer recursos internacionales y destaca el potencial de los territorios indígenas, aunque todavía no tiene una estimación de los ingresos que podría recibir el país",
-   "fecha": "2026-12-25T14:22:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/parrilleros-canchas-y-parqueos-la-alcaldia-de-la-paz-incrementa-las-tarifas-de-parques-hasta-en-250/",
-   "titulo": "Parrilleros, canchas y parqueos: la Alcaldía de La Paz incrementa las tarifas de parques hasta en 250%",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI). – El concejal de La Paz Fernando Ruiz denunció un incremento de los precios de distintos servicios en parques municipales durante la gestión del alcalde César Dockweiler y anunció que investigará si los nuevos cobros cuentan con respaldo legal y estudios técnicos. Entre los casos observados están […] La entrada Parrilleros, canchas y parqueos: la Alcaldía de La Paz incrementa las tarifas de parques hasta en…",
-   "fecha": "2026-12-25T14:18:26+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/china-avisa-trump-de-que-habr%C3%A1-graves-represalias-si-restringe-la-exportaci%C3%B3n-de-chips",
-   "titulo": "China avisa a Trump de que habrá graves represalias si restringe la exportación de chips avanzados de IA",
-   "resumen": "EUROPA PRESS El Gobierno chino ha avisado de que tomará represalias inmediatas si el presidente de Estados Unidos, Donald Trump, decide promulgar finalmente la restricción a las exportaciones de chips avanzados de Inteligencia Artificial en lo que representaría, por encima de todo, una \"desviación del importante consenso\" acordado con su homólogo chino, Xi Jinping, en la pasada cumbre de Shenzhen.",
-   "fecha": "2026-12-25T14:17:17+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusan-al-fundador-de-un-centro-de-recuperacion-de-adicciones-de-usar-usd-25000-de-la-organizacion-para-viajes-y-compras/",
-   "titulo": "Acusan al fundador de un centro de recuperación de adicciones de usar USD 25.000 de la organización para viajes y compras",
-   "resumen": "Las autoridades de Florida investigan una serie de operaciones financieras que habrían beneficiado al exdirector de la entidad",
-   "fecha": "2026-12-25T14:10:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/canoas-puentes-madera-barrios-anegados-paraguay-resisten-quedar-aislados_1798207678",
-   "titulo": "Con canoas y puentes de madera, barrios anegados en Paraguay se resisten a quedar aislados",
-   "resumen": "Mientras en el resto del mundo millones de familias celebran la Navidad, en estas casas estrechas y coloridas la preocupación crece a medida que el caudal del río suma centímetros a su cauce, que se estima alcance en los próximos días los 9,50 metros, por encima del récord histórico de 9,01 metros que marcó en 1983 y volvió a alcanzar este 2026, ya varios por encima de la cota de peligro para esta ciudad ribereña.",
-   "fecha": "2026-12-25T14:08:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/alerta-naranja-y-amarilla-en-bolivia-senamhi-advierte-posibles-desbordes-de-rios-del-25-de-diciembre-al-4-de-enero/",
-   "titulo": "Alerta naranja y amarilla en Bolivia: Senamhi advierte posibles desbordes de ríos del 25 de diciembre al 4 de enero",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió un aviso de alerta naranja y otro de alerta amarilla por posibles desbordes de ríos en los nueve departamentos del país. De acuerdo con el reporte, el evento inicia este viernes 25 de diciembre de 2026 y se […] La entrada Alerta naranja y amarilla en Bolivia: Senamhi advierte posibles desbordes de ríos del 25 de diciembre al 4 de enero se…",
-   "fecha": "2026-12-25T14:07:55+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/chester-superpollo-cuyo-origen-esta-rodeado-misterio-conquisto-navidad-brasil_1798207162",
-   "titulo": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
-   "resumen": "Su nombre es Chester y a pesar de las décadas que lleva en el mercado brasileño y su arrollador éxito cada Navidad, esta ave sigue envuelta en un halo de misterio.",
-   "fecha": "2026-12-25T13:59:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/en-el-feriado-de-navidad-el-dolar-oficial-se-cotiza-en-bs-1168-AC25728549",
-   "titulo": "En el feriado de Navidad, el dólar oficial se cotiza en Bs 11,68",
-   "resumen": "La divisa estadounidense había registrado una tendencia a la baja hasta el miércoles, cuando se situó en Bs 11,67, pero le jueves subió un centavo.",
-   "fecha": "2026-12-25T13:57:19.185988+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/tormenta-invernal-causa-retrasos-de-vuelos-y-accidentes-en-eeuu-en-plena-navidad-PC25728575",
-   "titulo": "Tormenta invernal causa retrasos de vuelos y accidentes en EEUU en plena Navidad",
-   "resumen": "Hay un riesgo moderado de lluvias excesivas, de nivel 3 en una escala de 4, en una parte del noreste del país, donde las autoridades advirtieron de la posibi...",
-   "fecha": "2026-12-25T13:57:19.185988+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/25/un-funcionario-de-nueva-york-advirtio-que-lo-peor-esta-por-venir-tras-ciberataques-con-ia-a-hospitales-y-jubilados/",
-   "titulo": "Un funcionario de Nueva York advirtió que \"lo peor está por venir\" tras ciberataques con IA a hospitales y jubilados",
-   "resumen": "Una biblioteca estuvo casi tres semanas sin sistemas y los datos médicos de unos 4.000 jubilados quedaron expuestos, según el contralor Mark Levine, que pide reforzar las defensas",
-   "fecha": "2026-12-25T13:43:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/vaca-muerta-cierra-2026-cuadruple-record-apuntala-perfil-petrolero-argentina_1798206160",
-   "titulo": "Vaca Muerta cierra un 2026 de cuádruple récord y apuntala el perfil petrolero de Argentina",
-   "resumen": "Según fuentes del Gobierno de Neuquén consultadas por EFE, este año las inversiones de las petroleras alcanzaron un récord de 12.469 millones de dólares, un 16,5 % más que en 2025.",
-   "fecha": "2026-12-25T13:42:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/los-cdc-extienden-hasta-marzo-de-2027-la-declaracion-sanitaria-para-viajeros-que-hayan-estado-en-la-republica-democratica-del-congo/",
-   "titulo": "Los CDC extienden hasta marzo de 2027 la declaración sanitaria para viajeros que hayan estado en la República Democrática del Congo",
-   "resumen": "Los pasajeros tendrán prohibido tomar un avión desde la salida del país africano hasta completar 21 días, el período máximo de incubación de la enfermedad causada por el virus del Ébola",
-   "fecha": "2026-12-25T13:42:44+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/lula-senala-costo-vida-inseguridad-grandes-retos-proximo-mandato_1798205359",
-   "titulo": "Lula señala el costo de vida y la inseguridad como los grandes retos de su próximo mandato",
-   "resumen": "Lula iniciará el próximo 5 de enero su cuarto mandato no consecutivo tras protagonizar una histórica remontada en la segunda vuelta de los comicios de octubre ante el senador Flávio Bolsonaro, hijo del expresidente Jair Bolsonaro.",
-   "fecha": "2026-12-25T13:29:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/primera-dama-gestiona-ayuda-humanitaria-familias-afectadas-riadas-norte-paz_1798204873",
-   "titulo": "Primera Dama gestiona ayuda humanitaria para familias afectadas por las riadas en el norte de La Paz",
-   "resumen": "El Despacho de Gestión Social coordina el envío de asistencia para atender las necesidades urgentes de los damnificados. La emergencia afectó a cinco municipios y dejó más de 700 familias damnificadas, según reportes oficiales.",
-   "fecha": "2026-12-25T13:21:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/la-paz-nueve-museos-municipales-cerraran-temporalmente-sus-puertas-hasta-el-2-de-enero/",
-   "titulo": "La Paz: Nueve museos municipales cerrarán temporalmente sus puertas hasta el 2 de enero",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI). – La Secretaría Municipal de Ciudad Cultural, Turismo de Altura y Economía Naranja del Gobierno Autónomo Municipal de La Paz (GAMLP) informó que nueve museos cerrarán de manera temporal sus puertas desde este sábado 26 de diciembre hasta el 2 de enero de 2027 por trabajos de […] La entrada La Paz: Nueve museos municipales cerrarán temporalmente sus puertas hasta el 2 de enero se publicó primero en ABI .",
-   "fecha": "2026-12-25T13:20:16+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/arrestan-a-un-exmaestro-de-una-escuela-charter-de-miami-dade-por-agredir-sexualmente-a-una-alumna-de-11-anos/",
-   "titulo": "Arrestan a un exmaestro de una escuela chárter de Miami-Dade por agredir sexualmente a una alumna de 11 años",
-   "resumen": "Los detectives creen que habría otras víctimas del exprofesor, que hoy trabaja como mesero y quedó detenido sin fianza, a casi tres años de los hechos",
-   "fecha": "2026-12-25T13:18:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/futbol-recupera-boxing-day_1798204296",
-   "titulo": "El fútbol recupera el 'boxing day'",
-   "resumen": "La Premier League recupera el tradicional Boxing Day con una jornada especial este 26 de diciembre, en plena Navidad. El Arsenal defenderá el liderato y el Manchester United afrontará la fecha como colista.",
-   "fecha": "2026-12-25T13:11:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/paz-sujetos-ingresan-casa-fuerza-roban-us-20000-bs-60000/202612250902291000982.html",
-   "titulo": "La Paz: Sujetos ingresan a una casa por la fuerza y roban $us 20.000 y Bs 60.000",
-   "resumen": "Al menos cuatro sujetos ingresaron a un domicilio de la zona Buenos Aires, de la ciudad de La Paz y sustrajeron $us 20.000 y Bs 60.000 tras reducir a los dueños. De acuerdo al informe de Jorge Sologuren, jefe de la Fuerza Especial de...",
-   "fecha": "2026-12-25T13:02:29+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/el-chuntunqui-la-memoria-que-chuquisaca-baila-cada-navidad-y-quiere-compartir-con-el-mundo/",
-   "titulo": "El Chuntunqui, la memoria que Chuquisaca baila cada Navidad y quiere compartir con el mundo",
-   "resumen": "Sucre, 25 de diciembre de 2026 (ABI).– En las provincias chuquisaqueñas, la Navidad tiene el sonido de los charangos, las quenas y los villancicos, pero también el recuerdo de los abuelos que enseñaron los primeros pasos. De Tarabuco a Villa Serrano, pasando por Zudáñez, Alcalá, Sopachuy y Tarvita, esta tradición reúne distintas formas de celebrar […] La entrada El Chuntunqui, la memoria que Chuquisaca baila cada Navidad y quiere compartir con…",
-   "fecha": "2026-12-25T13:00:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/una-mujer-de-florida-fue-acusada-por-la-muerte-de-su-bebe-de-16-meses-con-fentanilo/",
-   "titulo": "Una mujer de Florida fue acusada por la muerte de su bebé de 16 meses con fentanilo",
-   "resumen": "El sheriff del condado de Nassau afirmó que la dosis en la sangre de la niña alcanzaba para matar a seis adultos; el padre no enfrenta ese cargo",
-   "fecha": "2026-12-25T12:51:21+00:00",
-   "medio": "Infobae"
   }
  ]
 }
