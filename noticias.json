@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T10:59:46.776386+00:00",
+ "actualizado": "2026-12-28T11:54:06.543450+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/quiero-para-navidad-un-pato-real-encuentran-carta-de-una-de-las-ninas-fallecidas-por-el-deslizamiento-en-camiri-KG25765708",
+   "titulo": "“Quiero para Navidad un pato real”: encuentran carta de una de las niñas fallecidas por el deslizamiento en Camiri",
+   "resumen": "Fue la abuela de las pequeñas quien reveló la imagen del papel en el que una de las víctimas expresaba sus deseos. Un día después, la niña y su familia fuero...",
+   "fecha": "2026-12-28T11:54:06.543450+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/esta-muy-dolido-padre-de-los-tres-ninos-fallecidos-en-camiri-llego-este-lunes-para-darles-el-ultimo-adios-CG25765520",
+   "titulo": "“Está muy dolido”: padre de los tres niños fallecidos en Camiri llegó este lunes para darles el último adiós",
+   "resumen": "María Fernando Delgado y sus tres hijos fallecieron el sábado tras una mazamorra que derrumbó su vivienda",
+   "fecha": "2026-12-28T11:54:06.543450+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/a-dos-dias-de-la-mazamorra-en-camiri-que-dejo-cuatro-fallecidos-vecinos-temen-nuevos-deslizamientos-GG25764507",
+   "titulo": "A dos días de la mazamorra en Camiri, que dejó cuatro fallecidos, vecinos temen nuevos deslizamientos",
+   "resumen": "Un deslizamiento de tierra, piedras y residuos provocados por las lluvias de la noche del sábado sepultó una vivienda en el municipio de Camiri, causando la ...",
+   "fecha": "2026-12-28T11:54:06.543450+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/mujer-de-la-tercera-edad-fallece-tras-ser-atropellada-cuando-cruzaba-la-calle-el-conductor-huyo-AG25765173",
+   "titulo": "Mujer de la tercera edad fallece tras ser atropellada cuando cruzaba la calle; el conductor huyó",
+   "resumen": "El accidente se suscitó en la zona del primero anillo de la capital cruceña, donde una cámara muestra como el responsable del hecho esquiva a la víctima para...",
+   "fecha": "2026-12-28T11:54:06.543450+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/como-estara-el-clima-en-santa-cruz-para-los-ultimos-dias-del-ano-NG25764687",
+   "titulo": "¿Cómo estará el clima en Santa Cruz para los últimos días del año?",
+   "resumen": "Según el reporte del Servicio Nacional de Meteorología e Hidrología (Senamhi), para los próximos días se presentarán climas estables entre los 33 y 36 grados",
+   "fecha": "2026-12-28T11:54:06.543450+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-difunde-imagenes-del-armamento-cubano-tras-los-ataques-en-la-habana-IG25764941",
+   "titulo": "EEUU difunde imágenes del armamento cubano tras los ataques en La Habana",
+   "resumen": "El ministerio cubano de Comunicaciones denunció en la red X que el ataque “viola el derecho internacional” y exige “respeto a la soberanía cubana”",
+   "fecha": "2026-12-28T11:54:06.543450+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/atencion-primaria-salud-que-es-importante-formar-medicos-capaces-responder-necesidades-poblacion/202612280747021001105.html",
+   "titulo": "Atención primaria en salud: por qué es importante formar médicos capaces de responder a las necesidades de la población",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} La Organización Mundial de la Salud (OMS) reconoce la atención primaria como la base para responder a la mayoría de las necesidades sanitarias de las personas y coordinar su recorrido por el sistema de salud.",
+   "fecha": "2026-12-28T11:47:02+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/trump-asegura-gobierno-cuba-esta-dispuesto-hablar_1798458305",
+   "titulo": "Trump asegura que el Gobierno de Cuba está \"dispuesto a hablar\"",
+   "resumen": "El mandatario estadounidense afirmó que La Habana estaría abierta a negociar tras la ofensiva militar y descartó, por ahora, que Washington busque nuevos ataques contra la isla.",
+   "fecha": "2026-12-28T11:45:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/trump-asegura-que-eeuu-mantiene-conversaciones-con-cuba-tras-los-bombardeos",
+   "titulo": "Trump asegura que EEUU mantiene conversaciones con Cuba tras los bombardeos",
+   "resumen": "EUROPA PRESS El presidente de Estados Unidos, Donald Trump, ha asegurado este lunes que su secretario de Estado, Marco Rubio, está sumido en conversaciones con las autoridades de Cuba tras los bombardeos ejecutados por Washington contra La Habana, sobre los que por ahora no hay confirmación sobre víctimas o daños.",
+   "fecha": "2026-12-28T11:36:41+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/cuba-confirma-herido-ataque-estados-unidos_1798457346",
+   "titulo": "Cuba confirma un herido tras el ataque de Estados Unidos",
+   "resumen": "El presidente Miguel Díaz-Canel informó que el ataque estadounidense dejó una persona herida y provocó un incendio que fue controlado por los bomberos",
+   "fecha": "2026-12-28T11:29:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/presidente-cuba-sostiene-pais-esta-dispuesto-combate-listo-repeler-agresion_1798456981",
+   "titulo": "El presidente de Cuba sostiene que el país está dispuesto al combate y listo para repeler una \"agresión\"",
+   "resumen": "Tras el ataque de Estados Unidos a instalaciones militares en La Habana, el Gobierno cubano calificó la operación como una “agresión injustificada” y una violación del Derecho Internacional, mientras Donald Trump defendió la intervención militar.",
+   "fecha": "2026-12-28T11:23:01+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/lluvias-enlutan-a-la-paz-y-chuquisaca-hallan-sin-vida-a-un-adulto-mayor-y-buscan-a-un-nino-y-una-joven-arrastrados-por-un-rio-JF25759365",
    "titulo": "Lluvias enlutan a La Paz y Chuquisaca: hallan sin vida a un adulto mayor y buscan a un niño y una joven arrastrados por un río",
@@ -36,6 +113,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/grito-cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla_1798455298",
+   "titulo": "Al grito de \"¡Cuba libre!\", el exilio cubano celebra en Miami el ataque de Trump a la isla",
+   "resumen": "Crónica. Cientos de cubanos salieron a las calles de Miami para celebrar el anuncio de la operación militar de EEUU contra la isla y expresar su esperanza de un cambio político.",
+   "fecha": "2026-12-28T10:56:10+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/cuba-califica-ataque-eeuu-acto-agresion-injustificado-ilegal_1798454596",
    "titulo": "Cuba califica el ataque de EEUU como \"un acto de agresión injustificado\" e ilegal",
    "resumen": "La Cancillería cubana calificó la intervención militar como una violación a la Carta de las Naciones Unidas y aseguró que la isla no representa una amenaza para Washington.",
@@ -55,6 +139,20 @@
    "resumen": "Banderas, cacerolazos y gritos de libertad frente al Versailles, el restaurante ícono de la comunidad cubana, después de que fuerzas estadounidenses atacaran instalaciones militares en el puerto habanero",
    "fecha": "2026-12-28T10:39:31+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/03/31/desde-la-antartida-hasta-el-sahara-el-ranking-de-los-10-desiertos-mas-grandes-del-mundo-sorprende-por-su-diversidad/",
+   "titulo": "Desde la Antártida hasta el Sahara: el ranking de los 10 desiertos más grandes del mundo sorprende por su diversidad",
+   "resumen": "El análisis de estos ecosistemas muestra una sorprendente diversidad de ambientes donde la aridez predomina, abarcando tanto superficies cubiertas de hielo como extensiones de arena en diferentes rincones del planeta",
+   "fecha": "2026-12-28T10:34:14+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/esta-agresion-viola-derecho-internacional-gobierno-cuba-condena-ataque-estados-unidos-isla_1798453193",
+   "titulo": "\"Esta agresión vulnera el derecho internacional\": el gobierno de Cuba condena el ataque de Estados Unidos contra la isla",
+   "resumen": "\"Exigimos respeto a la soberanía cubana. Esta agresión viola el derecho internacional\", ese mensaje, publicado en la red social X por el Ministerio de Comunicaciones de Cuba, es la primera reacción del gobierno de la isla al ataque de Estados Unidos contra La Habana.",
+   "fecha": "2026-12-28T10:19:53+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/mundo/estados-unidos-lanzo-una-operacion-en-la-habana-contra-objetivos-militares-del-regimen-cubano-EG25763986",
@@ -104,6 +202,13 @@
    "resumen": "La reforma del principal fondo federal de cuidado infantil no contempla financiación adicional, lo que obligaría a redistribuir recursos que hoy sostienen a casi un millón de familias",
    "fecha": "2026-12-28T09:59:17+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/cuba-casi-70-anos-intentos-estadounidenses-derrocar-regimen_1798451836",
+   "titulo": "Cuba: casi 70 años de intentos estadounidenses por derrocar al régimen",
+   "resumen": "¿Cómo deshacerse del régimen cubano? Esta pregunta ha obsesionado a Washington desde 1959, cuando Fidel Castro y sus revolucionarios comunistas derrocaron al presidente Fulgencio Batista, aliado de Estados Unidos.",
+   "fecha": "2026-12-28T09:57:16+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/eeuu-ataca-puerto-habana-trump-advierte-ofensiva-mayor_1798451340",
@@ -197,6 +302,27 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/28/eisenkot-ordeno-crear-un-equipo-interministerial-contra-la-violencia-tras-los-disturbios-en-las-protestas-contra-su-gobierno-en-israel/",
+   "titulo": "Eisenkot ordenó crear un equipo interministerial contra la violencia tras los disturbios en las protestas contra su gobierno en Israel",
+   "resumen": "El primer ministro israelí dispuso que el grupo de trabajo quede bajo la dirección del viceprimer ministro Yoram Cohen, según un comunicado de su oficina difundido el domingo por la noche, después de una reunión del Consejo de Seguridad Nacional",
+   "fecha": "2026-12-28T05:46:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/28/la-ex-primera-ministra-de-bangladesh-sheikh-hasina-desafia-la-condena-a-muerte-y-prepara-su-regreso-al-pais-tras-el-exilio-en-india/",
+   "titulo": "La ex primera ministra de Bangladesh Sheikh Hasina desafía la condena a muerte y prepara su regreso al país tras el exilio en India",
+   "resumen": "El posible retorno, previsto a través del paso fronterizo entre Petrapole, en territorio indio, y Benapole, en Bangladesh, provocó un refuerzo de la seguridad en ambos lados de la frontera",
+   "fecha": "2026-12-28T04:57:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/28/singapur-acuso-a-megaspeed-por-dos-delitos-financieros-en-una-investigacion-sobre-el-contrabando-de-chips-de-nvidia-al-regimen-chino/",
+   "titulo": "Singapur acusó a Megaspeed por dos delitos financieros en una investigación sobre el contrabando de chips de Nvidia al régimen chino",
+   "resumen": "Según los documentos judiciales consultados por Reuters, la fiscalía sostiene que entre enero y mayo de 2024 la empresa conspiró con Aperia International para transferir servidores adquiridos de manera ilegal",
+   "fecha": "2026-12-28T04:31:12+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://erbol.com.bo/opinion/la-autoxxxxxxx-xxxxxx-contra-la-demoxxxxxx-y-el-xxxxxxx-la-informaci%C3%B3n",
    "titulo": "La (auto)xxxxxxx xxxxxx contra la demoxxxxxx y el xxxxxxx a la información",
    "resumen": "Adalid Contreras Baspineiro[1] El fallo contra la Agencia de Noticias Fides, Brújula Digital y Correo del Sur, reconocidos medios informativos bolivianos, tiene consecuencias judiciales, comunicacionales y políticas. En el campo jurídico sienta un preocupante precedente porque ignora la normativa que ampara el derecho a la comunicación, así como los mandatos de la Constitución Política del Estado Plurinacional.",
@@ -209,6 +335,13 @@
    "resumen": "La muerte de una madre y sus tres hijos, dos niñas y un niño, tras el derrumbe de su vivienda provocado por las intensas lluvias en Camiri, conmocionó al departamento de Santa Cruz. La familia había sido reportada como desaparecida desde el sábado y posteriormente se confirmó su fallecimiento. El Ministerio de Defensa informó que las cuatro personas —tres de sexo femenino y una de sexo masculino— fueron localizadas sin vida al interior de una…",
    "fecha": "2026-12-28T03:58:56+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/28/tres-explosiones-sacudieron-el-sur-de-beirut-hezbollah-atribuyo-los-estallidos-a-una-reaccion-quimica-en-una-fabrica-de-zapatos/",
+   "titulo": "Tres explosiones sacudieron el sur de Beirut: Hezbollah atribuyó los estallidos a una reacción química en una fábrica de zapatos",
+   "resumen": "El diputado libanés Ibrahim al Moussawi, cercano al grupo terrorista, atribuyó las explosiones a una reacción química en una fábrica de calzado, mientras que Israel negó haber atacado la capital libanesa durante la noche del domingo y la madrugada del lunes",
+   "fecha": "2026-12-28T03:55:29+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/tragedia-enluta-camiri-reportan-28-decesos-efectos-super-nino_1798427088",
@@ -440,6 +573,13 @@
    "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Este domingo, los integrantes de la agrupación Hiru Hichu sufrieron un accidente de tránsito en la carretera que conecta La Paz con Desaguadero. «¿Qué se supone que debemos hacer con los choferes que manejan borrachos? Acabamos de sufrir un accidente», reportó el grupo a través de sus […] La entrada Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero se publicó primero…",
    "fecha": "2026-12-27T23:26:09+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-candidato-de-los-estudiantes-gano-las-elecciones-presidenciales-de-serbia-con-el-866-de-los-votos/",
+   "titulo": "Fin de la era de Vucic: el candidato de los estudiantes arrasó en las elecciones y es el nuevo presidente de Serbia",
+   "resumen": "Radomir Saicic, un profesor de Química de 65 años, asumirá la jefatura del Estado dos meses después de que la fuerza que lo respalda consiguiera mayoría absoluta en el Parlamento",
+   "fecha": "2026-12-27T23:24:30+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/opinion/cuba-costo-demagogia_1798413334",
@@ -3372,146 +3512,6 @@
    "titulo": "El Ejército israelí interceptó globos procedentes de Egipto para impedir el contrabando de mercancías hacia la Franja de Gaza",
    "resumen": "Las fuerzas de seguridad siguieron los artefactos hasta su aterrizaje cerca del kibutz de Nahal Oz y los neutralizaron, sin que las autoridades detallaran la carga ni el número de dispositivos",
    "fecha": "2026-12-26T13:24:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/lluvias-descenso-temperaturas-marcaran-clima-cochabamba-fin-semana/202612260912141001023.html",
-   "titulo": "Lluvias y descenso de temperaturas marcarán el clima en Cochabamba este fin de semana",
-   "resumen": "El pronóstico departamental prevé precipitaciones y tormentas eléctricas aisladas en el Trópico, los Valles y la región Andina. Para este domingo se anuncia un descenso de las temperaturas máximas en las tres regiones.",
-   "fecha": "2026-12-26T13:12:14+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/capturan-en-texas-a-dos-hombres-buscados-por-el-asesinato-de-un-joven-de-24-anos-en-florida/",
-   "titulo": "Capturan en Texas a dos hombres buscados por el asesinato de un joven de 24 años en Florida",
-   "resumen": "La policía siguió pistas desde Marianna hasta Georgia antes de ubicarlos en un mercado de pulgas; los restos que creen corresponden a la víctima fueron hallados el 18 de diciembre",
-   "fecha": "2026-12-26T13:12:10+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/leon-xiv-critica-hipocresia-quienes-piden-paz-quieren-guerra_1798290302",
-   "titulo": "León XIV critica la \"hipocresía\" de quienes piden la paz pero quieren la guerra",
-   "resumen": "\"Aún hoy vemos las trágicas consecuencias de esta profecía en las persecuciones contra los cristianos y en las heridas de muchos pueblos. ¡Cuántas veces, de hecho, se pide la paz, pero se quiere la guerra! ¡Cuántas veces se promete el bien de todos, pero se favorecen los intereses de unos pocos!\", denunció.",
-   "fecha": "2026-12-26T13:05:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261226/reforma-judicial-sera-anunciada-4-enero-magistrada-del-tsj",
-   "titulo": "Reforma judicial será anunciada el 4 de enero, según magistrada del TSJ",
-   "resumen": "La estrategia para impulsar una reforma judicial será anunciada el próximo 4 de enero, durante la inauguración del año judicial, informó Miriam Rosell, magistrada titular del Tribunal Supremo de Justicia (TSJ) en representación de Santa Cruz. \"El presidente Rodrigo Paz va a anunciar (la reforma judicial) el 4 de enero, en la inauguración del año judicial, junto con el presidente del Tribunal Supremo de Justicia. Cuando vamos a empezar a trabajar…",
-   "fecha": "2026-12-26T13:03:06+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-grupo-terrorista-hezbollah-retomo-las-protestas-en-libano-y-bloqueo-la-carretera-al-aeropuerto-internacional-de-beirut/",
-   "titulo": "El grupo terrorista Hezbollah retomó las protestas en Líbano y bloqueó la carretera al aeropuerto internacional de Beirut",
-   "resumen": "La milicia chií interrumpió una tregua de dos días que había decretado por las festividades navideñas y volvió a cortar el acceso a la terminal aérea",
-   "fecha": "2026-12-26T12:56:59+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/controlan-incendio-calle-ayacucho-vecino-sufrio-intoxicacion-rescataron-dos-animales_1798289738",
-   "titulo": "Controlan incendio en la calle Ayacucho: un vecino sufrió intoxicación y rescataron dos animales",
-   "resumen": "Los equipos de emergencia utilizaron entre 10.000 y 12.000 litros de agua para controlar el fuego y enfriar la estructura. Un vecino sufrió una intoxicación por humo y fue atendido. Bomberos advierten que el incendio pudo comprometer una imprenta ubicada en la planta baja, donde se almacenaba alcohol isopropil",
-   "fecha": "2026-12-26T12:55:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/trump-invita-a-miembros-del-escudo-de-las-americas-a-una-cena-para-el-29-de-diciembre-AD25734004",
-   "titulo": "Trump invita a miembros del ‘Escudo de las Américas’ a una cena para el 29 de diciembre",
-   "resumen": "Hasta este viernes, el presidente Rodrigo Paz no ha confirmado su asistencia a este evento",
-   "fecha": "2026-12-26T12:54:39.273624+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/avistan-frente-a-la-costa-de-cuba-un-buque-de-guerra-de-estados-unidos-OD25737229",
-   "titulo": "Avistan frente a la costa de Cuba un buque de guerra de Estados Unidos",
-   "resumen": "El avistamiento se produce en un clima de tensión por una posible intervención militar en la isla, después de que el presidente estadounidense, Donald Trump,...",
-   "fecha": "2026-12-26T12:54:39.273624+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/condenan-a-10-anos-de-carcel-a-un-estafador-de-texas-que-oculto-un-fraude-de-usd-27-millones-y-aposto-el-dinero-de-sus-victimas-en-casinos/",
-   "titulo": "Condenan a 10 años de prisión a un estafador de Texas que ocultó un fraude de USD 2,7 millones y apostó el dinero de sus víctimas en casinos",
-   "resumen": "Un juez federal rechazó el acuerdo de la fiscalía y casi duplicó la pena prevista para Sean Christopher Sladek, quien ya había sido sentenciado en 2017 por un esquema idéntico",
-   "fecha": "2026-12-26T12:45:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/como-es-el-cabrio-bahn-el-primer-teleferico-descapotable-del-mundo/",
-   "titulo": "Cómo es el Cabrio-Bahn, el primer teleférico descapotable del mundo",
-   "resumen": "Ubicado en los Alpes suizos, el sistema transporta hasta 60 pasajeros por viaje y alcanza una estación situada a 1.849 metros de altitud",
-   "fecha": "2026-12-26T12:41:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/peggy-guggenheim-heredera-escandalizo-alta-sociedad-transformo-arte-moderno_1798288648",
-   "titulo": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
-   "resumen": "La nueva galería de Londres se llamaba Guggenheim Jeune, lo que resaltaba la posición de Peggy como la miembro más joven de la familia en el mundo del arte.",
-   "fecha": "2026-12-26T12:37:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/fiscal%C3%ADa-registra-hecho-de-feminicidio-en-el-alto-y-suman-m%C3%A1s-de-90-casos-este-a%C3%B1o",
-   "titulo": "Fiscalía registra hecho de feminicidio en El Alto y suman más de 90 casos este año",
-   "resumen": "El Ministerio Público investiga un nuevo caso de feminicidio registrado en la zona Ballivián de la ciudad de El Alto, donde la víctima es Santusa T. A., de 44 años. Con este hecho, la cifra de víctimas de feminicidio en Bolivia llegó a 91 en lo que va de 2026. El fiscal departamental de La Paz, Gabriel Quiroga, indicó que el hecho ocurrió el pasado 23 de diciembre y aseguró que las investigaciones continúan para esclarecer las circunstancias de…",
-   "fecha": "2026-12-26T12:20:45+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/un-copiloto-de-united-airlines-quedo-incapacitado-y-una-sobrecargo-asistio-al-capitan-durante-un-aterrizaje-en-denver/",
-   "titulo": "Un copiloto de United Airlines quedó incapacitado y una sobrecargo asistió al capitán durante un aterrizaje en Denver",
-   "resumen": "El primer oficial se recuperó antes de la llegada; la aeronave aterrizó sin daños y personal médico lo atendió en tierra",
-   "fecha": "2026-12-26T12:16:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/espinoza-la-verdadera-prueba-del-r%C3%A9gimen-econ%C3%B3mico-ser%C3%A1-el-precio-de-la-gasolina-eliminar",
-   "titulo": "Espinoza: la verdadera prueba del régimen económico será el precio de la gasolina, eliminar topes de tasas y las medidas sobre ingresos",
-   "resumen": "El exministro de Economía Gabriel Espinoza sostuvo que el nuevo régimen económico todavía debe superar una prueba decisiva: la aplicación de medidas que fueron postergadas durante la transición cambiaria, entre ellas el ajuste del precio de la gasolina, la eliminación de los topes a las tasas de interés y la adopción de medidas referidas a los ingresos fiscales.",
-   "fecha": "2026-12-26T12:16:53+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261226/incendio-inmueble-del-centro-santa-cruz-moviliza-bomberos",
-   "titulo": "Incendio en un inmueble del centro de Santa Cruz moviliza a los bomberos",
-   "resumen": "Un aparatoso incendio en el segundo piso de una vivienda ubicada en la calle Ayacucho, centro de la ciudad, amenaza con extenderse a las casas aledañas. Los vecinos claman por ayuda urgente de los bomberos. Las imágenes de video grabadas por un vecino muestra cómo se consume la segunda planta de la vivienda en la que se ubica una imprenta mientras otros vecinos intenta, infructuosamente, apagar las llamas con extintores. Otros vecinos llaman de…",
-   "fecha": "2026-12-26T12:13:43+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/ordenan-liberar-en-24-horas-a-dos-cubanos-detenidos-en-florida-sin-derecho-a-fianza-pese-a-tener-parole/",
-   "titulo": "Ordenan liberar en 24 horas a dos cubanos detenidos en Florida sin derecho a fianza pese a tener parole",
-   "resumen": "La jueza Sheri Polster Chappell falló a favor de ambos migrantes después de que el Gobierno de Estados Unidos admitiera por escrito que su propia postura contradice un precedente vinculante",
-   "fecha": "2026-12-26T12:13:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/china-concluyo-la-segunda-operacion-de-control-maritimo-al-este-de-taiwan-y-advirtio-que-mantendra-la-presion-en-la-zona/",
-   "titulo": "China concluyó la segunda operación de control marítimo al este de Taiwán y advirtió que mantendrá la presión en la zona",
-   "resumen": "El despliegue de cuatro días, que incluyó la inspección de más de 200 buques en tránsito y simulacros de rescate, fue rechazado por Taipéi como una violación de su soberanía",
-   "fecha": "2026-12-26T12:08:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/menos-17-muertos-esmeraldas-ecuador-lluvias-intensas-vinculadas-nino_1798286816",
-   "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-   "resumen": "Las precipitaciones, que comenzaron en la Nochebuena y continuaron hasta el viernes, también han causado desbordamientos de ríos, daños graves en viviendas y bloqueos de vías.",
-   "fecha": "2026-12-26T12:06:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ola-calor-villa-montes-adulto-mayor-muere-temperaturas-44-2-grados_1798286579",
-   "titulo": "Ola de calor en Villa Montes: un adulto mayor muere tras temperaturas de 44,2 grados",
-   "resumen": "Un hombre de 80 años murió este viernes por un golpe de calor, según confirmó un familiar a EL DEBER. La ola de calor afecta a Tarija, donde las temperaturas superan los 40 grados",
-   "fecha": "2026-12-26T12:03:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/dos-presos-del-corredor-de-la-muerte-de-idaho-demandan-al-estado-para-frenar-su-ejecucion-por-fusilamiento/",
-   "titulo": "Dos presos del corredor de la muerte de Idaho demandan al Estado para frenar su ejecución por fusilamiento",
-   "resumen": "Sus abogados afirman que tres disparos al corazón no garantizan una muerte rápida y que el protocolo aprobado en junio carece de toda justificación por parte de las autoridades penitenciarias",
-   "fecha": "2026-12-26T12:01:31+00:00",
    "medio": "Infobae"
   }
  ]
