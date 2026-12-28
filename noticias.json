@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:57:00.860352+00:00",
+ "actualizado": "2026-12-28T19:53:27.487606+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,125 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-28T19:53:27.487606+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-paz-mas-de-2500-familias-afectadas-por-inundaciones-y-riadas-reporta-la-gobernacion-CH25777885",
+   "titulo": "La Paz: Más de 2.500 familias afectadas por inundaciones y riadas, reporta la Gobernación",
+   "resumen": "La Gobernación de La Paz declaró estado de desastre departamental debido a las intensas lluvias, inundaciones y riadas que afectan principalmente al norte pa...",
+   "fecha": "2026-12-28T19:53:27.487606+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/como-y-por-que-fue-el-ataque-de-eeuu-a-cuba-estas-son-las-claves-para-entender-el-conflicto-OH25779106",
+   "titulo": "¿Cómo y por qué fue el ataque de EEUU a Cuba? Estas son las claves para entender el conflicto",
+   "resumen": "Este lunes por la madrugada el gobierno de Donald Trump puso en marcha un operativo militar para atacar a Cuba por un supuesto programa ofensivo de drones y ...",
+   "fecha": "2026-12-28T19:53:27.487606+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/restablecen-circulacion-por-la-carretera-antigua-que-une-santa-cruz-con-cochabamba-FH25778049",
+   "titulo": "Restablecen circulación por la carretera antigua que une Santa Cruz con Cochabamba",
+   "resumen": "La Administradora Boliviana de Carreteras (ABC) comunicó que se restableció la circulación por los dos carriles que une la capital cruceña con los valles. Ta...",
+   "fecha": "2026-12-28T19:53:27.487606+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/propiedad-pablo-escobar-goias-sera-escuela-internacional-narcoterrorismo/202612281546131001143.html",
+   "titulo": "La propiedad del “Pablo Escobar de Goiás” será una escuela internacional contra el narcoterrorismo",
+   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, informó que el inmueble incautado a Henry Alves Almeida en Concepción, Santa Cruz, pasará a manos de la Policía Boliviana para instalar un centro de capacitación con instructores internacionales y una unidad de élite que operará en la frontera con Brasil.",
+   "fecha": "2026-12-28T19:46:13+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/fiestas-ano-nuevo-pueden-ser-6-manana-preven-controles/202612281542521001141.html",
+   "titulo": "Las fiestas de Año Nuevo pueden ser hasta las 6 de la mañana; prevén controles",
+   "resumen": "La Alcaldía puede imponer multas pecuniarias, decomisos, clausuras temporales o definitivas a los infractores. El consumo de bebidas alcohólicas en vía pública está prohibido.",
+   "fecha": "2026-12-28T19:42:52+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/intensas-lluvias-dejan-severas-afectaciones-en-el-municipio-de-pojo/",
+   "titulo": "Intensas lluvias dejan severas afectaciones en el municipio de Pojo",
+   "resumen": "Cochabamba, 28 de diciembre de 2026 (ABI).- Así se encuentra el Municipio de Pojo, debido a las intensas lluvias. De acuerdo con el reporte de las autoridades, hubo afectación en caminos y puentes, y seis comunidades afectadas, además de 20 hectáreas de producción agrícola y 10 viviendas, se recuperar el cuerpo sin vida de un […] La entrada Intensas lluvias dejan severas afectaciones en el municipio de Pojo se publicó primero en ABI .",
+   "fecha": "2026-12-28T19:40:48+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/recuperan-el-cuerpo-sin-vida-de-un-adulto-mayor-en-pojo-alcaldia-pide-ayuda-con-maquinaria-y-viveres/",
+   "titulo": "Recuperan el cuerpo sin vida de un adulto mayor en Pojo; alcaldía pide ayuda con maquinaria y víveres",
+   "resumen": "Cochabamba, 28 de diciembre de 2026 (ABI). – El Gobierno Autónomo Departamental de Cochabamba informó que se logró recuperar este lunes el cuerpo de Luis Sipriano Herrera Lazarte, de 76 años, quien fue arrastrado por la crecida del río San Miguel en el municipio de Pojo. Explicó que la entidad, a través de la Unidad […] La entrada Recuperan el cuerpo sin vida de un adulto mayor en Pojo; alcaldía pide ayuda con maquinaria y víveres se publicó…",
+   "fecha": "2026-12-28T19:40:43+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-pide-tranquilidad-sobre-el-precio-de-la-gasolina-%E2%80%9Cno-hemos-tocado-ni-siquiera-el",
+   "titulo": "Gobierno pide tranquilidad sobre el precio de la gasolina: “no hemos tocado ni siquiera el tema”",
+   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, pidió tranquilidad a la población ante los rumores difundidos en redes sociales sobre una supuesta eliminación de la subvención a la gasolina a partir de enero de 2027 y aseguró que el Gobierno no tiene previsto incrementar el precio de este combustible ni ha abordado el asunto en las reuniones de gabinete. “No tenemos planeado tocar el precio de la gasolina”, afirmó la autoridad en el programa La…",
+   "fecha": "2026-12-28T19:40:19+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/20-fallecidos-riadas-calor-otros-eventos-adversos-pais/202612281538551001139.html",
+   "titulo": "20 fallecidos por riadas, calor y otros eventos adversos en el país",
+   "resumen": "Veinte personas han perdido la vida en Bolivia por riadas, golpes de calor y otros eventos adversos, y cinco siguen desaparecidas, según Defensa Civil, con datos hasta la mañana de este lunes. La Paz registra 10 decesos, principalmente en el...",
+   "fecha": "2026-12-28T19:38:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/ministerio-de-salud-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-salud-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis",
+   "titulo": "Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis",
+   "resumen": "La ministra de Salud, Marcela Flores, confirmó este lunes el fallecimiento de 19 personas en todo el país producto de los fenómenos climáticos registrados los últimos días. “Hasta ayer (domingo)… The post Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T19:31:29+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/fiestas-fin-ano-sacaba-intendencia-preve-mas-controles-mercados/202612281519501001137.html",
+   "titulo": "Por fiestas de fin de año, en Sacaba la Intendencia prevé más controles en mercados",
+   "resumen": "Verificarán condiciones de higiene, salubridad y manipulación de alimentos, además de revisar las fechas de vencimiento, el estado de conservación de los productos y las condiciones de almacenamiento.",
+   "fecha": "2026-12-28T19:19:50+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/impuestos-acerca-sus-servicios-a-comerciantes-de-desaguadero-para-facilitar-la-formalizacion-tributaria/",
+   "titulo": "Impuestos acerca sus servicios a comerciantes de Desaguadero para facilitar la formalización tributaria",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Con el propósito de orientar a los comerciantes, facilitar el cumplimiento de sus obligaciones tributarias y promover la formalización de sus actividades económicas, el Servicio de Impuestos Nacionales (SIN) desarrolló un operativo de carácter preventivo y educativo en el municipio fronterizo de Desaguadero. La actividad se […] La entrada Impuestos acerca sus servicios a comerciantes de Desaguadero para…",
+   "fecha": "2026-12-28T19:17:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/tras-ataque-de-eeuu-a-cuba-paz-pide-dialogo-y-reafirma-su-compromiso-con-la-paz-libertad-y-democracia/?utm_source=rss&utm_medium=rss&utm_campaign=tras-ataque-de-eeuu-a-cuba-paz-pide-dialogo-y-reafirma-su-compromiso-con-la-paz-libertad-y-democracia",
+   "titulo": "Tras ataque de EEUU a Cuba, Paz pide diálogo y reafirma su compromiso con la “paz, libertad y democracia”",
+   "resumen": "Tras el ataque de Estados Unidos a una presunta instalación militar de Cuba, el presidente del Estado boliviano, Rodrigo Paz, abogó por el diálogo t reafirmó su compromiso – y… The post Tras ataque de EEUU a Cuba, Paz pide diálogo y reafirma su compromiso con la “paz, libertad y democracia” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T19:13:51+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/salud-fortalece-capacidades-tecnicas-para-implementar-tamizaje-auditivo-en-ninos/",
+   "titulo": "Salud fortalece capacidades técnicas para implementar tamizaje auditivo en niños",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Ministerio de Salud y Deportes, a través de la Unidad de Gestión de la Política de Discapacidad, fortaleció las capacidades técnicas del personal de salud en los nueve departamentos del país para avanzar en la implementación progresiva del tamizaje auditivo universal en la primera infancia. […] La entrada Salud fortalece capacidades técnicas para implementar tamizaje auditivo en niños se publicó…",
+   "fecha": "2026-12-28T19:10:07+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/gestionan-bs-118-mil-para-el-psiquiatrico-de-sucre-provenientes-de-descuentos-y-multas-a-diputados/",
+   "titulo": "Gestionan Bs 118 mil para el psiquiátrico de Sucre, provenientes de descuentos y multas a diputados",
+   "resumen": "Chuquisaca, 28 de diciembre de 2026 (ABI).- La diputada Lenny Calderón (PDC) gestionó la transferencia de Bs 118 mil para fortalecer la atención de los pacientes del Instituto Nacional de Psiquiatría “Gregorio Pacheco”, en la ciudad de Sucre. Los recursos provienen de descuentos por atrasos y multas aplicadas a los legisladores de la Cámara de […] La entrada Gestionan Bs 118 mil para el psiquiátrico de Sucre, provenientes de descuentos y multas…",
+   "fecha": "2026-12-28T19:07:53+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/roban-bs-850-000-de-una-casa-en-potosi-mientras-sus-ocupantes-no-se-encontraban/",
+   "titulo": "Roban Bs 850.000 de una casa en Potosí mientras sus ocupantes no se encontraban",
+   "resumen": "Potosí, 28 de diciembre de 2026 (ABI). – Unos ladrones aprovecharon que no había nadie en una vivienda de la ciudad de Potosí durante el fin de semana y se llevaron Bs 850.000, informó este lunes el director departamental de la Fuerza Especial de Lucha Contra el Crimen (FELCC), coronel Henry Torrico. El robo se […] La entrada Roban Bs 850.000 de una casa en Potosí mientras sus ocupantes no se encontraban se publicó primero en ABI .",
+   "fecha": "2026-12-28T19:04:16+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/santa-cruz-nueva-carcel-mas-policias-y-fuerzas-especiales-en-fronteras-conclusiones-de-la-reunion-por-la-seguridad-DH25777037",
    "titulo": "Santa Cruz: Nueva cárcel, más policías y fuerzas especiales en fronteras, conclusiones de la reunión por la seguridad",
@@ -57,11 +176,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/diaz-canel-dice-cuba-nunca-atacara-eeuu-jamas-renunciara-defenderse_1798484038",
+   "titulo": "Díaz-Canel dice que Cuba \"nunca\" atacará a EEUU, pero que \"jamás\" renunciará a defenderse",
+   "resumen": "\"Ratificamos una vez más que Cuba nunca atacará a Estados Unidos ni a ninguna otra nación, pero jamás vamos a renunciar a nuestro derecho soberano a defendernos\", dijo Díaz-Canel en un mensaje de video pregrabado y publicado en el canal de YouTube de la Presidencia de Cuba.",
+   "fecha": "2026-12-28T18:54:03+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://abi.bo/concejal-cuestiona-que-alcaldia-pretenda-imponer-el-color-de-su-partido-a-taxis-y-radiotaxis/",
    "titulo": "Concejal cuestiona que Alcaldía pretenda imponer el color de su partido a taxis y radiotaxis",
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- El concejal municipal Fernando Ruiz Saldias cuestionó la propuesta de la Alcaldía de La Paz de identificar taxis y radiotaxis con adhesivos y techos de color lila, al señalar que la medida debe adecuarse a las normas municipales de identidad institucional y responder a criterios técnicos de […] La entrada Concejal cuestiona que Alcaldía pretenda imponer el color de su partido a taxis y radiotaxis se…",
    "fecha": "2026-12-28T18:51:39+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/civicos-gobierno-acuerdan-construir-nueva-carcel-aumentar-policias-impulsar-ley-sicariato_1798483782",
+   "titulo": "Cívicos y gobierno acuerdan construir nueva cárcel, aumentar policías e impulsar ley contra el sicariato",
+   "resumen": "El encuentro se realizó en el Comité pro Santa Cruz, donde representantes de los tres niveles de Estado participaron de la reunión en miras de reforzar las estrategias contra el crimen organizado y dar mayor seguridad a la población",
+   "fecha": "2026-12-28T18:49:42+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/maquinaria-pesada-ya-trabaja-en-para-atender-los-derrumbes/",
@@ -92,6 +225,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.infobae.com/cultura/2026/12/28/en-medio-de-la-guerra-con-rusia-ucrania-traslada-en-secreto-783-obras-de-museo-al-louvre-y-a-instituciones-de-lituania-e-islandia/",
+   "titulo": "En medio de la guerra con Rusia, Ucrania traslada en secreto 783 obras de museo al Louvre y a instituciones de Lituania e Islandia",
+   "resumen": "El operativo, desarrollado desde comienzos de diciembre bajo estricta confidencialidad, busca resguardar obras del Museo Nacional de Arte, dibujos de Taras Shevchenko y piezas del Museo Khanenko ante los bombardeos que ya han afectado a miles de sitios patrimoniales en el país",
+   "fecha": "2026-12-28T18:35:46+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://abi.bo/la-biblioteca-del-bicentenario-publica-una-antologia-con-43-textos-sobre-la-historia-del-periodismo-y-la-comunicacion-en-bolivia/",
    "titulo": "La Biblioteca del Bicentenario publica una antología con 43 textos sobre la historia del periodismo y la comunicación en Bolivia",
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La Biblioteca del Bicentenario de Bolivia (BBB), proyecto editorial del Estado a cargo del Centro de Investigaciones Sociocomunitarias (CIS), publicó la “Antología del periodismo y estudios de comunicación”, obra número 187 de su colección. El libro reúne 43 textos que recorren la historia de la prensa […] La entrada La Biblioteca del Bicentenario publica una antología con 43 textos sobre la historia del…",
@@ -110,6 +250,13 @@
    "titulo": "Tras el pago de una recompensa, liberan a la mujer secuestrada en Montero",
    "resumen": "El secuestro fue registrado por cámaras de seguridad el pasado 23 de diciembre, en la localidad de Guabirá, municipio de Montero",
    "fecha": "2026-12-28T18:21:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ataque-eeuu-tuto-quiroga-exige-paz-romper-relaciones-diplomaticas-cuba-nicaragua_1798481687",
+   "titulo": "Tras ataque de EEUU, Tuto Quiroga exige a Paz romper relaciones diplomáticas con Cuba y Nicaragua",
+   "resumen": "El expresidente plantea que Bolivia adopte medidas diplomáticas concretas en respaldo a la democracia y la libertad. Calificó a ambos gobiernos de dictaduras y pidió que el Ejecutivo siga el ejemplo de Colombia.",
+   "fecha": "2026-12-28T18:14:47+00:00",
    "medio": "El Deber"
   },
   {
@@ -356,6 +503,20 @@
    "resumen": "El experimentado arquero de Bolívar, que cumplirá 40 años en marzo de 2027, aseguró que atraviesa un buen momento físico y mental. En diálogo con DIEZ, expresó su deseo de seguir defendiendo el arco de la selección boliviana y dejó claro que su continuidad dependerá de cómo se sienta.",
    "fecha": "2026-12-28T16:30:15+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/tecno/2026/12/28/ni-whatsapp-ni-telegram-en-cuba-la-aplicacion-que-permite-enviar-mensajes-sin-internet/",
+   "titulo": "Ni WhatsApp ni Telegram en Cuba: la aplicación que permite enviar mensajes sin internet",
+   "resumen": "La herramienta combina la comunicación local mediante Bluetooth con una conexión basada en internet cuando esta vuelve a estar disponible, lo que permite ampliar las posibilidades de contacto a distancia",
+   "fecha": "2026-12-28T16:29:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/28/villa-vals-la-casa-escondida-dentro-de-los-alpes-suizos-a-la-que-se-llega-por-debajo-de-la-tierra/",
+   "titulo": "Villa Vals, la casa escondida dentro de los Alpes suizos a la que se llega por debajo de la tierra",
+   "resumen": "",
+   "fecha": "2026-12-28T16:27:17+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/deportes/villegas-habla-continuidad-seleccion-revela-detalles-reunion-costa_1798475196",
@@ -1133,6 +1294,13 @@
    "resumen": "Las intensas lluvias caídas durante el fin de semana provocaron riadas, inundaciones y deslizamientos en los departamentos de Chuquisaca, La Paz, Santa Cruz, Cochabamba y Tarija, con afectaciones a viviendas, unidades educativas, áreas de cultivo y carreteras. Entre las emergencias que se produjeron está el caso de dos personas que hasta el cierre de esta edición permanecían desaparecidas luego de que la crecida del río Chico arrastrara dos…",
    "fecha": "2026-12-28T12:32:23+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/28/la-razon-por-la-que-liverpool-perdio-su-titulo-de-patrimonio-mundial/",
+   "titulo": "La razón por la que Liverpool perdió su título de Patrimonio Mundial",
+   "resumen": "La UNESCO resolvió retirar la distinción en 2021 tras concluir que los nuevos proyectos urbanísticos dañaron de manera irreversible el histórico frente portuario",
+   "fecha": "2026-12-28T12:30:07+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://abi.bo/un-colibri-de-colores-pacenos-y-decenas-de-especies-sorprenden-en-auquisamana/",
@@ -3345,174 +3513,6 @@
    "resumen": "La Gobernación de La Paz declaró este sábado estado de desastre en el departamento, debido a las graves afectaciones provocadas por las intensas lluvias, desbordes de ríos e inundaciones que… The post Gobernación declara desastre en La Paz; riadas dejan nueve fallecidos y cerca de 2.000 familias damnificadas first appeared on Oxígeno Digital .",
    "fecha": "2026-12-27T01:35:57+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/nasa-hara-este-domingo-segunda-caminata-espacial-reparar-averia-eei_1798333975",
-   "titulo": "La NASA hará este domingo la segunda caminata espacial para reparar una avería en la EEI",
-   "resumen": "Los astronautas deberán retomar las labores de reparación del sistema de refrigeración de la Estación Espacial Internacional, luego de enfrentar un obstáculo con un dispositivo de alineación durante la primera caminata.",
-   "fecha": "2026-12-27T01:13:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-cita-como-testigo-al-diputado-lopez-en-caso-contra-el-exfiscal-mariaca-DE25743918",
-   "titulo": "Fiscalía cita como testigo al diputado López en caso contra el exfiscal Mariaca",
-   "resumen": "Rafael López deberá declarar ante una comisión de fiscales en la investigación que se sigue en contra de Roger Mariaca por presuntos delitos de tráfico de su...",
-   "fecha": "2026-12-27T01:06:40.152743+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/entre-aplausos-y-carino-miguelito-terceros-recibe-el-apoyo-de-cotoca-en-partido-benefico-HE25743499",
-   "titulo": "Entre aplausos y cariño: Miguelito Terceros recibe el apoyo de Cotoca en partido benéfico",
-   "resumen": "Miguelito Terceros participó este sábado en el partido benéfico “Un gol por una sonrisa”, realizado en el municipio de Cotoca. El jugador del Santos de Brasil y de la selección boliviana se llevó el cariño de todos los presentes; los niños le pidieron autógrafos y se tomaron fotografías. “Se nota to...",
-   "fecha": "2026-12-27T01:06:40.152743+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-expresa-solidaridad-paraguay-emergencia-inundaciones-historicas_1798333418",
-   "titulo": "Bolivia expresa su solidaridad con Paraguay ante la emergencia por inundaciones históricas",
-   "resumen": "El Gobierno expresó su pesar por las pérdidas humanas y los daños ocasionados por las lluvias. La emergencia deja más de 45.000 familias afectadas en territorio paraguayo.",
-   "fecha": "2026-12-27T01:04:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/detuvieron-al-grinch-en-nueva-york-la-divertida-campana-policial-para-alertar-sobre-robos-durante-las-fiestas/",
-   "titulo": "Detuvieron al Grinch en Nueva York: la divertida campaña policial para alertar sobre robos durante las fiestas",
-   "resumen": "Las autoridades de la ciudad recurrieron al personaje del Dr. Seuss para pedir a residentes y turistas que mantengan sus pertenencias cerca y estén atentos a los carteristas",
-   "fecha": "2026-12-27T01:00:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/viajar-bolivia-feriado-estas-rutas-requieren-mayor-precaucion_1798331669",
-   "titulo": "Viajar por Bolivia en el feriado: estas son las rutas que requieren mayor precaución",
-   "resumen": "La ABC reporta que la red vial está habilitada en los nueve departamentos, pero advierte sobre sectores con riesgo de derrumbes, trabajos de estabilización y restricciones por obras. Las lluvias elevan la vigilancia en las carreteras.",
-   "fecha": "2026-12-27T00:34:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/mas-de-400-mujeres-recolectoras-sostienen-una-red-de-reciclaje-liderada-en-el-alto/",
-   "titulo": "Más de 400 mujeres recolectoras sostienen una red de reciclaje liderada en El Alto",
-   "resumen": "El Alto 26 de diciembre de 2026 (ABI).- Cada bolsa plástica que una mujer recoge en las calles de El Alto puede convertirse en una oportunidad para llevar ingresos a su hogar. Esa es parte de la apuesta de Warmis Recicbol, una asociación que nació con cinco mujeres en la zona de Ventilla y que, […] La entrada Más de 400 mujeres recolectoras sostienen una red de reciclaje liderada en El Alto se publicó primero en ABI .",
-   "fecha": "2026-12-27T00:30:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/millones-estadounidenses-enfrentaran-paso-otra-tormenta-invernal_1798330115",
-   "titulo": "Millones de estadounidenses enfrentarán el paso de otra tormenta invernal",
-   "resumen": "La costa este de Estados Unidos se prepara para otro temporal que podría provocar inundaciones, nevadas y nuevas interrupciones en los vuelos, mientras las autoridades piden extremar precauciones.",
-   "fecha": "2026-12-27T00:09:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/cuba-rechaza-ser-amenaza-advierte-pretexto-posible-agresion-militar-eeuu_1798329828",
-   "titulo": "Cuba rechaza ser una \"amenaza\" y advierte pretexto para \"posible agresión militar\" de EEUU",
-   "resumen": "La advertencia surge después de que Donald Trump señalara que su Gobierno evaluará si recurre a la fuerza militar contra Cuba. La Habana denuncia una creciente política de hostilidad.",
-   "fecha": "2026-12-27T00:03:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-ejercito-israeli-abatio-en-gaza-al-jefe-del-cuartel-general-de-hamas-para-cisjordania-durante-un-ataque-aereo/",
-   "titulo": "El Ejército israelí abatió en Gaza al jefe del cuartel general de Hamas para Cisjordania durante un ataque aéreo",
-   "resumen": "Las FDI indicaron que Shakeeb Owewi impulsó planes de ataques contra soldados y civiles israelíes e intentó recomponer la capacidad militar del grupo terrorista en el enclave palestino",
-   "fecha": "2026-12-27T00:03:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261226/cinco-paises-sudamerica-enfrentan-emergencias-nino-reportan-muertos-miles",
-   "titulo": "Cinco países de Sudamérica enfrentan emergencias por El Niño: Reportan muertos y miles de damnificados",
-   "resumen": "El fenómeno de El Niño ha generado emergencia en al menos cinco países de Sudamérica, entre ellos, Bolivia. Las intensas lluvias han causado el desborde de ríos y deslizamientos. Ecuador, Paraguay, Bolivia, Argentina y Perú reportan inundaciones, fallecidos y miles de familias afectadas. Ecuador: 101 fallecidos por las lluvias En Ecuador, las precipitaciones asociadas al fenómeno de El Niño dejaron un saldo acumulado de 101 personas fallecidas,…",
-   "fecha": "2026-12-26T23:56:50+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/fallecido-varios-heridos-deja-accidente-transito-asunta_1798328656",
-   "titulo": "Un accidente de tránsito en La Asunta deja un fallecido y varios heridos",
-   "resumen": "El hecho ocurrió en el sector de Villa Esperanza, en La Asunta. Testigos solicitaron el envío de más ambulancias para auxiliar a las personas afectadas.",
-   "fecha": "2026-12-26T23:45:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/riadas-en-el-norte-paceno-y-13-muertos-por-ola-de-calor-en-tarija-paz-compromete-mas-ayuda-ante-el-supernino-GE25743014",
-   "titulo": "Riadas en el norte paceño y 13 muertos por ola de calor en Tarija: Paz compromete más ayuda ante el “superniño”",
-   "resumen": "El mandatario aseguró que la declaratoria de desastre permitirá movilizar más ayuda, que Defensa permanece en la zona y que continúa la búsqueda del niño de ...",
-   "fecha": "2026-12-26T23:38:49.906775+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/fuerte-lluvia-sorprende-a-camiri-y-convierte-calles-en-rios-tras-dias-de-intenso-calor-KE25743458",
-   "titulo": "Fuerte lluvia sorprende a Camiri y convierte calles en ríos tras días de intenso calor",
-   "resumen": "La intensa precipitación formó corrientes en calles y avenidas y dificultó la circulación, luego de varios días de altas temperaturas en el Chaco cruceño",
-   "fecha": "2026-12-26T23:38:49.906775+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/anh-despliega-operativo-nacional-para-verificar-el-abastecimiento-de-combustibles-durante-las-fiestas-de-fin-de-ano-CE25742550",
-   "titulo": "ANH despliega operativo nacional para verificar el abastecimiento de combustibles durante las fiestas de fin de año",
-   "resumen": "Este operativo se realiza en los nueve departamentos del país para verificar el cumplimiento al instructivo emitido por la ANH para tener los volúmenes de de...",
-   "fecha": "2026-12-26T23:38:49.906775+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/ejercito-de-eeuu-reposiciona-aviones-cisterna-en-florida-cerca-de-cuba-EE25743326",
-   "titulo": "Ejército de EEUU reposiciona aviones cisterna en Florida, cerca de Cuba",
-   "resumen": "Las aeronaves aterrizaron en la base aérea de MacDill, en Tampa, y en el aeropuerto Cecil, en Jacksonville",
-   "fecha": "2026-12-26T23:38:49.906775+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/dorny-romero-dice-adios-a-bolivar-y-se-convierte-en-la-cuarta-baja-del-club-GE25743151",
-   "titulo": "Dorny Romero dice adiós a Bolívar y se convierte en la cuarta baja del club",
-   "resumen": "Dorny Romero, delantero dominicano, cerró su etapa con Bolívar y en los próximos días oficializará dónde continuará su carrera deportiva. Romero se convirtió en la cuarta baja confirmada del club paceño. El representante del caribeño, Silvio Fontana, confirmó la salida del delantero, quien cumplió s...",
-   "fecha": "2026-12-26T23:38:49.906775+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/senamhi-activa-alerta-naranja-por-lluvias-y-tormentas-electricas-en-siete-departamentos/",
-   "titulo": "Senamhi activa alerta naranja por lluvias y tormentas eléctricas en siete departamentos",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió una alerta meteorológica de prioridad naranja por lluvias moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas, que afectarán a siete departamentos del país desde la madrugada de este domingo 27 hasta la madrugada del lunes 28 de […] La entrada Senamhi activa alerta naranja por lluvias y tormentas eléctricas en…",
-   "fecha": "2026-12-26T23:36:33+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/nueva-jornada-de-disturbios-y-protestas-contra-el-gobierno-de-eisenkot-en-israel-al-menos-13-policias-heridos-y-varios-detenidos/",
-   "titulo": "Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 31 policías heridos y 100 detenidos",
-   "resumen": "La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv",
-   "fecha": "2026-12-26T23:34:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusaron-a-tres-hombres-de-filadelfia-de-robar-mas-de-usd-600000-a-ancianos-haciendose-pasar-por-su-banco/",
-   "titulo": "Acusaron a tres hombres de Filadelfia de robar más de USD 600.000 a ancianos haciéndose pasar por su banco",
-   "resumen": "La investigación detalla una maniobra que usaba datos personales para contactar a las víctimas, obtener sus claves y retirar dinero antes de que advirtieran el fraude",
-   "fecha": "2026-12-26T23:23:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/vamos-dejarlas-solas-presidente-paz-expresa-solidaridad-familias-afectadas-riadas-paz-lamenta-13-fallecidos-bermejo-villa-montes/202612261916341001062.html",
-   "titulo": "No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por riadas en La Paz y lamenta 13 fallecidos en Bermejo y Villa Montes",
-   "resumen": "A través de una publicación en su cuenta oficial de la red social X, el mandatario afirmó que las familias afectadas por las inundaciones no serán abandonadas y señaló que la declaratoria de desastre departamental permitirá movilizar mayor asistencia para atender la emergencia.",
-   "fecha": "2026-12-26T23:16:34+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/nueve-menores-140-decesos-mineros_1798326228",
-   "titulo": "Nueve menores entre los 140 decesos de mineros",
-   "resumen": "Las leyes prohíben el trabajo de menores en las minas. Adolescentes “heredan” el lugar de sus padres fallecidos",
-   "fecha": "2026-12-26T23:03:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/norte-paz-agua-tarija-golpeada-calor-dijo-rodrigo-paz-respecto_1798325857",
-   "titulo": "El norte de La Paz bajo el agua y Tarija golpeada por el calor: ¿qué dijo Rodrigo Paz al respecto?",
-   "resumen": "Mientras en el sur del país 13 personas fallecieron en medio de las temperaturas extremas, en el norte de La Paz las lluvias y riadas dejaron familias damnificadas y comunidades inundadas. El presidente Rodrigo Paz se pronunció sobre ambas situaciones.",
-   "fecha": "2026-12-26T22:57:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bonanza-minera-potosi-contrasta-falta-agua-escaso-pago-tributos_1798325852",
-   "titulo": "Bonanza minera en Potosí contrasta con falta de agua y escaso pago de tributos",
-   "resumen": "Por cada $us 1.000 recaudados en impuestos mineros en Potosí, las cooperativas aportan 33 centavos de dólar. El auge se atribuye al incremento de los precios internacionales. Mientras tanto, en la capital de la Villa Imperial escasea el agua",
-   "fecha": "2026-12-26T22:57:32+00:00",
-   "medio": "El Deber"
   }
  ]
 }
