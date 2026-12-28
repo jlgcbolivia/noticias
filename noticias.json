@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:11:31.649922+00:00",
+ "actualizado": "2026-12-28T07:34:45.564242+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-cubano/",
+   "titulo": "Estados Unidos lanzó una operación en La Habana contra objetivos militares del régimen cubano",
+   "resumen": "El presidente Donald Trump informó por medio de un comunicado que el Ejército y el Comando Sur llevó a cabo un “ataque de precisión” para destruir el programa ofensivo de drones y misiles",
+   "fecha": "2026-12-28T07:23:37+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://erbol.com.bo/opinion/la-autoxxxxxxx-xxxxxx-contra-la-demoxxxxxx-y-el-xxxxxxx-la-informaci%C3%B3n",
    "titulo": "La (auto)xxxxxxx xxxxxx contra la demoxxxxxx y el xxxxxxx a la información",
@@ -3506,13 +3513,6 @@
    "resumen": "La Paz, 25 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) coordinó y ejecutó trabajos de limpieza y atención inmediata en el sector El Abra de las Brujas, del tramo Santa Bárbara – Caranavi – Quiquibey en el departamento de La Paz, tras registrarse varios derrumbes ocasionados por las condiciones climatológicas. […] La entrada ABC restablece la transitabilidad en el sector El Abra de las Brujas del tramo Santa…",
    "fecha": "2026-12-25T23:58:23+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261225/ffaa-recuperan-cuerpo-trabajador-vuelco-barcaza-tipuani",
-   "titulo": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
-   "resumen": "Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) recuperó a las 14.15 de este viernes el cuerpo sin vida de Joel C. Z., de 30 años, trabajador de una empresa de electricidad local, tras el vuelco de una barcaza en inmediaciones de la comunidad San Juanito, sector Rinconada, municipio de Tipuani, provincia Larecaja de departamento de La Paz.",
-   "fecha": "2026-12-25T23:57:36+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
