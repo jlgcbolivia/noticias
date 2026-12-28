@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T02:59:03.040492+00:00",
+ "actualizado": "2026-12-28T04:02:23.577855+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://erbol.com.bo/nacional/muerte-de-una-madre-y-sus-tres-hijos-en-camiri-causa-conmoci%C3%B3n-en-el-departamento-de-santa",
+   "titulo": "Muerte de una madre y sus tres hijos en Camiri causa conmoción en el departamento de Santa Cruz",
+   "resumen": "La muerte de una madre y sus tres hijos, dos niñas y un niño, tras el derrumbe de su vivienda provocado por las intensas lluvias en Camiri, conmocionó al departamento de Santa Cruz. La familia había sido reportada como desaparecida desde el sábado y posteriormente se confirmó su fallecimiento. El Ministerio de Defensa informó que las cuatro personas —tres de sexo femenino y una de sexo masculino— fueron localizadas sin vida al interior de una…",
+   "fecha": "2026-12-28T03:58:56+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/evo-revela-que-ha-vuelto-recibir-renta-expresidente-invita-panetones-ampliado-tropico/202612272259061001103.html",
+   "titulo": "Evo revela que ha vuelto a recibir su renta de expresidente e invita panetones en un ampliado en el Trópico",
+   "resumen": "Según explicó, durante más de dos años la renta de expresidente seguía deposintándose en su cuenta bancaria, pero estaba bloquedo de recibir ese dinero.",
+   "fecha": "2026-12-28T02:59:06+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eju.tv/2026/12/el-rio-ichilo-alcanza-los-1160-metros-e-inunda-comunidades-de-yapacani/",
+   "titulo": "El río Ichilo alcanza los 11,60 metros e inunda comunidades de Yapacaní",
+   "resumen": "",
+   "fecha": "2026-12-28T02:56:58+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://eldeber.com.bo/santa-cruz/despues-soportar-altas-temperaturas-santa-cruz-despedira-2026-lluvias_1798425826",
    "titulo": "Después de soportar altas temperaturas, Santa Cruz se despedirá del 2026 con lluvias",
@@ -41,6 +62,13 @@
    "resumen": "El presidente estadounidense Donald Trump habló de una posible operación militar en Cuba, mientras el canciller cubano aseguró que la isla no representa una amenaza y defenderá su soberanía.",
    "fecha": "2026-12-28T02:25:36+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/ingrid-volvio-de-europa-despues-de-13-anos-pero-fallecio-tras-una-explosion-por-fuga-de-gas/",
+   "titulo": "Ingrid volvió de Europa después de 13 años, pero falleció tras una explosión por fuga de gas",
+   "resumen": "",
+   "fecha": "2026-12-28T02:17:59+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://eldeber.com.bo/mundo/inundaciones-causadas-nino-afectan-casi-50-000-familias-paraguay_1798424273",
@@ -3485,34 +3513,6 @@
    "resumen": "De acuerdo al informe, el personal militar realizó las labores de recuperación y entregó el cuerpo a las autoridades competentes quienes determinaron como causa de muerte ahogamiento por sumersión",
    "fecha": "2026-12-25T23:55:24+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261225/velan-al-minero-fallecido-sorata-que-habia-prometido-volver-navidad",
-   "titulo": "Velan al minero fallecido en Sorata que había prometido volver para Navidad",
-   "resumen": "En plena Navidad, familiares y seres queridos despiden este 25 de diciembre al minero Juan Carlos Ramírez, de 42 años, quien perdió la vida tras quedar atrapado en la mina inundada de San Lorenzo de Luriacani, en el municipio de Sorata, al norte de La Paz. Su velorio se instaló en un salón de eventos de Viacha. El trabajador había prometido regresar a casa para pasar estas fiestas con su familia y celebrar, el próximo 27 de diciembre, el…",
-   "fecha": "2026-12-25T23:49:02+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/reforma-judicial-ser%C3%A1-anunciada-el-4-de-enero-seg%C3%BAn-magistrada-del-tsj",
-   "titulo": "Reforma judicial será anunciada el 4 de enero, según magistrada del TSJ",
-   "resumen": "La estrategia para impulsar una reforma judicial será anunciada el próximo 4 de enero, durante la inauguración del año judicial, informó Miriam Rosell, magistrada titular del Tribunal Supremo de Justicia (TSJ) en representación de Santa Cruz. \"El presidente Rodrigo Paz va a anunciar (la reforma judicial) el 4 de enero, en la inauguración del año judicial, junto con el presidente del Tribunal Supremo de Justicia. Cuando vamos a empezar a trabajar…",
-   "fecha": "2026-12-25T23:43:15+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/feriado-navidad-cientos-personas-abarrotan-zoologico-municipal-cruceno_1798242090",
-   "titulo": "Feriado de Navidad: Cientos de personas abarrotan el Zoológico Municipal cruceño",
-   "resumen": "Familias cruceñas y visitantes de otros departamentos aprovecharon la jornada festiva para compartir un paseo y observar a los animales. Las largas filas marcaron la jornada y varias personas esperaron más de una hora para ingresar",
-   "fecha": "2026-12-25T23:41:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/recuperan-el-cuerpo-de-un-trabajador-tras-vuelco-de-una-barcaza-en-tipuani-GD25733162",
-   "titulo": "Recuperan el cuerpo de un trabajador tras vuelco de una barcaza en Tipuani",
-   "resumen": "El cuerpo fue recuperado al promediar las 14:15 horas, se trata de Joel C. Z. de 30 años, quien era trabajador de la empresa de electricidad local",
-   "fecha": "2026-12-25T23:40:14.501880+00:00",
-   "medio": "Unitel"
   }
  ]
 }
