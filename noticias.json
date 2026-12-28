@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:15:25.572654+00:00",
+ "actualizado": "2026-12-28T02:14:45.005414+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,76 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/gobierno-senala-que-son-10-fallecidos-y-760-familias-damnificadas-en-la-paz-a-causa-de-las-riadas-DF25751064",
+   "titulo": "Gobierno señala que son 10 fallecidos y 760 familias damnificadas en La Paz a causa de las riadas",
+   "resumen": "La ministra de Salud señaló que los diagnósticos de fallecimiento son por sumersión por los desbordes ríos",
+   "fecha": "2026-12-28T02:14:45.005414+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/es-oficial-armando-urioste-se-queda-hasta-que-el-legislativo-elija-al-fiscal-general-titular-KC25728727",
+   "titulo": "Es oficial: Armando Urioste se queda hasta que el Legislativo elija al fiscal general titular",
+   "resumen": "El fiscal interino José Armando Urioste juró el cargo el lunes 5 de octubre y debe cumplir funciones durante 90 días, es decir, hasta el 3 de enero, pero la ...",
+   "fecha": "2026-12-28T02:14:45.005414+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eju.tv/2026/12/gobierno-se-prepara-ante-posible-aumento-de-enfermedades-en-2027/",
+   "titulo": "Gobierno se prepara ante posible aumento de enfermedades en 2027",
+   "resumen": "",
+   "fecha": "2026-12-28T02:13:08+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/pausa-lluvias-permitio-retomar-viajes-nor-yungas-sud-yungas-larecaja_1798423150",
+   "titulo": "Una pausa en las lluvias permitió retomar los viajes hacia Nor Yungas, Sud Yungas y Larecaja",
+   "resumen": "La disminución de las precipitaciones permitió que vagonetas retomen los viajes desde la Terminal Minasa hacia Nor Yungas, Sud Yungas y Larecaja. Sin embargo, persisten los riesgos en las carreteras.",
+   "fecha": "2026-12-28T01:59:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/anh-activa-medidas-ante-baja-presion-en-gasoducto-carrasco-cochabamba/",
+   "titulo": "ANH activa medidas ante baja presión en gasoducto Carrasco-Cochabamba",
+   "resumen": "",
+   "fecha": "2026-12-28T01:44:02+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/bolivialeaks2026-konata-admite-un-error-de-740-000-registros-y-sale-a-buscar-infiltrados/",
+   "titulo": "BoliviaLeaks2026: Konata admite un “error” de 740.000 registros y sale a buscar infiltrados",
+   "resumen": "",
+   "fecha": "2026-12-28T01:38:40+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/rio-ichilo-alcanza-11-60-metros-inunda-comunidades-yapacani_1798421694",
+   "titulo": "El río Ichilo alcanza los 11,60 metros e inunda comunidades de Yapacaní",
+   "resumen": "El desborde ya provocó el ingreso de agua a Bananeros y la Cooperativa San Salvador, mientras se mantiene la alerta naranja en el municipio.",
+   "fecha": "2026-12-28T01:34:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-evismo-advierte-que-no-permitira-traiciones-y-anuncia-movilizaciones-en-defensa-de-la-democracia-y-la-vida-de-evo/?utm_source=rss&utm_medium=rss&utm_campaign=el-evismo-advierte-que-no-permitira-traiciones-y-anuncia-movilizaciones-en-defensa-de-la-democracia-y-la-vida-de-evo",
+   "titulo": "El evismo advierte que no permitirá traiciones y anuncia movilizaciones en “defensa de la democracia y la vida de Evo”",
+   "resumen": "El sector del evismo anunció que a partir del 3 de enero iniciará movilizaciones para “defender la democracia, los recursos naturales y la vida de Evo Morales”, e, incluso, la… The post El evismo advierte que no permitirá traiciones y anuncia movilizaciones en “defensa de la democracia y la vida de Evo” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T01:27:14+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eju.tv/2026/12/les-pido-que-nos-colaboren-familia-de-las-victimas-de-camiri-clama-ayuda-para-sepultarlas/",
+   "titulo": "«Les pido que nos colaboren»: Familia de las víctimas de Camiri clama ayuda para sepultarlas",
+   "resumen": "",
+   "fecha": "2026-12-28T01:18:16+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://abi.bo/despliegan-personal-militar-para-atender-a-familias-afectadas-por-deslizamientos-en-camiri/",
+   "titulo": "Despliegan personal militar para atender a familias afectadas por deslizamientos en Camiri",
+   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Las Fuerzas Armadas desplegaron este domingo personal militar del Regimiento de Caballería 1 “Cnl. Avaroa” para apoyar las labores de limpieza y retiro de material acumulado en viviendas afectadas por los deslizamientos registrados en el municipio de Camiri, Santa Cruz, donde cuatro integrantes de una misma familia […] La entrada Despliegan personal militar para atender a familias afectadas por…",
+   "fecha": "2026-12-28T01:16:27+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/comarapa-pierde-el-90-de-su-produccion-tras-desborde-del-rio-y-pide-declaratoria-de-desastre-MF25758510",
    "titulo": "Comarapa pierde el 90% de su producción tras desborde del río y pide declaratoria de desastre",
@@ -1685,6 +1755,13 @@
    "titulo": "Nueva jornada de disturbios y protestas contra el gobierno de Eisenkot en Israel: al menos 31 policías heridos y 100 detenidos",
    "resumen": "La concentración, declarada ilegal por las autoridades, derivó en enfrentamientos después de que asistentes rompieran los perímetros, lanzaran pirotecnia y encendieran fogatas en la principal autopista de Tel Aviv",
    "fecha": "2026-12-26T23:34:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusaron-a-tres-hombres-de-filadelfia-de-robar-mas-de-usd-600000-a-ancianos-haciendose-pasar-por-su-banco/",
+   "titulo": "Acusaron a tres hombres de Filadelfia de robar más de USD 600.000 a ancianos haciéndose pasar por su banco",
+   "resumen": "La investigación detalla una maniobra que usaba datos personales para contactar a las víctimas, obtener sus claves y retirar dinero antes de que advirtieran el fraude",
+   "fecha": "2026-12-26T23:23:52+00:00",
    "medio": "Infobae"
   },
   {
@@ -3436,83 +3513,6 @@
    "resumen": "Para la ocasión, las autoridades autorizaron el ingreso de niños, por lo que familias enteras hicieron largas filas para compartir un momento especial con su...",
    "fecha": "2026-12-25T22:44:56.715627+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-vehiculo-impacta-de-frente-contra-una-vagoneta-cuando-huia-de-la-policia-PD25731790",
-   "titulo": "Santa Cruz: Vehículo impacta de frente contra una vagoneta cuando huía de la Policía",
-   "resumen": "El hecho se registró en la capital cruceña, donde un vecino captó a un conductor, en presunto estado de ebriedad, escapando de la Policía",
-   "fecha": "2026-12-25T22:44:56.715627+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/farandula/grupo-bronco-esta-de-luto-anuncian-la-muerte-de-un-querido-musico-JD25732975",
-   "titulo": "Grupo Bronco está de luto: Anuncian la muerte de un querido músico",
-   "resumen": "Se trata de Salomón Guajardo Villarreal, tecladista y miembro fundador de Los Barón de Apodaca, murió a los 71 años en Nuevo León, México, el 22 de diciembre",
-   "fecha": "2026-12-25T22:44:56.715627+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/virales/haaland-celebra-la-navidad-vestido-de-un-papa-noel-inspirado-en-el-manchester-city-FD25732043",
-   "titulo": "Haaland celebra la Navidad vestido de un Papá Noel inspirado en el Manchester City",
-   "resumen": "El futbolista noruego dejó por un momento su traje deportivo para convertirse en ‘Santa Claus’",
-   "fecha": "2026-12-25T22:44:56.715627+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/farandula/mariah-carey-celebra-la-navidad-con-una-emotiva-dedicatoria-y-su-cancion-all-i-want-for-christmas-is-you-ND25731873",
-   "titulo": "Mariah Carey celebra la Navidad con una emotiva dedicatoria y su canción ‘All I want for Christmas is you’",
-   "resumen": "La artista estadounidense compartió un video en Instagram en el que aparece cantando su éxito navideño en medio de la nieve",
-   "fecha": "2026-12-25T22:44:56.715627+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/cisterna-cae-70-metros-termina-rio-caranavi/202612251838441001004.html",
-   "titulo": "Cisterna cae 70 metros y termina en un río en Caranavi",
-   "resumen": "Un camión cisterna se embarrancó cerca de 70 metros y llegó hasta un río en el sector Cajones, sobre la carretera a La Paz, la mañana de este viernes 25 de diciembre, según el reporte del SAR Bolivia Caranavi. \"Se constató que el camión...",
-   "fecha": "2026-12-25T22:38:44+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/nueve-fallecidos-riadas-tipuani-mapiri-sorata-sigue-busqueda/202612251833441001002.html",
-   "titulo": "Nueve fallecidos por riadas en Tipuani, Mapiri y Sorata; sigue la búsqueda",
-   "resumen": "Las riadas registradas en los municipios de Tipuani, Mapiri y Sorata, en el norte de La Paz, dejaron hasta el momento nueve personas fallecidas, ocho varones y una mujer, informó el comandante departamental de la Policía, Ricardo Terrazas. Además...",
-   "fecha": "2026-12-25T22:33:44+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/historia-acto-bondad-hizo-viral-navidad-pasada-siguieron-vidas_1798237710",
-   "titulo": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
-   "resumen": "Cuando Ronnie Lockwood llamó a la puerta de Rob y Dianne Parsons el 23 de diciembre de 1975, la joven pareja acogió bajo su protección a Ronnie, que era autista y no tenía hogar",
-   "fecha": "2026-12-25T22:28:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/cami%C3%B3n-cisterna-se-embarranca-cerca-de-70-metros-y-llega-hasta-un-r%C3%ADo-en-caranavi",
-   "titulo": "Camión cisterna se embarranca cerca de 70 metros y llega hasta un río en Caranavi",
-   "resumen": "Un camión cisterna se embarrancó cerca de 70 metros y llegó hasta un río en el sector Cajones, sobre la carretera a La Paz, la mañana de este viernes 25 de diciembre, según el reporte del SAR Bolivia Caranavi. \"Se constató que el camión cisterna llegó hasta el río\", señala el informe de la unidad de rescate, que recibió el aviso del accidente a las 08:20 de este viernes, por parte de personas que transitaban por el lugar. Tras conocer el hecho,…",
-   "fecha": "2026-12-25T22:25:56+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/xxxxxx-medios-cumplen-fallo-y-rectifican-informacion-sobre-hermano-de-ministro-justiniano/?utm_source=rss&utm_medium=rss&utm_campaign=xxxxxx-medios-cumplen-fallo-y-rectifican-informacion-sobre-hermano-de-ministro-justiniano",
-   "titulo": "“XXXXXX”: Medios cumplen fallo y rectifican información sobre hermano de Ministro Justiniano",
-   "resumen": "Reemplazando nombres con “XXXXXX”, tres medios de comunicación bolivianos cumplieron el fallo de una Sala Constitucional de Santa Cruz y rectificaron la información que publicaron sobre Diego Justiniano, hermano del… The post “XXXXXX”: Medios cumplen fallo y rectifican información sobre hermano de Ministro Justiniano first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-25T22:21:11+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://oxigeno.bo/senamhi-advierte-posibles-desbordes-de-rios-del-25-de-diciembre-al-4-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=senamhi-advierte-posibles-desbordes-de-rios-del-25-de-diciembre-al-4-de-enero",
-   "titulo": "Senamhi advierte posibles desbordes de ríos del 25 de diciembre al 4 de enero",
-   "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) emitió un aviso de alerta naranja y otro de alerta amarilla por posibles desbordes de ríos en los nueve departamentos del país.… The post Senamhi advierte posibles desbordes de ríos del 25 de diciembre al 4 de enero first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-25T22:03:08+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/navidad-dos-accidentes-transito-registrados-dia-hoy-afectan-circulacion-vehicular-carretera-vias-pacenas-benianas_1798236113",
-   "titulo": "Navidad: Dos accidentes de tránsito registrados el día de hoy afectan la circulación vehicular en la carretera en vías paceñas y benianas",
-   "resumen": "Las autoridades policiales recomendaron a los conductores circular con precaución. Un camión cisterna terminó cayendo a las aguas del río Cajones. Según la información preliminar, el vehículo se encontraba vacío al momento del accidente",
-   "fecha": "2026-12-25T22:01:53+00:00",
-   "medio": "El Deber"
   }
  ]
 }
