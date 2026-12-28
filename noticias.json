@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T23:39:18.031706+00:00",
+ "actualizado": "2026-12-28T01:15:25.572654+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,69 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/sociedad/comarapa-pierde-el-90-de-su-produccion-tras-desborde-del-rio-y-pide-declaratoria-de-desastre-MF25758510",
+   "titulo": "Comarapa pierde el 90% de su producción tras desborde del río y pide declaratoria de desastre",
+   "resumen": "El alcalde Ernesto Guzmán informó que unas 100 hectáreas de frutilla, papa y hortalizas quedaron destruidas tras la riada más fuerte desde 2003 y pidió ayuda...",
+   "fecha": "2026-12-28T01:15:25.572654+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/recuperan-cuerpos-madre-tres-hijos-sepultados-deslizamiento-camiri_1798419654",
+   "titulo": "Recuperan los cuerpos de una madre y sus tres hijos sepultados tras un deslizamiento en Camiri",
+   "resumen": "El deslizamiento de una vivienda en el barrio San Francisco acabó con la vida de una mujer de 29 años y sus pequeños de 7, 6 y 4 años.",
+   "fecha": "2026-12-28T01:00:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/anh-reporta-disminucion-de-la-presion-en-gasoducto-debido-a-fenomenos-climatologicos-en-el-sillar/",
+   "titulo": "ANH reporta disminución de la presión en gasoducto debido a fenómenos climatológicos en El Sillar",
+   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).– La Agencia Nacional de Hidrocarburos (ANH) informó este domingo sobre la disminución de la presión en el Gasoducto Carrasco-Cochabamba (GCC), en el sector de El Sillar, a consecuencia de los fenómenos climatológicos. Ante esta situación, el ente regulador indicó que coordina las tareas de mantenimiento que ejecuta […] La entrada ANH reporta disminución de la presión en gasoducto debido a fenómenos…",
+   "fecha": "2026-12-28T00:51:08+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/habra-cortes-agua-saipina-pide-poblacion-guardar-reservas-tomar-previsiones_1798417987",
+   "titulo": "¿Habrá cortes de agua en Saipina? Piden a la población guardar reservas y tomar previsiones",
+   "resumen": "Emapas advirtió sobre una afectación en el sistema de agua potable que podría ocasionar inconvenientes en el servicio. La población debe tomar previsiones mientras se realizan las reparaciones.",
+   "fecha": "2026-12-28T00:34:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/mujeres-uru-chipaya-unen-saberes-ancestrales-y-tecnologia-para-enfrentar-el-cambio-climatico/",
+   "titulo": "Mujeres Uru Chipaya unen saberes ancestrales y tecnología para enfrentar el cambio climático",
+   "resumen": "Oruro, 27 de diciembre de 2026 (ABI).- En los ayllus Uru Chipaya, cuatro mujeres asumieron una misión vital para el futuro de sus comunidades: anticiparse a los efectos del cambio climático para proteger cultivos, animales y vidas humanas. Jheydi Huarachi, Alicia Mamani, Silvia Mamani y Nade Mamani se convirtieron en Guardianas del Clima, una labor […] La entrada Mujeres Uru Chipaya unen saberes ancestrales y tecnología para enfrentar el cambio…",
+   "fecha": "2026-12-28T00:30:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/vecinos-evitan-incendio-garrafa-gas-convierta-tragedia-yapacani_1798417519",
+   "titulo": "Vecinos evitan que incendio por una garrafa de gas se convierta en una tragedia en Yapacaní",
+   "resumen": "El fuego se desató la tarde de este domingo en el barrio Jardín del Ambaró. La rápida intervención de los residentes y propietarios impidió que las llamas se extendieran.",
+   "fecha": "2026-12-28T00:25:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/alerta-naranja-vigencia-4-enero/202612272022581001101.html",
+   "titulo": "Alerta naranja está en vigencia hasta el 4 de enero",
+   "resumen": "En Cochabamba, una riada arrasó viviendas y cultivos en Río Grande, municipio de Pojo, mientras que una mazamorra afectó la carretera hacia Santa Cruz, en el sector de El Sillar, donde posteriormente se restableció la circulación vehicular con precaución.",
+   "fecha": "2026-12-28T00:22:58+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/agrupacion-hiru-hichu-sufre-accidente-transito-carretera-paz-desaguadero/202612272010381001099.html",
+   "titulo": "Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero",
+   "resumen": "\"¿Qué se supone que debemos hacer con los choferes que manejan borrachos? Acabamos de sufrir un accidente\", reportó el grupo a través de sus redes sociales.",
+   "fecha": "2026-12-28T00:10:38+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/abc-despeja-ruta-comarapa-afectada-derrumbes-mazamorra_1798414997",
+   "titulo": "La ABC despeja ruta a Comarapa afectada por derrumbes y mazamorra",
+   "resumen": "Maquinaria pesada y una cuadrilla de emergencia retiraron rocas y sedimentos en el sector Catalinas, donde el material bloqueó parte de la vía La Siberia-Comarapa.",
+   "fecha": "2026-12-27T23:43:17+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/militares-retiran-escombros-y-ayudan-a-familias-afectadas-tras-tragedia-en-camiri-JF25755297",
    "titulo": "Militares retiran escombros y ayudan a familias afectadas tras tragedia en Camiri",
    "resumen": "Veinte soldados del Regimiento Avaroa trabajan en Alto San Francisco y Zanja Coronación, mientras Defensa Civil y la Alcaldía evalúan los daños para asistir ...",
@@ -27,6 +90,13 @@
    "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Este domingo, los integrantes de la agrupación Hiru Hichu sufrieron un accidente de tránsito en la carretera que conecta La Paz con Desaguadero. «¿Qué se supone que debemos hacer con los choferes que manejan borrachos? Acabamos de sufrir un accidente», reportó el grupo a través de sus […] La entrada Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero se publicó primero…",
    "fecha": "2026-12-27T23:26:09+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/4-fallecidos-4-viviendas-afectadas-militares-movilizan-camiri-retirar-tierra-escombros_1798413314",
+   "titulo": "Cuatro fallecidos y 4 viviendas afectadas: militares se movilizan en Camiri para retirar tierra y escombros",
+   "resumen": "Militares, Defensa Civil y personal municipal trabajan en la limpieza de viviendas afectadas por los deslizamientos. Cuatro integrantes de una misma familia perdieron la vida.",
+   "fecha": "2026-12-27T23:15:14+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/alerta-naranja-en-vigencia-hasta-el-4-de-enero/",
@@ -47,6 +117,13 @@
    "titulo": "Seis departamentos, bajo alerta tras pronóstico de tormentas eléctricas y lluvias",
    "resumen": "Defensa Civil advierte sobre precipitaciones moderadas y temporalmente fuertes, acompañadas de descargas eléctricas, desde este domingo hasta la madrugada del lunes.",
    "fecha": "2026-12-27T22:55:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/no-queremos-guerra-no-tememos-diaz-canel-responde-posible-operacion-militar-ee-uu-cuba_1798411639",
+   "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
+   "resumen": "\"Defendemos la paz y promovemos el entendimiento entre naciones, como también, nadie lo dude, defenderemos nuestra soberanía e integridad territorial si nos agreden\", escribió el presidente cubano.",
+   "fecha": "2026-12-27T22:47:19+00:00",
    "medio": "El Deber"
   },
   {
@@ -83,6 +160,13 @@
    "resumen": "Norma del IRS restringiría devoluciones tributarias para personas con ciertos estatus migratorios, mientras dos demandas federales buscan suspenderla antes de 2027",
    "fecha": "2026-12-27T22:32:00+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/multideportivo/20261227/ocho-golfistas-bolivianos-reciben-invitacion-su-ranking-mundial",
+   "titulo": "Ocho golfistas bolivianos reciben invitación por su ranking mundial para disputar el LAAC 2027",
+   "resumen": "La Federación Boliviana de Golf (FBG) informa que el país estará representado por ocho deportistas en el Latin America Amateur Championship (LAAC) 2027, uno de los torneos masculinos más importantes que cumplirá con su decimosegunda edición y que se desarrollará en Playa del Carmen, México (del 14 al 17 de enero). Vicente Quiroga, Flavio Sameja, Cristian Terceros, Eric Velasco, Benjamín Chávez, Enrique Galindo, Matías Monasterio y Mateo Pérez…",
+   "fecha": "2026-12-27T22:22:18+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/pais/bolivia-establece-requisitos-metas-gestion-designacion-embajadores/202612271822151001097.html",
@@ -148,11 +232,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261227/verde-ya-tiene-sus-elegidos-encarar-sudamericano-sub-20",
+   "titulo": "La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20",
+   "resumen": "La selección boliviana masculina Sub-20 tiene definida la nómina de futbolistas con los que comenzará su preparación para el Campeonato Sudamericano de la categoría, que se disputará en Colombia del 22 de enero al 7 de febrero de 2027, informó este domingo la Federación Boliviana de Fútbol (FBF). El combinado nacional pondrá en marcha su primer microciclo este lunes 28 de diciembre en Santa Cruz, bajo la dirección técnica de Gabriel Ramírez, con…",
+   "fecha": "2026-12-27T21:39:31+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/inundaciones-golpean-valles-amenazan-produccion-agricola_1798407440",
    "titulo": "Inundaciones golpean a los Valles cruceños y amenazan la producción agrícola",
    "resumen": "El desborde del río Comarapa afectó cultivos, animales e infraestructura pública. En Saipina preocupa el taponamiento de la última válvula de la represa, fundamental para el riego.",
    "fecha": "2026-12-27T21:37:20+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261227/cochabamba-santa-cruz-liberan-vias-san-jacinto-locotal-reabren-carril",
+   "titulo": "Cochabamba-Santa Cruz: Liberan vías en San Jacinto-Locotal y reabren un carril en el puente Antahuacana",
+   "resumen": "Tras desplegar maquinaria pesada en la carretera Cochabamba-Santa Cruz, la Administradora Boliviana de Carreteras (ABC) rehabilitó este domingo la circulación con precaución en ambos sentidos del sector San Jacinto-Locotal y en un carril del puente Antahuacana, luego de que ambos puntos fueran afectados por un deslizamiento y una mazamorra. El personal de la estatal caminera ejecutó labores de despeje de la plataforma y retiro de escombros…",
+   "fecha": "2026-12-27T21:31:15+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/agotamiento-calor-golpe-calor-diferenciarlos-cuando-acudir-medico_1798406693",
@@ -344,6 +442,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/tragedia-camiri-mazamorra-deja-vida-madre-sus-tres-hijos",
+   "titulo": "Tragedia en Camiri: una mazamorra deja sin vida a una madre y sus tres hijos",
+   "resumen": "A consecuencia de las precipitaciones caídas el sábado, se reportó la desaparición de una madre y sus tres hijos tras el deslizamiento de una mazamorra sobre su vivienda, ubicada en el barrio San Francisco del municipio de Camiri, en Santa Cruz a consecuencia de intensas precipitaciones. En las ultimas horas, se reportó el hallazgo de los cuerpos sin vida de las cuatro personas.",
+   "fecha": "2026-12-27T19:27:10+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/soria-toma-mando-aurora-suma-alaniz-acosta_1798399522",
    "titulo": "Soria toma el mando de Aurora y suma a Alaniz y Acosta",
    "resumen": "El Equipo del Pueblo confirmó a Mauricio Soria como su nuevo director técnico y sumó a los atacantes uruguayos Martín Alaniz y Nahuel Acosta, con quienes el entrenador coincidió en Blooming durante la temporada 2025.",
@@ -414,6 +519,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/felcn-secuestra-mas-220-paquetes-droga-operativos-cochabamba-santa",
+   "titulo": "FELCN secuestra más de 220 paquetes con droga en operativos en Cochabamba, Santa Cruz y Potosí",
+   "resumen": "La Fuerza Especial de Lucha Contra el Narcotráfico (FELCN) informó este domingo sobre el secuestro de más de 220 paquetes con marihuana en distintos operativos realizados en los departamentos de Cochabamba, Santa Cruz y Potosí. En Cochabamba, durante un control vehicular, efectivos de UMOPAR Locotal identificaron a una ciudadana brasileña que viajaba en un vehículo de servicio expreso con destino al municipio de Bulo Bulo. En sus dos equipajes…",
+   "fecha": "2026-12-27T18:17:13+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/27/los-angeles-prohibe-al-publico-comprar-o-manipular-aves-vivas-tras-detectar-gripe-aviar-en-cinco-mercados/",
    "titulo": "Los Ángeles prohíbe al público comprar o manipular aves vivas tras detectar gripe aviar en cinco mercados",
    "resumen": "La orden sanitaria mantiene abiertos los comercios para venta alimentaria, exige protección laboral y responde a hallazgos recientes del virus H5N1 en California",
@@ -433,6 +545,13 @@
    "resumen": "El mandatario republicano aseguró que parte de los fondos enviados por inmigrantes termina en manos de delincuentes y dijo que formalizará la decisión mediante una orden ejecutiva \"para detener a estos estafadores y proteger la seguridad nacional\"",
    "fecha": "2026-12-27T18:04:51+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/ministerio-salud-contabiliza-10-fallecidos-lluvias-paz",
+   "titulo": "Ministerio de Salud contabiliza 10 fallecidos por las lluvias en La Paz",
+   "resumen": "La ministra de Salud, Marcela Flores, informó este domingo, 27 de diciembre, que en La Paz se contabiliza un total de 10 fallecidos tras las intensas lluvias en el norte del departamento. \"Tenemos una lista de diez fallecidos en La Paz, de los cuales tres se han confirmado con certificado de defunción\", indicó la autoridad en conferencia de prensa. De acuerdo a la ministra, la causa de los decesos es ahogamiento por sumersión y politraumatismo…",
+   "fecha": "2026-12-27T18:04:50+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/ministerio-de-salud-reporta-10-personas-fallecidas-a-causa-de-las-riadas/",
@@ -3394,125 +3513,6 @@
    "resumen": "Las autoridades policiales recomendaron a los conductores circular con precaución. Un camión cisterna terminó cayendo a las aguas del río Cajones. Según la información preliminar, el vehículo se encontraba vacío al momento del accidente",
    "fecha": "2026-12-25T22:01:53+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/fuerzas-federales-asisten-comunidades-evacuadas-inundaciones-noreste-argentina_1798236018",
-   "titulo": "Fuerzas federales asisten a comunidades evacuadas por inundaciones en noreste de Argentina",
-   "resumen": "El director provincial de Defensa Civil, Bruno Lovinson, informó el lunes de que 2.660 personas habían sido evacuadas o autoevacuadas ante la crecida del Paraná, río que nace en Brasil y recorre también Paraguay y Argentina",
-   "fecha": "2026-12-25T22:00:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/un-nacimiento-de-plata-del-siglo-xvii-anuncia-la-navidad-en-la-casa-de-la-libertad/",
-   "titulo": "Un nacimiento de plata del siglo XVII anuncia la Navidad en la Casa de la Libertad",
-   "resumen": "Sucre, 25 de diciembre de 2026 (ABI).- En medio de la historia que guardan sus muros, la Casa de la Libertad tiene en estos días un motivo especial para atraer las miradas: un nacimiento de plata que, cada Navidad, deja por un momento su espacio habitual de exhibición para mostrarse hacia la calle. Sus pequeñas […] La entrada Un nacimiento de plata del siglo XVII anuncia la Navidad en la Casa de la Libertad se publicó primero en ABI .",
-   "fecha": "2026-12-25T22:00:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/es-oficial-armando-urioste-se-queda-hasta-que-el-legislativo-elija-al-fiscal-general-titular-KC25728727",
-   "titulo": "Es oficial: Armando Urioste se queda hasta que el Legislativo elija al fiscal general titular",
-   "resumen": "El fiscal interino José Armando Urioste juró el cargo el lunes 5 de octubre y debe cumplir funciones durante 90 días, es decir, hasta el 3 de enero, pero la ...",
-   "fecha": "2026-12-25T21:43:04.149471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/asi-estara-el-tiempo-en-el-eje-central-del-pais-durante-el-ultimo-fin-de-semana-de-2026-OD25731807",
-   "titulo": "Así estará el tiempo en el eje central del país durante el último fin de semana de 2026",
-   "resumen": "Santa Cruz alcanzará los 34°C el sábado sin lluvias, mientras que Cochabamba y La Paz tendrán chubascos por la tarde y un domingo más frío y lluvioso.",
-   "fecha": "2026-12-25T21:43:04.149471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/buscas-trabajo-mrbeast-lanza-ofertas-de-empleo-remoto-en-diferentes-areas-AD25731890",
-   "titulo": "¿Buscas trabajo? MrBeast lanza ofertas de empleo remoto en diferentes áreas",
-   "resumen": "En total, son 92 las vacantes laborales que se pueden aplicar en Estados Unidos, Latinoamérica y bajo modalidad remota",
-   "fecha": "2026-12-25T21:43:04.149471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/historico-alto-supero-22-c-rompio-record-calor-despues-29-anos_1798234803",
-   "titulo": "Histórico: El Alto superó los 22°C y rompió su récord de calor después de 29 años",
-   "resumen": "Los datos revelan que el anterior récord se remonta al año 1997. De acuerdo al Senamhi, esta anomalía se debió a la falta de humedad y las consecuencias del Fenómeno de El Niño.",
-   "fecha": "2026-12-25T21:40:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/rio-paraguay-marca-nuevo-record-sube-asuncion-9-03-metros-medio-nino_1798234705",
-   "titulo": "El río Paraguay marca nuevo récord y sube en Asunción a 9,03 metros en medio de El Niño",
-   "resumen": "Asunción fue declarada en alerta roja por la intendenta (alcaldesa), Soledad Núñez, el pasado 8 de diciembre, horas antes de un temporal con vientos de más de 100 kilómetros por hora que arrasó con más de 1.500 árboles y derribó partes del tendido eléctrico",
-   "fecha": "2026-12-25T21:38:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/miner%C3%ADa-en-bolivia-2026-r%C3%ADos-contaminados-muertes-y-un-da%C3%B1o-que-nadie-termina-de",
-   "titulo": "Minería en Bolivia 2026: Ríos contaminados, muertes y un daño que nadie termina de contar",
-   "resumen": "Nueva Presencia Bolivia cierra 2026 sin un registro público y consolidado que permita saber cuántos desastres ambientales provocó la minería, cuántas familias resultaron afectadas ni cuánto se perdió. Los reportes oficiales, estudios y publicaciones de prensa muestran, sin embargo, un problema que va del altiplano a la Amazonía. Ollerías: el dique que colapsó en Potosí Residuos mineros tras el colapso del dique de colas en Ollerías, Potosí,…",
-   "fecha": "2026-12-25T21:30:58+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/paraguay-elevan-28-fallecidos-causa-fenomeno-nino_1798233895",
-   "titulo": "Paraguay: se elevan a 28 los fallecidos por causa del fenómeno El Niño",
-   "resumen": "En Asunción, donde residen unas 500.000 personas, las aguas han anegado barrios ribereños y desplazado a 41.276 vecinos, según la última actualización del Portal Municipal de Emergencia.",
-   "fecha": "2026-12-25T21:24:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jp-asegura-2027-sera-ano-cosechar-frutos-gestion_1798232940",
-   "titulo": "JP asegura que el 2027 será un año para cosechar los frutos de su gestión",
-   "resumen": "La principal autoridad del departamento cruceño añadió que no será un camino fácil, pero tiene fe en que se saldrá adelante",
-   "fecha": "2026-12-25T21:09:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/iberia-ikea-suman-oleada-ciberataques-empresas-espana_1798232785",
-   "titulo": "Iberia e Ikea se suman a la oleada de ciberataques contra empresas en España",
-   "resumen": "Esta oleada de ciberataques ha afectado igualmente a organismos públicos como la Agencia Tributaria, que sufrió entre el 4 y el 9 de diciembre \"consultas masivas no autorizadas\" que permitieron acceder a nombres y apellidos a partir del número de identificación fiscal (NIF) de ciudadanos.",
-   "fecha": "2026-12-25T21:06:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/entregan-ayuda-humanitaria-a-tipuani-mapiri-y-guanay-ante-emergencias-en-el-norte-paceno/",
-   "titulo": "Entregan ayuda humanitaria a Tipuani, Mapiri y Guanay ante emergencias en el norte paceño",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- La Asociación de Gobiernos Autónomos Municipales del Departamento de La Paz (Agamdepaz) entregó ayuda humanitaria a los municipios de Tipuani, Mapiri y Guanay, afectados por las inundaciones registradas en el norte del departamento de La Paz. La entrega fue encabezada por el presidente de Agamdepaz, Vicente Yujra, […] La entrada Entregan ayuda humanitaria a Tipuani, Mapiri y Guanay ante emergencias en el…",
-   "fecha": "2026-12-25T20:55:32+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/aludes-lodo-bloquean-varias-carreteras-peru-dejan-cientos-pasajeros-varados_1798231812",
-   "titulo": "Aludes de lodo bloquean varias carreteras de Perú y dejan cientos de pasajeros varados",
-   "resumen": "Cientos de pasajeros tuvieron que recibir la Navidad en la carretera y que en algunos casos se habían quedado sin alimentos ni agua. El Ministerio de Transportes y Comunicaciones detalló que el sector más afectado es el tramo La Planchada-Ocoña, donde se han producido dos erosiones con colapso de la mitad de la plataforma de la vía",
-   "fecha": "2026-12-25T20:50:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/vuelos-cancelados-cortes-luz-estados-unidos-potente-tormenta-navidad_1798231565",
-   "titulo": "Vuelos cancelados y cortes de luz en Estados Unidos por una potente tormenta en Navidad",
-   "resumen": "Las lluvias y las nevadas también complican los desplazamientos por carretera en unas fechas en las que se prevé que unos 122 millones de personas viajen a más de 80 kilómetros de sus hogares",
-   "fecha": "2026-12-25T20:46:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/habia-prometido-volver-por-navidad-velan-al-minero-que-murio-tras-quedar-atrapado-en-la-mina-de-sorata-PD25731907",
-   "titulo": "“Había prometido volver por Navidad”: Velan al minero que murió tras quedar atrapado en la mina de Sorata",
-   "resumen": "Juan Carlos Ramírez, de 42 años, deja tres hijos en la orfandad. Trabajaba como minero hace casi cinco años sin contrato y ahora sus familiares piden ayuda a...",
-   "fecha": "2026-12-25T20:44:53.101735+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/25/acusaron-a-tres-hombres-de-filadelfia-de-robar-mas-de-usd-600000-a-ancianos-haciendose-pasar-por-su-banco/",
-   "titulo": "Acusaron a tres hombres de Filadelfia de robar más de USD 600.000 a ancianos haciéndose pasar por su banco",
-   "resumen": "La investigación detalla una maniobra que usaba datos personales para contactar a las víctimas, obtener sus claves y retirar dinero antes de que advirtieran el fraude",
-   "fecha": "2026-12-25T20:41:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/derrumbe-bloquea-el-tramo-santa-rosa-colopampa-sedcam-atiende-la-emergencia-en-la-paz/",
-   "titulo": "Derrumbe bloquea el tramo Santa Rosa–Colopampa; Sedcam atiende la emergencia en La Paz",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- El Gobierno Autónomo Departamental de La Paz, a través del Servicio Departamental de Caminos (Sedcam), movilizó maquinaria pesada y personal operativo para atender el derrumbe registrado en el tramo Santa Rosa–Colopampa, en el municipio de La Asunta, ubicado en la provincia Sud Yungas, que provocó la interrupción […] La entrada Derrumbe bloquea el tramo Santa Rosa–Colopampa; Sedcam atiende la emergencia en…",
-   "fecha": "2026-12-25T20:26:54+00:00",
-   "medio": "ABI"
   }
  ]
 }
