@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:49:04.006593+00:00",
+ "actualizado": "2026-12-28T23:47:59.359134+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,90 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tension-en-la-embajada-de-eeuu-activistas-con-banderas-cubanas-protestan-y-se-registra-amague-de-enfrentamiento-HI25785165",
+   "titulo": "Tensión en la Embajada de EEUU: Activistas con banderas cubanas protestan y se registra amague de enfrentamiento",
+   "resumen": "Un contingente policial cerró la circulación vehicular en las avenidas Arce y 6 de Agosto, en La Paz, y desplegó efectivos de la UTOP en inmediaciones de la ...",
+   "fecha": "2026-12-28T23:47:59.359134+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ypfb-filas-de-cisternas-en-palmasola-se-deben-a-ingreso-de-volumenes-adicionales-de-combustible-FI25785264",
+   "titulo": "YPFB: Filas de cisternas en Palmasola se deben a ingreso de volúmenes adicionales de combustible",
+   "resumen": "Según el reporte, hasta el domingo, 196 cisternas cargadas con gasolina y 384 con diésel se mantenían a la espera para descargar en los tanques de YPFB Logís...",
+   "fecha": "2026-12-28T23:47:59.359134+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/comandante-alvarez-en-palmasola-tenian-mejor-internet-que-en-el-comando-de-santa-cruz-CI25785106",
+   "titulo": "Comandante Álvarez: “En Palmasola tenían mejor internet que en el Comando de Santa Cruz”",
+   "resumen": "Adrián Álvarez, comandante general de la Policía, pide a autoridades departamentales y municipales asignar recursos para proveer de tecnología a la instituci...",
+   "fecha": "2026-12-28T23:47:59.359134+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/el-agua-estaba-casi-a-un-metro-de-altura-asi-se-inundo-un-kinder-en-comarapa-JI25784782",
+   "titulo": "“El agua estaba casi a un metro de altura”: Así se inundó un kínder en Comarapa",
+   "resumen": "Una de las encargadas del kínder Santa Cruz de Lima en Comarapa relató la situación que vivieron entre el fin de semana y la madrugada de este lunes",
+   "fecha": "2026-12-28T23:47:59.359134+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/tuto-los-castristas-dirigieron-el-saqueo-del-gas-y-dolares-de-bolivia-mientras-socapaban-el-narcotrafico-MI25784923",
+   "titulo": "Tuto: “Los castristas dirigieron el saqueo del gas y dólares de Bolivia, mientras socapaban el narcotráfico”",
+   "resumen": "Tras el ataque de EEUU a objetivos militares cubanos, el expresidente Tuto Quiroga señaló que el castrismo trató de subvertir la democracia en prácticamente ...",
+   "fecha": "2026-12-28T23:47:59.359134+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/riada-en-chuquisaca-deja-un-hombre-fallecido-y-un-nino-de-tres-anos-desaparecido-II25784682",
+   "titulo": "Riada en Chuquisaca deja un hombre fallecido y un niño de tres años desaparecido",
+   "resumen": "La riada también arrastró dos vehículos en el municipio de Villa Las Carreras. Según Bomberos, las víctimas se encontraban a orillas del río cuando fueron so...",
+   "fecha": "2026-12-28T23:47:59.359134+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/california-se-prepara-para-semanas-de-tormentas-por-el-nino-riesgo-de-inundaciones-y-hasta-3-metros-de-nieve/",
+   "titulo": "California se prepara para semanas de tormentas por El Niño: riesgo de inundaciones y hasta 3 metros de nieve",
+   "resumen": "Este fenómeno amenaza con lluvias intensas sobre San Francisco, deslizamientos montañosos, vientos fuertes, cortes eléctricos, nevadas excepcionales en amplias zonas durante el Año Nuevo",
+   "fecha": "2026-12-28T23:39:04+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/marco-velasco-tenia-esperanza-poder-quedarme-oriente_1798501024",
+   "titulo": "Marco Velasco: “Tenía la esperanza de poder quedarme en Oriente”",
+   "resumen": "En entrevista con Última Jugada de DIEZ, el joven futbolista se refirió a su conflictiva salida del conjunto albiverde y expresó sus expectativas de cara a la temporada 2027 con Aurora.",
+   "fecha": "2026-12-28T23:37:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-fija-postura-cuba-pide-paz-dialogo-respeto-derecho-internacional_1798498755",
+   "titulo": "Bolivia fija postura sobre Cuba: pide paz, diálogo y respeto al derecho internacional",
+   "resumen": "El pronunciamiento de la Cancillería boliviana se produce después de los ataques militares de Estados Unidos contra instalaciones en el puerto de La Habana, acción que generó el rechazo del Gobierno cubano",
+   "fecha": "2026-12-28T22:59:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/hallan-antenas-starlink-en-palmasola-y-jp-velasco-protesta-no-puede-ser-que-presos-tengan",
+   "titulo": "Hallan antenas Starlink en Palmasola y JP Velasco protesta \"no puede ser que presos tengan mejor internet que nosotros\"",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, cuestionó que privados de libertad de Palmasola tengan acceso a internet satelital, luego del hallazgo de seis antenas Starlink instaladas en los techos de distintos pabellones del penal. \"No puede ser que los presos tengan mejor internet que incluso nosotros. Tienen internet satelital, nosotros a veces sufrimos por las empresas que proveen el servicio\", manifestó Velasco al referirse al…",
+   "fecha": "2026-12-28T22:57:21+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/bolivia-sub-20-pone-marcha-preparacion-rumbo-sudamericano-colombia_1798498610",
+   "titulo": "Bolivia Sub-20 pone en marcha su preparación rumbo al Sudamericano de Colombia",
+   "resumen": "El seleccionador nacional habló con Última Jugada de DIEZ sobre la preparación de Bolivia para el Sudamericano, que se disputará del 22 de enero al 7 de febrero en Colombia.",
+   "fecha": "2026-12-28T22:56:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/envian-agua-alimento-familias-afectadas-sequia-desbordes-rios-municipios-crucenos_1798498385",
+   "titulo": "Envían agua y alimento para familias afectadas por sequía y desbordes de ríos en municipios cruceños",
+   "resumen": "La ayuda fue destinada para beneficiar a 2.200 familias de tres municipios de los valles cruceños y Yapacaní. Asimismo, permitirá contribuir en la recuperación de las actividades agropecuarias de estas zonas productivas",
+   "fecha": "2026-12-28T22:53:05+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/canal-rural/incertidumbre-en-el-sector-agropecuario-cao-alerta-sobre-los-efectos-del-super-nino-BI25784588",
    "titulo": "Incertidumbre en el sector agropecuario: CAO alerta sobre los efectos del Súper Niño",
@@ -64,6 +148,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/economia/aceleran-descarga-580-cisternas-varadas-refineria-estatal-petrolera-preve-normalizar-operaciones-proximos-dias_1798497851",
+   "titulo": "Aceleran descarga de 580 cisternas varadas en la refinería y estatal petrolera prevé normalizar operaciones en los próximos días",
+   "resumen": "Algunos conductores afirmaron que permanecen en las afueras de la refinería desde hace dos semanas, incluso pasaron la Nochebuena en sus cisternas para no perder su lugar en la fila.",
+   "fecha": "2026-12-28T22:44:11+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/sequias-lluvias-golpean-45-municipios-paz/202612281842191001163.html",
    "titulo": "Sequías y lluvias golpean a 45 municipios de La Paz",
    "resumen": "El gobernador Luis Revilla señaló que la Gobernación ya ejecutaba acciones para atender a las familias perjudicadas por la falta de agua, en coordinación con los gobiernos municipales.",
@@ -83,6 +174,13 @@
    "resumen": "Desde la física, la matemática y la ciencia de la complejidad, el vigésimo cuarto Curso Boliviano de Sistemas Complejos exploró a la sociedad como un entramado dinámico de individuos cuyas interacciones dan lugar a fenómenos colectivos emergentes, además examinó los mecanismos que conducen al consenso, la fragmentación, la polarización y la formación de comunidades en escenarios sociales, políticos, electorales y de movilización colectiva.",
    "fecha": "2026-12-28T22:35:39+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/restablecen-transitabilidad-carretera-nueva-cochabamba-santa-cruz-valles-crucenos_1798496503",
+   "titulo": "Restablecen la transitabilidad en la carretera nueva Cochabamba – Santa Cruz y los valles cruceños",
+   "resumen": "La ABC todavía opera en varios puntos de la carretera realizando la limpieza y despeje de vías. Piden a los transportistas conducir con precaución.",
+   "fecha": "2026-12-28T22:21:43+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/mexico-reporta-1-592-connacionales-cuba-asistencia-consular-ataque-ee-uu_1798496469",
@@ -3414,104 +3512,6 @@
    "titulo": "Crecida del río en Comarapa inunda viviendas, cultivos y una unidad educativa",
    "resumen": "Las intensas lluvias provocaron el desborde del río y el ingreso de agua y lodo a sectores urbanos y agrícolas",
    "fecha": "2026-12-27T14:33:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/hezbollah-advirtio-que-la-muerte-de-su-jefe-del-estado-mayor-traera-consecuencias-peligrosas-para-libano-y-la-region/",
-   "titulo": "Hezbollah amenazó con “consecuencias peligrosas” para Líbano y la región por la muerte de su jefe del Estado Mayor",
-   "resumen": "Ali Damoush, jefe del consejo ejecutivo del grupo terrorista, lanzó esa amenaza durante el funeral en Beirut de Abu Issa, quien fue abatido el sábado en un bombardeo israelí",
-   "fecha": "2026-12-27T14:31:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/lluvias-provocan-riadas-inundaciones-y-deslizamiento-en-cinco-departamentos-del-pais/",
-   "titulo": "Lluvias provocan riadas, inundaciones y deslizamiento en cinco departamentos del país",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Las intensas lluvias registradas durante el fin de semana provocaron riadas, inundaciones y deslizamientos en los departamentos de Chuquisaca, La Paz, Santa Cruz, Cochabamba y Tarija, con afectaciones a viviendas, unidades educativas, áreas de cultivo y carreteras. Entre las emergencias reportadas, dos personas permanecen desaparecidas luego de […] La entrada Lluvias provocan riadas, inundaciones y…",
-   "fecha": "2026-12-27T14:27:46+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261227/reforma-judicial-30-anos-promesas-incumplidas",
-   "titulo": "Reforma judicial: 30 años de promesas incumplidas",
-   "resumen": "Bolivia lleva más de tres décadas intentando reformar su sistema judicial. Cambió su estructura institucional, creó tribunales, modificó los mecanismos de designación e incorporó la elección popular de magistrados. Sin embargo, la retardación de justicia, la corrupción, la falta de independencia y la desconfianza ciudadana persisten. El abogado y analista político Paúl Coca, en entrevista con Los Tiempos, identifica el problema estructural: “El…",
-   "fecha": "2026-12-27T14:26:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261227/ponen-duda-independencia-judicial-pais",
-   "titulo": "ponen en duda la Independencia judicial en el país",
-   "resumen": "Dos hechos ocurridos la semana pasada han recordado un tema pendiente que Bolivia viene arrastrando desde hace varias décadas: la necesidad de una reforma urgente para dotar a Bolivia de un sistema judicial independiente. Y ha develado además el riesgo constante de sometimiento de la justicia al poder político. El primero de estos dos acontecimientos fue la declaración del presidente del Estado, Rodrigo Paz, quien aseguró en una entrevista que…",
-   "fecha": "2026-12-27T14:19:34+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/loza-%E2%80%9Csi-sube-la-gasolina-estar%C3%ADamos-en-puertas-de-cerrar-la-gobernaci%C3%B3n%E2%80%9D",
-   "titulo": "Loza: “si sube la gasolina estaríamos en puertas de cerrar la Gobernación”",
-   "resumen": "Ante la situación económica y la falta de asignación de recursos, el gobernador Leonardo Loza manifestó la posibilidad de que cierre la Gobernación de Cochabamba, en particular si es que sube el precio de la gasolina. “Aparte del costo del combustible del diésel, peor todavía si sube gasolina, en realidad estaríamos a puertas de cerrar nuestra Gobernación”, dijo Loza en el programa radial de Evo Morales. Criticó la política económica del…",
-   "fecha": "2026-12-27T14:19:21+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261227/reformas-pendientes-sistema-justicia",
-   "titulo": "las Reformas pendientes en el sistema de justicia",
-   "resumen": "En Bolivia, la independencia judicial, la selección meritocrática de magistrados, una carrera judicial institucionalizada y un presupuesto suficiente son algunas de las propuestas de cambio en la justicia que se repiten en al menos las dos últimas décadas. Sin embargo, los intentos impulsados por distintos gobiernos y sectores de la sociedad civil terminaron bloqueados, desvirtuados o sin aplicación estructural. La crisis de la justicia…",
-   "fecha": "2026-12-27T14:17:22+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261227/division-profesional-ya-se-conoce-modalidad-torneos-2027",
-   "titulo": "División Profesional: ya se conoce la modalidad de los torneos de 2027",
-   "resumen": "El Consejo de la División Profesional aprobó que, en 2027, los clubes afiliados disputen dos torneos, la Copa y el Campeonato, en tanto que la Comisión de Competiciones propuso la creación de la Supercopa, planteamiento que será definido en una nueva reunión que se llevará a efecto el viernes 15 de enero. La Copa comenzará el viernes 29 de enero y se extenderá hasta mayo; en la primera fase, los 16 equipos fueron divididos en dos grupos de ocho.…",
-   "fecha": "2026-12-27T14:13:56+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/estados-unidos-activo-por-tercera-noche-consecutiva-una-zona-de-advertencia-aerea-entre-cayo-hueso-y-la-habana/",
-   "titulo": "Estados Unidos activó por tercera noche consecutiva una zona de advertencia aérea entre Cayo Hueso y La Habana",
-   "resumen": "El aviso rige desde las 23:01 de este domingo hasta las 06:59 del lunes en el estrecho de Florida",
-   "fecha": "2026-12-27T14:12:58+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/ola-calor-asociada-nino-deja-13-muertos-dos-regiones-bolivia-mientras-paz-lluvias-causan-muerte-9-personas_1798380756",
-   "titulo": "Ola de calor asociada a El Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
-   "resumen": "El presidente de Bolivia, Rodrigo Paz, les expresó sus condolencias a los familiares de las personas que fallecieron \"en medio de las temperaturas extremas asociadas al Super Niño\".",
-   "fecha": "2026-12-27T14:12:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/nueva-york-exigira-a-los-grandes-desarrolladores-de-inteligencia-artificial-que-informen-incidentes-graves-en-72-horas/",
-   "titulo": "Nueva York exigirá a los grandes desarrolladores de inteligencia artificial que informen incidentes graves en 72 horas",
-   "resumen": "Una ley estatal obliga a publicar protocolos de seguridad y prevé multas de hasta USD 3 millones; rige desde el viernes 1 de enero",
-   "fecha": "2026-12-27T14:12:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/multideportivo/20261227/boliviana-francielly-victoria-ruiz-brilla-es-campeona-mundial-jiu",
-   "titulo": "La boliviana Francielly Victoria Ruiz brilla y es campeona mundial de jiu-jitsu a sus 11 años",
-   "resumen": "Tiene 11 años, títulos mundiales en sus manos y un apodo que ya la identifica en el tatami, “La Brava”. Francielly Victoria Ruiz Lima atraviesa uno de los capítulos más emotivos de una carrera que recién comienza, pero que ya la puso en lo más alto del jiu-jitsu mundial, un deporte que forma parte del arte marcial japonés de combate cuerpo a cuerpo sin armas. Conquistó dos títulos: en Abu Dabi y Brasil.",
-   "fecha": "2026-12-27T14:11:52+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/un-hombre-disparo-dentro-de-un-centro-comercial-de-nueva-jersey-desato-panico-y-escapo-sin-dejar-heridos/",
-   "titulo": "Un hombre disparó dentro de un centro comercial de Nueva Jersey: desató pánico y escapó sin dejar heridos",
-   "resumen": "La Policía Estatal informó que el hecho ocurrió el sábado por la noche en el American Dream Mall de East Rutherford. Tres sospechosos huyeron y aún no hay detenidos por el caso",
-   "fecha": "2026-12-27T14:10:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/sociales/20261227/jci-cochabamba-inicia-nueva-gestion-rumbo-sus-bodas-titanio",
-   "titulo": "JCI Cochabamba inicia una nueva gestión rumbo a sus Bodas de Titanio",
-   "resumen": "La Cámara Junior de Cochabamba (Junior Chamber International) celebró su solemne ceremonia de transmisión de mando el 19 de diciembre, en el salón de eventos La Mansión. Miguel Osvaldo Montenegro Turello transfirió la presidencia a Paulo Sergio Mendoza Tames, quien liderará la gestión 2027, año en que la institución conmemorará sus 70 años de fundación. La ceremonia incluyó la posesión de la nueva directiva, reafirmando el compromiso…",
-   "fecha": "2026-12-27T14:09:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/34-videojuegos-marcaran-2027-vuelven-god-of-war-final-fantasy-kingdom-hearts_1798380406",
-   "titulo": "Los 34 videojuegos que marcarán 2027: vuelven God of War, Final Fantasy y Kingdom Hearts",
-   "resumen": "En el primer trimestre llegarán 'Stranger than Heaven' (15 de enero), 'Persona 4 R (Persona 4 Revival)' (18 de febrero), 'Eternal Anima' (4 de marzo), 'Kirby and the World Beyond' (4 de marzo) o 'Clutch' (8 de marzo).",
-   "fecha": "2026-12-27T14:07:33+00:00",
    "medio": "El Deber"
   }
  ]
