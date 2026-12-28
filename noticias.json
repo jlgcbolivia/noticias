@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T15:00:59.436417+00:00",
+ "actualizado": "2026-12-28T15:55:43.129073+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,164 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-cuba-servia-de-base-para-potencias-extranjeras-y-lo-mas-insensato-que-podrian-hacer-es-tomar-represalias-BG25769967",
+   "titulo": "Trump: Cuba servía de “base” para potencias extranjeras y lo “más insensato que podrían hacer es tomar represalias”",
+   "resumen": "En su declaración ante los medios, el mandatario de EEUU dijo la isla desarrolló un programa de armamento con misiles amenazantes y sistemas de ataque submar...",
+   "fecha": "2026-12-28T15:55:43.129073+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-se-pronuncia-sobre-ataque-a-cuba-todo-dentro-de-la-democracia-nada-fuera-de-ella-BH25770089",
+   "titulo": "Paz se pronuncia sobre ataque a Cuba: “Todo dentro de la democracia, nada fuera de ella”",
+   "resumen": "El mandatario señaló que la “prioridad inmediata debe ser garantizar la seguridad y la protección de la población civil”",
+   "fecha": "2026-12-28T15:55:43.129073+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-a-la-mujer-que-fue-secuestrada-por-sujetos-armados-en-montero-AG25769595",
+   "titulo": "Hallan a la mujer que fue secuestrada por sujetos armados en Montero",
+   "resumen": "La mujer fue secuestrada por sujetos armados que la subieron por la fuerza a un vehículo. Estuvo lejos de su familia por casi una semana",
+   "fecha": "2026-12-28T15:55:43.129073+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-paz-muere-mujer-que-fue-quemada-por-su-pareja-y-suman-92-casos-de-feminicidio-a-nivel-nacional-LG25769893",
+   "titulo": "La Paz: Muere mujer que fue quemada por su pareja y suman 92 casos de feminicidio a nivel nacional",
+   "resumen": "Este hecho ocurrió en el pasado 20 de diciembre en la zona de Vino Tinto, cuando una pareja en estado de ebriedad tiene una discusión y se produce el ataque ...",
+   "fecha": "2026-12-28T15:55:43.129073+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/salud/se-han-disparado-los-casos-sedes-la-paz-despliega-brigadas-ante-el-repunte-de-malaria-y-chikungunya-MG25769151",
+   "titulo": "“Se han disparado los casos”: Sedes La Paz despliega brigadas ante el repunte de malaria y chikungunya",
+   "resumen": "Las autoridades reportan más de 2.000 casos acumulados en el norte paceño, además de cuadros de diarrea e infecciones respiratorias y urinarias en unas 60 fa...",
+   "fecha": "2026-12-28T15:55:43.129073+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/secretario-general-de-onu-dice-que-ataque-de-eeuu-contra-cuba-viola-el-derecho-internacional-DH25771516",
+   "titulo": "Secretario general de ONU dice que ataque de EEUU contra Cuba viola el derecho internacional",
+   "resumen": "“Lo último que necesita nuestro mundo es otro enfrentamiento militar. El camino a seguir debe ser la desescalada, el diálogo y la diplomacia”, declaró Guterr...",
+   "fecha": "2026-12-28T15:55:43.129073+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/las-reacciones-internacionales-al-ataque-de-estados-unidos-contra-cuba-IH25771687",
+   "titulo": "Las reacciones internacionales al ataque de Estados Unidos contra Cuba",
+   "resumen": "Diferentes jefes de estado se han pronunciado luego de que EEUU lanzara un “ataque de precisión” contra Cuba que destruyó instalaciones militares",
+   "fecha": "2026-12-28T15:55:43.129073+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/aprehenden-extranjera-16-paquetes-marihuana-locotal/202612281149141001115.html",
+   "titulo": "Aprehenden a extranjera con 16 paquetes de marihuana en Locotal",
+   "resumen": "La mujer viajaba en un vehículo de servicio expreso con destino a Bulo Bulo. La sustancia fue encontrada en dos equipajes durante un control de UMOPAR.",
+   "fecha": "2026-12-28T15:49:14+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/28/donald-trump-habla-sobre-la-operacion-en-cuba-cada-vez-que-hablamos-con-ellos-rompieron-sus-promesas/",
+   "titulo": "Donald Trump advirtió a Cuba que si responde a la operación militar sufrirá un “ataque devastador, abrumador y paralizante”",
+   "resumen": "El presidente dijo que la dictadura preparaba armas “increíblemente sofisticadas”, desde drones hasta torpedos, y que el bombardeo logró destruir todo el proyecto que amenazaba a Estados Unidos",
+   "fecha": "2026-12-28T15:48:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/policia-designa-500-efectivos-reforzar-tareas-seguridad-investigacion-santa-cruz_1798472507",
+   "titulo": "La Policía designa a 500 efectivos para reforzar las tareas de seguridad e investigación en Santa Cruz",
+   "resumen": "350 policías serán desplegados a las diferentes unidades en la capital cruceña y otros 150 a las provincias. El comandante general de la Policía Boliviana calificó el destino de los uniformados como un hito histórico para el departamento cruceño",
+   "fecha": "2026-12-28T15:41:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/riada-pojo-fallecido-comunidades-aisladas-viviendas-afectadas/202612281141031001113.html",
+   "titulo": "Riada en Pojo: hay un fallecido, comunidades aisladas y viviendas afectadas",
+   "resumen": "El cuerpo de un hombre de 70 años fue encontrado esta mañana, después de quedar atrapado bajo el lodo y los escombros que dejó la riada.",
+   "fecha": "2026-12-28T15:41:03+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/suben-30-fallecidos-estragos-fenomeno-nino-paraguay_1798472340",
+   "titulo": "Suben a 30 los fallecidos por los estragos del fenómeno El Niño en Paraguay",
+   "resumen": "El subprefecto general naval, Ricardo Sanabria, dijo a EFE que el domingo hallaron \"sin signos de vida\" a una mujer de 39 años, quien se desempeñaba como guardia de seguridad del club social Mbiguá de Asunción, un lugar que permanece inundado por la crecida del río Paraguay.",
+   "fecha": "2026-12-28T15:39:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/trump-dice-cuba-ha-creado-amenaza-mortal-ee-uu-no-podia-tolerar_1798471636",
+   "titulo": "Trump dice que Cuba ha creado una \"amenaza mortal\" que EE.UU. no podía tolerar",
+   "resumen": "Trump aseguró que el Gobierno cubano tiene un programa secreto de armamentos de drones aéreos, misiles y sistemas no tripulados de ataque submarino y que eran \"sistemas increíblemente sofisticados\".",
+   "fecha": "2026-12-28T15:27:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/tras-nuevo-desprendimiento-en-palacio-quemado-gobierno-reitera-pedido-urgente-de-intervencion-a-la-alcaldia/",
+   "titulo": "Tras nuevo desprendimiento en Palacio Quemado, Gobierno reitera pedido urgente de intervención a la Alcaldía",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Una nueva parte de la cornisa del Palacio Quemado cayó este lunes en La Paz y ante ello, el Ministerio de la Presidencia enviará una nueva nota reiterativa para pedir la inspección y evaluación técnica para determinar el estado de conservación de la infraestructura. “Ante este […] La entrada Tras nuevo desprendimiento en Palacio Quemado, Gobierno reitera pedido urgente de intervención a la Alcaldía se…",
+   "fecha": "2026-12-28T15:25:41+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-llama-dialogo-pide-evitar-escalada-ataque-eeuu-cuba_1798470929",
+   "titulo": "Paz llama al diálogo y pide evitar una escalada tras el ataque de EEUU a Cuba",
+   "resumen": "El presidente se pronunció sobre la ofensiva militar estadounidense y puso énfasis en la protección de la población civil. Washington aseguró que destruyó instalaciones militares en La Habana, mientras Cuba denunció una agresión contra su soberanía.",
+   "fecha": "2026-12-28T15:15:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-pide-evitar-una-escalada-de-tensiones-en-cuba-y-privilegiar-el-di%C3%A1logo",
+   "titulo": "Paz pide evitar una escalada de tensiones en Cuba y privilegiar el diálogo",
+   "resumen": "El presidente Rodrigo Paz pidió evitar una escalada de tensiones en Cuba y privilegiar el diálogo como mecanismo para resolver controversias, tras los recientes acontecimientos registrados en la isla, donde Estados Unidos atacó una instalación militar en La Habana. A través de una publicación, el mandatario reafirmó que Bolivia tiene un compromiso con la paz, la libertad y la democracia en las Américas, y señaló que la prioridad debe ser…",
+   "fecha": "2026-12-28T15:13:13+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://otrokanal.com/videos/hablemos-del-pais-repris/",
+   "titulo": "HABLEMOS DEL PAÍS (REPRÍS)",
+   "resumen": "¿LA AGROINDUSTRIA NOS ESTÁ COSTANDO MÁS DE LO QUE PRODUCE?",
+   "fecha": "2026-12-28T15:09:39+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/jet-privado-bajo-sin-autorizacion-y-casi-choca-con-un-avion-de-delta-con-111-personas-sobre-kansas-la-faa-investiga-el-incidente/",
+   "titulo": "Jet privado bajó sin autorización y casi choca con un avión de Delta con 111 personas sobre Kansas: la FAA investiga el incidente",
+   "resumen": "El sistema anticolisión alertó a los pilotos a 11.600 metros de altura; la separación entre ambas aeronaves fue de apenas 210 metros",
+   "fecha": "2026-12-28T15:07:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/abc-despeja-derrumbe-y-habilita-el-paso-vehicular-en-el-sector-abra-de-las-brujas/",
+   "titulo": "ABC despeja derrumbe y habilita el paso vehicular en el sector Abra de las Brujas",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) informó que habilitó la circulación vehicular en el tramo Santa Bárbara – Caranavi – Quiquibey, sector Abra de las Brujas, tras la atención inmediata de un derrumbe. “Gracias al despliegue oportuno de personal y maquinaria, se logró despejar la plataforma […] La entrada ABC despeja derrumbe y habilita el paso vehicular en el sector Abra de las Brujas se…",
+   "fecha": "2026-12-28T15:07:02+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/ministerio-de-salud-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis/",
+   "titulo": "Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La ministra de Salud, Marcela Flores, confirmó este lunes el fallecimiento de 19 personas en todo el país producto de los fenómenos climáticos registrados los últimos días. “Hasta ayer (domingo) teníamos en todo el país, cuando hacíamos la conferencia de prensa, 14 decesos; sin embargo, luego […] La entrada Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis se…",
+   "fecha": "2026-12-28T15:06:00+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/menor-dependencia-del-estado-y-nuevas-oportunidades-comerciales-marcan-la-gestion-2026-de-emapa/",
+   "titulo": "Menor dependencia del Estado y nuevas oportunidades comerciales marcan la gestión 2026 de Emapa",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Con una reducción de su presupuesto y de la subvención estatal, la implementación de herramientas tecnológicas para apoyar al sector panificador y la incorporación de nuevos proveedores a sus supermercados, la Empresa de Apoyo a la Producción de Alimentos (Emapa) cierra una gestión marcada por cambios […] La entrada Menor dependencia del Estado y nuevas oportunidades comerciales marcan la gestión 2026 de…",
+   "fecha": "2026-12-28T15:04:51+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/trump-confirma-que-eeuu-lanzo-un-ataque-de-precision-contra-cuba-diaz-canel-lo-califica-como-golpe-limitado/?utm_source=rss&utm_medium=rss&utm_campaign=trump-confirma-que-eeuu-lanzo-un-ataque-de-precision-contra-cuba-diaz-canel-lo-califica-como-golpe-limitado",
+   "titulo": "Trump confirma que EEUU lanzó un «ataque de precisión» contra Cuba; Díaz- Canel lo califica como «golpe limitado»",
+   "resumen": "La madrugada de este lunes, Estados Unidos llevó a cabo un “ataque de precisión contra Cuba”, según informó el presidente del país del norte, Donald Trump. Trump dijo que el… The post Trump confirma que EEUU lanzó un «ataque de precisión» contra Cuba; Díaz- Canel lo califica como «golpe limitado» first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T15:04:06+00:00",
+   "medio": "Oxígeno"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-agresion-militar-y-pide-a-la-onu-pronunciarse-en-favor-de-la-paz-EG25768905",
    "titulo": "Cuba rompe relaciones diplomáticas con EEUU tras agresión militar y pide a la ONU pronunciarse en favor de la paz",
@@ -50,6 +204,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/economia/ministerio-hidrocarburos-desmiente-nuevo-incremento-precio-gasolina_1798469793",
+   "titulo": "Ministerio de Hidrocarburos desmiente nuevo incremento del precio en la gasolina",
+   "resumen": "A través de un comunicado, la entidad enfatizó que no se aplicará ningún ajuste mientras “no se cuente con las medidas necesarias” para evitar que una eventual modificación afecte a los sectores más vulnerables",
+   "fecha": "2026-12-28T14:56:33+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/santa-cruz-vez-gran-semillero-futbol-boliviano-2026_1798469732",
    "titulo": "Santa Cruz, una vez más, el gran semillero del fútbol boliviano en 2026",
    "resumen": "Un total de 520 futbolistas bolivianos nacidos en territorio nacional participaron en la temporada 2026 de la División Profesional. Santa Cruz lideró ampliamente el registro con 280 jugadores, seguido por Cochabamba y La Paz, que sorprendió al quedarse con el tercer puesto.",
@@ -68,6 +229,13 @@
    "titulo": "Rubén Tufiño: “Hay que mejorar el nivel del fútbol local, es bajo”",
    "resumen": "El volante jugó en equipos grandes del país, como Oriente Petrolero, Blooming, Bolívar y The Strongest. Estuvo en Eliminatorias y Copas Américas 97,99 y 2004",
    "fecha": "2026-12-28T14:51:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-derrumbe-obliga-restringir-circulacion-ruta-santa-barbara-caranavi-quiquibey_1798469372",
+   "titulo": "La Paz: Derrumbe obliga a restringir la circulación en la ruta Santa Bárbara-Caranavi-Quiquibey",
+   "resumen": "La ABC movilizó personal y maquinaria para retirar los escombros en el sector Abra de las Brujas. Los trabajos se realizan de manera continua debido a las lluvias y las condiciones de vulnerabilidad de la carretera.",
+   "fecha": "2026-12-28T14:49:32+00:00",
    "medio": "El Deber"
   },
   {
@@ -111,6 +279,13 @@
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Los nueve departamentos del país se encuentran afectados por los factores climáticos, entre sequías y lluvias con riadas, informó el viceministro de Defensa Civil, Roberto Rivero. “Estamos afectados los nueve departamentos por diferentes cuestiones climáticas que se han suscitado”, afirmó la autoridad en contacto con Bolivia […] La entrada Defensa Civil reporta daños climáticos en todo el país por el…",
    "fecha": "2026-12-28T14:17:05+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/responden-america-latina-mundo-ataque-ee-uu-cuba_1798467357",
+   "titulo": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
+   "resumen": "El gobierno de México rechazó \"el uso de la fuerza contra Cuba incluida cualquier intervención militar\" y expresó \"su profunda preocupación por el ataque militar realizado hoy en territorio cubano\".",
+   "fecha": "2026-12-28T14:15:57+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://unitel.bo/noticias/mundo/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-agresion-militar-y-convoca-a-movilizacion-internacional-EG25768905",
@@ -758,8 +933,8 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Donald Trump habla sobre la operación militar en Cuba: “Fue un éxito completo”",
-   "resumen": "Se espera que la conferencia de prensa del presidente ofrezca detalles de lo que pasó en el puerto de la capital isleña. El régimen de Díaz-Canel dijo que hubo un incendio y una persona herida",
+   "titulo": "EN VIVO: Donald Trump dijo que la operación en La Habana fue un “éxito completo” y que se destruyeron todos los objetivos",
+   "resumen": "Mientras se difunden las primeras imágenes de cómo quedaron las instalaciones en el puerto de la capital isleña, el presidente advirtió que si Cuba responde habrá un bombardeo más fuerte",
    "fecha": "2026-12-28T09:00:12+00:00",
    "medio": "Infobae"
   },
@@ -3337,181 +3512,6 @@
    "titulo": "Bomberos rescatan a un perezoso que apareció en el patio de una vivienda en Santa Cruz",
    "resumen": "Efectivos de la Dirección Departamental de Bomberos rescataron a un perezoso que apareció en el patio de una vivienda particular",
    "fecha": "2026-12-26T18:24:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gobernador-de-santa-cruz-envia-ayuda-a-policias-destinados-en-san-matias/",
-   "titulo": "Gobernador de Santa Cruz envía ayuda a policías destinados en San Matías",
-   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- El gobernador de Santa Cruz, Juan Pablo Velasco, informó este sábado sobre el envío de ayuda de emergencia a los efectivos policiales destinados en el municipio de San Matías, luego de que los uniformados manifestaran que no contaban con las condiciones necesarias para cumplir con su labor. […] La entrada Gobernador de Santa Cruz envía ayuda a policías destinados en San Matías se publicó primero en ABI…",
-   "fecha": "2026-12-26T18:23:29+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/no-podemos-acostumbrarnos-violencia-asambleista-pide-patrullajes-preventivos-san-ignacio_1798308676",
-   "titulo": "“No podemos acostumbrarnos a la violencia”, asambleísta pide patrullajes preventivos en San Ignacio",
-   "resumen": "La legisladora señaló que la inseguridad es una preocupación de las autoridades y de los habitantes de San Ignacio, una población que históricamente se ha caracterizado por ser tranquila, trabajadora y hospitalaria",
-   "fecha": "2026-12-26T18:11:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/trump-convoca-a-rodrigo-paz-y-otros-13-mandatarios-a-encuentro-regional-contra-el-crimen-organizado/",
-   "titulo": "Trump convoca a Rodrigo Paz y otros 13 mandatarios a encuentro regional contra el crimen organizado",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El presidente de Estados Unidos, Donald Trump, invitó a su homólogo boliviano, Rodrigo Paz, y a otros 13 jefes de Estado y de Gobierno de América Latina a una cena oficial prevista para el 29 de diciembre en su residencia de Mar-a-Lago, en Palm Beach, Florida, con […] La entrada Trump convoca a Rodrigo Paz y otros 13 mandatarios a encuentro regional contra el crimen organizado se publicó primero en ABI .",
-   "fecha": "2026-12-26T18:10:36+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/el-trajin-digital-de-las-comerciantes-de-el-alto-a-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=el-trajin-digital-de-las-comerciantes-de-el-alto-a-santa-cruz",
-   "titulo": "El trajín digital de las comerciantes: de El Alto a Santa Cruz",
-   "resumen": "Gerardo Jorge Camargo Terán Junto a la Feria 16 de Julio, la Huyustus, Eloy Salmón, Barrio Lindo o Cumavi, el comercio popular boliviano tiene hoy otro puesto: el live de… The post El trajín digital de las comerciantes: de El Alto a Santa Cruz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-26T18:07:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/gobernaci%C3%B3n-cruce%C3%B1a-anuncia-ayuda-para-polic%C3%ADas-destinados-san-mat%C3%ADas-en-condiciones",
-   "titulo": "Gobernación cruceña anuncia ayuda para policías destinados a San Matías en condiciones precarias",
-   "resumen": "La Gobernación de Santa Cruz gestionó asistencia para 50 efectivos de la Policía Boliviana destinados al municipio de San Matías, quienes manifestaron que no cuentan con condiciones básicas de descanso y alimentación para cumplir sus funciones, informó el gobernador Juan Pablo Velasco. A través de una publicación en sus redes sociales, la autoridad señaló que se llevó agua, víveres, colchonetas y otros insumos necesarios para que los uniformados…",
-   "fecha": "2026-12-26T18:03:32+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/la-federacion-tupac-katari-advierte-que-el-2027-se-define-si-rodrigo-paz-continua-como-presidente/?utm_source=rss&utm_medium=rss&utm_campaign=la-federacion-tupac-katari-advierte-que-el-2027-se-define-si-rodrigo-paz-continua-como-presidente",
-   "titulo": "La Federación ‘Túpac Katari’ advierte que el 2027 se define si Rodrigo Paz continúa como Presidente",
-   "resumen": "La Federación Departamental de Campesinos ‘Tupac Katari’ advirtió que el 2027 se definirá si Rodrigo Paz continúa como Presidente del Estado y advirtió que hay un descontento social mayoritario en… The post La Federación ‘Túpac Katari’ advierte que el 2027 se define si Rodrigo Paz continúa como Presidente first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-26T18:02:00+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/un-hombre-llamo-al-911-y-confeso-haber-matado-a-su-familia-cuatro-personas-murieron-en-florida/",
-   "titulo": "Un hombre llamó al 911 y confesó haber matado a su familia: cuatro personas murieron en Florida",
-   "resumen": "El ataque ocurrió durante la mañana del sábado en un complejo residencial de St. Petersburg. Otros dos menores y el presunto agresor fueron trasladados a centros médicos con lesiones graves",
-   "fecha": "2026-12-26T17:55:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261226/tragedia-norte-ecuador-17-personas-mueren-deslizamientos-tierra-fuertes",
-   "titulo": "Tragedia en el norte de Ecuador: 17 personas mueren por deslizamientos de tierra tras las fuertes lluvias",
-   "resumen": "Al menos 17 personas fallecieron por los deslizamientos de tierra provocados por las fuertes lluvias en la provincia costera de Esmeraldas, en el norte de Ecuador, según confirmó el ministro de Infraestructura, Roberto Luque, en medio de una emergencia que también ha dejado inundaciones, daños en viviendas y afectaciones a la infraestructura vial y los servicios básicos. Las víctimas se registraron en las ciudades de Esmeraldas y Atacames.",
-   "fecha": "2026-12-26T17:48:36+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz",
-   "titulo": "Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz",
-   "resumen": "El gobernador de La Paz, Luis Revilla, hizo referencia este sábado a los factores que contribuyeron a la crecida de ríos y las inundaciones en el norte paceño. Entre ellos,… The post Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-26T17:40:53+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/18-bebes-nacen-cinco-ciudades-bolivia-navidad_1798306843",
-   "titulo": "Navidad: 18 bebés nacieron en cinco ciudades de Bolivia",
-   "resumen": "Los nacimientos se registraron en hospitales de La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro entre Nochebuena y Navidad. La mayoría de los recién nacidos se encuentra estable junto a sus madres",
-   "fecha": "2026-12-26T17:40:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-investiga-nuevo-caso-de-feminicidio-en-el-alto-cifra-nacional-asciende-a-91-victimas-FD25739518",
-   "titulo": "Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas",
-   "resumen": "el hecho salió a la luz tras la denuncia de vecinos de la zona Mercedario, quienes alertaron sobre la presencia de un cuerpo sin vida en la vía pública",
-   "fecha": "2026-12-26T17:39:09.816950+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/cazas-polacos-interceptaron-un-avion-militar-ruso-en-aguas-internacionales-del-baltico/",
-   "titulo": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico",
-   "resumen": "Varsovia calificó el incidente como una nueva provocación de Moscú en un momento de creciente tensión con la OTAN",
-   "fecha": "2026-12-26T17:24:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/la-paz-bomberos-controla-un-incendio-en-un-edificio-en-bajo-vino-tinto/",
-   "titulo": "La Paz: Bomberos controla un incendio en un edificio en Bajo Vino Tinto",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- Efectivos de Bomberos atendieron este sábado un incendio registrado en un edificio ubicado en la zona Bajo Vino Tinto, en la ciudad de La Paz. El fuego se inició cerca de las 10.00 en un inmueble situado en la avenida Baltazar de Salas y la calle Final […] La entrada La Paz: Bomberos controla un incendio en un edificio en Bajo Vino Tinto se publicó primero en ABI .",
-   "fecha": "2026-12-26T17:21:40+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/revilla-apunta-super-nino-explotacion-minera-crecida-rios-norte-paz/202612261316401001045.html",
-   "titulo": "Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz",
-   "resumen": "La autoridad departamental remarcó que el Súper Niño no solo golpea al departamento de La Paz, sino también a diferentes regiones de Latinoamérica, como Ecuador y Perú, donde se registraron pérdidas de vidas humanas y afectaciones por las intensas lluvias que provocaron inundaciones y avalanchas.",
-   "fecha": "2026-12-26T17:16:40+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/al-menos-dos-muertos-y-24-heridos-por-la-caida-de-fragmentos-de-un-misil-lanzado-por-los-huties-contra-riad/",
-   "titulo": "Al menos dos muertos y 24 heridos por la caída de fragmentos de un misil lanzado por los hutíes contra Riad",
-   "resumen": "Las dos víctimas mortales son de nacionalidad egipcia y siria, entre los heridos figuran ocho ciudadanos saudíes y 16 extranjeros de nacionalidades yemení, siria, egipcia, bangladesí, filipina, india y etíope",
-   "fecha": "2026-12-26T17:14:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/experimento-asfi-revela-como-confianza-puede-convertir-personas-victimas-estafas/202612261308261001043.html",
-   "titulo": "Experimento de la ASFI revela cómo la confianza puede convertir a las personas en víctimas de estafas",
-   "resumen": "En el experimento, se ofreció convertir 10 bolivianos en 100 dólares, y muchos accedieron sin preguntar de qué agencia o institución se trataba y ni siquiera pidieron explicación alguna. Incluso, algunas personas ni siquiera podían verificar si los billetes multiplicados eran reales o falsos.",
-   "fecha": "2026-12-26T17:08:26+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/verde-comenzara-este-lunes-preparacion-sudamericano-sub-20_1798304796",
-   "titulo": "La Verde comenzará este lunes su preparación para el Sudamericano Sub-20",
-   "resumen": "La Verde comenzará sus trabajos este lunes 28 de diciembre en Santa Cruz, con una preselección de 33 futbolistas. Gabriel Ramírez, asistente técnico de Óscar Villegas, confirmó a DIEZ que está todo definido para el arranque de la preparación.",
-   "fecha": "2026-12-26T17:06:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/sus-hijos-ya-tienen-un-techo-propio-2-318-madres-y-padres-solteros-se-benefician-con-viviendas-sociales/",
-   "titulo": "Sus hijos ya tienen un techo propio: 2.318 madres y padres solteros se benefician con viviendas sociales",
-   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- Un total de 2.318 madres y padres solteros se beneficiaron con viviendas sociales en Bolivia durante el primer año de gestión del ministro de Obras Públicas, Mauricio Zamora, informó esa cartera de Estado. Del total de beneficiarios, 1.918 son madres solteras y 400 padres solteros. Santa Cruz […] La entrada Sus hijos ya tienen un techo propio: 2.318 madres y padres solteros se benefician con viviendas…",
-   "fecha": "2026-12-26T17:03:56+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261226/hospitales-cinco-ciudades-reportan-nacimiento-18-bebes-navidad",
-   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
-   "resumen": "Un total de 18 bebés nacieron en establecimientos de salud de cinco ciudades de Bolivia durante las celebraciones de Nochebuena y Navidad. Los nacimientos se registraron en La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro. En La Paz, el Hospital de la Mujer reportó siete nacimientos, tres niñas y cuatro niños, entre el 24 y el 25 de diciembre. El personal médico atendió tres partos y cuatro cesáreas. Los recién nacidos se encuentran estables…",
-   "fecha": "2026-12-26T17:02:20+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/rareza-evolutiva-hoacin-pajaro-apestoso-amazonico-come-vaca_1798304517",
-   "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
-   "resumen": "Nace con garras en las alas, trepa a los árboles, nada antes de poder volar y es la única entre las aves que existen hoy que digiere su alimento mediante un proceso de fermentación similar al de las vacas.",
-   "fecha": "2026-12-26T17:01:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/hallan-un-esqueleto-de-294-millones-de-anos-que-revela-como-vivian-los-vertebrados-antes-de-los-dinosaurios/",
-   "titulo": "Hallan un esqueleto de 294 millones de años que revela cómo vivían los vertebrados antes de los dinosaurios",
-   "resumen": "El descubrimiento, publicado en Communications Biology, surgió de cinco años de excavaciones en Turingia y plantea nuevas preguntas sobre quién construyó la cavidad: al menos dos especies del sitio, Martensius y Orobates, son candidatas",
-   "fecha": "2026-12-26T17:01:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-brote-de-ebola-en-la-republica-democratica-del-congo-supero-los-7000-muertos-desde-mayo/",
-   "titulo": "El brote de ébola en la República Democrática del Congo superó los 7.000 muertos desde mayo",
-   "resumen": "El INSP notificó 13.946 infecciones, incluidos 71 diagnósticos y 43 decesos en la última jornada, mientras la letalidad alcanzó el 50,3 % y 874 personas permanecen hospitalizadas o aisladas en el país",
-   "fecha": "2026-12-26T17:01:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/como-es-el-uss-hershel-woody-williams-el-buque-de-guerra-de-eeuu-que-fue-visto-frente-a-cuba/",
-   "titulo": "Cómo es el USS Hershel “Woody” Williams, el buque de guerra de EEUU que fue visto frente a Cuba",
-   "resumen": "La base flotante fue avistada el 24 de diciembre a unos 12 kilómetros de Playa Covarrubias, en la costa nororiental cubana, con al menos cinco helicópteros a bordo, en medio de la tensión entre Washington y La Habana",
-   "fecha": "2026-12-26T16:53:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/rescatan-perezoso-que-encontraba-vivienda-particular-santa-cruz/202612261251251001041.html",
-   "titulo": "Rescatan a un perezoso que se encontraba en una vivienda particular en Santa Cruz",
-   "resumen": "El animal silvestre fue encontrado en el patio del inmueble, por lo que los bomberos aplicaron los procedimientos correspondientes para ponerlo a salvo.",
-   "fecha": "2026-12-26T16:51:25+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/gac-aion-tienen-vehiculo-electrico-suv-hibrido-enchufable-vendidos-bolivia_1798303422",
-   "titulo": "GAC y AION tienen el vehículo eléctrico y el SUV híbrido enchufable más vendidos de Bolivia",
-   "resumen": "Las marcas, representadas oficialmente en Bolivia por VIAGGIO, también ocupan el segundo lugar en ventas de SUVs híbridos enchufables con la GAC S7",
-   "fecha": "2026-12-26T16:43:42+00:00",
    "medio": "El Deber"
   }
  ]
