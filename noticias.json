@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:53:27.487606+00:00",
+ "actualizado": "2026-12-28T20:49:02.031614+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,181 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/a-las-inundaciones-en-la-paz-se-suman-2000-casos-de-malaria-dengue-y-chikungunya-BH25779594",
+   "titulo": "A las inundaciones en La Paz se suman 2.000 casos de malaria, dengue y chikungunya",
+   "resumen": "Las inundaciones en el norte paceño agravan la emergencia sanitaria. El Sedes reporta además de un incremento de infecciones respiratorias en las regiones af...",
+   "fecha": "2026-12-28T20:49:02.031614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/no-tenemos-recursos-nina-de-10-anos-permanece-en-terapia-intensiva-tras-ser-atropellada-por-un-minibus-en-el-alto-EI25781324",
+   "titulo": "“No tenemos recursos”: Niña de 10 años permanece en terapia intensiva tras ser atropellada por un minibús en El Alto",
+   "resumen": "La madre de la niña atraviesa una difícil situación ya que hace dos meses perdió a su hija mayor y ahora pide ayuda para salvar la vida de su pequeña de 10 a...",
+   "fecha": "2026-12-28T20:49:02.031614+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/bolivia-a-ojo-cuanto-recuerdas-de-2026/?utm_source=rss&utm_medium=rss&utm_campaign=bolivia-a-ojo-cuanto-recuerdas-de-2026",
+   "titulo": "Bolivia a ojo: ¿Cuánto recuerdas de 2026?",
+   "resumen": "15 preguntas sobre las noticias del año. Pon a prueba tu memoria y desafía a tus amigos. BOLIVIA A OJO es un especial de fin de año, desarrollado a partir… The post Bolivia a ojo: ¿Cuánto recuerdas de 2026? first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T20:48:45+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/nueva-c%C3%A1rcel-y-vigilancia-fronteriza-entre-los-acuerdos-para-reforzar-la-seguridad-en",
+   "titulo": "Nueva cárcel y vigilancia fronteriza, entre los acuerdos para reforzar la seguridad en Santa Cruz",
+   "resumen": "La construcción de una nueva cárcel y la implementación de un centro de monitoreo fronterizo forman parte de los acuerdos alcanzados este lunes entre autoridades nacionales y departamentales para reforzar la seguridad ciudadana en Santa Cruz, en medio de la preocupación por los hechos de violencia. \"Vamos a trabajar conjuntamente con el Gobierno Departamental de Santa Cruz en la construcción de un nuevo centro penitenciario y esto lo vamos a…",
+   "fecha": "2026-12-28T20:46:57+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/justiniano-advierte-que-persiste-riesgo-desborde-rio-ichilo-anuncia-ayuda-norte-paz/202612281639231001157.html",
+   "titulo": "Justiniano advierte que persiste el riesgo de desborde del río Ichilo y anuncia ayuda para el norte de La Paz",
+   "resumen": "La autoridad informó que el río Ichilo alcanzó los 11,60 metros e ingresó a las comunidades de Bañaderos y Cooperativa San Salvador, en el municipio de Yapacaní.",
+   "fecha": "2026-12-28T20:39:23+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/aplauden-otros-rechazan-asi-reaccionan-presidentes-region-ataque-cuba/202612281631181001154.html",
+   "titulo": "Unos lo “aplauden” y otros lo rechazan, así reaccionan los presidentes de la región tras el ataque a Cuba",
+   "resumen": "Uno de los respaldos más contundentes fue el del presidente de Colombia, Abelardo De La Espriella, quien manifestó su apoyo a la operación militar estadounidense y llamó a otras democracias a sumarse a la defensa de la libertad del pueblo cubano.",
+   "fecha": "2026-12-28T20:31:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/gobierno-afirma-que-no-aumentara-el-precio-de-la-gasolina-hasta-contar-con-medidas-para-proteger-a-los-mas-vulnerables/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-afirma-que-no-aumentara-el-precio-de-la-gasolina-hasta-contar-con-medidas-para-proteger-a-los-mas-vulnerables",
+   "titulo": "Gobierno afirma que no aumentará el precio de la gasolina hasta contar con medidas para proteger a los más vulnerables",
+   "resumen": "El Gobierno, a través del Ministerio de Hidrocarburos, aseguró que no aplicará un incremento en el precio de la gasolina hasta que no cuente con las medidas necesarias “para que… The post Gobierno afirma que no aumentará el precio de la gasolina hasta contar con medidas para proteger a los más vulnerables first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T20:30:11+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/el-felino-boliviano-tilcayo-figura-entre-los-seis-hallazgos-cientificos-que-marcaron-2026-en-el-mundo/",
+   "titulo": "El felino boliviano Tilcayo figura entre los seis hallazgos científicos que marcaron 2026 en el mundo",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- En 2026, la comunidad científica describió formalmente seis nuevas especies de animales y vegetales que sorprendieron al mundo. Entre ellas figuran un nuevo felino, un primate y un pulpo, que marcaron un año excepcional y «nos recuerdan la inmensa diversidad de la vida que aún espera ser […] La entrada El felino boliviano Tilcayo figura entre los seis hallazgos científicos que marcaron 2026 en el mundo se…",
+   "fecha": "2026-12-28T20:29:29+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-transfieren-bs-900-000-irupana-atender-240-familias-damnificadas_1798489440",
+   "titulo": "La Paz: transfieren Bs 900.000 a Irupana para atender a 240 familias damnificadas",
+   "resumen": "Además, el gobernador paceño dispuso la entrega de paquetes alimenticios con fideo, arroz y frijol, entre otros productos, destinados a cerca de 240 familias damnificadas",
+   "fecha": "2026-12-28T20:24:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/sedes-tarija-aclara-cuatro-personas-murieron-golpe-calor-cinco-deshidratacion_1798489368",
+   "titulo": "Sedes Tarija aclara que cuatro personas murieron por golpe de calor y cinco por deshidratación",
+   "resumen": "El cuadro estadístico del SEDES menciona dos mujeres de 94 y 88 años, y un adulto mayor de 94 años fallecieron en Villa Montes. Mientras la cuarta persona es una mujer, de 71 años, registrada en Bermejo.",
+   "fecha": "2026-12-28T20:22:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/pro-bolivia-y-porongo-avanzan-en-el-emplazamiento-de-una-procesadora-de-achachairu/",
+   "titulo": "Pro-Bolivia y Porongo avanzan en el emplazamiento de una procesadora de achachairú",
+   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – Con una inversión superior a los Bs 2,3 millones, Pro-Bolivia y el Gobierno Autónomo Municipal de Porongo avanzan en la consolidación del proyecto de equipamiento para la planta procesadora de cítricos y pulpa de achachairú. El proyecto apunta a transformar la producción frutícola de la zona […] La entrada Pro-Bolivia y Porongo avanzan en el emplazamiento de una procesadora de achachairú se publicó…",
+   "fecha": "2026-12-28T20:21:17+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/programa-entra-en-su-tercera-etapa-para-regular-taxis-y-radiotaxis-en-la-paz/",
+   "titulo": "Programa entra en su tercera etapa para regular taxis y radiotaxis en La Paz",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Gobierno Autónomo Municipal de La Paz informó que la implementación del programa Taxi Seguro, una iniciativa que busca ordenar, regular e identificar los servicios de taxis y radiotaxis para brindar mayor tranquilidad y confianza a la población, ingresó a su tercera fase. El secretario municipal […] La entrada Programa entra en su tercera etapa para regular taxis y radiotaxis en La Paz se publicó…",
+   "fecha": "2026-12-28T20:16:53+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ministerio-defensa-pese-cese-lluvias-persiste-riesgo-desborde-rios-ichilo-yapacani_1798488803",
+   "titulo": "Ministerio de Defensa: pese al cese de lluvias, persiste el riesgo de desborde en los ríos Ichilo y Yapacaní",
+   "resumen": "El ministro del área afirmó que la alerta naranja sigue vigente en este y otras zonas del país, por lo que pidió a las familias que viven cerca de los ríos tomar las previsiones necesarias",
+   "fecha": "2026-12-28T20:13:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-lunes-28-de-diciembre-de-2026%f0%9f%94%b4/",
+   "titulo": "🔴 EN VIVO: Lunes 28 de Diciembre de 2026🔴",
+   "resumen": "🔴 EN VIVO: Lunes 28 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
+   "fecha": "2026-12-28T20:13:21+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/univida-tres-dias-controles-solo-23-vehiculos-compro-soat-2027/202612281610311001152.html",
+   "titulo": "Univida: A tres días de los controles, solo el 23% de los vehículos compró el SOAT 2027",
+   "resumen": "La empresa de seguros y reaseguros personales Univida vendió a la fecha 386.591 pólizas del Seguro Obligatorio de Accidentes de Tránsito (SOAT) 2027, lo que significa que solo el 23% del parque automotor nacional lo adquirió a tres días de...",
+   "fecha": "2026-12-28T20:10:31+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/pojo-necesita-atencion-riadas-dejaron-fallecido-danos-varias-comunidades/202612281610251001151.html",
+   "titulo": "Pojo necesita atención; las riadas dejaron un fallecido y daños en varias comunidades",
+   "resumen": "Una persona perdió la vida en Pojo. La búsqueda comenzó la noche del domingo y concluyó la mañana de este lunes con el hallazgo del cuerpo de Luis Sipriano Herrera, de más de 70 años.",
+   "fecha": "2026-12-28T20:10:25+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/tarija-55-pozos-agua-medio-supervivencia-sequia_1798488553",
+   "titulo": "Tarija: 55 pozos de agua son un medio de supervivencia ante la sequía",
+   "resumen": "Según Castillo, los 55 pozos de agua aportan entre el 60% y 70% de agua potable en los vecindarios de la capital tarijeña luego de la reducción del caudal del Rincón La Victoria, considerado el principal abastecedor superficial.",
+   "fecha": "2026-12-28T20:09:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/brasil-extiende-miercoles-alerta-maxima-intensa-ola-calor_1798488454",
+   "titulo": "Brasil extiende hasta el miércoles su alerta máxima por la intensa ola de calor",
+   "resumen": "La extensión se produjo después de que el Instituto Nacional de Meteorología (Inmet) emitiera este lunes dos nuevas alertas rojas de \"gran peligro\", una para el martes y otra para el miércoles, debido a las elevadas temperaturas que amenazan la salud de los habitantes de 16 de los 27 estados del país",
+   "fecha": "2026-12-28T20:07:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/justiniano-advierte-que-persiste-el-riesgo-de-desborde-del-rio-ichilo-y-anuncia-ayuda-para-el-norte-de-la-paz/",
+   "titulo": "Justiniano advierte que persiste el riesgo de desborde del río Ichilo y anuncia ayuda para el norte de La Paz",
+   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI).- El ministro de Defensa, Ernesto Justiniano Urenda, advirtió que persiste el riesgo de desborde de los ríos Ichilo y Yapacaní, en el departamento de Santa Cruz, e informó que un helicóptero ingresó a Ixiamas, en el norte de La Paz, para trasladar alimentos, medicamentos y otros insumos […] La entrada Justiniano advierte que persiste el riesgo de desborde del río Ichilo y anuncia ayuda para el norte de…",
+   "fecha": "2026-12-28T20:04:49+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobernacion-tarija-emite-declaratoria-desastre-departamental-sequia-riadas_1798488285",
+   "titulo": "Gobernación de Tarija emite declaratoria de desastre departamental por sequía y riadas",
+   "resumen": "El director de Medio Ambiente, Marcelo Moscoso, confirmó que la declaratoria está vigente luego que las capacidades técnicas y económicas de la entidad subnacional fueron rebasadas",
+   "fecha": "2026-12-28T20:04:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/transportistas-advierten-que-no-permitiran-un-incremento-en-el-precio-de-la-gasolina-hasta-que-paz-termine-su-gestion/?utm_source=rss&utm_medium=rss&utm_campaign=transportistas-advierten-que-no-permitiran-un-incremento-en-el-precio-de-la-gasolina-hasta-que-paz-termine-su-gestion",
+   "titulo": "Transportistas advierten que no permitirán un incremento en el precio de la gasolina “hasta que Paz termine su gestión”",
+   "resumen": "El dirigente del Transporte Libre, Limbert Tancara, advirtió que su sector iniciará movilizaciones a partir de enero y aseveró que no se permitirá un incremento en el precio de la… The post Transportistas advierten que no permitirán un incremento en el precio de la gasolina “hasta que Paz termine su gestión” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T20:01:57+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cultura/lunes-tendran-rostro-clint-eastwood-cinemateca-boliviana/202612281600571001147.html",
+   "titulo": "Los lunes tendrán el rostro de Clint Eastwood en la Cinemateca Boliviana",
+   "resumen": "La Cinemateca Boliviana dedicará un ciclo especial al actor y director estadounidense desde el 11 de enero, con funciones cada lunes para celebrar su legado cinematográfico.",
+   "fecha": "2026-12-28T20:00:57+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/gobierno-mantiene-alerta-naranja-y-activa-despliegue-para-atender-emergencias-en-23-municipios-del-pais/",
+   "titulo": "Gobierno mantiene alerta naranja y activa despliegue para atender emergencias en 23 municipios del país",
+   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – Hasta el 4 de enero de 2027, el Gobierno decidió mantener vigente la alerta naranja ante la persistencia de las crecidas de ríos e inundaciones que ya afectan a 23 municipios del país y dejan un saldo de 19 personas fallecidas. El peligro continúa incluso en […] La entrada Gobierno mantiene alerta naranja y activa despliegue para atender emergencias en 23 municipios del país se publicó primero en ABI .",
+   "fecha": "2026-12-28T19:55:55+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/organo-judicial-fiscalia-policia-concentran-mayores-denuncias-defensoria-pueblo/202612281554401001145.html",
+   "titulo": "Órgano Judicial, Fiscalía y Policía concentran las mayores denuncias ante la Defensoría del Pueblo",
+   "resumen": "La institución registró 27.610 quejas por presuntas vulneraciones de derechos humanos durante 2026. El Órgano Judicial encabeza la lista con 1.797 denuncias, seguido del Ministerio Público, con 1.716, y la Policía Boliviana, con 1.146.",
+   "fecha": "2026-12-28T19:54:40+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/ypfb-refinacion-aclara-que-las-filas-de-cisternas-no-tienen-relacion-con-sus-operaciones/",
+   "titulo": "YPFB Refinación aclara que las filas de cisternas no tienen relación con sus operaciones",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) Refinación S.A. aclaró que las filas de camiones cisterna registradas en zonas aledañas a sus refinerías Guillermo Elder Bell, en Santa Cruz, y Gualberto Villarroel, en Cochabamba, no están vinculadas con sus operaciones ni actividades productivas. “YPFB Refinación aclara que las […] La entrada YPFB Refinación aclara que las filas de cisternas no tienen…",
+   "fecha": "2026-12-28T19:54:14+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -41,6 +216,27 @@
    "resumen": "La Administradora Boliviana de Carreteras (ABC) comunicó que se restableció la circulación por los dos carriles que une la capital cruceña con los valles. Ta...",
    "fecha": "2026-12-28T19:53:27.487606+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/28/marco-rubio-exigio-el-inicio-de-un-cambio-politico-en-cuba-tras-la-operacion-en-la-habana-el-proceso-debe-comenzar/",
+   "titulo": "Marco Rubio exigió el inicio de un cambio político en Cuba tras la operación en La Habana: “El proceso debe comenzar”",
+   "resumen": "El jefe de la diplomacia estadounidense aseguró que existen funcionarios dentro del sistema cubano que reconocen el fracaso del modelo vigente y podrían convertirse en interlocutores de Washington para avanzar hacia una transformación política en la isla",
+   "fecha": "2026-12-28T19:53:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jhonny-fernandez-busca-salir-carcel-este-martes-audiencia-apelacion_1798487554",
+   "titulo": "Jhonny Fernández busca salir de la cárcel este martes en audiencia de apelación",
+   "resumen": "La audiencia fue fijada para las 15:00 de este martes 29 de diciembre, mediante decreto del Tribunal Departamental de Justicia de Santa Cruz, y se desarrollará de manera virtual para el exalcalde",
+   "fecha": "2026-12-28T19:52:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/texas-fijo-la-ejecucion-de-melissa-lucio-para-abril-de-2027-sera-la-tercera-en-tres-dias-consecutivos/",
+   "titulo": "Texas fijó la ejecución de Melissa Lucio para abril de 2027: será la tercera en tres días consecutivos",
+   "resumen": "El proceso reabre dudas sobre su condena por homicidio infantil, mientras autoridades estatales afrontan restricciones jurídicas que impiden detener las sentencias capitales previstas",
+   "fecha": "2026-12-28T19:47:47+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.opinion.com.bo/policial/propiedad-pablo-escobar-goias-sera-escuela-internacional-narcoterrorismo/202612281546131001143.html",
@@ -127,11 +323,25 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/una-mujer-viajo-desde-texas-a-florida-para-recoger-usd-12-millones-en-oro-de-una-jubilada-estafada-el-operativo-del-fbi/",
+   "titulo": "Una mujer viajó desde Texas a Florida para recoger USD 1,2 millones en oro de una jubilada estafada: el operativo del FBI",
+   "resumen": "Empleada joyera detectó señales fraudulentas, alertó autoridades y permitió frustrar entrega tras semanas: engaños telefónicos contra víctima anciana mediante colaboración con investigadores federales bajo vigilancia encubierta policial",
+   "fecha": "2026-12-28T19:05:05+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://abi.bo/roban-bs-850-000-de-una-casa-en-potosi-mientras-sus-ocupantes-no-se-encontraban/",
    "titulo": "Roban Bs 850.000 de una casa en Potosí mientras sus ocupantes no se encontraban",
    "resumen": "Potosí, 28 de diciembre de 2026 (ABI). – Unos ladrones aprovecharon que no había nadie en una vivienda de la ciudad de Potosí durante el fin de semana y se llevaron Bs 850.000, informó este lunes el director departamental de la Fuerza Especial de Lucha Contra el Crimen (FELCC), coronel Henry Torrico. El robo se […] La entrada Roban Bs 850.000 de una casa en Potosí mientras sus ocupantes no se encontraban se publicó primero en ABI .",
    "fecha": "2026-12-28T19:04:16+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/costa-rica/2026/12/28/laura-fernandez-respaldo-la-libertad-del-pueblo-cubano-y-pidio-evitar-una-escalada-militar-tras-el-ataque-de-estados-unidos/",
+   "titulo": "Laura Fernández respaldó la libertad del pueblo cubano y pidió evitar una escalada militar tras el ataque de Estados Unidos",
+   "resumen": "La presidenta de Costa Rica reiteró sus diferencias con el Gobierno de La Habana y abogó por el diálogo y las vías diplomáticas para afrontar la creciente tensión en el Caribe.",
+   "fecha": "2026-12-28T19:00:54+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://unitel.bo/noticias/seguridad/santa-cruz-nueva-carcel-mas-policias-y-fuerzas-especiales-en-fronteras-conclusiones-de-la-reunion-por-la-seguridad-DH25777037",
@@ -257,6 +467,13 @@
    "titulo": "Tras ataque de EEUU, Tuto Quiroga exige a Paz romper relaciones diplomáticas con Cuba y Nicaragua",
    "resumen": "El expresidente plantea que Bolivia adopte medidas diplomáticas concretas en respaldo a la democracia y la libertad. Calificó a ambos gobiernos de dictaduras y pidió que el Ejecutivo siga el ejemplo de Colombia.",
    "fecha": "2026-12-28T18:14:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/tan-significativo-ataque-ee-uu-cuba-alla-objetivos-militares_1798481668",
+   "titulo": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
+   "resumen": "Al anunciar este lunes que Estados Unidos lanzó un ataque militar en Cuba, el presidente Donald Trump dio un paso que sus antecesores evitaron durante casi siete décadas.",
+   "fecha": "2026-12-28T18:14:28+00:00",
    "medio": "El Deber"
   },
   {
@@ -3296,223 +3513,6 @@
    "resumen": "Pagó USD 700 a una escuela que le aseguró que los aparatos eran legales, mientras el recaudador del condado promete ir tras quienes lucran con el esquema",
    "fecha": "2026-12-27T10:53:06+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/un-ataque-ruso-dejo-sin-electricidad-a-mas-de-50000-hogares-en-la-region-ucraniana-de-zaporizhzhia/",
-   "titulo": "Un ataque ruso dejó sin electricidad a más de 50.000 hogares en la región ucraniana de Zaporizhzhia",
-   "resumen": "Las defensas del país derribaron o neutralizaron 192 aparatos, pero registraron impactos en 24 puntos y restos de aeronaves interceptadas en otros nueve lugares del territorio nacional, según el parte oficial",
-   "fecha": "2026-12-27T10:50:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/curiosa-prision-alemania-rejas-muros-donde-familia-convive-jovenes-delincuentes_1798368479",
-   "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
-   "resumen": "Parece una escena doméstica corriente, salvo por un detalle: los hombres son jóvenes delincuentes que cumplen condenas de prisión y la casa forma parte de una cárcel de régimen abierto situada a las afueras de Stuttgart, en Alemania.",
-   "fecha": "2026-12-27T10:47:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/eisenkot-liderara-una-junta-del-consejo-de-seguridad-israeli-tras-las-protestas-en-tel-aviv-que-dejaron-100-detenidos/",
-   "titulo": "Eisenkot liderará una junta del Consejo de Seguridad israelí tras las protestas en Tel Aviv que dejaron 100 detenidos",
-   "resumen": "El primer ministro de Israel convocó para este domingo la reunión especial ante los disturbios de las últimas manifestaciones en el país tanto a favor y en contra del nuevo Gobierno. El mandatario cuestionó una campaña de desinformación que apunta a su administración",
-   "fecha": "2026-12-27T07:05:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/a-12-meses-de-las-protestas-como-la-guardia-revolucionaria-consolido-el-control-en-el-ano-mas-turbulento-de-iran/",
-   "titulo": "A 12 meses de las protestas, cómo la Guardia Revolucionaria consolidó el control en el año más turbulento de Irán",
-   "resumen": "En medio de la guerra con Estados Unidos e Israel, y tras la muerte del líder supremo Ali Khamenei, el aparato de seguridad transformó la crisis en cohesión antes de que las calles volvieran a encenderse",
-   "fecha": "2026-12-27T07:00:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/superpotencias-mundo-fragiles-parecen_1798347765",
-   "titulo": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
-   "resumen": "El canciller de Alemania Occidental, Helmut Kohl, estaba tan seguro de que no iba a ocurrir nada especial ese día que partió de visita a Polonia",
-   "fecha": "2026-12-27T05:02:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/incendio-asilo-brasil-deja-14-adultos-mayores-muertos/202612270047041001074.html",
-   "titulo": "Incendio en asilo de Brasil deja 14 adultos mayores muertos",
-   "resumen": "El fuego consumió una residencia en Santa Catarina. Siete personas fueron hospitalizadas y el gobierno estatal decretó siete días de luto.",
-   "fecha": "2026-12-27T04:47:04+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/dinamarca-creara-a-los-rangers-una-unidad-en-sus-fuerzas-armadas-para-reforzar-la-defensa-y-capacidad-en-groenlandia/",
-   "titulo": "Dinamarca creará a los “Rangers”, una unidad en sus Fuerzas Armadas para reforzar la defensa y capacidad en Groenlandia",
-   "resumen": "“Nos permitirá contar con más ‘ojos y oídos’ en zonas remotas” de la isla, aseguró el ministro de Defensa danés, Jeppe Bruus tras el anuncio del nuevo cuerpo que tendrá tareas de vigilancia y patrullaje",
-   "fecha": "2026-12-27T04:39:10+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/resultados-de-powerball-todos-los-numeros-ganadores-del-26-de-diciembre-del-2026/",
-   "titulo": "Resultados de Powerball: todos los números ganadores del 26 de diciembre del 2026",
-   "resumen": "Como cada sábado, esta lotería estadounidense publicó los resultados ganadores su más reciente sorteo millonario",
-   "fecha": "2026-12-27T04:31:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/coca-oraciones-palabras-aliento-mineros-sorata-resistieron-mas-40-horas-tierra/202612261653521001053.html",
-   "titulo": "Con coca, oraciones y palabras de aliento, los mineros de Sorata resistieron más de 40 horas bajo tierra",
-   "resumen": "Los mineros atrapados por una riada en Sorata soportaron el frío, la falta de alimentos y el miedo a morir en el interior de la mina San Lorenzo. Compartieron hojas de coca, rezaron y se dieron palabras de aliento mientras esperaban ayuda. La experiencia llevó a algunos a cuestionarse si volverán a trabajar en la mina.",
-   "fecha": "2026-12-27T04:05:52+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/estigma-discriminacion-alejan-personas-vih-diagnostico-tratamiento-oportunos/202612262239331001068.html",
-   "titulo": "Estigma y discriminación alejan a personas con VIH del diagnóstico y tratamiento oportunos",
-   "resumen": "El director del IpDH, Edgar Valdez, advirtió que el miedo a ser discriminados y a revelar su diagnóstico lleva a algunos pacientes a postergar la atención médica.",
-   "fecha": "2026-12-27T04:05:37+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/cochabamba-necesita-550-items-salud-gobierno-comprometio-inicialmente-350/202612270005361001070.html",
-   "titulo": "Cochabamba necesita 550 ítems de salud, pero el Gobierno comprometió inicialmente 350",
-   "resumen": "Nelson Gallinate informó que los nuevos cargos serán convocados mediante un proceso de selección que comenzará en el ámbito provincial el 3 de enero.",
-   "fecha": "2026-12-27T04:05:36+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/tendencias/one-punch-man-regresa-9-enero-segunda-parte-temporada-3/202612252119541001011.html",
-   "titulo": "“One-Punch Man” regresa el 9 de enero con la segunda parte de su temporada 3",
-   "resumen": "La segunda parte de la temporada 3 de One-Punch Man se estrenará el 9 de enero de 2027, el mismo día que en Japón, informó en exclusiva Variety. La serie sigue a Saitama, un héroe capaz de derrotar a cualquier rival de un golpe. La primera...",
-   "fecha": "2026-12-27T04:05:24+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/cada-hora-bolivia-registra-denuncia-delitos-libertad-sexual/202612261719221001054.html",
-   "titulo": "Cada hora, Bolivia registra una denuncia por delitos contra la libertad sexual",
-   "resumen": "El país registró 6.525 denuncias entre enero y septiembre de 2026, lo que representa un promedio de casi 24 reportes diarios. El abuso sexual concentra la mayor cantidad de registros, seguido de violación.",
-   "fecha": "2026-12-27T04:05:21+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eju.tv/2026/12/la-paz-encara-la-recuperacion-de-municipios-golpeados-por-lluvias-inundaciones-y-riadas/",
-   "titulo": "La Paz encara la recuperación de municipios golpeados por lluvias, inundaciones y riadas",
-   "resumen": "",
-   "fecha": "2026-12-27T04:00:24+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-declara-estado-desastre-hay-9-muertos-nino-esta-desaparecido_1798342062",
-   "titulo": "La Paz se declara en estado de desastre; hay 9 muertos y un niño está desaparecido",
-   "resumen": "El fenónemo del Súper Niño golpea fuerte al norte de La Paz donde se reportan nueve decesos, más de 2.000 familias que perdieron sus casas, sembradíos y ganado. El presidente Rodrigo Paz sigue de cerca la situación de emergencia",
-   "fecha": "2026-12-27T03:27:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/bolivia-expresa-su-solidaridad-con-paraguay-ante-la-emergencia-por-inundaciones-historicas/",
-   "titulo": "Bolivia expresa su solidaridad con Paraguay ante la emergencia por inundaciones históricas",
-   "resumen": "",
-   "fecha": "2026-12-27T03:20:27+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/lluvia-llego-chaco-13-muertes-ola-calor_1798341571",
-   "titulo": "La lluvia llegó al Chaco tras 13 muertes en la ola de calor",
-   "resumen": "El Sedes reportó ayer ocho decesos en Bermejo y cinco en Villa Montes, donde el termómetro marcó 44 °C en Nochebuena. El temporal frenó el cruce en chalanas a Argentina. En Calderas, los regantes rezarán hoy para que llueva.",
-   "fecha": "2026-12-27T03:19:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/fuego-destruye-vivienda-piden-precauciones-festejos_1798340698",
-   "titulo": "Fuego destruye una vivienda y piden precauciones en festejos",
-   "resumen": "Un vecino sufrió una intoxicación por humo y los rescatistas. Hubo tres incendios en Nochebuena que pueden estar vinculados a las malas conexiones eléctricas. Bomberos piden evitar fuegos artificiales",
-   "fecha": "2026-12-27T03:04:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-desmiente-version-que-levantaria-enero-subvencion-gasolina/202612262258561001072.html",
-   "titulo": "Gobierno desmiente versión de que levantaría en enero la subvención a la gasolina",
-   "resumen": "Diferentes ministerios compartieron la publicación en la cual se califica como \"falso\" el dato de que estaría subiendo el precio de la gasolina a Bs 19 desde el 12 de enero.",
-   "fecha": "2026-12-27T02:58:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-encara-recuperacion-siete-municipios-golpeados-lluvias-inundaciones-riadas_1798339722",
-   "titulo": "La Paz encara la recuperación de municipios golpeados por lluvias, inundaciones y riadas",
-   "resumen": "Las inundaciones dejaron nueve fallecidos y cerca de 2.000 familias damnificadas. La Gobernación despliega maquinaria, distribuye alimentos y materiales, mientras se trabaja para recuperar los caminos.",
-   "fecha": "2026-12-27T02:49:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/miguel-diaz-canel-lanzo-una-advertencia-a-eeuu-aqui-no-va-a-haber-rendicion-ni-sorpresas/",
-   "titulo": "Miguel Díaz-Canel lanzó una advertencia a EEUU: «Aquí no va a haber rendición ni sorpresas»",
-   "resumen": "",
-   "fecha": "2026-12-27T02:45:11+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/aplausos-y-carino-miguelito-terceros-recibe-el-apoyo-de-cotoca-en-partido-benefico/",
-   "titulo": "Aplausos y cariño: Miguelito Terceros recibe el apoyo de Cotoca en partido benéfico",
-   "resumen": "",
-   "fecha": "2026-12-27T02:04:57+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-paz-pide-ayuda-urgente-al-gobierno-central-tras-declarar-desastre-por-riadas-ME25743807",
-   "titulo": "La Paz pide ayuda urgente al Gobierno central tras declarar desastre por riadas",
-   "resumen": "La Gobernación pidió a los municipios concluir con urgencia el relevamiento de daños y el registro de familias damnificadas para canalizar la asistencia a tr...",
-   "fecha": "2026-12-27T02:00:29.447754+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/capturan-hombre-fingio-ser-cliente-robar-joyas-negocio-santa-cruz_1798336578",
-   "titulo": "Capturan a un hombre que fingió ser un cliente para robar joyas en un negocio de Santa Cruz",
-   "resumen": "El sujeto se hizo pasar por un cliente interesado en comprar poleras para distraer a la trabajadora y llevarse varias joyas. Tras ser capturado, fue trasladado a dependencias policiales.",
-   "fecha": "2026-12-27T01:58:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/cinco-paises-sudamerica-enfrentan-emergencias-nino-reportan-muertos-miles-damnificados/202612262152131001066.html",
-   "titulo": "Cinco países de Sudamérica enfrentan emergencias por El Niño: Reportan muertos y miles de damnificados",
-   "resumen": "Las intensas lluvias han causado el desborde de ríos y deslizamientos. Ecuador, Paraguay, Bolivia, Argentina y Perú reportan inundaciones, fallecidos y miles de familias afectadas.",
-   "fecha": "2026-12-27T01:52:13+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-aeropuerto-de-beirut-suspendera-los-vuelos-de-este-domingo-durante-horas-tras-las-protestas-de-hezbollah/",
-   "titulo": "El aeropuerto de Beirut reanudó sus vuelos de este domingo tras el levantamiento de las protestas de Hezbollah",
-   "resumen": "La aerolínea Middle East Airlines canceló 36 viajes con origen o destino a la capital de Líbano a última hora del sábado antes de que el grupo terrorista anunciara el fin de los cortes que interrumpían las actividades en la terminal aérea",
-   "fecha": "2026-12-27T01:51:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/reportan-accidente-transito-que-deja-fallecido-varios-heridos-asunta/202612262138201001064.html",
-   "titulo": "Reportan accidente de tránsito que deja un fallecido y varios heridos en La Asunta en La Paz",
-   "resumen": "Un automóvil Ipsum de color blanco, procedente de La Calzada, se dirigía hacia La Asunta cuando sufrió el accidente durante el trayecto. El vehículo transportaba al menos cinco personas.",
-   "fecha": "2026-12-27T01:38:20+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/gobierno-desmiente-versi%C3%B3n-de-que-levantar%C3%ADa-en-enero-la-subvenci%C3%B3n-la-gasolina",
-   "titulo": "Gobierno desmiente versión de que levantaría en enero la subvención a la gasolina",
-   "resumen": "El Gobierno, mediante diferentes cuentas en redes sociales, ha desmentido una versión de que levantaría la subvención a la gasolina en enero de 2027. Diferentes ministerios compartieron la publicación en la cual se califica como \"falso\" el dato de que estaría subiendo el precio de la gasolina a Bs 19 desde el 12 de enero. Actualmente la gasolina en Bolivia tiene un precio subvencionado de Bs 6,96, sin embargo, esto implica una presión sobre las…",
-   "fecha": "2026-12-27T01:37:25+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-desmiente-versi%C3%B3n-de-que-levantar%C3%ADa-en-enero-la-subvenci%C3%B3n-la-gasolina",
-   "titulo": "Gobierno desmiente versión de que levantaría en enero la subvención a la gasolina",
-   "resumen": "El Gobierno, mediante diferentes cuentas en redes sociales, ha desmentido una versión de que levantaría la subvención a la gasolina en enero de 2027. Diferentes ministerios compartieron la publicación en la cual se califica como \"falso\" el dato de que estaría subiendo el precio de la gasolina a Bs 19 desde el 12 de enero. Actualmente la gasolina en Bolivia tiene un precio subvencionado de Bs 6,96, sin embargo, esto implica una presión sobre las…",
-   "fecha": "2026-12-27T01:37:25+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eju.tv/2026/12/la-paz-pide-ayuda-urgente-al-gobierno-central-tras-declarar-desastre-por-riadas/",
-   "titulo": "La Paz pide ayuda urgente al Gobierno central tras declarar desastre por riadas",
-   "resumen": "",
-   "fecha": "2026-12-27T01:36:10+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://oxigeno.bo/gobernacion-declara-desastre-en-la-paz-riadas-dejan-nueve-fallecidos-y-cerca-de-2-000-familias-damnificadas/?utm_source=rss&utm_medium=rss&utm_campaign=gobernacion-declara-desastre-en-la-paz-riadas-dejan-nueve-fallecidos-y-cerca-de-2-000-familias-damnificadas",
-   "titulo": "Gobernación declara desastre en La Paz; riadas dejan nueve fallecidos y cerca de 2.000 familias damnificadas",
-   "resumen": "La Gobernación de La Paz declaró este sábado estado de desastre en el departamento, debido a las graves afectaciones provocadas por las intensas lluvias, desbordes de ríos e inundaciones que… The post Gobernación declara desastre en La Paz; riadas dejan nueve fallecidos y cerca de 2.000 familias damnificadas first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-27T01:35:57+00:00",
-   "medio": "Oxígeno"
   }
  ]
 }
