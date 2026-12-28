@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T15:55:43.129073+00:00",
+ "actualizado": "2026-12-28T16:57:54.262784+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,157 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/reunion-de-seguridad-velasco-plantea-nueva-carcel-y-camaras-con-reconocimiento-facial-HH25772621",
+   "titulo": "Reunión de seguridad: Velasco plantea nueva cárcel y cámaras con reconocimiento facial",
+   "resumen": "Calificó como insuficientes los 500 efectivos llegados al departamento, en el marco de la reunión de seguridad ciudadana que da seguimiento a los seis consen...",
+   "fecha": "2026-12-28T16:57:54.262784+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/subastan-dos-vehiculos-de-marset-una-avioneta-y-un-auto-de-alta-gama-que-usaba-un-funcionario-judicial-HH25772731",
+   "titulo": "Subastan dos vehículos de Marset, una avioneta y un auto de alta gama que usaba un funcionario judicial",
+   "resumen": "Dircabi llevó adelante la subasta en Santa Cruz, última del año 2026, donde se pusieron a la venta 36 vehículos y la aeronave",
+   "fecha": "2026-12-28T16:57:54.262784+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-a-un-hombre-muerto-y-con-heridas-de-arma-de-fuego-en-la-zona-del-tropico-NH25772069",
+   "titulo": "Hallan a un hombre muerto y con heridas de arma de fuego en la zona del trópico",
+   "resumen": "Según el reporte policial, el hecho se suscitó durante el fin de semana en circunstancias que aún se desconocen. Se aguarda los resultados de la autopsia",
+   "fecha": "2026-12-28T16:57:54.262784+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/beni-restringe-el-transito-en-carreteras-departamentales-durante-lluvias-y-fija-multas-por-incumplimiento-IH25770293",
+   "titulo": "Beni restringe el tránsito en carreteras departamentales durante lluvias y fija multas por incumplimiento",
+   "resumen": "La disposición está dirigida a empresas de transporte, operadores del servicio público y privado, productores agropecuarios y ciudadanía en general",
+   "fecha": "2026-12-28T16:57:54.262784+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/bolivia-avanza-en-la-apertura-del-mercado-britanico-para-exportar-achachairu/",
+   "titulo": "Bolivia avanza en la apertura del mercado británico para exportar achachairú",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Servicio Nacional de Sanidad Agropecuaria e Inocuidad Alimentaria (Senasag) informó este lunes que se comunicó oficialmente los requisitos fitosanitarios para el ingreso del achachairú boliviano al Reino Unido. En coordinación con los ministerios de Relaciones Exteriores; de Producción Sostenible, Medio Ambiente y Agua; y de […] La entrada Bolivia avanza en la apertura del mercado británico para…",
+   "fecha": "2026-12-28T16:55:46+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/gobierno-anuncia-escuela-internacional-contra-el-narcoterrorismo-en-concepcion-en-predio-incautado/",
+   "titulo": "Gobierno anuncia escuela internacional contra el narcoterrorismo en Concepción en predio incautado",
+   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – El ministro de Gobierno, Marco Antonio Oviedo, anunció este lunes la entrega de un inmueble incautado del narcoterrorismo a la Policía Bolivia donde se instalará una escuela internacional de lucha contra el narcoterrorismo en el municipio de Concepción del departamento de Santa Cruz. La noticia la […] La entrada Gobierno anuncia escuela internacional contra el narcoterrorismo en Concepción en predio…",
+   "fecha": "2026-12-28T16:52:33+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/vuelven-filas-refineria-guillermo-elder-bell-gobernacion-exige-reformas-ypfb_1798475756",
+   "titulo": "Vuelven las filas en la refinería Guillermo Elder Bell y la Gobernación exige reformas en YPFB",
+   "resumen": "Varios conductores permanecen en las afueras de la refinería desde hace dos semanas. En algunos surtidores de la capital cruceña se reportó largas filas a la espera de cargar gasolina",
+   "fecha": "2026-12-28T16:35:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/ante-ola-criminal-refuerzan-la-seguridad-en-santa-cruz-con-500-nuevos-efectivos-policiales/",
+   "titulo": "Ante ola criminal, refuerzan la seguridad en Santa Cruz con 500 nuevos efectivos policiales",
+   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – El Gobierno nacional reforzó este lunes con 500 nuevos efectivos policiales, entre oficiales y sargentos, la seguridad en el departamento de Santa Cruz. “Ante la ola de criminalidad impulsada por el desmantelamiento de las estructuras narcoterroristas y de otros crímenes trasnacionales en Santa Cruz, se ha […] La entrada Ante ola criminal, refuerzan la seguridad en Santa Cruz con 500 nuevos efectivos…",
+   "fecha": "2026-12-28T16:35:33+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/pil-bolivia-presenta-probemos-nuestro-serie-documental-que-celebra-identidad-gastronomica-pais/202612281231431001125.html",
+   "titulo": "PIL Bolivia presenta ‘Probemos lo nuestro’, una serie documental que celebra la identidad gastronómica del país",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} Con la participación de The Bolivian Foodie, la producción realiza un recorrido por cinco regiones del país para conocer los sabores, los rituales cotidianos, las recetas no escritas y el trabajo de las personas que mantienen viva la herencia culinaria boliviana.",
+   "fecha": "2026-12-28T16:31:43+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/cuando-jugara-lampe-habla-futuro-seleccion-boliviana_1798475358",
+   "titulo": "¿Hasta cuándo jugará? Lampe habla de su futuro en la selección boliviana",
+   "resumen": "El experimentado arquero de Bolívar, que cumplirá 40 años en marzo de 2027, aseguró que atraviesa un buen momento físico y mental. En diálogo con DIEZ, expresó su deseo de seguir defendiendo el arco de la selección boliviana y dejó claro que su continuidad dependerá de cómo se sienta.",
+   "fecha": "2026-12-28T16:30:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/villegas-habla-continuidad-seleccion-revela-detalles-reunion-costa_1798475196",
+   "titulo": "Villegas habla de su continuidad en la selección y revela detalles de su reunión con Costa",
+   "resumen": "El entrenador de la Verde contó que se reunió hace pocos días con el presidente de la FBF y el secretario ejecutivo. También se refirió al papel que espera de Hugo Blanco en el trabajo de las selecciones nacionales.",
+   "fecha": "2026-12-28T16:26:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-pide-dialogo-evitar-escalada-ataque-eeuu-cuba/202612281221441001122.html",
+   "titulo": "Paz pide diálogo y evitar una escalada tras el ataque de EEUU en Cuba",
+   "resumen": "El presidente Rodrigo Paz pidió evitar una escalada en Cuba y resolver las controversias mediante el diálogo, tras el ataque de EEUU contra una instalación militar en La Habana. El mandatario señaló que la prioridad debe ser proteger a la...",
+   "fecha": "2026-12-28T16:21:44+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/el-agotamiento-mental-provocado-por-la-ia-eleva-la-intencion-de-renunciar-entre-los-empleados/",
+   "titulo": "El agotamiento mental provocado por la IA eleva la intención de renunciar entre los empleados",
+   "resumen": "Un estudio de Boston Consulting Group encuestó a más de 1.400 trabajadores estadounidenses y descubrió que usar cuatro o más herramientas desploma la productividad",
+   "fecha": "2026-12-28T16:20:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/abc-descarta-cortes-en-la-via-la-angostura-bermejo-y-moviliza-maquinaria-para-atender-danos-por-lluvias/",
+   "titulo": "ABC descarta cortes en la vía La Angostura-Bermejo y moviliza maquinaria para atender daños por lluvias",
+   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) no aplicará este lunes cortes programados en el sector petacas, del tramo La Angostura-Bermejo, del departamento de Santa Cruz, debido a que desplegó maquinaria para el mantenimiento de la calzada tras las precipitaciones pluviales del domingo. “El ministro de Obras […] La entrada ABC descarta cortes en la vía La Angostura-Bermejo y moviliza maquinaria…",
+   "fecha": "2026-12-28T16:16:32+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-colcapirhua-convoca-nueva-mesa-dialogo-evitar-cortes-atencion-salud/202612281215591001121.html",
+   "titulo": "Alcaldía de Colcapirhua convoca a nueva mesa de diálogo para evitar cortes en la atención de salud",
+   "resumen": "El sindicato no se presentó a la cita y planteó que la reunión se realice en el Centro de Salud Integral Colcapirhua.",
+   "fecha": "2026-12-28T16:15:59+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://abi.bo/univida-a-tres-dias-de-los-controles-solo-el-23-de-los-vehiculos-compro-el-soat-2027/",
+   "titulo": "Univida: A tres días de los controles, solo el 23% de los vehículos compró el SOAT 2027",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La empresa de seguros y reaseguros personales Univida vendió a la fecha 386.591 pólizas del Seguro Obligatorio de Accidentes de Tránsito (SOAT) 2027, lo que significa que solo el 23% del parque automotor nacional lo adquirió a tres días de concluir el año. “A la fecha […] La entrada Univida: A tres días de los controles, solo el 23% de los vehículos compró el SOAT 2027 se publicó primero en ABI .",
+   "fecha": "2026-12-28T16:13:14+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-35/",
+   "titulo": "TODO POR PARTES",
+   "resumen": "Otro Kanal - Emisión lunes 28 de diciembre, 2026.",
+   "fecha": "2026-12-28T16:12:03+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://abi.bo/los-lunes-tendran-el-rostro-de-clint-eastwood-en-la-cinemateca-boliviana/",
+   "titulo": "Los lunes tendrán el rostro de Clint Eastwood en la Cinemateca Boliviana",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Su mirada entrecerrada, el ala del sombrero sobre la frente y sus silencios cargados de tensión convirtieron a Clint Eastwood en un rostro inconfundible del cine. El actor y director estadounidense, fallecido a los 96 años, dejó una trayectoria de más de seis décadas que ahora […] La entrada Los lunes tendrán el rostro de Clint Eastwood en la Cinemateca Boliviana se publicó primero en ABI .",
+   "fecha": "2026-12-28T16:10:39+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/cochabamba-mantiene-prohibicion-vender-animales-vias-publicas-mercados/202612281209091001119.html",
+   "titulo": "Cochabamba mantiene la prohibición de vender animales en vías públicas y mercados",
+   "resumen": "El Concejo Municipal ratificó la vigencia de la Ley Municipal 1147/2022 y el Decreto Municipal 482/2025. Prevén operativos de control todos los días de feria y en enero se buscará que los comerciantes cambien de rubro.",
+   "fecha": "2026-12-28T16:09:09+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/trump-advirtio-cuba-que-responde-operacion-militar-sufrira-ataque-devastador-abrumador-paralizante/202612281206561001117.html",
+   "titulo": "Trump advirtió a Cuba que si responde a la operación militar sufrirá un “ataque devastador, abrumador y paralizante”",
+   "resumen": "El presidente dijo que la dictadura preparaba armas “increíblemente sofisticadas”, desde drones hasta torpedos, y que el bombardeo logró destruir todo el proyecto que amenazaba a Estados Unidos.",
+   "fecha": "2026-12-28T16:06:56+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/inmueble-incautado-al-pablo-escobar-de-goi%C3%A1s-ser%C3%A1-destinado-una-escuela-contra-el",
+   "titulo": "Inmueble incautado al \"Pablo Escobar de Goiás\" será destinado a una escuela contra el narcoterrorismo",
+   "resumen": "El inmueble incautado a Henry Alves Almeida, conocido como el \"Pablo Escobar de Goiás\", será destinado a la instalación de una escuela internacional de lucha contra el narcoterrorismo en Concepción, Santa Cruz, anunció este lunes el ministro de Gobierno, Marco Antonio Oviedo. \"Uno de los inmuebles incautados al narcoterrorista Henry Alves Almeida, incautado en Concepción, va a pasar a propiedad de la Policía Boliviana, para que se instale una…",
+   "fecha": "2026-12-28T16:04:57+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/trump-cuba-servia-de-base-para-potencias-extranjeras-y-lo-mas-insensato-que-podrian-hacer-es-tomar-represalias-BG25769967",
    "titulo": "Trump: Cuba servía de “base” para potencias extranjeras y lo “más insensato que podrían hacer es tomar represalias”",
@@ -78,6 +225,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/pais/gobernadora-pando-admite-50-50-enfrio-pide-retomarlo_1798472574",
+   "titulo": "La Gobernadora de Pando admite que el 50/50 “se enfrió” y pide retomarlo",
+   "resumen": "Gabriela de Paiva espera que el diálogo con el Gobierno se reanude a comienzos de 2027. El Ejecutivo ofreció a las gobernaciones el 1% de la coparticipación tributaria. Santa Cruz plantea comenzar con el 5%.",
+   "fecha": "2026-12-28T15:42:54+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/policia-designa-500-efectivos-reforzar-tareas-seguridad-investigacion-santa-cruz_1798472507",
    "titulo": "La Policía designa a 500 efectivos para reforzar las tareas de seguridad e investigación en Santa Cruz",
    "resumen": "350 policías serán desplegados a las diferentes unidades en la capital cruceña y otros 150 a las provincias. El comandante general de la Policía Boliviana calificó el destino de los uniformados como un hito histórico para el departamento cruceño",
@@ -90,6 +244,13 @@
    "resumen": "El cuerpo de un hombre de 70 años fue encontrado esta mañana, después de quedar atrapado bajo el lodo y los escombros que dejó la riada.",
    "fecha": "2026-12-28T15:41:03+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/imagenes-destruccion-causada-bombardeo-ee-uu-cuba_1798472463",
+   "titulo": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+   "resumen": "El hecho marca una enorme escalada de las tensiones latentes entre Estados Unidos y Cuba, en medio de una campaña de \"máxima presión\" que Washington ha impuesto sobre la asediada isla a lo largo de 2026.",
+   "fecha": "2026-12-28T15:41:03+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/suben-30-fallecidos-estragos-fenomeno-nino-paraguay_1798472340",
@@ -215,6 +376,13 @@
    "titulo": "Santa Cruz, una vez más, el gran semillero del fútbol boliviano en 2026",
    "resumen": "Un total de 520 futbolistas bolivianos nacidos en territorio nacional participaron en la temporada 2026 de la División Profesional. Santa Cruz lideró ampliamente el registro con 280 jugadores, seguido por Cochabamba y La Paz, que sorprendió al quedarse con el tercer puesto.",
    "fecha": "2026-12-28T14:55:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/pil-bolivia-presenta-probemos-nuestro-serie-documental-celebra-identidad-gastronomica-pais_1798469641",
+   "titulo": "PIL Bolivia presenta ‘Probemos lo nuestro’, una serie documental que celebra la identidad gastronómica del país",
+   "resumen": "Con la participación de The Bolivian Foodie, la producción realiza un recorrido por cinco regiones del país para conocer los sabores, los rituales cotidianos, las recetas no escritas y el trabajo de las personas que mantienen viva la herencia culinaria boliviana",
+   "fecha": "2026-12-28T14:54:01+00:00",
    "medio": "El Deber"
   },
   {
@@ -3344,174 +3512,6 @@
    "titulo": "¿Sabes reconocer un golpe de calor?: Recomendaciones para enfrentar las altas temperaturas",
    "resumen": "Desde el occidente hasta el oriente y el sur del país, el calor no da tregua. Conoce qué medidas tomar para evitar la deshidratación y proteger especialmente a niños, adultos mayores y mascotas.",
    "fecha": "2026-12-26T19:47:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/encuentran-con-vida-a-conscripto-reportado-como-desaparecido-hace-mas-de-una-semana-ME25740693",
-   "titulo": "Encuentran con vida a conscripto reportado como desaparecido hace más de una semana",
-   "resumen": "Presuntamente el joven escapó de su unidad militar, tomando rutas alternas para no ser encontrado y llegar hasta Cobija",
-   "fecha": "2026-12-26T19:42:10.422802+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/hospitales-de-cinco-ciudades-reportan-el-nacimiento-de-18-bebes-durante-la-navidad-JE25740999",
-   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
-   "resumen": "En Santa Cruz, el hospital de la mujer Dr. Percy Boland registró el nacimiento de dos niñas durante las celebraciones navideñas",
-   "fecha": "2026-12-26T19:42:10.422802+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/entretenimiento/2026/12/26/jumanji-open-world-batio-el-record-de-taquilla-para-un-estreno-en-navidad-con-usd-258-millones/",
-   "titulo": "“Jumanji: Open World” batió el récord de taquilla para un estreno en Navidad con USD 25,8 millones",
-   "resumen": "La tercera película con Dwayne Johnson, Kevin Hart y Jack Black superó a “Sherlock Holmes”, mientras “Avengers: Doomsday” sigue primera",
-   "fecha": "2026-12-26T19:38:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/mexico-pais-letal-prensa-2026-1-cada-4-asesinatos-mundo_1798313768",
-   "titulo": "México, el país más letal para la prensa en 2026 con 1 de cada 4 asesinatos en el mundo",
-   "resumen": "En su balance anual de 2026, RSF documentó 35 periodistas asesinados a nivel global, nueve de ellos en México (26 %), el país con más casos, seguido por Palestina, con cuatro (11 %).",
-   "fecha": "2026-12-26T19:36:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobernacion-crucena-anuncia-ayuda-policias-destinados-san-matias-condiciones-precarias/202612261532321001049.html",
-   "titulo": "Gobernación cruceña anuncia ayuda para policías destinados a San Matías en condiciones precarias",
-   "resumen": "A través de una publicación en sus redes sociales, la autoridad señaló que se llevó agua, víveres, colchonetas y otros insumos necesarios para que los uniformados puedan desempeñar sus labores en condiciones dignas.",
-   "fecha": "2026-12-26T19:32:32+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/tarija-suman-13-muertes-medio-intenso-calor-ocho-ocurrieron-sensacion-termica-56-c/202612261525471001047.html",
-   "titulo": "Tarija: Suman 13 muertes en medio de intenso calor; ocho ocurrieron con una sensación térmica de 56 °C",
-   "resumen": "Según el responsable de la Red de Salud, cuatro de los fallecidos eran bebedores consuetudinarios, otros cuatro realizaban actividades al aire libre, mientras se investiga las circunstancias del resto de las víctimas.",
-   "fecha": "2026-12-26T19:25:47+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/ee-uu-modifica-rutas-llegada-vuelos-miami-operaciones-especiales_1798313060",
-   "titulo": "EE.UU. modifica las rutas de llegada de vuelos a Miami por \"operaciones especiales\"",
-   "resumen": "La medida está vigente desde las 21:00 horas del viernes (02:00 GMT del sábado) hasta las 21:00 del sábado (02:00 GMT del domingo), hora local de Miami, y afecta a cinco aeródromos de la zona, entre ellos el Aeropuerto Internacional de Miami.",
-   "fecha": "2026-12-26T19:24:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/en-santa-cruz-y-potosi-felcn-incinera-sustancias-controladas-secuestradas-en-operativos/",
-   "titulo": "En Santa Cruz y Potosí, FELCN incinera sustancias controladas secuestradas en operativos",
-   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- Efectivos de la Fuerza Especial de Lucha Contra el Narcotráfico (FELCN) procedieron a la destrucción e incineración de sustancias controladas secuestradas durante operativos realizados en los departamentos de Santa Cruz y Potosí. La Dirección Departamental de la FELCN de Santa Cruz llevó adelante el procedimiento en cumplimiento […] La entrada En Santa Cruz y Potosí, FELCN incinera sustancias…",
-   "fecha": "2026-12-26T19:20:54+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/mas-de-60-esquiadores-quedaron-atrapados-en-un-teleferico-averiado-en-turquia/",
-   "titulo": "Más de 60 esquiadores quedaron atrapados en un teleférico averiado en Turquía",
-   "resumen": "La avería ocurrió en la primera zona hotelera del monte turco, donde los pasajeros quedaron suspendidos en las sillas hasta la llegada de los equipos de rescate",
-   "fecha": "2026-12-26T19:16:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/reyes-villa-destaca-que-la-decoracion-navidena-de-cochabamba-resalte-a-nivel-internacional/",
-   "titulo": "Reyes Villa destaca que la decoración navideña de Cochabamba resalte a nivel internacional",
-   "resumen": "Cochabamba, 26 de diciembre de 2026 (ABI).- El alcalde de Cochabamba, Manfred Reyes Villa, destacó este sábado que la decoración navideña del municipio cochabambino haya cobrado relevancia a nivel internacional. “Cochabamba está entre las 12 ciudades del mundo con la mejor ambientación navideña. Me llena de orgullo que nuestra Llajta muestre al mundo la belleza […] La entrada Reyes Villa destaca que la decoración navideña de Cochabamba resalte a…",
-   "fecha": "2026-12-26T19:15:42+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/nueva-york-y-nueva-jersey-tendran-nuevas-leyes-en-2027-quienes-deberan-cumplir-los-cambios-desde-enero/",
-   "titulo": "Nueva York y Nueva Jersey tendrán nuevas leyes en 2027: quiénes deberán cumplir los cambios desde enero",
-   "resumen": "Las disposiciones abarcan desde restricciones a determinadas funciones de plataformas digitales hasta modificaciones en salarios, seguros médicos y programas de asistencia sanitaria",
-   "fecha": "2026-12-26T19:10:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/nueva-york-se-prepara-para-lluvias-intensas-vientos-de-hasta-80-kmh-y-riesgo-de-inundaciones-desde-el-domingo/",
-   "titulo": "Nueva York se prepara para lluvias intensas, vientos de hasta 80 km/h y riesgo de inundaciones",
-   "resumen": "El Servicio Meteorológico Nacional mantiene una vigilancia desde la noche del domingo hasta el martes. Se prevé que el período de mayor intensidad coincidirá con las horas de traslado de los residentes",
-   "fecha": "2026-12-26T19:10:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/sedes-reporta-13-personas-fallecidas-por-las-altas-temperaturas-en-bermejo-y-villa-montes/",
-   "titulo": "Sedes reporta 13 personas fallecidas por las altas temperaturas en Bermejo y Villa Montes",
-   "resumen": "Tarija, 26 de diciembre de 2026 (ABI).- Al menos 13 personas fallecieron en los municipios de Bermejo y Villa Montes, en el departamento de Tarija, en medio de las altas temperaturas que afectan a esa región del país, informó la directora del Servicio Departamental de Salud (Sedes), Sara Cuevas. La autoridad precisó que ocho de […] La entrada Sedes reporta 13 personas fallecidas por las altas temperaturas en Bermejo y Villa Montes se publicó…",
-   "fecha": "2026-12-26T19:09:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/una-tormenta-con-potencial-de-ciclon-bomba-pone-en-alerta-a-mas-de-60-millones-de-personas-en-el-noreste-de-estados-unidos/",
-   "titulo": "Una tormenta con potencial de ciclón bomba pone en alerta a más de 60 millones de personas en el noreste de Estados Unidos",
-   "resumen": "El sistema avanza desde California y alcanzaría su pico el lunes, con ráfagas de hasta 96 km/h, acumulaciones de nieve de hasta 53 centímetros en zonas de montaña y riesgo de inundaciones sobre ríos ya desbordados",
-   "fecha": "2026-12-26T19:00:25+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261226/tarija-suman-13-muertes-medio-intenso-calor-ocho-ocurrieron-sensacion",
-   "titulo": "Tarija: Suman 13 muertes en medio de intenso calor; ocho ocurrieron con una sensación térmica de 56 °C",
-   "resumen": "En Tarija, la intensa ola de calor dejó al menos 13 muertes en los municipios de Bermejo y Villa Montes. Más de la mitad de los fallecimientos ocurrieron en Navidad, cuando la sensación térmica en la zona fronteriza llegó a 56°C. De acuerdo al reporte de El País, ocho muertes ocurrieron en Bermejo, y otros cinco en Villa Montes. Según el responsable de la Red de Salud, cuatro de los fallecidos eran bebedores consuetudinarios, otros cuatro…",
-   "fecha": "2026-12-26T18:58:14+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/autoridades-analizan-declarar-desastre-departamental-tras-lluvias-riadas-y-emergencia-en-el-norte-paceno-GD25739539",
-   "titulo": "Autoridades analizan declarar desastre departamental tras lluvias, riadas y emergencia en el norte paceño",
-   "resumen": "La Gobernación paceña se reúne con el Gobierno para gestionar recursos y fondos. En Sorata se reportan al menos ocho fallecidos y aún hay desaparecidos",
-   "fecha": "2026-12-26T18:49:46.080477+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/eeuu-modifica-las-rutas-de-llegada-de-vuelos-a-miami-por-operaciones-especiales-ED25739951",
-   "titulo": "EEUU modifica las rutas de llegada de vuelos a Miami por “operaciones especiales”",
-   "resumen": "El aviso establece que los aviones procedentes del extranjero deberán utilizar corredores sobre el mar Caribe antes de dirigirse a sus destinos en el sur de ...",
-   "fecha": "2026-12-26T18:49:46.080477+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/dan-el-ultimo-adios-en-viacha-al-minero-fallecido-en-sorata-cooperativa-anuncia-indemnizacion-BD25739888",
-   "titulo": "Dan el último adiós en Viacha al minero fallecido en Sorata; cooperativa anuncia indemnización",
-   "resumen": "Juan Carlos Ramírez murió atrapado por una riada en la mina San Lorenzo en su segundo día de trabajo. Deja tres hijos en la orfandad",
-   "fecha": "2026-12-26T18:49:46.080477+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/riadas-en-la-paz-policia-confirma-al-menos-nueve-muertos-y-busca-a-los-desaparecidos-BD25739787",
-   "titulo": "Riadas en La Paz: Policía confirma al menos nueve muertos y busca a los desaparecidos",
-   "resumen": "Entre las personas desaparecidas se encuentra un niño de tres años. La Gobernación paceña alista la declaratoria de desastre para las próximas horas",
-   "fecha": "2026-12-26T18:49:46.080477+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/velasco-envia-ayuda-a-policias-de-san-matias-para-mejorar-sus-condiciones-de-trabajo-HD25739871",
-   "titulo": "Velasco envía ayuda a policías de San Matías para mejorar sus condiciones de trabajo",
-   "resumen": "El apoyo contempla recursos para alimentación, colchones y mejoras en la infraestructura del módulo policial",
-   "fecha": "2026-12-26T18:49:46.080477+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/cochabamba/umopar-destruye-nueve-fabricas-moviles-droga-chapare_1798310955",
-   "titulo": "Umopar destruye nueve fábricas móviles de droga en el Chapare",
-   "resumen": "Tras el operativo, procedieron a la destrucción e incineración de las fábricas, además de las sustancias químicas y sólidas halladas en el lugar",
-   "fecha": "2026-12-26T18:49:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/bello-vivir-esta-clasica-pelicula-navidena-estuvo-mira-fbi_1798310519",
-   "titulo": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
-   "resumen": "La cinta del cineasta Frank Capra cuenta la historia de George Bailey, interpretado por James Stewart, un hombre que, debido a una serie de circunstancias, se ve obligado a renunciar a su sueño de recorrer el mundo para hacerse cargo de la caja de ahorros fundada por su padre.",
-   "fecha": "2026-12-26T18:41:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/farandula/20261226/baja-telon-final-2026-estrellas-del-cine-musica-que-nos-dejaron-este",
-   "titulo": "Baja telón final de 2026: las estrellas del cine y la música que nos dejaron este 2026",
-   "resumen": "El año 2026 quedará marcado en la historia del entretenimiento como el cierre de una era. A lo largo de doce meses, los escenarios, las pantallas de cine y los estudios de grabación despidieron a leyendas centenarias, íconos de la cultura pop y voces irrepetibles que moldearon la memoria colectiva de varias generaciones. A continuación, un recorrido cronológico, mes a mes, por las figuras más emblemáticas de la actuación y la música que…",
-   "fecha": "2026-12-26T18:31:55+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/bomberos-rescatan-perezoso-aparecio-patio-vivienda-santa-cruz_1798309490",
-   "titulo": "Bomberos rescatan a un perezoso que apareció en el patio de una vivienda en Santa Cruz",
-   "resumen": "Efectivos de la Dirección Departamental de Bomberos rescataron a un perezoso que apareció en el patio de una vivienda particular",
-   "fecha": "2026-12-26T18:24:50+00:00",
    "medio": "El Deber"
   }
  ]
