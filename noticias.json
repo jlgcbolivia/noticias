@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:07:22.827716+00:00",
+ "actualizado": "2026-12-28T14:15:56.124379+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,178 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-agresion-militar-y-convoca-a-movilizacion-internacional-EG25768905",
+   "titulo": "Cuba rompe relaciones diplomáticas con EEUU tras agresión militar y convoca a movilización internacional",
+   "resumen": "El Gobierno cubano anunció este lunes la ruptura de relaciones diplomáticas con EEUU tras el ataque militar realizado esta madrugada por Washington contra un...",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-asegura-que-el-gobierno-de-cuba-esta-dispuesto-a-hablar-JG25767842",
+   "titulo": "Trump asegura que el Gobierno de Cuba está “dispuesto a hablar”",
+   "resumen": "El ataque sigue a semanas de tensión en torno a la isla y rumores que apuntaban a una inminente intervención de Washington",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/gobierno-de-cuba-convoca-manifestacion-frente-a-embajada-de-eeuu-en-la-habana-BG25768339",
+   "titulo": "Gobierno de Cuba convoca manifestación frente a embajada de EEUU en La Habana",
+   "resumen": "El presidente Donald Trump informó por medio de un comunicado que el Ejército y el Comando Sur llevó a cabo un “ataque de precisión” para destruir el program...",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/llegan-500-policias-a-santa-cruz-para-combatir-el-crimen-organizado-PG25768241",
+   "titulo": "Llegan 500 policías a Santa Cruz para combatir el crimen organizado",
+   "resumen": "El contingente será presentado por el ministro de Gobierno, Marco Antonio Oviedo, junto con el comandante departamental de la Policía y otras autoridades",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/gobernacion-de-cochabamba-reporta-una-persona-desaparecida-tras-la-riada-en-el-municipio-de-pojo-IG25766952",
+   "titulo": "Gobernación de Cochabamba reporta una persona desaparecida tras la riada en el municipio de Pojo",
+   "resumen": "El secretario de Medio Ambiente de la Gobernación de Cochabamba indicó que las comunidades de Capillas y Tunas Pampas se encuentran incomunicadas, ya que las...",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/carnaval-cruceno-2027-este-sabado-2-de-enero-se-vivira-la-primera-precarnavalera-BG25767723",
+   "titulo": "Carnaval cruceño 2027: este sábado 2 de enero se vivirá la primera precarnavalera",
+   "resumen": "El Ballet Ame Tauná adelantó parte de su presentación con una muestra del baile tradicional ‘Arete Guasu’, en La Revista",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/dia-de-los-inocentes-cual-es-el-significado-y-por-que-se-hacen-bromas-PG25766823",
+   "titulo": "Día de los Inocentes: ¿Cuál es el significado y por qué se hacen bromas?",
+   "resumen": "Cada 28 de diciembre, las bromas, engaños y noticias falsas protagonizan esta jornada. Sin embargo, su origen está relacionado con una historia en Belén",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/cabalas-de-ano-nuevo-uvas-lentejas-billetes-son-algunas-de-las-opciones-para-atraer-la-prosperidad-EG25765346",
+   "titulo": "Cábalas de Año Nuevo: uvas, lentejas, billetes son algunas de las opciones para atraer la prosperidad",
+   "resumen": "En la recta final del 2026 y recibir el Año Nuevo 2027, los mercados cruceños ya exhiben una variedad de productos para atraer la buena suerte",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/que-pasa-en-cuba-las-claves-para-entender-el-ataque-de-eeuu-contra-el-regimen-comunista-CG25768381",
+   "titulo": "¿Qué pasa en Cuba? Las claves para entender el ataque de EEUU contra el régimen comunista",
+   "resumen": "",
+   "fecha": "2026-12-28T14:15:56.124379+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/rodr%C3%ADguez-veltz%C3%A9-pide-que-bolivia-rechace-el-uso-de-la-violencia-de-eeuu-en-cuba",
+   "titulo": "Rodríguez Veltzé pide que Bolivia rechace el uso de la violencia de EEUU en Cuba",
+   "resumen": "El expresidente Eduardo Rodríguez Veltzé pidió que Bolivia rechace el uso de la violencia de Estados Unidos en Cuba, al señalar que el país tiene una vocación pacifista y que su Constitución Política del Estado rechaza toda guerra de agresión. La posición surge después de que EEUU informó que ha atacado una instalación militar cubana, donde se desarrollaba su programa de drones y misiles. A través de una publicación, Rodríguez Veltzé recordó que…",
+   "fecha": "2026-12-28T14:14:49+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://abi.bo/gobierno-aclara-que-es-falsa-la-version-sobre-un-aumento-del-precio-de-la-gasolina/",
+   "titulo": "Gobierno aclara que es falsa la versión sobre un aumento del precio de la gasolina",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Gobierno nacional aclaró este lunes que no se dispuso ningún incremento en el precio de la gasolina, por lo que calificó de falsa las versiones que circulan en las redes sociales al respecto. “El Ministerio de Hidrocarburos y Energías aclara a la población que es […] La entrada Gobierno aclara que es falsa la versión sobre un aumento del precio de la gasolina se publicó primero en ABI .",
+   "fecha": "2026-12-28T14:12:21+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://oxigeno.bo/gobernacion-lluvias-y-riadas-dejan-mas-de-2-500-familias-afectadas-y-9-muertos-en-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=gobernacion-lluvias-y-riadas-dejan-mas-de-2-500-familias-afectadas-y-9-muertos-en-la-paz",
+   "titulo": "Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y 9 muertos en La Paz",
+   "resumen": "El gobernador de La Paz, Luis Revilla, informó este lunes que, a la fecha, suman más de 2.500 familias damnificadas y nueve muertos por las lluvias y riadas en el… The post Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y 9 muertos en La Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T14:08:15+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/tramo-santa-barbara-caranavi-quiquibey-abc-reporta-derrumbe-en-el-sector-abra-de-las-brujas-y-restringe-la-circulacion/",
+   "titulo": "Tramo Santa Bárbara – Caranavi – Quiquibey: ABC reporta derrumbe en el sector Abra de las Brujas y restringe la circulación",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) informó que se restringió la circulación vehicular en el sector Abra de las Brujas del tramo Santa Bárbara – Caranavi – Quiquibey en el departamento de La Paz, debido a un derrumbe. Mediante un comunicado, la estatal caminera explicó que […] La entrada Tramo Santa Bárbara – Caranavi – Quiquibey: ABC reporta derrumbe en el sector Abra de las Brujas y…",
+   "fecha": "2026-12-28T13:49:27+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/norte-paceno-alerta-2-200-casos-malaria-chikunguna_1798465446",
+   "titulo": "Norte paceño en alerta por más de 2.200 casos de malaria y chikunguña",
+   "resumen": "El Sedes advierte que las inundaciones y la falta de agua potable elevan el riesgo de diarreas e infecciones respiratorias. Más de 10 brigadas médicas fueron desplegadas y se prevé el ingreso de un equipo adicional.",
+   "fecha": "2026-12-28T13:44:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/gobernacion-lluvias-y-riadas-dejan-mas-de-2-500-familias-afectadas-y-muertos-en-la-paz/",
+   "titulo": "Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y muertos en La Paz",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El gobernador de La Paz, Luis Revilla, informó este lunes que, a la fecha, suman más de 2.500 familias damnificadas y nueve muertos por las lluvias y riadas en el departamento. “Estamos hablando a este momento de más de 2.500 familias ya cuantificadas de acuerdo a […] La entrada Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y muertos en La Paz se publicó primero en ABI .",
+   "fecha": "2026-12-28T13:40:39+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/seis-personas-fueron-baleadas-en-un-templo-sij-de-california-la-policia-busca-sospechosos/",
+   "titulo": "Seis personas fueron baleadas en un templo sij de California: la policía busca sospechosos",
+   "resumen": "El ataque ocurrió en el condado de San Joaquin, cuando el recinto albergaba una gran cantidad de personas. La oficina del sheriff detuvo a un individuo, aunque su vínculo con el tiroteo no está confirmado",
+   "fecha": "2026-12-28T13:35:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/abastecimiento-de-combustibles-esta-reforzado-y-bajo-vigilancia-permanente-asegura-la-anh/",
+   "titulo": "Abastecimiento de combustibles está reforzado y bajo vigilancia permanente, asegura la ANH",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La Agencia Nacional de Hidrocarburos (ANH) desplegó controles en las estaciones de servicio de todo el país ante la alta demanda de combustibles por la época de fin de año, por lo que afirmó que el abastecimiento está reforzado y bajo vigilancia permanente. En contacto con […] La entrada Abastecimiento de combustibles está reforzado y bajo vigilancia permanente, asegura la ANH se publicó primero en ABI .",
+   "fecha": "2026-12-28T13:31:53+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/desborde-rios-este-lunes-registran-crecidas-menor-intensidad-alerta-mantiene-nino_1798464639",
+   "titulo": "Tras desborde de ríos, este lunes registran crecidas de menor intensidad, pero la alerta se mantiene por El Niño",
+   "resumen": "Las lluvias y los niveles de los ríos descendieron, pero debido al golpe del fenómeno de El Niño, pronostican que entre enero y febrero de 2027, las afectaciones serán mayores",
+   "fecha": "2026-12-28T13:30:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/28/mike-waltz-embajador-de-eeuu-ante-la-onu-eliminamos-una-amenaza-potencial-a-la-infraestructura-critica-de-florida/",
+   "titulo": "Mike Waltz, embajador de EEUU ante la ONU: “Eliminamos una amenaza potencial a la infraestructura crítica de Florida”",
+   "resumen": "El representante detalló que las instalaciones destruidas podían alcanzar plantas nucleares, bases del Comando Sur y rutas marítimas que van desde Nueva Orleans hasta el Atlántico",
+   "fecha": "2026-12-28T13:30:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/eeuu-ataca-instalaciones-militares-habana-anuncia-trump/202612280928281001109.html",
+   "titulo": "EEUU ataca instalaciones militares en La Habana, anuncia Trump",
+   "resumen": "El mandatario señaló que el objetivo era eliminar el “programa ofensivo de drones y misiles” de la isla. En su red Truth Social aseguró que la operación fue un “éxito total” y que destruyó la instalación militar y el astillero naval del puerto habanero.",
+   "fecha": "2026-12-28T13:28:28+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/fbf-propone-cambiar-ingreso-cancha_1798464410",
+   "titulo": "La FBF propone cambiar el ingreso a la cancha",
+   "resumen": "La iniciativa busca darle mayor protagonismo a las hinchadas y permitir que cada club tenga su propio ritual antes de los partidos. El Consejo Superior deberá decidir si aplica el cambio para la temporada 2027.",
+   "fecha": "2026-12-28T13:26:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/vendio-vehiculo-no-tiene-ningun-documento-respaldo-esto-debe-hacer-regularizar-situacion_1798464267",
+   "titulo": "Vendió su vehículo y no tiene ningún documento de respaldo: esto es lo que debe hacer para regularizar su situación",
+   "resumen": "El procedimiento se realiza mediante la actualización extraordinaria del registro vehicular por declaración jurada. Los interesados deben acudir al área de Plataforma para recibir información.",
+   "fecha": "2026-12-28T13:24:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/zico-reune-sao-paulo-campeones-mundiales-brasilenos-partido-benefico-anual_1798463492",
+   "titulo": "Zico reúne en São Paulo a campeones mundiales brasileños para su partido benéfico anual",
+   "resumen": "Arthur Antunes Coimbra 'Zico', leyenda del fútbol brasileño, reunió este domingo a importantes jugadores retirados, algunos campeones del mundo con la selección Canarinha, y a figuras en activo, en el tradicional partido benéfico que organiza cada fin de año.",
+   "fecha": "2026-12-28T13:11:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/buscan-apoyo-despedir-maria-fernanda-tres-hijo-victimas-lluvias-camiri_1798463376",
+   "titulo": "Buscan apoyo para despedir a María Fernanda y sus tres hijos, víctimas de las lluvias en Camiri",
+   "resumen": "La familia de las cuatro víctimas del derrumbe solicita colaboración para cubrir los gastos del sepelio, luego de que las lluvias provocaran el desplome de su vivienda. Camiri se prepara para declararse en emergencia, según el alcalde.",
+   "fecha": "2026-12-28T13:09:36+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/cuba-dice-estar-lista-para-repeler-una-agresion-tras-ataque-de-eeuu-que-causo-un-herido-LG25766841",
    "titulo": "Cuba dice estar lista para repeler una “agresión” tras ataque de EEUU que causó un herido",
@@ -471,8 +639,8 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Donald Trump dijo que el régimen cubano se contactó tras la operación en La Habana: “Quieren hablar”",
-   "resumen": "El mandatario aseguró que Washington no busca ampliar la ofensiva contra la isla, pero advirtió que responderá ante cualquier represalia del régimen cubano y destacó la capacidad militar estadounidense",
+   "titulo": "EN VIVO: Cuba anunció la ruptura de las relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
+   "resumen": "La representación diplomática advirtió que el entorno de seguridad es “complejo, impredecible y puede cambiar rápidamente” tras la operación militar en el puerto de la capital cubana",
    "fecha": "2026-12-28T09:00:12+00:00",
    "medio": "Infobae"
   },
@@ -3345,174 +3513,6 @@
    "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- El director departamental de Bomberos de la Policía en Santa Cruz, Kibert Rioja, informó este sábado que un incendio de magnitud ocasionó el colapso de la planta alta de una vivienda en la zona central de la ciudad de Santa Cruz. El hecho se registró a las […] La entrada Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz se publicó primero en ABI .",
    "fecha": "2026-12-26T15:59:52+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/56-anos-despues-el-adn-permitio-arrestar-al-presunto-asesino-de-marilee-burt-la-adolescente-hallada-en-1970-en-colorado/",
-   "titulo": "56 años después, el ADN permitió arrestar al presunto asesino de Marilee Burt, la adolescente hallada en 1970 en Colorado",
-   "resumen": "William Paul Lewis quedó detenido el 23 de diciembre. La víctima de 15 había desaparecido tras un partido de básquetbol en las afueras de Denver y su familia esperó más de cinco décadas por justicia",
-   "fecha": "2026-12-26T15:57:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261226/avistan-buque-guerra-ee-uu-frente-costa-cuba",
-   "titulo": "Avistan buque de guerra de EE. UU. frente a la costa de Cuba",
-   "resumen": "Los pasajeros de un crucero avistaron el buque de guerra de la Marina de EEUU Hershel \"Woody\" Williams frente a la Costa de Cuba el 24 de diciembre, en medio de temores cada vez mayores en la isla ante una posible acción militar estadounidense. En la cubierta del buque se pueden observar varios helicópteros. En los últimos días EEUU ha llevado a cabo una serie de ejercicios en el Caribe, incluso cerca de su base naval en la bahía de Guantánamo.…",
-   "fecha": "2026-12-26T15:45:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/fiscalia-registra-hecho-feminicidio-alto-suman-mas-90-casos-ano/202612261144311001031.html",
-   "titulo": "Fiscalía registra hecho de feminicidio en El Alto y suman más de 90 casos este año",
-   "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, indicó que el hecho ocurrió el pasado 23 de diciembre y aseguró que las investigaciones continúan para esclarecer las circunstancias de la muerte.",
-   "fecha": "2026-12-26T15:44:31+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/alcalde-municipal-peru-fallece-ahogado-playa-navidad_1798299857",
-   "titulo": "Un alcalde municipal en Perú fallece ahogado en una playa en Navidad",
-   "resumen": "Una corriente marina arrastró al alcalde de Uchumayo cuando se bañaba en la playa Arizona, de la provincia de Islay, en un balneario que no contaba con salvavidas, de acuerdo a un reporte de la Policía Nacional del Perú (PNP).",
-   "fecha": "2026-12-26T15:44:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/reportan-un-incendio-en-una-vivienda-en-la-paz-FD25738591",
-   "titulo": "Reportan un incendio en una vivienda en La Paz",
-   "resumen": "Bomberos llegaron al lugar para evacuar a las personas y controlar el incendio",
-   "fecha": "2026-12-26T15:40:36.692571+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/al-menos-14-muertos-y-ocho-heridos-deja-incendio-en-ancianato-en-el-sur-de-brasil-OD25738503",
-   "titulo": "Al menos 14 muertos y ocho heridos deja incendio en ancianato en el sur de Brasil",
-   "resumen": "La localidad costera de 32.000 habitantes guardará siete días de luto oficial ante esta “tragedia”",
-   "fecha": "2026-12-26T15:40:36.692571+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/finlandia-advirtio-que-no-se-puede-descartar-ningun-escenario-tras-las-recientes-incursiones-rusas/",
-   "titulo": "Finlandia advirtió que no se puede descartar \"ningún escenario\" tras las recientes incursiones rusas",
-   "resumen": "El ministro de Defensa sostuvo que la conducta \"agresiva\" de Moscú obliga a considerar todas las hipótesis, luego de la violación del espacio aéreo por parte de un misil ruso y posteriormente por un avión militar",
-   "fecha": "2026-12-26T15:37:05+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/tarija/sedes-tarija-reporta-13-personas-fallecidas-ola-calor-bermejo-villa-montes_1798299267",
-   "titulo": "Sedes Tarija reporta 13 personas fallecidas por ola de calor en Bermejo y Villa Montes",
-   "resumen": "Según Cuevas, se reportaron el fallecimiento de ocho personas en Bermejo y cinco en Villa Montes. \"Los de Bermejo son de situación de calle que llegaron sin vida al hospital\", afirmó la autoridad sanitaria en contacto con EL DEBER.",
-   "fecha": "2026-12-26T15:34:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/puno-emergencia-huaico-san-gaban-74-muertos-57-heridos-decenas-desaparecidos-deslizamiento-thiuni/202612261133151001029.html",
-   "titulo": "Puno en emergencia por aluvión de San Gabán: 74 muertos, 57 heridos y decenas de desaparecidos tras deslizamiento en Thiuni",
-   "resumen": "El fenómeno afectó viviendas, cultivos y vehículos en la carretera Interoceánica PE-34B. Las lluvias mantienen inestable el terreno y obligan a reforzar las labores de búsqueda y rescate.",
-   "fecha": "2026-12-26T15:33:15+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/fiscalia-investiga-nuevo-caso-de-feminicidio-en-el-alto-cifra-nacional-asciende-a-91-victimas/",
-   "titulo": "Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).– El Ministerio Público investiga un nuevo caso de feminicidio en la ciudad de El Alto, donde Santusa T. A., de 44 años, perdió la vida de forma violenta. El principal sospechoso es Carlos G. Á., de 41 años. Con este hecho, la cifra de víctimas de feminicidio […] La entrada Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas se publicó primero en ABI .",
-   "fecha": "2026-12-26T15:24:06+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/control-social-tipuani-exige-mineros-cumplir-apoyo-prevenir-desastres-bloquearan-diesel/202612261116531001027.html",
-   "titulo": "Control Social de Tipuani exige a mineros cumplir apoyo para prevenir desastres o les bloquearán el diésel",
-   "resumen": "El pronunciamiento surge en medio de la emergencia que se ha registrado en el norte paceño, debido a las lluvias y crecidas de ríos que han afectado poblaciones como Tipuani.",
-   "fecha": "2026-12-26T15:16:53+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/un-excursionista-cayo-desde-9-metros-de-altura-en-california-tras-tomar-una-ruta-alternativa-que-chatgpt-le-sugirio-confie-en-ella/",
-   "titulo": "Un excursionista cayó desde 9 metros de altura en California tras tomar una ruta alternativa que ChatGPT le sugirió: \"Confié en ella\"",
-   "resumen": "Scott DeCordova sufrió fracturas y permaneció 12 días hospitalizado luego de perder el equilibrio durante el descenso del Carson Peak, una montaña del condado de Mono, donde voluntarios lo evacuaron en helicóptero",
-   "fecha": "2026-12-26T15:16:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pando/hallan-vida-conscripto-desaparecido-pando-cinco-dias-busqueda_1798298141",
-   "titulo": "Hallan con vida a conscripto desaparecido en Pando tras cinco días de búsqueda",
-   "resumen": "José Gabriel, de 18 años, fue encontrado el 25 de diciembre en Cobija. Su madre, Graciela Vilamani, confirmó a EL DEBER que el joven estaba bien y agradeció el apoyo recibido durante la búsqueda",
-   "fecha": "2026-12-26T15:15:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/revilla-apunta-al-super-nino-y-a-la-explotacion-minera-por-crecida-de-rios-en-el-norte-de-la-paz/",
-   "titulo": "Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El gobernador de La Paz, Luis Revilla, hizo referencia este sábado a los factores que contribuyeron a la crecida de ríos y las inundaciones en el norte paceño. Entre ellos, mencionó el fenómeno del Súper Niño y la explotación minera. La autoridad departamental remarcó que el Súper […] La entrada Revilla apunta al Súper Niño y a la explotación minera por crecida de ríos en el norte de La Paz se publicó…",
-   "fecha": "2026-12-26T15:13:26+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/ameland-la-isla-neerlandesa-de-playas-y-dunas-dentro-del-mar-de-frisia/",
-   "titulo": "Ameland, la isla neerlandesa de playas y dunas dentro del mar de Frisia",
-   "resumen": "Con cuatro pueblos, 27 kilómetros de costa y acceso en ferry desde Holwerd, el territorio forma parte del área protegida del mar de Frisia",
-   "fecha": "2026-12-26T15:11:10+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/nino-golpea-latinoamerica-inundaciones-sequias-temperaturas-record_1798297723",
-   "titulo": "El Niño golpea a Latinoamérica con inundaciones, sequías y temperaturas récord",
-   "resumen": "",
-   "fecha": "2026-12-26T15:08:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/200-vuelos-cancelados-japon-debido-nieve_1798297632",
-   "titulo": "Más de 200 vuelos cancelados en Japón debido a la nieve",
-   "resumen": "Las nevadas en Japón ha obligado a las aerolíneas a cancelar más de 200 vuelos en pleno periodi de vacaciones. Japan Airlines anunció la cancelación de 109 vuelos con destino o procedentes de las prefecturas de Hokkaido, en el norte, y Tottori, en el oeste. All Nippon Airways canceló otros 95 vuelos.",
-   "fecha": "2026-12-26T15:07:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/villamil-busca-nuevo-destino-peru-aparece-opcion_1798297595",
-   "titulo": "Villamil busca nuevo destino y Perú aparece como una opción",
-   "resumen": "Alianza Lima, Sporting Cristal y Universitario de Deportes aparecen entre los clubes interesados en el mediocampista boliviano. Desde Ecuador señalan que Liga de Quito no lo tendría en sus planes para 2027 y busca una salida mediante una cesión u otra operación.",
-   "fecha": "2026-12-26T15:06:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/va-santos-futuro-miguelito-genera-expectativa-brasil_1798297505",
-   "titulo": "¿Se va de Santos? El futuro de Miguelito genera expectativa en Brasil",
-   "resumen": "El atacante boliviano no atraviesa su mejor momento en el equipo paulista y su futuro comienza a generar movimiento en el mercado de pases. Desde Brasil señalan que varios clubes siguen sus pasos y que São Paulo tomó fuerza en las últimas horas como posible destino.",
-   "fecha": "2026-12-26T15:05:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/blooming-pone-tres-condiciones-elegir-proximos-refuerzos_1798297411",
-   "titulo": "Blooming pone tres condiciones para elegir a sus próximos refuerzos",
-   "resumen": "La dirigencia celeste y el entrenador Cristian Díaz continúan trabajando en la conformación del plantel para 2027. Hay una amplia lista de candidatos, pero la academia busca priorizar jugadores con continuidad, el visto bueno del DT y que se ajusten a la realidad económica del club.",
-   "fecha": "2026-12-26T15:03:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/no-sabe-nada-raldes-no-contesta-crece-incertidumbre-oriente_1798297329",
-   "titulo": "“No se sabe nada y Raldes no contesta”: crece la incertidumbre en Oriente",
-   "resumen": "Un futbolista del plantel albiverde reveló a DIEZ que la institución todavía adeuda cuatro meses de salario y que no existen novedades sobre su continuidad. La dirigencia, encabezada por Ronald Raldes, tampoco habría cumplido con el compromiso de cancelar una mensualidad antes de Navidad.",
-   "fecha": "2026-12-26T15:02:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/actriz-hilary-swank-da-luz-tercer-hijo-52-anos_1798297202",
-   "titulo": "La actriz Hilary Swank da a luz a su tercer hijo a los 52 años",
-   "resumen": "La actriz, ganadora de dos premios Óscar, no ha revelado el nombre ni el sexo del bebé, fruto de su matrimonio con el empresario Philip Schneider, con quien se casó en agosto de 2018.",
-   "fecha": "2026-12-26T15:01:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-declarara-desastre-departamental-hay-dos-mil-familias-afectadas-9-muertos-riadas_1798297170",
-   "titulo": "La Paz declarará desastre departamental; hay más de dos mil familias afectadas y 9 muertos por riadas",
-   "resumen": "Entre las medidas de contingencia, la Gobernación de La Paz alista el traslado de comunidades enteras que quedaron inundadas por las riadas. Aún se busca personas desaparecidas y el Sedcam atiende casos de emergencia",
-   "fecha": "2026-12-26T14:59:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-familia-de-jacky-liang-el-chef-asesinado-en-el-metro-de-nueva-york-viaja-a-china-para-darle-la-noticia-a-su-madre/",
-   "titulo": "La familia de Jacky Liang, el chef asesinado en el metro de Nueva York, viaja a China para darle la noticia a su madre",
-   "resumen": "Los parientes se trasladarán a Guangdong para informar a la mujer de 75 años, que aún desconoce el ataque ocurrido en Brooklyn. En paralelo, un acusado de 17 años será juzgado como adulto y el entorno de la víctima prepara una fundación",
-   "fecha": "2026-12-26T14:50:06+00:00",
-   "medio": "Infobae"
   }
  ]
 }
