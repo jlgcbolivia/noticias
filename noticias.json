@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T09:09:58.929570+00:00",
+ "actualizado": "2026-12-28T10:08:40.336196+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,55 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/mundo/estados-unidos-lanzo-una-operacion-en-la-habana-contra-objetivos-militares-del-regimen-cubano-EG25763986",
+   "titulo": "Estados Unidos lanzó una operación en La Habana contra objetivos militares del régimen cubano",
+   "resumen": "El presidente Donald Trump informó por medio de un comunicado que el Ejército y el Comando Sur llevó a cabo un “ataque de precisión” para destruir el program...",
+   "fecha": "2026-12-28T10:08:40.336196+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/donald-trump-el-ataque-a-cuba-fue-una-decision-facil-y-no-implico-tropas-terrestres-HG25764012",
+   "titulo": "Donald Trump: El ataque a Cuba fue una “decisión fácil” y no implicó tropas terrestres",
+   "resumen": "El jefe del Pentágono, Pete Hegseth, detalló que la operación fue dirigida por el Comando Sur de Estados Unidos y ejecutada por aviones de combate F-35",
+   "fecha": "2026-12-28T10:08:40.336196+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/el-gobierno-de-la-habana-exige-respeto-a-la-soberania-cubana-tras-el-ataque-de-eeuu-GG25764165",
+   "titulo": "El Gobierno de La Habana exige “respeto a la soberanía cubana” tras el ataque de EEUU",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, anunció horas antes que el Ejército de su país había lanzado un “ataque de precisión” contra Cuba para elimina...",
+   "fecha": "2026-12-28T10:08:40.336196+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/testigos-dan-cuenta-menos-dos-explosiones-habana-ataque-eeuu_1798452021",
+   "titulo": "Testigos dan cuenta de al menos dos explosiones en La Habana con el ataque de EEUU",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, anunció horas antes que el Ejército de su país había lanzado un \"ataque de precisión\" contra Cuba para eliminar su \"programa de drones y misiles ofensivos\", en una operación que, según informó, destruyó instalaciones militares cubanas en el puerto de La Habana.",
+   "fecha": "2026-12-28T10:00:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/el-gobierno-federal-propone-pagar-a-padres-casados-que-se-queden-en-casa-y-endurecer-los-requisitos-migratorios-para-los-subsidios-de-cuidado-infantil/",
+   "titulo": "El gobierno federal propone pagar a padres casados que se queden en casa y endurecer los requisitos migratorios para los subsidios de cuidado infantil",
+   "resumen": "La reforma del principal fondo federal de cuidado infantil no contempla financiación adicional, lo que obligaría a redistribuir recursos que hoy sostienen a casi un millón de familias",
+   "fecha": "2026-12-28T09:59:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/eeuu-ataca-puerto-habana-trump-advierte-ofensiva-mayor_1798451340",
+   "titulo": "EEUU ataca el puerto de La Habana y Trump advierte con una ofensiva mayor",
+   "resumen": "Aviones de combate F-35 bombardearon instalaciones militares cubanas para destruir el programa de drones de la isla, según el Pentágono. Trump afirmó que fue una “decisión fácil” y descartó la participación de tropas terrestres. Cuba denunció una agresión.",
+   "fecha": "2026-12-28T09:49:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/donald-trump-dijo-que-el-regimen-cubano-se-contacto-tras-la-operacion-en-la-habana-quieren-hablar/",
+   "titulo": "Donald Trump dijo que el régimen cubano se contactó tras la operación en La Habana: “Quieren hablar”",
+   "resumen": "En una entrevista telefónica con Politico poco después de que las fuerzas norteamericanas ejecutaran lo que la Casa Blanca describió como un “ataque de precisión”, el mandatario dijo que la isla “es un campo de prisioneros”",
+   "fecha": "2026-12-28T09:46:13+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/28/pete-hegseth-dijo-que-el-ejercito-destruyo-armas-de-la-dictadura-cubana-que-representaban-una-amenaza-para-eeuu/",
    "titulo": "Pete Hegseth dijo que el Ejército destruyó armas de la dictadura cubana que representaban una amenaza para EEUU",
    "resumen": "El jefe del Pentágono aseguró que el operativo, ejecutado por cazas F-35, tuvo como blanco drones de ataque aéreo y marítimo",
@@ -23,7 +72,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Trump dijo que no prevé nuevas ofensivas contra Cuba y advirtió: “Tenemos la respuesta muy bien cubierta”",
+   "titulo": "EN VIVO: Donald Trump dijo que el régimen cubano se contactó tras la operación en La Habana: “Quieren hablar”",
    "resumen": "El mandatario aseguró que Washington no busca ampliar la ofensiva contra la isla, pero advirtió que responderá ante cualquier represalia del régimen cubano y destacó la capacidad militar estadounidense",
    "fecha": "2026-12-28T09:00:12+00:00",
    "medio": "Infobae"
@@ -3464,55 +3513,6 @@
    "resumen": "La singular pieza, resguardada en la Casa Nacional de Moneda, es una muestra de cómo el chocolate, considerado entonces un producto de lujo entre los sectores privilegiados de la sociedad potosina, también dejó huella en la orfebrería.",
    "fecha": "2026-12-26T04:30:48+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cultura/cuspide-mundo-cerro-que-hunde-libro-interpela-realidad-potosi/202612260024001001019.html",
-   "titulo": "De la cúspide del mundo al cerro que se hunde: un libro interpela la realidad de Potosí",
-   "resumen": "En 2024, el docente y sociólogo Carlos Blanco llevó a un grupo de estudiantes a Potosí para visitar el archivo regional de la Corporación Minera de Bolivia (Comibol) y conocer de cerca la realidad minera y social de esa ciudad. La visita se convirtió en una oportunidad para observar, recoger testimonios y escribir sus impresiones.",
-   "fecha": "2026-12-26T04:24:00+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/tendencias/harry-potter-hbo-max-cuando-como-ver-proximos-capitulos/202612260013181001013.html",
-   "titulo": "Harry Potter en HBO Max: cuándo y cómo ver los próximos capítulos",
-   "resumen": "HBO Max busca que Harry Potter, fenómeno juvenil de los 2000, cautive a una nueva generación. Su regreso a la pantalla chica, este viernes de Navidad, llega con gran expectativa y elogios de la prensa especializada a su diseño. La serie Harry...",
-   "fecha": "2026-12-26T04:13:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/gallinate-municipios-eje-pagan-80-personal-salud-que-deberia-cubrir-nivel-central/202612260006111001017.html",
-   "titulo": "Gallinate: ‘Municipios del Eje pagan el 80% del personal de salud que debería cubrir el nivel central’",
-   "resumen": "El alcalde de Colcapirhua y secretario de Desarrollo Institucional, Administrativo y Financiero de Amdeco se refiere a la deuda histórica de ítems de salud. Afirma que los 350 comprometidos son un punto de partida frente a los 550 solicitados.",
-   "fecha": "2026-12-26T04:06:11+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/bolivia-supera-52-mil-casos-vih-transmisiones-aumentan-7-cada-ano/202612260001591001015.html",
-   "titulo": "Bolivia supera los 52 mil casos de VIH y transmisiones aumentan 7% cada año",
-   "resumen": "El Instituto para el Desarrollo Humano alertó que la población de entre 15 y 35 años concentra buena parte de los casos. Cochabamba supera los 5 mil y la transmisión también alcanza al área rural.",
-   "fecha": "2026-12-26T04:01:59+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/mas-de-500-vuelos-demorados-y-150000-viviendas-sin-luz-tras-el-fuerte-temporal-que-afecto-a-estados-unidos/",
-   "titulo": "Más de 500 vuelos demorados y 150.000 viviendas sin luz tras el fuerte temporal que afectó a Estados Unidos",
-   "resumen": "Tras varios días de temperaturas inusualmente altas en la costa este, el Servicio Meteorológico Nacional anticipó el avance de un “poderoso frente frío” sobre una región que abarca varios estados. El mal tiempo continuará durante el fin de semana",
-   "fecha": "2026-12-26T03:41:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/reportan-incendio-en-el-centro-de-la-capital-crucena-FD25734551",
-   "titulo": "Reportan incendio en el centro de la capital cruceña",
-   "resumen": "Según el reporte preliminar, el fuego se originó al interior de un domicilio particular ubicado en la calle Ayacucho, a poca distancia de la Plaza principal",
-   "fecha": "2026-12-26T02:52:49.568867+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/china-advierte-caos-economico-mundial-ley-estadounidense-chips_1798252265",
-   "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-   "resumen": "A última hora del jueves, el presidente de Estados Unidos, Donald Trump, dijo: \"La firmaré\", después de que el Congreso aprobara la legislación a principios de semana.",
-   "fecha": "2026-12-26T02:31:05+00:00",
-   "medio": "El Deber"
   }
  ]
 }
