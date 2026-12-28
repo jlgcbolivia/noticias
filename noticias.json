@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T05:15:27.802868+00:00",
+ "actualizado": "2026-12-28T06:11:31.649922+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -118,6 +118,13 @@
    "resumen": "La disminución de las precipitaciones permitió que vagonetas retomen los viajes desde la Terminal Minasa hacia Nor Yungas, Sud Yungas y Larecaja. Sin embargo, persisten los riesgos en las carreteras.",
    "fecha": "2026-12-28T01:59:36+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/despliegan-personal-militar-atender-familias-afectadas-deslizamientos",
+   "titulo": "Despliegan personal militar para atender a familias afectadas por deslizamientos en Camiri",
+   "resumen": "Las Fuerzas Armadas desplegaron este domingo personal militar del Regimiento de Caballería 1 \"Cnl. Avaroa\" para apoyar las labores de limpieza y retiro de material acumulado en viviendas afectadas por los deslizamientos registrados en el municipio de Camiri, Santa Cruz, donde cuatro integrantes de una misma familia perdieron la vida a consecuencia de las intensas lluvias.",
+   "fecha": "2026-12-28T01:54:48+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eju.tv/2026/12/anh-activa-medidas-ante-baja-presion-en-gasoducto-carrasco-cochabamba/",
@@ -3505,13 +3512,6 @@
    "titulo": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
    "resumen": "Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) recuperó a las 14.15 de este viernes el cuerpo sin vida de Joel C. Z., de 30 años, trabajador de una empresa de electricidad local, tras el vuelco de una barcaza en inmediaciones de la comunidad San Juanito, sector Rinconada, municipio de Tipuani, provincia Larecaja de departamento de La Paz.",
    "fecha": "2026-12-25T23:57:36+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cine/20261225/recordando-al-ultimo-gigante-gallo-del-cine-opera",
-   "titulo": "Recordando al último gigante, desde “gallo” del cine Ópera",
-   "resumen": "Los años ochenta fueron una década de descubrimientos y de renacimientos. Eran tiempos de héroes y de villanos donde las líneas parecían trazadas con tiza blanca sobre una pizarra oscura. A los héroes no los buscábamos en los discursos ni en los libros de historia, los hallábamos en las salas de cine, sentados en la penumbra, con el olor a cera y madera vieja, barnizada. Para mi generación en Cochabamba, el escenario más maravilloso para vivir…",
-   "fecha": "2026-12-25T23:57:09+00:00",
    "medio": "Los Tiempos"
   }
  ]
