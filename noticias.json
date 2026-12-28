@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:15:56.124379+00:00",
+ "actualizado": "2026-12-28T15:00:59.436417+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,104 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-agresion-militar-y-pide-a-la-onu-pronunciarse-en-favor-de-la-paz-EG25768905",
+   "titulo": "Cuba rompe relaciones diplomáticas con EEUU tras agresión militar y pide a la ONU pronunciarse en favor de la paz",
+   "resumen": "El Gobierno cubano anunció este lunes la ruptura de relaciones diplomáticas con EEUU tras el ataque militar realizado esta madrugada por Washington contra un...",
+   "fecha": "2026-12-28T15:00:59.436417+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tragedia-en-camiri-en-medio-de-un-profundo-dolor-velan-a-maria-fernanda-y-sus-tres-hijos-JG25768364",
+   "titulo": "Tragedia en Camiri: En medio de un profundo dolor, velan a María Fernanda y sus tres hijos",
+   "resumen": "El entierro de María Fernanda y sus tres hijos está previsto para las 15:00 horas de este lunes",
+   "fecha": "2026-12-28T15:00:59.436417+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-seis-antenas-de-internet-satelital-instaladas-dentro-del-penal-de-palmasola-HG25769493",
+   "titulo": "Hallan seis antenas de internet satelital instaladas dentro del penal de Palmasola",
+   "resumen": "Según se informó, el hallazgo se produjo durante un operativo sorpresa realizado por autoridades policiales dentro del penal cruceño. Ahora se busca establec...",
+   "fecha": "2026-12-28T15:00:59.436417+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/al-menos-ocho-puntos-de-la-ruta-nueva-cochabamba-santa-cruz-sufrieron-deslizamientos-piden-precaucion-al-circular-MG25768501",
+   "titulo": "Al menos ocho puntos de la ruta nueva Cochabamba - Santa Cruz sufrieron deslizamientos; piden precaución al circular",
+   "resumen": "La ABC señaló que los trabajos en la vía nueva que une Cochabamba con Santa Cruz continúan este lunes, por lo que se pide precaución a los conductores",
+   "fecha": "2026-12-28T15:00:59.436417+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/bcb-habilita-l%C3%ADnea-para-denunciar-entidades-que-rechacen-billetes-de-la-serie-b",
+   "titulo": "BCB habilita línea para denunciar a entidades que rechacen billetes de la Serie B",
+   "resumen": "El Banco Central de Bolivia (BCB) habilitó la línea gratuita 800-10-20-23 para recibir denuncias sobre bancos, cooperativas, gasolineras o establecimientos comerciales que rechacen billetes de la Serie B o se nieguen a verificarlos. A través de una publicación en sus redes sociales, la entidad invitó a la población a comunicar estos casos mediante la línea telefónica, con el propósito de registrar las denuncias y promover la circulación de esos…",
+   "fecha": "2026-12-28T14:58:47+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/santa-cruz-vez-gran-semillero-futbol-boliviano-2026_1798469732",
+   "titulo": "Santa Cruz, una vez más, el gran semillero del fútbol boliviano en 2026",
+   "resumen": "Un total de 520 futbolistas bolivianos nacidos en territorio nacional participaron en la temporada 2026 de la División Profesional. Santa Cruz lideró ampliamente el registro con 280 jugadores, seguido por Cochabamba y La Paz, que sorprendió al quedarse con el tercer puesto.",
+   "fecha": "2026-12-28T14:55:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/la-paz-la-alcaldia-repara-hundimiento-de-la-avenida-del-poeta-y-dockweiler-confirma-denuncia-por-la-obra/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-la-alcaldia-repara-hundimiento-de-la-avenida-del-poeta-y-dockweiler-confirma-denuncia-por-la-obra",
+   "titulo": "La Paz: La Alcaldía repara hundimiento de la avenida del Poeta y Dockweiler confirma denuncia por la obra",
+   "resumen": "La circulación vehicular en la avenida del Poeta fue rehabilitada este domingo, luego de tres jornadas de trabajos de emergencia ejecutados por el Gobierno Autónomo Municipal de La Paz durante… The post La Paz: La Alcaldía repara hundimiento de la avenida del Poeta y Dockweiler confirma denuncia por la obra first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T14:52:52+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/ruben-tufino-hay-mejorar-nivel-futbol-local_1798469428",
+   "titulo": "Rubén Tufiño: “Hay que mejorar el nivel del fútbol local, es bajo”",
+   "resumen": "El volante jugó en equipos grandes del país, como Oriente Petrolero, Blooming, Bolívar y The Strongest. Estuvo en Eliminatorias y Copas Américas 97,99 y 2004",
+   "fecha": "2026-12-28T14:51:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/la-venta-libre-de-gas-pimienta-en-nueva-york-crece-entre-los-temores-por-la-inseguridad-en-el-metro/",
+   "titulo": "La venta libre de gas pimienta en Nueva York crece entre los temores por la inseguridad en el metro",
+   "resumen": "Los crímenes en el subterráneo aumentaron un 18% en los primeros meses del año. Frente a esa realidad, la nueva norma firmada por la gobernadora Kathy Hochul ofrece a los neoyorquinos una herramienta de autodefensa que antes era inaccesible",
+   "fecha": "2026-12-28T14:41:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/velasco-exige-descentralizar-recursos-de-emergencia-y-advierte-que-el-centralismo-tambien-se-lleva-vidas/?utm_source=rss&utm_medium=rss&utm_campaign=velasco-exige-descentralizar-recursos-de-emergencia-y-advierte-que-el-centralismo-tambien-se-lleva-vidas",
+   "titulo": "Velasco exige descentralizar recursos de emergencia y advierte que “el centralismo también se lleva vidas”",
+   "resumen": "Ante los últimos desastres naturales, el gobernador de Santa Cruz, Juan Pablo Velasco, exigió descentralizar los recursos destinados a la atención de emergencias y advirtió que “el centralismo también se… The post Velasco exige descentralizar recursos de emergencia y advierte que “el centralismo también se lleva vidas” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T14:41:11+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://abi.bo/envian-ayuda-humanitaria-a-camiri-tras-el-fallecimiento-de-cuatro-miembros-de-una-familia/",
+   "titulo": "Envían ayuda humanitaria a Camiri tras el fallecimiento de cuatro miembros de una familia",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Luego de la tragedia ocurrida en Camiri, Santa Cruz, donde una madre perdió la vida abrazada a sus tres hijos por el deslizamiento de un barranco, el Gobierno nacional moviliza las acciones de asistencia humanitaria para atender a las familias afectadas por las intensas lluvias. El […] La entrada Envían ayuda humanitaria a Camiri tras el fallecimiento de cuatro miembros de una familia se publicó primero…",
+   "fecha": "2026-12-28T14:38:20+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/despues-sequia-llueve-valle-central-tarija-productores-temen-escasez-alimentos_1798467693",
+   "titulo": "Después de la sequía, llueve en el Valle Central de Tarija; productores temen escasez de alimentos",
+   "resumen": "Después de varios días de intensa sequía, la lluvia llegó a Cercado, San Lorenzo y Uriondo. Sin embargo, más de 5.000 familias productoras de Cercado fueron afectadas y se prevé una declaratoria de desastre natural.",
+   "fecha": "2026-12-28T14:21:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/california-avanza-hacia-un-limite-mas-estricto-de-alcohol-al-volante-el-nuevo-umbral-seria-del-005/",
+   "titulo": "California avanza hacia un límite más estricto de alcohol al volante: el nuevo umbral sería del 0,05%",
+   "resumen": "Una senadora del Valle de San Fernando presentó una ley para endurecer las condiciones de manejo tras una seguidilla de choques fatales con conductores ebrios o drogados en su distrito",
+   "fecha": "2026-12-28T14:19:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://abi.bo/defensa-civil-reporta-danos-climaticos-en-todo-el-pais-por-el-fenomeno-de-el-nino/",
+   "titulo": "Defensa Civil reporta daños climáticos en todo el país por el fenómeno de El Niño",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Los nueve departamentos del país se encuentran afectados por los factores climáticos, entre sequías y lluvias con riadas, informó el viceministro de Defensa Civil, Roberto Rivero. “Estamos afectados los nueve departamentos por diferentes cuestiones climáticas que se han suscitado”, afirmó la autoridad en contacto con Bolivia […] La entrada Defensa Civil reporta daños climáticos en todo el país por el…",
+   "fecha": "2026-12-28T14:17:05+00:00",
+   "medio": "ABI"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-agresion-militar-y-convoca-a-movilizacion-internacional-EG25768905",
    "titulo": "Cuba rompe relaciones diplomáticas con EEUU tras agresión militar y convoca a movilización internacional",
@@ -78,11 +176,32 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/no-pedimos-regalos-queremos-condiciones-comarapa-pierde-casi-100-cultivos-lluvias_1798467303",
+   "titulo": "“No pedimos regalos, queremos condiciones”: Comarapa pierde casi el 100% de sus cultivos por las lluvias",
+   "resumen": "Más de 200 hectáreas de cultivos quedaron afectadas por el desborde de tres cuencas. Familias resultaron afectadas y requieren condiciones para retomar sus actividades productivas.",
+   "fecha": "2026-12-28T14:15:03+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/rodr%C3%ADguez-veltz%C3%A9-pide-que-bolivia-rechace-el-uso-de-la-violencia-de-eeuu-en-cuba",
    "titulo": "Rodríguez Veltzé pide que Bolivia rechace el uso de la violencia de EEUU en Cuba",
    "resumen": "El expresidente Eduardo Rodríguez Veltzé pidió que Bolivia rechace el uso de la violencia de Estados Unidos en Cuba, al señalar que el país tiene una vocación pacifista y que su Constitución Política del Estado rechaza toda guerra de agresión. La posición surge después de que EEUU informó que ha atacado una instalación militar cubana, donde se desarrollaba su programa de drones y misiles. A través de una publicación, Rodríguez Veltzé recordó que…",
    "fecha": "2026-12-28T14:14:49+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/reportan-desaparicion-hombre-71-anos-riada-pojo/202612281014101001111.html",
+   "titulo": "Reportan la desaparición de un hombre de 70 años tras riada en Pojo",
+   "resumen": "Un adulto mayor fue arrastrado por el agua entre la noche del sábado y la madrugada del domingo. Equipos de emergencia realizan la búsqueda, mientras maquinaria trabaja para atender los daños en viviendas, puentes y caminos.",
+   "fecha": "2026-12-28T14:14:10+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/cuba-rompe-relaciones-diplomaticas-ee-uu-ataque-militar-habana_1798467242",
+   "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque militar en La Habana",
+   "resumen": "El ministro de Relaciones Exteriores de Cuba, Bruno Rodríguez, anunció esta medida en una conferencia de prensa horas después de la intervención militar estadounidense, que el presidente de EE.UU., Donald Trump, calificó de \"ataque de precisión\".",
+   "fecha": "2026-12-28T14:14:06+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://abi.bo/gobierno-aclara-que-es-falsa-la-version-sobre-un-aumento-del-precio-de-la-gasolina/",
@@ -639,8 +758,8 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Cuba anunció la ruptura de las relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
-   "resumen": "La representación diplomática advirtió que el entorno de seguridad es “complejo, impredecible y puede cambiar rápidamente” tras la operación militar en el puerto de la capital cubana",
+   "titulo": "EN VIVO: Donald Trump habla sobre la operación militar en Cuba: “Fue un éxito completo”",
+   "resumen": "Se espera que la conferencia de prensa del presidente ofrezca detalles de lo que pasó en el puerto de la capital isleña. El régimen de Díaz-Canel dijo que hubo un incendio y una persona herida",
    "fecha": "2026-12-28T09:00:12+00:00",
    "medio": "Infobae"
   },
@@ -3394,125 +3513,6 @@
    "resumen": "Las marcas, representadas oficialmente en Bolivia por VIAGGIO, también ocupan el segundo lugar en ventas de SUVs híbridos enchufables con la GAC S7",
    "fecha": "2026-12-26T16:43:42+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-bomberos-controlan-incendio-en-una-vivienda-de-la-calle-ayacucho-sin-heridos-DD25738568",
-   "titulo": "Santa Cruz: Bomberos controlan incendio en una vivienda de la calle Ayacucho sin heridos",
-   "resumen": "El trabajo de emergencia estuvo a cargo de Bomberos de la Policía, del municipio y voluntarios quienes controlaron el fuego. Reporte preliminar señala que fu...",
-   "fecha": "2026-12-26T16:43:33.036270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/gestion-de-riesgo-atiende-tres-emergencias-por-vientos-de-hasta-80-km-h-en-santa-cruz-AD25738910",
-   "titulo": "Gestión de Riesgo atiende tres emergencias por vientos de hasta 80 km/h en Santa Cruz",
-   "resumen": "Las autoridades recomendaron a la población evitar estacionar vehículos o transitar cerca de árboles frondosos y gigantografías",
-   "fecha": "2026-12-26T16:43:33.036270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/un-alcalde-en-peru-fallece-ahogado-en-una-playa-en-navidad-PD25739071",
-   "titulo": "Un alcalde en Perú fallece ahogado en una playa en Navidad",
-   "resumen": "Una corriente marina arrastró al alcalde de Uchumayo cuando se bañaba en la playa Arizona, de la provincia de Islay, en un balneario que no contaba con salva...",
-   "fecha": "2026-12-26T16:43:33.036270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/virales/fue-una-pesadilla-viajo-a-turquia-por-pectorales-y-desperto-con-implantes-femeninos-ID25737942",
-   "titulo": "“Fue una pesadilla”: viajó a Turquía por pectorales y despertó con implantes femeninos",
-   "resumen": "El creador de contenido Reciel Xarson viajó para un aumento pectoral, pero revisó su expediente y encontró que le pusieron prótesis mamarias de 300 ml",
-   "fecha": "2026-12-26T16:43:33.036270+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/hospitales-cinco-ciudades-reportan-nacimiento-18-bebes-navidad/202612261242471001039.html",
-   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
-   "resumen": "En Cochabamba, la Maternidad Germán Urquidi y el Hospital Materno Infantil reportaron cuatro nacimientos. Entre ellos se encuentran gemelos, un niño y una niña, que nacieron mediante cesárea.",
-   "fecha": "2026-12-26T16:42:47+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/asamblea-legislativa-debe-cumplir-paso-elegir-nuevo-fiscal_1798303122",
-   "titulo": "La Asamblea Legislativa debe cumplir un paso más para elegir al nuevo fiscal",
-   "resumen": "La Comisión Mixta de Justicia de la Asamblea Legislativa debe cumplir 13 pasos en el proceso de selección de postulantes a fiscal general del Estado. Se prevé que la convocatoria se lanzará la primera quincena de enero",
-   "fecha": "2026-12-26T16:38:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/bomberos-colapsa-planta-alta-vivienda-incendio-centro-santa-cruz/202612261238171001037.html",
-   "titulo": "Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz",
-   "resumen": "El hecho se registró a las 21.15 del viernes 25 de diciembre, en la calle Ayacucho, a escasas cuadras de la plaza 24 de Septiembre.",
-   "fecha": "2026-12-26T16:38:17+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/hospitales-de-cinco-ciudades-reportan-el-nacimiento-de-18-bebes-durante-la-navidad/",
-   "titulo": "Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- Un total de 18 bebés nacieron en establecimientos de salud de cinco ciudades de Bolivia durante las celebraciones de Nochebuena y Navidad. Los nacimientos se registraron en La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro. En La Paz, el Hospital de la Mujer reportó siete nacimientos, tres […] La entrada Hospitales de cinco ciudades reportan el nacimiento de 18 bebés durante la Navidad se publicó primero en…",
-   "fecha": "2026-12-26T16:32:23+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/los-trovadorcitos-piden-ayuda-para-llevar-canastones-y-abrigo-a-adultos-mayores/",
-   "titulo": "Los Trovadorcitos piden ayuda para llevar canastones y abrigo a adultos mayores",
-   "resumen": "La Paz 26 de diciembre de 2026 (ABI).- Los adultos mayores que todavía salen a las calles del centro de La Paz para vender dulces y otros pequeños productos son los destinatarios de una campaña navideña de Los Trovadorcitos. El colectivo busca reunir alimentos, ropa y mantas para entregarles canastones el próximo 6 de enero, […] La entrada Los Trovadorcitos piden ayuda para llevar canastones y abrigo a adultos mayores se publicó primero en ABI .",
-   "fecha": "2026-12-26T16:31:16+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/rescatan-a-un-perezoso-que-se-encontraba-en-una-vivienda-particular-en-santa-cruz/",
-   "titulo": "Rescatan a un perezoso que se encontraba en una vivienda particular en Santa Cruz",
-   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- La Dirección Departamental de Bomberos de Santa Cruz informó este sábado sobre el rescate de un perezoso que se encontraba al interior de una vivienda particular. El animal silvestre fue encontrado en el patio del inmueble, por lo que los bomberos aplicaron los procedimientos correspondientes para ponerlo […] La entrada Rescatan a un perezoso que se encontraba en una vivienda particular en Santa Cruz…",
-   "fecha": "2026-12-26T16:21:53+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/avistan-buque-guerra-eeuu-frente-costa-cuba/202612261217181001035.html",
-   "titulo": "Avistan buque de guerra de EEUU frente a la costa de Cuba",
-   "resumen": "Los pasajeros de un crucero avistaron el buque de guerra de la Marina de EEUU Hershel “Woody” Williams frente a la Costa de Cuba el 24 de diciembre, en medio de temores cada vez mayores en la isla ante una posible acción militar estadounidense.",
-   "fecha": "2026-12-26T16:17:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/uscis-modifica-los-tramites-migratorios-en-eeuu-estos-solicitantes-deberan-presentar-nuevos-formularios/",
-   "titulo": "USCIS modifica los trámites migratorios en EEUU: estos solicitantes deberán presentar nuevos formularios",
-   "resumen": "Las disposiciones entrarán en vigor en distintas fechas del primer mes del año y alcanzarán a inversores extranjeros, residentes permanentes y profesionales del sector legal",
-   "fecha": "2026-12-26T16:10:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/26/mike-waltz-embajador-de-eeuu-ante-la-onu-el-regimen-de-cuba-esta-tambaleante-y-mas-aislado-que-nunca/",
-   "titulo": "Mike Waltz, embajador de EEUU ante la ONU: “El régimen de Cuba está tambaleante y más aislado que nunca”",
-   "resumen": "En medio de las tensiones entre Washington y La Habana, el representante norteamericano ante las Naciones Unidas sostuvo que la propaganda sobre la que se ha sostenido la dictadura durante casi siete décadas “se está desmoronando”",
-   "fecha": "2026-12-26T16:09:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/tres-mujeres-murieron-colapso-viviendas-barrio-san-pedro-esmeraldas/202612261207351001033.html",
-   "titulo": "Ecuador: Tres mujeres murieron por el colapso de viviendas en el barrio San Pedro, en Esmeraldas",
-   "resumen": "En Esmeraldas y Atacames, 17 personas fallecieron el 25 de diciembre a causa de los deslizamientos provocados por las fuertes lluvias.",
-   "fecha": "2026-12-26T16:07:35+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/gobernador-jp-velasco-envia-ayuda-policias-san-matias-mejorar-condiciones-trabajo_1798300914",
-   "titulo": "Gobernador JP Velasco envía ayuda a policías de San Matías para mejorar sus condiciones de trabajo",
-   "resumen": "El apoyo contempla recursos para alimentación, colchones y mejoras en la infraestructura del módulo policial, ante las condiciones precarias en las que desempeñan sus funciones los uniformados.",
-   "fecha": "2026-12-26T16:02:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261226/fiscalia-investiga-nuevo-caso-feminicidio-alto-cifra-nacional-asciende",
-   "titulo": "Fiscalía investiga nuevo caso de feminicidio en El Alto; cifra nacional asciende a 91 víctimas",
-   "resumen": "El Ministerio Público investiga un nuevo caso de feminicidio en la ciudad de El Alto, donde Santusa T. A., de 44 años, perdió la vida de forma violenta. El principal sospechoso es Carlos G. Á., de 41 años. Con este hecho, la cifra de víctimas de feminicidio en Bolivia asciende a 91 en lo que va de 2026, informó el fiscal departamental de La Paz, Gabriel Quiroga Vargas.",
-   "fecha": "2026-12-26T16:00:42+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/bomberos-colapsa-la-planta-alta-de-una-vivienda-por-un-incendio-en-el-centro-de-santa-cruz/",
-   "titulo": "Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz",
-   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- El director departamental de Bomberos de la Policía en Santa Cruz, Kibert Rioja, informó este sábado que un incendio de magnitud ocasionó el colapso de la planta alta de una vivienda en la zona central de la ciudad de Santa Cruz. El hecho se registró a las […] La entrada Bomberos: colapsa la planta alta de una vivienda por un incendio en el centro de Santa Cruz se publicó primero en ABI .",
-   "fecha": "2026-12-26T15:59:52+00:00",
-   "medio": "ABI"
   }
  ]
 }
