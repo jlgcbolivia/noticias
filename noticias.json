@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:52:27.336325+00:00",
+ "actualizado": "2026-12-28T18:57:00.860352+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,125 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-nueva-carcel-mas-policias-y-fuerzas-especiales-en-fronteras-conclusiones-de-la-reunion-por-la-seguridad-DH25777037",
+   "titulo": "Santa Cruz: Nueva cárcel, más policías y fuerzas especiales en fronteras, conclusiones de la reunión por la seguridad",
+   "resumen": "El ministro de Gobierno señaló que se convocará al Consejo Departamental de Seguridad” para dar funcionalidad a los acuerdos. También se perfila un centro de...",
+   "fecha": "2026-12-28T18:57:00.860352+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/defensa-civil-contabiliza-19-fallecidos-a-causa-de-las-riadas-y-las-altas-temperaturas-EH25774145",
+   "titulo": "Defensa Civil contabiliza 19 fallecidos a causa de las riadas y las altas temperaturas",
+   "resumen": "El conteo es desde el 21 de diciembre hasta este mediodía de este lunes. En tan solo una semana, 19 personas perdieron la vida a efecto del cambio climático ...",
+   "fecha": "2026-12-28T18:57:00.860352+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/diaz-canel-dice-que-cuba-nunca-atacara-a-eeuu-pero-que-jamas-renunciara-a-defenderse-FH25777064",
+   "titulo": "Díaz-Canel dice que Cuba “nunca” atacará a EEUU, pero que “jamás” renunciará a defenderse",
+   "resumen": "”Ratificamos una vez más que Cuba nunca atacará a Estados Unidos ni a ninguna otra nación, pero jamás vamos a renunciar a nuestro derecho soberano a defender...",
+   "fecha": "2026-12-28T18:57:00.860352+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/350-policias-seran-asignados-en-santa-cruz-de-la-sierra-el-resto-reforzara-las-provincias-senala-el-comandante-alvarez-HH25774434",
+   "titulo": "“350 policías serán asignados en Santa Cruz de la Sierra; el resto reforzará las provincias”, señala el comandante Álvarez",
+   "resumen": "Los 500 sargentos y subtenientes recién llegados a Santa Cruz serán distribuidos según mapas de calor y georreferenciación del delito, con apoyo de las Fuerz...",
+   "fecha": "2026-12-28T18:57:00.860352+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/hallan-sin-vida-a-hombre-reportado-como-desaparecido-por-la-riada-en-pojo-GH25773577",
+   "titulo": "Hallan sin vida a hombre reportado como desaparecido por la riada en Pojo",
+   "resumen": "A causa de las riadas en Pojo, la afectación es en más de 20 hectáreas, alcanzando a seis comunidades con cultivos de frutas y otros productos agrícolas",
+   "fecha": "2026-12-28T18:57:00.860352+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/cuantos-fines-de-semana-largo-por-feriado-habra-en-2027-conoce-las-fechas-CH25772312",
+   "titulo": "¿Cuántos fines de semana largo por feriado habrá en 2027?: conoce las fechas",
+   "resumen": "El calendario contempla 11 feriados nacionales para 2027, cuatro de ellos caerán en viernes y permitirán disfrutar de tres días de descanso",
+   "fecha": "2026-12-28T18:57:00.860352+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://abi.bo/concejal-cuestiona-que-alcaldia-pretenda-imponer-el-color-de-su-partido-a-taxis-y-radiotaxis/",
+   "titulo": "Concejal cuestiona que Alcaldía pretenda imponer el color de su partido a taxis y radiotaxis",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- El concejal municipal Fernando Ruiz Saldias cuestionó la propuesta de la Alcaldía de La Paz de identificar taxis y radiotaxis con adhesivos y techos de color lila, al señalar que la medida debe adecuarse a las normas municipales de identidad institucional y responder a criterios técnicos de […] La entrada Concejal cuestiona que Alcaldía pretenda imponer el color de su partido a taxis y radiotaxis se…",
+   "fecha": "2026-12-28T18:51:39+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/maquinaria-pesada-ya-trabaja-en-para-atender-los-derrumbes/",
+   "titulo": "Maquinaria pesada ya trabaja en para atender los derrumbes",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- Maquinaria pesada trabaja en para atender los derrumbes y la caída de mazamorra que interrumpieron la circulación en la carreteras , la ABC coordina las acciones de atención de la emergencia para restablecer la transpirabilidad. Fotos ABC La entrada Maquinaria pesada ya trabaja en para atender los derrumbes se publicó primero en ABI .",
+   "fecha": "2026-12-28T18:43:06+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/consejo-europa-denuncia-violacion-derecho-internacional-cuba-aunque-critica-regimen_1798483253",
+   "titulo": "Consejo de Europa denuncia la violación del derecho internacional en Cuba aunque critica al régimen",
+   "resumen": "Berset, en un mensaje en su cuenta de X, insistió en que \"el derecho internacional no puede depender de quién lleve a cabo un ataque\", en una clara alusión a Estados Unidos aunque sin nombrarlo directamente, porque \"cada excepción facilita la siguiente\".",
+   "fecha": "2026-12-28T18:42:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://abi.bo/ypfb-detecta-inusual-sobredemanda-de-gasolina-pese-a-mantener-suministro-regular/",
+   "titulo": "YPFB detecta inusual sobredemanda de gasolina, pese a mantener suministro regular",
+   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – La Distrital Comercial Oriente (DCOR) de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) informó este lunes que una inusual sobredemanda de gasolina está provocando filas en algunas estaciones de servicio de la ciudad de Santa Cruz de la Sierra. En un reporte institucional, la entidad aclaró que las […] La entrada YPFB detecta inusual sobredemanda de gasolina, pese a mantener suministro regular se…",
+   "fecha": "2026-12-28T18:41:16+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/la-abc-restablece-la-transitabilidad-de-las-carreteras-en-santa-cruz-cochabamba-y-la-paz/",
+   "titulo": "La ABC restablece la transitabilidad de las carreteras en Santa Cruz, Cochabamba y La Paz",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- La Administradora Boliviana de Carreteras (ABC) restableció la transitabilidad en distintos sectores de las carreteras de Santa Cruz, Cochabamba y La Paz, afectados por derrumbes, deslizamientos y mazamorras provocados por las lluvias. Por instrucción del ministro de Obras Públicas, Mauricio Zamora, la entidad dispuso la atención de […] La entrada La ABC restablece la transitabilidad de las carreteras en…",
+   "fecha": "2026-12-28T18:38:26+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/la-biblioteca-del-bicentenario-publica-una-antologia-con-43-textos-sobre-la-historia-del-periodismo-y-la-comunicacion-en-bolivia/",
+   "titulo": "La Biblioteca del Bicentenario publica una antología con 43 textos sobre la historia del periodismo y la comunicación en Bolivia",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La Biblioteca del Bicentenario de Bolivia (BBB), proyecto editorial del Estado a cargo del Centro de Investigaciones Sociocomunitarias (CIS), publicó la “Antología del periodismo y estudios de comunicación”, obra número 187 de su colección. El libro reúne 43 textos que recorren la historia de la prensa […] La entrada La Biblioteca del Bicentenario publica una antología con 43 textos sobre la historia del…",
+   "fecha": "2026-12-28T18:24:11+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://abi.bo/sedes-la-paz-reporta-casi-2-200-contagios-por-vectores-y-envia-11-equipos-medicos-a-zonas-inundadas/",
+   "titulo": "Sedes La Paz reporta casi 2.200 contagios por vectores y envía 11 equipos médicos a zonas inundadas",
+   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Servicio Departamental de Salud (Sedes) de La Paz reportó un incremento de enfermedades transmitidas por vectores en el norte paceño, donde los diagnósticos acumulados de malaria, dengue y chikungunya ya rozan los 2.200 contagios. La entidad añadió que a esta emergencia epidemiológica se suman cuadros […] La entrada Sedes La Paz reporta casi 2.200 contagios por vectores y envía 11 equipos médicos a…",
+   "fecha": "2026-12-28T18:21:53+00:00",
+   "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/pago-recompensa-liberan-mujer-secuestrada-montero_1798482088",
+   "titulo": "Tras el pago de una recompensa, liberan a la mujer secuestrada en Montero",
+   "resumen": "El secuestro fue registrado por cámaras de seguridad el pasado 23 de diciembre, en la localidad de Guabirá, municipio de Montero",
+   "fecha": "2026-12-28T18:21:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/asesinan-tiros-joven-entre-rios/202612281412381001133.html",
+   "titulo": "Asesinan a tiros a un joven en Entre Ríos",
+   "resumen": "El crimen ocurrió en el Trópico de Cochabamba. La Policía busca establecer el móvil del ataque e identificar a los responsables.",
+   "fecha": "2026-12-28T18:12:38+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/la-faa-propuso-una-multa-de-usd-65000-a-una-aerolinea-de-miami-que-opera-vuelos-de-carga-para-amazon-que-detecto/",
+   "titulo": "La FAA propuso una multa de USD 65.000 a una aerolínea de Miami que opera vuelos de carga para Amazon: qué detectó",
+   "resumen": "La autoridad federal cuestionó la exclusión de once trabajadores de controles aleatorios obligatorios sobre sustancias y bebidas, registrada durante dos períodos anuales consecutivos",
+   "fecha": "2026-12-28T18:08:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-despliega-500-policias-santa-cruz-reforzar-seguridad-ciudadana-combatir-crimen/202612281355531001132.html",
+   "titulo": "Gobierno despliega 500 policías en Santa Cruz para reforzar la seguridad ciudadana y combatir el crimen",
+   "resumen": "Del total de efectivos, 350 serán destinados a la capital cruceña y 150 a las provincias. El contingente incluye personal especializado en prevención, investigación e inteligencia criminal, que será distribuido según la incidencia delictiva.",
+   "fecha": "2026-12-28T17:55:53+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/cleta-la-mascota-que-sobrevivio-a-la-tragedia-que-sepulto-a-una-familia-en-camiri-BH25773121",
    "titulo": "Cleta, la mascota que sobrevivió a la tragedia que sepultó a una familia en Camiri",
@@ -43,11 +162,32 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.opinion.com.bo/pais/achachairu-boliviano-avanza-rumbo-mercado-britanico/202612281349571001130.html",
+   "titulo": "El achachairú boliviano avanza rumbo al mercado británico",
+   "resumen": "El Servicio Nacional de Sanidad Agropecuaria e Inocuidad Alimentaria (Senasag) informó este lunes que se comunicó oficialmente los requisitos fitosanitarios para el ingreso del achachairú boliviano al Reino Unido. En coordinación con los...",
+   "fecha": "2026-12-28T17:49:57+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/defensa-civil-mantiene-alerta-naranja-4-enero-riadas-deslizamientos/202612281349321001129.html",
+   "titulo": "Defensa Civil mantiene alerta naranja hasta el 4 de enero por riadas y deslizamientos",
+   "resumen": "El monitoreo nacional reporta 19 fallecidos y daños en 23 municipios desde el 21 de diciembre. A este balance se sumaría una víctima en Pojo, con lo que la cifra ascendería a 20. Entretanto, el río Ichilo se desbordó en Yapacaní y está a 53 centímetros de alcanzar el borde en Puerto Villarroel, mientras que el río Coroico también superó el nivel de su barranco.",
+   "fecha": "2026-12-28T17:49:32+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/%C3%B3rgano-judicial-fiscal%C3%ADa-y-polic%C3%ADa-encabezan-la-lista-de-instituciones-m%C3%A1s-denunciadas-ante",
    "titulo": "Órgano Judicial, Fiscalía y Policía encabezan la lista de instituciones más denunciadas ante la Defensoría",
    "resumen": "El Órgano Judicial, el Ministerio Público y la Policía Boliviana encabezan la lista de instituciones con más denuncias ante la Defensoría del Pueblo durante 2026, según el informe preliminar de cierre de gestión presentado por el defensor Pedro Callisaya. \"El Órgano Judicial, el Ministerio Público, la Policía Boliviana y el Régimen Penitenciario son las instituciones más denunciadas\", afirmó Callisaya al presentar los datos, que registran 1.797…",
    "fecha": "2026-12-28T17:47:38+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261228/bolivia-avanza-apertura-del-mercado-britanico-exportar-achachairu",
+   "titulo": "Bolivia avanza en la apertura del mercado británico para exportar achachairú",
+   "resumen": "El Servicio Nacional de Sanidad Agropecuaria e Inocuidad Alimentaria (Senasag) informó este lunes que se comunicó oficialmente los requisitos fitosanitarios para el ingreso del achachairú boliviano al Reino Unido. En coordinación con los ministerios de Relaciones Exteriores; de Producción Sostenible, Medio Ambiente y Agua; y de la Embajada de Bolivia en el Reino Unido, el Senasag concretó un importante avance para la exportación de achachairú…",
+   "fecha": "2026-12-28T17:46:40+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/jorge-lovera-afrontara-nuevo-desafio-nacional-potosi_1798479594",
@@ -76,6 +216,20 @@
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- Las intensas lluvias, riadas, inundaciones, deslizamientos y temperaturas extremas golpean a diferentes regiones de Bolivia y dejan personas fallecidas, desaparecidas, familias damnificadas, viviendas destruidas y daños en la infraestructura vial y productiva. Fotos Defensa Civil y RRSS La entrada Fenómenos climáticos golpean a Bolivia y dejan fallecidos, desaparecidos se publicó primero en ABI .",
    "fecha": "2026-12-28T17:18:38+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/cuba-rompe-relaciones-diplomaticas-estados-unidos-ataque-militar-habana",
+   "titulo": "Cuba rompe relaciones diplomáticas con Estados Unidos tras ataque militar en La Habana",
+   "resumen": "Cuba rompe relaciones con Estados Unidos. Vestido de verde olivo, el ministro de Relaciones Exteriores de la isla, Bruno Rodríguez, confirmó este lunes que su país dará por terminados sus vínculos diplomáticos con Washington tras el ataque de Estados Unidos a una instalación castrense en el puerto de La Habana. El Ejecutivo caribeño añadió que definirá próximamente un margen para que los funcionarios de la Embajada de Washington abandonen la…",
+   "fecha": "2026-12-28T17:15:39+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-suma-19-fallecidos-cinco-desaparecidos-emergencias-climaticas_1798478023",
+   "titulo": "Bolivia suma 19 fallecidos y cinco desaparecidos por emergencias climáticas",
+   "resumen": "La Paz concentra 10 de las víctimas fatales. Las riadas y deslizamientos dejaron comunidades aisladas, puentes destruidos y cientos de familias damnificadas en distintas regiones del país.",
+   "fecha": "2026-12-28T17:13:43+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/cristiano-afirma-gol-1-000-sera-mejor-primera-champions-balon-oro_1798477888",
@@ -225,6 +379,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/mostrador/mostrador/20261228/pil-bolivia-presenta-probemos-nuestro-serie-documental-que-celebra",
+   "titulo": "PIL Bolivia presenta ‘Probemos lo nuestro’, una serie documental que celebra la identidad gastronómica del país",
+   "resumen": "Con la participación de The Bolivian Foodie, la producción realiza un recorrido por cinco regiones del país para conocer los sabores, los rituales cotidianos, las recetas no escritas y el trabajo de las personas que mantienen viva la herencia culinaria boliviana. En Bolivia, la comida es mucho más que alimento. Desde las celebraciones más importantes en fechas festivas hasta los antojos de media mañana y tarde, cada plato y preparación cuenta…",
+   "fecha": "2026-12-28T16:16:41+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/abc-descarta-cortes-en-la-via-la-angostura-bermejo-y-moviliza-maquinaria-para-atender-danos-por-lluvias/",
    "titulo": "ABC descarta cortes en la vía La Angostura-Bermejo y moviliza maquinaria para atender daños por lluvias",
    "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) no aplicará este lunes cortes programados en el sector petacas, del tramo La Angostura-Bermejo, del departamento de Santa Cruz, debido a que desplegó maquinaria para el mantenimiento de la calzada tras las precipitaciones pluviales del domingo. “El ministro de Obras […] La entrada ABC descarta cortes en la vía La Angostura-Bermejo y moviliza maquinaria…",
@@ -244,6 +405,13 @@
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La empresa de seguros y reaseguros personales Univida vendió a la fecha 386.591 pólizas del Seguro Obligatorio de Accidentes de Tránsito (SOAT) 2027, lo que significa que solo el 23% del parque automotor nacional lo adquirió a tres días de concluir el año. “A la fecha […] La entrada Univida: A tres días de los controles, solo el 23% de los vehículos compró el SOAT 2027 se publicó primero en ABI .",
    "fecha": "2026-12-28T16:13:14+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/ministerio-salud-confirma-19-muertes-lluvias-alerta-dengue-zika",
+   "titulo": "Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis",
+   "resumen": "La ministra de Salud, Marcela Flores, confirmó este lunes el fallecimiento de 19 personas en todo el país producto de los fenómenos climáticos registrados los últimos días. \"Hasta ayer (domingo) teníamos en todo el país, cuando hacíamos la conferencia de prensa, 14 decesos; sin embargo, luego se confirmó, lamentablemente, cuatro decesos en Camiri y uno en Chuquisaca, entonces, hemos incrementado a 19 para el día de hoy (lunes)\", afirmó la…",
+   "fecha": "2026-12-28T16:12:15+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://otrokanal.com/videos/todo-por-partes-35/",
@@ -279,6 +447,13 @@
    "resumen": "El inmueble incautado a Henry Alves Almeida, conocido como el \"Pablo Escobar de Goiás\", será destinado a la instalación de una escuela internacional de lucha contra el narcoterrorismo en Concepción, Santa Cruz, anunció este lunes el ministro de Gobierno, Marco Antonio Oviedo. \"Uno de los inmuebles incautados al narcoterrorista Henry Alves Almeida, incautado en Concepción, va a pasar a propiedad de la Policía Boliviana, para que se instale una…",
    "fecha": "2026-12-28T16:04:57+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/trump-acusa-cuba-ser-base-espionaje-potencias-extranjeras-contra-eeuu",
+   "titulo": "Trump acusa a Cuba de ser una base de espionaje de potencias extranjeras contra EEUU",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, acusó al Gobierno de Cuba de permitir que su territorio sea utilizado como una base de espionaje y de otras actividades peligrosas de potencias extranjeras contra su país. Afirmó que, por su cercanía geográfica con territorio estadounidense, la isla representa una amenaza para su seguridad. Trump sostuvo que Cuba, ubicada a solo 90 millas de las costas estadounidenses, habría permitido durante…",
+   "fecha": "2026-12-28T15:57:17+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/mundo/trump-cuba-servia-de-base-para-potencias-extranjeras-y-lo-mas-insensato-que-podrian-hacer-es-tomar-represalias-BG25769967",
@@ -372,11 +547,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/casi-ano-trump-paso-capturar-nicolas-maduro-atacar-cuba",
+   "titulo": "En casi un año, Trump pasó de capturar a Nicolás Maduro a atacar Cuba",
+   "resumen": "En casi un año, el Gobierno de Estados Unidos, bajo la administración de Donald Trump, ejecutó una operación militar para capturar al expresidente de Venezuela Nicolás Maduro a lanzar un ataque aéreo contra Cuba. El 3 de enero de 2026, fuerzas estadounidenses capturaron a Maduro y a su esposa, Cilia Flores, durante una operación militar de gran escala en territorio venezolano. Trump anunció la detención y aseguró que ambos fueron trasladados…",
+   "fecha": "2026-12-28T15:40:51+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/suben-30-fallecidos-estragos-fenomeno-nino-paraguay_1798472340",
    "titulo": "Suben a 30 los fallecidos por los estragos del fenómeno El Niño en Paraguay",
    "resumen": "El subprefecto general naval, Ricardo Sanabria, dijo a EFE que el domingo hallaron \"sin signos de vida\" a una mujer de 39 años, quien se desempeñaba como guardia de seguridad del club social Mbiguá de Asunción, un lugar que permanece inundado por la crecida del río Paraguay.",
    "fecha": "2026-12-28T15:39:22+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/camiri-hallan-carta-navidad-nina-fallecida-derrumbe-pidio-pato-real",
+   "titulo": "Camiri: Hallan carta de Navidad de niña fallecida en derrumbe; pidió un \"pato real o unas sandalias”",
+   "resumen": "Hallan una carta dirigida a Papá Noel de una de las niñas que murió junto a su madre y hermanos luego del derrumbe de su vivienda en Camiri, Santa Cruz. Solo pedía un \"pato real, unas sandalias o unos zapatos\" como regalo de Navidad. Flor Aireyu, madre de María Fernanda Delgado, leyó la carta que escribió su nieta Guadalupe. “Hola, Papá Noel, yo quiero para Navidad un pato real o unas sandalias o unos zapatos. Si me lo traes, muchas gracias. Con…",
+   "fecha": "2026-12-28T15:35:02+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/trump-dice-cuba-ha-creado-amenaza-mortal-ee-uu-no-podia-tolerar_1798471636",
@@ -391,6 +580,13 @@
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Una nueva parte de la cornisa del Palacio Quemado cayó este lunes en La Paz y ante ello, el Ministerio de la Presidencia enviará una nueva nota reiterativa para pedir la inspección y evaluación técnica para determinar el estado de conservación de la infraestructura. “Ante este […] La entrada Tras nuevo desprendimiento en Palacio Quemado, Gobierno reitera pedido urgente de intervención a la Alcaldía se…",
    "fecha": "2026-12-28T15:25:41+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/paz-pide-evitar-escala-tensiones-cuba-privilegiar-dialogo",
+   "titulo": "Paz pide evitar una escala de tensiones en Cuba y privilegiar el diálogo",
+   "resumen": "El presidente Rodrigo Paz pidió evitar una escalada de tensiones en Cuba y privilegiar el diálogo como mecanismo para resolver controversias, tras los recientes acontecimientos registrados en la isla, donde Estados Unidos atacó una instalación militar en La Habana. A través de una publicación, el mandatario reafirmó que Bolivia tiene un compromiso con la paz, la libertad y la democracia en las Américas, y señaló que la prioridad debe ser…",
+   "fecha": "2026-12-28T15:22:49+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/paz-llama-dialogo-pide-evitar-escalada-ataque-eeuu-cuba_1798470929",
@@ -750,6 +946,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/patria-muerte-venceremos-viceministro-cuba-responde-ataque-ee-uu",
+   "titulo": "‘¡Patria o muerte, venceremos!’: viceministro de Cuba responde tras ataque de EE. UU.",
+   "resumen": "La primera reacción del gobierno de Cuba tras la intervención militar de Estados Unidos fue a través de las redes sociales. En X se expresó el viceministro de Relaciones Exteriores, Carlos Fernández de Cossio. El funcionario lanzó una consigna fiel a la Revolución: “¡Patria o muerte, venceremos!”. El mensaje llegó luego de que el gobierno de Donald Trump anunciara un “ataque de precisión” contra la isla tras varios días de creciente tensión…",
+   "fecha": "2026-12-28T13:15:19+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/zico-reune-sao-paulo-campeones-mundiales-brasilenos-partido-benefico-anual_1798463492",
    "titulo": "Zico reúne en São Paulo a campeones mundiales brasileños para su partido benéfico anual",
    "resumen": "Arthur Antunes Coimbra 'Zico', leyenda del fútbol brasileño, reunió este domingo a importantes jugadores retirados, algunos campeones del mundo con la selección Canarinha, y a figuras en activo, en el tradicional partido benéfico que organiza cada fin de año.",
@@ -848,6 +1051,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/tendencias/interesante/20261228/predicciones-nostradamus-3-hechos-que-pueden-marcar-nuevo-ano",
+   "titulo": "Predicciones de Nostradamus: 3 hechos que pueden marcar el nuevo año",
+   "resumen": "¿Qué nos espera en 2027? A pocos días de despedir el año, las miradas vuelven a posarse sobre uno de los personajes más misteriosos de la historia: Nostradamus, el hombre al que se le atribuye haber anticipado algunos de los acontecimientos más trascendentales de la humanidad. Nacido el 14 de diciembre de 1503 en Saint-Rémy-de-Provence, Francia, Michel de Nôtre-Dame dejó un legado de escritos que, casi cinco siglos después de su publicación,…",
+   "fecha": "2026-12-28T12:51:04+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/quien-manda-cuba-familia-castro-diaz-canel-cupula-militar_1798462244",
    "titulo": "¿Quién manda en Cuba?, de la familia Castro a Díaz-Canel y la cúpula militar",
    "resumen": "A pesar de que el mando formal recae en el presidente del país, Miguel Díaz-Canel, y en las instituciones del Estado, el Partido Comunista, el único legal del país, y las Fuerzas Armadas Revolucionarias (FAR) son estructuras rectoras de la política nacional, ambas bajo la influencia clave del expresidente Raúl Castro.",
@@ -855,11 +1065,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261228/descubren-monumental-mosaico-2300-anos-complejo-donde-se-formo",
+   "titulo": "Descubren monumental mosaico de 2.300 años en el complejo donde se formó Alejandro Magno",
+   "resumen": "Arqueólogos en el norte de Grecia descubrieron un monumental mosaico de aproximadamente 150 metros cuadrados y unos 2.300 años de antigüedad en el Gimnasio Real de Mieza, complejo donde se cree que el filósofo Aristóteles enseñó al joven Alejandro Magno y a otros miembros de la élite macedonia. Miles de piedritas de colores La pieza fue construida hacia mediados del siglo IV antes de Cristo, durante el reinado de Filipo II de Macedonia, padre de…",
+   "fecha": "2026-12-28T12:48:37+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/gobernacion-paz-destina-bs-100-millones-atender-emergencias-87-municipios_1798462032",
    "titulo": "Gobernación de La Paz destina Bs 100 millones para atender emergencias en 87 municipios",
    "resumen": "El gobernador Revilla anunció el desembolso de hasta 900.000 bolivianos por municipio. La mayor parte del presupuesto, 78 millones de bolivianos, será transferida para comprar combustible, alquilar maquinaria y atender los daños ocasionados por las lluvias.",
    "fecha": "2026-12-28T12:47:12+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261228/soria-vuelve-tomar-riendas-del-equipo-aurora-e-incorpora-jugadores",
+   "titulo": "Soria vuelve a tomar las riendas del equipo de Aurora e incorpora jugadores",
+   "resumen": "Mauricio Soria Portillo es el nuevo entrenador del club Aurora para la temporada 2027. El “Equipo del pueblo” hizo oficial el retorno del timonel cochabambino en sus redes sociales, señalando que llega para liderar el nuevo desafío junto a la hinchada cochabambina. ¡Que sea el inicio de un gran camino, bienvenido a tu casa profe!, dice el mensaje del equipo celeste en su cuenta de Facebook. Con pasado en 2023 y 2024 como adiestrador, Soria…",
+   "fecha": "2026-12-28T12:45:22+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/fbf-tiene-previsto-revelar-este-lunes-fallo-villegas-raldes_1798461807",
@@ -876,6 +1100,20 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261228/vecinos-2-otb-tiquipaya-plantan-35o-arbolitos-riberas-del-rio-taquina",
+   "titulo": "Vecinos de 2 OTB de Tiquipaya plantan 35o arbolitos en riberas del río Taquiña",
+   "resumen": "“Guardianes del río Taquiña”, así se denominan los activistas, voluntarios y ambientalistas de la iniciativa ciudadana de la Plataforma para la Conservación de las Áreas Protegidas y Ecosistemas Estratégicos en Cochabamba, cuyo propósito es realizar acciones locales para fortalecer la conservación en las riberas del río Taquiña en el municipio Tiquipaya.",
+   "fecha": "2026-12-28T12:39:37+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261228/ingenieria-escala-sorprendente-crea-disena-fabrica-aviones-miniatura",
+   "titulo": "Ingeniería a escala Sorprendente: crea, diseña y fábrica aviones en miniatura",
+   "resumen": "Entre piezas, herramientas y aviones en miniatura, Édgar Villarroel Suárez mantiene viva una pasión que comenzó hace más de seis décadas: construir aeronaves a escala. En su domicilio, ubicado en la zona de Santa Rosa, en Colcapirhua, instaló un taller donde diseña, fabrica y ensambla distintos modelos de ala fija y drones. Cada creación lleva parte de su ingenio, pues él mismo elabora gran parte de las piezas y desarrolla diseños propios.",
+   "fecha": "2026-12-28T12:36:54+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/bbc/ee-uu-ataco-cuba-ahora-otras-3-preguntas-clave-operacion-militar-isla_1798461383",
    "titulo": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
    "resumen": "El presidente Donald Trump ha asegurado que, a primera hora de este lunes, su ejército llevó a cabo un \"ataque de precisión\" contra la isla caribeña, en el que fueron destruidos una instalación militar y un astillero naval situados en el puerto de La Habana.",
@@ -890,11 +1128,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/cinco-departamentos-sufren-desastres-consecuencia-lluvias-calor-extremo",
+   "titulo": "Cinco departamentos sufren desastres a consecuencia de lluvias y calor extremo",
+   "resumen": "Las intensas lluvias caídas durante el fin de semana provocaron riadas, inundaciones y deslizamientos en los departamentos de Chuquisaca, La Paz, Santa Cruz, Cochabamba y Tarija, con afectaciones a viviendas, unidades educativas, áreas de cultivo y carreteras. Entre las emergencias que se produjeron está el caso de dos personas que hasta el cierre de esta edición permanecían desaparecidas luego de que la crecida del río Chico arrastrara dos…",
+   "fecha": "2026-12-28T12:32:23+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/un-colibri-de-colores-pacenos-y-decenas-de-especies-sorprenden-en-auquisamana/",
    "titulo": "Un colibrí de colores paceños y decenas de especies sorprenden en Auquisamaña",
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- En medio del cemento y las construcciones de La Paz, un refugio natural conserva una vida que pocos imaginan: entre las rocas y la vegetación de Auquisamaña habitan decenas de especies de aves, mamíferos, reptiles, anfibios e insectos que hacen de sus serranías uno de los espacios […] La entrada Un colibrí de colores paceños y decenas de especies sorprenden en Auquisamaña se publicó primero en ABI .",
    "fecha": "2026-12-28T12:30:00+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/basura-problema-casi-solucion-fuente-conflictos-5-ciudades",
+   "titulo": "Basura, un problema casi sin solución y fuente de conflictos en 5 ciudades",
+   "resumen": "La acumulación de basura, los conflictos laborales y bloqueos vecinales han marcado una de las principales dificultades urbanas de Bolivia durante esta gestión. La Paz, El Alto, Cochabamba, Santa Cruz y Oruro enfrentaron problemas recurrentes en la recolección y disposición final de residuos sólidos, con calles y avenidas convertidas en focos de contaminación y preocupación sanitaria. Cochabamba y La Paz sufrieron algunos de los conflictos más…",
+   "fecha": "2026-12-28T12:28:53+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/lluvias-dejan-14-fallecidos-760-familias-damnificadas-bolivia_1798460873",
@@ -3260,258 +3512,6 @@
    "titulo": "Bonanza minera en Potosí contrasta con falta de agua y escaso pago de tributos",
    "resumen": "Por cada $us 1.000 recaudados en impuestos mineros en Potosí, las cooperativas aportan 33 centavos de dólar. El auge se atribuye al incremento de los precios internacionales. Mientras tanto, en la capital de la Villa Imperial escasea el agua",
    "fecha": "2026-12-26T22:57:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
-   "titulo": "Economía creativa Evolución en Cochabamba",
-   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
-   "fecha": "2026-12-26T22:41:27.623045+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/riadas-en-el-norte-paceno-y-13-muertos-por-ola-de-calor-en-tarija-paz-compromete-mas-ayuda-GE25743014",
-   "titulo": "Riadas en el norte paceño y 13 muertos por ola de calor en Tarija: Paz compromete más ayuda",
-   "resumen": "El mandatario aseguró que la declaratoria de desastre permitirá movilizar más ayuda, que Defensa permanece en la zona y que continúa la búsqueda del niño de ...",
-   "fecha": "2026-12-26T22:41:27.623045+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/ola-de-calor-deja-13-muertos-en-bermejo-y-villa-montes-confirma-el-sedes-de-tarija-NE25742258",
-   "titulo": "Ola de calor deja 13 muertos en Bermejo y Villa Montes, confirma el Sedes de Tarija",
-   "resumen": "La directora del Sedes, Sara Cuevas, informó que ocho decesos se registraron en Bermejo y cinco en Villa Montes por complicaciones atribuidas a las altas tem...",
-   "fecha": "2026-12-26T22:41:27.623045+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/virales/imitador-boliviano-de-enrique-iglesias-conquista-al-jurado-de-yo-soy-en-peru-OE25742048",
-   "titulo": "Imitador boliviano de Enrique Iglesias conquista al jurado de “Yo soy” en Perú",
-   "resumen": "El imitador relató que viajó tres días en flota para audicionar tras su paso por Yo Me Llamo Bolivia (Unitel)",
-   "fecha": "2026-12-26T22:41:27.623045+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/la-familia-el-lugar-al-que-siempre-podemos-volver-PI25690861",
-   "titulo": "La familia: el lugar al que siempre podemos volver",
-   "resumen": "",
-   "fecha": "2026-12-26T22:41:27.623045+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/lebron-y-bronny-james-protagonizan-el-primer-duelo-padre-hijo-en-la-historia-de-la-nba-JE25742685",
-   "titulo": "LeBron y Bronny James protagonizan el primer duelo padre-hijo en la historia de la NBA",
-   "resumen": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA, cuando ambos coincidieron brevemente en la pista en el último cuarto del partido entre Los Angeles Lakers y los Philadelphia 76ers. Bronny saltó a la pista con el part...",
-   "fecha": "2026-12-26T22:41:27.623045+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/temporal-avanza-santa-cruz-camiri-registra-lluvias-bermejo-suspende-paso-fronterizo_1798324798",
-   "titulo": "El temporal avanza hacia Santa Cruz: Camiri registra lluvias y Bermejo suspende el paso fronterizo",
-   "resumen": "La crecida del río Bermejo interrumpió el transporte por chalanas hacia Argentina. El Senamhi mantiene alertas por lluvias, tormentas eléctricas y posibles desbordes en varias regiones del país.",
-   "fecha": "2026-12-26T22:39:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/solo-3-2-pequenas-empresas-logra-vender-acceder-creditos_1798324754",
-   "titulo": "Solo un 3,2% de pequeñas empresas logra vender más y acceder a créditos",
-   "resumen": "Mantener una empresa formal implica asumir costos laborales, tributarios y administrativos que no todos los negocios pueden sostener. Un estudio de Fundación Milenio identifica las barreras que frenan el crecimiento",
-   "fecha": "2026-12-26T22:39:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/no-vamos-a-dejarlas-solas-presidente-paz-expresa-solidaridad-con-familias-afectadas-por-riadas-en-la-paz-y-lamenta-13-fallecidos-en-bermejo-y-villa-montes/",
-   "titulo": "No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por riadas en La Paz y lamenta 13 fallecidos en Bermejo y Villa Montes",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).- El presidente del Estado, Rodrigo Paz Pereira, expresó este sábado su solidaridad con las familias afectadas por las riadas en el norte del departamento de La Paz y aseguró que el Gobierno moviliza ayuda humanitaria para atender a las comunidades damnificadas. Asimismo, expresó sus condolencias por la […] La entrada No vamos a dejarlas solas: Presidente Paz expresa solidaridad con familias afectadas por…",
-   "fecha": "2026-12-26T22:38:21+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261226/encuentran-al-soldado-que-habia-sido-reportado-como-desaparecido-pando",
-   "titulo": "Encuentran al soldado que había sido reportado como desaparecido en Pando",
-   "resumen": "El conscripto de 18 años que había sido reportado como desaparecido en Pando fue encontrado con vida en inmediaciones del barrio Avaroa, en la ciudad de Cobija, informó el comandante departamental de la Policía, Pavel Laguna. El joven presta servicio en el Batallón de Ingeniería VI \"Riosinho\". Según el reporte de desaparición, había sido visto por última vez el domingo 20 de diciembre, después de retirarse de manera arbitraria de su puesto…",
-   "fecha": "2026-12-26T22:29:57+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/city-sobrevive-error-donnarumma-conquista-newcastle_1798324155",
-   "titulo": "El City sobrevive al error de Donnarumma y conquista Newcastle",
-   "resumen": "El Manchester City venció 1-2 al Newcastle en St. James' Park gracias a un gol decisivo de Jeremy Doku, reaccionó al error de Donnarumma y sumó tres puntos clave para mantenerse en la pelea por el liderato de la Premier League.",
-   "fecha": "2026-12-26T22:29:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/lluvia-llego-villa-montes-dio-respiro-poblacion-soporto-44-c_1798323981",
-   "titulo": "La lluvia llegó a Villa Montes y dio un respiro a la población que soportó más de 44 °C",
-   "resumen": "La población chaqueña soportó una semana de temperaturas extremas y sensaciones térmicas superiores a los 47 °C. Las precipitaciones comenzaron este sábado, después de fuertes vientos.",
-   "fecha": "2026-12-26T22:26:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/telemedicina-atendio-350-pacientes-reorganizan-sistema-referencia_1798323772",
-   "titulo": "Telemedicina atendió a 350 pacientes y reorganizan el sistema de referencia",
-   "resumen": "La Gobernación implementó el servicio como parte de una estrategia de reorganización del sistema sanitario, que también contempla la creación de un Centro Departamental de Inteligencia Sanitaria. Buscan acabar con las filas",
-   "fecha": "2026-12-26T22:22:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/26/la-faa-propone-proteger-de-divulgacion-publica-los-riesgos-que-las-aerolineas-informan-voluntariamente/",
-   "titulo": "La FAA propone proteger de divulgación pública los riesgos que las aerolíneas informan voluntariamente",
-   "resumen": "La iniciativa abarcaría reportes sobre incidentes, auditorías y controles operativos, aunque excluiría posibles delitos, abuso de sustancias y falsificaciones deliberadas",
-   "fecha": "2026-12-26T22:22:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/buque-guerra-ee-uu-visto-frente-costas-cuba-medio-tensiones-mensajes-trump-gobierno-comunista-isla_1798323483",
-   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones y mensajes de Trump sobre el gobierno comunista de la isla",
-   "resumen": "Imágenes de video del barco USS Hershel \"Woody\" Williams fueron registradas el jueves por pasajeros de un crucero a 12 kilómetros de Playa Covarrubias, a unas 10 horas en auto de la capital cubana.",
-   "fecha": "2026-12-26T22:18:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/somos-santuario-grupos-criminales_1798323368",
-   "titulo": "¿Somos un santuario de grupos criminales?",
-   "resumen": "",
-   "fecha": "2026-12-26T22:16:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/2027-ano-definicion-politica_1798323283",
-   "titulo": "2027: el año de la definición política",
-   "resumen": "",
-   "fecha": "2026-12-26T22:14:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/despues-excepcion-decepcion_1798323124",
-   "titulo": "Después de la excepción, la decepción",
-   "resumen": "",
-   "fecha": "2026-12-26T22:12:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/encuentran-soldado-que-habia-sido-reportado-como-desaparecido-pando/202612261806211001060.html",
-   "titulo": "Encuentran al soldado que había sido reportado como desaparecido en Pando",
-   "resumen": "El joven presta servicio en el Batallón de Ingeniería VI “Riosinho”. Según el reporte de desaparición, había sido visto por última vez el domingo 20 de diciembre, después de retirarse de manera arbitraria de su puesto militar, supuestamente para recoger hojas de motacú.",
-   "fecha": "2026-12-26T22:06:21+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/revilla-declara-estado-desastre-departamental-paz-inundaciones/202612261800011001058.html",
-   "titulo": "Revilla declara estado de desastre departamental en La Paz tras las inundaciones",
-   "resumen": "La autoridad informó que los municipios más afectados son Inquisivi, Mapiri, Tipuani, Guanay, La Asunta, Irupana y Sorata, donde numerosas familias perdieron sus cultivos y viviendas a consecuencia de las precipitaciones.",
-   "fecha": "2026-12-26T22:00:01+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/suenos-sovieticos_1798322271",
-   "titulo": "Sueños soviéticos",
-   "resumen": "",
-   "fecha": "2026-12-26T21:57:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/carrera-singularidad_1798322109",
-   "titulo": "La carrera hacia la singularidad",
-   "resumen": "",
-   "fecha": "2026-12-26T21:55:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/liverpool-estrella-hull-deja-escapar-dos-puntos-boxing-day_1798321715",
-   "titulo": "El Liverpool se estrella en Hull y deja escapar dos puntos en el Boxing Day",
-   "resumen": "El Liverpool dejó escapar dos puntos ante el Hull (1-1) pese al recital de Rio Ngumoha y al gol de Alexis Mac Allister. John Egan castigó un desajuste defensivo de los ‘reds’, que desperdiciaron numerosas ocasiones y se alejaron de su objetivo de presionar al Arsenal.",
-   "fecha": "2026-12-26T21:48:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1798321357",
-   "titulo": "Cara a Cara",
-   "resumen": "",
-   "fecha": "2026-12-26T21:42:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-de-israel-lanzo-un-ataque-contra-el-jefe-de-estado-mayor-del-grupo-terrorista-hezbollah-cerca-de-beirut/",
-   "titulo": "El Ejército de Israel lanzó un ataque contra el jefe de Estado Mayor del grupo terrorista Hezbollah cerca de Beirut",
-   "resumen": "El bombardeo estuvo dirigido a Bilal Abu Isa, quien se encontraba en un apartamento que utilizaba como escondite en la zona de Monte Líbano",
-   "fecha": "2026-12-26T21:42:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/anh-activa-controles-pais-ypfb-promete-gasolina-feriado-largo_1798321314",
-   "titulo": "ANH activa controles en el país y YPFB promete gasolina para el feriado largo",
-   "resumen": "La estatal programó más de 2,8 millones de litros de gasolina para Santa Cruz durante la jornada de Navidad y un volumen similar para el sábado. El ente regulador reforzó la fiscalización en los nueve departamentos para evitar interrupciones y especulación.",
-   "fecha": "2026-12-26T21:41:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/santa-cruz-difunden-nuevo-video-del-conductor-que-escapo-de-la-policia-y-esquivo-a-un-jeep-BE25740980",
-   "titulo": "Santa Cruz: difunden nuevo video del conductor que escapó de la Policía y esquivó a un jeep",
-   "resumen": "De acuerdo con el relato de un testigo, el implicado conducía en aparente estado de ebriedad.",
-   "fecha": "2026-12-26T21:40:13.102612+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/preve-lluvias-tormentas-electricas-tarija-santa-cruz-chuquisaca-dias-intenso-calor_1798321061",
-   "titulo": "Se prevé lluvias y tormentas eléctricas en Tarija, Santa Cruz y Chuquisaca tras días de intenso calor",
-   "resumen": "Este sábado se espera la llegada de lluvias y tormentas eléctricas en Tarija y Santa Cruz, departamentos que soportaron jornadas de intenso calor, especialmente en el Chaco tarijeño. Chuquisaca también está bajo alerta meteorológica.",
-   "fecha": "2026-12-26T21:37:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-declara-estado-desastre-hay-casi-2-000-familias-afectadas-lluvias-inundaciones_1798320344",
-   "titulo": "La Paz se declara en estado de desastre: hay casi 2.000 familias afectadas por las lluvias e inundaciones",
-   "resumen": "La medida fue anunciada por el gobernador Luis Revilla este sábado, tras confirmarse nueve fallecidos y cerca de 2.000 familias damnificadas. Siete municipios enfrentan las consecuencias de las intensas precipitaciones y los desbordes de ríos.",
-   "fecha": "2026-12-26T21:25:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/tregua-naturaleza_1798319813",
-   "titulo": "Una tregua con la naturaleza",
-   "resumen": "",
-   "fecha": "2026-12-26T21:16:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/encuentran-al-soldado-que-hab%C3%ADa-sido-reportado-como-desaparecido-en-pando",
-   "titulo": "Encuentran al soldado que había sido reportado como desaparecido en Pando",
-   "resumen": "El conscripto de 18 años que había sido reportado como desaparecido en Pando fue encontrado con vida en inmediaciones del barrio Avaroa, en la ciudad de Cobija, informó el comandante departamental de la Policía, Pavel Laguna. El joven presta servicio en el Batallón de Ingeniería VI “Riosinho”. Según el reporte de desaparición, había sido visto por última vez el domingo 20 de diciembre, después de retirarse de manera arbitraria de su puesto…",
-   "fecha": "2026-12-26T21:15:09+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/preparar-mesa-ano-nuevo-cuesta-estos-alimentos-subieron_1798319321",
-   "titulo": "Preparar la mesa de Año Nuevo cuesta más: estos son los alimentos que subieron",
-   "resumen": "Los cortes de cerdo y res están entre los productos que más presionan el presupuesto familiar. El arroz y el aceite mantienen mayor estabilidad en los registros mayoristas.",
-   "fecha": "2026-12-26T21:08:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/anh-despliega-operativo-nacional-para-verificar-el-abastecimiento-de-combustibles-durante-las-fiestas-de-fin-de-ano/",
-   "titulo": "ANH despliega operativo nacional para verificar el abastecimiento de combustibles durante las fiestas de fin de año",
-   "resumen": "Santa Cruz, 26 de diciembre de 2026 (ABI).- La Agencia Nacional de Hidrocarburos (ANH) ejecutó un operativo de control a nivel nacional para verificar las condiciones de abastecimiento y comercialización de combustibles en las estaciones de servicio, en el marco de las acciones dispuestas para garantizar el suministro durante los feriados de Navidad y Año […] La entrada ANH despliega operativo nacional para verificar el abastecimiento de…",
-   "fecha": "2026-12-26T21:03:25+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/26/eisenkot-denuncio-una-campana-de-desinformacion-en-contra-de-su-gobierno-son-mentiras-destinadas-a-incendiar-las-calles/",
-   "titulo": "Eisenkot denunció una campaña de desinformación en contra de su gobierno: “Son mentiras destinadas a incendiar las calles”",
-   "resumen": "“Se trata de una amenaza directa e inmediata a la estabilidad de nuestra sociedad”, afirmó el primer ministro israelí, en medio de las crecientes protestas en contra de su administración",
-   "fecha": "2026-12-26T20:57:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/diaz-canel-asegura-no-habra-rendicion-sorpresas-cuba-amenazas-ee-uu_1798318647",
-   "titulo": "Díaz-Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras amenazas de EE.UU.",
-   "resumen": "\"Estamos sumamente conscientes de los retos que estamos enfrentando y del peligro latente de agresión al país, para lo cual nos hemos venido preparando porque aquí no va a haber rendición ni sorpresas\", aseguró el mandatario durante una sesión parlamentaria en el municipio Santa Clara, en la provincia central de Villa Clara (este de Cuba), según reseñó el diario oficialista Granma.",
-   "fecha": "2026-12-26T20:57:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/payasito-cruceno-regalo-casi-2-000-juguetes-ninos-potosi-navidad_1798318295",
-   "titulo": "Un payasito cruceño regaló casi 2.000 juguetes a niños en Potosí por Navidad",
-   "resumen": "\"Un cruceño siempre puede llevar la alegría a otra ciudad\", expresó el payasito Escobita al compartir su experiencia navideña en Villazón, Potosí. El circo, de origen cruceño, pasó las fiestas en otro departamento, donde ofreció funciones gratuitas y entregó juguetes para los niños.",
-   "fecha": "2026-12-26T20:51:35+00:00",
    "medio": "El Deber"
   }
  ]
