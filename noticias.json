@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:46:54.953415+00:00",
+ "actualizado": "2026-12-28T22:49:04.006593+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,111 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/canal-rural/incertidumbre-en-el-sector-agropecuario-cao-alerta-sobre-los-efectos-del-super-nino-BI25784588",
+   "titulo": "Incertidumbre en el sector agropecuario: CAO alerta sobre los efectos del Súper Niño",
+   "resumen": "“En los próximos días vamos a presentar un informe, como CAO, para ver qué porcentaje de siembra tenemos y cuáles son las proyecciones para febrero y marzo q...",
+   "fecha": "2026-12-28T22:49:04.006593+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-ingresa-a-la-ultima-semana-de-2026-con-efecto-bochorno-a-cuanto-llegara-la-temperatura-BI25783626",
+   "titulo": "Santa Cruz ingresa a la última semana de 2026 con ‘efecto bochorno’: ¿a cuánto llegará la temperatura?",
+   "resumen": "El especialista Luis Alpire advirtió que se registrará sensación térmica de por lo menos 5°C adicionales a la temperatura ambiente. También advirtió el ingre...",
+   "fecha": "2026-12-28T22:49:04.006593+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/vestido-de-militar-el-presidente-de-cuba-encabeza-protesta-en-la-habana-tras-ataque-de-eeuu-FI25784463",
+   "titulo": "Vestido de militar, el presidente de Cuba encabeza protesta en La Habana tras ataque de EEUU",
+   "resumen": "En tanto, la agencia EFE no pudo constatar la asistencia a la protesta de ningún integrante de la familia Castro",
+   "fecha": "2026-12-28T22:49:04.006593+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/consejo-de-seguridad-de-la-onu-convoca-reunion-de-urgencia-sobre-cuba-para-este-martes-II25784738",
+   "titulo": "Consejo de Seguridad de la ONU convoca reunión de urgencia sobre Cuba para este martes",
+   "resumen": "Cuba, que rechaza la acusación del gobierno de Trump de que la isla representaba una amenaza inminente para Estados Unidos, también pidió la reunión de urgen...",
+   "fecha": "2026-12-28T22:49:04.006593+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/jhonny-fernandez-estara-ante-un-juez-este-martes-en-busca-de-salir-de-la-carcel-MI25783609",
+   "titulo": "Jhonny Fernández estará ante un juez este martes en busca de salir de la cárcel",
+   "resumen": "La Alcaldía de Santa Cruz de la Sierra confirmó que este martes 29 de diciembre, el exalcalde cruceño Jhonny Fernández buscará su libertad en una audiencia d...",
+   "fecha": "2026-12-28T22:49:04.006593+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/los-presos-tienen-mejor-internet-que-nosotros-gobernador-velasco-sobre-las-antenas-satelitales-en-palmasola-EI25784365",
+   "titulo": "“Los presos tienen mejor internet que nosotros”: Gobernador Velasco sobre las antenas satelitales en Palmasola",
+   "resumen": "El gobernador de Santa Cruz cuestionó el hallazgo de antenas de internet satelital en Palmasola y señaló que el departamento necesita una nueva cárcel",
+   "fecha": "2026-12-28T22:49:04.006593+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/legisladores-de-libre-cuestionan-y-dicen-que-el-gobierno-aprobara-el-pge-2027-por-decreto-en-enero-BI25783552",
+   "titulo": "Legisladores de Libre cuestionan y dicen que el Gobierno aprobará el PGE 2027 por decreto en enero",
+   "resumen": "Los legisladores Armin Lluta y Elena Pachacute cuestionaron que el PGE 2027 no haya sido debatido en la Asamblea Legislativa y señalaron que el Gobierno de R...",
+   "fecha": "2026-12-28T22:49:04.006593+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/sequias-lluvias-golpean-45-municipios-paz/202612281842191001163.html",
+   "titulo": "Sequías y lluvias golpean a 45 municipios de La Paz",
+   "resumen": "El gobernador Luis Revilla señaló que la Gobernación ya ejecutaba acciones para atender a las familias perjudicadas por la falta de agua, en coordinación con los gobiernos municipales.",
+   "fecha": "2026-12-28T22:42:19+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/jueces-santa-cruz-encarcelados-continuan-cargos-dejan-que-magistratura-defina-situacion/202612281836391001161.html",
+   "titulo": "Jueces de Santa Cruz encarcelados continúan en sus cargos y dejan que Magistratura defina su situación",
+   "resumen": "Los jueces cruceños Carla Lorena Áñez y Álvaro Gutiérrez se mantienen en sus cargos pese a tener detención preventiva. Se espera que el Consejo de la Magistratura defina la situación de ambos juristas.",
+   "fecha": "2026-12-28T22:36:39+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/curso-boliviano-de-sistemas-complejos-explor%C3%B3-los-fen%C3%B3menos-de-consenso-y-polarizaci%C3%B3n-en-la",
+   "titulo": "Curso Boliviano de Sistemas Complejos exploró los fenómenos de consenso y polarización en la sociedad",
+   "resumen": "Desde la física, la matemática y la ciencia de la complejidad, el vigésimo cuarto Curso Boliviano de Sistemas Complejos exploró a la sociedad como un entramado dinámico de individuos cuyas interacciones dan lugar a fenómenos colectivos emergentes, además examinó los mecanismos que conducen al consenso, la fragmentación, la polarización y la formación de comunidades en escenarios sociales, políticos, electorales y de movilización colectiva.",
+   "fecha": "2026-12-28T22:35:39+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/mexico-reporta-1-592-connacionales-cuba-asistencia-consular-ataque-ee-uu_1798496469",
+   "titulo": "México reporta 1.592 connacionales en Cuba para asistencia consular, tras ataque de EE.UU.",
+   "resumen": "En un comunicado, la dependencia apuntó que la protección, seguridad e integridad de las personas mexicanas en Cuba \"son una prioridad de la SRE\"",
+   "fecha": "2026-12-28T22:21:09+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/sorpresa-desaprobacion-cubanos-primera-jornada-ataque-ee-uu_1798496305",
+   "titulo": "\"Sorpresa\" y \"desaprobación\" entre los cubanos en la primera jornada tras ataque de EE.UU.",
+   "resumen": "Los cubanos amanecieron este lunes con la noticia de que aviones militares de Estados Unidos atacaron en la madrugada una instalación del sistema empresarial de las Fuerzas Armadas en el puerto de La Habana",
+   "fecha": "2026-12-28T22:18:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/exinvestigadores-de-openai-y-anthropic-declararon-que-las-empresas-redujeron-controles-de-seguridad-de-sus-modelos/",
+   "titulo": "Exinvestigadores de OpenAI y Anthropic declararon que las empresas redujeron controles de seguridad de sus modelos",
+   "resumen": "Acusaciones aparecen en documentos judiciales presentados por cuatro estados, mientras ambas compañías niegan haber omitido evaluaciones previas a nuevos lanzamientos tecnológicos",
+   "fecha": "2026-12-28T22:17:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-senamhi-advierte-alerta-naranja-vientos-moderados-fuertes_1798495359",
+   "titulo": "Santa Cruz: Senamhi advierte alerta naranja por vientos entre moderados a fuertes",
+   "resumen": "La alerta meteorológica rige para este martes, 29 y el miércoles, 30 de diciembre",
+   "fecha": "2026-12-28T22:02:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/acribillan-joven-dentro-vivienda-tropico-cochabamba_1798495300",
+   "titulo": "Acribillan a un joven dentro de su vivienda en el Trópico de Cochabamba",
+   "resumen": "De acuerdo con los datos preliminares, el hombre presentaba impactos de bala en la cabeza y el cuello. El hecho fue reportado a la Policía el pasado 26 de diciembre",
+   "fecha": "2026-12-28T22:01:40+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/se-reactivan-filas-en-surtidores-por-gasolina-ypfb-advierte-sobredemanda-inusual-GI25783072",
    "titulo": "Se reactivan filas en surtidores por gasolina; YPFB advierte “sobredemanda inusual”",
@@ -55,6 +160,13 @@
    "resumen": "María Fernanda Delgado y sus tres hijos perdieron la vida el fin de semana tras un deslizamiento registrado en el municipio chaqueño. Desde la Gobernación ap...",
    "fecha": "2026-12-28T21:46:54.953415+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-asegura-suministro-regular-pese-filas-reporta-sobredemanda-inusual-gasolina_1798493867",
+   "titulo": "YPFB asegura suministro regular pese a las filas y reporta sobredemanda \"inusual\" de gasolina",
+   "resumen": "Un recorrido realizado por EL DEBER constató que no se está comercializando el carburante en algunas estaciones de servicios",
+   "fecha": "2026-12-28T21:37:47+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/despues-tragedia-camiri-aun-hay-amenaza-nuevos-desbordes-deslizamientos_1798493647",
@@ -110,6 +222,13 @@
    "titulo": "Alcaldía defenderá la detención de Jhonny Fernández en audiencia de apelación",
    "resumen": "El proceso investiga el presunto manejo irregular de Bs 190 millones provenientes de créditos municipales, destinados a 17 proyectos de infraestructura, algunos de los cuales no habrían sido ejecutados",
    "fecha": "2026-12-28T21:06:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/dicen-expertos-drones-cuba-trump-considera-amenaza-cual-capacidad-militar-isla_1798491745",
+   "titulo": "Qué dicen los expertos sobre los drones de Cuba que Trump considera una amenaza (y cuál es la capacidad militar de la isla)",
+   "resumen": "Drones aéreos, misiles y sistemas de ataque submarinos no tripulados. Según el presidente Donald Trump, Cuba había desarrollado y adquirido en secreto estas armas, lo que constituía una amenaza directa para la seguridad nacional de Estados Unidos.",
+   "fecha": "2026-12-28T21:02:25+00:00",
    "medio": "El Deber"
   },
   {
@@ -1997,8 +2116,8 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
-   "resumen": "El canciller Bruno Rodríguez anunció la expulsión del personal diplomático estadounidense y la suspensión de los vuelos de devolución de migrantes cubanos",
+   "titulo": "EN VIVO: El Consejo de Seguridad de la ONU convocó a una sesión extraordinaria por la operación de EEUU en La Habana",
+   "resumen": "La reunión fue solicitada por Cuba y respaldada por Rusia y China, que cuestionaron la actuación de Washington. También se pidió una convocatoria de la Asamblea General.",
    "fecha": "2026-12-28T09:00:12+00:00",
    "medio": "Infobae"
   },
@@ -3394,125 +3513,6 @@
    "resumen": "En el primer trimestre llegarán 'Stranger than Heaven' (15 de enero), 'Persona 4 R (Persona 4 Revival)' (18 de febrero), 'Eternal Anima' (4 de marzo), 'Kirby and the World Beyond' (4 de marzo) o 'Clutch' (8 de marzo).",
    "fecha": "2026-12-27T14:07:33+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/tragedia-municipio-carreras-crecida-rio-arrastra-nino-adulto-mayor/202612271005021001080.html",
-   "titulo": "Tragedia en el municipio de Las Carreras: la crecida del río arrastra a un niño y a un adulto mayor",
-   "resumen": "La repentina crecida del río Chico arrastró a un niño de dos años y medio que se encontraba con su familia en el lugar.",
-   "fecha": "2026-12-27T14:05:02+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/senamhi-activa-alerta-naranja-lluvias-tormentas-electricas-siete-departamentos/202612270956551001078.html",
-   "titulo": "Senamhi activa alerta naranja por lluvias y tormentas eléctricas en siete departamentos",
-   "resumen": "En Cochabamba, las provincias Chapare, Tiraque y Carrasco podrían registrar acumulados de entre 60 y 90 milímetros, mientras que en Campero, Mizque y el norte de Ayopaya se prevén entre 30 y 60 milímetros.",
-   "fecha": "2026-12-27T13:56:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/futbol-sudamericano-elige-mejor-entrenador-2026-cuatro-candidatos-sobresalen_1798379738",
-   "titulo": "El fútbol sudamericano elige a su mejor entrenador de 2026: cuatro candidatos sobresalen",
-   "resumen": "Arruabarrena, Scaloni, Abel Ferreira y Joaquín Papa encabezan las preferencias en la encuesta ‘América le Responde a El País’ para elegir al mejor entrenador del continente en 2026. El ganador se conocerá el próximo 31 de diciembre.",
-   "fecha": "2026-12-27T13:55:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/tendencias/medio-ambiente/20261227/2026-representa-retroceso-efectiva-conservacion-biodiversidad",
-   "titulo": "2026 representa el retroceso hacia una efectiva conservación de la biodiversidad de Bolivia y la Meta 30×30",
-   "resumen": "El año 2026 representó el retroceso hacia una meta efectiva de conservación de la biodiversidad de Bolivia y la Meta 30×30, asumida por el Estado boliviano durante la 15.ª Conferencia de las Partes del Convenio sobre la Diversidad Biológica de la ONU (COP15), celebrada en Montreal, Canadá, en diciembre de 2022, para la conservación efectiva de al menos el 30% las áreas protegidas y ecosistemas estratégicos del país al 2030.",
-   "fecha": "2026-12-27T13:53:59+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-tendra-11-feriados-2027-seis-permitiran-fines-semana-largos_1798379619",
-   "titulo": "Bolivia tendrá 11 feriados en 2027: seis permitirán fines de semana largos",
-   "resumen": "Año Nuevo, Carnaval, Viernes Santo y el Día de la Independencia serán algunas de las fechas que permitirán organizar descansos extendidos",
-   "fecha": "2026-12-27T13:53:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/bolivia-bajo-los-efectos-de-el-nino-lluvias-vientos-y-calor-extremo-azotan-al-pais-GE25748583",
-   "titulo": "Bolivia bajo los efectos de El Niño: lluvias, vientos y calor extremo azotan al país",
-   "resumen": "La tarde del sábado, vientos huracanados llegaron hasta Yacuiba y Bermejo, dejando varios árboles caídos, además, se registraron lluvias en diferentes puntos...",
-   "fecha": "2026-12-27T13:51:07.843521+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/cae-mazamorra-en-el-sillar-e-interrumpe-la-circulacion-en-la-carretera-cochabamba-santa-cruz-AE25748989",
-   "titulo": "Cae mazamorra en El Sillar e interrumpe la circulación en la carretera Cochabamba–Santa Cruz",
-   "resumen": "La ABC piden a los transportistas y pasajeros tomar sus previsiones y evitar acercarse al sector afectado hasta que se habilite nuevamente la vía",
-   "fecha": "2026-12-27T13:51:07.843521+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/senamhi-activa-alerta-naranja-por-lluvias-y-tormentas-electricas-en-siete-departamentos-PE25748722",
-   "titulo": "Senamhi activa alerta naranja por lluvias y tormentas eléctricas en siete departamentos",
-   "resumen": "De acuerdo con el Aviso Meteorológico, las precipitaciones podrían alcanzar acumulados de entre 60 y 90 milímetros en algunas regiones de La Paz, Cochabamba,...",
-   "fecha": "2026-12-27T13:51:07.843521+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261227/ministerio-trabajo-da-giro-luego-90-anos-sello-obrero",
-   "titulo": "El Ministerio de Trabajo da un giro luego de 90 años con sello obrero",
-   "resumen": "El presidente Rodrigo Paz posesionó este mes al empresario Pablo Óscar Camacho García como ministro de Trabajo. Hasta ese momento, él dirigía la Oficina Técnica para el Fortalecimiento de la Empresa Pública (OFEP) y, en el sector privado, presidió la Cámara Nacional de Industrias (CNI) entre 2022 y 2025. Es el tercer titular de esta cartera en el Gobierno de Paz; su llegada ocurre 90 años después de la creación del Ministerio y 74 tras la…",
-   "fecha": "2026-12-27T13:42:42+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/tragedia-en-el-municipio-de-las-carreras-la-crecida-del-r%C3%ADo-arrastra-un-ni%C3%B1o-y-un-adulto-mayor",
-   "titulo": "Tragedia en el municipio de Las Carreras: la crecida del río arrastra a un niño y a un adulto mayor",
-   "resumen": "Iván Ramos - Periodismo que Cuenta Una intensa lluvia sorprendió el sábado al municipio de Las Carreras, en Chuquisaca, después de varios días de sequía. La repentina crecida del río Chico arrastró a un niño de dos años y medio que se encontraba con su familia en el lugar. Cerca de una hora después, un adulto mayor también fue sorprendido por la fuerza del agua cuando estaba en su vehículo, cercaal límite con Tarija. El Senamhi emitió una alerta…",
-   "fecha": "2026-12-27T13:39:58+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261227/calor-extremo-lluvias-golpean-al-pais-paz-declaro-desastre-hay-13",
-   "titulo": "Calor extremo y lluvias golpean al país, La Paz declaró desastre y hay 13 fallecidos en Tarija",
-   "resumen": "Lluvias y calor extremo azotan varias regiones del país y los pronósticos del tiempo para los próximos días anuncian que esa situación puede empeorarse. La Gobernación de La Paz declaró estado de desastre en todo el departamento debido a la magnitud de las emergencias provocadas por las intensas lluvias, desbordes de ríos e inundaciones. Hasta ayer había nueve personas fallecidas y cerca de 2.000 familias damnificadas.",
-   "fecha": "2026-12-27T13:39:22+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261227/familias-personas-desaparecidas-trazan-camino-seguir",
-   "titulo": "Las familias de las personas desaparecidas trazan el camino a seguir",
-   "resumen": "Ayeshah Jammeh tenía 13 años cuando su padre fue desaparecido en Gambia, en 2005. Su tía fue la única familiar que se atrevió a preguntar dónde estaba. También fue desaparecida. A casi 7000 kilómetros de distancia, al otro lado del Atlántico, unos soldados mataron al padre de Martha Giraldo en Colombia en 2006. Al día siguiente, los medios de comunicación lo presentaron como un guerrillero dado de baja en combate. Era campesino. Ninguna de las…",
-   "fecha": "2026-12-27T13:36:52+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/miguelito-figura-cotoca-vivio-fiesta-solidaria_1798378428",
-   "titulo": "Con Miguelito como figura, Cotoca vivió una fiesta solidaria",
-   "resumen": "El futbolista del Santos de Brasil y de la selección boliviana fue la principal atracción del encuentro solidario ‘Un gol por una sonrisa’, que reunió a varias figuras del fútbol nacional y permitió recolectar juguetes para niños.",
-   "fecha": "2026-12-27T13:33:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/nacional-potosi-apuesta-continuidad-seis-jugadores_1798378246",
-   "titulo": "Nacional Potosí apuesta por la continuidad de seis jugadores",
-   "resumen": "El conjunto de la Villa Imperial continúa definiendo su plantel para la próxima temporada. Mirko Tomianovic, Kevin Bailaba, Elder Arauz, José Orellana, Luis Pavia y Óscar Baldomar llegaron a un acuerdo para continuar en el club.",
-   "fecha": "2026-12-27T13:30:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/escalada-crimen-organizado-amenaza-fuerza-publica-sociedad-bolivia_1798377998",
-   "titulo": "La escalada del crimen organizado amenaza a la fuerza pública y a la sociedad en Bolivia",
-   "resumen": "Tres recientes asesinatos por encargo ocurridos en un solo día en zonas fronterizas con Brasil han encendido otra vez la alarma de la inseguridad debido a la ausencia de la fuerza pública y a la violencia con la que se cometieron estos crímenes.",
-   "fecha": "2026-12-27T13:26:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/cuba-presion-posible-intervencion-estados-unidos/202612270924551001076.html",
-   "titulo": "Cuba bajo presión por posible intervención de Estados Unidos",
-   "resumen": "Este sábado el presidente cubano Miguel Diaz-Canel dijo que Cuba estaba plenamente consciente “de los retos que estamos enfrentando y del peligro latente de agresión al país, para lo cual nos hemos venido preparando porque aquí no habrá rendición ni sorpresas”.",
-   "fecha": "2026-12-27T13:24:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/iglesia-alerta-sobre-la-disgregaci%C3%B3n-familiar-%E2%80%9Cmatrimonios-hasta-que-el-whatsapp-nos-separe%E2%80%9D-y",
-   "titulo": "Iglesia alerta sobre la disgregación familiar: “matrimonios hasta que el WhatsApp nos separe” y padrinos de TikTok",
-   "resumen": "El obispo del Ordinariato Castrense de Bolivia, monseñor Pedro Fuentes, alertó sobre la disgregación de las familias, la naturalización del divorcio y la pérdida de valores y compromisos en los matrimonios. Durante su homilía de este domingo, cuestionó que algunas parejas asuman el matrimonio sin disposición a renunciar a hábitos individuales y que los padrinos se concentren más en las apariencias que en acompañar a los esposos. “Se ha…",
-   "fecha": "2026-12-27T13:23:42+00:00",
-   "medio": "Erbol"
   }
  ]
 }
