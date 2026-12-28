@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T04:02:23.577855+00:00",
+ "actualizado": "2026-12-28T05:15:27.802868+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://erbol.com.bo/opinion/la-autoxxxxxxx-xxxxxx-contra-la-demoxxxxxx-y-el-xxxxxxx-la-informaci%C3%B3n",
+   "titulo": "La (auto)xxxxxxx xxxxxx contra la demoxxxxxx y el xxxxxxx a la información",
+   "resumen": "Adalid Contreras Baspineiro[1] El fallo contra la Agencia de Noticias Fides, Brújula Digital y Correo del Sur, reconocidos medios informativos bolivianos, tiene consecuencias judiciales, comunicacionales y políticas. En el campo jurídico sienta un preocupante precedente porque ignora la normativa que ampara el derecho a la comunicación, así como los mandatos de la Constitución Política del Estado Plurinacional.",
+   "fecha": "2026-12-28T04:07:21+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://erbol.com.bo/nacional/muerte-de-una-madre-y-sus-tres-hijos-en-camiri-causa-conmoci%C3%B3n-en-el-departamento-de-santa",
    "titulo": "Muerte de una madre y sus tres hijos en Camiri causa conmoción en el departamento de Santa Cruz",
@@ -3506,13 +3513,6 @@
    "resumen": "Los años ochenta fueron una década de descubrimientos y de renacimientos. Eran tiempos de héroes y de villanos donde las líneas parecían trazadas con tiza blanca sobre una pizarra oscura. A los héroes no los buscábamos en los discursos ni en los libros de historia, los hallábamos en las salas de cine, sentados en la penumbra, con el olor a cera y madera vieja, barnizada. Para mi generación en Cochabamba, el escenario más maravilloso para vivir…",
    "fecha": "2026-12-25T23:57:09+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ffaa-recuperan-cuerpo-trabajador-vuelco-barcaza-tipuani_1798242924",
-   "titulo": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
-   "resumen": "De acuerdo al informe, el personal militar realizó las labores de recuperación y entregó el cuerpo a las autoridades competentes quienes determinaron como causa de muerte ahogamiento por sumersión",
-   "fecha": "2026-12-25T23:55:24+00:00",
-   "medio": "El Deber"
   }
  ]
 }
