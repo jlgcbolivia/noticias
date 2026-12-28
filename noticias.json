@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T02:14:45.005414+00:00",
+ "actualizado": "2026-12-28T02:59:03.040492+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,41 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/despues-soportar-altas-temperaturas-santa-cruz-despedira-2026-lluvias_1798425826",
+   "titulo": "Después de soportar altas temperaturas, Santa Cruz se despedirá del 2026 con lluvias",
+   "resumen": "El ingreso de un sur leve provocará precipitaciones de moderadas a fuertes desde la madrugada del jueves 31 de diciembre. Antes, las temperaturas alcanzarán los 39°C y las ráfagas de viento llegarán hasta los 80 km/h.",
+   "fecha": "2026-12-28T02:44:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/evo-revela-que-ha-vuelto-recibir-su-renta-de-expresidente-e-invita-panetones-en-un",
+   "titulo": "Evo revela que ha vuelto a recibir su renta de expresidente e invita panetones en un ampliado en el Trópico",
+   "resumen": "Evo Morales reveló este domingo que, después de dos años de haber sido bloqueado de recibir su renta de expresidente, ha vuelto a cobrar este beneficio. El exmandatario indicó que con esos recursos encargó panetones que fueron repartidos entre sus seguidores reunidos en un ampliado realizado en el Trópico de Cochabamba. Según explicó, durante más de dos años la renta de expresidente seguía deposintándose en su cuenta bancaria, pero estaba…",
+   "fecha": "2026-12-28T02:36:39+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/trump-afirma-que-eeuu-tiene-la-oportunidad-de-liberar-cuba-y-aumenta-la-tension-militar-en-la-isla/?utm_source=rss&utm_medium=rss&utm_campaign=trump-afirma-que-eeuu-tiene-la-oportunidad-de-liberar-cuba-y-aumenta-la-tension-militar-en-la-isla",
+   "titulo": "Trump afirma que EEUU tiene la oportunidad de «liberar Cuba» y aumenta la tensión militar en la isla",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, aseguró este domingo que su país tiene «la oportunidad de liberar Cuba», en medio de las crecientes tensiones entre Washington y La Habana… The post Trump afirma que EEUU tiene la oportunidad de «liberar Cuba» y aumenta la tensión militar en la isla first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-28T02:30:43+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/cuba-acusa-ee-uu-utilizar-pretextos-agresion-militar-isla_1798424736",
+   "titulo": "Cuba acusa a EE.UU. de \"utilizar pretextos\" para una agresión militar contra la isla",
+   "resumen": "El presidente estadounidense Donald Trump habló de una posible operación militar en Cuba, mientras el canciller cubano aseguró que la isla no representa una amenaza y defenderá su soberanía.",
+   "fecha": "2026-12-28T02:25:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/inundaciones-causadas-nino-afectan-casi-50-000-familias-paraguay_1798424273",
+   "titulo": "Las inundaciones causadas por El Niño ya afectan a casi 50.000 familias en Paraguay",
+   "resumen": "La crecida del río Paraguay superó su máximo histórico de 1983 al alcanzar los 9,20 metros en Asunción. Las inundaciones obligaron a evacuar a más de 17.700 familias y mantienen en emergencia a 16 de los 17 departamentos del país.",
+   "fecha": "2026-12-28T02:17:53+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/gobierno-senala-que-son-10-fallecidos-y-760-familias-damnificadas-en-la-paz-a-causa-de-las-riadas-DF25751064",
    "titulo": "Gobierno señala que son 10 fallecidos y 760 familias damnificadas en La Paz a causa de las riadas",
@@ -34,6 +69,13 @@
    "resumen": "",
    "fecha": "2026-12-28T02:13:08+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/tarija-pide-activar-coed-sequia-amenaza-fenomeno-nino-intenso_1798423930",
+   "titulo": "Tarija pide activar el COED ante la sequía y la amenaza de un fenómeno de El Niño más intenso",
+   "resumen": "El Comité Pro Intereses de Tarija pidió poner en funcionamiento el Comité de Operaciones de Emergencia Departamental ante la sequía y los eventos climáticos extremos.",
+   "fecha": "2026-12-28T02:12:10+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/pausa-lluvias-permitio-retomar-viajes-nor-yungas-sud-yungas-larecaja_1798423150",
@@ -3470,48 +3512,6 @@
    "titulo": "Recuperan el cuerpo de un trabajador tras vuelco de una barcaza en Tipuani",
    "resumen": "El cuerpo fue recuperado al promediar las 14:15 horas, se trata de Joel C. Z. de 30 años, quien era trabajador de la empresa de electricidad local",
    "fecha": "2026-12-25T23:40:14.501880+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/harry-potter-vuelve-a-la-pantalla-como-y-cuando-ver-los-proximos-capitulos-FD25733305",
-   "titulo": "Harry Potter vuelve a la pantalla: ¿Cómo y cuando ver los próximos capítulos?",
-   "resumen": "La primera temporada de la serie se centra en el primer libro de la saga literaria de J.K.Rowling, que se publicó en 1997 y fue adaptado al cine en 2001",
-   "fecha": "2026-12-25T23:40:14.501880+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261225/4-enero-arranca-carrera-elegir-al-nuevo-fiscal-general-del-estado",
-   "titulo": "El 4 de enero arranca la carrera para elegir al nuevo fiscal general del Estado",
-   "resumen": "La Asamblea Legislativa Plurinacional (ALP) prevé poner en marcha el próximo 4 de enero de 2027 el proceso de selección y designación del nuevo fiscal general del Estado, luego de que el presidente Rodrigo Paz promulgara la Ley 1816. La normativa establece un plazo máximo de 90 días calendario para completar el procedimiento, que estará a cargo de la Comisión Mixta de Justicia Plural y el pleno legislativo. El senador del PDC, Víctor Quispe,…",
-   "fecha": "2026-12-25T23:25:00+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/ffaa-recuperan-el-cuerpo-de-un-trabajador-tras-el-vuelco-de-una-barcaza-en-tipuani/",
-   "titulo": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
-   "resumen": "La Paz, 25 de diciembre de 2026 (ABI).- Personal del Servicio de Búsqueda y Rescate de la Armada Boliviana (SBRAB) recuperó a las 14.15 de este viernes el cuerpo sin vida de Joel C. Z., de 30 años, trabajador de una empresa de electricidad local, tras el vuelco de una barcaza en inmediaciones de la […] La entrada FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani se publicó primero en ABI .",
-   "fecha": "2026-12-25T23:19:03+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/navidad-diferente-pacientes-centro-hemodialisis-celebraron-conectados-maquina_1798239806",
-   "titulo": "Una Navidad diferente: Pacientes del centro de hemodiálisis celebraron conectados a una máquina",
-   "resumen": "Para los pacientes con enfermedad renal, su condición no ha sido una limitante para compartir un momento como familia y agradecer por la vida.",
-   "fecha": "2026-12-25T23:03:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261225/nasa-comparte-imagen-inedita-arbol-navidad-hecho-estrellas",
-   "titulo": "La NASA comparte una imagen inédita de un árbol de Navidad hecho de estrellas",
-   "resumen": "La Administración Nacional de Aeronáutica y el Espacio (NASA por sus siglas en inglés) compartió una imagen inédita de un cúmulo de estrellas que asemejan la forma de un árbol de Navidad en el espacio, según Unitel. “¡Feliz Navidad de parte de la NASA y del universo! Este árbol de Navidad cósmico es un cúmulo estelar ubicado a unos 2.500 años luz de la Tierra, fotografiado por @chandraxray”, indica la publicación de la NASA.",
-   "fecha": "2026-12-25T22:49:50+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/navidad-en-palmasola-familias-hacen-fila-para-compartir-con-sus-seres-queridos-ND25732690",
-   "titulo": "Navidad en Palmasola: Familias hacen fila para compartir con sus seres queridos",
-   "resumen": "Para la ocasión, las autoridades autorizaron el ingreso de niños, por lo que familias enteras hicieron largas filas para compartir un momento especial con su...",
-   "fecha": "2026-12-25T22:44:56.715627+00:00",
    "medio": "Unitel"
   }
  ]
