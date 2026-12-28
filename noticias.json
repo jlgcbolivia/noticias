@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-28T20:49:02.031614+00:00",
+ "actualizado": "2026-12-28T21:46:54.953415+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
-  "ABI": 10,
+  "ABI": 0,
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
@@ -14,6 +14,125 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/se-reactivan-filas-en-surtidores-por-gasolina-ypfb-advierte-sobredemanda-inusual-GI25783072",
+   "titulo": "Se reactivan filas en surtidores por gasolina; YPFB advierte “sobredemanda inusual”",
+   "resumen": "Desde la petrolera estatal advierten dos factores: la especulación que se da en redes sociales en torno a un supuesto incremento del precio y el incremento d...",
+   "fecha": "2026-12-28T21:46:54.953415+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/camiri-acompana-a-su-ultima-morada-a-la-mama-y-sus-tres-hijos-que-fallecieron-sepultados-por-lodo-y-escombros-LI25782876",
+   "titulo": "Camiri acompaña a su última morada a la mamá y sus tres hijos que fallecieron sepultados por lodo y escombros",
+   "resumen": "Hay dolor en Camiri por la forma en que murieron una joven mamá y sus tres hijos. El papá, que trabajaba en Cochabamba, evitó el contacto con la prensa, impa...",
+   "fecha": "2026-12-28T21:46:54.953415+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/comarapa-alcalde-estima-mas-de-200-hectareas-de-cultivos-agricolas-perdidas-CI25780121",
+   "titulo": "Comarapa: Alcalde estima más de 200 hectáreas de cultivos agrícolas perdidas",
+   "resumen": "El municipio cruceño de Comarapa es uno de los más afectados por las lluvias e inundaciones de los últimos días en Santa Cruz.”Después del año 2003 nos tocó ...",
+   "fecha": "2026-12-28T21:46:54.953415+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/presidentes-de-chile-peru-paraguay-colombia-y-ecuador-declinan-asistencia-al-escudo-de-las-americas-NI25782807",
+   "titulo": "Presidentes de Chile, Perú, Paraguay, Colombia y Ecuador declinan asistencia al Escudo de las Américas",
+   "resumen": "Uno de los últimos presidentes en declinar la invitación fue el de Chile, José Antonio Kast",
+   "fecha": "2026-12-28T21:46:54.953415+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/tras-operacion-militar-de-eeuu-en-cuba-boa-dice-que-tuvo-que-reprogramar-un-vuelo-miami-santa-cruz-DI25783462",
+   "titulo": "Tras operación militar de EEUU en Cuba, BoA dice que tuvo que reprogramar un vuelo Miami-Santa Cruz",
+   "resumen": "El Ejército estadounidense bombardeó de madrugada este lunes instalaciones militares y navales en La Habana",
+   "fecha": "2026-12-28T21:46:54.953415+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tragedia-en-camiri-gobernacion-cubre-gastos-funebres-de-maria-fernanda-y-sus-tres-hijos-JH25779451",
+   "titulo": "Tragedia en Camiri: Gobernación cubre gastos fúnebres de María Fernanda y sus tres hijos",
+   "resumen": "María Fernanda Delgado y sus tres hijos perdieron la vida el fin de semana tras un deslizamiento registrado en el municipio chaqueño. Desde la Gobernación ap...",
+   "fecha": "2026-12-28T21:46:54.953415+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/despues-tragedia-camiri-aun-hay-amenaza-nuevos-desbordes-deslizamientos_1798493647",
+   "titulo": "Después de la tragedia en Camiri, aún hay amenaza de nuevos desbordes y deslizamientos",
+   "resumen": "Autoridades de Camiri trabajan en la evacuación y reubicación de las familias vecinas a la vivienda que se derrumbó. Instaron a los dragueros y personas que viven cerca a las riberas de los ríos, salir y trasladar sus pertenencias a otro lugar",
+   "fecha": "2026-12-28T21:34:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/beni/riberalta-investigan-asesinato-joven-arma-blanca_1798493374",
+   "titulo": "Riberalta: investigan asesinato de un joven con arma blanca",
+   "resumen": "Dos personas son investigadas por este hecho tipificado como asesinato. La Fiscalía toma declaración de los testigos y busca esclarecer las circunstancias del crimen",
+   "fecha": "2026-12-28T21:29:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/la-sip-advierte-riesgo-de-censura-en-bolivia-tras-resoluci%C3%B3n-constitucional-contra-tres",
+   "titulo": "La SIP advierte riesgo de censura en Bolivia tras resolución constitucional contra tres medios",
+   "resumen": "La Sociedad Interamericana de Prensa (SIP) advirtió sobre los riesgos de censura en Bolivia que plantea el fallo judicial contra Agencia de Noticias Fides (ANF), Correo del Sur y Brújula Digital, al considerar que las restricciones impuestas pueden inhibir el trabajo periodístico y limitar la difusión de información de interés público. \"Este tipo de decisiones puede exceder los límites de una controversia sobre derechos individuales y…",
+   "fecha": "2026-12-28T21:28:09+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/consejo-seguridad-onu-celebrara-este-martes-sesion-ataques-eeuu-cuba_1798492889",
+   "titulo": "Consejo de Seguridad de ONU celebrará este martes una sesión sobre ataques de EEUU a Cuba",
+   "resumen": "El órgano de paz de Naciones Unidas se reunirá después de que Washington lanzara un ataque contra instalaciones militares en el puerto de La Habana donde, según el presidente Donald Trump, Cuba albergaba un programa secreto de armamento de drones aéreos, misiles y drones submarinos",
+   "fecha": "2026-12-28T21:21:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/felcc-la-paz-atendi%C3%B3-11-casos-de-muerte-en-el-fin-de-semana-tras-navidad",
+   "titulo": "FELCC-La Paz atendió 11 casos de muerte en el fin de semana tras Navidad",
+   "resumen": "La División Homicidios de la Fuerza Especial de Lucha Contra el Crimen (FELCC) de La Paz atendió 11 casos durante el fin de semana posterior a Navidad. El jefe de esta unidad policial, coronel René Tambo, explicó que entre las causas de los decesos se encuentran enfermedades patológicas, el consumo excesivo de bebidas alcohólicas y hechos relacionados con personas de la tercera edad.",
+   "fecha": "2026-12-28T21:16:33+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/diaz-canel-dialogo-ataque-totalmente-falso-no-dialogamos-presion_1798492587",
+   "titulo": "Díaz-Canel sobre diálogo tras ataque: \"Es totalmente falso. No dialogamos bajo presión\"",
+   "resumen": "Aseguró que \"históricamente Cuba ha demostrado la disposición a un entendimiento con Estados Unidos sobre la base de respeto mutuo y la no injerencia en los asuntos internos\" de ese país, ni de \"ninguna nación del mundo\"",
+   "fecha": "2026-12-28T21:16:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/miles-cubanos-marchan-frente-embajada-ee-uu-diaz-canel-vestido-militar_1798492437",
+   "titulo": "Miles de cubanos marchan frente a la Embajada de EE.UU. con Díaz-Canel vestido de militar",
+   "resumen": "El recorrido de la protesta, que se inició tras un discurso en el que Díaz-Canel prometió que \"ninguna acción extranjera desembocará en concesiones por parte de Cuba\", discurrió desde la Tribuna Antiimperialista, avanzando por el Malecón -al lado de la sede diplomática estadounidense- hasta el barrio del Vedado",
+   "fecha": "2026-12-28T21:13:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-defendera-detencion-jhonny-fernandez-audiencia-apelacion_1798491986",
+   "titulo": "Alcaldía defenderá la detención de Jhonny Fernández en audiencia de apelación",
+   "resumen": "El proceso investiga el presunto manejo irregular de Bs 190 millones provenientes de créditos municipales, destinados a 17 proyectos de infraestructura, algunos de los cuales no habrían sido ejecutados",
+   "fecha": "2026-12-28T21:06:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/argentina-otorga-incentivos-proyecto-nuevo-oleoducto-vaca-muerta_1798491561",
+   "titulo": "Argentina otorga incentivos a proyecto de nuevo oleoducto desde Vaca Muerta",
+   "resumen": "Según informó el ministro de Economía argentino, Luis Caputo, el comité evaluador del RIGI aprobó el proyecto Duplicar Norte, de Oldelval, que implica una inversión de 382 millones de dólares",
+   "fecha": "2026-12-28T20:59:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/brent-baja-0-72-90-15-dolares-dudas-dialogo-eeuu-iran_1798491217",
+   "titulo": "El brent baja 0,72 %, hasta 90,15 dólares, entre dudas sobre el diálogo entre EEUU e Irán",
+   "resumen": "El crudo del mar del Norte, de referencia en Europa, perdió 0,65 dólares respecto al cierre del pasado 24 de diciembre en el ICE londinense, cuando terminó en 90,80 dólares",
+   "fecha": "2026-12-28T20:53:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-refinacion-aclara-filas-cisternas-no-tienen-relacion-operaciones_1798491018",
+   "titulo": "YPFB Refinación aclara que las filas de cisternas no tienen relación con sus operaciones",
+   "resumen": "La empresa precisó que la actividad de YPFB Refinación S.A. está orientada al procesamiento de petróleo crudo y la producción de combustibles, y que el despacho de estos productos para su distribución a las estaciones de servicio no se encuentra bajo su responsabilidad",
+   "fecha": "2026-12-28T20:50:18+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/a-las-inundaciones-en-la-paz-se-suman-2000-casos-de-malaria-dengue-y-chikungunya-BH25779594",
    "titulo": "A las inundaciones en La Paz se suman 2.000 casos de malaria, dengue y chikungunya",
@@ -43,6 +162,20 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/pais/tilcayo-figura-seis-hallazgos-cientificos-marcaron-2026-mundo_1798490793",
+   "titulo": "Tilcayo figura entre los seis hallazgos científicos que marcaron 2026 en el mundo",
+   "resumen": "También se destacó el hábitat del felino, ubicado en las profundidades de los bosques de la cordillera central de los Andes, así como la dificultad para distinguirlo de otros felinos atigrados",
+   "fecha": "2026-12-28T20:46:33+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-pide-tranquilidad-precio-gasolina-hemos-tocado-ni-siquiera-tema/202612281645071001159.html",
+   "titulo": "Gobierno pide tranquilidad sobre el precio de la gasolina: “no hemos tocado ni siquiera el tema”",
+   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, pidió tranquilidad a la población ante los rumores difundidos en redes sociales sobre una supuesta eliminación de la subvención a la gasolina a partir de enero de 2027.",
+   "fecha": "2026-12-28T20:45:07+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/justiniano-advierte-que-persiste-riesgo-desborde-rio-ichilo-anuncia-ayuda-norte-paz/202612281639231001157.html",
    "titulo": "Justiniano advierte que persiste el riesgo de desborde del río Ichilo y anuncia ayuda para el norte de La Paz",
    "resumen": "La autoridad informó que el río Ichilo alcanzó los 11,60 metros e ingresó a las comunidades de Bañaderos y Cooperativa San Salvador, en el municipio de Yapacaní.",
@@ -69,6 +202,13 @@
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- En 2026, la comunidad científica describió formalmente seis nuevas especies de animales y vegetales que sorprendieron al mundo. Entre ellas figuran un nuevo felino, un primate y un pulpo, que marcaron un año excepcional y «nos recuerdan la inmensa diversidad de la vida que aún espera ser […] La entrada El felino boliviano Tilcayo figura entre los seis hallazgos científicos que marcaron 2026 en el mundo se…",
    "fecha": "2026-12-28T20:29:29+00:00",
    "medio": "ABI"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/exesposa-carlos-spencer-desiste-denuncia-este-martes-define-apelacion_1798489761",
+   "titulo": "Exesposa de Carlos Spencer desiste de la denuncia y este martes se define su apelación",
+   "resumen": "El documento, firmado por Spencer, su exesposa y el abogado de la víctima, Carmelo Torrico, incluye un acuerdo conciliatorio en el que ambas partes manifiestan su voluntad de alcanzar una convivencia pacífica",
+   "fecha": "2026-12-28T20:29:21+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/paz-transfieren-bs-900-000-irupana-atender-240-familias-damnificadas_1798489440",
@@ -3373,146 +3513,6 @@
    "resumen": "El obispo del Ordinariato Castrense de Bolivia, monseñor Pedro Fuentes, alertó sobre la disgregación de las familias, la naturalización del divorcio y la pérdida de valores y compromisos en los matrimonios. Durante su homilía de este domingo, cuestionó que algunas parejas asuman el matrimonio sin disposición a renunciar a hábitos individuales y que los padrinos se concentren más en las apariencias que en acompañar a los esposos. “Se ha…",
    "fecha": "2026-12-27T13:23:42+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/como-los-antiguos-mesopotamicos-construyeron-redes-que-conectaron-al-mundo/",
-   "titulo": "Cómo los antiguos mesopotámicos construyeron redes que conectaron al mundo",
-   "resumen": "Los autores, Giacomo Benati y Sergi Lozano, reunieron cerca de 1.000 sitios geolocalizados y reconstruyeron cauces, pasos montañosos y corredores históricos para seguir los desplazamientos entre asentamientos del período de Uruk antiguo",
-   "fecha": "2026-12-27T13:13:24+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/padre-me-robo-buen-nombre-me-dejo-solo-fama-vacia-ser-hijo-verdadera-historia-christopher-robin-nino-inspiro-libros-winnie-the-pooh_1798376494",
-   "titulo": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
-   "resumen": "El novelista y dramaturgo británico A.A. Milne no tendría que haberse preocupado: el primer libro de la saga se publicó hace 100 años e introdujo un elenco de personajes modelados en el hijo del autor y los peluches con los que jugaba: el amoroso oso fanático de la miel Winnie the Pooh, el nervioso Piglet, el hiperactivo Tigger y el pesimista Ígor, entre otros.",
-   "fecha": "2026-12-27T13:01:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://futbol.unitel.bo/manchester-city-vence-2-1-al-newcastle-y-cierra-el-boxing-day-acechando-al-arsenal-AE25743407",
-   "titulo": "Manchester City vence 2-1 al Newcastle y cierra el Boxing Day acechando al Arsenal",
-   "resumen": "Manchester City y Brighton, segundo y tercero de la Premier League, ganaron en sus respectivas visitas al Newcastle por 2-1 y al Fulham por 4-0 este sábado en la 17ª jornada y presionan al líder Arsenal. Antes de que los Gunners visiten el domingo al Crystal Palace (19º), su ventaja en cabeza de la ...",
-   "fecha": "2026-12-27T12:56:10.577667+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/estados-unidos-afirma-gobierno-cubano-tambalea-pierde-apoyo-internacional_1798376026",
-   "titulo": "Estados Unidos afirma que el Gobierno cubano “se tambalea” y que pierde apoyo internacional",
-   "resumen": "Trump evalúa si recurre a la fuerza contra la isla. En Nochebuena, pasajeros de un crucero filmaron un buque de guerra de EEUU a 12 kilómetros de la costa cubana",
-   "fecha": "2026-12-27T12:53:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/entretenimiento/2026/12/27/los-estrenos-de-streaming-para-la-semana-de-ano-nuevo-frankenstein-the-twin-y-todas-las-novedades-de-las-plataformas/",
-   "titulo": "Los estrenos de streaming para la semana de Año Nuevo: “Frankenstein”, “The Twin” y todas las novedades de las plataformas",
-   "resumen": "Netflix, HBO, Paramount+, Apple TV+, Prime Video y Hulu renuevan sus catálogos con películas, series, documentales y especiales entre el 28 de diciembre y el 3 de enero",
-   "fecha": "2026-12-27T12:44:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/corea-del-sur-inicio-la-construccion-de-su-primer-submarino-nuclear-y-afirmo-que-puede-defenderse-sola-de-kim-jong-un/",
-   "titulo": "Corea del Sur inició la construcción de su primer submarino nuclear y afirmó que puede defenderse sola del régimen de Kim Jong-un",
-   "resumen": "El mandatario Lee Jae Myung confirmó la fabricación del navío atómico hacia la próxima década, buscando garantizar la seguridad nacional frente a Pyongyang sin depender de la ayuda de socios internacionales",
-   "fecha": "2026-12-27T12:37:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/nino-deja-300-muertos-sudamerica-aludes-crecidas_1798374980",
-   "titulo": "El Niño deja más de 300 muertos en Sudamérica tras aludes y crecidas",
-   "resumen": "Los deslizamientos en Perú y Ecuador elevaron el saldo fatal al cierre de diciembre. Paraguay declaró catástrofe climática por 120 días, mientras miles de familias en la región enfrentan inundaciones, daños viales y pérdidas aún sin cifra consolidada",
-   "fecha": "2026-12-27T12:36:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/israel-lanzo-una-nueva-oleada-de-bombardeos-contra-hezbollah-un-dia-despues-de-abatir-al-jefe-militar-del-grupo-terrorista/",
-   "titulo": "Israel lanzó una nueva oleada de bombardeos contra Hezbollah un día después de abatir al jefe militar del grupo terrorista",
-   "resumen": "Las FDI informaron que desmantelaron una instalación de almacenamiento de armas y un sitio utilizado previamente por la organización extremista libanesa para la producción de armamento",
-   "fecha": "2026-12-27T12:35:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/abandono-y-fraude-en-massachusetts-acusan-a-una-pareja-de-dejar-morir-a-una-anciana-de-99-anos-mientras-cobraba-a-medicaid-horas-que-nunca-presto/",
-   "titulo": "Abandono y fraude en Massachusetts: acusan a una pareja de dejar morir a una anciana de 99 años mientras cobraba a Medicaid horas que nunca prestó",
-   "resumen": "Según la fiscalía estatal, la mujer se fracturó la cadera y no recibió atención médica; las planillas de horas incluían días posteriores a su muerte",
-   "fecha": "2026-12-27T12:30:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/cuba-bajo-presi%C3%B3n-por-posible-intervenci%C3%B3n-de-estados-unidos",
-   "titulo": "Cuba bajo presión por posible intervención de Estados Unidos",
-   "resumen": "¿Estados Unidos invadirá Cuba? ¿Las Fuerzas Armadas de Cuba están preparadas para resistir una operación de guerra de la primera potencia del mundo? ¿Si hay una operación militar coincidirá con el aniversario 68 de la llegada al poder en Cuba de Fidel Castro el primero de enero de 1959? El jueves el presidente de Estados Unidos Donald Trump le dijo a la cadena de televisión NBC que no sabía si esa operación (la intervención militar) es necesaria…",
-   "fecha": "2026-12-27T12:18:42+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/condenaron-a-30-meses-de-prision-a-un-empresario-de-georgia-por-estafar-a-un-anciano-con-una-falsa-herencia/",
-   "titulo": "Condenaron a 30 meses de prisión a un empresario de Georgia por estafar a un anciano con una falsa herencia",
-   "resumen": "Un tribunal federal de Nueva York impuso además una devolución de USD 2 millones a la sucesión del hombre de 80 años, fallecido antes de conocerse la resolución judicial",
-   "fecha": "2026-12-27T12:18:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/el-papa-pide-paz-y-serenidad-para-todas-las-familias-del-mundo",
-   "titulo": "El Papa pide paz y serenidad para todas las familias del mundo",
-   "resumen": "EUROPA PRESS El Papa León XIV ha dedicado este domingo, festividad de la Sagrada Familia, \"un pensamiento especial a las familias y a todas las familias del mundo\" para que \"pueda reinar la paz y la serenidad en estos días de fiesta y siempre\", tras el rezo del Ángelus. \"Nuestras casas son un lugar privilegiado de la presencia de Dios, en el que Jesús vuelve a nacer cada día\", ha expresado el Pontífice durante la catequesis previa al rezo del…",
-   "fecha": "2026-12-27T12:04:14+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/putin-dijo-que-hay-cierta-quimica-en-la-relacion-con-trump-confio-en-el-y-espero-que-el-tambien-confie-en-mi/",
-   "titulo": "Putin dijo que hay “cierta química” en la relación con Trump: “Confío en él y espero que él también confíe en mí”",
-   "resumen": "El líder ruso expresó confianza en que ese vínculo dé resultados concretos para terminar la guerra en Ucrania. El sábado Volodimir Zelensky había acusado al jefe del Kremlin de sabotear los esfuerzos diplomáticos tras la nueva ola de ataques de Moscú",
-   "fecha": "2026-12-27T11:53:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/nino-provoca-decenas-muertos-latinoamerica-medio-festividades-fin-ano_1798372391",
-   "titulo": "El Niño provoca decenas de muertos en Latinoamérica en medio de las festividades de fin de año",
-   "resumen": "",
-   "fecha": "2026-12-27T11:53:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/entretenimiento/2026/12/27/olivia-rodrigo-tuvo-el-album-con-mas-semanas-en-el-primer-puesto-de-estados-unidos-en-2026/",
-   "titulo": "Olivia Rodrigo tuvo el álbum con más semanas en el primer puesto de Estados Unidos en 2026",
-   "resumen": "La cantante superó el récord de su debut, “SOUR”, y su disco encabezó listas en más de 20 países",
-   "fecha": "2026-12-27T11:52:33+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/los-serbios-votan-por-su-futuro-presidente-a-la-sombra-de-la-mortal-explosion-en-una-fabrica-y-el-fin-de-la-era-vucic/",
-   "titulo": "Los serbios votan a su futuro presidente: los estudiantes buscan abrir una nueva etapa y dejar atrás la era de Vucic",
-   "resumen": "La elección, con solo tres candidatos presidenciales, la cifra más baja en casi 25 años, llega tras la caída electoral del partido que dominó la política del país durante más de una década y la suspensión de las propagandas por la tragedia de Baric",
-   "fecha": "2026-12-27T11:22:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/una-adolescente-de-16-anos-fue-acusada-de-matar-a-su-padre-la-noche-de-navidad-en-miami-dade/",
-   "titulo": "Una adolescente de 16 años fue acusada de matar a su padre la noche de Navidad en Miami-Dade",
-   "resumen": "La joven fue arrestada tras el ataque realizado con un arma blanca, en el que su madre y una hermana menos sufrieron lesiones y fueron hospitalizadas en condición estable",
-   "fecha": "2026-12-27T11:09:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eju.tv/2026/12/tipuani-no-pierde-la-esperanza-de-hallar-al-pequeno-liam-desaparecido-en-la-riada-de-chima/",
-   "titulo": "Tipuani no pierde la esperanza de hallar al pequeño Liam, desaparecido en la riada de Chima",
-   "resumen": "",
-   "fecha": "2026-12-27T11:00:37+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/ejercito-estadounidense-envia-florida-aviones-cisterna-plena-tension-cuba_1798368813",
-   "titulo": "El ejército estadounidense envía a Florida aviones cisterna en plena tensión con Cuba",
-   "resumen": "Los movimientos aéreos estadounidenses se producen en medio de crecientes especulaciones sobre una posible operación estadounidense en la isla, que lleva décadas sometida a un embargo y se enfrenta a una grave crisis económica y energética.",
-   "fecha": "2026-12-27T10:53:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/atrapan-a-una-mujer-con-camara-oculta-y-auricular-en-su-examen-de-manejo-en-miami-beach-es-el-segundo-caso-en-menos-de-dos-semanas/",
-   "titulo": "Atrapan a una mujer con cámara oculta y auricular en su examen de manejo en Miami Beach: es el segundo caso en menos de dos semanas",
-   "resumen": "Pagó USD 700 a una escuela que le aseguró que los aparatos eran legales, mientras el recaudador del condado promete ir tras quienes lucran con el esquema",
-   "fecha": "2026-12-27T10:53:06+00:00",
-   "medio": "Infobae"
   }
  ]
 }
