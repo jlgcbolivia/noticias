@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:47:59.359134+00:00",
+ "actualizado": "2026-12-29T01:54:24.560697+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,171 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 2,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/surtidores-del-eje-central-con-filas-por-gasolina-conductores-se-quejan-por-la-espera-GI25783072",
+   "titulo": "Surtidores del eje central con filas por gasolina; conductores se quejan por la espera",
+   "resumen": "Desde la petrolera estatal advierten dos factores: la especulación que se da en redes sociales en torno a un supuesto incremento del precio y el incremento d...",
+   "fecha": "2026-12-29T01:54:24.560697+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/en-medio-de-filas-en-surtidores-gobierno-descarta-incremento-del-precio-de-la-gasolina-EI25785809",
+   "titulo": "En medio de filas en surtidores, Gobierno descarta incremento del precio de la gasolina",
+   "resumen": "Según datos oficiales, el combustible se sigue comercializando en el país a Bs 6,96 el litro y el Ministerio de Hidrocarburos resaltó que no hay autorización...",
+   "fecha": "2026-12-29T01:54:24.560697+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/defensa-civil-confirma-tres-fallecidos-por-ola-de-calor-en-tarija-CI25786523",
+   "titulo": "Defensa Civil confirma tres fallecidos por ola de calor en Tarija",
+   "resumen": "Según el informe del Viceministerio de Defensa Civil, tres son las personas que fallecieron por la ola de calor, todas en el municipio de Villamontes, en Tar...",
+   "fecha": "2026-12-29T01:54:24.560697+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/vehiculos-de-sebastian-marset-y-hasta-una-avioneta-fueron-subastados-en-santa-cruz-OI25787876",
+   "titulo": "Vehículos de Sebastián Marset y hasta una avioneta fueron subastados en Santa Cruz",
+   "resumen": "Este 2026 es el primer año en que se realiza la subasta de avionetas. Uno de los vehículos subastados es un BMW que estuvo en poder de una alta autoridad jud...",
+   "fecha": "2026-12-29T01:54:24.560697+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/revelan-que-la-mujer-que-murio-quemada-por-su-pareja-estaba-embarazada-PI25786854",
+   "titulo": "Revelan que la mujer que murió quemada por su pareja estaba embarazada",
+   "resumen": "La víctima tenía el 80% del cuerpo quemado y falleció tras permanecer internada. El acusado cumple detención preventiva en San Pedro por feminicidio en grado...",
+   "fecha": "2026-12-29T01:54:24.560697+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tras-liberacion-de-mujer-secuestrada-en-montero-policia-avanza-en-identificacion-de-los-autores-EI25787829",
+   "titulo": "Tras liberación de mujer secuestrada en Montero, Policía avanza en identificación de los autores",
+   "resumen": "La mujer fue privada de libertad por sujetos que descendieron de un vehículo de manera violenta para llevársela con rumbo desconocido",
+   "fecha": "2026-12-29T01:54:24.560697+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/vicepresidenta-argentina-critica-relaciones-con-eeuu-no-creo-en-las-alianzas-serviles-NI25788104",
+   "titulo": "Vicepresidenta argentina critica relaciones con EEUU: “No creo en las alianzas serviles”",
+   "resumen": "“Las alianzas que haga Argentina las tiene que hacer con consciencia de sus propios recursos. No creo en las alianzas serviles”, indicó la vicepresidenta arg...",
+   "fecha": "2026-12-29T01:54:24.560697+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/la-sip-advierte-sobre-riesgos-de-censura-tras-decision-judicial-contra-tres-medios-de-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=la-sip-advierte-sobre-riesgos-de-censura-tras-decision-judicial-contra-tres-medios-de-bolivia",
+   "titulo": "La SIP advierte sobre riesgos de censura tras decisión judicial contra tres medios de Bolivia",
+   "resumen": "La Sociedad Interamericana de Prensa (SIP) expresó su preocupación por los riesgos de censura que plantea un reciente fallo judicial en contra de tres medios de comunicación en Bolivia. La… The post La SIP advierte sobre riesgos de censura tras decisión judicial contra tres medios de Bolivia first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-29T01:53:28+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/decomisan-265-kilos-pollo-mal-estado-paz_1798507332",
+   "titulo": "Decomisan más de 265 kilos de pollo en mal estado en La Paz",
+   "resumen": "El operativo se desplegó en tiendas y puestos de venta instalados en las calles Mariano Baptista, Incachaca y Munaypata",
+   "fecha": "2026-12-29T01:22:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/despliegan-puente-aereo-llevar-alimentos-comunidades-incomunicadas-norte-paz_1798507110",
+   "titulo": "Despliegan puente aéreo para llevar alimentos a comunidades incomunicadas del norte de La Paz",
+   "resumen": "El helicóptero FAB-003 arribó aproximadamente a las 14.50 de este lunes a la población de Ocara, donde realizó el reabastecimiento de combustible para continuar con las operaciones de transporte de víveres hacia las comunidades afectadas",
+   "fecha": "2026-12-29T01:18:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/senador-democrata-pide-rubio-comparecer-congreso-explicar-ataque-cuba_1798506817",
+   "titulo": "Senador demócrata pide a Rubio comparecer ante el Congreso para explicar el ataque a Cuba",
+   "resumen": "En una carta dirigida a Rubio, Coons señaló que el comité necesita conocer \"qué motivó la decisión de lanzar un ataque contra Cuba y cuál es el plan del Gobierno para evitar una mayor escalada\"",
+   "fecha": "2026-12-29T01:13:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/aerolineas-suspenden-vuelos-cuba-restricciones-aereas-ataque-eeuu_1798506576",
+   "titulo": "Las aerolíneas suspenden vuelos a Cuba por las restricciones aéreas tras el ataque de EEUU",
+   "resumen": "La Administración Federal de Aviación de Estados Unidos (FAA, por sus siglas en inglés) restringió hasta la tarde de este lunes los vuelos en el espacio aéreo cubano por los riesgos derivados de la ofensiva militar. Además, prorrogó hasta el martes la prohibición de que sus aerolíneas sobrevuelen la isla",
+   "fecha": "2026-12-29T01:09:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/argentina-detecta-aguas-atlantico-jurisdiccion-pesquero-ruso_1798506439",
+   "titulo": "Argentina detecta en aguas del Atlántico bajo su jurisdicción a un pesquero ruso",
+   "resumen": "La Prefectura de Argentina informó -en un comunicado- que identificó a un buque pesquero con bandera de la Federación de Rusia",
+   "fecha": "2026-12-29T01:07:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/desastres-climaticos-caros-le-cuestan-mundo-136-000-millones-dolares-2026_1798505463",
+   "titulo": "Los desastres climáticos más caros le cuestan al mundo 136.000 millones de dólares en 2026",
+   "resumen": "El estudio, elaborado a partir de datos de la correduría de seguros Aon, identifica los fenómenos meteorológicos influidos por el cambio climático \"con mayores daños directos a activos físicos del planeta\", aquellos que provocaron pérdidas valoradas en más de 2.500 millones de dólares, explica la ONG en nota de prensa",
+   "fecha": "2026-12-29T00:51:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/cuatro-cazas-bombas-pequenas-mal-tiempo-asi-fue-meticuloso-ataque-eeuu-cuba_1798505066",
+   "titulo": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el \"meticuloso\" ataque de EEUU a Cuba",
+   "resumen": "Durante una rueda de prensa -junto al mandatario Donald Trump- sobre la breve ofensiva que dejó un herido, según la isla, Caine reveló los detalles de la operación militar, la primera de Washington contra suelo cubano desde el fracasado desembarco de Bahía de Cochinos, en abril de 1961",
+   "fecha": "2026-12-29T00:44:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/oruro-mazamorra-provoca-accidente-flota-ruta-huanuni_1798504570",
+   "titulo": "Oruro: mazamorra provoca accidente de una flota en la ruta Huanuni",
+   "resumen": "El conductor, de 48 años, fue sometido a una prueba de alcoholemia, que dio resultado negativo. En el motorizado viajaban 20 pasajeros, quienes resultaron ilesos tras el accidente",
+   "fecha": "2026-12-29T00:36:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/moises-paniagua-duda-sudamericano-sub-20-negativa-wydad_1798504195",
+   "titulo": "Moisés Paniagua, en duda para el Sudamericano Sub-20 por negativa del Wydad",
+   "resumen": "El club marroquí no tiene intención de liberar al atacante boliviano para que se sume a la selección boliviana. Su representante, Silvio Fontana, aseguró que esperan tener un panorama definido hasta el 7 de enero.",
+   "fecha": "2026-12-29T00:29:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/bolivia-llama-al-di%C3%A1logo-y-la-diplomacia-ante-los-recientes-acontecimientos-en-cuba",
+   "titulo": "Bolivia llama al diálogo y la diplomacia ante los recientes acontecimientos en Cuba",
+   "resumen": "Bolivia llamó a privilegiar el diálogo y la diplomacia ante los recientes acontecimientos en Cuba, y pidió evitar una escalada de tensiones que pueda comprometer la paz y la estabilidad regional. \"Bolivia, en su condición de Estado pacifista (...) exhorta a privilegiar el diálogo y la diplomacia como instrumentos para la solución pacífica de las controversias\", señala el comunicado difundido este lunes por el Ministerio de Relaciones Exteriores.…",
+   "fecha": "2026-12-29T00:24:25+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-critico-a-macron-por-cuestionar-el-ataque-a-cuba-y-le-pidio-que-se-ocupe-de-la-crisis-politica-en-francia/",
+   "titulo": "Trump criticó a Macron por cuestionar el ataque a Cuba y le pidió que se ocupe de la crisis política en Francia",
+   "resumen": "El mandatario estadounidense defendió la operación militar como una acción vinculada con la seguridad nacional de Washington y reivindicó el respaldo de la comunidad cubanoamericana",
+   "fecha": "2026-12-29T00:12:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/policia-refuerza-seguridad-cierra-accesos-embajada-eeuu-paz-protestas-cuba_1798502859",
+   "titulo": "Policía refuerza la seguridad y cierra accesos a la Embajada de EEUU en La Paz ante protestas por Cuba",
+   "resumen": "El despliegue policial se produjo mientras alrededor de un centenar de personas participaba en un mitin de protesta frente a la embajada estadounidense",
+   "fecha": "2026-12-29T00:07:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/antologia-recorre-dos-siglos-periodismo-pensamiento-comunicacional-bolivia_1798502826",
+   "titulo": "Una antología recorre dos siglos de periodismo y pensamiento comunicacional en Bolivia",
+   "resumen": "La publicación recupera escritos fundamentales de periodistas, historiadores e investigadores y llega hasta los desafíos actuales de la comunicación, las nuevas tecnologías y la desinformación",
+   "fecha": "2026-12-29T00:07:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/rechazaron-billete-serie-b-bcb-habilita-linea-telefonica-reportarlo_1798502474",
+   "titulo": "¿Rechazaron tu billete de la Serie B? BCB habilita línea telefónica para reportarlo",
+   "resumen": "A través de una publicación en sus redes sociales, el BCB invitó a la población a dar a conocer estos hechos y señalar el lugar donde ocurrieron, con el objetivo de promover la circulación de los billetes, que están en plena circulación desde el 9 de diciembre",
+   "fecha": "2026-12-29T00:01:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/mbappe-elegido-mejor-futbolista-2026-gala-homenajeo-cristiano-ronaldo_1798502387",
+   "titulo": "Mbappé, elegido mejor futbolista de 2026 en una gala que también homenajeó a Cristiano Ronaldo",
+   "resumen": "El francés se quedó con el máximo galardón de los Globe Soccer Awards, mientras que el portugués recibió una distinción especial por sus 992 goles como profesional.",
+   "fecha": "2026-12-28T23:59:49+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/tension-en-la-embajada-de-eeuu-activistas-con-banderas-cubanas-protestan-y-se-registra-amague-de-enfrentamiento-HI25785165",
    "titulo": "Tensión en la Embajada de EEUU: Activistas con banderas cubanas protestan y se registra amague de enfrentamiento",
@@ -57,6 +218,20 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/amdecruz-solidariza-camiri-comarapa-pide-apoyo-poblacion-crucena-recuperacion_1798501530",
+   "titulo": "Amdecruz se solidariza con Camiri y Comarapa y pide apoyo a la población cruceña para su recuperación",
+   "resumen": "La institución coadyuva, además, en las gestiones necesarias de articulación con las instancias departamentales y nacionales",
+   "fecha": "2026-12-28T23:45:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/policia-decomisa-seis-antenas-starlink-palmasola_1798501326",
+   "titulo": "Policía decomisa seis antenas Starlink en Palmasola",
+   "resumen": "El gobernador de Palmasola, el coronel Víctor Ponce, dijo a los medios que las antenas fueron detectadas mediante un \"trabajo de inteligencia\", tras denuncias de los medios sobre \"estafas virtuales\" que presuntamente involucran a personas recluidas en esa cárcel",
+   "fecha": "2026-12-28T23:42:06+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/28/california-se-prepara-para-semanas-de-tormentas-por-el-nino-riesgo-de-inundaciones-y-hasta-3-metros-de-nieve/",
    "titulo": "California se prepara para semanas de tormentas por El Niño: riesgo de inundaciones y hasta 3 metros de nieve",
    "resumen": "Este fenómeno amenaza con lluvias intensas sobre San Francisco, deslizamientos montañosos, vientos fuertes, cortes eléctricos, nevadas excepcionales en amplias zonas durante el Año Nuevo",
@@ -69,6 +244,13 @@
    "resumen": "En entrevista con Última Jugada de DIEZ, el joven futbolista se refirió a su conflictiva salida del conjunto albiverde y expresó sus expectativas de cara a la temporada 2027 con Aurora.",
    "fecha": "2026-12-28T23:37:05+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261228/blanco-asegura-que-gobierno-no-proyecta-encarecer-gasolina",
+   "titulo": "Blanco asegura que el Gobierno no proyecta encarecer la gasolina",
+   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, pidió tranquilidad a la población ante los rumores difundidos en redes sociales sobre una supuesta eliminación de la subvención a la gasolina a partir de enero de 2027 y aseguró que el Gobierno no tiene previsto incrementar el precio de este combustible ni ha abordado el asunto en las reuniones de gabinete. “No tenemos planeado tocar el precio de la gasolina”, afirmó la autoridad en el programa La…",
+   "fecha": "2026-12-28T23:13:33+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/bolivia-fija-postura-cuba-pide-paz-dialogo-respeto-derecho-internacional_1798498755",
@@ -176,6 +358,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/santa-cruz-tendra-carcel-nueva-mas-policias-otras-mejoras-seguridad",
+   "titulo": "Santa Cruz tendrá cárcel nueva, más policías y otras mejoras de seguridad",
+   "resumen": "El Gobierno y autoridades departamentales, judiciales, policiales y militares, además de líderes cívicos de Santa Cruz establecieron cinco líneas de trabajo para combatir el crimen organizado y reforzar la seguridad ciudadana en ese departamento, entre ellas la construcción de un nuevo centro penitenciario, modificaciones a la normativa penal y el fortalecimiento de la vigilancia fronteriza.",
+   "fecha": "2026-12-28T22:33:14+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/restablecen-transitabilidad-carretera-nueva-cochabamba-santa-cruz-valles-crucenos_1798496503",
    "titulo": "Restablecen la transitabilidad en la carretera nueva Cochabamba – Santa Cruz y los valles cruceños",
    "resumen": "La ABC todavía opera en varios puntos de la carretera realizando la limpieza y despeje de vías. Piden a los transportistas conducir con precaución.",
@@ -267,6 +456,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/jueces-fiscales-policias-mas-denunciados-defensoria",
+   "titulo": "Jueces, fiscales y policías, los más denunciados en la Defensoría",
+   "resumen": "El Órgano Judicial, el Ministerio Público y la Policía Boliviana encabezan la lista de instituciones con más denuncias interpuestas en su contra en la Defensoría del Pueblo, durante 2026, según el informe preliminar de cierre de gestión presentado por el defensor Pedro Callisaya. \"El Órgano Judicial, el Ministerio Público, la Policía Boliviana y el Régimen Penitenciario son las instituciones más denunciadas\" este año que termina, afirmó…",
+   "fecha": "2026-12-28T21:36:31+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/despues-tragedia-camiri-aun-hay-amenaza-nuevos-desbordes-deslizamientos_1798493647",
    "titulo": "Después de la tragedia en Camiri, aún hay amenaza de nuevos desbordes y deslizamientos",
    "resumen": "Autoridades de Camiri trabajan en la evacuación y reubicación de las familias vecinas a la vivienda que se derrumbó. Instaron a los dragueros y personas que viven cerca a las riberas de los ríos, salir y trasladar sus pertenencias a otro lugar",
@@ -286,6 +482,13 @@
    "resumen": "La Sociedad Interamericana de Prensa (SIP) advirtió sobre los riesgos de censura en Bolivia que plantea el fallo judicial contra Agencia de Noticias Fides (ANF), Correo del Sur y Brújula Digital, al considerar que las restricciones impuestas pueden inhibir el trabajo periodístico y limitar la difusión de información de interés público. \"Este tipo de decisiones puede exceder los límites de una controversia sobre derechos individuales y…",
    "fecha": "2026-12-28T21:28:09+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261228/anh-supervisa-reparacion-del-gasoducto-carrasco-cochabamba-sillar",
+   "titulo": "ANH supervisa la reparación del gasoducto Carrasco-Cochabamba en El Sillar",
+   "resumen": "La Agencia Nacional de Hidrocarburos (ANH), informó a través de sus redes sociales que, en su calidad de Ente Regulador, realiza el seguimiento a las labores ejecutadas por YPFB Transporte S.A., con el propósito de verificar las condiciones para la normalización operativa del gasoducto Carrasco- Cochabamba en el sector de El Sillar, Barros Negros. YPFB Transporte S.A.",
+   "fecha": "2026-12-28T21:21:44+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/consejo-seguridad-onu-celebrara-este-martes-sesion-ataques-eeuu-cuba_1798492889",
@@ -321,6 +524,13 @@
    "resumen": "El proceso investiga el presunto manejo irregular de Bs 190 millones provenientes de créditos municipales, destinados a 17 proyectos de infraestructura, algunos de los cuales no habrían sido ejecutados",
    "fecha": "2026-12-28T21:06:26+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/que-eeuu-ataco-cuba-ahora-otras-3-preguntas-clave",
+   "titulo": "Por qué EEUU atacó a Cuba ahora y otras 3 preguntas clave",
+   "resumen": "Casi un año después de la sorpresiva y hasta entonces inédita operación militar contra Venezuela, Estados Unidos ha lanzado una serie de ataques contra Cuba. El presidente Donald Trump ha asegurado que, a primera hora de este lunes, su ejército llevó a cabo un \"ataque de precisión\" contra la isla caribeña, en el que fueron destruidos una instalación militar y un astillero naval situados en el puerto de La Habana. El secretario de Defensa, Pete…",
+   "fecha": "2026-12-28T21:03:49+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/bbc/dicen-expertos-drones-cuba-trump-considera-amenaza-cual-capacidad-militar-isla_1798491745",
@@ -785,6 +995,13 @@
    "medio": "ABI"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/aplauden-otros-rechazan-asi-reaccionan-presidentes-region-ataque-cuba",
+   "titulo": "Unos lo “aplauden” y otros lo rechazan, así reaccionan los presidentes de la región tras el ataque a Cuba",
+   "resumen": "Tras el ataque de Estados Unidos contra Cuba, ocurrido la madrugada de este lunes, varios presidentes y gobiernos de América Latina se pronunciaron sobre la acción militar. Mientras algunos “aplaudieron” el accionar del gobierno de Donald Trump, otros condenaron la intervención y exigieron respeto a la soberanía de la isla. Uno de los respaldos más contundentes fue el del presidente de Colombia, Abelardo De La Espriella, quien manifestó su apoyo…",
+   "fecha": "2026-12-28T18:40:00+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://abi.bo/la-abc-restablece-la-transitabilidad-de-las-carreteras-en-santa-cruz-cochabamba-y-la-paz/",
    "titulo": "La ABC restablece la transitabilidad de las carreteras en Santa Cruz, Cochabamba y La Paz",
    "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- La Administradora Boliviana de Carreteras (ABC) restableció la transitabilidad en distintos sectores de las carreteras de Santa Cruz, Cochabamba y La Paz, afectados por derrumbes, deslizamientos y mazamorras provocados por las lluvias. Por instrucción del ministro de Obras Públicas, Mauricio Zamora, la entidad dispuso la atención de […] La entrada La ABC restablece la transitabilidad de las carreteras en…",
@@ -797,6 +1014,13 @@
    "resumen": "El operativo, desarrollado desde comienzos de diciembre bajo estricta confidencialidad, busca resguardar obras del Museo Nacional de Arte, dibujos de Taras Shevchenko y piezas del Museo Khanenko ante los bombardeos que ya han afectado a miles de sitios patrimoniales en el país",
    "fecha": "2026-12-28T18:35:46+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261228/operativo-sorpresa-palmasola-permite-decomisar-seis-antenas",
+   "titulo": "Operativo sorpresa en Palmasola permite decomisar seis antenas clandestinas de Starlink",
+   "resumen": "Seis antenas de internet satelital Starlink fueron encontradas en el penal de Palmasola, en Santa Cruz, durante un operativo de rastrillaje e inteligencia. Los dispositivos estaban conectados en el techo del pabellón seis del PC-4 y fueron decomisados por las autoridades penitenciarias. El gobernador del penal de Palmasola, Víctor Ponce, informó que el hallazgo fue resultado de un trabajo de inteligencia realizado al interior del recinto…",
+   "fecha": "2026-12-28T18:27:13+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://abi.bo/la-biblioteca-del-bicentenario-publica-una-antologia-con-43-textos-sobre-la-historia-del-periodismo-y-la-comunicacion-en-bolivia/",
@@ -3289,230 +3513,6 @@
    "resumen": "En Cochabamba, la caída de una mazamorra en el sector de El Sillar, a la altura del puente Antahuanca, interrumpió la circulación vehicular en la carretera nueva que conecta con Santa Cruz.",
    "fecha": "2026-12-27T16:04:51+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/una-nueva-ley-exige-respiradores-especializados-para-los-bomberos-forestales-tras-decadas-de-exposicion-sin-limites-legales-al-humo-cancerigeno/",
-   "titulo": "Una nueva ley exige respiradores especializados para los bomberos forestales: tras décadas de exposición sin límites legales al humo cancerígeno",
-   "resumen": "La legislación bipartidista incluye a los contratistas indocumentados y fija un plazo de un año para establecer los primeros estándares federales de salud en la línea de fuego",
-   "fecha": "2026-12-27T16:00:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/un-repartidor-de-21-anos-fue-baleado-en-un-aparente-intento-de-robo-en-manhattan/",
-   "titulo": "Un repartidor de 21 años fue baleado en un aparente intento de robo en Manhattan",
-   "resumen": "La víctima, que entregaba productos para una juguería de Hudson Heights, fue atacada en el abdomen por dos hombres el sábado y permanece hospitalizada en estado estable",
-   "fecha": "2026-12-27T15:59:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/derrumbes-sillar-cortan-carretera-cochabamba-danta-cruz/202612271158431001085.html",
-   "titulo": "Derrumbes en El Sillar cortan la carretera Cochabamba – Santa Cruz",
-   "resumen": "Las autoridades recomiendan a transportistas, pasajeros y usuarios de la vía tomar previsiones, evitar aproximarse al lugar y mantenerse atentos a los comunicados oficiales sobre la rehabilitación del tránsito.",
-   "fecha": "2026-12-27T15:58:43+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/por-que-los-artropodos-prehistoricos-alcanzaron-tamanos-gigantescos-un-estudio-cuestiona-la-teoria-del-oxigeno/",
-   "titulo": "Por qué los artrópodos prehistóricos alcanzaron tamaños gigantescos: un estudio cuestiona la teoría del oxígeno",
-   "resumen": "El análisis de icnofósiles indica que la fauna de esa era estaba dominada por especies pequeñas, cuyas marcas conservadas permiten reconstruir con mayor precisión sus hábitats y comportamientos en distintos ambientes",
-   "fecha": "2026-12-27T15:57:43+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/poblaciones-larecaja-estan-aisladas-deslizamientos-mazamorras_1798386978",
-   "titulo": "Poblaciones de Larecaja están aisladas por deslizamientos y mazamorras",
-   "resumen": "La Gobernación de La Paz declaró “estado de desastre” por la magnitud de las afectaciones provocadas por el fenómeno del Súper Niño que golpea a tres provincias del norte de La Paz",
-   "fecha": "2026-12-27T15:56:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/impacto-aves-obliga-boa-suspender-ajustar-vuelos_1798386820",
-   "titulo": "Impacto de aves obliga a BoA a suspender y ajustar sus vuelos",
-   "resumen": "El vuelo OB600 cubría la ruta Cochabamba-La Paz. La aerolínea informó que no hubo pasajeros ni tripulantes afectados y que la aeronave será sometida a inspecciones técnicas",
-   "fecha": "2026-12-27T15:53:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/paraguay-refuerza-diques-vertedero-evitar-contaminacion-rio-crecido-nino_1798386656",
-   "titulo": "Paraguay refuerza diques de vertedero para evitar contaminación de río crecido por El Niño",
-   "resumen": "Los trabajos se centraban en elevar el muro que protege la laguna de lixiviados, un líquido oscuro y de olor fuerte que resulta de la basura en descomposición, y que podría provocar contaminar el río si llegara a filtrarse.",
-   "fecha": "2026-12-27T15:51:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/chuquisaca-riada-en-las-carreras-deja-un-adulto-fallecido-y-un-nino-desaparecido-BE25749293",
-   "titulo": "Chuquisaca: Riada en Las Carreras deja un adulto fallecido y un niño desaparecido",
-   "resumen": "Las lluvias intensas tras una prolongada sequía provocaron una crecida súbita la tarde del sábado en la región de los Cintis, Chuquisaca. Equipos de rescate ...",
-   "fecha": "2026-12-27T15:40:44.086260+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/atencion-mamas-conoce-el-nuevo-punto-de-distribucion-de-subsidio-y-las-agencias-que-cierran-en-santa-cruz-NE25749631",
-   "titulo": "¡Atención, mamás! Conoce el nuevo punto de distribución de subsidio y las agencias que cierran en Santa Cruz",
-   "resumen": "Desde este lunes 28 de diciembre entra en funcionamiento un nuevo punto frente al Mercado Nuevo Los Pozos",
-   "fecha": "2026-12-27T15:40:44.086260+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/embajada-de-eeuu-en-bolivia-este-ano-nuestros-dos-paises-fortalecieron-su-amistad-y-su-cooperacion-GC25725003",
-   "titulo": "Embajada de EEUU en Bolivia: “Este año, nuestros dos países fortalecieron su amistad y su cooperación”",
-   "resumen": "La encargada de Negocios de la Embajada de Estados Unidos, Amanda Porter, envió un saludo navideño al pueblo boliviano. “Feliz Navidad y felices fiestas, Bol...",
-   "fecha": "2026-12-27T15:40:44.086260+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/tendencias/viral/20261227/pedazo-cielo-ojos-nina-totora",
-   "titulo": "Un pedazo de cielo en los ojos de una niña de Totora",
-   "resumen": "En Totora, el reparto de regalos navideños tiene una escena que se repite cada año: largas filas de madres con sus aguayos, niños inquietos que esperan un juguete y autoridades que cumplen con el protocolo de diciembre. Pero esta vez, entre la gente, algo rompió por unos instantes la rutina. No fue un discurso ni un gesto de las autoridades. Fue la mirada de una pequeña. Una mujer sostenía en brazos a su bebé, vestida con un conjunto rosado y un…",
-   "fecha": "2026-12-27T15:40:26+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/la-verde-ya-tiene-sus-elegidos-para-encarar-el-sudamericano-sub-20/",
-   "titulo": "La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– La selección boliviana masculina Sub-20 tiene definida la nómina de futbolistas con los que comenzará su preparación para el Campeonato Sudamericano de la categoría, que se disputará en Colombia del 22 de enero al 7 de febrero de 2027, informó este domingo la Federación Boliviana de Fútbol […] La entrada La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20 se publicó primero en ABI .",
-   "fecha": "2026-12-27T15:27:12+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/searpi-reporta-rebalses-rios-comarapa-negros-mantiene-alerta-crecidas-yapacani-camiri_1798385156",
-   "titulo": "Searpi reporta rebalses de ríos en Comarapa y Los Negros y mantiene alerta por crecidas en Yapacaní y Camiri",
-   "resumen": "Comarapa, Camiri y municipios de la provincia Ichilo registraron lluvias intensas. El director de Searpi advierte que las precipitaciones continuarán y pide mantener precauciones",
-   "fecha": "2026-12-27T15:25:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/el-noreste-estadounidense-se-enfrenta-a-fuertes-lluvias-y-zonas-con-nevadas-tras-la-tormenta-navidena/",
-   "titulo": "El noreste estadounidense se enfrenta a fuertes lluvias y zonas con nevadas tras la tormenta navideña",
-   "resumen": "Las intensas precipitaciones invernales y vientos de 90 kilómetros por hora amenazan con desatar severas demoras en aeropuertos clave de la región atlántica, obligando a las autoridades a sumar precauciones",
-   "fecha": "2026-12-27T15:24:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/ucrania-ataco-una-fabrica-rusa-con-un-misil-balistico-de-produccion-nacional-habra-mas/",
-   "titulo": "Ucrania atacó una fábrica rusa con un misil balístico de producción nacional: \"¡Habrá más!\"",
-   "resumen": "La planta Elektrodetal, que fabrica piezas para los misiles Iskander-K y Kinzhal, fue atacada con el proyectil FP-7 en una operación coordinada. Zelensky la describió como un hito en la historia militar del país",
-   "fecha": "2026-12-27T15:18:59+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/fuerte-riada-devasta-rio-grande-arrasa-viviendas-cultivos_1798384540",
-   "titulo": "Fuerte riada devasta Río Grande y arrasa con viviendas y cultivos",
-   "resumen": "Los pobladores reportan que muchas familias se quedaron solo con la ropa que llevan puesta. Hay miedo y desesperación",
-   "fecha": "2026-12-27T15:15:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/puede-trump-ordenar-ataque-cuba-autorizacion-congreso_1798384422",
-   "titulo": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
-   "resumen": "El Artículo 1 de la Constitución estadounidense establece que solo el Congreso tiene la facultad de declarar la guerra a otro país, pero el Artículo 2 dota al presidente de amplias atribuciones militares y de política exterior como comandante en jefe de las Fuerzas Armadas.",
-   "fecha": "2026-12-27T15:13:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/aumento-fraudes-digitales-bcb-autoriza-bloqueo-preventivo-instrumentos-pagos/202612271111551001083.html",
-   "titulo": "Ante aumento de fraudes digitales, el BCB autoriza el bloqueo preventivo de instrumentos de pagos",
-   "resumen": "La medida se adopta en un contexto de creciente preocupación por la seguridad de las operaciones financieras electrónicas en Bolivia.",
-   "fecha": "2026-12-27T15:11:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261227/aumento-fraudes-digitales-bcb-autoriza-bloqueo-preventivo-instrumentos",
-   "titulo": "Ante aumento de fraudes digitales, el BCB autoriza el bloqueo preventivo de instrumentos de pagos",
-   "resumen": "El Banco Central de Bolivia (BCB) aprobó, mediante la Resolución de Directorio N.º 174/2026, modificaciones al Reglamento de Servicios de Pago, Instrumentos Electrónicos de Pago, Compensación y Liquidación (el Reglamento), orientadas a fortalecer los mecanismos de prevención y respuesta frente al fraude financiero digital. La medida se adopta en un contexto de creciente preocupación por la seguridad de las operaciones financieras electrónicas en…",
-   "fecha": "2026-12-27T15:10:36+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/deporte/gabriel-ramirez-dirigir%C3%A1-la-selecci%C3%B3n-sub-20",
-   "titulo": "Gabriel Ramirez dirigirá la selección Sub-20",
-   "resumen": "La Federación Boliviana de Fútbol (FBF) publicó este domingo la nómina de 33 futbolistas para el último miniciclo de la Selección Sub-20. El grupo se prepara para el Sudamericano de Colombia, que se juega del 22 de enero al 7 de febrero de 2027. La novedad es que la lista indica como director técnico a Gabriel Ramírez y no a Óscar Villegas, seleccionador de la absoluta. Villegas asumió a mediados de 2024 y dirigía tanto a la Absoluta como a las…",
-   "fecha": "2026-12-27T15:06:56+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/caida-mazamorra-abc-cierra-circulacion-vehicular-doble-via-sillar_1798383895",
-   "titulo": "Por caída de mazamorra, la ABC cierra la circulación vehicular en la doble vía El Sillar",
-   "resumen": "La Administradora Boliviana de Carreteras (ABC) informó que el evento provocó el corte de la circulación vehicular en este tramo, mientras se moviliza maquinaria pesada para realizar los trabajos de limpieza y despejar la plataforma.",
-   "fecha": "2026-12-27T15:05:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/loza-sube-gasolina-estariamos-puertas-cerrar-gobernacion/202612271103221001082.html",
-   "titulo": "Loza: “si sube la gasolina estaríamos en puertas de cerrar la Gobernación”",
-   "resumen": "“Aparte del costo del combustible del diésel, peor todavía si sube gasolina, en realidad estaríamos a puertas de cerrar nuestra Gobernación”, dijo Loza en el programa radial de Evo Morales.",
-   "fecha": "2026-12-27T15:03:22+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/ypfb-corporacion-fortalece-la-gestion-ambiental-a-traves-de-los-avances-de-su-subsidiaria-ypfb-andina/",
-   "titulo": "YPFB Corporación fortalece la gestión ambiental a través de los avances de su subsidiaria YPFB Andina",
-   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- YPFB Andina S.A., subsidiaria de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), alcanzó un nivel avanzado de madurez documental en la gestión y el reporte de emisiones de metano, según el informe “Madurez Documental del Reporte Corporativo sobre Metano 2026”, elaborado por el Observatorio de Emisiones de Metano de […] La entrada YPFB Corporación fortalece la gestión ambiental a través de los…",
-   "fecha": "2026-12-27T15:01:28+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/umopar-secuestra-20-paquetes-con-marihuana-y-aprehende-a-una-persona-en-san-matias/",
-   "titulo": "UMOPAR secuestra 20 paquetes con marihuana y aprehende a una persona en San Matías",
-   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- Efectivos de la Unidad Móvil de Patrullaje Rural (UMOPAR) reportaron el secuestro de marihuana y la aprehensión de una persona en el municipio de San Matías, departamento de Santa Cruz. Durante un operativo de control e interdicción al narcotráfico, personal de UMOPAR San Matías, en coordinación con […] La entrada UMOPAR secuestra 20 paquetes con marihuana y aprehende a una persona en San Matías se…",
-   "fecha": "2026-12-27T14:57:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/forestaci%C3%B3n-de-la-cuenca-taqui%C3%B1a-que-brinda-vida-y-seguridad-es-la-propuesta-ganadora",
-   "titulo": "Forestación de la cuenca Taquiña que brinda vida y seguridad, es la propuesta ganadora en Cochabamba",
-   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES “Guardianes del río Taquiña”, así se denominan los activistas, voluntarios y ambientalistas de la iniciativa ciudadana de la Plataforma para la Conservación de las Áreas Protegidas y Ecosistemas Estratégicos en Cochabamba, con el propósito de realizar acciones locales para fortalecer la conservación en el río Taquiña en el municipio Tiquipaya.",
-   "fecha": "2026-12-27T14:55:40+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/tragedia-en-camerun-al-menos-nueve-jovenes-murieron-en-una-estampida-antes-de-un-concierto/",
-   "titulo": "Tragedia en Camerún: al menos 20 muertos en una estampida antes de un concierto",
-   "resumen": "La avalancha ocurrió cuando miles de personas intentaban entrar al Estadio Militar para ver al rapero Tiakola, cuyo espectáculo fue cancelado antes de su salida al escenario, las víctimas tenían entre 15 y 24 años",
-   "fecha": "2026-12-27T14:46:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/decadas-restricciones-iran-anuncia-tramitacion-carnes-conducir-motos-mujeres_1798382585",
-   "titulo": "Tras décadas de restricciones Irán anuncia la tramitación de carnés de conducir motos a mujeres",
-   "resumen": "Entre los requisitos también figuran el cumplimiento de las normas de vestimenta islámica, que cada vez más iraníes desafían desde la muerte de la joven Mahsa Amini, en septiembre de 2022, mientras se encontraba detenida.",
-   "fecha": "2026-12-27T14:43:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/eeuu-moviliza-aviones-militares-cerca-de-cuba-que-advierte-que-no-se-rendira-ante-una-agresion-JE25749101",
-   "titulo": "EEUU moviliza aviones militares cerca de Cuba, que advierte que no se rendirá ante una agresión",
-   "resumen": "Los movimientos de aeronaves se producen en un contexto de crecientes especulaciones sobre una posible operación estadounidense en la isla",
-   "fecha": "2026-12-27T14:42:43.518700+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/gobernacion-despliega-maquinaria-para-limpiar-mazamorras-en-el-tramo-tipuani-chima/",
-   "titulo": "Gobernación despliega maquinaria para limpiar mazamorras en el tramo Tipuani–Chima",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- La Gobernación de La Paz desplegó maquinaria pesada y personal operativo para realizar trabajos de limpieza de mazamorras en el tramo Tipuani–Chima, sector Rinconada, en la provincia Larecaja, afectado por las intensas precipitaciones pluviales. El gobernador de La Paz, Luis Revilla, informó que se movilizaron equipos de […] La entrada Gobernación despliega maquinaria para limpiar mazamorras en el tramo…",
-   "fecha": "2026-12-27T14:37:23+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/monsenor-gualberti-llama-estado-priorizar-familia-politicas-educacion-salud-trabajo-vivienda_1798382200",
-   "titulo": "Monseñor Gualberti llama al Estado a priorizar a la familia con políticas de educación, salud, trabajo y vivienda",
-   "resumen": "El arzobispo emérito de Santa Cruz, monseñor Sergio Gualberti, advirtió que, “si la familia está en peligro, también peligra la sociedad” y recordó que las autoridades tienen la responsabilidad de garantizar condiciones dignas para los hogares.",
-   "fecha": "2026-12-27T14:36:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/tras-caida-de-una-mazamorra-la-abc-cierra-la-circulacion-vehicular-en-la-doble-via-el-sillar/",
-   "titulo": "Tras caída de una mazamorra, la ABC cierra la circulación vehicular en la doble vía El Sillar",
-   "resumen": "Cochabamba, 27 de diciembre de 2026 (ABI).- La Administradora Boliviana de Carreteras (ABC) informó este domingo sobre el cierre de la circulación vehicular en la doble vía El Sillar, de la carretera nueva Cochabamba–Santa Cruz, debido a la caída de una mazamorra que interrumpió el tránsito en el sector del puente Antahuacana. La ABC activó […] La entrada Tras caída de una mazamorra, la ABC cierra la circulación vehicular en la doble vía El…",
-   "fecha": "2026-12-27T14:35:30+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/crecida-rio-comarapa-inunda-viviendas-cultivos-unidad-educativa_1798381991",
-   "titulo": "Crecida del río en Comarapa inunda viviendas, cultivos y una unidad educativa",
-   "resumen": "Las intensas lluvias provocaron el desborde del río y el ingreso de agua y lodo a sectores urbanos y agrícolas",
-   "fecha": "2026-12-27T14:33:11+00:00",
-   "medio": "El Deber"
   }
  ]
 }
