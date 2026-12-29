@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:56:58.423205+00:00",
+ "actualizado": "2026-12-29T15:55:31.748144+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,129 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/lluvias-dejan-20-fallecidos-y-gobierno-dice-que-ya-ejecuto-bs-1178-millones-para-atender-emergencias-y-prevencion-PJ25797899",
+   "titulo": "Lluvias dejan 20 fallecidos y Gobierno dice que ya ejecutó Bs 117,8 millones para atender emergencias y prevención",
+   "resumen": "El ministro de Defensa informó del registro de 89.815 familias damnificadas en 125 municipios de los nueve departamentos",
+   "fecha": "2026-12-29T15:55:31.748144+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/infaltables-estas-son-las-cabalas-para-recibir-el-ano-nuevo-2027-FJ25796146",
+   "titulo": "¡Infaltables! Estas son las cábalas para recibir el Año Nuevo 2027",
+   "resumen": "Las tradicionales cábalas vuelven a cobrar protagonismo, para atraer amor, abundancia, salud y viajes en el nuevo año",
+   "fecha": "2026-12-29T15:55:31.748144+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/la-ciudad-de-nueva-york-inaugurara-janartsnyc-con-mas-de-600-propuestas-escenicas-durante-19-dias-de-enero/",
+   "titulo": "La ciudad de Nueva York inaugurará JanArtsNYC con más de 600 propuestas escénicas durante 19 días de enero",
+   "resumen": "La decimocuarta edición reunirá catorce festivales de teatro, danza, jazz, ópera contemporánea y música internacional entre el 6 y el 24, con actividades en Manhattan y Brooklyn, en salas de gran escala y espacios independientes",
+   "fecha": "2026-12-29T15:48:56+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-colcapirhua-activa-plan-control-operativos-fin-ano/202612291145441001185.html",
+   "titulo": "Alcaldía de Colcapirhua activa plan de control y operativos de fin de año",
+   "resumen": "El Intendente recordó que la Intendencia cuenta con balanzas en sus oficinas para que el consumidor pueda verificar el peso de lo que compra.",
+   "fecha": "2026-12-29T15:45:44+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-teatro-apollo-de-nueva-york-completa-una-restauracion-de-usd-80-millones-y-preve-volver-a-funcionar-en-2027/",
+   "titulo": "El Teatro Apollo de Nueva York completa una restauración de USD 80 millones y prevé volver a funcionar en 2027",
+   "resumen": "La intervención en el histórico recinto de Harlem modernizó el vestíbulo, la sala y los sistemas técnicos, mientras la fecha de reapertura comercial permanece sin definir tras las obras iniciadas en 2025",
+   "fecha": "2026-12-29T15:45:32+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/planeas-viajar-en-2027-estos-son-los-paises-que-eeuu-recomienda-evitar-o-visitar-con-precaucion/",
+   "titulo": "¿Planeas viajar en 2027? Estos son los países que EEUU recomienda evitar o visitar con precaución",
+   "resumen": "El Departamento de Estado utiliza cuatro categorías para clasificar las amenazas en destinos internacionales, desde riesgos bajos hasta situaciones en las que puede estar en peligro la vida de los visitantes",
+   "fecha": "2026-12-29T15:45:22+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-exembajador-victor-manuel-rocha-pierde-la-ciudadania-estadounidense-por-una-orden-judicial-en-miami/",
+   "titulo": "El exembajador Víctor Manuel Rocha pierde la ciudadanía estadounidense por una orden judicial en Miami",
+   "resumen": "La decisión tiene efecto retroactivo al 17 de septiembre de 1978 y elimina los derechos y beneficios obtenidos mediante su naturalización, tras la condena por espionaje para Cuba que recibió en abril de 2024",
+   "fecha": "2026-12-29T15:43:36+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/guterres-pide-proteger-cubanos-consecuencias-escalada-ee-uu_1798558753",
+   "titulo": "Guterres pide proteger a los cubanos de las consecuencias de la escalada con EE.UU.",
+   "resumen": "El secretario general volvió a referirse a la ofensiva de EE.UU. como \"una violación del derecho internacional\" y recordó que la Carta de Naciones Unidas prohíbe \"la amenaza o el uso de la fuerza contra la integridad territorial o la independencia política de cualquier Estado\".",
+   "fecha": "2026-12-29T15:39:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/bolivia-registra-20-fallecidos-cuatro-desaparecidos-medio-emergencias-lluvias-otros-eventos_1798558665",
+   "titulo": "Bolivia registra 20 fallecidos y cuatro desaparecidos en medio de las emergencias por lluvias y otros eventos",
+   "resumen": "El balance de Defensa Civil comprende hechos registrados entre el 21 y el 28 de diciembre. Tres personas continúan desaparecidas en Tipuani y una en Sorata, mientras el Gobierno mantiene operativos de rescate y asistencia en las regiones afectadas.",
+   "fecha": "2026-12-29T15:37:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/alina-fernandez-la-hija-de-fidel-castro-que-no-lleva-su-apellido-como-huyo-de-cuba-y-su-critica-al-regimen-desde-el-exilio-en-miami/",
+   "titulo": "Alina Fernández, la hija de Fidel Castro que no lleva su apellido: cómo huyó de Cuba y su crítica al régimen desde el exilio en Miami",
+   "resumen": "Su historia arranca antes del triunfo de la revolución cubana y tiene más capas de las que cualquiera imaginaría. A los 70 años, tomó posición pública tras los ataques militares estadounidenses contra La Habana",
+   "fecha": "2026-12-29T15:36:36+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/agua-continua-subiendo-nordeste-argentino-hay-25-puertos-nivel-evacuacion_1798558305",
+   "titulo": "El agua continúa subiendo en el nordeste argentino y hay 25 puertos en nivel de evacuación",
+   "resumen": "Las inundaciones asociadas al fenómeno climático de El Niño afectan a las provincias de Corrientes, Formosa, Entre Ríos, Chaco, Santa Fe y Misiones.",
+   "fecha": "2026-12-29T15:31:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ministro-blanco-no-hemos-tocado-gabinete-incremento-precio-gasolina_1798557696",
+   "titulo": "Ministro Blanco: \"No hemos tocado en gabinete el incremento en el precio en la gasolina\"",
+   "resumen": "El titular de Hidrocarburos manifestó que cualquier medida que se tome a una posible quita de la subvención de la gasolina será abordada con los sectores para que ninguno se vea perjudicado.",
+   "fecha": "2026-12-29T15:21:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/cuando-delito-vuelve-tendencia-donde-termina-libertad-expresion-que-rol-juega-educacion/202612291119151001183.html",
+   "titulo": "Cuando el delito se vuelve tendencia, ¿dónde termina la libertad de expresión y qué rol juega la educación?",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} En redes sociales, un contenido puede denunciar la violencia, pero también justificarla, celebrar al agresor o incitar a repetirla. Esa diferencia puede tener consecuencias jurídicas y plantea nuevos desafíos frente a la apología del delito y la formación en Derecho.",
+   "fecha": "2026-12-29T15:19:15+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/cristiano-ronaldo-rinde-kylian-mbappe-tuviera-velocidad-marcaria-2000-goles/202612291116271001181.html",
+   "titulo": "Cristiano Ronaldo se rinde ante Kylian Mbappé: “Si tuviera su velocidad, marcaría 2.000 goles”",
+   "resumen": "La 17ª edición de los Globe Soccer Awards dejó uno de los momentos más virales y emotivos del fútbol mundial en este cierre de año. Cristiano Ronaldo y Kylian Mbappé compartieron escenario por primera vez en una charla pública que combinó elogios...",
+   "fecha": "2026-12-29T15:16:27+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-aeropuerto-de-miami-advierte-de-posibles-interrupciones-en-los-viajes-al-caribe-tras-los-ataques-en-cuba/",
+   "titulo": "El aeropuerto de Miami advierte de posibles interrupciones en los viajes al Caribe tras los ataques en Cuba",
+   "resumen": "La terminal informó que vigila el impacto del cierre del espacio aéreo habanero sobre los itinerarios de vuelo, con retrasos en la entrega de equipaje y mayores esperas para reprogramar reservas de pasajeros afectados",
+   "fecha": "2026-12-29T15:12:25+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/estudiantes-medicina-llevan-investigacion-nutricion-hidratacion-revista-cientifica/202612291103181001179.html",
+   "titulo": "Estudiantes de Medicina llevan su investigación sobre nutrición e hidratación a una revista científica",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'; min-height: 15.0px} La investigación comprendió siete actividades durante siete semanas, con la participación de 20 estudiantes de segundo y tercer semestre de Medicina.",
+   "fecha": "2026-12-29T15:03:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://otrokanal.com/videos/hablemos-del-pais-repris-2/",
+   "titulo": "HABLEMOS DEL PAÍS (REPRÍS)",
+   "resumen": "Costos ocultos en Ascensión de Guarayos y San Andrés (REPRÍS) Otro Kanal - Emisión martes 29 de diciembre, 2026.",
+   "fecha": "2026-12-29T15:02:50+00:00",
+   "medio": "Otro Kanal"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/hija-y-hermana-de-las-victimas-de-doble-crimen-era-pareja-del-prestamista-gota-a-gota-que-los-asesino-HJ25797473",
    "titulo": "Hija y hermana de las víctimas de doble crimen era pareja del prestamista “gota a gota” que los asesinó",
@@ -64,6 +183,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/pais/lluvias-vientos-90-km-h-riadas-senamhi-activa-tres-alertas-naranjas-bolivia_1798555740",
+   "titulo": "Lluvias, vientos de hasta 90 km/h y riadas: Senamhi activa tres alertas naranjas en Bolivia",
+   "resumen": "Sobre los posibles desbordes de ríos, las alertas están vigentes durante los últimos días de diciembre y se extenderán, en el caso de las crecidas, hasta enero de 2027.",
+   "fecha": "2026-12-29T14:49:00+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/de-la-muerte-casi-segura-al-envejecimiento-la-historia-del-estudio-mas-largo-sobre-el-sida-en-el-mundo/",
    "titulo": "De la muerte casi segura al envejecimiento: la historia del estudio más largo sobre el sida en el mundo",
    "resumen": "Miles de muestras biológicas y cuatro décadas de seguimiento a hombres gay en Los Ángeles construyeron los pilares del tratamiento antirretroviral moderno",
@@ -90,6 +216,13 @@
    "resumen": "Las primeras dos víctimas (padre e hijo) fueron abatidas con dos disparos cada uno, mientras que, durante el enfrentamiento entre la policía y el sicario colombiano, las dos víctimas recibieron un disparo certero (cada uno)",
    "fecha": "2026-12-29T14:26:25+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/verdades-convencionales-repris-4/",
+   "titulo": "VERDADES CONVENCIONALES (REPRÍS)",
+   "resumen": "Otro Kanal - Emisión martes 29 de diciembre, 2026.",
+   "fecha": "2026-12-29T14:25:13+00:00",
+   "medio": "Otro Kanal"
   },
   {
    "url": "https://eldeber.com.bo/opinion/cuba-libre_1798554007",
@@ -3379,139 +3512,6 @@
    "titulo": "Cuba: Milei considera una \"obligación moral\" apoyar la liberación del pueblo cubano",
    "resumen": "El despliegue de recursos militares de Estados Unidos en la región hacía temer desde el domingo una intervención que se concretó este lunes. Trump afirmó que su ejército había destruido instalaciones militares en La Habana, así como el astillero naval del puerto de la capital cubana. Reporteros de la AFP escucharon varias explosiones.",
    "fecha": "2026-12-28T09:23:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/analisis-bbc-ataque-ee-uu-cuba-no-tiene-precedentes-momento-algido-guerra-fria_1798449577",
-   "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
-   "resumen": "Tras una escalada de las tensiones entre Cuba y Estados Unidos, y pocos días después de que el presidente estadounidense anunciara que tenía previsto emprender una acción militar contra la isla en las próximas semanas, EE.UU. lanzó un \"ataque de precisión\" contra territorio cubano.",
-   "fecha": "2026-12-28T09:19:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/pete-hegseth-dijo-que-el-ejercito-destruyo-armas-de-la-dictadura-cubana-que-representaban-una-amenaza-para-eeuu/",
-   "titulo": "Pete Hegseth dijo que el Ejército destruyó armas de la dictadura cubana que representaban una amenaza para EEUU",
-   "resumen": "El jefe del Pentágono aseguró que el operativo, ejecutado por cazas F-35, tuvo como blanco drones de ataque aéreo y marítimo",
-   "fecha": "2026-12-28T09:06:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: El Consejo de Seguridad de la ONU convocó a una sesión extraordinaria por la operación de EEUU en La Habana",
-   "resumen": "La reunión fue solicitada por Cuba y respaldada por Rusia y China, que cuestionaron la actuación de Washington. También se pidió una convocatoria de la Asamblea General.",
-   "fecha": "2026-12-28T09:00:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/la-faa-restringe-los-vuelos-en-la-region-aerea-de-la-habana-tras-la-ofensiva-militar/",
-   "titulo": "La FAA restringe vuelos en la región aérea de La Habana tras la ofensiva contra objetivos militares cubanos",
-   "resumen": "El aviso de la autoridad aérea norteamericana cita riesgos para la navegación derivados de actividad militar y contempla excepciones autorizadas y emergencias, sin cerrar todo el espacio cubano",
-   "fecha": "2026-12-28T08:57:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/eeuu-ataca-una-instalaci%C3%B3n-en-cuba-afirma-que-para-eliminar-programa-de-drones-y-misiles",
-   "titulo": "EEUU ataca una instalación en Cuba; afirma que para eliminar programa de drones y misiles",
-   "resumen": "EUROPA PRESS El Ejército de Estados Unidos ha ejecutado este lunes un bombardeo contra una instalación en el puerto de la capital de Cuba, La Habana, según ha confirmado el presidente estadounidense, Donald Trump, que ha resaltado que el ataque ha tenido como objetivo un centro \"militar\" y que ha sido \"totalmente exitoso\". Así, ha señalado que las fuerzas estadounidenses han ejecutado \"un bombardeo de precisión\" para \"eliminar su programa de…",
-   "fecha": "2026-12-28T08:56:31+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/el-mensaje-de-donald-trump-tras-los-ataques-contra-el-regimen-castrista-eeuu-esta-listo-para-ayudar-a-cuba-a-ser-libre/",
-   "titulo": "El mensaje de Donald Trump tras los ataques contra el régimen castrista: “EEUU está listo para ayudar a Cuba a ser libre”",
-   "resumen": "El presidente estadounidense dijo que las Fuerzas Armadas y el Comando Sur atacaron instalaciones vinculadas al programa cubano de drones y misiles ofensivos en el puerto de La Habana",
-   "fecha": "2026-12-28T08:54:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/las-imagenes-que-difundio-estados-unidos-del-armamento-cubano-tras-los-ataques-en-la-habana/",
-   "titulo": "Las imágenes que difundió Estados Unidos del armamento cubano tras los ataques en La Habana",
-   "resumen": "Trump calificó la operación como un “éxito total” y aseguró que todas las armas ofensivas cubanas fueron eliminadas y destruidas",
-   "fecha": "2026-12-28T08:24:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/marco-rubio-defendio-la-operacion-militar-en-cuba-y-acuso-al-regimen-de-amenazar-la-seguridad-nacional-de-estados-unidos/",
-   "titulo": "Marco Rubio defendió la operación militar en Cuba y acusó al régimen de amenazar la seguridad nacional de Estados Unidos",
-   "resumen": "El jefe de la diplomacia sostuvo que la orden presidencial buscó neutralizar capacidades bélicas del régimen y afirmó que la operación de precisión respondió a un riesgo directo para el país",
-   "fecha": "2026-12-28T08:19:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/donald-trump-afirma-ee-uu-lanzo-ataque-precision-cuba_1798443931",
-   "titulo": "Donald Trump afirma que EE.UU. lanzó un \"ataque de precisión\" contra Cuba",
-   "resumen": "\"Hemos destruido las instalaciones militares y el astillero naval del puerto de La Habana\", señaló el presidente estadounidense.",
-   "fecha": "2026-12-28T07:45:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/estados-unidos-lanzo-una-operacion-militar-en-la-habana-contra-objetivos-militares-del-regimen-cubano/",
-   "titulo": "Estados Unidos lanzó una operación en La Habana contra objetivos militares del régimen cubano",
-   "resumen": "El presidente Donald Trump informó por medio de un comunicado que el Ejército y el Comando Sur llevó a cabo un “ataque de precisión” para destruir el programa ofensivo de drones y misiles",
-   "fecha": "2026-12-28T07:23:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/28/eisenkot-ordeno-crear-un-equipo-interministerial-contra-la-violencia-tras-los-disturbios-en-las-protestas-contra-su-gobierno-en-israel/",
-   "titulo": "Eisenkot ordenó crear un equipo interministerial contra la violencia tras los disturbios en las protestas contra su gobierno en Israel",
-   "resumen": "El primer ministro israelí dispuso que el grupo de trabajo quede bajo la dirección del viceprimer ministro Yoram Cohen, según un comunicado de su oficina difundido el domingo por la noche, después de una reunión del Consejo de Seguridad Nacional",
-   "fecha": "2026-12-28T05:46:29+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/28/la-ex-primera-ministra-de-bangladesh-sheikh-hasina-desafia-la-condena-a-muerte-y-prepara-su-regreso-al-pais-tras-el-exilio-en-india/",
-   "titulo": "La ex primera ministra de Bangladesh Sheikh Hasina desafía la condena a muerte y prepara su regreso al país tras el exilio en India",
-   "resumen": "El posible retorno, previsto a través del paso fronterizo entre Petrapole, en territorio indio, y Benapole, en Bangladesh, provocó un refuerzo de la seguridad en ambos lados de la frontera",
-   "fecha": "2026-12-28T04:57:11+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/28/singapur-acuso-a-megaspeed-por-dos-delitos-financieros-en-una-investigacion-sobre-el-contrabando-de-chips-de-nvidia-al-regimen-chino/",
-   "titulo": "Singapur acusó a Megaspeed por dos delitos financieros en una investigación sobre el contrabando de chips de Nvidia al régimen chino",
-   "resumen": "Según los documentos judiciales consultados por Reuters, la fiscalía sostiene que entre enero y mayo de 2024 la empresa conspiró con Aperia International para transferir servidores adquiridos de manera ilegal",
-   "fecha": "2026-12-28T04:31:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/opinion/la-autoxxxxxxx-xxxxxx-contra-la-demoxxxxxx-y-el-xxxxxxx-la-informaci%C3%B3n",
-   "titulo": "La (auto)xxxxxxx xxxxxx contra la demoxxxxxx y el xxxxxxx a la información",
-   "resumen": "Adalid Contreras Baspineiro[1] El fallo contra la Agencia de Noticias Fides, Brújula Digital y Correo del Sur, reconocidos medios informativos bolivianos, tiene consecuencias judiciales, comunicacionales y políticas. En el campo jurídico sienta un preocupante precedente porque ignora la normativa que ampara el derecho a la comunicación, así como los mandatos de la Constitución Política del Estado Plurinacional.",
-   "fecha": "2026-12-28T04:07:21+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/muerte-de-una-madre-y-sus-tres-hijos-en-camiri-causa-conmoci%C3%B3n-en-el-departamento-de-santa",
-   "titulo": "Muerte de una madre y sus tres hijos en Camiri causa conmoción en el departamento de Santa Cruz",
-   "resumen": "La muerte de una madre y sus tres hijos, dos niñas y un niño, tras el derrumbe de su vivienda provocado por las intensas lluvias en Camiri, conmocionó al departamento de Santa Cruz. La familia había sido reportada como desaparecida desde el sábado y posteriormente se confirmó su fallecimiento. El Ministerio de Defensa informó que las cuatro personas —tres de sexo femenino y una de sexo masculino— fueron localizadas sin vida al interior de una…",
-   "fecha": "2026-12-28T03:58:56+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/28/tres-explosiones-sacudieron-el-sur-de-beirut-hezbollah-atribuyo-los-estallidos-a-una-reaccion-quimica-en-una-fabrica-de-zapatos/",
-   "titulo": "Tres explosiones sacudieron el sur de Beirut: Hezbollah atribuyó los estallidos a una reacción química en una fábrica de zapatos",
-   "resumen": "El diputado libanés Ibrahim al Moussawi, cercano al grupo terrorista, atribuyó las explosiones a una reacción química en una fábrica de calzado, mientras que Israel negó haber atacado la capital libanesa durante la noche del domingo y la madrugada del lunes",
-   "fecha": "2026-12-28T03:55:29+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tragedia-enluta-camiri-reportan-28-decesos-efectos-super-nino_1798427088",
-   "titulo": "Tragedia enluta a Camiri; se reportan unos 28 decesos por efectos del Súper Niño",
-   "resumen": "El fenómeno climático se cobró la vida de seis niños en cuatro departamentos de Bolivia. Los municipios afectados en Santa Cruz se declararán en desastre. El Gobierno activa una alerta sanitaria ante el riesgo del incremento de cinco enfermedades",
-   "fecha": "2026-12-28T03:04:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/evo-revela-que-ha-vuelto-recibir-renta-expresidente-invita-panetones-ampliado-tropico/202612272259061001103.html",
-   "titulo": "Evo revela que ha vuelto a recibir su renta de expresidente e invita panetones en un ampliado en el Trópico",
-   "resumen": "Según explicó, durante más de dos años la renta de expresidente seguía deposintándose en su cuenta bancaria, pero estaba bloquedo de recibir ese dinero.",
-   "fecha": "2026-12-28T02:59:06+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/fin-semana-navideno-cierra-5-incendios-santa-cruz_1798426744",
-   "titulo": "El fin de semana navideño cierra con 5 incendios en Santa Cruz",
-   "resumen": "Tres ocurrieron en Nochebuena. El domingo se desplomó el techo de una casa abandonada en la calle Boquerón.",
-   "fecha": "2026-12-28T02:59:04+00:00",
    "medio": "El Deber"
   }
  ]
