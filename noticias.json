@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:48:17.100909+00:00",
+ "actualizado": "2026-12-29T22:42:41.201956+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,146 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/por-indolentes-velasco-dice-que-desvincularon-al-personal-que-no-atendio-a-policia-baleado-BP25807035",
+   "titulo": "“Por indolentes”, Velasco dice que desvincularon al personal que no atendió a policía baleado",
+   "resumen": "“Todas las personas involucradas en el lamentable episodio de anoche, en el que un policía no recibió atención en el Hospital San Juan de Dios, ya fueron des...",
+   "fecha": "2026-12-29T22:42:41.201956+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-muerte-del-policia-asesinado-por-un-prestamista-enluta-a-una-familia-con-cuatro-hijos-entre-ellos-un-par-de-gemelos-BP25805958",
+   "titulo": "La muerte del policía asesinado por un prestamista enluta a una familia con cuatro hijos, entre ellos un par de gemelos",
+   "resumen": "Hace un mes, el suboficial segundo Mayberg Gustavo Mora Navarro, cumplía 44 años. La mitad de su vida fue dedicada a la institución verde olivo donde lo recu...",
+   "fecha": "2026-12-29T22:42:41.201956+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tragedia-en-potosi-una-mujer-y-80-ovejas-mueren-tras-ser-arrastradas-por-una-riada-LP25806782",
+   "titulo": "Tragedia en Potosí: Una mujer y 80 ovejas mueren tras ser arrastradas por una riada",
+   "resumen": "Las granizadas provocaron daños en cultivos agrícolas y frutales de Betanzos, Cotagaita y Puna, donde se reportan 253 familias afectadas y 76 hectáreas de pr...",
+   "fecha": "2026-12-29T22:42:41.201956+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/gobernacion-crucena-alista-desvinculacion-del-personal-de-salud-que-no-presto-atencion-a-policia-herido-de-muerte-IP25806583",
+   "titulo": "Gobernación cruceña alista desvinculación del personal de salud que no prestó atención a policía herido de muerte",
+   "resumen": "“Todos los que actuaron con indolencia se van. Estamos empezando inmediatamente el proceso de desvinculación, sin excepciones, sin padrinos y sin excusas.”, ...",
+   "fecha": "2026-12-29T22:42:41.201956+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-revoca-la-ciudadania-del-exembajador-en-bolivia-que-espio-para-cuba-CP25806307",
+   "titulo": "EEUU revoca la ciudadanía del exembajador en Bolivia que espió para Cuba",
+   "resumen": "Rocha cumple una condena de 15 años en una prisión federal tras admitir en 2024 que trabajó como agente extranjero durante su tiempo en el Departamento de Es...",
+   "fecha": "2026-12-29T22:42:41.201956+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/arrestaron-a-una-madre-que-dejo-a-su-bebe-de-un-ano-solo-en-un-auto-durante-mas-de-40-minutos-mientras-hacia-compras-en-florida/",
+   "titulo": "Arrestaron a una madre que dejó a su bebé de un año solo en un auto durante más de 40 minutos mientras hacía compras en Florida",
+   "resumen": "Melissa Buzar, 39 años, afronta cargos por negligencia infantil tras ser localizada por agentes dentro del centro comercial Miromar Outlets; bomberos rescataron al menor, ileso, del vehículo cerrado, sin lesiones",
+   "fecha": "2026-12-29T22:36:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/la-fiscalia-de-eeuu-pedira-la-pena-de-muerte-contra-el-acusado-de-matar-a-un-conductor-de-uber-porque-queria-desahogarse/",
+   "titulo": "La fiscalía de EEUU pedirá la pena de muerte contra el acusado de matar a un conductor de Uber porque quería “desahogarse”",
+   "resumen": "El joven de 19 años enfrenta tres cargos federales por el homicidio de Joseph Andrus, ocurrido en Albuquerque en 2025",
+   "fecha": "2026-12-29T22:34:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-condicionado-tres-prohibiciones-fifa-inscribir-jugadores_1798583624",
+   "titulo": "Oriente Petrolero, condicionado por tres prohibiciones de la FIFA para inscribir jugadores",
+   "resumen": "El conjunto refinero registra tres prohibiciones de inscripción de jugadores ante la FIFA, arrastra deudas salariales y todavía no define la continuidad de Gustavo Florentín, a pocas semanas del inicio de la temporada 2027.",
+   "fecha": "2026-12-29T22:33:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/indolentes-desgraciados-gobernacion-despide-dos-funcionarios-salud-demora-atencion-policias-heridos_1798583549",
+   "titulo": "“Por indolentes y desgraciados”: Gobernación despide a dos funcionarios de salud por demora en atención a policías heridos",
+   "resumen": "“Hay responsables directos, una médica y un camillero”, señaló el director del Sedes, quien confirmó que los dos funcionarios fueron desvinculados de manera inmediata",
+   "fecha": "2026-12-29T22:32:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/que-el-proximo-paso-sea-el-ultimo-cubanos-exiliados-en-miami-pidieron-mas-presion-de-trump-al-regimen/",
+   "titulo": "“Que el próximo paso sea el último”: cubanos exiliados en Miami pidieron más presión de Trump al régimen",
+   "resumen": "La concentración en La Pequeña Habana reunió a asistentes que celebraron la operación militar estadounidense y rechazaron una posible negociación con las autoridades de la isla",
+   "fecha": "2026-12-29T22:31:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hay-cortes-programados-ruta-valles-crucenos-colocar-anclajes-seguridad_1798583041",
+   "titulo": "¿Planea viajar a los Valles cruceños? Hay cortes programados en la ruta",
+   "resumen": "Debido a las faenas técnicas, se aplican cortes viales temporales en dos horarios: de 09:30 a 12:30 y de 14:30 a 17:30",
+   "fecha": "2026-12-29T22:24:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-califica-eeuu-como-aliado-estrat%C3%A9gico-para-bolivia-y-destaca-avances-en-cooperaci%C3%B3n",
+   "titulo": "Paz califica a EEUU como aliado estratégico para Bolivia y destaca avances en cooperación",
+   "resumen": "El presidente Rodrigo Paz calificó a Estados Unidos como un aliado estratégico para Bolivia y anunció avances en cooperación para la lucha contra el narcotráfico, comercio e inversión, tras llegar a territorio estadounidense para participar en actividades de intercambio con autoridades de ese país. \"Estados Unidos es un aliado estratégico.",
+   "fecha": "2026-12-29T22:14:20+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/felcc-despide-suboficial-mayber-mora-quedan-ninos-papa-lamenta-coronel-espinoza_1798582429",
+   "titulo": "Felcc despide al suboficial Mayber Mora: “Quedan niños sin papá”, lamenta el coronel Espinoza",
+   "resumen": "“Es la profesión que hemos escogido y este es uno de los riesgos por el que atravesamos”, expresó el director de la Felcc, al reafirmar el compromiso de la institución de continuar trabajando al servicio de la sociedad",
+   "fecha": "2026-12-29T22:13:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/entregan-ayuda-humanitaria-vallegrande-trigal-efectos-fenomeno-nino_1798582354",
+   "titulo": "Entregan ayuda humanitaria a Vallegrande y El Trigal ante los efectos del fenómeno de El Niño",
+   "resumen": "Esta asistencia corresponde al segundo envío de ayuda humanitaria del Centro de Operaciones de Emergencia Departamental (COED), en el marco de la Declaratoria Departamental de Desastre por sequía, DD 548, que contempla beneficiar a un total de 2.200 familias",
+   "fecha": "2026-12-29T22:12:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/dos-cazas-f-16-de-la-guardia-nacional-de-arizona-se-incendiaron-tras-chocar-en-tierra-en-el-aeropuerto-de-tucson/",
+   "titulo": "Dos cazas F-16 de la Guardia Nacional de Arizona se incendiaron tras chocar en tierra en el aeropuerto de Tucson",
+   "resumen": "Una columna de humo visible desde toda la ciudad marcó el momento en que las aeronaves colisionaron en una calle de rodaje; personal de emergencia del aeropuerto sofocó el fuego y ambos pilotos salieron con vida",
+   "fecha": "2026-12-29T22:05:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/una-falsa-asesora-financiera-robo-usd-35-millones-a-adultos-mayores-y-recibio-cinco-anos-de-prision/",
+   "titulo": "Una falsa asesora financiera robó USD 3,5 millones a adultos mayores y recibió cinco años de prisión",
+   "resumen": "Jenni Yoon Jeong Lee prometía ganancias garantizadas, utilizó empresas de fachada, apostó parte del dinero en casinos, perjudicando especialmente familias coreanas locales vulnerables",
+   "fecha": "2026-12-29T22:04:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/eeuu-defiende-su-ataque-cuba-en-el-consejo-de-seguridad-entre-las-cr%C3%ADticas-de-rusia-y-china",
+   "titulo": "EEUU defiende su ataque a Cuba en el Consejo de Seguridad entre las críticas de Rusia y China",
+   "resumen": "EUROPA PRESS El embajador de Estados Unidos ante Naciones Unidas, Mike Waltz, ha insistido en que el presidente Donald Trump \"tenía toda la maldita razón\" al dar la orden de atacar Cuba este pasado martes e insistido una vez más que había que bombardear La Habana por albergar drones capacitados para alcanzar territorio estadounidense.",
+   "fecha": "2026-12-29T22:03:53+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/empresarios-advierten-lentitud-decisiones-amenaza-recuperacion-economica_1798581049",
+   "titulo": "Empresarios advierten que la lentitud de las decisiones amenaza la recuperación económica",
+   "resumen": "El presidente de la CEPB sostuvo que este año fue difícil para las empresas porque soportaron restricciones en los costos, incertidumbre, dificultades para acceder a divisar, presión impositiva, desabastecimiento y amenazas en las actividades económicas",
+   "fecha": "2026-12-29T21:50:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ee-uu-revoca-ciudadania-exembajador-manuel-rocha-condenado-espiar-cuba_1798580974",
+   "titulo": "EE.UU. revoca la ciudadanía al exembajador Manuel Rocha, condenado por espiar para Cuba",
+   "resumen": "La Corte del Distrito Sur de Florida dictó el lunes la sentencia, aceptada por Rocha, que anula la naturalización que obtuvo en 1978, cinco años después de que, según el DOJ, comenzara a espiar para el Gobierno cubano",
+   "fecha": "2026-12-29T21:49:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/expertos-concluyen-ataque-ee-uu-cuba-ilegal-derecho-internacional_1798580936",
+   "titulo": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
+   "resumen": "El secretario general de la ONU, António Guterres, dijo este martes que el ataque de EE.UU. a Cuba violó el derecho internacional",
+   "fecha": "2026-12-29T21:48:56+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/gobernacion-crucena-desvincula-a-personal-de-salud-que-no-presto-atencion-al-suboficial-mayberg-mora-IP25806583",
    "titulo": "Gobernación cruceña desvincula a personal de salud que no prestó atención al suboficial Mayberg Mora",
@@ -62,6 +202,20 @@
    "resumen": "El jugador español del Real Madrid, Thiago Pitarch, jugará lo que resta de temporada en el Racing de Santander en calidad de cedido, anunciaron este martes ambos clubes de LaLiga española. Pitarch, de 19 años, suma 19 partidos oficiales con el conjunto merengue. Irrumpió en el conjunto merengue en l...",
    "fecha": "2026-12-29T21:48:17.100909+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-2026-despedira-lluvia-2027-iniciara-temperaturas-agradables_1798580451",
+   "titulo": "Santa Cruz: el 2026 se despedirá con lluvia, pero el 2027 iniciará con temperaturas agradables",
+   "resumen": "Se descartan lluvias intensas en el municipio de Camiri, pero sí en Cabezas",
+   "fecha": "2026-12-29T21:40:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/yapacani-entregan-ocho-toneladas-alimentos-familias-indigenas-afectadas-lluvias_1798580386",
+   "titulo": "Yapacaní: entregan ocho toneladas de alimentos para familias indígenas afectadas por las lluvias",
+   "resumen": "Son 557 familias de 14 comunidades indígenas las que recibieron paquetes de alimentos. El alcalde de Yapacaní anunció la adquisición de una embarcación para facilitar el desplazamiento de los habitantes de estas que utilizan el río Ichilo como vía de comunicación",
+   "fecha": "2026-12-29T21:39:46+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/venezuela/2026/12/29/cayo-en-miami-un-empresario-ligado-al-regimen-de-maduro-acusado-de-lavar-dinero-con-contratos-de-alimentos-y-petroleo/",
@@ -1871,7 +2025,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Estados Unidos extendió la prohibición de vuelos comerciales sobre Cuba tras el bombardeo en La Habana",
+   "titulo": "EN VIVO: Estados Unidos flexibilizó las restricciones aéreas sobre Cuba, pero mantiene limitaciones en el este de la isla",
    "resumen": "La FAA justificó la decisión por la continuidad de las operaciones militares, mientras que la Unión Europea mantendrá restricciones similares hasta el 4 de enero",
    "fecha": "2026-12-29T05:43:41+00:00",
    "medio": "Infobae"
@@ -3359,160 +3513,6 @@
    "resumen": "Calificó como insuficientes los 500 efectivos llegados al departamento, en el marco de la reunión de seguridad ciudadana que da seguimiento a los seis consen...",
    "fecha": "2026-12-28T16:57:54.262784+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/subastan-dos-vehiculos-de-marset-una-avioneta-y-un-auto-de-alta-gama-que-usaba-un-funcionario-judicial-HH25772731",
-   "titulo": "Subastan dos vehículos de Marset, una avioneta y un auto de alta gama que usaba un funcionario judicial",
-   "resumen": "Dircabi llevó adelante la subasta en Santa Cruz, última del año 2026, donde se pusieron a la venta 36 vehículos y la aeronave",
-   "fecha": "2026-12-28T16:57:54.262784+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/hallan-a-un-hombre-muerto-y-con-heridas-de-arma-de-fuego-en-la-zona-del-tropico-NH25772069",
-   "titulo": "Hallan a un hombre muerto y con heridas de arma de fuego en la zona del trópico",
-   "resumen": "Según el reporte policial, el hecho se suscitó durante el fin de semana en circunstancias que aún se desconocen. Se aguarda los resultados de la autopsia",
-   "fecha": "2026-12-28T16:57:54.262784+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/beni-restringe-el-transito-en-carreteras-departamentales-durante-lluvias-y-fija-multas-por-incumplimiento-IH25770293",
-   "titulo": "Beni restringe el tránsito en carreteras departamentales durante lluvias y fija multas por incumplimiento",
-   "resumen": "La disposición está dirigida a empresas de transporte, operadores del servicio público y privado, productores agropecuarios y ciudadanía en general",
-   "fecha": "2026-12-28T16:57:54.262784+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/bolivia-avanza-en-la-apertura-del-mercado-britanico-para-exportar-achachairu/",
-   "titulo": "Bolivia avanza en la apertura del mercado británico para exportar achachairú",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Servicio Nacional de Sanidad Agropecuaria e Inocuidad Alimentaria (Senasag) informó este lunes que se comunicó oficialmente los requisitos fitosanitarios para el ingreso del achachairú boliviano al Reino Unido. En coordinación con los ministerios de Relaciones Exteriores; de Producción Sostenible, Medio Ambiente y Agua; y de […] La entrada Bolivia avanza en la apertura del mercado británico para…",
-   "fecha": "2026-12-28T16:55:46+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-pais-rehen-bloqueos_1798476849",
-   "titulo": "Bolivia, un país rehén de los bloqueos",
-   "resumen": "Crisis. Durante 53 días, los bloqueos cercaron al país, desataron consecuencias humanas y económicas, incluso pérdida de vidas",
-   "fecha": "2026-12-28T16:54:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gobierno-anuncia-escuela-internacional-contra-el-narcoterrorismo-en-concepcion-en-predio-incautado/",
-   "titulo": "Gobierno anuncia escuela internacional contra el narcoterrorismo en Concepción en predio incautado",
-   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – El ministro de Gobierno, Marco Antonio Oviedo, anunció este lunes la entrega de un inmueble incautado del narcoterrorismo a la Policía Bolivia donde se instalará una escuela internacional de lucha contra el narcoterrorismo en el municipio de Concepción del departamento de Santa Cruz. La noticia la […] La entrada Gobierno anuncia escuela internacional contra el narcoterrorismo en Concepción en predio…",
-   "fecha": "2026-12-28T16:52:33+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/villegas-desconoce-fallo-tribunal-etica-asegura-estar-tranquilo_1798476713",
-   "titulo": "Villegas desconoce el fallo del Tribunal de Ética y asegura estar tranquilo",
-   "resumen": "El entrenador de la selección boliviana habló en exclusiva con DIEZ sobre el proceso que afronta por un préstamo vinculado a Oriente Petrolero. Afirmó que no recibió ninguna notificación y cuestionó las versiones que apuntan a una resolución del caso.",
-   "fecha": "2026-12-28T16:51:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/inmueble-incautado-junior-almeida-sera-convertido-escuela-narcoterrorismo_1798476704",
-   "titulo": "Inmueble incautado a Junior de Almeida será convertido en una escuela contra el narcoterrorismo",
-   "resumen": "El centro de formación de élite de la Policía tendrá asiento en el municipio de Concepción, región donde el líder criminal conocido como 'Pablo Escobar de Goiás' cayó herido luego de un enfrentamiento armado con efectivos policiales",
-   "fecha": "2026-12-28T16:51:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/diez/moscoso-bicampeon-mundial-raquetbol_1798475849",
-   "titulo": "Moscoso, bicampeón mundial de ráquetbol",
-   "resumen": "El mejor del mundo en su deporte también le dio tres medallas de oro al país en los Juegos Panamericanos Santa Fe 2026",
-   "fecha": "2026-12-28T16:37:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/vuelven-filas-refineria-guillermo-elder-bell-gobernacion-exige-reformas-ypfb_1798475756",
-   "titulo": "Vuelven las filas en la refinería Guillermo Elder Bell y la Gobernación exige reformas en YPFB",
-   "resumen": "Varios conductores permanecen en las afueras de la refinería desde hace dos semanas. En algunos surtidores de la capital cruceña se reportó largas filas a la espera de cargar gasolina",
-   "fecha": "2026-12-28T16:35:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/ante-ola-criminal-refuerzan-la-seguridad-en-santa-cruz-con-500-nuevos-efectivos-policiales/",
-   "titulo": "Ante ola criminal, refuerzan la seguridad en Santa Cruz con 500 nuevos efectivos policiales",
-   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – El Gobierno nacional reforzó este lunes con 500 nuevos efectivos policiales, entre oficiales y sargentos, la seguridad en el departamento de Santa Cruz. “Ante la ola de criminalidad impulsada por el desmantelamiento de las estructuras narcoterroristas y de otros crímenes trasnacionales en Santa Cruz, se ha […] La entrada Ante ola criminal, refuerzan la seguridad en Santa Cruz con 500 nuevos efectivos…",
-   "fecha": "2026-12-28T16:35:33+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/dolares-oxigeno-llega-exterior_1798475605",
-   "titulo": "Dólares, óxigeno que llega desde el exterior",
-   "resumen": "Recursos. El FMI se convirtió en el principal financiador de las nuevas operaciones, mientras el BID siguió como mayor acreedor",
-   "fecha": "2026-12-28T16:33:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/pil-bolivia-presenta-probemos-nuestro-serie-documental-que-celebra-identidad-gastronomica-pais/202612281231431001125.html",
-   "titulo": "PIL Bolivia presenta ‘Probemos lo nuestro’, una serie documental que celebra la identidad gastronómica del país",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'} Con la participación de The Bolivian Foodie, la producción realiza un recorrido por cinco regiones del país para conocer los sabores, los rituales cotidianos, las recetas no escritas y el trabajo de las personas que mantienen viva la herencia culinaria boliviana.",
-   "fecha": "2026-12-28T16:31:43+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/cuando-jugara-lampe-habla-futuro-seleccion-boliviana_1798475358",
-   "titulo": "¿Hasta cuándo jugará? Lampe habla de su futuro en la selección boliviana",
-   "resumen": "El experimentado arquero de Bolívar, que cumplirá 40 años en marzo de 2027, aseguró que atraviesa un buen momento físico y mental. En diálogo con DIEZ, expresó su deseo de seguir defendiendo el arco de la selección boliviana y dejó claro que su continuidad dependerá de cómo se sienta.",
-   "fecha": "2026-12-28T16:30:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/28/ni-whatsapp-ni-telegram-en-cuba-la-aplicacion-que-permite-enviar-mensajes-sin-internet/",
-   "titulo": "Ni WhatsApp ni Telegram en Cuba: la aplicación que permite enviar mensajes sin internet",
-   "resumen": "La herramienta combina la comunicación local mediante Bluetooth con una conexión basada en internet cuando esta vuelve a estar disponible, lo que permite ampliar las posibilidades de contacto a distancia",
-   "fecha": "2026-12-28T16:29:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/28/villa-vals-la-casa-escondida-dentro-de-los-alpes-suizos-a-la-que-se-llega-por-debajo-de-la-tierra/",
-   "titulo": "Villa Vals, la casa escondida dentro de los Alpes suizos a la que se llega por debajo de la tierra",
-   "resumen": "",
-   "fecha": "2026-12-28T16:27:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/villegas-habla-continuidad-seleccion-revela-detalles-reunion-costa_1798475196",
-   "titulo": "Villegas habla de su continuidad en la selección y revela detalles de su reunión con Costa",
-   "resumen": "El entrenador de la Verde contó que se reunió hace pocos días con el presidente de la FBF y el secretario ejecutivo. También se refirió al papel que espera de Hugo Blanco en el trabajo de las selecciones nacionales.",
-   "fecha": "2026-12-28T16:26:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-pide-dialogo-evitar-escalada-ataque-eeuu-cuba/202612281221441001122.html",
-   "titulo": "Paz pide diálogo y evitar una escalada tras el ataque de EEUU en Cuba",
-   "resumen": "El presidente Rodrigo Paz pidió evitar una escalada en Cuba y resolver las controversias mediante el diálogo, tras el ataque de EEUU contra una instalación militar en La Habana. El mandatario señaló que la prioridad debe ser proteger a la...",
-   "fecha": "2026-12-28T16:21:44+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/el-agotamiento-mental-provocado-por-la-ia-eleva-la-intencion-de-renunciar-entre-los-empleados/",
-   "titulo": "El agotamiento mental provocado por la IA eleva la intención de renunciar entre los empleados",
-   "resumen": "Un estudio de Boston Consulting Group encuestó a más de 1.400 trabajadores estadounidenses y descubrió que usar cuatro o más herramientas desploma la productividad",
-   "fecha": "2026-12-28T16:20:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/reinas-brillaron-ano-lleno-coronas_1798474641",
-   "titulo": "Reinas que brillaron en un año lleno de coronas",
-   "resumen": "Bianca Ruiz, Valeria Mena, Ashleig Castro y Ana Fabia Cassis marcaron el año de los reinados",
-   "fecha": "2026-12-28T16:17:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/mostrador/mostrador/20261228/pil-bolivia-presenta-probemos-nuestro-serie-documental-que-celebra",
-   "titulo": "PIL Bolivia presenta ‘Probemos lo nuestro’, una serie documental que celebra la identidad gastronómica del país",
-   "resumen": "Con la participación de The Bolivian Foodie, la producción realiza un recorrido por cinco regiones del país para conocer los sabores, los rituales cotidianos, las recetas no escritas y el trabajo de las personas que mantienen viva la herencia culinaria boliviana. En Bolivia, la comida es mucho más que alimento. Desde las celebraciones más importantes en fechas festivas hasta los antojos de media mañana y tarde, cada plato y preparación cuenta…",
-   "fecha": "2026-12-28T16:16:41+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/abc-descarta-cortes-en-la-via-la-angostura-bermejo-y-moviliza-maquinaria-para-atender-danos-por-lluvias/",
-   "titulo": "ABC descarta cortes en la vía La Angostura-Bermejo y moviliza maquinaria para atender daños por lluvias",
-   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) no aplicará este lunes cortes programados en el sector petacas, del tramo La Angostura-Bermejo, del departamento de Santa Cruz, debido a que desplegó maquinaria para el mantenimiento de la calzada tras las precipitaciones pluviales del domingo. “El ministro de Obras […] La entrada ABC descarta cortes en la vía La Angostura-Bermejo y moviliza maquinaria…",
-   "fecha": "2026-12-28T16:16:32+00:00",
-   "medio": "ABI"
   }
  ]
 }
