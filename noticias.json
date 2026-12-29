@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:42:41.201956+00:00",
+ "actualizado": "2026-12-29T23:43:11.723031+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,118 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/evo-dice-que-rodrigo-paz-viajo-en-familia-a-eeuu-que-informe-quienes-viajaron-y-quien-pago-los-gastos-FP25807637",
+   "titulo": "Evo dice que Rodrigo Paz viajó en familia a EEUU: “Que informe quiénes viajaron y quién pagó los gastos”",
+   "resumen": "El presidente Paz viajó al país norteamericano para participar de un encuentro del Escudo der las Américas convocado por Donald Trump, según la información d...",
+   "fecha": "2026-12-29T23:43:11.723031+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/evo-morales-es-un-mentiroso-vocero-niega-viaje-de-la-familia-de-paz-a-eeuu-en-el-avion-presidencial-NP25807578",
+   "titulo": "“Evo Morales es un mentiroso”: Vocero niega viaje de la familia de Paz a EEUU en el avión presidencial",
+   "resumen": "José Luis Gálvez, vocero presidencial, señaló que si Evo Morales miente con información sesgada y que si falta a la verdad en esto, también lo hace con la na...",
+   "fecha": "2026-12-29T23:43:11.723031+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/anuncian-el-cierre-de-la-autopista-la-paz-el-alto-para-este-30-de-diciembre-conoce-los-horarios-NP25807758",
+   "titulo": "Anuncian el cierre de la Autopista La Paz-El Alto para este 30 de diciembre: Conoce los horarios",
+   "resumen": "El cierre afectará ambos sentidos de circulación de esta vía que conecta las ciudades de La Paz y El Alto y es una de las principales rutas de acceso al Aero...",
+   "fecha": "2026-12-29T23:43:11.723031+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/gobernacion-crucena-alista-desvinculacion-del-personal-de-salud-que-no-presto-atencion-a-policia-baleado-IP25806583",
+   "titulo": "Gobernación cruceña alista desvinculación del personal de salud que no prestó atención a policía baleado",
+   "resumen": "“Todos los que actuaron con indolencia se van. Estamos empezando inmediatamente el proceso de desvinculación, sin excepciones, sin padrinos y sin excusas.”, ...",
+   "fecha": "2026-12-29T23:43:11.723031+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/la-hija-de-fidel-castro-defiende-la-presion-de-eeuu-sobre-cuba-y-pide-sentarse-a-negociar-AP25807896",
+   "titulo": "La hija de Fidel Castro defiende la presión de EEUU sobre Cuba y pide sentarse a negociar",
+   "resumen": "“Cuba no es esa pequeña víctima del malvado imperialismo que todo el mundo se empeña en ver y que han implantado y condicionado a la gente a pensar”, indicó ...",
+   "fecha": "2026-12-29T23:43:11.723031+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/jp-velasco-despide-funcionarios-salud-indolentes-muerte-policia-santa-cruz/202612291931121001208.html",
+   "titulo": "JP Velasco despide a funcionarios de salud “por indolentes\" tras muerte de policía en Santa Cruz",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, comunicó la desvinculación inmediata de los trabajadores involucrados en la presunta falta de auxilio oportuno al policía Mayberg Mora en el Hospital San Juan de Dios. La autoridad...",
+   "fecha": "2026-12-29T23:31:12+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/uno-de-los-condenados-por-los-asesinatos-de-christian-y-newsom-afronta-una-nueva-causa-con-pedido-de-pena-de-muerte/",
+   "titulo": "Uno de los condenados por los asesinatos de Christian y Newsom afronta una nueva causa con pedido de pena de muerte",
+   "resumen": "Letalvis Cobbins será juzgado tras homicidio carcelario en Tennessee; fiscales alegan tortura, antecedentes violentos, reclusión previa e involucran también a otros siete imputados dentro del expediente",
+   "fecha": "2026-12-29T23:19:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/paraguay-argentina-agilizan-transito-mercaderias-medio-emergencia-nino_1798585827",
+   "titulo": "Paraguay y Argentina agilizan tránsito de mercaderías en medio de emergencia por El Niño",
+   "resumen": "Un comunicado del Ministerio de Relaciones Exteriores paraguayo dio cuenta de una reunión hoy de autoridades de ambas naciones en la ciudad paraguaya de Encarnación (sur), vecina de la argentina Posadas",
+   "fecha": "2026-12-29T23:10:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-anuncia-equipamiento-policial-operativos-control-migratorio-ola-violencia_1798585760",
+   "titulo": "Gobierno anuncia más equipamiento policial y operativos de control migratorio ante ola de violencia",
+   "resumen": "El vocero presidencial reconoció que el país atraviesa una “ola de violencia” y sostuvo que los recientes hechos no responden necesariamente, en su totalidad, a la desestructuración de redes criminales, sino también a prácticas violentas",
+   "fecha": "2026-12-29T23:09:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/gente/por-desgraciados-desvinculan-al-personal-que-presuntamente-no-atendi%C3%B3-polic%C3%ADa-baleado",
+   "titulo": "\"Por desgraciados\": Desvinculan al personal que presuntamente no atendió a policía baleado",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, informó que todas las personas involucradas en la presunta falta de atención médica al suboficial segundo Mayberg Gustavo Mora, herido de bala durante un operativo policial, ya fueron desvinculadas. \"La salud pública exige vocación de servicio, humanidad y responsabilidad. No vamos a tolerar lo contrario en nuestra gestión\", escribió Velasco en sus redes sociales. El caso se conoció tras la…",
+   "fecha": "2026-12-29T23:07:10+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/abt-inra-disponen-acciones-evitar-conflictos-zafra-castana_1798585529",
+   "titulo": "La ABT y el INRA disponen acciones para evitar conflictos durante la zafra de la castaña",
+   "resumen": "A través de un comunicado, se dio a conocer las medidas que se aplicarán durante la temporada de la cosecha de este fruto, que representa el motor económico y forestal más importante de la Amazonía boliviana.",
+   "fecha": "2026-12-29T23:05:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-vuelo-de-frontier-airlines-aterrizo-en-nueva-york-tras-recibir-una-amenaza-de-bomba/",
+   "titulo": "Un vuelo de Frontier Airlines aterrizó en Nueva York tras recibir una amenaza de bomba",
+   "resumen": "Los pasajeros descendieron sin lesiones del Airbus A320neo procedente de Detroit y fueron trasladados en autobuses a la terminal del aeropuerto LaGuardia. No se hallaron artefactos explosivos en la aeronave",
+   "fecha": "2026-12-29T23:03:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/reportan-menos-10-desaparecidos-emergencias-provocadas-lluvias_1798585279",
+   "titulo": "Reportan al menos 10 desaparecidos en emergencias provocadas por lluvias",
+   "resumen": "En las últimas horas, se logró recuperar el cuerpo de un niño que fue arrastrado por la crecida del río Chico, en el municipio de Las Carreras, del departamento de Chuquisaca",
+   "fecha": "2026-12-29T23:01:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/once-semanas-de-investigacion-terminaron-con-el-arresto-de-un-agente-por-la-muerte-de-una-detective-en-pensacola/",
+   "titulo": "Once semanas de investigación terminaron con el arresto de un agente por la muerte de una detective en Pensacola",
+   "resumen": "Justin Simmons, que conducía la moto en la que viajaba Angela Nieto, quedó detenido sin fianza y su primera audiencia quedó fijada para el 22 de enero",
+   "fecha": "2026-12-29T22:51:32+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/manchester-city-tropieza-everton-pierde-oportunidad-presionar-arsenal_1798584498",
+   "titulo": "Manchester City tropieza ante Everton y pierde la oportunidad de presionar al Arsenal",
+   "resumen": "El conjunto dirigido por Enzo Maresca igualó 0-0 este martes en condición de visitante y quedó a tres puntos del líder de la Premier League, que todavía debe disputar su encuentro.",
+   "fecha": "2026-12-29T22:48:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/estados-unidos-aliado-estrategico-bolivia-afirma-presidente-paz_1798584425",
+   "titulo": "\"Estados Unidos es un aliado estratégico (para Bolivia)\", afirma el presidente Paz",
+   "resumen": "El presidente Rodrigo Paz defendió este martes, 29 de diciembre, su decisión de viajar a Florida, Estados Unidos, para participar en el encuentro de líderes del denominado Escudo de las Américas",
+   "fecha": "2026-12-29T22:47:05+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/por-indolentes-velasco-dice-que-desvincularon-al-personal-que-no-atendio-a-policia-baleado-BP25807035",
    "titulo": "“Por indolentes”, Velasco dice que desvincularon al personal que no atendió a policía baleado",
@@ -134,6 +246,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/deportes/malestar-blooming-deudas-salariales-pleno-mercado-pases_1798581352",
+   "titulo": "Tres meses de salarios y un premio de 60.000 dólares: las deudas que reclaman los jugadores de Blooming",
+   "resumen": "Jugadores del conjunto celeste reclaman el pago de tres meses de salarios y un premio de 60.000 dólares, mientras la dirigencia continúa incorporando refuerzos para la temporada 2027.",
+   "fecha": "2026-12-29T21:55:52+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/empresarios-advierten-lentitud-decisiones-amenaza-recuperacion-economica_1798581049",
    "titulo": "Empresarios advierten que la lentitud de las decisiones amenaza la recuperación económica",
    "resumen": "El presidente de la CEPB sostuvo que este año fue difícil para las empresas porque soportaron restricciones en los costos, incertidumbre, dificultades para acceder a divisar, presión impositiva, desabastecimiento y amenazas en las actividades económicas",
@@ -202,6 +321,13 @@
    "resumen": "El jugador español del Real Madrid, Thiago Pitarch, jugará lo que resta de temporada en el Racing de Santander en calidad de cedido, anunciaron este martes ambos clubes de LaLiga española. Pitarch, de 19 años, suma 19 partidos oficiales con el conjunto merengue. Irrumpió en el conjunto merengue en l...",
    "fecha": "2026-12-29T21:48:17.100909+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/nino-11-anos-elegido-lider-budista-mongolia-provoca-ira-china_1798580674",
+   "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+   "resumen": "Un niño de 11 años nacido en Estados Unidos se ha convertido en el líder budista de mayor rango en Mongolia tras una ceremonia celebrada en un monasterio de la capital, Ulán Bator",
+   "fecha": "2026-12-29T21:44:34+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-2026-despedira-lluvia-2027-iniciara-temperaturas-agradables_1798580451",
@@ -3387,132 +3513,6 @@
    "resumen": "El monitoreo nacional reporta 19 fallecidos y daños en 23 municipios desde el 21 de diciembre. A este balance se sumaría una víctima en Pojo, con lo que la cifra ascendería a 20. Entretanto, el río Ichilo se desbordó en Yapacaní y está a 53 centímetros de alcanzar el borde en Puerto Villarroel, mientras que el río Coroico también superó el nivel de su barranco.",
    "fecha": "2026-12-28T17:49:32+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/%C3%B3rgano-judicial-fiscal%C3%ADa-y-polic%C3%ADa-encabezan-la-lista-de-instituciones-m%C3%A1s-denunciadas-ante",
-   "titulo": "Órgano Judicial, Fiscalía y Policía encabezan la lista de instituciones más denunciadas ante la Defensoría",
-   "resumen": "El Órgano Judicial, el Ministerio Público y la Policía Boliviana encabezan la lista de instituciones con más denuncias ante la Defensoría del Pueblo durante 2026, según el informe preliminar de cierre de gestión presentado por el defensor Pedro Callisaya. \"El Órgano Judicial, el Ministerio Público, la Policía Boliviana y el Régimen Penitenciario son las instituciones más denunciadas\", afirmó Callisaya al presentar los datos, que registran 1.797…",
-   "fecha": "2026-12-28T17:47:38+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261228/bolivia-avanza-apertura-del-mercado-britanico-exportar-achachairu",
-   "titulo": "Bolivia avanza en la apertura del mercado británico para exportar achachairú",
-   "resumen": "El Servicio Nacional de Sanidad Agropecuaria e Inocuidad Alimentaria (Senasag) informó este lunes que se comunicó oficialmente los requisitos fitosanitarios para el ingreso del achachairú boliviano al Reino Unido. En coordinación con los ministerios de Relaciones Exteriores; de Producción Sostenible, Medio Ambiente y Agua; y de la Embajada de Bolivia en el Reino Unido, el Senasag concretó un importante avance para la exportación de achachairú…",
-   "fecha": "2026-12-28T17:46:40+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/nicolas-maduro-captura-altero-poder-venezolano_1798479866",
-   "titulo": "Nicolás Maduro: la captura que alteró el poder venezolano",
-   "resumen": "Gobierno interino. Delcy Rodríguez asumió el mando interino y las negociaciones con la oposición apuntan a elecciones en 2027",
-   "fecha": "2026-12-28T17:44:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/jorge-lovera-afrontara-nuevo-desafio-nacional-potosi_1798479594",
-   "titulo": "Jorge Lovera afrontará un nuevo desafío en Nacional Potosí",
-   "resumen": "Cuando todo apuntaba a su regreso a Guabirá, el mediocampista fue anunciado como nuevo refuerzo del conjunto potosino para la temporada 2027. El ex capitán de Oriente Petrolero afrontará un nuevo desafío en su carrera.",
-   "fecha": "2026-12-28T17:39:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/sube-19-la-cifra-de-fallecidos-por-riadas-calor-y-otros-eventos-adversos-en-el-pa%C3%ADs",
-   "titulo": "Sube a 19 la cifra de fallecidos por riadas, calor y otros eventos adversos en el país",
-   "resumen": "La cifra de personas fallecidas por riadas, golpes de calor y otros eventos adversos registrados en diferentes regiones de Bolivia subió a 19, mientras que otras cinco permanecen desaparecidas, según el reporte del Viceministerio de Defensa Civil, actualizado hasta la mañana de este lunes. De acuerdo con el informe oficial, el departamento de La Paz registra la mayor cantidad de víctimas, con 10 fallecidos, principalmente en el norte paceño,…",
-   "fecha": "2026-12-28T17:37:58+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/congresistas-republicanos-de-florida-respaldaron-el-ataque-de-estados-unidos-a-objetivos-militares-en-la-habana/",
-   "titulo": "Congresistas republicanos de Florida respaldaron el ataque de Estados Unidos a objetivos militares en La Habana",
-   "resumen": "Mario Díaz-Balart, Carlos Giménez y María Elvira Salazar defendieron la operación anunciada por Donald Trump, mientras Cuba la condenó y legisladores cuestionaron su base legal",
-   "fecha": "2026-12-28T17:37:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/especiales/expocruz-feria-adn-empresarial-resiliente_1798478378",
-   "titulo": "Expocruz, una feria con un ADN empresarial resiliente",
-   "resumen": "La Expocruz 2026 otra vez dejó constancia de la pujanza emprendedora. La integración e innovación fue lo más destacado",
-   "fecha": "2026-12-28T17:19:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/fenomenos-climaticos-golpean-a-bolivia-y-dejan-fallecidos-desaparecidos/",
-   "titulo": "Fenómenos climáticos golpean a Bolivia y dejan fallecidos, desaparecidos",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI).- Las intensas lluvias, riadas, inundaciones, deslizamientos y temperaturas extremas golpean a diferentes regiones de Bolivia y dejan personas fallecidas, desaparecidas, familias damnificadas, viviendas destruidas y daños en la infraestructura vial y productiva. Fotos Defensa Civil y RRSS La entrada Fenómenos climáticos golpean a Bolivia y dejan fallecidos, desaparecidos se publicó primero en ABI .",
-   "fecha": "2026-12-28T17:18:38+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/cuba-rompe-relaciones-diplomaticas-estados-unidos-ataque-militar-habana",
-   "titulo": "Cuba rompe relaciones diplomáticas con Estados Unidos tras ataque militar en La Habana",
-   "resumen": "Cuba rompe relaciones con Estados Unidos. Vestido de verde olivo, el ministro de Relaciones Exteriores de la isla, Bruno Rodríguez, confirmó este lunes que su país dará por terminados sus vínculos diplomáticos con Washington tras el ataque de Estados Unidos a una instalación castrense en el puerto de La Habana. El Ejecutivo caribeño añadió que definirá próximamente un margen para que los funcionarios de la Embajada de Washington abandonen la…",
-   "fecha": "2026-12-28T17:15:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-suma-19-fallecidos-cinco-desaparecidos-emergencias-climaticas_1798478023",
-   "titulo": "Bolivia suma 19 fallecidos y cinco desaparecidos por emergencias climáticas",
-   "resumen": "La Paz concentra 10 de las víctimas fatales. Las riadas y deslizamientos dejaron comunidades aisladas, puentes destruidos y cientos de familias damnificadas en distintas regiones del país.",
-   "fecha": "2026-12-28T17:13:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/cristiano-afirma-gol-1-000-sera-mejor-primera-champions-balon-oro_1798477888",
-   "titulo": "Cristiano afirma que su gol 1.000 será \"mejor\" que su primera 'Champions' o Balón de Oro",
-   "resumen": "El astro portugués aseguró que alcanzar los 1.000 goles sería uno de los mayores logros de su carrera, incluso por encima de su primera Champions League o el Balón de Oro. El portugués, que suma 992 tantos, habló de su objetivo durante los premios Globe Soccer en Dubái.",
-   "fecha": "2026-12-28T17:11:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/abc-habilita-transito-sillar-siberia-desplaza-maquinaria-petacas_1798477500",
-   "titulo": "ABC habilita el tránsito en El Sillar y La Siberia y desplaza maquinaria a Petacas",
-   "resumen": "Desde la entidad señalaron que se desplazó toda la maquinaria en los puntos críticos que fueron mapeados ante las intensas lluvias que provocaron derrumbes",
-   "fecha": "2026-12-28T17:05:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/verde-ilusion-acabo-repechaje_1798477404",
-   "titulo": "La Verde: La ilusión se acabó en el repechaje",
-   "resumen": "La selección boliviana le ganó a Surinam 2-1 en el primer juego de la repesca y en la final cayó ante Irak con el mismo resultado 1-2.",
-   "fecha": "2026-12-28T17:03:24+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/mauricio-soria-vuelve-aurora-mira-puesta-tercera-estrella-copa-sudamericana/202612281302171001126.html",
-   "titulo": "Mauricio Soria vuelve a Aurora con la mira puesta en la tercera estrella y la Copa Sudamericana",
-   "resumen": "Con el objetivo claro de devolverle la gloria nacional al «Equipo del Pueblo», Mauricio Soria inicia oficialmente su segundo ciclo al mando de Club Aurora. Tras su primera experiencia en el banquillo celeste entre 2023 y 2024, el estratega...",
-   "fecha": "2026-12-28T17:02:17+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/un-congresista-de-florida-hablo-sobre-los-ataques-a-objetivos-militares-en-cuba-es-posible-que-haya-mas-si-no-hay-un-cambio-real/",
-   "titulo": "Un congresista de Florida habló sobre los ataques a objetivos militares en Cuba: “Es posible que haya más si no hay un cambio real\"",
-   "resumen": "El legislador republicano y cubanoamericano Mario Díaz-Balart calificó la operación como un hito histórico hacia el fin del gobierno comunista en la isla",
-   "fecha": "2026-12-28T17:01:14+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/trump-afirma-que-quiere-una-%E2%80%9Ccuba-libre%E2%80%9D-y-advierte-que-su-paciencia-tiene-l%C3%ADmite",
-   "titulo": "Trump afirma que quiere una “Cuba libre” y advierte que su paciencia tiene límite",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que su objetivo es conseguir una “Cuba libre” y advirtió que su paciencia frente al Gobierno cubano “no es ilimitada”. Trump se pronunció tras confirmar el ataque militar estadounidense contra una instalación militar de La Habana, donde, según Washington, operaba un programa de armamento no tripulado. “Queremos que Cuba sea libre”, manifestó Trump durante una conferencia de prensa, en la que…",
-   "fecha": "2026-12-28T16:58:37+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/28/como-comunicarse-con-familiares-en-cuba-si-se-interrumpe-la-senal-de-los-celulares/",
-   "titulo": "Cómo comunicarse con familiares en Cuba si se interrumpe la señal de los celulares",
-   "resumen": "Una combinación de SMS, teléfonos alámbricos, horarios pactados y personas de confianza permite reducir la incertidumbre ante interrupciones eléctricas o problemas en las radiobases",
-   "fecha": "2026-12-28T16:58:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/reunion-de-seguridad-velasco-plantea-nueva-carcel-y-camaras-con-reconocimiento-facial-HH25772621",
-   "titulo": "Reunión de seguridad: Velasco plantea nueva cárcel y cámaras con reconocimiento facial",
-   "resumen": "Calificó como insuficientes los 500 efectivos llegados al departamento, en el marco de la reunión de seguridad ciudadana que da seguimiento a los seis consen...",
-   "fecha": "2026-12-28T16:57:54.262784+00:00",
-   "medio": "Unitel"
   }
  ]
 }
