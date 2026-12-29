@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T04:06:31.354985+00:00",
+ "actualizado": "2026-12-29T05:55:31.169389+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,34 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
+   "titulo": "EN VIVO: Estados Unidos instó a sus ciudadanos en Cuba que permanezcan refugiados tras la operación militar en La Habana",
+   "resumen": "La advertencia fue difundida por el Departamento de Estado el lunes por la noche. La recomendación está dirigida a los ciudadanos estadounidenses que permanecen en la isla y coincide con las restricciones y el refuerzo de las medidas de seguridad tras la operación militar",
+   "fecha": "2026-12-29T05:43:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/imagenes-satelitales-mostraron-la-magnitud-de-los-danos-de-la-operacion-militar-de-eeuu-contra-una-instalacion-militar-en-la-habana/",
+   "titulo": "Imágenes satelitales mostraron la magnitud de los daños de la operación militar de EEUU contra una instalación militar en La Habana",
+   "resumen": "Los edificios afectados parecen corresponder a almacenes, oficinas o instalaciones de mantenimiento militares. Al menos cuatro recibieron impactos directos, mientras que los restantes sufrieron daños por las explosiones derivadas de los ataques",
+   "fecha": "2026-12-29T05:25:36+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/american-airlines-suspendio-sus-vuelos-a-cuba-hasta-el-1-de-enero-tras-el-ataque-de-estados-unidos-en-la-habana/",
+   "titulo": "American Airlines suspendió sus vuelos a Cuba hasta el 1 de enero tras el ataque de Estados Unidos en La Habana",
+   "resumen": "La aerolínea estadounidense informó que continuará evaluando las condiciones para operar en la región. La compañía realiza entre 22 y 24 vuelos diarios entre Miami y Cuba, una de las principales conexiones aéreas con la isla",
+   "fecha": "2026-12-29T05:00:02+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/resultados-de-powerball-todos-los-numeros-ganadores-del-28-de-diciembre-del-2026/",
+   "titulo": "Resultados de Powerball: todos los números ganadores del 28 de diciembre del 2026",
+   "resumen": "Como cada lunes, esta lotería estadounidense llevó a cabo su más reciente sorteo millonario",
+   "fecha": "2026-12-29T04:31:18+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/reportan-dos-hombres-asesinados-a-tiros-en-el-plan-tres-mil-EI25788419",
    "titulo": "Reportan dos hombres asesinados a tiros en el Plan Tres Mil",
@@ -3485,34 +3513,6 @@
    "resumen": "La psiquiatra Agustina Cosachov cuestionó la sentencia que la condenó a nueve años de prisión por la muerte de Diego Maradona y advirtió de las posibles consecuencias para ejercer la medicina en Argentina, en una publicación el sábado en su cuenta de Instagram. “Este fallo es totalmente injusto. Me ...",
    "fecha": "2026-12-27T17:38:31.590671+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/desate-oleada-furia-internet-simple-hecho-admitir-disfruto-aplaudiendo-cuando-aterriza-avion_1798391839",
-   "titulo": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
-   "resumen": "Algunos en redes sociales consideraron el ritual encantador. Otros se horrorizaron. Uno se sintió tan ofendido por mi confesión que anunció públicamente ―‍y de forma muy grosera―‍ que dejaría de seguirme.",
-   "fecha": "2026-12-27T17:17:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/temor-a-ser-aprehendidos-podria-condicionar-decisiones-judiciales/",
-   "titulo": "Temor a ser aprehendidos podría condicionar decisiones judiciales",
-   "resumen": "",
-   "fecha": "2026-12-27T17:09:31+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/incendio-en-un-edificio-del-centro-cruceno-provoca-el-colapso-del-techo/",
-   "titulo": "Incendio en un edificio del centro cruceño provoca el colapso del techo",
-   "resumen": "",
-   "fecha": "2026-12-27T17:09:26+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/arrestaron-a-un-entrenador-de-basquet-escolar-en-florida-por-pedirle-fotos-intimas-a-jovenes-atletas/",
-   "titulo": "Arrestaron a un entrenador de básquet escolar en Florida por pedirle fotos íntimas a jóvenes atletas",
-   "resumen": "La oficina del sheriff sostiene que el Justin Trumpet usaba promesas de promoción deportiva para generar confianza y luego solicitarle contenido sexual explícito a estudiantes",
-   "fecha": "2026-12-27T16:45:39+00:00",
-   "medio": "Infobae"
   }
  ]
 }
