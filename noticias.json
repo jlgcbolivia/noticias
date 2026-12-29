@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:51:25.813947+00:00",
+ "actualizado": "2026-12-29T21:48:17.100909+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,139 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/gobernacion-crucena-desvincula-a-personal-de-salud-que-no-presto-atencion-al-suboficial-mayberg-mora-IP25806583",
+   "titulo": "Gobernación cruceña desvincula a personal de salud que no prestó atención al suboficial Mayberg Mora",
+   "resumen": "“Todos los que actuaron con indolencia se van. Estamos empezando inmediatamente el proceso de desvinculación, sin excepciones, sin padrinos y sin excusas.”, ...",
+   "fecha": "2026-12-29T21:48:17.100909+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/carreteras-gobierno-instruye-desplazar-equipos-a-zonas-criticas-y-asigna-bs-75-millones-para-mantenimiento-FP25805264",
+   "titulo": "Carreteras: Gobierno instruye desplazar equipos a zonas críticas y asigna Bs 75 millones para mantenimiento",
+   "resumen": "“Tenemos puntos críticos porque hay una inestabilidad”, sostuvo el ministro Mauricio Zamora, en medio de la emergencia por la afectación de las lluvias",
+   "fecha": "2026-12-29T21:48:17.100909+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/esposas-de-policias-piden-destituir-a-personal-de-salud-que-presuntamente-no-atendio-al-suboficial-mora-EP25806046",
+   "titulo": "Esposas de policías piden destituir a personal de salud que presuntamente no atendió al suboficial Mora",
+   "resumen": "“No es la primera que los médicos no atienden a nuestros policías cuando han sido baleados,”, sostuvo una dirigente al denunciar que no hubo atención oportun...",
+   "fecha": "2026-12-29T21:48:17.100909+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/un-bebe-y-tres-ninos-estan-entre-los-10-heridos-del-accidente-en-la-ruta-a-los-yungas-dos-estan-en-terapia-intensiva-HP25803488",
+   "titulo": "Un bebé y tres niños están entre los 10 heridos del accidente en la ruta a los Yungas; dos están en terapia intensiva",
+   "resumen": "Un bebé de siete meses presenta lesiones en la cabeza y será sometido a una cirugía, mientras que otros dos pacientes permanecen en terapia intensiva",
+   "fecha": "2026-12-29T21:48:17.100909+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ypfb-y-anh-realizan-controles-en-surtidores-ante-filas-por-gasolina-en-la-paz-y-el-alto-EP25805616",
+   "titulo": "YPFB y ANH realizan controles en surtidores ante filas por gasolina en La Paz y El Alto",
+   "resumen": "Las autoridades aseguraron que existen volúmenes suficientes de gasolina para garantizar el abastecimiento hasta fin de año. El Gobierno lo atribuye a la esp...",
+   "fecha": "2026-12-29T21:48:17.100909+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/condenan-a-10-anos-de-prision-a-instigador-de-amenazas-para-angel-di-maria-AP25806237",
+   "titulo": "Condenan a 10 años de prisión a instigador de amenazas para Ángel Di María",
+   "resumen": "La justicia argentina condenó a 10 años de prisión a un exjefe de la barra del club Newell’s Old Boys como instigador de dos atentados contra la familia del futbolista Ángel Di María en 2024. Alejandro ‘Rengo’ Ficcadenti fue condenado el lunes por hechos que ocurrieron mientras Di María negociaba co...",
+   "fecha": "2026-12-29T21:48:17.100909+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/real-madrid-cede-al-joven-volante-thiago-pitarch-al-racing-de-santander-GP25805829",
+   "titulo": "Real Madrid cede al joven volante Thiago Pitarch al Racing de Santander",
+   "resumen": "El jugador español del Real Madrid, Thiago Pitarch, jugará lo que resta de temporada en el Racing de Santander en calidad de cedido, anunciaron este martes ambos clubes de LaLiga española. Pitarch, de 19 años, suma 19 partidos oficiales con el conjunto merengue. Irrumpió en el conjunto merengue en l...",
+   "fecha": "2026-12-29T21:48:17.100909+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/venezuela/2026/12/29/cayo-en-miami-un-empresario-ligado-al-regimen-de-maduro-acusado-de-lavar-dinero-con-contratos-de-alimentos-y-petroleo/",
+   "titulo": "Cayó en Miami un empresario ligado al régimen de Maduro acusado de lavar dinero con contratos de alimentos y petróleo",
+   "resumen": "El Departamento de Justicia de Estados Unidos sostiene que Walid Badih El Hage participó en una maniobra para obtener beneficios ilícitos a través de un programa estatal venezolano destinado a alimentar a los sectores más vulnerables",
+   "fecha": "2026-12-29T21:38:36+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/boa-reprograma-vuelos-miami-posterga-conexion-madrid_1798580152",
+   "titulo": "BoA reprograma vuelos desde Miami y posterga conexión con Madrid",
+   "resumen": "La demora del servicio Miami-Santa Cruz obligó a trasladar hasta el miércoles la salida del vuelo hacia la capital española. La aerolínea advierte posibles cambios en otras conexiones",
+   "fecha": "2026-12-29T21:35:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/chile-encuentran-m%C3%A1s-de-200-kilos-de-coca%C3%ADna-en-cami%C3%B3n-con-placa-boliviana",
+   "titulo": "Chile: Encuentran más de 200 kilos de cocaína en camión con placa boliviana",
+   "resumen": "Funcionarios de Aduanas de Chile incautaron 219 kilos y 100 gramos de cocaína, entre clorhidrato y pasta base, ocultos en la estructura de un camión con matrícula boliviana que circulaba en la región de Tarapacá. El hallazgo se produjo durante un operativo de fiscalización realizado mediante un escáner de la Aduana de Iquique. El vehículo, que viajaba vacío con destino a Antofagasta, fue seleccionado para una inspección en función de los…",
+   "fecha": "2026-12-29T21:23:44+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ald-buscan-reconocer-dos-hermanos-logros-internacionales-robotica_1798579383",
+   "titulo": "ALD: buscan reconocer a dos hermanos por sus logros internacionales en robótica",
+   "resumen": "El secretario general de la Asamblea Legislativa Departamental de Santa Cruz, Luis Alberto Ruiz, destacó los logros de ambos estudiantes y consideró que las instituciones deben dar mayor visibilidad a los jóvenes que ponen en alto el nombre del país",
+   "fecha": "2026-12-29T21:23:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/verstappen-elegido-mejor-piloto-formula-1-sexto-ano-consecutivo_1798579368",
+   "titulo": "Verstappen, elegido el mejor piloto de la Fórmula 1 por sexto año consecutivo",
+   "resumen": "El neerlandés de Red Bull lideró la votación de los jefes de equipo de la categoría, por delante del campeón mundial Kimi Antonelli y del británico Lando Norris.",
+   "fecha": "2026-12-29T21:22:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/cinco-muertos-y-mas-de-medio-millon-sin-luz-deja-una-tormenta-invernal-en-el-noreste-de-estados-unidos/",
+   "titulo": "Cinco muertos y más de medio millón sin luz deja una tormenta invernal en el noreste de Estados Unidos",
+   "resumen": "Árboles caídos y accidentes en Virginia y Nueva York cobraron al menos cinco vidas, mientras California se alista para una semana de lluvias extremas con riesgo de inundaciones mortales en Año Nuevo",
+   "fecha": "2026-12-29T21:22:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/murio-ana-gabriela-quinones-esposa-julian-quinones_1798579039",
+   "titulo": "¿De qué murió Ana Gabriela Quiñones, esposa de Julián Quiñones?",
+   "resumen": "Esto se sabe sobre la inesperada muerte de la esposa del futbolista colombiano",
+   "fecha": "2026-12-29T21:17:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-dijo-que-iran-esta-desesperado-por-llegar-a-un-acuerdo-en-plena-crisis-con-cuba/",
+   "titulo": "Trump dijo que Irán “está desesperado por llegar a un acuerdo” en plena crisis con Cuba",
+   "resumen": "El mandatario estadounidense señaló que está “a un paso de la meta con Irán: su capacidad militar ha desaparecido, su economía se ha derrumbado, su petróleo ya no cuenta, sus fondos se han esfumado y su moral está por los suelos”",
+   "fecha": "2026-12-29T21:13:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/meta-30%C3%9730-11-propuestas-para-promover-la-diversificaci%C3%B3n-productiva-basada-en-la",
+   "titulo": "Meta 30×30: 11 propuestas para promover la diversificación productiva basada en la biodiversidad",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Frente al modelo extractivista basado en la extracción intensiva y exportación de recursos naturales no renovables, el biólogo Marco Octavio Ribera, planteó al menos 11 propuestas para promover alternativas productivas y económicas basadas en la biodiversidad, rumbo a cumplir la Meta 30×30.",
+   "fecha": "2026-12-29T21:12:26+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fiscalizan-abastecimiento-combustible-largas-filas-surtidores_1798578003",
+   "titulo": "Fiscalizan el abastecimiento de combustible ante largas filas en los surtidores",
+   "resumen": "Como resultado del operativo YPFB y la ANH descartaron cualquier anormalidad en la provisión de combustibles y que las filas responden a una ola especulativa en el incremento del precio.",
+   "fecha": "2026-12-29T21:00:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/atacan-tiros-periodista-frente-emisora-escolta-murio-atentado/202612291659401001207.html",
+   "titulo": "Periodista es atacado a tiros en Colombia; uno de sus escoltas murió",
+   "resumen": "El periodista José Antonio Hurtado Zocadagüí, director de la emisora Kapital Stereo, fue atacado a tiros frente a su medio de comunicación en Arauca, Colombia. Su vehículo recibió más de 22 impactos de bala; él y uno de sus escoltas resultaron heridos, mientras que otro guardia de seguridad falleció.",
+   "fecha": "2026-12-29T20:59:40+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/fallo-tsa-deja-wilstermann-titulo-primera-cochabamba_1798577807",
+   "titulo": "Un fallo del TSA deja a Wilstermann sin el título de la Primera A de Cochabamba",
+   "resumen": "El conjunto aviador pasó de 95 a 93 puntos tras la resolución del ente federativo, mientras que Municipal Tiquipaya quedó en lo más alto de la tabla con 94 unidades.",
+   "fecha": "2026-12-29T20:56:52+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/paz-arriba-a-eeuu-para-asistir-a-la-reunion-del-escudo-de-las-americas-convocada-por-trump-LP25803668",
    "titulo": "Paz arriba a EEUU para asistir a la reunión del Escudo de las Américas convocada por Trump",
@@ -57,11 +190,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/nuevo-video-revela-llegada-colombiano-asesino-suegro-cunado-plan-tres-mil_1798577247",
+   "titulo": "Nuevo video revela la llegada del colombiano que asesinó a su suegro y cuñado en el Plan Tres Mil",
+   "resumen": "De acuerdo con el informe policial, el conflicto se originó por el cobro de la deuda que las víctimas mantenían con el ciudadano colombiano, quien habría prestado el dinero para la compra de un vehículo",
+   "fecha": "2026-12-29T20:47:27+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/la-fiscalia-de-minneapolis-pide-anular-la-perpetua-de-un-hombre-preso-hace-25-anos-por-matar-a-un-nino/",
    "titulo": "La fiscalía de Minneapolis pide anular la perpetua de un hombre preso hace 25 años por matar a un niño",
    "resumen": "Kawaskii Blanche fue condenado en 1999 por la muerte de un menor de 11 años; ahora la propia acusación admite que el jurado fue engañado con testigos falsos y pruebas ocultadas",
    "fecha": "2026-12-29T20:36:52+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/comarapa-pojo-tiraque-concentraron-niveles-altos-acumulacion-lluvia_1798576610",
+   "titulo": "Comarapa, Pojo y Tiraque concentraron los niveles más altos de acumulación de lluvia",
+   "resumen": "Del jueves 24 en la noche al lunes 28 de madrugada, los departamentos de Santa Cruz y Cochabamba concentraron los niveles de acumulación de agua por lluvia. En Comarapa las precipitaciones alcanzaron 185 milímetros",
+   "fecha": "2026-12-29T20:36:50+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-hombre-fue-acusado-de-matar-a-tiros-en-navidad-a-su-madre-enferma-de-cancer-en-florida/",
@@ -3366,153 +3513,6 @@
    "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) no aplicará este lunes cortes programados en el sector petacas, del tramo La Angostura-Bermejo, del departamento de Santa Cruz, debido a que desplegó maquinaria para el mantenimiento de la calzada tras las precipitaciones pluviales del domingo. “El ministro de Obras […] La entrada ABC descarta cortes en la vía La Angostura-Bermejo y moviliza maquinaria…",
    "fecha": "2026-12-28T16:16:32+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-colcapirhua-convoca-nueva-mesa-dialogo-evitar-cortes-atencion-salud/202612281215591001121.html",
-   "titulo": "Alcaldía de Colcapirhua convoca a nueva mesa de diálogo para evitar cortes en la atención de salud",
-   "resumen": "El sindicato no se presentó a la cita y planteó que la reunión se realice en el Centro de Salud Integral Colcapirhua.",
-   "fecha": "2026-12-28T16:15:59+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/univida-a-tres-dias-de-los-controles-solo-el-23-de-los-vehiculos-compro-el-soat-2027/",
-   "titulo": "Univida: A tres días de los controles, solo el 23% de los vehículos compró el SOAT 2027",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La empresa de seguros y reaseguros personales Univida vendió a la fecha 386.591 pólizas del Seguro Obligatorio de Accidentes de Tránsito (SOAT) 2027, lo que significa que solo el 23% del parque automotor nacional lo adquirió a tres días de concluir el año. “A la fecha […] La entrada Univida: A tres días de los controles, solo el 23% de los vehículos compró el SOAT 2027 se publicó primero en ABI .",
-   "fecha": "2026-12-28T16:13:14+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261228/ministerio-salud-confirma-19-muertes-lluvias-alerta-dengue-zika",
-   "titulo": "Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis",
-   "resumen": "La ministra de Salud, Marcela Flores, confirmó este lunes el fallecimiento de 19 personas en todo el país producto de los fenómenos climáticos registrados los últimos días. \"Hasta ayer (domingo) teníamos en todo el país, cuando hacíamos la conferencia de prensa, 14 decesos; sin embargo, luego se confirmó, lamentablemente, cuatro decesos en Camiri y uno en Chuquisaca, entonces, hemos incrementado a 19 para el día de hoy (lunes)\", afirmó la…",
-   "fecha": "2026-12-28T16:12:15+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://otrokanal.com/videos/todo-por-partes-35/",
-   "titulo": "TODO POR PARTES",
-   "resumen": "Otro Kanal - Emisión lunes 28 de diciembre, 2026.",
-   "fecha": "2026-12-28T16:12:03+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/especiales/crisis-gasolina-diesel-desnudo-deterioro_1798474291",
-   "titulo": "La crisis por gasolina y diésel desnudó el deterioro",
-   "resumen": "Análisis. La escasez de combustible, las denuncias por la “gasolina basura” y la dependencia de las importaciones marcaron este año",
-   "fecha": "2026-12-28T16:11:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/los-lunes-tendran-el-rostro-de-clint-eastwood-en-la-cinemateca-boliviana/",
-   "titulo": "Los lunes tendrán el rostro de Clint Eastwood en la Cinemateca Boliviana",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Su mirada entrecerrada, el ala del sombrero sobre la frente y sus silencios cargados de tensión convirtieron a Clint Eastwood en un rostro inconfundible del cine. El actor y director estadounidense, fallecido a los 96 años, dejó una trayectoria de más de seis décadas que ahora […] La entrada Los lunes tendrán el rostro de Clint Eastwood en la Cinemateca Boliviana se publicó primero en ABI .",
-   "fecha": "2026-12-28T16:10:39+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/cochabamba-mantiene-prohibicion-vender-animales-vias-publicas-mercados/202612281209091001119.html",
-   "titulo": "Cochabamba mantiene la prohibición de vender animales en vías públicas y mercados",
-   "resumen": "El Concejo Municipal ratificó la vigencia de la Ley Municipal 1147/2022 y el Decreto Municipal 482/2025. Prevén operativos de control todos los días de feria y en enero se buscará que los comerciantes cambien de rubro.",
-   "fecha": "2026-12-28T16:09:09+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/trump-advirtio-cuba-que-responde-operacion-militar-sufrira-ataque-devastador-abrumador-paralizante/202612281206561001117.html",
-   "titulo": "Trump advirtió a Cuba que si responde a la operación militar sufrirá un “ataque devastador, abrumador y paralizante”",
-   "resumen": "El presidente dijo que la dictadura preparaba armas “increíblemente sofisticadas”, desde drones hasta torpedos, y que el bombardeo logró destruir todo el proyecto que amenazaba a Estados Unidos.",
-   "fecha": "2026-12-28T16:06:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/inmueble-incautado-al-pablo-escobar-de-goi%C3%A1s-ser%C3%A1-destinado-una-escuela-contra-el",
-   "titulo": "Inmueble incautado al \"Pablo Escobar de Goiás\" será destinado a una escuela contra el narcoterrorismo",
-   "resumen": "El inmueble incautado a Henry Alves Almeida, conocido como el \"Pablo Escobar de Goiás\", será destinado a la instalación de una escuela internacional de lucha contra el narcoterrorismo en Concepción, Santa Cruz, anunció este lunes el ministro de Gobierno, Marco Antonio Oviedo. \"Uno de los inmuebles incautados al narcoterrorista Henry Alves Almeida, incautado en Concepción, va a pasar a propiedad de la Policía Boliviana, para que se instale una…",
-   "fecha": "2026-12-28T16:04:57+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/trump-acusa-cuba-ser-base-espionaje-potencias-extranjeras-contra-eeuu",
-   "titulo": "Trump acusa a Cuba de ser una base de espionaje de potencias extranjeras contra EEUU",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, acusó al Gobierno de Cuba de permitir que su territorio sea utilizado como una base de espionaje y de otras actividades peligrosas de potencias extranjeras contra su país. Afirmó que, por su cercanía geográfica con territorio estadounidense, la isla representa una amenaza para su seguridad. Trump sostuvo que Cuba, ubicada a solo 90 millas de las costas estadounidenses, habría permitido durante…",
-   "fecha": "2026-12-28T15:57:17+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/trump-cuba-servia-de-base-para-potencias-extranjeras-y-lo-mas-insensato-que-podrian-hacer-es-tomar-represalias-BG25769967",
-   "titulo": "Trump: Cuba servía de “base” para potencias extranjeras y lo “más insensato que podrían hacer es tomar represalias”",
-   "resumen": "En su declaración ante los medios, el mandatario de EEUU dijo la isla desarrolló un programa de armamento con misiles amenazantes y sistemas de ataque submar...",
-   "fecha": "2026-12-28T15:55:43.129073+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-se-pronuncia-sobre-ataque-a-cuba-todo-dentro-de-la-democracia-nada-fuera-de-ella-BH25770089",
-   "titulo": "Paz se pronuncia sobre ataque a Cuba: “Todo dentro de la democracia, nada fuera de ella”",
-   "resumen": "El mandatario señaló que la “prioridad inmediata debe ser garantizar la seguridad y la protección de la población civil”",
-   "fecha": "2026-12-28T15:55:43.129073+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/hallan-a-la-mujer-que-fue-secuestrada-por-sujetos-armados-en-montero-AG25769595",
-   "titulo": "Hallan a la mujer que fue secuestrada por sujetos armados en Montero",
-   "resumen": "La mujer fue secuestrada por sujetos armados que la subieron por la fuerza a un vehículo. Estuvo lejos de su familia por casi una semana",
-   "fecha": "2026-12-28T15:55:43.129073+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/la-paz-muere-mujer-que-fue-quemada-por-su-pareja-y-suman-92-casos-de-feminicidio-a-nivel-nacional-LG25769893",
-   "titulo": "La Paz: Muere mujer que fue quemada por su pareja y suman 92 casos de feminicidio a nivel nacional",
-   "resumen": "Este hecho ocurrió en el pasado 20 de diciembre en la zona de Vino Tinto, cuando una pareja en estado de ebriedad tiene una discusión y se produce el ataque ...",
-   "fecha": "2026-12-28T15:55:43.129073+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/salud/se-han-disparado-los-casos-sedes-la-paz-despliega-brigadas-ante-el-repunte-de-malaria-y-chikungunya-MG25769151",
-   "titulo": "“Se han disparado los casos”: Sedes La Paz despliega brigadas ante el repunte de malaria y chikungunya",
-   "resumen": "Las autoridades reportan más de 2.000 casos acumulados en el norte paceño, además de cuadros de diarrea e infecciones respiratorias y urinarias en unas 60 fa...",
-   "fecha": "2026-12-28T15:55:43.129073+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/secretario-general-de-onu-dice-que-ataque-de-eeuu-contra-cuba-viola-el-derecho-internacional-DH25771516",
-   "titulo": "Secretario general de ONU dice que ataque de EEUU contra Cuba viola el derecho internacional",
-   "resumen": "“Lo último que necesita nuestro mundo es otro enfrentamiento militar. El camino a seguir debe ser la desescalada, el diálogo y la diplomacia”, declaró Guterr...",
-   "fecha": "2026-12-28T15:55:43.129073+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/las-reacciones-internacionales-al-ataque-de-estados-unidos-contra-cuba-IH25771687",
-   "titulo": "Las reacciones internacionales al ataque de Estados Unidos contra Cuba",
-   "resumen": "Diferentes jefes de estado se han pronunciado luego de que EEUU lanzara un “ataque de precisión” contra Cuba que destruyó instalaciones militares",
-   "fecha": "2026-12-28T15:55:43.129073+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/sacudon-corrupcion-hace-tocar-fondo-justicia_1798473171",
-   "titulo": "Sacudón: la corrupción hace tocar fondo a la justicia",
-   "resumen": "Nexos. La Fiscalía investiga a Róger Mariaca y al expresidente del Tribunal Supremo, Rómer Saucedo, por vínculos con el narcotráfico",
-   "fecha": "2026-12-28T15:52:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/aprehenden-extranjera-16-paquetes-marihuana-locotal/202612281149141001115.html",
-   "titulo": "Aprehenden a extranjera con 16 paquetes de marihuana en Locotal",
-   "resumen": "La mujer viajaba en un vehículo de servicio expreso con destino a Bulo Bulo. La sustancia fue encontrada en dos equipajes durante un control de UMOPAR.",
-   "fecha": "2026-12-28T15:49:14+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/28/donald-trump-habla-sobre-la-operacion-en-cuba-cada-vez-que-hablamos-con-ellos-rompieron-sus-promesas/",
-   "titulo": "Donald Trump advirtió a Cuba que si responde a la operación militar sufrirá un “ataque devastador, abrumador y paralizante”",
-   "resumen": "El presidente dijo que la dictadura preparaba armas “increíblemente sofisticadas”, desde drones hasta torpedos, y que el bombardeo logró destruir todo el proyecto que amenazaba a Estados Unidos",
-   "fecha": "2026-12-28T15:48:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/historia-liderazgo-sigue-moviendo-bolivia-toyosa_1798472720",
-   "titulo": "Una historia de liderazgo que sigue moviendo a Bolivia: TOYOSA",
-   "resumen": "Con 45 años de trayectoria, TOYOSA, empresa integrante de Grupo Saavedra y distribuidora exclusiva de Toyota en Bolivia, cerró una gestión marcada por la pujanza, la innovación y una visión empresarial de largo plazo",
-   "fecha": "2026-12-28T15:45:20+00:00",
-   "medio": "El Deber"
   }
  ]
 }
