@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T05:55:31.169389+00:00",
+ "actualizado": "2026-12-29T07:26:32.354221+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-consejo-de-seguridad-de-la-onu-celebrara-una-reunion-de-urgencia-tras-la-operacion-militar-de-estados-unidos-contra-cuba/",
+   "titulo": "El Consejo de Seguridad de la ONU celebrará una reunión de urgencia tras la operación militar de Estados Unidos contra Cuba",
+   "resumen": "La convocatoria para este martes fue anunciada inicialmente por la Misión de Rusia ante Naciones Unidas, que informó que había solicitado el encuentro junto con la delegación del régimen chino, en medio de los cuestionamientos internacionales al ataque ordenado por Trump",
+   "fecha": "2026-12-29T07:09:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-recibe-a-los-lideres-del-escudo-de-las-americas-en-florida-tras-la-operacion-militar-de-eeuu-contra-objetivos-militares-en-cuba/",
+   "titulo": "Trump recibe a los líderes del Escudo de las Américas en Florida tras la operación militar de EEUU contra objetivos militares en Cuba",
+   "resumen": "La convocatoria reúne a los representantes de 14 países de América Latina y el Caribe que integran el mecanismo, creado en marzo de 2026. La Casa Blanca extendió invitaciones a Argentina, Bolivia, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guyana, Honduras, Panamá, Paraguay, Perú, República Dominicana y Trinidad y Tobago",
+   "fecha": "2026-12-29T06:14:09+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
    "titulo": "EN VIVO: Estados Unidos instó a sus ciudadanos en Cuba que permanezcan refugiados tras la operación militar en La Habana",
@@ -71,11 +85,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/ffaa-intensifican-tareas-auxilio-desastres-naturales",
+   "titulo": "FFAA intensifican tareas de auxilio por desastres naturales",
+   "resumen": "Las Fuerzas Armadas de Bolivia intensificaron este lunes las tareas de auxilio, evacuación y prevención en el norte del departamento de La Paz, luego de que las intensas lluvias provocaran el desborde de ríos y dejaran varias comunidades incomunicadas. Según el reporte oficial del Ministerio de Defensa, se dispuso el despliegue inmediato de tropas y aeronaves para atender tanto el riesgo de inundación en la población de Tipuani, como el…",
+   "fecha": "2026-12-29T03:21:45+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eju.tv/2026/12/como-mantener-fresca-tu-casa-este-es-el-sencillo-truco-para-bajar-la-temperatura/",
    "titulo": "¿Cómo mantener fresca tu casa? Este es el sencillo truco para bajar la temperatura",
    "resumen": "",
    "fecha": "2026-12-29T03:09:30+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/tarija-se-declara-situacion-desastre-departamental",
+   "titulo": "Tarija se declara en situación de desastre departamental",
+   "resumen": "La Gobernación de Tarija declaró en situación de desastre a ese departamento, luego de una evaluación técnica y económica que determinó que las afectaciones ocasionadas por fenómenos climatológicos adversos, como sequías, lluvias e incendios, superan sus capacidades de respuesta. El director de Medio Ambiente de la Gobernación, Marcelo Moscoso, informó que esta determinación fue asumida en el marco de la Ley 602 de Gestión de Riesgos, ante las…",
+   "fecha": "2026-12-29T03:05:42+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eju.tv/2026/12/la-verde-inicio-su-preparacion-con-miras-al-torneo-sudamericano-sub-20/",
@@ -132,6 +160,13 @@
    "resumen": "La alcaldesa de Villa Abecia, Lidia Galeán, confirmó el hallazgo a través de un comunicado, luego de un operativo de búsqueda coordinado entre personal municipal y comunarios de Camblaya.",
    "fecha": "2026-12-29T02:08:33+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/vida/20261228/tilcayo-es-uno-6-hallazgos-cientificos-que-marcaron-2026",
+   "titulo": "El tilcayo es uno de los 6 hallazgos científicos que marcaron 2026",
+   "resumen": "El tilcayo, felino endémico de Bolivia, es una de las especies vivas que sorprendieron al mundo en 2026, y “nos recuerdan la inmensa diversidad de la vida que aún espera ser descubierta”, informa la reconocida revista de divulgación científica Science News. Esa publicación revista recopiló los descubrimientos más recientes, desde diminutos mamíferos andinos hasta extraños invertebrados marinos identificados mediante sofisticados análisis…",
+   "fecha": "2026-12-29T02:07:10+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/reportan-dos-muertos-arma-fuego-plan-tres-mil_1798509613",
@@ -211,6 +246,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261228/activistas-protestan-ataque-cuba-frente-embajada-eeuu",
+   "titulo": "Activistas protestan por ataque a Cuba frente a la embajada de EEUU",
+   "resumen": "Un contingente policial activó un operativo de cierre de vías en inmediaciones de la embajada de Estados Unidos en La Paz, este lunes en la zona de San Jorge. Alrededor de las 19:00, activistas llegaron hasta la esquina de la sede diplomática de EEUU para expresar su rechazo a las acciones militares estadounidenses en Cuba. Minutos después se registró un amague de enfrentamiento entre activistas que protestaban con banderas de Cuba y otras…",
+   "fecha": "2026-12-29T01:38:04+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/decreto-avala-contratacion-directa-cis-impresion-libro_1798507542",
    "titulo": "Un decreto avala contratación directa del CIS para la impresión de un libro",
    "resumen": "El director del CIS aclaró que el libro en cuestión forma parte de la colección de la Biblioteca del Bicentenario de Bolivia. Su impresión por contratación directa está respaldada por el Decreto supremo 0181.",
@@ -232,6 +274,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261228/exesposa-spencer-desiste-su-denuncia",
+   "titulo": "Exesposa de Spencer desiste de su denuncia",
+   "resumen": "El expresidente del Consejo de la Magistratura, Carlos Spencer, y su exesposa firmaron un acuerdo conciliatorio tras la denuncia por violencia familiar que ella presentó en su contra, confirmó este lunes a Correo del Sur el abogado de la denunciante, Carmelo Torrico. Por este proceso, Spencer cumple 180 días de detención preventiva en el penal de Palmasola.",
+   "fecha": "2026-12-29T01:17:55+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/senador-democrata-pide-rubio-comparecer-congreso-explicar-ataque-cuba_1798506817",
    "titulo": "Senador demócrata pide a Rubio comparecer ante el Congreso para explicar el ataque a Cuba",
    "resumen": "En una carta dirigida a Rubio, Coons señaló que el comité necesita conocer \"qué motivó la decisión de lanzar un ataque contra Cuba y cuál es el plan del Gobierno para evitar una mayor escalada\"",
@@ -251,6 +300,13 @@
    "resumen": "La Prefectura de Argentina informó -en un comunicado- que identificó a un buque pesquero con bandera de la Federación de Rusia",
    "fecha": "2026-12-29T01:07:19+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261228/intensifican-control-migratorio-santa-cruz-500-nuevos-policias",
+   "titulo": "Intensifican control migratorio en Santa Cruz con 500 nuevos policías",
+   "resumen": "El Gobierno anunció este lunes el inicio de controles migratorios en el departamento de Santa Cruz para identificar y expulsar a ciudadanos extranjeros con antecedentes criminales o sin documentos en regla, y asignó un contingente de 500 policías adicionales para reforzar la seguridad en ese departamento. La medida fue presentada en el Comando Departamental de Santa Cruz por el ministro de Gobierno, Marco Antonio Oviedo, quien indicó que los…",
+   "fecha": "2026-12-29T00:56:39+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/desastres-climaticos-caros-le-cuestan-mundo-136-000-millones-dolares-2026_1798505463",
@@ -3457,62 +3513,6 @@
    "resumen": "La ministra de Salud, Marcela Flores, informó este domingo, 27 de diciembre, que en La Paz se contabiliza un total de 10 fallecidos tras las intensas lluvias en el norte del departamento. \"Tenemos una lista de diez fallecidos en La Paz, de los cuales tres se han confirmado con certificado de defunción\", indicó la autoridad en conferencia de prensa. De acuerdo a la ministra, la causa de los decesos es ahogamiento por sumersión y politraumatismo…",
    "fecha": "2026-12-27T18:04:50+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://abi.bo/ministerio-de-salud-reporta-10-personas-fallecidas-a-causa-de-las-riadas/",
-   "titulo": "Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- La ministra de Salud, Marcela Flores, informó este domingo que se registraron 10 personas fallecidas a causa de la crecida de ríos provocada por las intensas lluvias en el país. Además, la autoridad se refirió a los casos de fallecimientos relacionados con la ola de calor. “Tenemos […] La entrada Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas se publicó primero en ABI .",
-   "fecha": "2026-12-27T18:00:13+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/felcn-secuestra-225-paquetes-marihuana-san-matias-san-ignacio_1798394134",
-   "titulo": "Felcn secuestra 225 paquetes de marihuana en San Matías y San Ignacio",
-   "resumen": "En uno de los operativos, un conductor fue aprehendido tras el hallazgo de 20 paquetes en una vagoneta. En el otro, se decomisaron 205 paquetes durante un control vehicular",
-   "fecha": "2026-12-27T17:55:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/riadas-y-el-calor-dejan-fallecidos-en-bolivia-gobierno-despliega-asistencia-y-recomienda",
-   "titulo": "Riadas y el calor dejan fallecidos en Bolivia: Gobierno despliega asistencia y recomienda medidas de cuidado",
-   "resumen": "Luego de registrar más de 10 fallecidos como efecto de los fenómenos del clima en el marco del Súper Niño, el Gobierno informó que mantiene el despliegue de personal y recursos para atender las emergencias provocadas por las riadas y la sequía, mientras recomendó a la población adoptar medidas de prevención ante las temperaturas extremas y el riesgo de enfermedades transmitidas por vectores. El viceministro de Defensa Civil, Roberto Rivero,…",
-   "fecha": "2026-12-27T17:54:06+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/salud-reporta-14-decesos-efectos-super-nino-paz-tarija_1798393834",
-   "titulo": "Salud reporta 14 decesos por efectos del Súper Niño en La Paz y Tarija",
-   "resumen": "El Gobierno señala que los efectos del Súper Niño apenas comienzan en Bolivia y la situación de emergencia permanecerá hasta marzo o abril, alerta el incremento de cinco enfermedades entre ellos dengue, malaria y chikunguña",
-   "fecha": "2026-12-27T17:50:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/gobierno-senala-que-son-10-fallecidos-y-760-familias-daminificadas-en-la-paz-a-causa-de-las-riadas-DF25751064",
-   "titulo": "Gobierno señala que son 10 fallecidos y 760 familias daminificadas en La Paz a causa de las riadas",
-   "resumen": "La ministra de Salud señaló que los diagnósticos de fallecimiento son por sumersión por los desbordes ríos",
-   "fecha": "2026-12-27T17:38:31.590671+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-desborde-de-rio-e-inundacion-en-comarapa-ponen-en-alerta-a-la-poblacion-BF25750607",
-   "titulo": "Santa Cruz: Desborde de río e inundación en Comarapa ponen en alerta a la población",
-   "resumen": "Las intensas lluvias de las últimas horas provocaron la crecida del río en Comarapa y del Río Grande en San Mateo. Varias viviendas, cultivos y tramos carret...",
-   "fecha": "2026-12-27T17:38:31.590671+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/joao-pedro-deslumbra-con-un-hat-trick-para-triunfo-del-chelsea-ante-coventry-KF25750974",
-   "titulo": "João Pedro deslumbra con un hat-trick para triunfo del Chelsea ante Coventry",
-   "resumen": "João Pedro fue el protagonista con un triplete en la victoria 1-3 del Chelsea en su visita al Coventry, este domingo en la jornada 17 de la Premier League. El atacante brasileño celebró así a lo grande su regreso al once titular de los ‘Blues’, por primera vez en dos meses y después de superar una l...",
-   "fecha": "2026-12-27T17:38:31.590671+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/es-totalmente-injusto-dice-psiquiatra-condenada-por-la-muerte-de-maradona-MF25750837",
-   "titulo": "“Es totalmente injusto”, dice psiquiatra condenada por la muerte de Maradona",
-   "resumen": "La psiquiatra Agustina Cosachov cuestionó la sentencia que la condenó a nueve años de prisión por la muerte de Diego Maradona y advirtió de las posibles consecuencias para ejercer la medicina en Argentina, en una publicación el sábado en su cuenta de Instagram. “Este fallo es totalmente injusto. Me ...",
-   "fecha": "2026-12-27T17:38:31.590671+00:00",
-   "medio": "Unitel"
   }
  ]
 }
