@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:00:36.690015+00:00",
+ "actualizado": "2026-12-29T09:57:36.762221+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,13 @@
  },
  "noticias": [
   {
+   "url": "https://www.infobae.com/tendencias/2026/12/29/como-la-ia-puede-transformar-la-vida-social-dentro-de-los-campus-universitarios-segun-un-estudio/",
+   "titulo": "Cómo la IA puede transformar la vida social dentro de los campus universitarios, según un estudio",
+   "resumen": "Profesores de distintas instituciones coinciden en un mismo diagnóstico, mientras intentan encontrar nuevas estrategias para recuperar el contacto presencial que antes definía la experiencia universitaria en el país",
+   "fecha": "2026-12-29T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/marco-rubio-figura-central-en-el-ataque-de-estados-unidos-contra-cuba/",
    "titulo": "Marco Rubio, figura central en el ataque de Estados Unidos contra Cuba",
    "resumen": "Para el secretario de Estado estadounidense, hijo de padres cubanos que abandonaron la isla, La Habana representa tanto una cuestión personal como una prioridad de larga data en su carrera política",
@@ -23,7 +30,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-consejo-de-seguridad-de-la-onu-celebrara-una-reunion-de-urgencia-tras-la-operacion-militar-de-estados-unidos-contra-cuba/",
-   "titulo": "El Consejo de Seguridad de la ONU celebrará una reunión de urgencia tras la operación militar de Estados Unidos contra Cuba",
+   "titulo": "El Consejo de Seguridad de la ONU se reunirá de urgencia tras la operación militar de Estados Unidos contra Cuba",
    "resumen": "La convocatoria para este martes fue anunciada inicialmente por la Misión de Rusia ante Naciones Unidas, que informó que había solicitado el encuentro junto con la delegación del régimen chino, en medio de los cuestionamientos internacionales al ataque ordenado por Trump",
    "fecha": "2026-12-29T07:09:15+00:00",
    "medio": "Infobae"
@@ -139,6 +146,55 @@
    "resumen": "",
    "fecha": "2026-12-29T02:51:50+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/anticiparse-fuerza-naturaleza_1798512674",
+   "titulo": "Anticiparse a la fuerza de la naturaleza",
+   "resumen": "",
+   "fecha": "2026-12-29T02:51:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1798512391",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-29T02:46:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cuba-patria-muerte-mafia-corrupcion_1798512198",
+   "titulo": "Cuba: De patria o muerte a mafia y corrupción",
+   "resumen": "",
+   "fecha": "2026-12-29T02:43:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/democracia-representacion-social_1798512063",
+   "titulo": "Democracia y representación social",
+   "resumen": "",
+   "fecha": "2026-12-29T02:41:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/fin_1798511915",
+   "titulo": "Por fin",
+   "resumen": "",
+   "fecha": "2026-12-29T02:38:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/2026_1798511774",
+   "titulo": "2026",
+   "resumen": "",
+   "fecha": "2026-12-29T02:36:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/malo-siempre-otro_1798511631",
+   "titulo": "El malo es siempre el otro",
+   "resumen": "",
+   "fecha": "2026-12-29T02:33:51+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/chuquisaca-hallan-vida-menor-reportado-desaparecido_1798511074",
@@ -3457,62 +3513,6 @@
    "resumen": "Las intensas lluvias registradas desde la madrugada del sábado provocaron el deslizamiento en el barrio San Francisco. Vecinos y personal municipal continúan...",
    "fecha": "2026-12-27T18:50:11.356079+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/sequia-afecta-a-110-municipios-de-seis-departamentos-del-pais-reporta-defensa-civil-EF25751454",
-   "titulo": "Sequía afecta a 110 municipios de seis departamentos del país, reporta Defensa Civil",
-   "resumen": "El viceministro Roberto Rivero informó que el Gobierno despliega personal para asistir a las regiones golpeadas por la falta de agua",
-   "fecha": "2026-12-27T18:50:11.356079+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/nueva-york-podria-perder-190000-empleos-si-se-cumple-el-peor-escenario-economico-del-contralor/",
-   "titulo": "Nueva York podría perder 190.000 empleos si se cumple el peor escenario económico del contralor",
-   "resumen": "El informe de Mark Levine modela una recesión prolongada hasta 2030, con menor recaudación fiscal y reservas municipales que rondan los USD 2.000 millones",
-   "fecha": "2026-12-27T18:49:11+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-gobernador-del-banco-de-israel-renuncio-dos-anos-antes-de-terminar-su-mandato-y-alerto-sobre-el-costo-de-la-guerra/",
-   "titulo": "El gobernador del Banco de Israel renunció dos años antes de terminar su mandato y alertó sobre el costo de la guerra",
-   "resumen": "En una carta al primer ministro Gadi Eisenkot, Amir Yaron advirtió sobre el endeudamiento, el aumento del presupuesto militar, la baja productividad y los riesgos de un mayor aislamiento internacional",
-   "fecha": "2026-12-27T18:29:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/despliega-mas-de-150-efectivos-para-atender-a-familias-damnificadas-en-el-norte-de-la-paz-y-la-abc-trabaja-para-habilitar-la-via-cochabamba-santa-cruz/",
-   "titulo": "Despliegan más de 150 efectivos para atender a familias damnificadas en el norte de La Paz y la ABC trabaja para habilitar la vía Cochabamba-Santa Cruz",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- El Viceministerio de Defensa Civil desplegó más de 150 efectivos, helicópteros y maquinaria para brindar asistencia humanitaria a 760 familias damnificadas por las riadas en el norte de La Paz. Entretanto, la Administradora Boliviana de Carreteras (ABC) ejecuta trabajos para habilitar la circulación vehicular en la carretera […] La entrada Despliegan más de 150 efectivos para atender a familias…",
-   "fecha": "2026-12-27T18:26:12+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/felcn-secuestra-mas-220-paquetes-droga-operativos-cochabamba-santa",
-   "titulo": "FELCN secuestra más de 220 paquetes con droga en operativos en Cochabamba, Santa Cruz y Potosí",
-   "resumen": "La Fuerza Especial de Lucha Contra el Narcotráfico (FELCN) informó este domingo sobre el secuestro de más de 220 paquetes con marihuana en distintos operativos realizados en los departamentos de Cochabamba, Santa Cruz y Potosí. En Cochabamba, durante un control vehicular, efectivos de UMOPAR Locotal identificaron a una ciudadana brasileña que viajaba en un vehículo de servicio expreso con destino al municipio de Bulo Bulo. En sus dos equipajes…",
-   "fecha": "2026-12-27T18:17:13+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/los-angeles-prohibe-al-publico-comprar-o-manipular-aves-vivas-tras-detectar-gripe-aviar-en-cinco-mercados/",
-   "titulo": "Los Ángeles prohíbe al público comprar o manipular aves vivas tras detectar gripe aviar en cinco mercados",
-   "resumen": "La orden sanitaria mantiene abiertos los comercios para venta alimentaria, exige protección laboral y responde a hallazgos recientes del virus H5N1 en California",
-   "fecha": "2026-12-27T18:12:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/salud-pide-reconocer-sintomas-de-agotamiento-por-calor-para-evitar-complicaciones-graves/",
-   "titulo": "Salud pide identificar síntomas de agotamiento por calor para evitar complicaciones graves",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Ante las altas temperaturas registradas en distintas regiones del país, especialmente en el Chaco tarijeño, el Ministerio de Salud y Deportes recomendó a la población reconocer los primeros síntomas del agotamiento por calor y diferenciarlos de los signos de un golpe de calor, una condición grave que […] La entrada Salud pide identificar síntomas de agotamiento por calor para evitar complicaciones graves…",
-   "fecha": "2026-12-27T18:10:21+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/trump-anuncio-que-prohibira-los-envios-de-dinero-desde-estados-unidos-a-somalia-por-vinculos-con-el-terrorismo/",
-   "titulo": "Trump anunció que prohibirá los envíos de dinero desde Estados Unidos a Somalia por vínculos con el terrorismo",
-   "resumen": "El mandatario republicano aseguró que parte de los fondos enviados por inmigrantes termina en manos de delincuentes y dijo que formalizará la decisión mediante una orden ejecutiva \"para detener a estos estafadores y proteger la seguridad nacional\"",
-   "fecha": "2026-12-27T18:04:51+00:00",
-   "medio": "Infobae"
   }
  ]
 }
