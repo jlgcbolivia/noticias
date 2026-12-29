@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:50:59.397502+00:00",
+ "actualizado": "2026-12-29T18:58:56.753367+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,157 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/ministerio-de-defensa-alerta-sobre-riesgo-alto-de-que-ceda-el-muro-de-contencion-de-tipuani-HP25800171",
+   "titulo": "Ministerio de Defensa alerta sobre “riesgo alto” de que ceda el muro de contención de Tipuani",
+   "resumen": "Entre el 21 y el 28 de diciembre se reportaron tres desaparecidos en este municipio por causas vinculadas al clima, mientras que el saldo nacional asciende a...",
+   "fecha": "2026-12-29T18:58:56.753367+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/evismo-confirma-movilizaciones-para-el-3-de-enero-y-declara-alerta-en-defensa-de-evo-morales-BP25801473",
+   "titulo": "Evismo confirma movilizaciones para el 3 de enero y declara alerta en defensa de Evo Morales",
+   "resumen": "Tras un ampliado de las Seis Federaciones del Trópico de Cochabamba, también se declaró estado de alerta en defensa de Evo Morales, así como también se diero...",
+   "fecha": "2026-12-29T18:58:56.753367+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-expresa-sus-condolencias-a-la-familia-del-suboficial-mora-y-promete-apoyo-del-estado-IP25800686",
+   "titulo": "Paz expresa sus condolencias a la familia del suboficial Mora y promete apoyo del Estado",
+   "resumen": "El suboficial segundo Mayber Gustavo Mora fue asesinado durante el operativo para capturar a un extranjero que había acribillado a un padre y a su hijo en un...",
+   "fecha": "2026-12-29T18:58:56.753367+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/potencias-mundiales-instan-a-eeuu-a-no-volver-a-atacar-a-cuba-LP25801291",
+   "titulo": "Potencias mundiales instan a EEUU a no volver a atacar a Cuba",
+   "resumen": "El ataque ordenado por Trump arrastra a Estados Unidos a un nuevo conflicto en un año marcado por la captura del expresidente venezolano Nicolás Maduro y la ...",
+   "fecha": "2026-12-29T18:58:56.753367+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/viviendas-danadas-caminos-afectados-y-cultivos-perdidos-entre-las-afectaciones-por-el-clima-en-cochabamba-EP25800703",
+   "titulo": "Viviendas dañadas, caminos afectados y cultivos perdidos, entre las afectaciones por el clima en Cochabamba",
+   "resumen": "Las constantes lluvias y la sequía en regiones cochabambinas están causando grandes pérdidas en el departamento",
+   "fecha": "2026-12-29T18:58:56.753367+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/los-clubes-bolivianos-eligen-entrenadores-bajo-la-consigna-de-no-fallar-OJ25798363",
+   "titulo": "Los clubes bolivianos eligen entrenadores bajo la consigna de no fallar",
+   "resumen": "Los dirigentes de los 16 clubes de la División Profesional realizan un minucioso análisis para evitar equivocarse con la elección de entrenadores para el próximo año. En la temporada anterior, ningún club mantuvo a su director técnico desde el principio hasta el final. Se ha vuelto habitual que el p...",
+   "fecha": "2026-12-29T18:58:56.753367+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/max-verstappen-elegido-piloto-del-ano-por-los-directores-de-equipo-de-f1-BJ25797420",
+   "titulo": "Max Verstappen, elegido piloto del año por los directores de equipo de F1",
+   "resumen": "El neerlandés Max Verstappen ha sido elegido piloto del año por sexta temporada consecutiva por los directores de equipo de la Fórmula 1 por delante del campeón, el italiano Kimi Antonelli, anunció este martes la competición en un comunicado. Pese a que el tetracampeón finalizó en segunda posición e...",
+   "fecha": "2026-12-29T18:58:56.753367+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/quienes-usan-sus-vehiculos-para-trabajar-en-eeuu-tendran-una-nueva-deduccion-desde-enero-de-2027/",
+   "titulo": "Quienes usan sus vehículos para trabajar en EEUU tendrán una nueva deducción desde enero de 2027",
+   "resumen": "La modificación también contempla cambios en los montos aplicables a traslados médicos y determinadas reubicaciones por motivos laborales",
+   "fecha": "2026-12-29T18:47:38+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/gobierno-desmiente-evo-y-niega-que-la-familia-de-paz-haya-viajado-eeuu",
+   "titulo": "Gobierno desmiente a Evo y niega que la familia de Paz haya viajado a EEUU",
+   "resumen": "El Gobierno desmintió las aseveraciones de Evo Morales, quien este martes sostuvo que la familia del presidente Rodrigo Paz había viajado a Boca Ratón en Estados Unidos, usando recursos del Estado. “Evo Morales Ayma es un mentiroso que está utilizando información de manera sesgada, afirmando cosas que no son verdad. Está afirmando que la familia del Presidente está de vacaciones en los Estados Unidos, que se había utilizado el avión en esa…",
+   "fecha": "2026-12-29T18:45:06+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/google-revela-sufrio-ciberataque-navidad_1798569863",
+   "titulo": "Google revela que sufrió un ciberataque en Navidad",
+   "resumen": "Según un informe regulatorio presentado hoy ante la Comisión de Bolsa y Valores de Estados Unidos (SEC), el \"atacante aprovechó una vulnerabilidad relacionada con las credenciales de un empleado para obtener copias del código de dos modelos de IA ampliamente disponibles: Gemini 4 Hydrogen y Gemini 4 Carbon\".",
+   "fecha": "2026-12-29T18:44:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/la-joven-que-viajaba-a-casa-por-navidad-y-murio-tras-recibir-disparos-de-un-policia-en-oregon-estaba-desarmada/",
+   "titulo": "La joven que viajaba a casa por Navidad y murió tras recibir disparos de un policía en Oregón estaba desarmada",
+   "resumen": "Las autoridades indicaron que Dustin Beers dio dos advertencias verbales a Katie Timmerman antes de accionar su arma tres veces. Otros agentes llegaron dos minutos después e intentaron auxiliarla",
+   "fecha": "2026-12-29T18:38:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/musk-zuckerberg-altman-amodei-compareceran-congreso-seguridad-ia_1798569446",
+   "titulo": "Musk, Zuckerberg, Altman y Amodei comparecerán en el Congreso sobre la seguridad de la IA",
+   "resumen": "Las audiencias están previstas para el próximo 9 de febrero y se celebrarán ante el Comité de Energía y Comercio de la Cámara de Representantes.",
+   "fecha": "2026-12-29T18:37:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/villegas-afirma-sentirse-respaldado-por-la-fbf-es-un-proceso-que-tiene-mas-puntos-a-favor-que-en-contra/?utm_source=rss&utm_medium=rss&utm_campaign=villegas-afirma-sentirse-respaldado-por-la-fbf-es-un-proceso-que-tiene-mas-puntos-a-favor-que-en-contra",
+   "titulo": "Villegas afirma sentirse respaldado por la FBF: “Es un proceso que tiene más puntos a favor que en contra”",
+   "resumen": "El director técnico de la Selección boliviana de fútbol, Óscar Villegas, afirmó sentirse respaldado por el presidente de la Federación Boliviana de Fútbol (FBF), Oscar Villegas, para seguir en el… The post Villegas afirma sentirse respaldado por la FBF: “Es un proceso que tiene más puntos a favor que en contra” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-29T18:30:17+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/california-se-prepara-ante-riesgo-de-deslaves-mientras-nuevas-tormentas-amenazan-los-angeles/",
+   "titulo": "California se prepara ante riesgo de deslaves mientras nuevas tormentas amenazan Los Ángeles",
+   "resumen": "Sierra Madre recomendó a los residentes de áreas de cañón próximas a la cicatriz del incendio Eaton que revisen sus planes de emergencia ante las lluvias previstas",
+   "fecha": "2026-12-29T18:29:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/pirotecnia-fin-ano-como-proteger-mascotas-ruido-miedo/202612291425201001192.html",
+   "titulo": "Pirotecnia de fin de año: cómo proteger a las mascotas del ruido y el miedo",
+   "resumen": "El Director de Zoonosis también hizo recomendaciones respecto a las comidas para las mascotas; no deben consumir comida saturada en grasas ni condimentadas.",
+   "fecha": "2026-12-29T18:25:20+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/morales-y-el-evismo-presentan-una-proposicion-acusatoria-en-contra-del-presidente-rodrigo-paz/?utm_source=rss&utm_medium=rss&utm_campaign=morales-y-el-evismo-presentan-una-proposicion-acusatoria-en-contra-del-presidente-rodrigo-paz",
+   "titulo": "Morales y el evismo presentan una proposición acusatoria en contra del presidente Rodrigo Paz",
+   "resumen": "El expresidente Evo Morales y sus seguidores de la región del Trópico de Cochabamba presentaron una proposición acusatoria en contra del actual mandatario Rodrigo Paz, con el objetivo de inicie… The post Morales y el evismo presentan una proposición acusatoria en contra del presidente Rodrigo Paz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-29T18:16:59+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/29/estados-unidos-defendio-ante-la-onu-su-operacion-en-cuba-y-advirtio-que-no-permitira-que-el-regimen-se-convierta-en-los-huties-del-caribe/",
+   "titulo": "Estados Unidos defendió ante la ONU su operación en Cuba y advirtió que no permitirá que el régimen se convierta en los “hutíes del Caribe”",
+   "resumen": "El embajador Mike Waltz acusó a La Habana de desarrollar drones suicidas y submarinos explosivos con asistencia de Irán, a solo 90 millas de la costa de Florida",
+   "fecha": "2026-12-29T18:08:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/merco-reconoce-deber-medio-mejor-reputacion-bolivia_1798567178",
+   "titulo": "Merco reconoce a EL DEBER como el medio de mejor reputación de Bolivia",
+   "resumen": "El multimedio encabeza el sector de medios de comunicación y se sitúa entre las 50 empresas con mejor reputación de Bolivia, en una medición independiente y auditada.",
+   "fecha": "2026-12-29T17:59:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/alcaldia-paz-inicio-65-procesos-penales-anteriores-gestiones-municipales_1798567040",
+   "titulo": "Alcaldía de La Paz inició 65 procesos penales contra anteriores gestiones municipales",
+   "resumen": "El alcalde afirmó que las investigaciones surgieron de más de 100 auditorías y denunció presuntos negociados en distintas reparticiones de la Alcaldía.",
+   "fecha": "2026-12-29T17:57:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/bajo-la-lluvia-y-con-resguardo-policial-periodistas-protestan-por-fallo-judicial-y-en-defensa-de-la-libertad-de-expresion/?utm_source=rss&utm_medium=rss&utm_campaign=bajo-la-lluvia-y-con-resguardo-policial-periodistas-protestan-por-fallo-judicial-y-en-defensa-de-la-libertad-de-expresion",
+   "titulo": "Bajo la lluvia y con resguardo policial, periodistas protestan por fallo judicial y en defensa de la libertad de expresión",
+   "resumen": "Bajo la lluvia y con un fuerte resguardo policial, periodistas protestaron en Plaza Murillo contra el fallo judicial que obligó a la rectificación a tres medios y en defensa de… The post Bajo la lluvia y con resguardo policial, periodistas protestan por fallo judicial y en defensa de la libertad de expresión first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-29T17:55:11+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/jubilados-en-eeuu-pueden-excluir-hasta-usd-3000-de-sus-ingresos-imponibles-quienes-califican/",
+   "titulo": "Jubilados en EEUU pueden excluir hasta USD 3.000 de sus ingresos imponibles: quiénes califican",
+   "resumen": "La disposición federal contempla a expolicías, bomberos y personal de rescate que cumplan condiciones específicas sobre su retiro y el origen de sus pagos",
+   "fecha": "2026-12-29T17:52:34+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/video-muestra-la-llegada-del-colombiano-al-lugar-donde-mato-a-su-suegro-y-su-cunado-por-una-deuda-de-us-21000-FJ25799936",
    "titulo": "Video muestra la llegada del colombiano al lugar donde mató a su suegro y su cuñado por una deuda de $us 21.000",
@@ -160,6 +307,13 @@
    "resumen": "El Tribunal Superior de Apelación (TSA) de la Federación Boliviana de Fútbol (FBF) revocó los puntos que Wilstermann había ganado en mesa frente a Mi Llajta, modificando la tabla final de la Primera A de la Asociación de Fútbol de Cochabamba...",
    "fecha": "2026-12-29T16:45:13+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-envio-2-3-toneladas-alimentos-cinco-comunidades-norte-paceno_1798562592",
+   "titulo": "Gobierno envió 2,3 toneladas de alimentos a cinco comunidades del norte paceño",
+   "resumen": "La Fuerza Aérea y Defensa Civil reanudaron los vuelos este martes y el Gobierno trasladará su puesto de coordinación de Ocara a Guanay para organizar la asistencia y verificar qué poblaciones todavía necesitan ayuda.",
+   "fecha": "2026-12-29T16:43:12+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/seguridad/evismo-denuncia-paz-para-juicio-de-responsabilidades-lo-acusa-desde-genocidio-hasta",
@@ -363,6 +517,13 @@
    "resumen": "La decisión tiene efecto retroactivo al 17 de septiembre de 1978 y elimina los derechos y beneficios obtenidos mediante su naturalización, tras la condena por espionaje para Cuba que recibió en abril de 2024",
    "fecha": "2026-12-29T15:43:36+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobierno-santa-cruz-envia-33-toneladas-alimentos-2-200-familias-afectadas-eventos-climaticos_1798558810",
+   "titulo": "Gobierno de Santa Cruz envía 33 toneladas de alimentos para 2.200 familias afectadas por eventos climáticos",
+   "resumen": "Vallegrande, El Trigal, El Puente y Yapacaní recibirán asistencia según las emergencias climáticas que afectan a sus pobladores y productores",
+   "fecha": "2026-12-29T15:40:10+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/guterres-pide-proteger-cubanos-consecuencias-escalada-ee-uu_1798558753",
@@ -1185,8 +1346,8 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: El Consejo de Seguridad de la ONU se reúne para analizar la operación militar de Estados Unidos contra Cuba",
-   "resumen": "El secretario general António Guterres sostuvo que Washington y La Habana deben actuar con máxima cautela para evitar errores de cálculo y remarcó que el derecho internacional debe imponerse al uso de la fuerza",
+   "titulo": "EN VIVO: Estados Unidos extendió la prohibición de vuelos comerciales sobre Cuba tras el bombardeo en La Habana",
+   "resumen": "La FAA justificó la decisión por la continuidad de las operaciones militares, mientras que la Unión Europea mantendrá restricciones similares hasta el 4 de enero",
    "fecha": "2026-12-29T05:43:41+00:00",
    "medio": "Infobae"
   },
@@ -3351,167 +3512,6 @@
    "titulo": "Norte paceño en alerta por más de 2.200 casos de malaria y chikunguña",
    "resumen": "El Sedes advierte que las inundaciones y la falta de agua potable elevan el riesgo de diarreas e infecciones respiratorias. Más de 10 brigadas médicas fueron desplegadas y se prevé el ingreso de un equipo adicional.",
    "fecha": "2026-12-28T13:44:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gobernacion-lluvias-y-riadas-dejan-mas-de-2-500-familias-afectadas-y-muertos-en-la-paz/",
-   "titulo": "Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y muertos en La Paz",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El gobernador de La Paz, Luis Revilla, informó este lunes que, a la fecha, suman más de 2.500 familias damnificadas y nueve muertos por las lluvias y riadas en el departamento. “Estamos hablando a este momento de más de 2.500 familias ya cuantificadas de acuerdo a […] La entrada Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y muertos en La Paz se publicó primero en ABI .",
-   "fecha": "2026-12-28T13:40:39+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/seis-personas-fueron-baleadas-en-un-templo-sij-de-california-la-policia-busca-sospechosos/",
-   "titulo": "Seis personas fueron baleadas en un templo sij de California: la policía busca sospechosos",
-   "resumen": "El ataque ocurrió en el condado de San Joaquin, cuando el recinto albergaba una gran cantidad de personas. La oficina del sheriff detuvo a un individuo, aunque su vínculo con el tiroteo no está confirmado",
-   "fecha": "2026-12-28T13:35:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/abastecimiento-de-combustibles-esta-reforzado-y-bajo-vigilancia-permanente-asegura-la-anh/",
-   "titulo": "Abastecimiento de combustibles está reforzado y bajo vigilancia permanente, asegura la ANH",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La Agencia Nacional de Hidrocarburos (ANH) desplegó controles en las estaciones de servicio de todo el país ante la alta demanda de combustibles por la época de fin de año, por lo que afirmó que el abastecimiento está reforzado y bajo vigilancia permanente. En contacto con […] La entrada Abastecimiento de combustibles está reforzado y bajo vigilancia permanente, asegura la ANH se publicó primero en ABI .",
-   "fecha": "2026-12-28T13:31:53+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/desborde-rios-este-lunes-registran-crecidas-menor-intensidad-alerta-mantiene-nino_1798464639",
-   "titulo": "Tras desborde de ríos, este lunes registran crecidas de menor intensidad, pero la alerta se mantiene por El Niño",
-   "resumen": "Las lluvias y los niveles de los ríos descendieron, pero debido al golpe del fenómeno de El Niño, pronostican que entre enero y febrero de 2027, las afectaciones serán mayores",
-   "fecha": "2026-12-28T13:30:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/28/mike-waltz-embajador-de-eeuu-ante-la-onu-eliminamos-una-amenaza-potencial-a-la-infraestructura-critica-de-florida/",
-   "titulo": "Mike Waltz, embajador de EEUU ante la ONU: “Eliminamos una amenaza potencial a la infraestructura crítica de Florida”",
-   "resumen": "El representante detalló que las instalaciones destruidas podían alcanzar plantas nucleares, bases del Comando Sur y rutas marítimas que van desde Nueva Orleans hasta el Atlántico",
-   "fecha": "2026-12-28T13:30:29+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/eeuu-ataca-instalaciones-militares-habana-anuncia-trump/202612280928281001109.html",
-   "titulo": "EEUU ataca instalaciones militares en La Habana, anuncia Trump",
-   "resumen": "El mandatario señaló que el objetivo era eliminar el “programa ofensivo de drones y misiles” de la isla. En su red Truth Social aseguró que la operación fue un “éxito total” y que destruyó la instalación militar y el astillero naval del puerto habanero.",
-   "fecha": "2026-12-28T13:28:28+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/fbf-propone-cambiar-ingreso-cancha_1798464410",
-   "titulo": "La FBF propone cambiar el ingreso a la cancha",
-   "resumen": "La iniciativa busca darle mayor protagonismo a las hinchadas y permitir que cada club tenga su propio ritual antes de los partidos. El Consejo Superior deberá decidir si aplica el cambio para la temporada 2027.",
-   "fecha": "2026-12-28T13:26:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/vendio-vehiculo-no-tiene-ningun-documento-respaldo-esto-debe-hacer-regularizar-situacion_1798464267",
-   "titulo": "Vendió su vehículo y no tiene ningún documento de respaldo: esto es lo que debe hacer para regularizar su situación",
-   "resumen": "El procedimiento se realiza mediante la actualización extraordinaria del registro vehicular por declaración jurada. Los interesados deben acudir al área de Plataforma para recibir información.",
-   "fecha": "2026-12-28T13:24:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/patria-muerte-venceremos-viceministro-cuba-responde-ataque-ee-uu",
-   "titulo": "‘¡Patria o muerte, venceremos!’: viceministro de Cuba responde tras ataque de EE. UU.",
-   "resumen": "La primera reacción del gobierno de Cuba tras la intervención militar de Estados Unidos fue a través de las redes sociales. En X se expresó el viceministro de Relaciones Exteriores, Carlos Fernández de Cossio. El funcionario lanzó una consigna fiel a la Revolución: “¡Patria o muerte, venceremos!”. El mensaje llegó luego de que el gobierno de Donald Trump anunciara un “ataque de precisión” contra la isla tras varios días de creciente tensión…",
-   "fecha": "2026-12-28T13:15:19+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/zico-reune-sao-paulo-campeones-mundiales-brasilenos-partido-benefico-anual_1798463492",
-   "titulo": "Zico reúne en São Paulo a campeones mundiales brasileños para su partido benéfico anual",
-   "resumen": "Arthur Antunes Coimbra 'Zico', leyenda del fútbol brasileño, reunió este domingo a importantes jugadores retirados, algunos campeones del mundo con la selección Canarinha, y a figuras en activo, en el tradicional partido benéfico que organiza cada fin de año.",
-   "fecha": "2026-12-28T13:11:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/buscan-apoyo-despedir-maria-fernanda-tres-hijo-victimas-lluvias-camiri_1798463376",
-   "titulo": "Buscan apoyo para despedir a María Fernanda y sus tres hijos, víctimas de las lluvias en Camiri",
-   "resumen": "La familia de las cuatro víctimas del derrumbe solicita colaboración para cubrir los gastos del sepelio, luego de que las lluvias provocaran el desplome de su vivienda. Camiri se prepara para declararse en emergencia, según el alcalde.",
-   "fecha": "2026-12-28T13:09:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/cuba-dice-estar-lista-para-repeler-una-agresion-tras-ataque-de-eeuu-que-causo-un-herido-LG25766841",
-   "titulo": "Cuba dice estar lista para repeler una “agresión” tras ataque de EEUU que causó un herido",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, anunció horas antes que el Ejército de su país había lanzado un “ataque de precisión” contra Cuba para elimina...",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/donald-trump-afirma-que-se-utilizaron-32-bombas-en-el-ataque-contra-cuba-EG25766543",
-   "titulo": "Donald Trump afirma que se utilizaron 32 bombas en el ataque contra Cuba",
-   "resumen": "El ataque destruyó “instalaciones militares y el astillero naval del puerto de La Habana”, señaló el presidente de EEUU",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/defensa-civil-reporta-14-fallecidos-en-el-pais-por-riadas-y-altas-temperaturas-PG25765846",
-   "titulo": "Defensa Civil reporta 14 fallecidos en el país por riadas y altas temperaturas",
-   "resumen": "El viceministro de Defensa Civil indicó que son cuatro personas desaparecidas en Tipuani y Sorata",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobernador-velasco-exige-descentralizar-recursos-de-emergencia-el-centralismo-tambien-se-lleva-vidas-NG25766975",
-   "titulo": "Gobernador Velasco exige descentralizar recursos de emergencia: “El centralismo también se lleva vidas”",
-   "resumen": "“Nos dieron solamente Bs 12,4 millones, con menos de 40 días para ejecutar. Si no se ejecuta hasta el 31 de diciembre, se revierte. Recibimos el dinero tarde...",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/gobernacion-de-santa-cruz-extiende-la-emergencia-por-90-dias-y-envia-equipos-a-camiri-y-comarapa-CG25766352",
-   "titulo": "Gobernación de Santa Cruz extiende la emergencia por 90 días y envía equipos a Camiri y Comarapa",
-   "resumen": "Equipos del Sedcam, Searpi y Seguridad Ciudadana fueron movilizados a Camiri y Comarapa; la autoridad reconoció que este tipo de deslizamientos de lodo es im...",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/abc-retira-escombros-de-el-sillar-y-habilita-el-paso-en-la-ruta-nueva-santa-cruz-cochabamba-IG25766718",
-   "titulo": "ABC retira escombros de El Sillar y habilita el paso en la ruta nueva Santa Cruz – Cochabamba",
-   "resumen": "En la zona todavía se observa algunas piedras y lodo sobre la plataforma, sin embargo, ya se retomó el tráfico vehicular",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tome-nota-cuanto-cuesta-recibir-el-ano-nuevo-con-cotillones-en-santa-cruz-AG25766024",
-   "titulo": "Tome nota: ¿Cuánto cuesta recibir el Año Nuevo con cotillones en Santa Cruz?",
-   "resumen": "Vinchas, sombreros, corbatas, centros de mesa y kits de decoración forman parte de la variedad de productos que ofrecen los comerciantes en los mercados cruc...",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/como-diferenciar-el-agotamiento-por-altas-temperaturas-del-golpe-de-calor-estas-son-las-senales-de-alerta-GG25765276",
-   "titulo": "¿Cómo diferenciar el agotamiento por altas temperaturas del golpe de calor? Estas son las señales de alerta",
-   "resumen": "El Ministerio de Salud difundió cómo distinguir el agotamiento por calor del golpe de calor, además de medidas de prevención y primeros auxilios",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/vehiculo-impacta-contra-un-trailer-estacionado-y-los-ocupantes-salen-ilesos-LG25766739",
-   "titulo": "Vehículo impacta contra un tráiler estacionado y los ocupantes salen ilesos",
-   "resumen": "El accidente se registró en la zona del Parque Industrial de la capital cruceña, en circunstancias que se desconocen. La Policía investiga el hecho",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/trump-invita-a-miembros-del-escudo-de-las-americas-a-una-cena-para-el-29-de-diciembre-AD25734004",
-   "titulo": "Trump invita a miembros del ‘Escudo de las Américas’ a una cena para el 29 de diciembre",
-   "resumen": "Hasta este viernes, el presidente Rodrigo Paz no ha confirmado su asistencia a este evento",
-   "fecha": "2026-12-28T13:07:22.827716+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/28/68-anos-de-dictadura-y-una-mision-decisiva-en-la-habana-que-hay-detras-del-operativo-de-estados-unidos-en-cuba/",
-   "titulo": "68 años de dictadura y una misión decisiva en La Habana: qué hay detrás del operativo de Estados Unidos en Cuba",
-   "resumen": "Después de meses trabajando la opción diplomática sin respuesta por parte del régimen, Washington abrió la última ventana para negociar, demostrando al mismo tiempo que puede ejecutar una acción militar sin resistencia de La Habana ni de sus aliados",
-   "fecha": "2026-12-28T13:01:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/1-enero-abrira-libro-pases_1798462607",
-   "titulo": "El libro de pases ya tiene fecha y hay siete clubes impedidos de habilitar jugadores",
-   "resumen": "Oriente y Blooming están prohibidos por la FIFA para habilitar jugadores. El conjunto refinero tiene tres casos ; la Academia informó que pagó y espera salir de la lista de clubes sancionados",
-   "fecha": "2026-12-28T12:58:10+00:00",
    "medio": "El Deber"
   }
  ]
