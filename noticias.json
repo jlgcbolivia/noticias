@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:51:52.666888+00:00",
+ "actualizado": "2026-12-29T13:02:02.893419+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,178 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 2,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/identifican-al-policia-y-al-sospechoso-del-doble-crimen-en-el-plan-tres-mil-que-fallecieron-tras-un-cruce-de-fuego-PJ25795138",
+   "titulo": "Identifican al policía y al sospechoso del doble crimen en el Plan Tres Mil, que fallecieron tras un cruce de fuego",
+   "resumen": "Cuatro personas murieron en dos hechos que se registraron en diferentes zonas de la capital cruceña, pero que están relacionados y que ahora son investigados",
+   "fecha": "2026-12-29T13:02:02.893419+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-viaja-a-florida-para-participar-del-encuentro-del-escudo-de-las-americas-convocada-por-trump-IJ25795915",
+   "titulo": "Rodrigo Paz viaja a Florida para participar del encuentro del Escudo de las Américas convocada por Trump",
+   "resumen": "El encuentro se desarrollará un día después del ataque de EEUU a Cuba. Esta reunión forma parte de la iniciativa de cooperación regional contra el narcotráfi...",
+   "fecha": "2026-12-29T13:02:02.893419+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tras-asesinatos-en-santa-cruz-vocero-presidencial-reconoce-que-se-volvio-frecuente-hablar-de-sicariatos-en-el-pais-OJ25794956",
+   "titulo": "Tras asesinatos en Santa Cruz, vocero presidencial reconoce que se volvió frecuente hablar de sicariatos en el país",
+   "resumen": "“Lo que la población está sufriendo es el ejercicio de la violencia” entre grupos delictivos, lamentó el vocero presidencial, horas después de un nuevo ataqu...",
+   "fecha": "2026-12-29T13:02:02.893419+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/tilcayo-el-gato-boliviano-figura-entre-los-descubrimientos-cientificos-mas-importantes-de-2026-FJ25795347",
+   "titulo": "Tilcayo, el ‘gato boliviano’, figura entre los descubrimientos científicos más importantes de 2026",
+   "resumen": "Tilcayo, una nueva especie de felino silvestre descubierta en los Yungas de La Paz, fue destacado por BBC News Mundo entre los seis mayores descubrimientos c...",
+   "fecha": "2026-12-29T13:02:02.893419+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tarija-declara-desastre-departamental-ante-el-impacto-de-eventos-climaticos-HJ25795121",
+   "titulo": "Tarija declara desastre departamental ante el impacto de eventos climáticos",
+   "resumen": "Las autoridades remiten los informes municipales al Viceministerio de Defensa Civil para gestionar ayuda del Gobierno central, mientras anuncian la habilitac...",
+   "fecha": "2026-12-29T13:02:02.893419+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/detienen-en-cuba-a-lider-opositor-tras-ataques-de-eeuu-NJ25794696",
+   "titulo": "Detienen en Cuba a líder opositor tras ataques de EEUU",
+   "resumen": "Cuesta, de 63 años, fue detenido por agentes de la seguridad del Estado en su domicilio en Alamar, en Cuba",
+   "fecha": "2026-12-29T13:02:02.893419+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/incendio-en-hawai-el-fuego-arraso-57-hectareas-en-kailua-kona-y-amplian-las-evacuaciones-por-el-cambio-de-vientos/",
+   "titulo": "Incendio en Hawái: el fuego arrasó 57 hectáreas en Kailua-Kona y amplían las evacuaciones por el cambio de vientos",
+   "resumen": "Las llamas consumieron 140 acres en Big Island. Bomberos y helicópteros combaten el siniestro con refugios abiertos; en paralelo, habilitaron refugios y el alcalde Kimo Alameda anticipó que solicitará apoyo de la Guardia Nacional",
+   "fecha": "2026-12-29T13:02:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/carlos-lampe-cuenta-pendiente-jugar-clasico-cruceno_1798549270",
+   "titulo": "Carlos Lampe y una cuenta pendiente: jugar el clásico cruceño",
+   "resumen": "El arquero de Bolívar y de la selección boliviana confesó, en una entrevista exclusiva con DIEZ, que durante su juventud soñaba con disputar el duelo entre Oriente Petrolero y Blooming. Aunque su carrera tomó otro rumbo, no descarta la posibilidad de regresar a Santa Cruz en los últimos años de su trayectoria.",
+   "fecha": "2026-12-29T13:01:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/jesus-maraude-mejor-sub-23-bolivia-cuarto-latinoamerica_1798549144",
+   "titulo": "Jesús Maraude, el mejor Sub-23 de Bolivia y cuarto de Latinoamérica",
+   "resumen": "El joven delantero de Always Ready, de apenas 18 años, aparece entre los futbolistas Sub-23 más destacados de la región, según el ranking del portal estadístico SofaScore. Sus números durante la temporada respaldan su proyección.",
+   "fecha": "2026-12-29T12:59:04+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-viaja-cumbre-trump-ataque-cuba-cita-tendra-ausencias/202612290858291001171.html",
+   "titulo": "Paz viaja a la cumbre de Trump tras el ataque a Cuba; la cita tendrá ausencias",
+   "resumen": "Rodrigo Paz figura entre los cinco mandatarios que confirmaron su asistencia al encuentro convocado por Trump en Florida, mientras otros líderes invitados estarán ausentes.",
+   "fecha": "2026-12-29T12:58:29+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/ventura-sur-megainversion-marco-2026-santa-cruz-bolivia_1798548561",
+   "titulo": "Ventura Sur, la megainversión que marcó el 2026 en Santa Cruz y Bolivia",
+   "resumen": "El mall más grande del país abrió sus puertas y se convirtió en uno de los hitos del año para el desarrollo inmobiliario y comercial",
+   "fecha": "2026-12-29T12:49:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/hallan-cuerpo-nino-dylan-tres-dias-busqueda-riada-chuquisaca_1798548249",
+   "titulo": "Hallan el cuerpo del niño Dylan tras tres días de búsqueda por la riada en Chuquisaca",
+   "resumen": "El menor de edad fue localizado en la confluencia de los ríos San Juan del Oro y Grande, en Camblaya. Su padre también perdió la vida tras ser arrastrado por la crecida del río Chico, en el municipio de Las Carreras.",
+   "fecha": "2026-12-29T12:44:09+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/florida-fue-nombrada-el-mejor-estado-para-solteros-en-estados-unidos-asi-supero-a-nueva-york-por-apenas-dos-puntos/",
+   "titulo": "Florida fue nombrada el mejor estado para solteros en Estados Unidos: así superó a Nueva York por apenas dos puntos",
+   "resumen": "WalletHub evaluó los 50 estados en 29 indicadores y el estado del sol encabezó la tabla con 66,26 puntos, impulsado por su oferta de entretenimiento y su mercado laboral",
+   "fecha": "2026-12-29T12:36:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/murio-uno-de-los-seis-hombres-baleados-en-el-tiroteo-en-un-templo-sij-de-california/",
+   "titulo": "Murió uno de los seis hombres baleados en el tiroteo en un templo sij de California",
+   "resumen": "El ataque ocurrió el domingo durante una celebración religiosa con unas 300 personas dentro del establecimiento. Las autoridades descartan un crimen de odio y apuntan a una pelea previa entre los involucrados",
+   "fecha": "2026-12-29T12:33:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/delta-cancela-su-vuelo-entre-miami-y-la-habana-tras-el-cierre-del-espacio-aereo-de-cuba-por-actividad-militar/",
+   "titulo": "Delta cancela vuelos entre Miami y La Habana tras el cierre del espacio aéreo de Cuba por actividad militar",
+   "resumen": "La FAA extendió las restricciones hasta el martes y provocó desvíos y demoras de más de tres horas en todo el Caribe. American Airlines y Southwest también suspendieron sus operaciones hacia la isla en pleno pico de viajes de fin de año",
+   "fecha": "2026-12-29T12:22:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/cuatro-fallecidos-santa-cruz-matan-padre-hijo-operativo-deja-muertos-presunto-autor-policia/202612290815151001169.html",
+   "titulo": "Cuatro fallecidos en Santa Cruz: matan a padre e hijo y operativo deja muertos al presunto autor y a un policía",
+   "resumen": "El asesinato a tiros de un padre y su hijo movilizó a unidades policiales en Santa Cruz. La búsqueda de los presuntos responsables terminó en un enfrentamiento armado en la zona de la doble vía a La Guardia, donde murió un efectivo policial y un ciudadano extranjero. Otros dos uniformados resultaron heridos.",
+   "fecha": "2026-12-29T12:15:15+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://otrokanal.com/videos/repris-del-viernes-de-podcast-del-16-10-2026/",
+   "titulo": "REPRÍS DEL VIERNES DE PODCAST DEL 16/10/2026",
+   "resumen": "🟣 REPRÍS DEL VIERNES DE PODCAST DEL 16/10/2026 ✅ DIEGO AYO: \"NOS QUEDAMOS A COMER ESTIÉRCOL CUANDO PODEMOS DAR EL SALTO TRANSFORMADOR\" ✅ Una conversación sin pelos en la lengua en la que Ayo caracteriza a 12 políticos bolivianos y reflexiona sobre la realidad nacional 🎙️ INVITADO: Diego Ayo, analista, académico, investigador, escritor y podcaster",
+   "fecha": "2026-12-29T12:07:43+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/operacion-militar-divide-america-latina_1798545954",
+   "titulo": "La operación militar divide a América Latina",
+   "resumen": "Rodrigo Paz pidió diálogo y protección para los civiles. México y Brasil condenaron el ataque y Milei lo apoyó.",
+   "fecha": "2026-12-29T12:06:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/dos-mujeres-murieron-en-un-accidente-en-florida-despues-de-que-el-conductor-de-una-camioneta-invadiera-el-carril-contrario/",
+   "titulo": "Dos mujeres murieron en un accidente en Florida después de que el conductor de una camioneta invadiera el carril contrario",
+   "resumen": "La Policía del Condado de Polk investiga si el hombre conducía bajo los efectos de alguna sustancia y con la licencia suspendida",
+   "fecha": "2026-12-29T12:03:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/eeuu-bombardea-puerto-habana-cuba-rompe-relaciones-diplomaticas_1798545729",
+   "titulo": "EEUU bombardea el puerto de La Habana y Cuba rompe relaciones diplomáticas",
+   "resumen": "Cuatro cazas atacaron un astillero 32 minutos después de la orden de Trump, quien dijo que había una amenaza. Fue la mayor acción militar de EEUU en Cuba desde 1961. Díaz-Canel negó que la isla preparara un ataque contra su vecino",
+   "fecha": "2026-12-29T12:02:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/identifican-policia-extranjero-fallecidos-operativo-doble-asesinato_1798545503",
+   "titulo": "Identifican al policía y al extranjero fallecidos durante operativo tras doble asesinato",
+   "resumen": "Como Diego Mauricio Velázquez Ríos fue identificado el ciudadano colombiano y Mayberg Gustavo Mora, el oficial de policía abatido durante el operativo en el barrio Tiluchi en la doble vía a La Guardia.",
+   "fecha": "2026-12-29T11:58:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/analisis-bbc-trump-opto-ataque-limitado-cuba-viene-ahora-incierto_1798545475",
+   "titulo": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
+   "resumen": "Los bombardeos fueron la primera fase de una campaña de presión para instaurar una Cuba \"libre\", les dijo Trump a los periodistas en Mar-a-Lago, su residencia en Florida. Asimismo, advirtió que EE.UU. podría intensificar la ofensiva si Cuba toma represalias.",
+   "fecha": "2026-12-29T11:57:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-hombre-que-mato-a-su-exesposa-y-tres-hijos-en-florida-tenia-antecedentes-de-violencia-domestica/",
+   "titulo": "El hombre que mató a su exesposa y tres hijos en Florida tenía antecedentes de violencia doméstica",
+   "resumen": "Jonathan Haight, de 38 años, fue detenido en 2010 y 2022 por denuncias contra parejas, y la segunda causa fue desestimada tras cumplir un programa para agresores. La investigación avanza mientras el atacante se encuentra hospitalizado",
+   "fecha": "2026-12-29T11:57:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hallan-seis-antenas-starlink-area-restringida-palmasola_1798545396",
+   "titulo": "Hallan seis antenas Starlink en el área más restringida de Palmasola",
+   "resumen": "Los equipos estaban en los techos del penal. Los encontraron en un operativo sorpresa. Ahora rastrean códigos de compra para identificar quienes pagaron por las antenas de internet satelital",
+   "fecha": "2026-12-29T11:56:36+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/cuatro-muertos-en-santa-cruz-matan-a-padre-e-hijo-y-en-el-operativo-de-captura-mueren-el-pistolero-y-un-policia-PJ25794920",
    "titulo": "Cuatro muertos en Santa Cruz: matan a padre e hijo y en el operativo de captura mueren el pistolero y un policía",
@@ -48,6 +216,13 @@
    "resumen": "La iniciativa fue aprobada este mes y rige para funcionarios públicos. Conozca de qué ciudad se trata y en qué país está ubicada",
    "fecha": "2026-12-29T11:51:52.666888+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/vaticano-presenta-max-cachorro-chow-chow-toda-familia-pontificia_1798545021",
+   "titulo": "El Vaticano presenta a Max, el cachorro chow chow de toda \"la familia pontificia\"",
+   "resumen": "\"Max, un cachorro de chow chow de seis meses, llegó al Vaticano como un regalo para el papa León XIV de un donante que prefirió permanecer en el anonimato. Contrariamente a lo publicado en los medios, el cachorro llegó antes del viaje apostólico del Santo Padre a Perú y no tiene ninguna relación con la visita\", precisó el Vaticano.",
+   "fecha": "2026-12-29T11:50:25+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-incorpora-500-policias-anuncia-refuerzos-acuerda-nueva-carcel_1798544678",
@@ -3338,181 +3513,6 @@
    "resumen": "El Ministro de la Presidencia explicó que este proceso busca recuperar la institucionalidad, la seriedad y el profesionalismo del servicio exterior, mediante criterios técnicos para la selección de representantes diplomáticos y la definición de objetivos concretos para el desempeño de sus funciones.",
    "fecha": "2026-12-27T22:22:15+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/hallan-el-cuerpo-de-un-hombre-y-buscan-a-un-nino-tras-riada-en-chuquisaca/",
-   "titulo": "Hallan el cuerpo de un hombre y buscan a un niño tras riada en Chuquisaca",
-   "resumen": "Chuquisaca, 27 de diciembre de 2026 (ABI).- El alcalde de Las Carreras, Cimar Rodríguez, confirmó el hallazgo del cuerpo de un hombre de aproximadamente 40 años e informó que continúa la búsqueda de un niño. Ambos fueron arrastrados por una riada en ese municipio del departamento de Chuquisaca. La autoridad edil explicó que muchos pobladores […] La entrada Hallan el cuerpo de un hombre y buscan a un niño tras riada en Chuquisaca se publicó…",
-   "fecha": "2026-12-27T22:13:39+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/ingrid-volvio-europa-despues-13-anos-fallecio-explosion-fuga-gas_1798409421",
-   "titulo": "Ingrid volvió de Europa después de 13 años, pero falleció tras una explosión por fuga de gas",
-   "resumen": "Ingrid Drew Molina, de 31 años, soñaba con establecerse en Santa Cruz junto a su prometido. Una explosión en la casa que alquiló le provocó quemaduras en más del 90% de su cuerpo y falleció tras varios días recibiendo atención médica.",
-   "fecha": "2026-12-27T22:10:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/trump-anuncio-que-no-firmara-la-ley-que-restringe-las-exportaciones-de-chips-avanzados-perjudica-nuestra-relacion-con-china/",
-   "titulo": "Trump anunció que no firmará la ley que restringe las exportaciones de chips avanzados: \"Perjudica nuestra relación con China\"",
-   "resumen": "El mandatario republicano sostuvo que la iniciativa aprobada por unanimidad en el Congreso es innecesaria y advirtió que Beijing podría acelerar el desarrollo de sus propios semiconductores para reducir su dependencia de Estados Unidos",
-   "fecha": "2026-12-27T22:04:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/cancilleria-boliviana-activa-aplicacion-digital-tramites-consulares_1798408424",
-   "titulo": "Cancillería boliviana activa aplicación digital para trámites consulares",
-   "resumen": "Desde el 11 de enero de 2027 se publicará la convocatoria para la nueva Academia Diplomática Plurinacional",
-   "fecha": "2026-12-27T21:53:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/santa-cruz-alerta-fallecen-madre-tres-hijos-derrumbe-vivienda-camiri-lluvias/202612271751451001095.html",
-   "titulo": "Santa Cruz en alerta: fallecen una madre y sus tres hijos tras el derrumbe de su vivienda en Camiri por las lluvias",
-   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, señaló que las intensas lluvias de las últimas horas provocaron inundaciones, deslizamientos, derrumbes, daños en viviendas e infraestructura vial, además de la interrupción del suministro de agua potable en Camiri.",
-   "fecha": "2026-12-27T21:51:45+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/chile-desplaza-argentina-recibe-uno-cada-tres-emigrantes-bolivia_1798408089",
-   "titulo": "Chile desplaza a Argentina y recibe a uno de cada tres emigrantes de Bolivia",
-   "resumen": "El Censo 2024 registró 329.047 emigrantes en los últimos 12 años. La migración hacia Chile se triplicó y casi la mitad de quienes salieron de Santa Cruz eligió ese destino. El 65% tenía menos de 30 años. La crisis de los 53 días alentó esa decisión",
-   "fecha": "2026-12-27T21:48:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/bomberos-rescatan-mujer-rio-zona-seguencoma/202612271744241001093.html",
-   "titulo": "Bomberos rescatan a una mujer de un río en la zona de Següencoma",
-   "resumen": "Según el reporte oficial, la mujer manifestó que habría sido agredida y empujada al río por su expareja. Personal de la Brigada BERSA de Bomberos “Antofagasta”se movilizó hasta inmediaciones de la avenida Costanera.",
-   "fecha": "2026-12-27T21:44:24+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/anos-exilio-nos-ensenaron-valorar-familia_1798407598",
-   "titulo": "Maricruz Ribera: “Los años en el exilio nos enseñaron a valorar la familia”",
-   "resumen": "Maricruz Ribera comparte la emoción de volver a pasar Navidad en su tierra, recuperar las tradiciones familiares y agradecer por las nuevas oportunidades",
-   "fecha": "2026-12-27T21:40:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/velasco-lamenta-muerte-de-una-madre-y-sus-tres-hijos-en-camiri-no-existen-palabras-para-expresar-esta-tristeza-DF25754412",
-   "titulo": "Velasco lamenta muerte de una madre y sus tres hijos en Camiri: “No existen palabras para expresar esta tristeza”",
-   "resumen": "El gobernador cruceño lamentó la tragedia ocurrida tras el derrumbe de una vivienda por las intensas lluvias y envió su solidaridad a los familiares de las v...",
-   "fecha": "2026-12-27T21:39:32.678381+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/desborde-en-comarapa-y-taponamiento-de-valvula-en-la-represa-ponen-en-alerta-a-los-valles-crucenos-GF25753511",
-   "titulo": "Desborde en Comarapa y taponamiento de válvula en la represa ponen en alerta a los Valles Cruceños",
-   "resumen": "El asambleísta Noel Soto advirtió sobre daños en cultivos, animales y reparticiones públicas, y recordó una minuta de agosto sin respuesta favorable. El gobe...",
-   "fecha": "2026-12-27T21:39:32.678381+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261227/verde-ya-tiene-sus-elegidos-encarar-sudamericano-sub-20",
-   "titulo": "La Verde ya tiene sus elegidos para encarar el Sudamericano Sub-20",
-   "resumen": "La selección boliviana masculina Sub-20 tiene definida la nómina de futbolistas con los que comenzará su preparación para el Campeonato Sudamericano de la categoría, que se disputará en Colombia del 22 de enero al 7 de febrero de 2027, informó este domingo la Federación Boliviana de Fútbol (FBF). El combinado nacional pondrá en marcha su primer microciclo este lunes 28 de diciembre en Santa Cruz, bajo la dirección técnica de Gabriel Ramírez, con…",
-   "fecha": "2026-12-27T21:39:31+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/inundaciones-golpean-valles-amenazan-produccion-agricola_1798407440",
-   "titulo": "Inundaciones golpean a los Valles cruceños y amenazan la producción agrícola",
-   "resumen": "El desborde del río Comarapa afectó cultivos, animales e infraestructura pública. En Saipina preocupa el taponamiento de la última válvula de la represa, fundamental para el riego.",
-   "fecha": "2026-12-27T21:37:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261227/cochabamba-santa-cruz-liberan-vias-san-jacinto-locotal-reabren-carril",
-   "titulo": "Cochabamba-Santa Cruz: Liberan vías en San Jacinto-Locotal y reabren un carril en el puente Antahuacana",
-   "resumen": "Tras desplegar maquinaria pesada en la carretera Cochabamba-Santa Cruz, la Administradora Boliviana de Carreteras (ABC) rehabilitó este domingo la circulación con precaución en ambos sentidos del sector San Jacinto-Locotal y en un carril del puente Antahuacana, luego de que ambos puntos fueran afectados por un deslizamiento y una mazamorra. El personal de la estatal caminera ejecutó labores de despeje de la plataforma y retiro de escombros…",
-   "fecha": "2026-12-27T21:31:15+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/agotamiento-calor-golpe-calor-diferenciarlos-cuando-acudir-medico_1798406693",
-   "titulo": "Agotamiento por calor y golpe de calor: ¿cómo diferenciarlos y cuándo acudir al médico?",
-   "resumen": "El agotamiento puede evolucionar hacia un golpe de calor, una emergencia médica que puede elevar la temperatura corporal hasta los 40 grados.",
-   "fecha": "2026-12-27T21:24:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/trump-dijo-que-el-regimen-de-la-habana-fabrica-misiles-y-drones-en-secreto-es-la-oportunidad-para-liberar-a-cuba/",
-   "titulo": "Trump dijo que el régimen de La Habana fabrica misiles y drones en secreto: “Tenemos la oportunidad de liberar a Cuba”",
-   "resumen": "El presidente de Estados Unidos habló con Fox News durante una llamada telefónica de 20 minutos. Aunque manifestó su preocupación por el supuesto desarrollo de armamento en la isla, evitó pronunciarse sobre una posible acción militar",
-   "fecha": "2026-12-27T21:20:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/arsenal-vuelve-tropezar-aumenta-dudas-liderato_1798406047",
-   "titulo": "El Arsenal vuelve a tropezar y aumenta las dudas sobre su liderato",
-   "resumen": "El Arsenal dejó escapar dos puntos en su visita al Crystal Palace (1-1) y volvió a evidenciar sus dificultades para sostener el ritmo en la Premier League. Kai Havertz adelantó a los de Mikel Arteta con un gol polémico, pero Disasi igualó de cabeza en el minuto 80. El líder suma su quinto empate en las últimas siete jornadas y ve reducido su margen de ventaja a cuatro puntos.",
-   "fecha": "2026-12-27T21:14:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/antoinette-van-dijk-alonso-indacochea-dieron-si_1798405569",
-   "titulo": "Antoinette Van Dijk y Alonso Indacochea se dieron el sí",
-   "resumen": "La reconocida modelo y empresaria y el destacado abogado llegaron al altar este fin de semana para celebrar su historia de amor, que hicieron pública a finales de 2024",
-   "fecha": "2026-12-27T21:06:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/camiri-comarapa-jp-velasco-anuncia-ayuda-municipios-golpeados-lluvias_1798404986",
-   "titulo": "Camiri y Comarapa: JP Velasco anuncia ayuda para los municipios golpeados por las lluvias",
-   "resumen": "Las precipitaciones provocaron inundaciones, derrumbes, daños en viviendas y pérdidas agrícolas. Una familia de cuatro integrantes perdió la vida en Camiri.",
-   "fecha": "2026-12-27T20:56:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/cochabamba-santa-cruz-liberan-vias-en-san-jacinto-locotal-y-reabren-un-carril-en-el-puente-antahuacana/",
-   "titulo": "Cochabamba-Santa Cruz: Liberan vías en San Jacinto-Locotal y reabren un carril en el puente Antahuacana",
-   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- Tras desplegar maquinaria pesada en la carretera Cochabamba-Santa Cruz, la Administradora Boliviana de Carreteras (ABC) rehabilitó este domingo la circulación con precaución en ambos sentidos del sector San Jacinto-Locotal y en un carril del puente Antahuacana, luego de que ambos puntos fueran afectados por un deslizamiento y […] La entrada Cochabamba-Santa Cruz: Liberan vías en San Jacinto-Locotal y…",
-   "fecha": "2026-12-27T20:50:10+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/como-pedir-un-interprete-gratis-en-nueva-york-y-en-que-lugares-deben-ofrecerlo/",
-   "titulo": "Cómo pedir un intérprete gratis en Nueva York y en qué lugares deben ofrecerlo",
-   "resumen": "La guía de la fiscal general Letitia James detalla los servicios de interpretación y traducción sin costo, los plazos en hospitales y las vías de reclamo ante una negativa",
-   "fecha": "2026-12-27T20:47:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/santa-cruz-en-alerta-fallecen-una-madre-y-sus-tres-hijos-tras-el-derrumbe-de-su-vivienda-en-camiri-por-las-lluvias/",
-   "titulo": "Santa Cruz en alerta: fallecen una madre y sus tres hijos tras el derrumbe de su vivienda en Camiri por las lluvias",
-   "resumen": "Santa Cruz, 27 de diciembre de 2026 (ABI).- La Gobernación de Santa Cruz informó este domingo que se mantiene la alerta en el departamento debido a las intensas lluvias y crecidas de ríos. Asimismo, confirmó el fallecimiento de una madre y sus tres hijos en el municipio de Camiri, tras el derrumbe de su vivienda […] La entrada Santa Cruz en alerta: fallecen una madre y sus tres hijos tras el derrumbe de su vivienda en Camiri por las lluvias se…",
-   "fecha": "2026-12-27T20:47:18+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/velasco-santa-cruz-en-alerta-tras-tragedia-en-camiri-y-desborde-de-rios-en-comarapa-GF25753225",
-   "titulo": "Velasco: “Santa Cruz en alerta”, tras tragedia en Camiri y desborde de ríos en Comarapa",
-   "resumen": "Una madre y sus tres hijos fallecieron cuando su vivienda se derrumbó producto de una mazamorra que cayó en Camiri",
-   "fecha": "2026-12-27T20:42:32.187310+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/se-puede-circular-por-la-ruta-nueva-santa-cruz-cochabamba-pese-a-los-derrumbes-esto-dice-la-abc-KF25753595",
-   "titulo": "¿Se puede circular por la ruta nueva Santa Cruz – Cochabamba pese a los derrumbes? Esto dice la ABC",
-   "resumen": "Algunas zonas fueron habilitadas, sin embargo, se anunció una restricción vehicular temporal debido a nuevos derrumbes registrados en seis puntos",
-   "fecha": "2026-12-27T20:42:32.187310+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/solo-el-21-del-parque-automotar-nacional-adquirio-el-soat-se-anuncian-controles-desde-el-1-de-enero-AF25753443",
-   "titulo": "Solo el 21% del parque automotar nacional adquirió el SOAT; se anuncian controles desde el 1 de enero",
-   "resumen": "UniVida informó que se vendieron más de 350.000 pólizas a nivel nacional y advirtió que los controles comenzarán desde el 1 de enero de 2027",
-   "fecha": "2026-12-27T20:42:32.187310+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/evo-morales-denuncia-sabotaje-del-gobierno-tras-corte-de-luz-en-su-programa-dominical-AF25753030",
-   "titulo": "Evo Morales denuncia “sabotaje” del Gobierno tras corte de luz en su programa dominical",
-   "resumen": "Según el expresidente “no es la primera vez” que ocurre algo similar en uno de sus programas y acusó al Gobierno de estar detrás",
-   "fecha": "2026-12-27T20:42:32.187310+00:00",
-   "medio": "Unitel"
   }
  ]
 }
