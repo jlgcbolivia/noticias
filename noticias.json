@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T07:26:32.354221+00:00",
+ "actualizado": "2026-12-29T09:00:36.690015+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/marco-rubio-figura-central-en-el-ataque-de-estados-unidos-contra-cuba/",
+   "titulo": "Marco Rubio, figura central en el ataque de Estados Unidos contra Cuba",
+   "resumen": "Para el secretario de Estado estadounidense, hijo de padres cubanos que abandonaron la isla, La Habana representa tanto una cuestión personal como una prioridad de larga data en su carrera política",
+   "fecha": "2026-12-29T07:25:18+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-consejo-de-seguridad-de-la-onu-celebrara-una-reunion-de-urgencia-tras-la-operacion-militar-de-estados-unidos-contra-cuba/",
    "titulo": "El Consejo de Seguridad de la ONU celebrará una reunión de urgencia tras la operación militar de Estados Unidos contra Cuba",
@@ -30,14 +37,14 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Estados Unidos instó a sus ciudadanos en Cuba que permanezcan refugiados tras la operación militar en La Habana",
-   "resumen": "La advertencia fue difundida por el Departamento de Estado el lunes por la noche. La recomendación está dirigida a los ciudadanos estadounidenses que permanecen en la isla y coincide con las restricciones y el refuerzo de las medidas de seguridad tras la operación militar",
+   "titulo": "EN VIVO: EEUU mantiene conversaciones con el régimen cubano para garantizar una eventual evacuación del personal de su embajada en La Habana",
+   "resumen": "“La seguridad de nuestro personal es nuestra máxima prioridad”, escribió el funcionario del Departamento de Estado, Dylan Johnson. También aseguró que las autoridades mantienen contacto permanente con el equipo diplomático en la capital cubana y que sus integrantes “se encuentran a salvo y seguros”",
    "fecha": "2026-12-29T05:43:41+00:00",
    "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/imagenes-satelitales-mostraron-la-magnitud-de-los-danos-de-la-operacion-militar-de-eeuu-contra-una-instalacion-militar-en-la-habana/",
-   "titulo": "Imágenes satelitales mostraron la magnitud de los daños de la operación militar de EEUU contra una instalación militar en La Habana",
+   "titulo": "Imágenes satelitales revelaron la magnitud de los daños del ataque de EEUU contra una instalación militar en La Habana",
    "resumen": "Los edificios afectados parecen corresponder a almacenes, oficinas o instalaciones de mantenimiento militares. Al menos cuatro recibieron impactos directos, mientras que los restantes sufrieron daños por las explosiones derivadas de los ataques",
    "fecha": "2026-12-29T05:25:36+00:00",
    "medio": "Infobae"
@@ -3506,13 +3513,6 @@
    "resumen": "El mandatario republicano aseguró que parte de los fondos enviados por inmigrantes termina en manos de delincuentes y dijo que formalizará la decisión mediante una orden ejecutiva \"para detener a estos estafadores y proteger la seguridad nacional\"",
    "fecha": "2026-12-27T18:04:51+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/ministerio-salud-contabiliza-10-fallecidos-lluvias-paz",
-   "titulo": "Ministerio de Salud contabiliza 10 fallecidos por las lluvias en La Paz",
-   "resumen": "La ministra de Salud, Marcela Flores, informó este domingo, 27 de diciembre, que en La Paz se contabiliza un total de 10 fallecidos tras las intensas lluvias en el norte del departamento. \"Tenemos una lista de diez fallecidos en La Paz, de los cuales tres se han confirmado con certificado de defunción\", indicó la autoridad en conferencia de prensa. De acuerdo a la ministra, la causa de los decesos es ahogamiento por sumersión y politraumatismo…",
-   "fecha": "2026-12-27T18:04:50+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
