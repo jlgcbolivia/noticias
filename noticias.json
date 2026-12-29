@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T16:56:18.849717+00:00",
+ "actualizado": "2026-12-29T17:50:59.397502+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,90 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/video-muestra-la-llegada-del-colombiano-al-lugar-donde-mato-a-su-suegro-y-su-cunado-por-una-deuda-de-us-21000-FJ25799936",
+   "titulo": "Video muestra la llegada del colombiano al lugar donde mató a su suegro y su cuñado por una deuda de $us 21.000",
+   "resumen": "En el video también se escuchan al menos seis disparos. El sujeto estaba como pasajero en una motocicleta, que se estacionó una cuadra antes de la casa de la...",
+   "fecha": "2026-12-29T17:50:59.397502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/retiran-de-la-morgue-el-cuerpo-del-suboficial-mora-caido-en-operativo-de-captura-de-colombiano-en-santa-cruz-IJ25799230",
+   "titulo": "Retiran de la morgue el cuerpo del suboficial Mora, caído en operativo de captura de colombiano en Santa Cruz",
+   "resumen": "Camaradas trasladaron a una funeraria los restos del efectivo fallecido en un operativo de un extranjero que horas antes disparó y asesinó a un padre y su hi...",
+   "fecha": "2026-12-29T17:50:59.397502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/policia-declara-tres-dias-de-duelo-institucional-y-ascenso-postumo-para-el-suboficial-caido-en-operativo-en-santa-cruz-IJ25797539",
+   "titulo": "Policía declara tres días de duelo institucional y ascenso póstumo para el suboficial caído en operativo en Santa Cruz",
+   "resumen": "Se rendirá un homenaje al suboficial Mayberg Gustavo Mora Navarro, efectivo del grupo CEIP fallecido tras un cruce de fuego con un ciudadano colombiano acusa...",
+   "fecha": "2026-12-29T17:50:59.397502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/farandula/especial-de-unitel-estos-son-los-artistas-bolivianos-que-marcaron-el-2026-DJ25799875",
+   "titulo": "Especial de Unitel: estos son los artistas bolivianos que marcaron el 2026",
+   "resumen": "Desde el folclore hasta los sonidos urbanos, músicos nacionales destacaron este año en las plataformas digitales",
+   "fecha": "2026-12-29T17:50:59.397502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-entre-la-terapia-intensiva-y-el-espejismo-de-la-recuperacion-JF25752568",
+   "titulo": "Bolivia 2026: Entre la terapia intensiva y el espejismo de la recuperación",
+   "resumen": "Mucha patria en los discursos, poca economía en los resultados",
+   "fecha": "2026-12-29T17:50:59.397502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/wilstermann-se-queda-sin-el-titulo-del-futbol-cochabambino-por-fallo-del-tribunal-superior-de-apelaciones-EP25800026",
+   "titulo": "Wilstermann se queda sin el título del fútbol cochabambino por fallo del Tribunal Superior de Apelaciones",
+   "resumen": "Wilstermann perdió el título que había conseguido en la Primera A de la Asociación de Fútbol Cochabamba (AFC) en esta temporada. El Tribunal Superior de Apelaciones de la Federación Boliviana de Fútbol (FBF) le revocó los puntos que el cuadro Rojo había ganado en mesa frente a Mi Llajta, por lo que ...",
+   "fecha": "2026-12-29T17:50:59.397502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/seleccion-brasilena-abre-temporada-2027-amistosos-frente-polonia-suecia_1798565511",
+   "titulo": "La selección brasileña abre la temporada 2027 con amistosos frente a Polonia y Suecia",
+   "resumen": "Brasil abrirá la temporada de 2027 con dos amistosos en Europa frente a Polonia y Suecia durante la fecha FIFA de marzo, según informó este martes la Confederación Brasileña de Fútbol (CBF).",
+   "fecha": "2026-12-29T17:31:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/s%C3%BAperni%C3%B1o-efectos-del-clima-dejan-20-fallecidos-en-una-semana-y-cuatro-desaparecidos",
+   "titulo": "Súperniño: Efectos del clima dejan 20 fallecidos en una semana y cuatro desaparecidos",
+   "resumen": "Los efectos de los fenómenos climáticos asociados al denominado Súperniño dejaron 20 personas fallecidas y cuatro desaparecidas en Bolivia entre el 21 y el 28 de diciembre, según el balance nacional presentado este martes por el ministro de Defensa, Ernesto Justiniano. Asimismo, el reporte señala que tres personas permanecen desaparecidas en Tipuani y una en Sorata, en el departamento de La Paz. Durante la conferencia de prensa, Justiniano…",
+   "fecha": "2026-12-29T17:20:58+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-usps-aplicara-nuevas-tarifas-en-eeuu-desde-enero-de-2027-quienes-pagaran-mas-por-enviar-paquetes/",
+   "titulo": "El USPS aplicará nuevas tarifas en EEUU desde enero de 2027: quiénes pagarán más por enviar paquetes",
+   "resumen": "Los ajustes contemplan variaciones de hasta 7,9% en determinadas modalidades y un recargo por combustible que también modificará el costo final",
+   "fecha": "2026-12-29T17:08:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/riesgo-colapso-muro-tipuani-obliga-activar-alerta-evacuacion_1798563898",
+   "titulo": "Riesgo de colapso de un muro en Tipuani obliga a activar una alerta de evacuación",
+   "resumen": "El Ministro de Defensa pidió a las familias alejarse de las riberas y acatar cualquier instrucción de evacuación. El Ejército y la Armada refuerzan los defensivos ante la crecida del río.",
+   "fecha": "2026-12-29T17:04:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/imagenes-satelitales-muestran-antes-despues-ataque-ee-uu-cuba_1798563584",
+   "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
+   "resumen": "Trump afirmó que el ataque fue llevado a cabo por aviones de combate que lanzaron 32 bombas, las cuales impactaron en los objetivos previstos en su totalidad.",
+   "fecha": "2026-12-29T16:59:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-regulador-estadounidense-extiende-a-37-millones-de-vehiculos-tesla-la-investigacion-por-las-manijas-electronicas/",
+   "titulo": "Un regulador estadounidense extiende a 3,7 millones de vehículos Tesla la investigación por las manijas electrónicas",
+   "resumen": "La NHTSA elevó la pesquisa a análisis de ingeniería, una etapa previa a un posible retiro del mercado que abarca casi toda la flota de la marca en circulación nacional",
+   "fecha": "2026-12-29T16:57:20+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/una-mujer-es-presentada-como-complice-del-asesinato-de-su-padre-y-su-hermano-su-pareja-es-autor-del-doble-crimen-HJ25797473",
    "titulo": "Una mujer es presentada como cómplice del asesinato de su padre y su hermano; su pareja es autor del doble crimen",
@@ -106,6 +190,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/economia/destinan-bs-6-millones-reponer-viviendas-familias-damnificadas-lluvias_1798561939",
+   "titulo": "Destinan más de Bs 6 millones para reponer viviendas de familias damnificadas por las lluvias",
+   "resumen": "El ministro de Obras Públicas, Mauricio Zamora, garantizó Bs 75 millones para el pago de las empresas encargadas del mantenimiento y rehabilitación de vías afectadas por las intensas precipitaciones",
+   "fecha": "2026-12-29T16:32:19+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/policia-declara-tres-dias-duelo-suboficial-fallecido-operativo-santa-cruz/202612291231461001188.html",
    "titulo": "Policía declara tres días de duelo por suboficial fallecido en operativo en Santa Cruz",
    "resumen": "El efectivo murió tras recibir un disparo durante un operativo para capturar al presunto autor del asesinato de un padre y su hijo, en Santa Cruz. Otros dos policías resultaron heridos.",
@@ -191,7 +282,7 @@
   },
   {
    "url": "https://eldeber.com.bo/pais/gobierno-recibe-us-35-millones-bid-enfrentar-sequia-reporta-bs-117-8-millones-ejecutados-emergencias_1798559793",
-   "titulo": "Gobierno recibe $us 35 millones del BID para enfrentar la sequía y reporta Bs 117,8 millones ejecutados en emergencias",
+   "titulo": "Gobierno recibe $us 35 millones del BID para enfrentar la sequía",
    "resumen": "El Gobierno reportó que los recursos del organismo internacional ya fueron depositados y se trabaja en su ejecución. También confirmó asistencia extranjera en combustible, vituallas y equipamiento para atender los desastres naturales.",
    "fecha": "2026-12-29T15:56:33+00:00",
    "medio": "El Deber"
@@ -290,7 +381,7 @@
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/alina-fernandez-la-hija-de-fidel-castro-que-no-lleva-su-apellido-como-huyo-de-cuba-y-su-critica-al-regimen-desde-el-exilio-en-miami/",
    "titulo": "Alina Fernández, la hija de Fidel Castro que no lleva su apellido: cómo huyó de Cuba y su crítica al régimen desde el exilio en Miami",
-   "resumen": "Su historia arranca antes del triunfo de la revolución cubana y tiene más capas de las que cualquiera imaginaría. A los 70 años, tomó posición pública tras los ataques militares estadounidenses contra La Habana",
+   "resumen": "Su historia arranca antes del triunfo de la revolución cubana y tiene más capas de las que cualquiera imaginaría. A los 70 años, tomó posición pública tras los operativos militares estadounidenses en La Habana",
    "fecha": "2026-12-29T15:36:36+00:00",
    "medio": "Infobae"
   },
@@ -3422,97 +3513,6 @@
    "resumen": "Oriente y Blooming están prohibidos por la FIFA para habilitar jugadores. El conjunto refinero tiene tres casos ; la Academia informó que pagó y espera salir de la lista de clubes sancionados",
    "fecha": "2026-12-28T12:58:10+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/tendencias/interesante/20261228/predicciones-nostradamus-3-hechos-que-pueden-marcar-nuevo-ano",
-   "titulo": "Predicciones de Nostradamus: 3 hechos que pueden marcar el nuevo año",
-   "resumen": "¿Qué nos espera en 2027? A pocos días de despedir el año, las miradas vuelven a posarse sobre uno de los personajes más misteriosos de la historia: Nostradamus, el hombre al que se le atribuye haber anticipado algunos de los acontecimientos más trascendentales de la humanidad. Nacido el 14 de diciembre de 1503 en Saint-Rémy-de-Provence, Francia, Michel de Nôtre-Dame dejó un legado de escritos que, casi cinco siglos después de su publicación,…",
-   "fecha": "2026-12-28T12:51:04+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/quien-manda-cuba-familia-castro-diaz-canel-cupula-militar_1798462244",
-   "titulo": "¿Quién manda en Cuba?, de la familia Castro a Díaz-Canel y la cúpula militar",
-   "resumen": "A pesar de que el mando formal recae en el presidente del país, Miguel Díaz-Canel, y en las instituciones del Estado, el Partido Comunista, el único legal del país, y las Fuerzas Armadas Revolucionarias (FAR) son estructuras rectoras de la política nacional, ambas bajo la influencia clave del expresidente Raúl Castro.",
-   "fecha": "2026-12-28T12:50:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261228/descubren-monumental-mosaico-2300-anos-complejo-donde-se-formo",
-   "titulo": "Descubren monumental mosaico de 2.300 años en el complejo donde se formó Alejandro Magno",
-   "resumen": "Arqueólogos en el norte de Grecia descubrieron un monumental mosaico de aproximadamente 150 metros cuadrados y unos 2.300 años de antigüedad en el Gimnasio Real de Mieza, complejo donde se cree que el filósofo Aristóteles enseñó al joven Alejandro Magno y a otros miembros de la élite macedonia. Miles de piedritas de colores La pieza fue construida hacia mediados del siglo IV antes de Cristo, durante el reinado de Filipo II de Macedonia, padre de…",
-   "fecha": "2026-12-28T12:48:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobernacion-paz-destina-bs-100-millones-atender-emergencias-87-municipios_1798462032",
-   "titulo": "Gobernación de La Paz destina Bs 100 millones para atender emergencias en 87 municipios",
-   "resumen": "El gobernador Revilla anunció el desembolso de hasta 900.000 bolivianos por municipio. La mayor parte del presupuesto, 78 millones de bolivianos, será transferida para comprar combustible, alquilar maquinaria y atender los daños ocasionados por las lluvias.",
-   "fecha": "2026-12-28T12:47:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261228/soria-vuelve-tomar-riendas-del-equipo-aurora-e-incorpora-jugadores",
-   "titulo": "Soria vuelve a tomar las riendas del equipo de Aurora e incorpora jugadores",
-   "resumen": "Mauricio Soria Portillo es el nuevo entrenador del club Aurora para la temporada 2027. El “Equipo del pueblo” hizo oficial el retorno del timonel cochabambino en sus redes sociales, señalando que llega para liderar el nuevo desafío junto a la hinchada cochabambina. ¡Que sea el inicio de un gran camino, bienvenido a tu casa profe!, dice el mensaje del equipo celeste en su cuenta de Facebook. Con pasado en 2023 y 2024 como adiestrador, Soria…",
-   "fecha": "2026-12-28T12:45:22+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/fbf-tiene-previsto-revelar-este-lunes-fallo-villegas-raldes_1798461807",
-   "titulo": "La FBF tiene previsto revelar este lunes el fallo sobre Villegas y Raldes",
-   "resumen": "El Tribunal de Ética debe dar a conocer este lunes su determinación sobre los procesos que involucran al entrenador de la selección boliviana y al presidente de Oriente Petrolero. Desde la Federación Boliviana de Fútbol señalaron a DIEZ que el dictamen debería conocerse hasta el mediodía.",
-   "fecha": "2026-12-28T12:43:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/verde-sub-20-pone-marcha-preparacion-sudamericano_1798461647",
-   "titulo": "La Verde Sub-20 pone en marcha su preparación para el Sudamericano",
-   "resumen": "El seleccionado nacional inició este lunes su concentración en Santa Cruz con una preselección de 33 futbolistas. Gabriel Ramírez estará al frente de los trabajos, que servirán para definir la nómina definitiva de 23 jugadores que viajarán a Colombia.",
-   "fecha": "2026-12-28T12:40:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261228/vecinos-2-otb-tiquipaya-plantan-35o-arbolitos-riberas-del-rio-taquina",
-   "titulo": "Vecinos de 2 OTB de Tiquipaya plantan 35o arbolitos en riberas del río Taquiña",
-   "resumen": "“Guardianes del río Taquiña”, así se denominan los activistas, voluntarios y ambientalistas de la iniciativa ciudadana de la Plataforma para la Conservación de las Áreas Protegidas y Ecosistemas Estratégicos en Cochabamba, cuyo propósito es realizar acciones locales para fortalecer la conservación en las riberas del río Taquiña en el municipio Tiquipaya.",
-   "fecha": "2026-12-28T12:39:37+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261228/ingenieria-escala-sorprendente-crea-disena-fabrica-aviones-miniatura",
-   "titulo": "Ingeniería a escala Sorprendente: crea, diseña y fábrica aviones en miniatura",
-   "resumen": "Entre piezas, herramientas y aviones en miniatura, Édgar Villarroel Suárez mantiene viva una pasión que comenzó hace más de seis décadas: construir aeronaves a escala. En su domicilio, ubicado en la zona de Santa Rosa, en Colcapirhua, instaló un taller donde diseña, fabrica y ensambla distintos modelos de ala fija y drones. Cada creación lleva parte de su ingenio, pues él mismo elabora gran parte de las piezas y desarrolla diseños propios.",
-   "fecha": "2026-12-28T12:36:54+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/ee-uu-ataco-cuba-ahora-otras-3-preguntas-clave-operacion-militar-isla_1798461383",
-   "titulo": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
-   "resumen": "El presidente Donald Trump ha asegurado que, a primera hora de este lunes, su ejército llevó a cabo un \"ataque de precisión\" contra la isla caribeña, en el que fueron destruidos una instalación militar y un astillero naval situados en el puerto de La Habana.",
-   "fecha": "2026-12-28T12:36:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/veia-humo-parte-naranja-oscura-candela-testimonios-cubanos-presenciaron-ataque-ee-uu_1798461266",
-   "titulo": "\"Se veía el humo y la parte naranja oscura, como la candela\": los testimonios de los cubanos que presenciaron el ataque de EE.UU.",
-   "resumen": "\"Estábamos durmiendo. Nosotros vivimos aquí en las calles en Cuba, tú sabes, y sentimos el primer impacto, la primera bomba, y nos despertamos todos los que estamos durmiendo aquí.",
-   "fecha": "2026-12-28T12:34:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261228/cinco-departamentos-sufren-desastres-consecuencia-lluvias-calor-extremo",
-   "titulo": "Cinco departamentos sufren desastres a consecuencia de lluvias y calor extremo",
-   "resumen": "Las intensas lluvias caídas durante el fin de semana provocaron riadas, inundaciones y deslizamientos en los departamentos de Chuquisaca, La Paz, Santa Cruz, Cochabamba y Tarija, con afectaciones a viviendas, unidades educativas, áreas de cultivo y carreteras. Entre las emergencias que se produjeron está el caso de dos personas que hasta el cierre de esta edición permanecían desaparecidas luego de que la crecida del río Chico arrastrara dos…",
-   "fecha": "2026-12-28T12:32:23+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/28/la-razon-por-la-que-liverpool-perdio-su-titulo-de-patrimonio-mundial/",
-   "titulo": "La razón por la que Liverpool perdió su título de Patrimonio Mundial",
-   "resumen": "La UNESCO resolvió retirar la distinción en 2021 tras concluir que los nuevos proyectos urbanísticos dañaron de manera irreversible el histórico frente portuario",
-   "fecha": "2026-12-28T12:30:07+00:00",
-   "medio": "Infobae"
   }
  ]
 }
