@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:02:02.893419+00:00",
+ "actualizado": "2026-12-29T14:05:13.785328+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,139 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-una-deuda-de-us-21000-derivo-en-el-asesinato-de-un-padre-y-su-hijo-se-arresto-a-dos-mujeres-KJ25796518",
+   "titulo": "Fiscalía: Una deuda de $us 21.000 derivó en el asesinato de un padre y su hijo; se arrestó a dos mujeres",
+   "resumen": "El sospechoso del doble crimen es el ciudadano colombiano Diego Mauricio Velásquez Ruiz, quien fue abatido por la Policía en un cruce de fuego",
+   "fecha": "2026-12-29T14:05:13.785328+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hubo-cruce-de-fuego-fiscalia-confirma-que-colombiano-abatido-asesino-a-un-policia-e-hirio-a-otros-dos-HJ25796111",
+   "titulo": "“Hubo cruce de fuego”: Fiscalía confirma que colombiano abatido asesinó a un policía e hirió a otros dos",
+   "resumen": "Los heridos están en una clínica mientras que el cuerpo del uniformado asesinado fue llevado a la morgue de la capital cruceña",
+   "fecha": "2026-12-29T14:05:13.785328+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/suspenden-audiencia-de-apelacion-de-carlos-spencer-que-buscaba-revocar-su-detencion-preventiva-DJ25795732",
+   "titulo": "Suspenden audiencia de apelación de Carlos Spencer, que buscaba revocar su detención preventiva",
+   "resumen": "Su defensa solicitaba la aplicación de medidas menos gravosas bajo el argumento de que la resolución inicial habría incurrido en presuntas irregularidades y ...",
+   "fecha": "2026-12-29T14:05:13.785328+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-paz-irupana-se-declara-en-emergencia-por-granizada-que-dejo-240-familias-damnificadas-BJ25795620",
+   "titulo": "La Paz: Irupana se declara en emergencia por granizada que dejó 240 familias damnificadas",
+   "resumen": "Los daños en cultivos y viviendas alcanzan a 34 comunidades del municipio. Para atender la contingencia, la Gobernación de La Paz transferirá 900.000 bolivia...",
+   "fecha": "2026-12-29T14:05:13.785328+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/embarrancamiento-en-morochata-dejo-al-conductor-fallecido-y-otras-personas-heridas-IJ25795962",
+   "titulo": "Embarrancamiento en Morochata dejó al conductor fallecido y otras personas heridas",
+   "resumen": "El siniestro se registró este domingo, aparentemente el clima dificultó la visibilidad a la hora de transitar y el conductor perdió el control",
+   "fecha": "2026-12-29T14:05:13.785328+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/ministro-atribuye-filas-por-combustible-la-especulaci%C3%B3n-e-insiste-en-que-se-mantendr%C3%A1-el",
+   "titulo": "Ministro atribuye filas por combustible a la especulación e insiste en que se mantendrá el precio de la gasolina",
+   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, atribuyó las filas registradas en estaciones de servicio, principalmente en el eje central del país, a una sobredemanda motivada por la especulación y descartó que exista, por el momento, la intención de incrementar el precio de los combustibles. La autoridad se pronunció a tiempo de un operativo de control en estaciones de servicio, debido a la demanda que existe del combustible.",
+   "fecha": "2026-12-29T14:04:41+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/sub-20-espera-cerrar-amistosos-completar-preparacion_1798552728",
+   "titulo": "La Sub-20 espera cerrar amistosos para completar su preparación",
+   "resumen": "La Verde trabaja en Santa Cruz hasta el 20 de enero y busca concretar amistosos, aunque las dificultades logísticas y las conexiones aéreas complican la planificación.",
+   "fecha": "2026-12-29T13:58:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/nochevieja-en-times-square-que-se-puede-llevar-cuando-ingresar-y-los-controles-previstos-para-el-jueves/",
+   "titulo": "Nochevieja en Times Square: qué se puede llevar, cuándo ingresar y los controles previstos para el jueves",
+   "resumen": "Cerca de un millón de personas se reúne cada 31 de diciembre en Manhattan para ver el \"ball drop\". Estos son los consejos de vestimenta, objetos prohibidos y horarios de acceso para asistir",
+   "fecha": "2026-12-29T13:50:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/veo-luz-voz-que-animo-buzo-continuar-mineros-atrapados-sorata/202612290947151001177.html",
+   "titulo": "“Veo una luz”: la voz que animó a un buzo a continuar hasta los mineros atrapados en Sorata",
+   "resumen": "En medio de la oscuridad total, el suboficial segundo Freddy Quispe Cussi pensó en regresar. Se encomendó a Dios y decidió avanzar un poco más. Entonces escuchó un grito entre las sombras: “¡Veo una luz, veo una luz! ¡Están viniendo!”.",
+   "fecha": "2026-12-29T13:47:15+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/senamhi-emite-alerta-naranja-lluvias-fuertes-martes-14-provincias-paz/202612290942551001175.html",
+   "titulo": "Senamhi emite alerta naranja por lluvias fuertes para este martes en 14 provincias de La Paz",
+   "resumen": "El Senamhi activó una alerta naranja por lluvias moderadas a fuertes en 14 provincias de La Paz para este martes 29 de diciembre.",
+   "fecha": "2026-12-29T13:42:55+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-lejos-historia-asi-le-fue-asumio-raldes_1798550652",
+   "titulo": "Oriente Petrolero, lejos de su historia: así le fue desde que asumió Raldes",
+   "resumen": "Desde que Ronald Raldes asumió la presidencia de Oriente Petrolero, el equipo no ha logrado consolidarse entre los protagonistas del fútbol boliviano. Su mejor ubicación fue el quinto puesto en 2026, mientras que en dos temporadas consecutivas terminó en el undécimo lugar. Los resultados deportivos se suman a una profunda crisis económica e institucional que mantiene en incertidumbre el futuro del club.",
+   "fecha": "2026-12-29T13:24:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/conmebol-busca-potenciar-experiencias-digitales-cara-2030_1798550621",
+   "titulo": "Conmebol busca potenciar sus experiencias digitales de cara a 2030",
+   "resumen": "La iniciativa busca mejorar la experiencia de los aficionados y comprender mejor su interacción con las competiciones. El acuerdo contempla los principales torneos de clubes y eventos de la Confederación hasta 2030.",
+   "fecha": "2026-12-29T13:23:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/hallan-seis-antenas-starlink-carcel-palmasola-abren-investigacion/202612290921311001173.html",
+   "titulo": "Hallan seis antenas Starlink en la cárcel de Palmasola y abren investigación",
+   "resumen": "El gobernador de la cárcel de Palmasola en Santa Cruz, Víctor Ponce, informó este lunes que seis antenas de internet satelital Starlink fueron halladas en los techos de uno de los pabellones del penal, durante un operativo sorpresa. Producto del...",
+   "fecha": "2026-12-29T13:21:31+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/filas-surtidores-gobierno-despliega-controles-surtidores-descarta-alza-precio_1798550214",
+   "titulo": "Ante filas en surtidores, Gobierno despliega controles en surtidores y descarta alza del precio",
+   "resumen": "YPFB, la ANH y la Policía desplegaron operativos para verificar existencias, despachos y ventas en las estaciones de servicio. La petrolera estatal pidió a la población evitar compras innecesarias y aseguró que hay combustible disponible.",
+   "fecha": "2026-12-29T13:16:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/beneficiarios-del-seguro-social-en-eeuu-recibiran-pagos-anticipados-estas-son-las-fechas/",
+   "titulo": "Beneficiarios del Seguro Social en EEUU recibirán pagos anticipados: estas son las fechas",
+   "resumen": "El cambio en el calendario alcanzará a quienes reciben SSI y a determinados jubilados, sobrevivientes y personas con discapacidad debido al feriado de Año Nuevo y al fin de semana",
+   "fecha": "2026-12-29T13:14:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/gaston-rodriguez-esta-planes-blooming_1798549660",
+   "titulo": "Gastón Rodríguez está en planes de Blooming",
+   "resumen": "El arquero uruguayo, de 32 años, milita actualmente en Montevideo City Torque y aparece como una alternativa para reforzar el arco celeste. Cristian Díaz y la dirigencia analizan las posibles incorporaciones bajo tres criterios para conformar el plantel de 2027.",
+   "fecha": "2026-12-29T13:07:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/california-se-convirtio-en-el-epicentro-del-crimen-tecnologico-organizado-ladrones-intentaron-robar-usd-200-millones-en-chips-de-nvidia/",
+   "titulo": "California se convirtió en el epicentro del crimen tecnológico organizado: ladrones intentaron robar USD 200 millones en chips de Nvidia",
+   "resumen": "Un equipo de seguridad privada frustró el golpe más audaz del año, que expone las fallas estructurales del sistema logístico estadounidense",
+   "fecha": "2026-12-29T13:05:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/villegas-alerta-falta-delanteros-bolivianos-hay-deficit-nuestro-pais_1798549459",
+   "titulo": "Villegas alerta sobre la falta de delanteros bolivianos: \"Hay un déficit en nuestro país\"",
+   "resumen": "El entrenador de la selección boliviana analizó en exclusiva con DIEZ la escasez de atacantes nacionales en el fútbol profesional. Señaló que la presencia mayoritaria de extranjeros en esa posición reduce las alternativas para conformar la Verde y reconoció que es un problema que requiere mucho trabajo.",
+   "fecha": "2026-12-29T13:04:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/alerta-meteorologica-en-filadelfia-se-esperan-algunas-lluvias-y-nevadas-a-ultima-hora-del-martes-y-hasta-el-miercoles/",
+   "titulo": "Alerta meteorológica en Filadelfia: Se esperan algunas lluvias y nevadas a última hora del martes y hasta el miércoles",
+   "resumen": "Un sistema de baja presión podría dejar hasta 2,5 centímetros de acumulación en los sectores más fríos, con riesgo de calles resbaladizas durante el desplazamiento matutino",
+   "fecha": "2026-12-29T13:04:16+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/identifican-al-policia-y-al-sospechoso-del-doble-crimen-en-el-plan-tres-mil-que-fallecieron-tras-un-cruce-de-fuego-PJ25795138",
    "titulo": "Identifican al policía y al sospechoso del doble crimen en el Plan Tres Mil, que fallecieron tras un cruce de fuego",
@@ -2087,6 +2220,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/te-puede-interesar/historia-liderazgo-sigue-moviendo-bolivia-toyosa_1798472720",
+   "titulo": "Una historia de liderazgo que sigue moviendo a Bolivia: TOYOSA",
+   "resumen": "Con 45 años de trayectoria, TOYOSA, empresa integrante de Grupo Saavedra y distribuidora exclusiva de Toyota en Bolivia, cerró una gestión marcada por la pujanza, la innovación y una visión empresarial de largo plazo",
+   "fecha": "2026-12-28T15:45:20+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/gobernadora-pando-admite-50-50-enfrio-pide-retomarlo_1798472574",
    "titulo": "La Gobernadora de Pando admite que el 50/50 “se enfrió” y pide retomarlo",
    "resumen": "Gabriela de Paiva espera que el diálogo con el Gobierno se reanude a comienzos de 2027. El Ejecutivo ofreció a las gobernaciones el 1% de la coparticipación tributaria. Santa Cruz plantea comenzar con el 5%.",
@@ -3373,146 +3513,6 @@
    "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Este domingo, los integrantes de la agrupación Hiru Hichu sufrieron un accidente de tránsito en la carretera que conecta La Paz con Desaguadero. «¿Qué se supone que debemos hacer con los choferes que manejan borrachos? Acabamos de sufrir un accidente», reportó el grupo a través de sus […] La entrada Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero se publicó primero…",
    "fecha": "2026-12-27T23:26:09+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-candidato-de-los-estudiantes-gano-las-elecciones-presidenciales-de-serbia-con-el-866-de-los-votos/",
-   "titulo": "Fin de la era de Vucic: el candidato de los estudiantes arrasó en las elecciones y es el nuevo presidente de Serbia",
-   "resumen": "Radomir Saicic, un profesor de Química de 65 años, asumirá la jefatura del Estado dos meses después de que la fuerza que lo respalda consiguiera mayoría absoluta en el Parlamento",
-   "fecha": "2026-12-27T23:24:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cuba-costo-demagogia_1798413334",
-   "titulo": "Cuba: el costo de la demagogia",
-   "resumen": "",
-   "fecha": "2026-12-27T23:15:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/4-fallecidos-4-viviendas-afectadas-militares-movilizan-camiri-retirar-tierra-escombros_1798413314",
-   "titulo": "Cuatro fallecidos y 4 viviendas afectadas: militares se movilizan en Camiri para retirar tierra y escombros",
-   "resumen": "Militares, Defensa Civil y personal municipal trabajan en la limpieza de viviendas afectadas por los deslizamientos. Cuatro integrantes de una misma familia perdieron la vida.",
-   "fecha": "2026-12-27T23:15:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cambia-realmente-ley-inversiones_1798413088",
-   "titulo": "¿Qué cambia realmente con la Ley de Inversiones?",
-   "resumen": "",
-   "fecha": "2026-12-27T23:11:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/alerta-naranja-en-vigencia-hasta-el-4-de-enero/",
-   "titulo": "Alerta naranja en vigencia hasta el 4 de enero",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- Bolivia mantiene vigente la alerta naranja por lluvias, inundaciones, desbordes de ríos, riadas y deslizamientos hasta el 4 de enero de 2027, debido al riesgo de nuevas precipitaciones y mayores afectaciones en distintas regiones del país. El monitoreo nacional reporta daños en 17 municipios, además de 760 […] La entrada Alerta naranja en vigencia hasta el 4 de enero se publicó primero en ABI .",
-   "fecha": "2026-12-27T23:03:39+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/tres-niveles-gestion-urbana-ciudad-santa-cruz_1798412317",
-   "titulo": "Los tres niveles de gestión urbana para la ciudad de Santa Cruz",
-   "resumen": "",
-   "fecha": "2026-12-27T22:58:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/maximos-septiembre-caida-diciembre-asi-movio-dolar-2026_1798412183",
-   "titulo": "De los máximos de septiembre a la caída de diciembre: así se movió el dólar en 2026",
-   "resumen": "La divisa llegó a Bs 12,26 en el mercado oficial durante septiembre y cerró diciembre en Bs 11,68. La evolución de las reservas, el ingreso de dólares y la política cambiaria marcarán el próximo año.",
-   "fecha": "2026-12-27T22:56:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/seis-departamentos-alerta-pronostico-tormentas-electricas-lluvias_1798412149",
-   "titulo": "Seis departamentos, bajo alerta tras pronóstico de tormentas eléctricas y lluvias",
-   "resumen": "Defensa Civil advierte sobre precipitaciones moderadas y temporalmente fuertes, acompañadas de descargas eléctricas, desde este domingo hasta la madrugada del lunes.",
-   "fecha": "2026-12-27T22:55:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/riqueza-bolivia-no-sabe-transformar_1798412052",
-   "titulo": "La riqueza que Bolivia no sabe transformar",
-   "resumen": "",
-   "fecha": "2026-12-27T22:54:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/constitucion-economica-2_1798411890",
-   "titulo": "La Constitución económica (2)",
-   "resumen": "",
-   "fecha": "2026-12-27T22:51:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/seis-cambios-precio-diesel-reabren-debate-fondo-estabilizacion_1798411676",
-   "titulo": "Seis cambios en el precio del diésel reabren debate sobre un fondo de estabilización",
-   "resumen": "El transporte advierte que las fluctuaciones del carburante dificultan la planificación de tarifas y pide un mecanismo que amortigüe las futuras alzas. La Cámara de Transporte propuso un fideicomiso de $us 300 millones para financiar la importación.",
-   "fecha": "2026-12-27T22:47:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/no-queremos-guerra-no-tememos-diaz-canel-responde-posible-operacion-militar-ee-uu-cuba_1798411639",
-   "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
-   "resumen": "\"Defendemos la paz y promovemos el entendimiento entre naciones, como también, nadie lo dude, defenderemos nuestra soberanía e integridad territorial si nos agreden\", escribió el presidente cubano.",
-   "fecha": "2026-12-27T22:47:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/los-abrazo-hasta-el-final-el-doloroso-adios-a-maria-fernanda-y-sus-tres-hijos-de-7-6-y-4-anos-de-edad-en-camiri-PF25754478",
-   "titulo": "Los abrazó hasta el final: el doloroso adiós a Maria Fernanda y sus tres hijos de 7, 6 y 4 años de edad en Camiri",
-   "resumen": "La mujer fue hallada sin vida este domingo junto a sus dos niñas y su niño bajo los escombros de su vivienda en el barrio San Francisco",
-   "fecha": "2026-12-27T22:43:32.666854+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/desborde-de-rio-en-comarapa-y-taponamiento-de-valvula-en-la-represa-ponen-en-alerta-a-los-valles-crucenos-GF25753511",
-   "titulo": "Desborde de río en Comarapa y taponamiento de válvula en la represa ponen en alerta a los Valles Cruceños",
-   "resumen": "El asambleísta Noel Soto advirtió sobre daños en cultivos, animales y reparticiones públicas, y recordó una minuta de agosto sin respuesta favorable. El gobe...",
-   "fecha": "2026-12-27T22:43:32.666854+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/baja-de-presion-en-el-gasoducto-carrasco-cochabamba-obliga-al-cierre-automatico-de-valvulas-en-el-sillar-informa-ypfb-BF25754126",
-   "titulo": "Baja de presión en el gasoducto Carrasco–Cochabamba obliga al cierre automático de válvulas en El Sillar, informa YPFB",
-   "resumen": "YPFB Transporte S.A. reportó el incidente en el sector Barros Negros, afectado por lluvias y derrumbes, sin daños personales ni ambientales, y activó rutas a...",
-   "fecha": "2026-12-27T22:43:32.666854+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/bolivia-enfrenta-emergencias-por-fenomenos-climaticos-que-dejan-fallecidos-desaparecidos-damnificadas-y-danos-materiales/",
-   "titulo": "Fenómenos climáticos golpean a Bolivia y dejan fallecidos, desaparecidos, damnificados y daños materiales",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- Las intensas lluvias, riadas, inundaciones, deslizamientos y temperaturas extremas golpean a diferentes regiones de Bolivia y dejan personas fallecidas, desaparecidas, familias damnificadas, viviendas destruidas y daños en la infraestructura vial y productiva. Ante esta situación, el Gobierno nacional activó planes de contingencia y desplegó brigadas médicas, ayuda […] La entrada Fenómenos climáticos…",
-   "fecha": "2026-12-27T22:36:10+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/que-inmigrantes-podrian-perder-la-parte-reembolsable-de-cuatro-creditos-fiscales-y-desde-cuando/",
-   "titulo": "Qué inmigrantes podrían perder la parte reembolsable de cuatro créditos fiscales y desde cuándo",
-   "resumen": "Norma del IRS restringiría devoluciones tributarias para personas con ciertos estatus migratorios, mientras dos demandas federales buscan suspenderla antes de 2027",
-   "fecha": "2026-12-27T22:32:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1798410720",
-   "titulo": "Cara a Cara",
-   "resumen": "",
-   "fecha": "2026-12-27T22:32:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/multideportivo/20261227/ocho-golfistas-bolivianos-reciben-invitacion-su-ranking-mundial",
-   "titulo": "Ocho golfistas bolivianos reciben invitación por su ranking mundial para disputar el LAAC 2027",
-   "resumen": "La Federación Boliviana de Golf (FBG) informa que el país estará representado por ocho deportistas en el Latin America Amateur Championship (LAAC) 2027, uno de los torneos masculinos más importantes que cumplirá con su decimosegunda edición y que se desarrollará en Playa del Carmen, México (del 14 al 17 de enero). Vicente Quiroga, Flavio Sameja, Cristian Terceros, Eric Velasco, Benjamín Chávez, Enrique Galindo, Matías Monasterio y Mateo Pérez…",
-   "fecha": "2026-12-27T22:22:18+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/bolivia-establece-requisitos-metas-gestion-designacion-embajadores/202612271822151001097.html",
-   "titulo": "Bolivia establece requisitos y metas de gestión para la designación de embajadores",
-   "resumen": "El Ministro de la Presidencia explicó que este proceso busca recuperar la institucionalidad, la seriedad y el profesionalismo del servicio exterior, mediante criterios técnicos para la selección de representantes diplomáticos y la definición de objetivos concretos para el desempeño de sus funciones.",
-   "fecha": "2026-12-27T22:22:15+00:00",
-   "medio": "Opinión"
   }
  ]
 }
