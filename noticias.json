@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T10:57:15.458189+00:00",
+ "actualizado": "2026-12-29T11:51:52.666888+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,90 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/cuatro-muertos-en-santa-cruz-matan-a-padre-e-hijo-y-en-el-operativo-de-captura-mueren-el-pistolero-y-un-policia-PJ25794920",
+   "titulo": "Cuatro muertos en Santa Cruz: matan a padre e hijo y en el operativo de captura mueren el pistolero y un policía",
+   "resumen": "El colombiano que asesinó a padre e hijo murió en un intercambio de disparos en Tiluchi, donde también falleció el suboficial segundo Mayver Gustavo Mora Nav...",
+   "fecha": "2026-12-29T11:51:52.666888+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/vuelven-las-filas-por-gasolina-a-surtidores-a-dias-del-inicio-de-la-fiesta-de-ano-nuevo-FJ25794313",
+   "titulo": "Vuelven las filas por gasolina a surtidores a días del inicio de la fiesta de Año Nuevo",
+   "resumen": "Los conductores se quejan de la espera. En La Paz aseguran que deben estar en la fila por lo menos media hora. Desde YPFB aseguran que el precio de la gasoli...",
+   "fecha": "2026-12-29T11:51:52.666888+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/recuperan-el-cuerpo-sin-vida-de-dilan-el-nino-que-fue-arrastrado-por-la-crecida-del-rio-en-chuquisaca-NJ25794678",
+   "titulo": "Recuperan el cuerpo sin vida de Dilan, el niño que fue arrastrado por la crecida del río en Chuquisaca",
+   "resumen": "La alcaldesa de Villa Abecia, Lidia Galeán, confirmó la localización mediante un comunicado oficial, resultado de un operativo conjunto entre personal munici...",
+   "fecha": "2026-12-29T11:51:52.666888+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/mujer-denuncia-que-fue-violada-por-tres-sujetos-luego-de-abordar-un-taxi-al-salir-de-un-local-NJ25794867",
+   "titulo": "Mujer denuncia que fue violada por tres sujetos luego de abordar un taxi al salir de un local",
+   "resumen": "El hecho se registró en la ciudad de Cochabamba, la víctima asegura que el conductor se desvió de la ruta y dos sujetos más subieron al vehículo para agredir...",
+   "fecha": "2026-12-29T11:51:52.666888+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/tendencias/una-ciudad-premiara-a-funcionarios-por-casarse-y-tener-hijos-conozca-donde-esta-ubicada-HJ25794751",
+   "titulo": "Una ciudad premiará a funcionarios por casarse y tener hijos; conozca dónde está ubicada",
+   "resumen": "La iniciativa fue aprobada este mes y rige para funcionarios públicos. Conozca de qué ciudad se trata y en qué país está ubicada",
+   "fecha": "2026-12-29T11:51:52.666888+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-incorpora-500-policias-anuncia-refuerzos-acuerda-nueva-carcel_1798544678",
+   "titulo": "Santa Cruz incorpora 500 policías, anuncia refuerzos y acuerda una nueva cárcel",
+   "resumen": "La reunión en el Comité pro Santa Cruz se realizó en medio de la preocupación por el sicariato, el crimen organizado, el narcotráfico y otros hechos violentos que golpearon a Santa Cruz en los últimos meses. Se avanza en la agenda",
+   "fecha": "2026-12-29T11:44:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/aumento-salarial-enfrenta-demandas-60-apuesta-dialogo-tripartito_1798544384",
+   "titulo": "Aumento salarial enfrenta demandas de hasta 60% y apuesta al diálogo tripartito",
+   "resumen": "La discusión para 2027 pondrá en consideración el encarecimiento del costo de vida, las dificultades del sector empresarial y la necesidad de equilibrar las demandas laborales con la sostenibilidad de las fuentes de trabajo.",
+   "fecha": "2026-12-29T11:39:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/retornan-filas-gasolina-ypfb-atribuye-inusual-sobredemanda_1798544135",
+   "titulo": "Retornan las filas por gasolina y YPFB las atribuye a una “inusual sobredemanda”",
+   "resumen": "La espera por el carburante se observó en el eje central del país, mientras que en las afueras de la refinería Guillermo Elder Bell cisternas aguardan para descargar. Marcelo Blanco manifestó que se incrementó los despachos hasta un 30%",
+   "fecha": "2026-12-29T11:35:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/la-oea-apela-al-respeto-del-derecho-internacional-y-una-soluci%C3%B3n-pac%C3%ADfica-tras-el-ataque-de",
+   "titulo": "La OEA apela al respeto del Derecho Internacional y a una \"solución pacífica\" tras el ataque de EEUU contra Cuba",
+   "resumen": "EUROPA PRESS El secretario general de la Organización de los Estados Americanos (OEA), Albert Ramdin, ha hecho un llamamiento a respetar el Derecho Internacional y ha apelado a una \"solución pacífica de controversias\" tras los bombardeos perpetrados el lunes por el Ejército de Estados Unidos contra la capital de Cuba, La Habana, que dejaron un herido y daños materiales, según las autoridades de la isla.",
+   "fecha": "2026-12-29T11:28:44+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/florida-aplica-cambios-tributarios-y-electorales-desde-el-1-de-enero/",
+   "titulo": "Florida aplica cambios tributarios y electorales desde el 1 de enero",
+   "resumen": "La ampliación de la exención para vivienda principal, nuevas exigencias para votantes y límites a los cajeros de criptomonedas forman parte de las medidas que regirán desde 2027",
+   "fecha": "2026-12-29T11:11:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/policia-extranjero-mueren-operativo-luego-asesinato-padre-hijo_1798541860",
+   "titulo": "Un policía y un extranjero mueren en operativo luego del asesinato de un padre y su hijo",
+   "resumen": "Tras el asesinato de un padre y su hijo en el Plan Tres Mil, la Policía desplegó un operativo para dar con los responsables. La intervención derivó en un enfrentamiento armado que dejó otros dos fallecidos, entre ellos un efectivo policial.",
+   "fecha": "2026-12-29T10:57:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/3-posibles-respuestas-cuba-ataque-ee-uu_1798541843",
+   "titulo": "Tres posibles respuestas de Cuba al ataque de EE.UU.",
+   "resumen": "\"No vamos a permitir que tengan torpedos, no vamos a permitir que tengan ninguna de las armas que tanto ansiaban conseguir\", aseveró el mandatario estadounidense horas después de la operación.",
+   "fecha": "2026-12-29T10:57:23+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/doble-crimen-en-el-plan-tres-mil-asesinan-a-un-padre-y-su-hijo-dentro-de-una-vivienda-PJ25794139",
    "titulo": "Doble crimen en el Plan Tres Mil: asesinan a un padre y su hijo dentro de una vivienda",
@@ -44,7 +128,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-ciudadano-de-georgia-se-declaro-culpable-de-lavado-de-dinero-vinculado-a-un-fraude-a-medicare-de-casi-usd-3000-millones/",
-   "titulo": "Un ciudadano de Georgia se declaró culpable de lavado de dinero vinculado a un fraude a Medicare de casi USD 3.000 millones",
+   "titulo": "Un ciudadano de Georgia admitió lavar dinero para una red criminal con base en Rusia detrás de un fraude a Medicare de casi USD 3.000 millones",
    "resumen": "Goga Danelia admitió en Florida haber blanqueado reembolsos sanitarios en la Operación Gold Rush. Enfrenta hasta 20 años de prisión por la trama que usó identidades robadas para facturar equipos médicos nunca entregados",
    "fecha": "2026-12-29T10:49:15+00:00",
    "medio": "Infobae"
@@ -64,6 +148,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/pais/tres-regiones-declaran-zonas-desastre_1798540349",
+   "titulo": "Tres regiones se declaran como zonas de desastre",
+   "resumen": "Las gobernaciones en crisis buscan más recursos del Estado y de la cooperación internacional por azotes del Súper Niño",
+   "fecha": "2026-12-29T10:32:29+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/camiri-busca-restablecer-servicio-agua-comarapa-teme-rebalse-represa_1798539618",
    "titulo": "Camiri busca restablecer el servicio de agua y Comarapa teme rebalse de una represa",
    "resumen": "Los trabajos en el municipio camireño se concentran en atender al barrio San Francisco y reparar las cañerías dañadas. La Gobernación envía técnicos para atender posibles obstrucciones en una de las válvulas de la represa",
@@ -76,6 +167,13 @@
    "resumen": "La defensa alega que los fiscales ocultaron casi 28 millones de archivos con datos de pacientes y resultados de laboratorio que podrían cambiar el resultado del caso",
    "fecha": "2026-12-29T10:17:16+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/ataque-ee-uu-cuba-reflejo-divisiones-ideologicas-america-latina_1798537052",
+   "titulo": "Ataque de EE.UU. a Cuba, reflejo de las divisiones ideológicas en América Latina",
+   "resumen": "La presidenta de México, Claudia Sheinbaum condenó el ataque de Estados Unidos a Cuba calificándolo de contrario al derecho internacional. Los gobiernos de Argentina y Colombia, en cambio, aplaudieron la acción del presidente Trump.",
+   "fecha": "2026-12-29T09:37:32+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/tendencias/2026/12/29/como-la-ia-puede-transformar-la-vida-social-dentro-de-los-campus-universitarios-segun-un-estudio/",
@@ -1399,6 +1497,13 @@
    "resumen": "La autoridad federal cuestionó la exclusión de once trabajadores de controles aleatorios obligatorios sobre sustancias y bebidas, registrada durante dos períodos anuales consecutivos",
    "fecha": "2026-12-28T18:08:15+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/mundial-futbol-espana-conquisto-segunda-copa_1798480763",
+   "titulo": "Mundial de Fútbol: España conquistó su segunda Copa",
+   "resumen": "La Roja volvió a ganar el Mundial después de 16 años y confirmó el dominio europeo sobre América en las últimas ediciones",
+   "fecha": "2026-12-28T17:59:23+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/gobierno-despliega-500-policias-santa-cruz-reforzar-seguridad-ciudadana-combatir-crimen/202612281355531001132.html",
@@ -3408,111 +3513,6 @@
    "resumen": "Según el expresidente “no es la primera vez” que ocurre algo similar en uno de sus programas y acusó al Gobierno de estar detrás",
    "fecha": "2026-12-27T20:42:32.187310+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-paz-embarrancamiento-cerca-de-la-asunta-deja-al-menos-un-fallecido-y-varios-heridos-NF25752825",
-   "titulo": "La Paz: Embarrancamiento cerca de La Asunta deja al menos un fallecido y varios heridos",
-   "resumen": "El accidente se registró este sábado en Villa Esperanza, departamento de La Paz. Voluntarios del grupo SAR y vecinos auxiliaron a los pasajeros mientras se s...",
-   "fecha": "2026-12-27T20:42:32.187310+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/al-nassr-sufre-una-derrota-ante-al-wasl-sin-la-presencia-de-cristiano-ronaldo-BF25752407",
-   "titulo": "Al-Nassr sufre una derrota ante Al-Wasl sin la presencia de Cristiano Ronaldo",
-   "resumen": "El Al-Nassr no pudo superar al Al-Wasl en la sexta jornada de la Liga de Campeones Asiática en un duelo en el que no contó con dos de sus principales estrellas, los portugueses João Félix, ni Cristiano Ronaldo, este último por molestias. Los visitantes se adelantaron en los primeros compases con un ...",
-   "fecha": "2026-12-27T20:42:32.187310+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/miles-evacuados-localidades-noreste-argentina-subidas-nivel-rios_1798403734",
-   "titulo": "Miles de evacuados en localidades del noreste de Argentina por subidas en el nivel de ríos",
-   "resumen": "Cinco provincias permanecen en alerta y debieron trasladar a unos 10.000 habitantes de zonas costeras para evitar complicaciones por anegamientos que en algunos casos ya superaron por tres metros la marca de evacuación, según informa la Prefectura Naval Argentina.",
-   "fecha": "2026-12-27T20:35:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/sudan-declaro-a-etiopia-estado-agresor-por-los-ataques-de-grupos-paramilitares-lanzados-desde-su-territorio/",
-   "titulo": "Sudán declaró a Etiopía “Estado agresor” por los ataques de grupos paramilitares lanzados desde su territorio",
-   "resumen": "El gobierno de Abdelfattah al Burhan aseguró tener pruebas de la responsabilidad del país vecino y pidió una intervención urgente de Naciones Unidas y la Unión Africana",
-   "fecha": "2026-12-27T20:30:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/como-es-el-despliegue-militar-de-eeuu-cerca-de-cuba-que-incluye-a-las-fuerzas-especiales-que-capturaron-a-nicolas-maduro/",
-   "titulo": "Cómo es el despliegue militar de EEUU cerca de Cuba que incluye a las fuerzas especiales que capturaron a Nicolás Maduro",
-   "resumen": "El movimiento comprende aviones de reabastecimiento en vuelo, helicópteros de operaciones especiales, unidades de búsqueda y rescate y una plataforma naval preparada para apoyar misiones anfibias",
-   "fecha": "2026-12-27T20:27:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-crucena-logra-recuperar-bs-200-millones-evasion-impositiva_1798403038",
-   "titulo": "Alcaldía cruceña logra recuperar Bs 200 millones de evasión impositiva",
-   "resumen": "Tras intervenir y sanear el sistema tributario, la Alcaldía captó cerca del 30% del daño económico causado por rebajas impositivas irregulares entre 2021 y abril de 2026. Además, impulsa incentivos para aumentar las recaudaciones",
-   "fecha": "2026-12-27T20:23:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/agua-potable-electricidad-brigadas-medicas-buscan-llegar-comunidades-aisladas-paz_1798402198",
-   "titulo": "Sin agua potable ni electricidad: brigadas médicas buscan llegar a comunidades aisladas en La Paz",
-   "resumen": "Los equipos de salud enfrentan dificultades para llegar a las comunidades afectadas. Una barcaza volcada también obstaculizó el ingreso a San Juanito, donde hay familias sin servicios básicos.",
-   "fecha": "2026-12-27T20:09:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/hogar-nathalia-calvimonte-corazon-puesto-familia-amor_1798401826",
-   "titulo": "En el hogar de Nathalia Calvimonte: Con el corazón puesto en la familia y el amor",
-   "resumen": "La salud de sus hijos, el amor familiar y la fe son sus mayores motivos de agradecimiento. para Nathalia Calvimonte y Luis Vega",
-   "fecha": "2026-12-27T20:03:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/bomberos-rescatan-a-una-mujer-de-un-rio-en-la-zona-de-seguencoma/",
-   "titulo": "Bomberos rescatan a una mujer de un río en la zona de Següencoma",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).- Personal de la Brigada BERSA de Bomberos “Antofagasta” de la Zona Sur realizó este domingo un operativo de rescate de una mujer que cayó a un río en la zona de Següencoma, de la ciudad de La Paz. Los efectivos se movilizaron hasta inmediaciones de la avenida […] La entrada Bomberos rescatan a una mujer de un río en la zona de Següencoma se publicó primero en ABI .",
-   "fecha": "2026-12-27T19:51:41+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/bomberos-rescatan-una-mujer-del-interior-de-un-r%C3%ADo-en-la-zona-sur-de-la-paz",
-   "titulo": "Bomberos rescatan a una mujer del interior de un río en la zona Sur de La Paz",
-   "resumen": "Efectivos de Bomberos Antofagasta de la Zona Sur rescataron este domingo a una mujer que se encontraba en el interior del río en inmediaciones de la avenida Costanera, a la altura del Club Hípico Los Sargentos, en la zona de Següencoma de la ciudad de La Paz. Según un reporte del Comando de la Policía de La Paz, los efectivos utilizaron escaleras, cuerdas y arneses de seguridad para extraer a la mujer y ponerla a salvo en una plataforma segura.…",
-   "fecha": "2026-12-27T19:47:56+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/deslizamiento-de-tierra-por-el-nino-provoco-derrame-de-petroleo-en-rio-de-norte-de-ecuador-CF25752725",
-   "titulo": "Deslizamiento de tierra por El Niño provocó derrame de petróleo en río de norte de Ecuador",
-   "resumen": "El Ministerio de Ambiente y Energía informó este domingo de que ha realizado inspecciones terrestres y sobrevuelos para identificar posibles daños en las áre...",
-   "fecha": "2026-12-27T19:43:32.869773+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-entre-la-terapia-intensiva-y-el-espejismo-de-la-recuperacion-JF25752568",
-   "titulo": "Bolivia 2026: Entre la terapia intensiva y el espejismo de la recuperación",
-   "resumen": "Mucha patria en los discursos, poca economía en los resultados",
-   "fecha": "2026-12-27T19:43:32.869773+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/manchester-vence-al-nottingham-y-sale-de-la-zona-de-descenso-en-la-premier-BF25752542",
-   "titulo": "Manchester vence al Nottingham y sale de la zona de descenso en la Premier",
-   "resumen": "El Manchester United del entrenador argentino Mauricio Pochettino pasó de ser colista a salir de los puestos de descenso gracias a su victoria 2-0 sobre el Nottingham Forest, este domingo en la jornada 17 de la Premier League. Después de haber pasado el día de Navidad en el último puesto de la liga ...",
-   "fecha": "2026-12-27T19:43:32.869773+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/27/la-ex-vocera-de-la-casa-blanca-dijo-que-trump-podria-estar-considerando-una-operacion-militar-en-cuba-similar-a-la-captura-de-maduro/",
-   "titulo": "La ex vocera de la Casa Blanca dijo que Trump podría estar considerando una operación militar en Cuba similar a la captura de Maduro",
-   "resumen": "Karoline Leavitt sostuvo que el régimen atraviesa su momento de mayor debilidad en siete décadas: “Cuba ha sido un Estado comunista fallido y nunca ha estado tan cerca de un verdadero colapso como hoy”",
-   "fecha": "2026-12-27T19:42:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/con-govea-maraude-y-paniagua-a-la-cabeza-bolivia-dio-a-conocer-sus-convocados-para-el-sudamericano-sub-20/?utm_source=rss&utm_medium=rss&utm_campaign=con-govea-maraude-y-paniagua-a-la-cabeza-bolivia-dio-a-conocer-sus-convocados-para-el-sudamericano-sub-20",
-   "titulo": "Con Govea, Maraude y Paniagua a la cabeza, Bolivia dio a conocer sus convocados para el Sudamericano Sub-20",
-   "resumen": "Con el arquero Gerónimo Govea, el mediocampista Jesús Maraude y el delantero Moisés Paniagua como sus máximas figuras, Bolivia dio a conocer este domingo la lista de convocados para el… The post Con Govea, Maraude y Paniagua a la cabeza, Bolivia dio a conocer sus convocados para el Sudamericano Sub-20 first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-27T19:38:05+00:00",
-   "medio": "Oxígeno"
   }
  ]
 }
