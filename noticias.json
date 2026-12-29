@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:05:13.785328+00:00",
+ "actualizado": "2026-12-29T14:56:58.423205+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,129 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hija-y-hermana-de-las-victimas-de-doble-crimen-era-pareja-del-prestamista-gota-a-gota-que-los-asesino-HJ25797473",
+   "titulo": "Hija y hermana de las víctimas de doble crimen era pareja del prestamista “gota a gota” que los asesinó",
+   "resumen": "La mujer fue aprehendida. Su pareja, el colombiano Mauricio Velásquez, prestó $us 21.000 a los Fernández para la compra de un vehículo. El doble asesinato se...",
+   "fecha": "2026-12-29T14:56:58.423205+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-una-deuda-de-us-21000-derivo-en-el-asesinato-de-un-padre-y-su-hijo-se-aprehendio-a-tres-personas-KJ25796518",
+   "titulo": "Fiscalía: Una deuda de $us 21.000 derivó en el asesinato de un padre y su hijo; se aprehendió a tres personas",
+   "resumen": "El sospechoso del doble crimen es el ciudadano colombiano Diego Mauricio Velásquez Ruiz, quien fue abatido por la Policía en un cruce de fuego",
+   "fecha": "2026-12-29T14:56:58.423205+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/videos-captan-gritos-ruido-de-disparos-y-policias-armados-para-la-captura-del-colombiano-acusado-de-doble-crimen-AJ25796363",
+   "titulo": "Videos captan gritos, ruido de disparos y policías armados para la captura del colombiano acusado de doble crimen",
+   "resumen": "Un video muestra cómo policías armados rodean una casa y en otro se escucha los disparos en la movilización para la captura",
+   "fecha": "2026-12-29T14:56:58.423205+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ministro-blanco-el-presidente-no-tiene-la-intencion-de-subir-el-precio-del-combustible-en-este-momento-KJ25796914",
+   "titulo": "Ministro Blanco: “El presidente no tiene la intención de subir el precio del combustible en este momento”",
+   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, pidió a la población evitar las filas en los surtidores pues asegura que no habrá modificación en el precio de ...",
+   "fecha": "2026-12-29T14:56:58.423205+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/por-excusa-y-comision-de-un-vocal-se-suspendio-la-audiencia-de-apelacion-de-carlos-spencer-BJ25796557",
+   "titulo": "Por excusa y comisión de un vocal se suspendió la audiencia de apelación de Carlos Spencer",
+   "resumen": "La defensa cuestiona la demora y alega un acuerdo conciliatorio con la víctima, aún no hay nueva fecha para revisar su detención preventiva por 180 días",
+   "fecha": "2026-12-29T14:56:58.423205+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/investigan-muerte-de-joven-musico-que-fue-atropellado-y-abandonado-en-plena-via-publica-CJ25796631",
+   "titulo": "Investigan muerte de joven músico que fue atropellado y abandonado en plena vía pública",
+   "resumen": "El hecho se registró en la ciudad de Cochabamba, donde la víctima resultó gravemente herida por un conductor que huyó tras arrollarlo",
+   "fecha": "2026-12-29T14:56:58.423205+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/deuda-de-us-21000-por-pr%C3%A9stamos-%E2%80%9Cgota-gota%E2%80%9D-deriv%C3%B3-en-balaceras-con-cuatro-muertes-en",
+   "titulo": "Deuda de $us 21.000 por préstamos “gota a gota” derivó en balaceras con cuatro muertes en Santa Cruz",
+   "resumen": "Una deuda de 21.000 dólares vinculada a préstamos bajo la modalidad denominada “gota a gota” desencadenó una cadena de hechos violentos que dejó cuatro personas fallecidas, entre ellas un padre y su hijo, un policía y el presunto autor de los asesinatos, de nacionalidad colombiana, informó el comandante general de la Policía Boliviana, general Adrián Álvarez. Las primeras víctimas fueron Ricardo Fernández, de 62 años, y su hijo Kevin de 31,…",
+   "fecha": "2026-12-29T14:56:13+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/de-la-muerte-casi-segura-al-envejecimiento-la-historia-del-estudio-mas-largo-sobre-el-sida-en-el-mundo/",
+   "titulo": "De la muerte casi segura al envejecimiento: la historia del estudio más largo sobre el sida en el mundo",
+   "resumen": "Miles de muestras biológicas y cuatro décadas de seguimiento a hombres gay en Los Ángeles construyeron los pilares del tratamiento antirretroviral moderno",
+   "fecha": "2026-12-29T14:46:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-aeropuerto-de-atlanta-cerrara-una-via-clave-durante-dos-anos/",
+   "titulo": "El aeropuerto de Atlanta cerrará una vía clave durante dos años",
+   "resumen": "El cierre de la calzada inferior sur obligará a modificar los puntos de recogida y descenso de pasajeros durante cerca de 24 meses",
+   "fecha": "2026-12-29T14:44:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-asegura-arquero-rodriguez-va-dos-defensores_1798555219",
+   "titulo": "Blooming asegura al arquero Rodríguez y va por dos defensores",
+   "resumen": "La dirigencia celeste confirmó a DIEZ que llegó a un acuerdo con el guardameta uruguayo Gastón Rodríguez, de 32 años, que actualmente milita en Montevideo City Torque. Además, negocia con el argentino Rodrigo Tapia y tiene conversaciones avanzadas por otro defensor central nacional, siempre con el visto bueno del entrenador Cristian Díaz.",
+   "fecha": "2026-12-29T14:40:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/autopsia-revela-murieron-cuatro-personas-dos-balaceras_1798554385",
+   "titulo": "Autopsia revela cómo murieron cuatro personas en dos balaceras",
+   "resumen": "Las primeras dos víctimas (padre e hijo) fueron abatidas con dos disparos cada uno, mientras que, durante el enfrentamiento entre la policía y el sicario colombiano, las dos víctimas recibieron un disparo certero (cada uno)",
+   "fecha": "2026-12-29T14:26:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cuba-libre_1798554007",
+   "titulo": "Cuba Libre",
+   "resumen": "",
+   "fecha": "2026-12-29T14:20:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ofrecia-cupos-anapol-us-10-000-cae-expolicia-buscan-victimas_1798553822",
+   "titulo": "Ofrecía cupos en la Anapol por $us 10.000: cae un expolicía y buscan a más víctimas",
+   "resumen": "El investigado también cobraba Bs 35.000 por supuestos ingresos directos a la Facultad de Ciencias Políticas. La Policía informó que fue dado de baja de la institución y pidió a los afectados presentar sus denuncias.",
+   "fecha": "2026-12-29T14:17:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/plataforma-insta-diputados-retomar-en-2027-el-proyecto-de-ley-sobre-15-%C3%A1reas-protegidas",
+   "titulo": "Plataforma insta a Diputados a retomar en 2027 el proyecto de ley sobre 15 áreas protegidas",
+   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES La Plataforma por las Áreas Protegidas y Ecosistemas Estratégicos pidió a la Cámara de Diputados que retome en 2027 el proyecto de ley PL-CS N.º 219/2024-2025. La Plataforma, impulsada por la Liga de Defensa del Medio Ambiente (LIDEMA), promueve la protección de áreas fundamentales para conservar la biodiversidad, las fuentes de agua y el patrimonio natural de Bolivia. El Senado aprobó el proyecto el 23 de…",
+   "fecha": "2026-12-29T14:11:01+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/29/brian-fonseca-si-cuba-no-da-lo-suficiente-una-nueva-accion-militar-sigue-siendo-una-posibilidad-seria/",
+   "titulo": "Brian Fonseca: “Si Cuba no da lo suficiente, una nueva acción militar sigue siendo una posibilidad seria”",
+   "resumen": "El experto en seguridad hemisférica explicó los alcances políticos que la Casa Blanca persigue luego del bombardeo contra objetivos militares del régimen en La Habana. “La administración Trump quiere un cambio político significativo”, subrayó",
+   "fecha": "2026-12-29T14:08:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jhonny-fernandez-saldra-palmasola-este-martes-audiencia-apelacion-caso-bs-191-millones_1798553252",
+   "titulo": "¿Jhonny Fernández saldrá de Palmasola? Este martes es su audiencia de apelación por el caso de Bs 191 millones",
+   "resumen": "El ex alcalde de Santa Cruz de la Sierra intentará revertir los 180 días de detención preventiva. Es investigado por malversación de Bs 191 millones que estaban destinados a obras públicas.",
+   "fecha": "2026-12-29T14:07:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/verdades-convencionales-repris-3/",
+   "titulo": "VERDADES CONVENCIONALES (REPRÍS)",
+   "resumen": "Otro Kanal - Emisión martes 29 de diciembre, 2026.",
+   "fecha": "2026-12-29T14:06:16+00:00",
+   "medio": "Otro Kanal"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/fiscalia-una-deuda-de-us-21000-derivo-en-el-asesinato-de-un-padre-y-su-hijo-se-arresto-a-dos-mujeres-KJ25796518",
    "titulo": "Fiscalía: Una deuda de $us 21.000 derivó en el asesinato de un padre y su hijo; se arrestó a dos mujeres",
@@ -50,6 +169,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/pais/emergencias-bolivia-tension-cuba-paz-decide-viajar-ultima-hora-eeuu_1798553086",
+   "titulo": "Con emergencias en Bolivia y tensión en Cuba, Paz decide viajar a última hora a EEUU",
+   "resumen": "El presidente boliviano participará en la reunión convocada por Donald Trump en Florida (EEUU). Según el vocero presidencial, permaneció hasta el último momento en una reunión de gabinete para recibir información sobre las riadas y sequías que afectan al país.",
+   "fecha": "2026-12-29T14:04:46+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://erbol.com.bo/econom%C3%ADa/ministro-atribuye-filas-por-combustible-la-especulaci%C3%B3n-e-insiste-en-que-se-mantendr%C3%A1-el",
    "titulo": "Ministro atribuye filas por combustible a la especulación e insiste en que se mantendrá el precio de la gasolina",
    "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, atribuyó las filas registradas en estaciones de servicio, principalmente en el eje central del país, a una sobredemanda motivada por la especulación y descartó que exista, por el momento, la intención de incrementar el precio de los combustibles. La autoridad se pronunció a tiempo de un operativo de control en estaciones de servicio, debido a la demanda que existe del combustible.",
@@ -61,6 +187,13 @@
    "titulo": "La Sub-20 espera cerrar amistosos para completar su preparación",
    "resumen": "La Verde trabaja en Santa Cruz hasta el 20 de enero y busca concretar amistosos, aunque las dificultades logísticas y las conexiones aéreas complican la planificación.",
    "fecha": "2026-12-29T13:58:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ausencia-vocal-suspenden-audiencia-apelacion-spencer-busca-recobrar-libertad_1798552262",
+   "titulo": "Por ausencia de un vocal suspenden audiencia de apelación en la que Spencer busca recobrar su libertad",
+   "resumen": "La audiencia estaba prevista para las 8:30 de este martes, 29 de diciembre, luego de ser reprogramada",
+   "fecha": "2026-12-29T13:51:02+00:00",
    "medio": "El Deber"
   },
   {
@@ -107,7 +240,7 @@
   },
   {
    "url": "https://eldeber.com.bo/pais/filas-surtidores-gobierno-despliega-controles-surtidores-descarta-alza-precio_1798550214",
-   "titulo": "Ante filas en surtidores, Gobierno despliega controles en surtidores y descarta alza del precio",
+   "titulo": "Ante filas por gasolina, Gobierno despliega controles en surtidores y descarta alza del precio",
    "resumen": "YPFB, la ANH y la Policía desplegaron operativos para verificar existencias, despachos y ventas en las estaciones de servicio. La petrolera estatal pidió a la población evitar compras innecesarias y aseguró que hay combustible disponible.",
    "fecha": "2026-12-29T13:16:54+00:00",
    "medio": "El Deber"
@@ -125,6 +258,13 @@
    "resumen": "El arquero uruguayo, de 32 años, milita actualmente en Montevideo City Torque y aparece como una alternativa para reforzar el arco celeste. Cristian Díaz y la dirigencia analizan las posibles incorporaciones bajo tres criterios para conformar el plantel de 2027.",
    "fecha": "2026-12-29T13:07:40+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/mostrador/mostrador/20261229/gobierno-autonomo-municipal-quillacollo",
+   "titulo": "Gobierno Autónomo Municipal de Quillacollo",
+   "resumen": "Gobierno Autónomo Municipal de Quillacollo",
+   "fecha": "2026-12-29T13:06:50+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/california-se-convirtio-en-el-epicentro-del-crimen-tecnologico-organizado-ladrones-intentaron-robar-usd-200-millones-en-chips-de-nvidia/",
@@ -218,6 +358,34 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261229/paz-pide-dialogo-tres-expresidentes-condenan-agresion-eeuu-cuba",
+   "titulo": "Paz pide diálogo y tres expresidentes condenan la agresión de EEUU a Cuba",
+   "resumen": "El presidente del Estado, Rodrigo Paz, abogó por el diálogo y reafirmó su compromiso - y del país, según dijo- con “la paz, la libertad y la democracia”, tras el ataque de Estados Unidos (EEUU) a una presunta instalación militar de Cuba. “Bolivia reafirma su compromiso con la paz, la libertad y la democracia en las Américas ante los recientes acontecimientos en Cuba”, señaló. El Jefe de Estado añadió que “los principios de la libertad y la paz…",
+   "fecha": "2026-12-29T12:57:41+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261229/criticas-internacionales-ataques-eeuu-cuba-llamado-desescalada",
+   "titulo": "Críticas internacionales a los ataques de EEUU a Cuba y llamado a la desescalada",
+   "resumen": "Los ataques estadounidense contra instalaciones militares en La Habana la pasada madrugada ha provocado reacciones en todo el mundo. Aquí un resumen de las principales. Alemania El Gobierno alemán no “dispone hasta ahora de elementos suficientes” que puedan justificar el ataque estadounidense contra Cuba en virtud del derecho internacional, declaró tras los ataques llevados a cabo por el ejército estadounidense contra instalaciones militares y…",
+   "fecha": "2026-12-29T12:55:27+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261229/que-estados-unidos-ataco-cuba-ahora-otras-tres-preguntas-clave",
+   "titulo": "Por qué Estados Unidos atacó a Cuba ahora y otras tres preguntas clave",
+   "resumen": "Casi un año después de la sorpresiva y hasta entonces inédita operación militar contra Venezuela, Estados Unidos ha lanzado una serie de ataques contra Cuba. El presidente Donald Trump ha asegurado que, a primera hora de este lunes, su ejército llevó a cabo un “ataque de precisión” contra la isla caribeña, en el que fueron destruidos una instalación militar y un astillero naval en el puerto de La Habana. El secretario de Defensa, Pete Hegseth,…",
+   "fecha": "2026-12-29T12:52:44+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261229/woody-allen-maggie-ofarrell-javier-cercas-novedades-literarias-2027",
+   "titulo": "Woody Allen, Maggie O’Farrell, Javier Cercas, novedades literarias en 2027",
+   "resumen": "El arranque editorial de los primeros meses viene marcado por el regreso o las nuevas entregas de nombres destacados de la narrativa, el ensayo y la divulgación, como Woody Allen, Maggie O’Farrell, Han Kang, Javier Cercas, Luis Mateo Díez, David Trueba, Juan José Millás, Manuel Gutiérrez Aragón, Remedios Zafra, Marta Sanz, Marta Jiménez Serrano, Héctor Abad Faciolince o María Negroni, en un trimestre que también incluye hitos como el centenario…",
+   "fecha": "2026-12-29T12:49:31+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/te-puede-interesar/ventura-sur-megainversion-marco-2026-santa-cruz-bolivia_1798548561",
    "titulo": "Ventura Sur, la megainversión que marcó el 2026 en Santa Cruz y Bolivia",
    "resumen": "El mall más grande del país abrió sus puertas y se convirtió en uno de los hitos del año para el desarrollo inmobiliario y comercial",
@@ -225,11 +393,39 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261229/lluvias-dejan-muerto-pojo-comunidades-aisladas-tropico",
+   "titulo": "Lluvias dejan un muerto en Pojo y comunidades aisladas en el trópico",
+   "resumen": "Las intensas lluvias registradas durante el fin de semana provocaron riadas, inundaciones y mazamorras en diferentes municipios de Cochabamba. La emergencia dejó un poblador fallecido en Pojo, comunidades aisladas, viviendas afectadas, daños en caminos y puentes, además de pérdidas en la producción agrícola. También se reportaron inundaciones en Villa Tunari, Tarata y Cliza. En Pojo, la riada dejó una víctima fatal. Ciprián Herrera, de 70 años,…",
+   "fecha": "2026-12-29T12:45:21+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/hallan-cuerpo-nino-dylan-tres-dias-busqueda-riada-chuquisaca_1798548249",
    "titulo": "Hallan el cuerpo del niño Dylan tras tres días de búsqueda por la riada en Chuquisaca",
    "resumen": "El menor de edad fue localizado en la confluencia de los ríos San Juan del Oro y Grande, en Camblaya. Su padre también perdió la vida tras ser arrastrado por la crecida del río Chico, en el municipio de Las Carreras.",
    "fecha": "2026-12-29T12:44:09+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/multideportivo/20261229/101-corrida-san-silvestre-brasil-se-realizara-jueves-contar-atletas",
+   "titulo": "La 101 corrida de San Silvestre en Brasil se realizará el jueves sin contar con atletas bolivianos",
+   "resumen": "Rufino Flores, presidente de la Federación Atlética de Bolivia (FAB) , confirmó que este año no habrá presencia boliviana en la 101.º Corrida Internacional de San Silvestre que se realizará el jueves en San Pablo, de Brasil, sobre una distancia de 15 kilómetros, cuya largada y llegada se ubicarán en la Avenida Paulista y contará con la participación de unos 55 mil atletas.",
+   "fecha": "2026-12-29T12:42:32+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261229/desastres-naturales-mueren-19-personas-hay-miles-damnificados",
+   "titulo": "Por desastres naturales mueren 19 personas y hay miles de damnificados",
+   "resumen": "En los últimos días la cifra de personas fallecidas por riadas, golpes de calor y otros eventos adversos en diferentes regiones de Bolivia subió a 19, mientras que otras cinco permanecen desaparecidas, según el reporte de ayer del Viceministerio de Defensa Civil. Según el informe oficial, el departamento de La Paz tiene la mayor cantidad de víctimas, con 10 fallecidos, principalmente en el norte paceño, como consecuencia de las riadas y otros…",
+   "fecha": "2026-12-29T12:40:41+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261229/cerca-ano-nuevo-vuelven-filas-gasolina-anh-activa-controles-eje",
+   "titulo": "Cerca de Año Nuevo vuelven las filas por la gasolina y la ANH activa los controles en el eje",
+   "resumen": "Ante la inusual sobredemanda de gasolina en las principales ciudades del país que están provocando nuevamente filas en las estaciones de servicio, la Agencia Nacional de Hidrocarburos (ANH) desplegó un operativo de control. En tanto, YPFB aclaró que las programaciones diarias de despacho de este combustible se mantienen sin modificaciones. La ANH ejecutó un operativo de control a nivel nacional para verificar las condiciones de abastecimiento y…",
+   "fecha": "2026-12-29T12:38:30+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/florida-fue-nombrada-el-mejor-estado-para-solteros-en-estados-unidos-asi-supero-a-nueva-york-por-apenas-dos-puntos/",
@@ -244,6 +440,13 @@
    "resumen": "El ataque ocurrió el domingo durante una celebración religiosa con unas 300 personas dentro del establecimiento. Las autoridades descartan un crimen de odio y apuntan a una pelea previa entre los involucrados",
    "fecha": "2026-12-29T12:33:37+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261229/paz-viaja-cumbre-trump-ataque-cuba-cita-tendra-ausencias",
+   "titulo": "Paz viaja a la cumbre de Trump tras el ataque a Cuba; la cita tendrá ausencias",
+   "resumen": "La noche de este martes 29 de diciembre, el presidente de Estados Unidos, Donald Trump, se reunirá con sus aliados del Escudo de las Américas, un día después de que ordenó el ataque militar contra Cuba. A diferencia de anteriores oportunidades, la cena en Mar-a-Lago no tendrá la presencia de los 14 mandatarios a los que el republicano invitó. Entre quienes sí participarán se encuentra el presidente boliviano Rodrigo Paz Pereira.",
+   "fecha": "2026-12-29T12:26:21+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/delta-cancela-su-vuelo-entre-miami-y-la-habana-tras-el-cierre-del-espacio-aereo-de-cuba-por-actividad-militar/",
@@ -279,6 +482,13 @@
    "resumen": "La Policía del Condado de Polk investiga si el hombre conducía bajo los efectos de alguna sustancia y con la licencia suspendida",
    "fecha": "2026-12-29T12:03:00+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/violencia-santa-cruz-matan-padre-e-hijo-operativo-mueren-sicario",
+   "titulo": "Violencia en Santa Cruz: matan a padre e hijo y en el operativo mueren un sicario y un policía",
+   "resumen": "Un ataque armado ocurrido la noche del lunes en la zona del Plan Tres Mil, en Santa Cruz de la Sierra, dejó inicialmente dos personas fallecidas. Sin embargo, el posterior operativo policial para dar con los presuntos autores elevó a cuatro el número de muertos,según Unitel. Entre las víctimas se encuentran dos civiles, un supuesto autor del ataque y un efectivo policial. Es decir, cuatro fallecidos por este caso. El primer hecho se registró al…",
+   "fecha": "2026-12-29T12:02:58+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/mundo/eeuu-bombardea-puerto-habana-cuba-rompe-relaciones-diplomaticas_1798545729",
@@ -3303,216 +3513,6 @@
    "resumen": "Tres ocurrieron en Nochebuena. El domingo se desplomó el techo de una casa abandonada en la calle Boquerón.",
    "fecha": "2026-12-28T02:59:04+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-rio-ichilo-alcanza-los-1160-metros-e-inunda-comunidades-de-yapacani/",
-   "titulo": "El río Ichilo alcanza los 11,60 metros e inunda comunidades de Yapacaní",
-   "resumen": "",
-   "fecha": "2026-12-28T02:56:58+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/despues-soportar-altas-temperaturas-santa-cruz-despedira-2026-lluvias_1798425826",
-   "titulo": "Después de soportar altas temperaturas, Santa Cruz se despedirá del 2026 con lluvias",
-   "resumen": "El ingreso de un sur leve provocará precipitaciones de moderadas a fuertes desde la madrugada del jueves 31 de diciembre. Antes, las temperaturas alcanzarán los 39°C y las ráfagas de viento llegarán hasta los 80 km/h.",
-   "fecha": "2026-12-28T02:44:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/evo-revela-que-ha-vuelto-recibir-su-renta-de-expresidente-e-invita-panetones-en-un",
-   "titulo": "Evo revela que ha vuelto a recibir su renta de expresidente e invita panetones en un ampliado en el Trópico",
-   "resumen": "Evo Morales reveló este domingo que, después de dos años de haber sido bloqueado de recibir su renta de expresidente, ha vuelto a cobrar este beneficio. El exmandatario indicó que con esos recursos encargó panetones que fueron repartidos entre sus seguidores reunidos en un ampliado realizado en el Trópico de Cochabamba. Según explicó, durante más de dos años la renta de expresidente seguía deposintándose en su cuenta bancaria, pero estaba…",
-   "fecha": "2026-12-28T02:36:39+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://oxigeno.bo/trump-afirma-que-eeuu-tiene-la-oportunidad-de-liberar-cuba-y-aumenta-la-tension-militar-en-la-isla/?utm_source=rss&utm_medium=rss&utm_campaign=trump-afirma-que-eeuu-tiene-la-oportunidad-de-liberar-cuba-y-aumenta-la-tension-militar-en-la-isla",
-   "titulo": "Trump afirma que EEUU tiene la oportunidad de «liberar Cuba» y aumenta la tensión militar en la isla",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, aseguró este domingo que su país tiene «la oportunidad de liberar Cuba», en medio de las crecientes tensiones entre Washington y La Habana… The post Trump afirma que EEUU tiene la oportunidad de «liberar Cuba» y aumenta la tensión militar en la isla first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-28T02:30:43+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/cuba-acusa-ee-uu-utilizar-pretextos-agresion-militar-isla_1798424736",
-   "titulo": "Cuba acusa a EE.UU. de \"utilizar pretextos\" para una agresión militar contra la isla",
-   "resumen": "El presidente estadounidense Donald Trump habló de una posible operación militar en Cuba, mientras el canciller cubano aseguró que la isla no representa una amenaza y defenderá su soberanía.",
-   "fecha": "2026-12-28T02:25:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/ingrid-volvio-de-europa-despues-de-13-anos-pero-fallecio-tras-una-explosion-por-fuga-de-gas/",
-   "titulo": "Ingrid volvió de Europa después de 13 años, pero falleció tras una explosión por fuga de gas",
-   "resumen": "",
-   "fecha": "2026-12-28T02:17:59+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/inundaciones-causadas-nino-afectan-casi-50-000-familias-paraguay_1798424273",
-   "titulo": "Las inundaciones causadas por El Niño ya afectan a casi 50.000 familias en Paraguay",
-   "resumen": "La crecida del río Paraguay superó su máximo histórico de 1983 al alcanzar los 9,20 metros en Asunción. Las inundaciones obligaron a evacuar a más de 17.700 familias y mantienen en emergencia a 16 de los 17 departamentos del país.",
-   "fecha": "2026-12-28T02:17:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/gobierno-senala-que-son-10-fallecidos-y-760-familias-damnificadas-en-la-paz-a-causa-de-las-riadas-DF25751064",
-   "titulo": "Gobierno señala que son 10 fallecidos y 760 familias damnificadas en La Paz a causa de las riadas",
-   "resumen": "La ministra de Salud señaló que los diagnósticos de fallecimiento son por sumersión por los desbordes ríos",
-   "fecha": "2026-12-28T02:14:45.005414+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/es-oficial-armando-urioste-se-queda-hasta-que-el-legislativo-elija-al-fiscal-general-titular-KC25728727",
-   "titulo": "Es oficial: Armando Urioste se queda hasta que el Legislativo elija al fiscal general titular",
-   "resumen": "El fiscal interino José Armando Urioste juró el cargo el lunes 5 de octubre y debe cumplir funciones durante 90 días, es decir, hasta el 3 de enero, pero la ...",
-   "fecha": "2026-12-28T02:14:45.005414+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eju.tv/2026/12/gobierno-se-prepara-ante-posible-aumento-de-enfermedades-en-2027/",
-   "titulo": "Gobierno se prepara ante posible aumento de enfermedades en 2027",
-   "resumen": "",
-   "fecha": "2026-12-28T02:13:08+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tarija-pide-activar-coed-sequia-amenaza-fenomeno-nino-intenso_1798423930",
-   "titulo": "Tarija pide activar el COED ante la sequía y la amenaza de un fenómeno de El Niño más intenso",
-   "resumen": "El Comité Pro Intereses de Tarija pidió poner en funcionamiento el Comité de Operaciones de Emergencia Departamental ante la sequía y los eventos climáticos extremos.",
-   "fecha": "2026-12-28T02:12:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/pausa-lluvias-permitio-retomar-viajes-nor-yungas-sud-yungas-larecaja_1798423150",
-   "titulo": "Una pausa en las lluvias permitió retomar los viajes hacia Nor Yungas, Sud Yungas y Larecaja",
-   "resumen": "La disminución de las precipitaciones permitió que vagonetas retomen los viajes desde la Terminal Minasa hacia Nor Yungas, Sud Yungas y Larecaja. Sin embargo, persisten los riesgos en las carreteras.",
-   "fecha": "2026-12-28T01:59:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/despliegan-personal-militar-atender-familias-afectadas-deslizamientos",
-   "titulo": "Despliegan personal militar para atender a familias afectadas por deslizamientos en Camiri",
-   "resumen": "Las Fuerzas Armadas desplegaron este domingo personal militar del Regimiento de Caballería 1 \"Cnl. Avaroa\" para apoyar las labores de limpieza y retiro de material acumulado en viviendas afectadas por los deslizamientos registrados en el municipio de Camiri, Santa Cruz, donde cuatro integrantes de una misma familia perdieron la vida a consecuencia de las intensas lluvias.",
-   "fecha": "2026-12-28T01:54:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eju.tv/2026/12/anh-activa-medidas-ante-baja-presion-en-gasoducto-carrasco-cochabamba/",
-   "titulo": "ANH activa medidas ante baja presión en gasoducto Carrasco-Cochabamba",
-   "resumen": "",
-   "fecha": "2026-12-28T01:44:02+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/bolivialeaks2026-konata-admite-un-error-de-740-000-registros-y-sale-a-buscar-infiltrados/",
-   "titulo": "BoliviaLeaks2026: Konata admite un “error” de 740.000 registros y sale a buscar infiltrados",
-   "resumen": "",
-   "fecha": "2026-12-28T01:38:40+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/rio-ichilo-alcanza-11-60-metros-inunda-comunidades-yapacani_1798421694",
-   "titulo": "El río Ichilo alcanza los 11,60 metros e inunda comunidades de Yapacaní",
-   "resumen": "El desborde ya provocó el ingreso de agua a Bananeros y la Cooperativa San Salvador, mientras se mantiene la alerta naranja en el municipio.",
-   "fecha": "2026-12-28T01:34:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/el-evismo-advierte-que-no-permitira-traiciones-y-anuncia-movilizaciones-en-defensa-de-la-democracia-y-la-vida-de-evo/?utm_source=rss&utm_medium=rss&utm_campaign=el-evismo-advierte-que-no-permitira-traiciones-y-anuncia-movilizaciones-en-defensa-de-la-democracia-y-la-vida-de-evo",
-   "titulo": "El evismo advierte que no permitirá traiciones y anuncia movilizaciones en “defensa de la democracia y la vida de Evo”",
-   "resumen": "El sector del evismo anunció que a partir del 3 de enero iniciará movilizaciones para “defender la democracia, los recursos naturales y la vida de Evo Morales”, e, incluso, la… The post El evismo advierte que no permitirá traiciones y anuncia movilizaciones en “defensa de la democracia y la vida de Evo” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-28T01:27:14+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eju.tv/2026/12/les-pido-que-nos-colaboren-familia-de-las-victimas-de-camiri-clama-ayuda-para-sepultarlas/",
-   "titulo": "«Les pido que nos colaboren»: Familia de las víctimas de Camiri clama ayuda para sepultarlas",
-   "resumen": "",
-   "fecha": "2026-12-28T01:18:16+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://abi.bo/despliegan-personal-militar-para-atender-a-familias-afectadas-por-deslizamientos-en-camiri/",
-   "titulo": "Despliegan personal militar para atender a familias afectadas por deslizamientos en Camiri",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Las Fuerzas Armadas desplegaron este domingo personal militar del Regimiento de Caballería 1 “Cnl. Avaroa” para apoyar las labores de limpieza y retiro de material acumulado en viviendas afectadas por los deslizamientos registrados en el municipio de Camiri, Santa Cruz, donde cuatro integrantes de una misma familia […] La entrada Despliegan personal militar para atender a familias afectadas por…",
-   "fecha": "2026-12-28T01:16:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/comarapa-pierde-el-90-de-su-produccion-tras-desborde-del-rio-y-pide-declaratoria-de-desastre-MF25758510",
-   "titulo": "Comarapa pierde el 90% de su producción tras desborde del río y pide declaratoria de desastre",
-   "resumen": "El alcalde Ernesto Guzmán informó que unas 100 hectáreas de frutilla, papa y hortalizas quedaron destruidas tras la riada más fuerte desde 2003 y pidió ayuda...",
-   "fecha": "2026-12-28T01:15:25.572654+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/recuperan-cuerpos-madre-tres-hijos-sepultados-deslizamiento-camiri_1798419654",
-   "titulo": "Recuperan los cuerpos de una madre y sus tres hijos sepultados tras un deslizamiento en Camiri",
-   "resumen": "El deslizamiento de una vivienda en el barrio San Francisco acabó con la vida de una mujer de 29 años y sus pequeños de 7, 6 y 4 años.",
-   "fecha": "2026-12-28T01:00:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/anh-reporta-disminucion-de-la-presion-en-gasoducto-debido-a-fenomenos-climatologicos-en-el-sillar/",
-   "titulo": "ANH reporta disminución de la presión en gasoducto debido a fenómenos climatológicos en El Sillar",
-   "resumen": "La Paz, 26 de diciembre de 2026 (ABI).– La Agencia Nacional de Hidrocarburos (ANH) informó este domingo sobre la disminución de la presión en el Gasoducto Carrasco-Cochabamba (GCC), en el sector de El Sillar, a consecuencia de los fenómenos climatológicos. Ante esta situación, el ente regulador indicó que coordina las tareas de mantenimiento que ejecuta […] La entrada ANH reporta disminución de la presión en gasoducto debido a fenómenos…",
-   "fecha": "2026-12-28T00:51:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/habra-cortes-agua-saipina-pide-poblacion-guardar-reservas-tomar-previsiones_1798417987",
-   "titulo": "¿Habrá cortes de agua en Saipina? Piden a la población guardar reservas y tomar previsiones",
-   "resumen": "Emapas advirtió sobre una afectación en el sistema de agua potable que podría ocasionar inconvenientes en el servicio. La población debe tomar previsiones mientras se realizan las reparaciones.",
-   "fecha": "2026-12-28T00:34:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/mujeres-uru-chipaya-unen-saberes-ancestrales-y-tecnologia-para-enfrentar-el-cambio-climatico/",
-   "titulo": "Mujeres Uru Chipaya unen saberes ancestrales y tecnología para enfrentar el cambio climático",
-   "resumen": "Oruro, 27 de diciembre de 2026 (ABI).- En los ayllus Uru Chipaya, cuatro mujeres asumieron una misión vital para el futuro de sus comunidades: anticiparse a los efectos del cambio climático para proteger cultivos, animales y vidas humanas. Jheydi Huarachi, Alicia Mamani, Silvia Mamani y Nade Mamani se convirtieron en Guardianas del Clima, una labor […] La entrada Mujeres Uru Chipaya unen saberes ancestrales y tecnología para enfrentar el cambio…",
-   "fecha": "2026-12-28T00:30:00+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/vecinos-evitan-incendio-garrafa-gas-convierta-tragedia-yapacani_1798417519",
-   "titulo": "Vecinos evitan que incendio por una garrafa de gas se convierta en una tragedia en Yapacaní",
-   "resumen": "El fuego se desató la tarde de este domingo en el barrio Jardín del Ambaró. La rápida intervención de los residentes y propietarios impidió que las llamas se extendieran.",
-   "fecha": "2026-12-28T00:25:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/alerta-naranja-vigencia-4-enero/202612272022581001101.html",
-   "titulo": "Alerta naranja está en vigencia hasta el 4 de enero",
-   "resumen": "En Cochabamba, una riada arrasó viviendas y cultivos en Río Grande, municipio de Pojo, mientras que una mazamorra afectó la carretera hacia Santa Cruz, en el sector de El Sillar, donde posteriormente se restableció la circulación vehicular con precaución.",
-   "fecha": "2026-12-28T00:22:58+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/agrupacion-hiru-hichu-sufre-accidente-transito-carretera-paz-desaguadero/202612272010381001099.html",
-   "titulo": "Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero",
-   "resumen": "\"¿Qué se supone que debemos hacer con los choferes que manejan borrachos? Acabamos de sufrir un accidente\", reportó el grupo a través de sus redes sociales.",
-   "fecha": "2026-12-28T00:10:38+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/abc-despeja-ruta-comarapa-afectada-derrumbes-mazamorra_1798414997",
-   "titulo": "La ABC despeja ruta a Comarapa afectada por derrumbes y mazamorra",
-   "resumen": "Maquinaria pesada y una cuadrilla de emergencia retiraron rocas y sedimentos en el sector Catalinas, donde el material bloqueó parte de la vía La Siberia-Comarapa.",
-   "fecha": "2026-12-27T23:43:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/militares-retiran-escombros-y-ayudan-a-familias-afectadas-tras-tragedia-en-camiri-JF25755297",
-   "titulo": "Militares retiran escombros y ayudan a familias afectadas tras tragedia en Camiri",
-   "resumen": "Veinte soldados del Regimiento Avaroa trabajan en Alto San Francisco y Zanja Coronación, mientras Defensa Civil y la Alcaldía evalúan los daños para asistir ...",
-   "fecha": "2026-12-27T23:39:18.031706+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://abi.bo/agrupacion-hiru-hichu-sufre-un-accidente-de-transito-en-la-carretera-la-paz-desaguadero/",
-   "titulo": "Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Este domingo, los integrantes de la agrupación Hiru Hichu sufrieron un accidente de tránsito en la carretera que conecta La Paz con Desaguadero. «¿Qué se supone que debemos hacer con los choferes que manejan borrachos? Acabamos de sufrir un accidente», reportó el grupo a través de sus […] La entrada Agrupación Hiru Hichu sufre un accidente de tránsito en la carretera La Paz-Desaguadero se publicó primero…",
-   "fecha": "2026-12-27T23:26:09+00:00",
-   "medio": "ABI"
   }
  ]
 }
