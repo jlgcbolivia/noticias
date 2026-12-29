@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T01:54:24.560697+00:00",
+ "actualizado": "2026-12-29T04:06:31.354985+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,111 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/reportan-dos-hombres-asesinados-a-tiros-en-el-plan-tres-mil-EI25788419",
+   "titulo": "Reportan dos hombres asesinados a tiros en el Plan Tres Mil",
+   "resumen": "Los dos hombres fueron grabados tendidos en el piso, rodeados de personas que exigían justicia",
+   "fecha": "2026-12-29T04:06:31.354985+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/paz-se-reune-con-su-gabinete-para-abordar-la-atencion-de-emergencias-por-el-supernino-II25788145",
+   "titulo": "Paz se reúne con su gabinete para abordar la atención de emergencias por el Superniño",
+   "resumen": "Entre los asuntos abordados se encuentra el seguimiento a las acciones que se vienen realizando para enfrentar los efectos del Fenómeno del Superniño, así co...",
+   "fecha": "2026-12-29T04:06:31.354985+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/carlos-spencer-busca-salir-de-prision-este-martes-sera-su-audiencia-de-apelacion-BI25789549",
+   "titulo": "Carlos Spencer busca salir de prisión: Este martes será su audiencia de apelación",
+   "resumen": "El expresidente del Consejo de la Magistratura tiene un proceso en su contra por el presunto delito de violencia familiar, por lo que permanece recluido en e...",
+   "fecha": "2026-12-29T04:06:31.354985+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-embajador-de-eeuu-ante-la-onu-afirmo-que-el-regimen-cubano-habia-sido-advertido-sobre-su-programa-de-drones-ofensivos/",
+   "titulo": "El embajador de EEUU ante la ONU afirmó que el régimen cubano había sido advertido sobre su programa de drones suicidas",
+   "resumen": "Mike Waltz aseguró que el director de la CIA, John Ratcliffe, advirtió directamente a La Habana en mayo sobre el desarrollo de drones suicidas. Sin embargo, “el régimen continuó desarrollándolos y adquiriéndolos de todo el mundo”, afirmó el diplomático",
+   "fecha": "2026-12-29T03:56:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2026/12/como-mantener-fresca-tu-casa-este-es-el-sencillo-truco-para-bajar-la-temperatura/",
+   "titulo": "¿Cómo mantener fresca tu casa? Este es el sencillo truco para bajar la temperatura",
+   "resumen": "",
+   "fecha": "2026-12-29T03:09:30+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/la-verde-inicio-su-preparacion-con-miras-al-torneo-sudamericano-sub-20/",
+   "titulo": "La Verde inició su preparación con miras al torneo Sudamericano sub-20",
+   "resumen": "",
+   "fecha": "2026-12-29T03:05:13+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/capturan-dos-sospechosos-asesinato-padre-hijo-plan-tres-mil_1798512749",
+   "titulo": "Capturan a dos sospechosos del asesinato de padre e hijo en el Plan Tres Mil",
+   "resumen": "Los sospechosos fueron interceptados cuando huían en una motocicleta por una cancha próxima a la avenida Che Guevara. La Policía los trasladó a dependencias de la Felcc de la zona",
+   "fecha": "2026-12-29T02:53:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eju.tv/2026/12/vagoneta-choca-contra-una-volqueta-estacionada-en-la-cumbre-y-deja-siete-heridos-entre-ellos-ninos/",
+   "titulo": "Vagoneta choca contra una volqueta estacionada en la Cumbre y deja siete heridos, entre ellos niños",
+   "resumen": "",
+   "fecha": "2026-12-29T02:53:52+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/transito-reporta-avances-e-identifica-el-vehiculo-en-el-caso-del-musico-diego-montesinos-buscan-al-conductor/",
+   "titulo": "Tránsito reporta avances e identifica el vehículo en el caso del músico Diego Montesinos; buscan al conductor",
+   "resumen": "",
+   "fecha": "2026-12-29T02:51:50+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/chuquisaca-hallan-vida-menor-reportado-desaparecido_1798511074",
+   "titulo": "Chuquisaca: hallan el cuerpo del niño que fue arrastrado por una riada",
+   "resumen": "La crecida del río Chico sorprendió a las personas que se encontraban en las comunidades de Lourdes y La Torre, y a su paso arrastró a dos personas y dos vehículos",
+   "fecha": "2026-12-29T02:24:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/tuto-quiroga-pide-una-transici%C3%B3n-democr%C3%A1tica-en-cuba-y-cuestiona-los-antiestadounidenses",
+   "titulo": "Tuto Quiroga pide una transición democrática en Cuba y cuestiona a los antiestadounidenses",
+   "resumen": "El expresidente Jorge Tuto Quiroga pidió que en 2027 comience una transición democrática en Cuba para poner fin a la \"dictadura castrista\" y cuestionó a quienes, por su postura antiestadounidense, terminan defendiendo regímenes totalitarios. \"A los que son tan anti-estadounidenses que terminan siendo pro-totalitarios, cabe preguntarles: ¿Por qué Cuba no tiene el mismo derecho que tenemos en México, Brasil, Bolivia, Ecuador, Argentina (...) de…",
+   "fecha": "2026-12-29T02:17:45+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/reportan-125-municipios-declarados-emergencia-fenomeno-nino_1798510581",
+   "titulo": "Van 125 municipios declarados en emergencia por el fenómeno de El Niño",
+   "resumen": "El presidente del Estado, Rodrigo Paz, sostuvo nueva reunión con su Gabinete de ministros, para tratar con especial atención los principales temas relacionados a las afectaciones por las lluvias que hoy marcan la agenda nacional",
+   "fecha": "2026-12-29T02:16:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/hallan-cuerpo-nino-que-fue-arrastrado-riada-chuquisaca/202612282208331001167.html",
+   "titulo": "Hallan el cuerpo del niño que fue arrastrado por una riada en Chuquisaca",
+   "resumen": "La alcaldesa de Villa Abecia, Lidia Galeán, confirmó el hallazgo a través de un comunicado, luego de un operativo de búsqueda coordinado entre personal municipal y comunarios de Camblaya.",
+   "fecha": "2026-12-29T02:08:33+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/reportan-dos-muertos-arma-fuego-plan-tres-mil_1798509613",
+   "titulo": "Reportan dos muertos por arma de fuego en el Plan Tres Mil",
+   "resumen": "Los grupos especiales fueron desplegados por la zona, en busca de los autores del hecho. Los peritos policiales acudieron a levantar los cuerpos",
+   "fecha": "2026-12-29T02:00:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/defensoria-pueblo-informa-organismos-internacionales-situacion-anf-brujula-digital-correo-sur/202612282159381001165.html",
+   "titulo": "Defensoría del Pueblo informa a organismos internacionales sobre situación de ANF, Brújula Digital y Correo del Sur",
+   "resumen": "A criterio de la Defensoría del Pueblo, la decisión judicial no considera lo establecido en la Constitución Política del Estado, que contempla mecanismos de autorregulación ética y gremial, así como la aplicación de la Ley de Imprenta ante situaciones relacionadas con el ejercicio periodístico.",
+   "fecha": "2026-12-29T01:59:38+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/surtidores-del-eje-central-con-filas-por-gasolina-conductores-se-quejan-por-la-espera-GI25783072",
    "titulo": "Surtidores del eje central con filas por gasolina; conductores se quejan por la espera",
@@ -69,6 +174,20 @@
    "resumen": "La Sociedad Interamericana de Prensa (SIP) expresó su preocupación por los riesgos de censura que plantea un reciente fallo judicial en contra de tres medios de comunicación en Bolivia. La… The post La SIP advierte sobre riesgos de censura tras decisión judicial contra tres medios de Bolivia first appeared on Oxígeno Digital .",
    "fecha": "2026-12-29T01:53:28+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-reune-gabinete-tratar-respuestas-emergencias-fenomeno-nino_1798509111",
+   "titulo": "Paz se reúne con su Gabinete para tratar respuestas a las emergencias por el Fenómeno de El Niño",
+   "resumen": "El encuentro permitió evaluar las respuestas que se está dando a las zonas afectadas, así como los posibles escenarios que se puedan tener más adelante por este fenómeno.",
+   "fecha": "2026-12-29T01:51:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/decreto-avala-contratacion-directa-cis-impresion-libro_1798507542",
+   "titulo": "Un decreto avala contratación directa del CIS para la impresión de un libro",
+   "resumen": "El director del CIS aclaró que el libro en cuestión forma parte de la colección de la Biblioteca del Bicentenario de Bolivia. Su impresión por contratación directa está respaldada por el Decreto supremo 0181.",
+   "fecha": "2026-12-29T01:25:42+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/decomisan-265-kilos-pollo-mal-estado-paz_1798507332",
@@ -3394,125 +3513,6 @@
    "resumen": "La oficina del sheriff sostiene que el Justin Trumpet usaba promesas de promoción deportiva para generar confianza y luego solicitarle contenido sexual explícito a estudiantes",
    "fecha": "2026-12-27T16:45:39+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/incendio-en-un-edificio-del-centro-cruceno-provoca-el-colapso-del-techo-GF25750042",
-   "titulo": "Incendio en un edificio del centro cruceño provoca el colapso del techo",
-   "resumen": "El fuego se registró en un inmueble de la calle Boquerón. Bomberos de la Policía y voluntarios controlaron las llamas mientras se investigan las causas del s...",
-   "fecha": "2026-12-27T16:44:03.922967+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/si-la-familia-esta-en-peligro-tambien-peligra-la-sociedad-monsenor-gualberti-llama-a-priorizar-a-la-familia-NF25750580",
-   "titulo": "“Si la familia está en peligro, también peligra la sociedad”: Monseñor Gualberti llama a priorizar a la familia",
-   "resumen": "El Arzobispo Emérito de Santa Cruz, advirtió que “si la familia está en peligro, también peligra la sociedad” y recordó que las autoridades tienen la respons...",
-   "fecha": "2026-12-27T16:44:03.922967+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/bolivia-tendra-11-feriados-para-el-2027-cuando-seran-MF25750792",
-   "titulo": "Bolivia tendrá 11 feriados para el 2027: ¿Cuándo serán?",
-   "resumen": "De los 11 feriados nacionales del calendario habitual, seis caerán en viernes o lunes. Carnaval ofrecerá el descanso más extenso, con cuatro días",
-   "fecha": "2026-12-27T16:44:03.922967+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/es-totalmente-injusto-dice-psiquiatra-condenada-por-muerte-de-diego-maradona-MF25750837",
-   "titulo": "“Es totalmente injusto”, dice psiquiatra condenada por muerte de Diego Maradona",
-   "resumen": "La psiquiatra Agustina Cosachov cuestionó la sentencia que la condenó a nueve años de prisión por la muerte de Diego Maradona y advirtió de las posibles consecuencias para ejercer la medicina en Argentina, en una publicación el sábado en su cuenta de Instagram. “Este fallo es totalmente injusto. Me ...",
-   "fecha": "2026-12-27T16:44:03.922967+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/comarapa-alista-declaratoria-emergencia-desborde-tres-rios-danos-cultivos-caminos_1798389808",
-   "titulo": "Comarapa alista declaratoria de emergencia tras el desborde de tres ríos y daños en cultivos y caminos",
-   "resumen": "El alcalde Ernesto Guzmán informó que la crecida afectó cultivos de frutilla, papa y hortalizas. El municipio evalúa los daños y coordina acciones ante las pérdidas de las familias productoras",
-   "fecha": "2026-12-27T16:43:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/lluvias-provocan-riadas-inundaciones-y-deslizamiento-en-cinco-departamentos-del-pais/",
-   "titulo": "Lluvias provocan riadas, inundaciones y deslizamiento en cinco departamentos del país",
-   "resumen": "",
-   "fecha": "2026-12-27T16:43:00+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/searpi-reporta-rebalses-de-rios-en-comarapa-y-los-negros-y-mantiene-alerta-por-crecidas-en-yapacani-y-camiri/",
-   "titulo": "Searpi reporta rebalses de ríos en Comarapa y Los Negros y mantiene alerta por crecidas en Yapacaní y Camiri",
-   "resumen": "",
-   "fecha": "2026-12-27T16:42:45+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/analistas-hay-que-profesionalizar-la-cancilleria/",
-   "titulo": "Analistas: ‘Hay que profesionalizar la Cancillería’",
-   "resumen": "",
-   "fecha": "2026-12-27T16:42:21+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/alp-no-garantiza-transparencia-en-eleccion-de-nuevo-fiscal-general/",
-   "titulo": "ALP no garantiza transparencia en elección de nuevo fiscal general",
-   "resumen": "",
-   "fecha": "2026-12-27T16:42:16+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/regreso-sonado-joao-pedro-marca-tres-goles-devuelve-chelsea-pelea-europea_1798389405",
-   "titulo": "Un regreso soñado: Joao Pedro marca tres goles y devuelve al Chelsea a la pelea europea",
-   "resumen": "El delantero brasileño regresó a la titularidad después de casi tres meses de ausencia y respondió con un triplete en la goleada 3-0 del Chelsea sobre el Coventry. Sin embargo, encendió las alarmas al retirarse con molestias físicas. El equipo de Xabi Alonso volvió al triunfo y quedó a dos puntos de la zona europea.",
-   "fecha": "2026-12-27T16:36:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/felcn-secuestra-mas-de-220-paquetes-con-droga-en-operativos-en-cochabamba-santa-cruz-y-potosi/",
-   "titulo": "FELCN secuestra más de 220 paquetes con droga en operativos en Cochabamba, Santa Cruz y Potosí",
-   "resumen": "Cochabamba, 27 de diciembre de 2026 (ABI).- La Fuerza Especial de Lucha Contra el Narcotráfico (FELCN) informó este domingo sobre el secuestro de más de 220 paquetes con marihuana en distintos operativos realizados en los departamentos de Cochabamba, Santa Cruz y Potosí. En Cochabamba, durante un control vehicular, efectivos de UMOPAR Locotal identificaron a una […] La entrada FELCN secuestra más de 220 paquetes con droga en operativos en…",
-   "fecha": "2026-12-27T16:36:31+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/el-regimen-de-iran-advirtio-que-continuara-con-su-programa-nuclear-con-mas-fuerza-que-antes/",
-   "titulo": "El régimen de Irán advirtió que continuará con su programa nuclear “con más fuerza que antes”",
-   "resumen": "Mohammad Eslami, director de la Organización de la Energía Atómica persa, negó que Teherán esté negociand la salida de su uranio enriquecido del país: “La transferencia de este material no está en absoluto sobre la mesa”",
-   "fecha": "2026-12-27T16:26:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://abi.bo/bolivia-establece-requisitos-y-metas-de-gestion-para-la-designacion-de-embajadores/",
-   "titulo": "Bolivia establece requisitos y metas de gestión para la designación de embajadores",
-   "resumen": "La Paz, 27 de diciembre de 2026 (ABI).– Bolivia avanza hacia una nueva etapa de su política exterior con la implementación de requisitos de competencia, lineamientos institucionales y metas de gestión que deberán cumplir los embajadores designados para representar al país en el exterior, informó el ministro de la Presidencia, Fernando Aramayo Carrasco. La autoridad […] La entrada Bolivia establece requisitos y metas de gestión para la…",
-   "fecha": "2026-12-27T16:21:46+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/denuncias-delitos-propiedad-suben-289-bolivia-superan-17400/202612271213071001056.html",
-   "titulo": "Las denuncias por delitos contra la propiedad suben 2,89% en Bolivia y superan las 17 mil",
-   "resumen": "Entre enero y septiembre de 2026 se registraron 17.437 denuncias por delitos contra la propiedad, frente a las 16.947 reportadas en el mismo periodo de 2025. El robo concentra la mayor cantidad de casos, mientras que Santa Cruz y Cochabamba encabezan los registros a nivel nacional.",
-   "fecha": "2026-12-27T16:13:07+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/umopar-secuestra-20-paquetes-marihuana-aprehende-persona-san-matias/202612271209441001089.html",
-   "titulo": "Umopar secuestra 20 paquetes con marihuana y aprehende a una persona en San Matías",
-   "resumen": "En la requisa del motorizado, los efectivos encontraron 20 paquetes que contenían una hierba verduzca que, sometida a una prueba de campo, dio positivo para marihuana.",
-   "fecha": "2026-12-27T16:09:44+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/27/evacuaron-un-tren-en-dinamarca-por-una-posible-amenaza-terrorista-y-detuvieron-a-un-pasajero/",
-   "titulo": "Evacuaron un tren en Dinamarca por una posible amenaza terrorista y detuvieron a un pasajero",
-   "resumen": "La policía danesa arrestó al sospechoso en Hørning y anunció que sería imputado por amenazas, mientras investigaba el episodio en el este de Jutlandia y aseguró que no había peligro para las personas",
-   "fecha": "2026-12-27T16:06:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/lluvias-provocan-riadas-inundaciones-deslizamiento-cinco-departamentos-pais/202612271204511001087.html",
-   "titulo": "Lluvias provocan riadas, inundaciones y deslizamiento en cinco departamentos del país",
-   "resumen": "En Cochabamba, la caída de una mazamorra en el sector de El Sillar, a la altura del puente Antahuanca, interrumpió la circulación vehicular en la carretera nueva que conecta con Santa Cruz.",
-   "fecha": "2026-12-27T16:04:51+00:00",
-   "medio": "Opinión"
   }
  ]
 }
