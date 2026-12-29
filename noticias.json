@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:58:56.753367+00:00",
+ "actualizado": "2026-12-29T19:55:48.740156+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,76 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/vocero-presidencial-bolivia-no-conocia-este-nivel-de-violencia-HP25801754",
+   "titulo": "Vocero presidencial: “Bolivia no conocía este nivel de violencia”",
+   "resumen": "José Luis Gálvez, vocero presidencial, señaló que existe preocupación en el Gobierno y en la Policía por la violencia que se registra en Bolivia",
+   "fecha": "2026-12-29T19:55:48.740156+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ministro-blanco-sobre-las-filas-por-gasolina-la-gente-esta-especulando-y-causando-zozobra-AP25802299",
+   "titulo": "Ministro Blanco sobre las filas por gasolina: “La gente está especulando y causando zozobra”",
+   "resumen": "El ministro de Hidrocarburos aseguró que no está previsto un incremento al precio de los combustibles y anunció que el decreto que regula el precio de la gas...",
+   "fecha": "2026-12-29T19:55:48.740156+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/cual-es-el-estado-de-salud-de-los-policias-heridos-en-el-enfrentamiento-en-santa-cruz-DP25801839",
+   "titulo": "¿Cuál es el estado de salud de los policías heridos en el enfrentamiento en Santa Cruz?",
+   "resumen": "Uno de los uniformados permanece en terapia intensiva y será intervenido quirúrgicamente la tarde de este martes",
+   "fecha": "2026-12-29T19:55:48.740156+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/lluvias-provocan-derrumbes-y-dejan-intransitables-algunas-rutas-hacia-los-yungas-de-la-paz-AP25801771",
+   "titulo": "Lluvias provocan derrumbes y dejan intransitables algunas rutas hacia los Yungas de La Paz",
+   "resumen": "Los derrumbes, deslizamientos y daños en las plataformas afectan la circulación hacia Chulumani, La Asunta y Caranavi. La Policía recomienda utilizar rutas a...",
+   "fecha": "2026-12-29T19:55:48.740156+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/clubes-bolivianos-eligen-a-sus-tecnicos-bajo-la-consigna-de-no-fallar-OJ25798363",
+   "titulo": "Clubes bolivianos eligen a sus técnicos bajo la consigna de no fallar",
+   "resumen": "Los dirigentes de los 16 clubes de la División Profesional realizan un minucioso análisis para evitar equivocarse con la elección de entrenadores para el próximo año. En la temporada anterior, ningún club mantuvo a su director técnico desde el principio hasta el final. Se ha vuelto habitual que el p...",
+   "fecha": "2026-12-29T19:55:48.740156+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/uscis-debera-responder-a-los-estados-que-consulten-el-estatus-migratorio-o-la-ciudadania-de-una-persona/",
+   "titulo": "USCIS deberá responder a los estados que consulten el estatus migratorio o la ciudadanía de una persona",
+   "resumen": "La nueva guía del manual de políticas menciona la verificación de votantes y permite contestar aun fuera del sistema SAVE; el público puede opinar hasta el 29 de enero",
+   "fecha": "2026-12-29T19:47:30+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/suspenden-audiencia-jhonny-fernandez-buscaba-quedar-libertad_1798573329",
+   "titulo": "Suspenden la audiencia de Jhonny Fernández en la que buscaba quedar en libertad",
+   "resumen": "La Justicia reprogramó la audiencia de apelación del exalcalde para el miércoles 13 de enero de 2027, a las 08:30. La Alcaldía de Santa Cruz de la Sierra exigirá que Fernández se mantenga detenido en Palmasola",
+   "fecha": "2026-12-29T19:42:09+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/granizada-riada-potosi-dejan-fallecido-mas-80-ovejas-vida/202612291535471001197.html",
+   "titulo": "Granizada y riada en Potosí dejan un fallecido y más de 80 ovejas sin vida",
+   "resumen": "La Gobernación de Potosí informó este martes que una intensa granizada, seguida de una riada, dejó el saldo de una persona fallecida y más de 80 ovejas muertas en el municipio de Ckochas. El fenómeno climatológico se registró el fin de semana...",
+   "fecha": "2026-12-29T19:35:47+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-ejecuta-demolicion-construcciones-ilegales-tres-notificaciones/202612291531311001194.html",
+   "titulo": "Alcaldía ejecuta demolición de construcciones ilegales tras tres notificaciones",
+   "resumen": "Se trata de edificaciones situadas en la avenida Santa Cruz, detrás de Las Islas. La Subalcaldesa de Adela Zamudio aseguró que se enmarcan en la normativa vigente.",
+   "fecha": "2026-12-29T19:31:31+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/millones-podrian-perder-medicaid-en-2027-que-deberan-demostrar-para-conservar-la-cobertura/",
+   "titulo": "Millones podrían perder Medicaid en 2027: qué deberán demostrar para conservar la cobertura",
+   "resumen": "Las nuevas reglas federales exigirán acreditar 80 horas mensuales de trabajo, estudio u otras actividades habilitadas, salvo para quienes cumplan las exenciones previstas",
+   "fecha": "2026-12-29T19:16:57+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/ministerio-de-defensa-alerta-sobre-riesgo-alto-de-que-ceda-el-muro-de-contencion-de-tipuani-HP25800171",
    "titulo": "Ministerio de Defensa alerta sobre “riesgo alto” de que ceda el muro de contención de Tipuani",
@@ -62,6 +132,20 @@
    "resumen": "El neerlandés Max Verstappen ha sido elegido piloto del año por sexta temporada consecutiva por los directores de equipo de la Fórmula 1 por delante del campeón, el italiano Kimi Antonelli, anunció este martes la competición en un comunicado. Pese a que el tetracampeón finalizó en segunda posición e...",
    "fecha": "2026-12-29T18:58:56.753367+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/opositores-denuncian-cercos-detenciones-cuba-ataque-estados-unidos_1798570565",
+   "titulo": "Opositores denuncian cercos y detenciones en Cuba tras el ataque de Estados Unidos",
+   "resumen": "De acuerdo con su relato, Soler junto a su esposo, el expreso político Ángel Moya, se encuentran \"bajo vigilancia y sin servicio de internet\" en estos momentos, y fueron advertidos por la Seguridad del Estado de que serían detenidos si abandonan su vivienda, ubicada en el barrio habanero de Lawton.",
+   "fecha": "2026-12-29T18:56:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/galvez-admite-ola-violencia-santa-cruz-descarta-vinculo-directo-redes-criminales_1798570077",
+   "titulo": "Gálvez admite ola de violencia en Santa Cruz y descarta vínculo directo con redes criminales",
+   "resumen": "El vocero presidencial reconoció la preocupación del Gobierno por la escalada de violencia y anunció más acciones de seguridad, entre ellas controles migratorios y refuerzo de equipamiento. El departamento cruceño cuenta con 7.511 policías, tras la incorporación de 500 nuevos efectivos.",
+   "fecha": "2026-12-29T18:47:57+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/quienes-usan-sus-vehiculos-para-trabajar-en-eeuu-tendran-una-nueva-deduccion-desde-enero-de-2027/",
@@ -202,6 +286,13 @@
    "resumen": "Wilstermann perdió el título que había conseguido en la Primera A de la Asociación de Fútbol Cochabamba (AFC) en esta temporada. El Tribunal Superior de Apelaciones de la Federación Boliviana de Fútbol (FBF) le revocó los puntos que el cuadro Rojo había ganado en mesa frente a Mi Llajta, por lo que ...",
    "fecha": "2026-12-29T17:50:59.397502+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/3-momentos-tensos-turbulenta-relacion-cuba-ee-uu_1798565727",
+   "titulo": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EEUU",
+   "resumen": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo",
+   "fecha": "2026-12-29T17:35:27+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/seleccion-brasilena-abre-temporada-2027-amistosos-frente-polonia-suecia_1798565511",
@@ -3422,97 +3513,6 @@
    "resumen": "El contingente será presentado por el ministro de Gobierno, Marco Antonio Oviedo, junto con el comandante departamental de la Policía y otras autoridades",
    "fecha": "2026-12-28T14:15:56.124379+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/gobernacion-de-cochabamba-reporta-una-persona-desaparecida-tras-la-riada-en-el-municipio-de-pojo-IG25766952",
-   "titulo": "Gobernación de Cochabamba reporta una persona desaparecida tras la riada en el municipio de Pojo",
-   "resumen": "El secretario de Medio Ambiente de la Gobernación de Cochabamba indicó que las comunidades de Capillas y Tunas Pampas se encuentran incomunicadas, ya que las...",
-   "fecha": "2026-12-28T14:15:56.124379+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/carnaval-cruceno-2027-este-sabado-2-de-enero-se-vivira-la-primera-precarnavalera-BG25767723",
-   "titulo": "Carnaval cruceño 2027: este sábado 2 de enero se vivirá la primera precarnavalera",
-   "resumen": "El Ballet Ame Tauná adelantó parte de su presentación con una muestra del baile tradicional ‘Arete Guasu’, en La Revista",
-   "fecha": "2026-12-28T14:15:56.124379+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/dia-de-los-inocentes-cual-es-el-significado-y-por-que-se-hacen-bromas-PG25766823",
-   "titulo": "Día de los Inocentes: ¿Cuál es el significado y por qué se hacen bromas?",
-   "resumen": "Cada 28 de diciembre, las bromas, engaños y noticias falsas protagonizan esta jornada. Sin embargo, su origen está relacionado con una historia en Belén",
-   "fecha": "2026-12-28T14:15:56.124379+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/cabalas-de-ano-nuevo-uvas-lentejas-billetes-son-algunas-de-las-opciones-para-atraer-la-prosperidad-EG25765346",
-   "titulo": "Cábalas de Año Nuevo: uvas, lentejas, billetes son algunas de las opciones para atraer la prosperidad",
-   "resumen": "En la recta final del 2026 y recibir el Año Nuevo 2027, los mercados cruceños ya exhiben una variedad de productos para atraer la buena suerte",
-   "fecha": "2026-12-28T14:15:56.124379+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/que-pasa-en-cuba-las-claves-para-entender-el-ataque-de-eeuu-contra-el-regimen-comunista-CG25768381",
-   "titulo": "¿Qué pasa en Cuba? Las claves para entender el ataque de EEUU contra el régimen comunista",
-   "resumen": "",
-   "fecha": "2026-12-28T14:15:56.124379+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/no-pedimos-regalos-queremos-condiciones-comarapa-pierde-casi-100-cultivos-lluvias_1798467303",
-   "titulo": "“No pedimos regalos, queremos condiciones”: Comarapa pierde casi el 100% de sus cultivos por las lluvias",
-   "resumen": "Más de 200 hectáreas de cultivos quedaron afectadas por el desborde de tres cuencas. Familias resultaron afectadas y requieren condiciones para retomar sus actividades productivas.",
-   "fecha": "2026-12-28T14:15:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/rodr%C3%ADguez-veltz%C3%A9-pide-que-bolivia-rechace-el-uso-de-la-violencia-de-eeuu-en-cuba",
-   "titulo": "Rodríguez Veltzé pide que Bolivia rechace el uso de la violencia de EEUU en Cuba",
-   "resumen": "El expresidente Eduardo Rodríguez Veltzé pidió que Bolivia rechace el uso de la violencia de Estados Unidos en Cuba, al señalar que el país tiene una vocación pacifista y que su Constitución Política del Estado rechaza toda guerra de agresión. La posición surge después de que EEUU informó que ha atacado una instalación militar cubana, donde se desarrollaba su programa de drones y misiles. A través de una publicación, Rodríguez Veltzé recordó que…",
-   "fecha": "2026-12-28T14:14:49+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/reportan-desaparicion-hombre-71-anos-riada-pojo/202612281014101001111.html",
-   "titulo": "Reportan la desaparición de un hombre de 70 años tras riada en Pojo",
-   "resumen": "Un adulto mayor fue arrastrado por el agua entre la noche del sábado y la madrugada del domingo. Equipos de emergencia realizan la búsqueda, mientras maquinaria trabaja para atender los daños en viviendas, puentes y caminos.",
-   "fecha": "2026-12-28T14:14:10+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/cuba-rompe-relaciones-diplomaticas-ee-uu-ataque-militar-habana_1798467242",
-   "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. tras el ataque militar en La Habana",
-   "resumen": "El ministro de Relaciones Exteriores de Cuba, Bruno Rodríguez, anunció esta medida en una conferencia de prensa horas después de la intervención militar estadounidense, que el presidente de EE.UU., Donald Trump, calificó de \"ataque de precisión\".",
-   "fecha": "2026-12-28T14:14:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/gobierno-aclara-que-es-falsa-la-version-sobre-un-aumento-del-precio-de-la-gasolina/",
-   "titulo": "Gobierno aclara que es falsa la versión sobre un aumento del precio de la gasolina",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Gobierno nacional aclaró este lunes que no se dispuso ningún incremento en el precio de la gasolina, por lo que calificó de falsa las versiones que circulan en las redes sociales al respecto. “El Ministerio de Hidrocarburos y Energías aclara a la población que es […] La entrada Gobierno aclara que es falsa la versión sobre un aumento del precio de la gasolina se publicó primero en ABI .",
-   "fecha": "2026-12-28T14:12:21+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/gobernacion-lluvias-y-riadas-dejan-mas-de-2-500-familias-afectadas-y-9-muertos-en-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=gobernacion-lluvias-y-riadas-dejan-mas-de-2-500-familias-afectadas-y-9-muertos-en-la-paz",
-   "titulo": "Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y 9 muertos en La Paz",
-   "resumen": "El gobernador de La Paz, Luis Revilla, informó este lunes que, a la fecha, suman más de 2.500 familias damnificadas y nueve muertos por las lluvias y riadas en el… The post Gobernación: Lluvias y riadas dejan más de 2.500 familias afectadas y 9 muertos en La Paz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-28T14:08:15+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/tramo-santa-barbara-caranavi-quiquibey-abc-reporta-derrumbe-en-el-sector-abra-de-las-brujas-y-restringe-la-circulacion/",
-   "titulo": "Tramo Santa Bárbara – Caranavi – Quiquibey: ABC reporta derrumbe en el sector Abra de las Brujas y restringe la circulación",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – La Administradora Boliviana de Carreteras (ABC) informó que se restringió la circulación vehicular en el sector Abra de las Brujas del tramo Santa Bárbara – Caranavi – Quiquibey en el departamento de La Paz, debido a un derrumbe. Mediante un comunicado, la estatal caminera explicó que […] La entrada Tramo Santa Bárbara – Caranavi – Quiquibey: ABC reporta derrumbe en el sector Abra de las Brujas y…",
-   "fecha": "2026-12-28T13:49:27+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/norte-paceno-alerta-2-200-casos-malaria-chikunguna_1798465446",
-   "titulo": "Norte paceño en alerta por más de 2.200 casos de malaria y chikunguña",
-   "resumen": "El Sedes advierte que las inundaciones y la falta de agua potable elevan el riesgo de diarreas e infecciones respiratorias. Más de 10 brigadas médicas fueron desplegadas y se prevé el ingreso de un equipo adicional.",
-   "fecha": "2026-12-28T13:44:06+00:00",
-   "medio": "El Deber"
   }
  ]
 }
