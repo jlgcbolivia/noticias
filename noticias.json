@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:57:36.762221+00:00",
+ "actualizado": "2026-12-29T10:57:15.458189+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/doble-crimen-en-el-plan-tres-mil-asesinan-a-un-padre-y-su-hijo-dentro-de-una-vivienda-PJ25794139",
+   "titulo": "Doble crimen en el Plan Tres Mil: asesinan a un padre y su hijo dentro de una vivienda",
+   "resumen": "Un sujeto presuntamente extranjero llegó en motocicleta y disparó contra las víctimas en el interior de una vivienda; la Policía activó el Plan Z para captur...",
+   "fecha": "2026-12-29T10:57:15.458189+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/llegan-a-la-morgue-dos-cuerpos-tras-operativo-contra-el-presunto-autor-del-doble-crimen-en-el-plan-tres-mil-EJ25794440",
+   "titulo": "Llegan a la morgue dos cuerpos tras operativo contra el presunto autor del doble crimen en el Plan Tres Mil",
+   "resumen": "Personal de Homicidios trasladó dos cuerpos, que se presume son del extranjero autor del doble crimen en el Plan Tres Mil y de un policía. En el operativo de...",
+   "fecha": "2026-12-29T10:57:15.458189+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/dos-policias-heridos-uno-en-terapia-intensiva-tras-operativo-por-el-doble-crimen-en-el-plan-tres-mil-MJ25794338",
+   "titulo": "Dos policías heridos, uno en terapia intensiva, tras operativo por el doble crimen en el Plan Tres Mil",
+   "resumen": "Un padre y su hijo fueron asesinados por un colombiano la noche del lunes; tras este hecho se activó un operativo para capturarlo produciéndose un intercambi...",
+   "fecha": "2026-12-29T10:57:15.458189+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/cuba-aboga-por-la-resistencia-ante-amenazas-de-nuevos-ataques-de-trump-HJ25794003",
+   "titulo": "Cuba aboga por la resistencia ante amenazas de nuevos ataques de Trump",
+   "resumen": "El ataque contra instalaciones militares y el astillero naval en el puerto de La Habana generó escenas de pánico en la capital cubana y una ola de protestas ...",
+   "fecha": "2026-12-29T10:57:15.458189+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-ciudadano-de-georgia-se-declaro-culpable-de-lavado-de-dinero-vinculado-a-un-fraude-a-medicare-de-casi-usd-3000-millones/",
+   "titulo": "Un ciudadano de Georgia se declaró culpable de lavado de dinero vinculado a un fraude a Medicare de casi USD 3.000 millones",
+   "resumen": "Goga Danelia admitió en Florida haber blanqueado reembolsos sanitarios en la Operación Gold Rush. Enfrenta hasta 20 años de prisión por la trama que usó identidades robadas para facturar equipos médicos nunca entregados",
+   "fecha": "2026-12-29T10:49:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/al-menos-tres-personas-murieron-en-las-fuertes-tormentas-que-azotaron-la-costa-este-de-eeuu-con-lluvia-y-nieve/",
+   "titulo": "Al menos tres personas murieron en las fuertes tormentas que azotaron la costa este de EEUU con lluvia y nieve",
+   "resumen": "Localidades de Virginia acumularon nevadas que superaron todas las estimaciones, mientras ríos desbordados inundaron zonas costeras de Nueva Jersey. Los gobernadores de varios estados decretaron emergencias ante la magnitud del fenómeno",
+   "fecha": "2026-12-29T10:41:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/acosados-vigilados-y-sin-noticias-de-su-madre-la-hija-mayor-de-nancy-guthrie-hablo-por-primera-vez-desde-el-secuestro/",
+   "titulo": "Acosados, vigilados y sin noticias de su madre: la hija mayor de Nancy Guthrie habló por primera vez desde el secuestro",
+   "resumen": "Annie Guthrie y su esposo revelan cómo los streamers convirtieron el peor año de su vida en un calvario cotidiano",
+   "fecha": "2026-12-29T10:32:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/camiri-busca-restablecer-servicio-agua-comarapa-teme-rebalse-represa_1798539618",
+   "titulo": "Camiri busca restablecer el servicio de agua y Comarapa teme rebalse de una represa",
+   "resumen": "Los trabajos en el municipio camireño se concentran en atender al barrio San Francisco y reparar las cañerías dañadas. La Gobernación envía técnicos para atender posibles obstrucciones en una de las válvulas de la represa",
+   "fecha": "2026-12-29T10:20:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/29/elizabeth-holmes-busca-anular-su-condena-por-fraude-con-nuevas-pruebas-sobre-la-tecnologia-de-theranos/",
+   "titulo": "Elizabeth Holmes busca anular su condena por fraude con nuevas pruebas sobre la tecnología de Theranos",
+   "resumen": "La defensa alega que los fiscales ocultaron casi 28 millones de archivos con datos de pacientes y resultados de laboratorio que podrían cambiar el resultado del caso",
+   "fecha": "2026-12-29T10:17:16+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/tendencias/2026/12/29/como-la-ia-puede-transformar-la-vida-social-dentro-de-los-campus-universitarios-segun-un-estudio/",
    "titulo": "Cómo la IA puede transformar la vida social dentro de los campus universitarios, según un estudio",
@@ -3450,69 +3513,6 @@
    "resumen": "Con el arquero Gerónimo Govea, el mediocampista Jesús Maraude y el delantero Moisés Paniagua como sus máximas figuras, Bolivia dio a conocer este domingo la lista de convocados para el… The post Con Govea, Maraude y Paniagua a la cabeza, Bolivia dio a conocer sus convocados para el Sudamericano Sub-20 first appeared on Oxígeno Digital .",
    "fecha": "2026-12-27T19:38:05+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/manchester-united-respira-victoria-clave-nottingham-forest_1798400080",
-   "titulo": "El Manchester United respira con una victoria clave ante el Nottingham Forest",
-   "resumen": "El Manchester United logró una victoria clave ante el Nottingham Forest (2-0), gracias a dos goles en apenas cuatro minutos, y salió provisionalmente de la zona de descenso. Bruno Fernandes fue protagonista con dos asistencias desde el córner, que aprovecharon Yuri Tielemans y Marcus Rashford para sentenciar el encuentro.",
-   "fecha": "2026-12-27T19:34:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/150-efectivos-desplazados-atender-damnificados-norte-paz_1798399885",
-   "titulo": "Más de 150 efectivos son desplazados para atender a damnificados en el norte de La Paz",
-   "resumen": "El Viceministerio de Defensa Civil moviliza personal, helicópteros y maquinaria para atender a 760 familias afectadas por las riadas. La Administradora Boliviana de Carreteras (ABC) trabaja para liberar el paso en la carretera Cochabamba-Santa Cruz.",
-   "fecha": "2026-12-27T19:31:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261227/tragedia-camiri-mazamorra-deja-vida-madre-sus-tres-hijos",
-   "titulo": "Tragedia en Camiri: una mazamorra deja sin vida a una madre y sus tres hijos",
-   "resumen": "A consecuencia de las precipitaciones caídas el sábado, se reportó la desaparición de una madre y sus tres hijos tras el deslizamiento de una mazamorra sobre su vivienda, ubicada en el barrio San Francisco del municipio de Camiri, en Santa Cruz a consecuencia de intensas precipitaciones. En las ultimas horas, se reportó el hallazgo de los cuerpos sin vida de las cuatro personas.",
-   "fecha": "2026-12-27T19:27:10+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/soria-toma-mando-aurora-suma-alaniz-acosta_1798399522",
-   "titulo": "Soria toma el mando de Aurora y suma a Alaniz y Acosta",
-   "resumen": "El Equipo del Pueblo confirmó a Mauricio Soria como su nuevo director técnico y sumó a los atacantes uruguayos Martín Alaniz y Nahuel Acosta, con quienes el entrenador coincidió en Blooming durante la temporada 2025.",
-   "fecha": "2026-12-27T19:25:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/hallan-vida-madre-tres-hijos-abrazados-escombros-casa-camiri_1798399303",
-   "titulo": "Hallan sin vida a una madre y sus tres hijos abrazados entre los escombros de su casa en Camiri",
-   "resumen": "La vivienda se desplomó durante la madrugada a consecuencia de las intensas lluvias. Los familiares encontraron los cuatro cuerpos cerca de las 11:00 de este domingo.",
-   "fecha": "2026-12-27T19:21:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/ministerio-de-salud-reporta-10-personas-fallecidas-a-causa-de-las-riadas/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-salud-reporta-10-personas-fallecidas-a-causa-de-las-riadas",
-   "titulo": "Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas",
-   "resumen": "La ministra de Salud, Marcela Flores, informó este domingo que se registraron 10 personas fallecidas a causa de la crecida de ríos provocada por las intensas lluvias en el país.… The post Ministerio de Salud reporta 10 personas fallecidas a causa de las riadas first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-27T19:20:31+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/riadas-calor-dejan-fallecidos-bolivia-gobierno-despliega-asistencia-recomienda-medidas-cuidado/202612271502531001091.html",
-   "titulo": "Riadas y el calor dejan fallecidos en Bolivia: Gobierno despliega asistencia y recomienda medidas de cuidado",
-   "resumen": "El viceministro de Defensa Civil, Roberto Rivero, informó que más de 150 efectivos trabajan en el norte de La Paz, donde se brinda atención prioritaria a 760 familias damnificadas por las riadas.",
-   "fecha": "2026-12-27T19:02:53+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tragedia-chuquisaca-crecida-rio-chico-arrastra-nino-hombre_1798397858",
-   "titulo": "Tragedia en Chuquisaca: la crecida del río Chico arrastra a un niño y a un hombre",
-   "resumen": "La riada sorprendió a una familia que se bañaba en el río y a un hombre que intentaba poner a salvo a sus familiares. El hecho ocurrió el sábado en el municipio de Las Carreras",
-   "fecha": "2026-12-27T18:57:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/hallan-sin-vida-a-una-madre-y-sus-tres-hijos-tras-deslizamiento-de-mazamorra-en-camiri-DF25751983",
-   "titulo": "Hallan sin vida a una madre y sus tres hijos tras deslizamiento de mazamorra en Camiri",
-   "resumen": "Las intensas lluvias registradas desde la madrugada del sábado provocaron el deslizamiento en el barrio San Francisco. Vecinos y personal municipal continúan...",
-   "fecha": "2026-12-27T18:50:11.356079+00:00",
-   "medio": "Unitel"
   }
  ]
 }
