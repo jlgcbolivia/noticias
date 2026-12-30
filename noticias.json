@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T13:00:29.336269+00:00",
+ "actualizado": "2026-12-30T14:05:04.977638+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,115 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/gobernacion-crucena-inicia-desvinculacion-de-una-doctora-y-un-camillero-por-caso-del-policia-baleado-BO25815884",
+   "titulo": "Gobernación cruceña inicia desvinculación de una doctora y un camillero por caso del policía baleado",
+   "resumen": "“Es evidente su falta de empatía y su indolencia al momento de reaccionar en una situación de vida o muerte”, dijo el vocero de la Gobernación, Rolando Schru...",
+   "fecha": "2026-12-30T14:05:04.977638+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/de-octubre-a-diciembre-se-han-registrado-10-asesinatos-en-cochabamba-seis-se-dieron-en-el-tropico-HO25817415",
+   "titulo": "De octubre a diciembre se han registrado 10 asesinatos en Cochabamba, seis se dieron en el trópico",
+   "resumen": "Desde la Fiscalía indicaron que los casos de violencia no cesan en esta región, lo cual atribuye a la poca accesibilidad que se tiene en la zona, además de l...",
+   "fecha": "2026-12-30T14:05:04.977638+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/nuevo-aprehendido-por-el-caso-maletas-es-llevado-a-su-audiencia-cautelar-IO25817078",
+   "titulo": "Nuevo aprehendido por el caso Maletas es llevado a su audiencia cautelar",
+   "resumen": "El presunto testaferro de Romer Saucedo fue aprehendido y este miércoles se conocerá sobre su situación jurídica",
+   "fecha": "2026-12-30T14:05:04.977638+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/experto-sin-planificacion-ni-transparencia-las-filas-por-gasolina-seguiran-y-la-subida-del-precio-es-inevitable-BO25815613",
+   "titulo": "Experto: sin planificación ni transparencia, las filas por gasolina seguirán y la subida del precio es “inevitable”",
+   "resumen": "En la recta final del año han regresado las filas de vehículos en surtidores. Los conductores reclaman por el tiempo que deben esperar para poder cargar gaso...",
+   "fecha": "2026-12-30T14:05:04.977638+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-comparsa-tremendazos-ultima-detalles-para-la-primera-preca-del-carnaval-cruceno-2027-EO25815526",
+   "titulo": "La comparsa Tremendazos ultima detalles para la primera ‘preca’ del Carnaval cruceño 2027",
+   "resumen": "La comparsa coronadora realizó su último ensayo y se declaró lista para llenar de alegría las calles del centro cruceño este sábado 2 de enero",
+   "fecha": "2026-12-30T14:05:04.977638+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/arquero-diogenes-del-santos-murio-tras-accidente-de-lancha-en-brasil-AO25817034",
+   "titulo": "Arquero Diógenes del Santos murió tras accidente de lancha en Brasil",
+   "resumen": "El portero del Santos Diógenes murió tras un accidente de lancha la víspera en un balneario cerca de Rio de Janeiro, informó el club brasileño este miércoles. El golero de 25 años era buscado desde el accidente, ocurrido el martes. El Santos informó en un comunicado que falleció junto a “su hijo, Mi...",
+   "fecha": "2026-12-30T14:05:04.977638+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/seis-federaciones-tropico-proponen-reunirse-gobierno-2-enero-lauca-n/202612300959231001228.html",
+   "titulo": "Las Seis Federaciones del Trópico proponen reunirse con el Gobierno el 2 de enero en Lauca Ñ",
+   "resumen": "La organización cocalera, liderada por Evo Morales, respondió a la convocatoria del Viceministerio de Desarrollo Agropecuario y Agroforestal, difundida en redes sociales, y planteó que la reunión se realice en el Trópico de Cochabamba, con la participación de ministros de Estado.",
+   "fecha": "2026-12-30T13:59:23+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/guabira-da-cerrado-fichajes_1798637675",
+   "titulo": "Guabirá da por cerrado los fichajes",
+   "resumen": "La dirigencia está convencida de que los jugadores que llegarán al rojo de Montero marcarán la diferencia. Ahora solo resta enfocarse con el inicio de la pretemporada en enero del 2027",
+   "fecha": "2026-12-30T13:34:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/revelan-nuevos-videos-de-rick-ross-esposado-tras-su-arresto-por-violencia-domestica-en-miami-beach/",
+   "titulo": "Revelan nuevos videos de Rick Ross esposado tras su arresto por violencia doméstica en Miami Beach",
+   "resumen": "Las imágenes de cámara corporal muestran al rapero William Leonard Roberts II durante su detención; la Fiscalía de Miami-Dade retiró el cargo grave por estrangulamiento por falta de pruebas suficientes",
+   "fecha": "2026-12-30T13:23:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-hombre-lleva-40-anos-condenado-a-muerte-en-houston-y-un-tribunal-decidira-si-habra-nuevo-juicio/",
+   "titulo": "Un hombre lleva 40 años condenado a muerte en Houston y un tribunal decidirá si habrá nuevo juicio",
+   "resumen": "Un juez federal concluyó que los fiscales descartaron a jurados por su raza, pero el estado de Texas apeló y el caso sigue sin fecha de audiencia",
+   "fecha": "2026-12-30T13:14:34+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/luto-santos-hallan-vida-arquero-diogenes-accidente-nautico/202612300910051001225.html",
+   "titulo": "Luto en el Santos: hallan sin vida al arquero Diógenes tras accidente náutico",
+   "resumen": "Diógenes Vinícius, arquero del Santos de 25 años, falleció tras sufrir un accidente náutico en Armação dos Búzios, en el estado de Río de Janeiro, Brasil. La Municipalidad de Búzios confirmó su muerte este miércoles 30 de diciembre, luego de que...",
+   "fecha": "2026-12-30T13:10:05+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/avion-presidencial-esta-mantenimiento-eeuu_1798636150",
+   "titulo": "Avión presidencial está en mantenimiento en EEUU",
+   "resumen": "Desde que Paz asumió el poder ha recorrido más de 100.000 kilómetros en sus viajes al exterior del país",
+   "fecha": "2026-12-30T13:09:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/mas-100-vias-son-afectadas-lluvias-norte-paceno-comunidades-usan-botes-trasladarse/202612300906261001223.html",
+   "titulo": "Más de 100 vías son afectadas por las lluvias en el norte paceño y comunidades usan botes para trasladarse",
+   "resumen": "Las lluvias y los efectos del fenómeno del Súper Niño afectan a más de 100 vías en el norte paceño. En municipios como Tipuani y Sorata, cinco comunidades permanecen aisladas y sus pobladores utilizan botes o transporte aéreo para trasladarse, mientras la Gobernación despliega maquinaria para rehabilitar los caminos.",
+   "fecha": "2026-12-30T13:06:26+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/confirman-fallecimiento-arquero-santos-diogenes-vinicius_1798635847",
+   "titulo": "Confirman el fallecimiento del arquero del Santos Diógenes Vinicius",
+   "resumen": "El guardameta de 25 años permanecía desaparecido desde el martes, cuando sufrió un accidente marítimo en Búzios. En el siniestro también fallecieron su madre, su bebé de 11 meses y la niñera de su hijo.",
+   "fecha": "2026-12-30T13:04:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/entretenimiento/2026/12/30/hamilton-lidero-la-mejor-semana-navidena-de-broadway-desde-2018-con-entradas-a-usd-390-en-promedio/",
+   "titulo": "Hamilton lideró la mejor semana navideña de Broadway desde 2018, con entradas a USD 390 en promedio",
+   "resumen": "La temporada 2026-27 registró su punto más alto al sumar USD 56,3 millones entre el 21 y el 27 de diciembre, con 341.618 espectadores y 38 producciones al 94% de capacidad",
+   "fecha": "2026-12-30T13:03:36+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/comunarios-de-tipuani-recurren-a-lanchas-por-las-riadas-para-trasladarse-y-buscar-alimentos-HO25815156",
    "titulo": "Comunarios de Tipuani recurren a lanchas por las riadas para trasladarse y buscar alimentos",
@@ -57,11 +162,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/pais/policia-chile-descarta-droga-madera-forestales-piden-sobreseimiento_1798635276",
+   "titulo": "Policía de Chile descarta droga en madera y forestales piden sobreseimiento",
+   "resumen": "Los análisis del Laboratorio de Criminalística de Iquique arrojaron que no se detectó sustancias en las muestras examinadas. El informe se conoce un año después",
+   "fecha": "2026-12-30T12:55:01+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/una-tormenta-arrastro-una-casa-flotante-hasta-las-rocas-del-aeropuerto-logan-de-boston/",
    "titulo": "Una tormenta arrastró una casa flotante hasta las rocas del aeropuerto Logan de Boston",
    "resumen": "La embarcación, con techo de tejas y puerta roja, recorrió casi un kilómetro a la deriva sin tripulación mientras los vuelos operaban con normalidad",
    "fecha": "2026-12-30T12:48:10+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/china-batio-2026-record-lanzamientos-espaciales-99-cohetes_1798634542",
+   "titulo": "China batió en 2026 su récord de lanzamientos espaciales con 99 cohetes",
+   "resumen": "En agosto, la empresa emergente china LandSpace logró hacer aterrizar la primera etapa de su cohete Zhuque-3. Una hazaña que, hasta entonces, en el sector privado solo habían logrado dos empresas estadounidenses: SpaceX y Blue Origin.",
+   "fecha": "2026-12-30T12:42:22+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/cochabamba/habilitan-vias-dos-comunidades-pojo-afectadas-deslizamientos/202612300837361001221.html",
@@ -3394,125 +3513,6 @@
    "resumen": "Durante una rueda de prensa -junto al mandatario Donald Trump- sobre la breve ofensiva que dejó un herido, según la isla, Caine reveló los detalles de la operación militar, la primera de Washington contra suelo cubano desde el fracasado desembarco de Bahía de Cochinos, en abril de 1961",
    "fecha": "2026-12-29T00:44:26+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/oruro-mazamorra-provoca-accidente-flota-ruta-huanuni_1798504570",
-   "titulo": "Oruro: mazamorra provoca accidente de una flota en la ruta Huanuni",
-   "resumen": "El conductor, de 48 años, fue sometido a una prueba de alcoholemia, que dio resultado negativo. En el motorizado viajaban 20 pasajeros, quienes resultaron ilesos tras el accidente",
-   "fecha": "2026-12-29T00:36:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/moises-paniagua-duda-sudamericano-sub-20-negativa-wydad_1798504195",
-   "titulo": "Moisés Paniagua, en duda para el Sudamericano Sub-20 por negativa del Wydad",
-   "resumen": "El club marroquí no tiene intención de liberar al atacante boliviano para que se sume a la selección boliviana. Su representante, Silvio Fontana, aseguró que esperan tener un panorama definido hasta el 7 de enero.",
-   "fecha": "2026-12-29T00:29:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/bolivia-llama-al-di%C3%A1logo-y-la-diplomacia-ante-los-recientes-acontecimientos-en-cuba",
-   "titulo": "Bolivia llama al diálogo y la diplomacia ante los recientes acontecimientos en Cuba",
-   "resumen": "Bolivia llamó a privilegiar el diálogo y la diplomacia ante los recientes acontecimientos en Cuba, y pidió evitar una escalada de tensiones que pueda comprometer la paz y la estabilidad regional. \"Bolivia, en su condición de Estado pacifista (...) exhorta a privilegiar el diálogo y la diplomacia como instrumentos para la solución pacífica de las controversias\", señala el comunicado difundido este lunes por el Ministerio de Relaciones Exteriores.…",
-   "fecha": "2026-12-29T00:24:25+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-critico-a-macron-por-cuestionar-el-ataque-a-cuba-y-le-pidio-que-se-ocupe-de-la-crisis-politica-en-francia/",
-   "titulo": "Trump criticó a Macron por cuestionar el ataque a Cuba y le pidió que se ocupe de la crisis política en Francia",
-   "resumen": "El mandatario estadounidense defendió la operación militar como una acción vinculada con la seguridad nacional de Washington y reivindicó el respaldo de la comunidad cubanoamericana",
-   "fecha": "2026-12-29T00:12:11+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/policia-refuerza-seguridad-cierra-accesos-embajada-eeuu-paz-protestas-cuba_1798502859",
-   "titulo": "Policía refuerza la seguridad y cierra accesos a la Embajada de EEUU en La Paz ante protestas por Cuba",
-   "resumen": "El despliegue policial se produjo mientras alrededor de un centenar de personas participaba en un mitin de protesta frente a la embajada estadounidense",
-   "fecha": "2026-12-29T00:07:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/antologia-recorre-dos-siglos-periodismo-pensamiento-comunicacional-bolivia_1798502826",
-   "titulo": "Una antología recorre dos siglos de periodismo y pensamiento comunicacional en Bolivia",
-   "resumen": "La publicación recupera escritos fundamentales de periodistas, historiadores e investigadores y llega hasta los desafíos actuales de la comunicación, las nuevas tecnologías y la desinformación",
-   "fecha": "2026-12-29T00:07:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/rechazaron-billete-serie-b-bcb-habilita-linea-telefonica-reportarlo_1798502474",
-   "titulo": "¿Rechazaron tu billete de la Serie B? BCB habilita línea telefónica para reportarlo",
-   "resumen": "A través de una publicación en sus redes sociales, el BCB invitó a la población a dar a conocer estos hechos y señalar el lugar donde ocurrieron, con el objetivo de promover la circulación de los billetes, que están en plena circulación desde el 9 de diciembre",
-   "fecha": "2026-12-29T00:01:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/mbappe-elegido-mejor-futbolista-2026-gala-homenajeo-cristiano-ronaldo_1798502387",
-   "titulo": "Mbappé, elegido mejor futbolista de 2026 en una gala que también homenajeó a Cristiano Ronaldo",
-   "resumen": "El francés se quedó con el máximo galardón de los Globe Soccer Awards, mientras que el portugués recibió una distinción especial por sus 992 goles como profesional.",
-   "fecha": "2026-12-28T23:59:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tension-en-la-embajada-de-eeuu-activistas-con-banderas-cubanas-protestan-y-se-registra-amague-de-enfrentamiento-HI25785165",
-   "titulo": "Tensión en la Embajada de EEUU: Activistas con banderas cubanas protestan y se registra amague de enfrentamiento",
-   "resumen": "Un contingente policial cerró la circulación vehicular en las avenidas Arce y 6 de Agosto, en La Paz, y desplegó efectivos de la UTOP en inmediaciones de la ...",
-   "fecha": "2026-12-28T23:47:59.359134+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/ypfb-filas-de-cisternas-en-palmasola-se-deben-a-ingreso-de-volumenes-adicionales-de-combustible-FI25785264",
-   "titulo": "YPFB: Filas de cisternas en Palmasola se deben a ingreso de volúmenes adicionales de combustible",
-   "resumen": "Según el reporte, hasta el domingo, 196 cisternas cargadas con gasolina y 384 con diésel se mantenían a la espera para descargar en los tanques de YPFB Logís...",
-   "fecha": "2026-12-28T23:47:59.359134+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/comandante-alvarez-en-palmasola-tenian-mejor-internet-que-en-el-comando-de-santa-cruz-CI25785106",
-   "titulo": "Comandante Álvarez: “En Palmasola tenían mejor internet que en el Comando de Santa Cruz”",
-   "resumen": "Adrián Álvarez, comandante general de la Policía, pide a autoridades departamentales y municipales asignar recursos para proveer de tecnología a la instituci...",
-   "fecha": "2026-12-28T23:47:59.359134+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/el-agua-estaba-casi-a-un-metro-de-altura-asi-se-inundo-un-kinder-en-comarapa-JI25784782",
-   "titulo": "“El agua estaba casi a un metro de altura”: Así se inundó un kínder en Comarapa",
-   "resumen": "Una de las encargadas del kínder Santa Cruz de Lima en Comarapa relató la situación que vivieron entre el fin de semana y la madrugada de este lunes",
-   "fecha": "2026-12-28T23:47:59.359134+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/tuto-los-castristas-dirigieron-el-saqueo-del-gas-y-dolares-de-bolivia-mientras-socapaban-el-narcotrafico-MI25784923",
-   "titulo": "Tuto: “Los castristas dirigieron el saqueo del gas y dólares de Bolivia, mientras socapaban el narcotráfico”",
-   "resumen": "Tras el ataque de EEUU a objetivos militares cubanos, el expresidente Tuto Quiroga señaló que el castrismo trató de subvertir la democracia en prácticamente ...",
-   "fecha": "2026-12-28T23:47:59.359134+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/riada-en-chuquisaca-deja-un-hombre-fallecido-y-un-nino-de-tres-anos-desaparecido-II25784682",
-   "titulo": "Riada en Chuquisaca deja un hombre fallecido y un niño de tres años desaparecido",
-   "resumen": "La riada también arrastró dos vehículos en el municipio de Villa Las Carreras. Según Bomberos, las víctimas se encontraban a orillas del río cuando fueron so...",
-   "fecha": "2026-12-28T23:47:59.359134+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/amdecruz-solidariza-camiri-comarapa-pide-apoyo-poblacion-crucena-recuperacion_1798501530",
-   "titulo": "Amdecruz se solidariza con Camiri y Comarapa y pide apoyo a la población cruceña para su recuperación",
-   "resumen": "La institución coadyuva, además, en las gestiones necesarias de articulación con las instancias departamentales y nacionales",
-   "fecha": "2026-12-28T23:45:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/policia-decomisa-seis-antenas-starlink-palmasola_1798501326",
-   "titulo": "Policía decomisa seis antenas Starlink en Palmasola",
-   "resumen": "El gobernador de Palmasola, el coronel Víctor Ponce, dijo a los medios que las antenas fueron detectadas mediante un \"trabajo de inteligencia\", tras denuncias de los medios sobre \"estafas virtuales\" que presuntamente involucran a personas recluidas en esa cárcel",
-   "fecha": "2026-12-28T23:42:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/california-se-prepara-para-semanas-de-tormentas-por-el-nino-riesgo-de-inundaciones-y-hasta-3-metros-de-nieve/",
-   "titulo": "California se prepara para semanas de tormentas por El Niño: riesgo de inundaciones y hasta 3 metros de nieve",
-   "resumen": "Este fenómeno amenaza con lluvias intensas sobre San Francisco, deslizamientos montañosos, vientos fuertes, cortes eléctricos, nevadas excepcionales en amplias zonas durante el Año Nuevo",
-   "fecha": "2026-12-28T23:39:04+00:00",
-   "medio": "Infobae"
   }
  ]
 }
