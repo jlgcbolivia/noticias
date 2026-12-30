@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:47:28.528203+00:00",
+ "actualizado": "2026-12-30T22:47:26.869779+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,118 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/no-hay-plata-civico-exige-al-gobierno-que-de-la-cara-por-las-filas-por-gasolina-CM25831614",
+   "titulo": "“¿No hay plata?” Cívico exige al Gobierno que dé la cara por las filas por gasolina",
+   "resumen": "Agustín Zambrana, vicepresidente del Comité pro Santa Cruz, exige que las autoridades expliquen los motivos por los que existen filas en los surtidores",
+   "fecha": "2026-12-30T22:47:26.869779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-familia-de-mujer-secuestrada-en-montero-pago-us-200000-para-que-la-liberaran-MM25830963",
+   "titulo": "Fiscalía: Familia de mujer secuestrada en Montero pagó $us 200.000 para que la liberaran",
+   "resumen": "La víctima fue secuestrada el pasado 22 de diciembre en la zona de Guabirá, cuando cinco sujetos llegaron hasta su empresa",
+   "fecha": "2026-12-30T22:47:26.869779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/abogado-denuncia-que-acusado-de-feminicidio-esta-vinculado-a-nombramientos-de-personal-en-la-aisem-GN25828781",
+   "titulo": "Abogado denuncia que acusado de feminicidio está vinculado a “nombramientos de personal en la Aisem”",
+   "resumen": "El abogado Eduardo León aseguró que Alejandro A., coordinaba contrataciones y despidos en la Aisem en conexión con la Asamblea Legislativa. El acusado cumple...",
+   "fecha": "2026-12-30T22:47:26.869779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/el-director-de-ia-de-meta-se-disculpa-luego-de-describir-a-los-humanos-como-estupidos-y-retrasados-HM25832500",
+   "titulo": "El director de IA de Meta se disculpa luego de describir a los humanos como “estúpidos” y “retrasados”",
+   "resumen": "La retractación responde a una exclusiva de The New York Times basada en una grabación correspondiente a una charla de 45 minutos que Alexandr Wang ofreció a...",
+   "fecha": "2026-12-30T22:47:26.869779+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-firma-la-declaracion-del-escudo-de-las-americas-que-respalda-ataque-de-eeuu-a-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=paz-firma-la-declaracion-del-escudo-de-las-americas-que-respalda-ataque-de-eeuu-a-cuba",
+   "titulo": "Paz firma la declaración del Escudo de las Américas que respalda ataque de EEUU a Cuba",
+   "resumen": "El presidente de Bolivia, Rodrigo Paz, fue uno de los 14 firmantes de la declaración impulsada por el mandatario de Estados Unidos, Donald Trump, que respalda el ataque del país… The post Paz firma la declaración del Escudo de las Américas que respalda ataque de EEUU a Cuba first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T22:47:03+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/manchester-united-vuelve-ganar-aleja-zona-descenso_1798670105",
+   "titulo": "El Manchester United vuelve a ganar y se aleja de la zona de descenso",
+   "resumen": "El conjunto de Mauricio Pochettino derrotó por 2-0 al Sunderland y quedó a cuatro puntos de los puestos de descenso.",
+   "fecha": "2026-12-30T22:35:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/suman-cuatro-personas-condenadas-dos-anos-encubrir-autor-triple-crimen_1798670082",
+   "titulo": "Suman a cuatro las personas condenadas a dos años por encubrir al autor de triple crimen",
+   "resumen": "La fiscal departamental de Santa Cruz, Rose María Barrientos, explicó que, al tratarse de una sentencia de dos años, los condenados podrán acceder al perdón judicial y quedar en libertad, siempre que cumplan los requisitos establecidos por ley",
+   "fecha": "2026-12-30T22:34:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/avioneta-fuerzas-armadas-ecuador-estrella-sur-pais-deja-heridos_1798669993",
+   "titulo": "Avioneta de las Fuerzas Armadas de Ecuador se estrella en el sur del país y deja heridos",
+   "resumen": "El siniestro se registró poco después de las 15:00 hora local (20:00 GMT), y videos difundidos por el Consejo de Seguridad Ciudadana de Cuenca",
+   "fecha": "2026-12-30T22:33:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/la-fiscalia-la-asfi-asoban-y-asambleistas-acuerdan-acciones-para-combatir-las-estafas-digitales-en-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=la-fiscalia-la-asfi-asoban-y-asambleistas-acuerdan-acciones-para-combatir-las-estafas-digitales-en-bolivia",
+   "titulo": "La Fiscalía, la ASFI, ASOBAN y asambleístas acuerdan acciones para combatir las estafas digitales en Bolivia",
+   "resumen": "Ante el incremento de las denuncias por estafas digitales vinculadas a la banca móvil, el fiscal departamental de La Paz, Gabriel Quiroga , el director general ejecutivo de la Autoridad… The post La Fiscalía, la ASFI, ASOBAN y asambleístas acuerdan acciones para combatir las estafas digitales en Bolivia first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T22:31:42+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/alertan-riesgos-mantener-cisternas-combustible-descargar-semanas-refineria_1798669489",
+   "titulo": "Alertan sobre los riesgos de mantener cisternas con combustible sin descargar durante semanas en la refinería",
+   "resumen": "Las cisternas llevan varadas desde hace dos semanas y el despacho avanza lentamente, mientras que en varios surtidores no comercializan el carburante",
+   "fecha": "2026-12-30T22:24:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/deudas-de-tarjetas-en-estados-unidos-quienes-pueden-reducir-lo-que-deben-y-que-riesgos-enfrentan/",
+   "titulo": "Deudas de tarjetas en Estados Unidos: quiénes pueden reducir lo que deben y qué riesgos enfrentan",
+   "resumen": "Los programas de liquidación exigen mora y dificultades financieras acreditadas, mientras sus comisiones, intereses, demandas e impuestos suelen agravar el saldo pendiente adeudado",
+   "fecha": "2026-12-30T22:18:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/arsenal-escapa-premier-agudiza-crisis-fulham_1798668577",
+   "titulo": "El Arsenal se escapa en la Premier y agudiza la crisis del Fulham",
+   "resumen": "El equipo de Mikel Arteta remontó ante el Fulham y ganó por 2-1 para ampliar a seis puntos su ventaja sobre el Manchester City.",
+   "fecha": "2026-12-30T22:09:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/investigan-oficio-delito-incumplimiento-deberes-personal-salud-hizo-caso-omiso-pedido-atencion-medica-policia-herido_1798668575",
+   "titulo": "Investigan de oficio, por el delito de incumplimiento de deberes, al personal de salud que \"hizo caso omiso\" al pedido atención médica para el policía herido",
+   "resumen": "Dos profesionales de salud fueron desvinculados del hospital San Juan de Dios, luego de ser denunciados públicamente tras la difusión de videos donde se observa la falta de atención oportuna a un efectivo policial que fue herido de bala y posterior a ello, murió",
+   "fecha": "2026-12-30T22:09:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/opinion/la-unidad-educativa-como-fuente-de-vida-de-la-comunidad",
+   "titulo": "La unidad educativa como fuente de vida de la comunidad",
+   "resumen": "Por: Angela Sigrid Uruchi Garcia* Los mejores años de mi juventud los pasé viajando, conociendo lugares, unidades educativas, distritos y distintos contextos que me ayudaron a ver la realidad. Esa realidad no se parece a ninguna otra, aunque sea el mismo distrito, porque cada unidad educativa aporta vida a las comunidades pequeñas. Las escuelas generan economía, son un medio de socialización y un espacio esperado donde los padres de familia…",
+   "fecha": "2026-12-30T22:08:40+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-tribunal-de-estados-unidos-nego-a-tres-cubanos-con-i-220a-la-posibilidad-de-reabrir-sus-casos-migratorios/",
+   "titulo": "Un tribunal de Estados Unidos negó a tres cubanos con I-220A la posibilidad de reabrir sus casos migratorios",
+   "resumen": "El panel aplicó un precedente de noviembre vigente en Florida, Georgia y Alabama: solo sirve el parole humanitario, no la liberación bajo palabra que documenta ese formulario",
+   "fecha": "2026-12-30T22:03:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-destinara-bs-6-2-millones-atender-viviendas-afectadas-desastres-naturales_1798667380",
+   "titulo": "Gobierno destinará Bs 6,2 millones para atender viviendas afectadas por desastres naturales",
+   "resumen": "El director ejecutivo de la Agencia Estatal de Vivienda (AEVivienda), Jorge Vaca, informó que se atenderán las emergencias relacionadas con viviendas afectadas, siempre y cuando las gobernaciones o los municipios declaren el estado de emergencia y adjunten la lista de personas damnificadas",
+   "fecha": "2026-12-30T21:49:40+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/tras-someterse-a-un-proceso-abreviado-sentencian-a-complices-del-colombiano-que-asesino-a-un-policia-y-dos-civiles-JN25829624",
    "titulo": "Tras someterse a un proceso abreviado, sentencian a cómplices del colombiano que asesinó a un policía y dos civiles",
@@ -36,6 +148,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/mujer-encubrio-asesino-padre-hermano-recibe-dos-anos-condena_1798667131",
+   "titulo": "Mujer que encubrió al asesino de su padre y hermano recibe dos años de condena",
+   "resumen": "Según la Policía, la mujer tenía conocimiento de la deuda de $us 21.000 que su pareja reclamaba a sus familiares, así como de las amenazas y los cobros previos al ataque",
+   "fecha": "2026-12-30T21:45:31+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-jefe-de-ia-de-microsoft-hizo-15-predicciones-para-2027-espera-un-desastre-y-una-pausa-mundial/",
    "titulo": "El jefe de IA de Microsoft hizo 15 predicciones para 2027: espera un desastre y una pausa mundial",
    "resumen": "Mustafa Suleyman pide frenar una carrera que él mismo corre. Y le puso plazo a todo: los próximos 12 meses",
@@ -43,11 +162,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/pais/oruro-alcaldia-acfo-llevan-pugna-carnaval-justicia_1798666717",
+   "titulo": "Oruro: Alcaldía y ACFO llevan la pugna por el Carnaval a la justicia",
+   "resumen": "Este martes, el alcalde Iván Quispe aseguró que envió hace unas semanas varias notas a la ACFO con una propuesta del municipio para apoyar en la organización del Carnaval y sostener reuniones de coordinación, pero no recibió respuesta ni contó con la asistencia de los representantes de los folkloristas",
+   "fecha": "2026-12-30T21:38:37+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/policial/sentencian-cuatro-complices-colombiano-que-asesino-padre-hijo-policia-santa-cruz/202612301737251001261.html",
    "titulo": "Sentencian a cuatro cómplices del colombiano que asesinó a padre e hijo y a un policía en Santa Cruz",
    "resumen": "Los cuatro acusados fueron sentenciados a dos años de cárcel por encubrimiento y podrían acogerse al perdón judicial para evitar ir a prisión, siempre que cumplan los requisitos establecidos.",
    "fecha": "2026-12-30T21:37:25+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/yungas-camion-embarranca-20-metros-bomberos-buscan-conductor_1798666635",
+   "titulo": "Yungas: un camión se embarranca más de 20 metros y bomberos buscan al conductor",
+   "resumen": "Equipos especializados realizan las labores de búsqueda; sin embargo, el elevado caudal del río y la fuerza de la corriente dificultan el trabajo de los rescatistas",
+   "fecha": "2026-12-30T21:37:15+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/oriente-petrolero-cancela-deuda-impuestos-nacionales_1798666489",
@@ -134,6 +267,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/periodista-reclama-justicia-quema-vehiculo-conflictos-2022_1798664311",
+   "titulo": "Un periodista reclama justicia por la quema de su vehículo en los conflictos de 2022",
+   "resumen": "El periodista independiente Harol Salvatierra perdió su vehículo y equipos valuados en $us 20.000, durante los enfrentamientos del 30 de diciembre de 2022 en Santa Cruz. Denuncia que nunca recibió resarcimiento y que la investigación no avanzó",
+   "fecha": "2026-12-30T20:58:31+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://erbol.com.bo/seguridad/estafas-digitales-fiscal-advierte-con-investigar-tambi%C3%A9n-las-denuncias-falsas",
    "titulo": "Estafas digitales: fiscal advierte con investigar también las denuncias falsas",
    "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, advirtió que el Ministerio Público también investigará y exigirá responsabilidades a las personas que presenten denuncias falsas o temerarias por presuntas estafas digitales, en el marco de las acciones que se impulsan para combatir el incremento de estos delitos.",
@@ -195,6 +335,13 @@
    "resumen": "El fiscal general del Estado a.i., José Armando Urioste Viera, informó este miércoles que la Fiscalía pondrá a disposición de un juez cautelar a Cinthya Viviana Méndez Rivarola, Jorge Dely Méndez Rivarola, Vera Lucía Mareca Campos y Carla Lorena Fernández Cuéllar, aprehendidos en acción directa dentro del caso que dejó cuatro muertos y dos heridos en el departamento de Santa Cruz, entre ellos, padre e hijo, un colombiano y un policía.",
    "fecha": "2026-12-30T20:30:42+00:00",
    "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/te-puede-interesar/ano-nuevo-byd-nuevo-bolivia-cambia-surtidor-enchufe-song-plus-dm-i-convierte-opcion-perfecta_1798662600",
+   "titulo": "Año nuevo, BYD nuevo: Bolivia cambia el surtidor por el enchufe y la Song Plus DM-i se convierte en la opción perfecta",
+   "resumen": "La crisis del combustible aceleró el interés por los vehículos eléctricos y súper híbridos. El Dolphin Mini, 100 % eléctrico, y los súper híbridos Song Plus y Yuan Pro DM-i lideran la propuesta de BYD para el 2027",
+   "fecha": "2026-12-30T20:30:00+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/cochabamba/rios-joven-asesinado-vivienda-recibio-55-impactos-bala_1798662576",
@@ -3366,153 +3513,6 @@
    "resumen": "Periodistas y trabajadores de la prensa se movilizaron este martes en Plaza Murillo, en La Paz, con carteles que llevaban cadenas de \"X\" y mensajes contra la censura judicial. Exigieron garantías para informar y rechazaron el fallo constitucional que ordenó a tres medios rectificar publicaciones. \"A los ejecutivos ‘XXXXX’ les decimos que esta intentona de acallar el derecho a la información, el derecho a la libre expresión va a acaba\", manifestó…",
    "fecha": "2026-12-29T16:27:00+00:00",
    "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/los-angeles-almaceno-12500-millones-de-litros-de-lluvia-tras-las-tormentas/",
-   "titulo": "Los Ángeles almacenó 12.500 millones de litros de lluvia tras las tormentas",
-   "resumen": "El agua captada entre el 30 de noviembre y el 2 de diciembre podría abastecer durante un año a más de 40.000 hogares, informaron autoridades municipales",
-   "fecha": "2026-12-29T16:25:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/la-paz-a-dias-de-vencer-el-plazo-para-el-pago-de-impuestos-alcaldia-espera-una-recaudacion-del-98/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-a-dias-de-vencer-el-plazo-para-el-pago-de-impuestos-alcaldia-espera-una-recaudacion-del-98",
-   "titulo": "La Paz: A días de vencer el plazo para el pago de impuestos, Alcaldía espera una recaudación del 98%",
-   "resumen": "A días de concluir el plazo para el pago de los impuestos municipales de la gestión 2025 sin multas ni intereses, la Alcaldía de La Paz destacó la “respuesta positiva”… The post La Paz: A días de vencer el plazo para el pago de impuestos, Alcaldía espera una recaudación del 98% first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-29T16:25:08+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/colombiano-que-asesino-padre-e-hijo-se-dedicaba-prestar-dinero",
-   "titulo": "Colombiano que asesinó a padre e hijo se dedicaba a prestar dinero bajo la modalidad “gota a gota”",
-   "resumen": "El ciudadano colombiano Mauricio Velásquez, señalado como el autor del asesinato de un padre y su hijo, además de un efectivo policial en Santa Cruz, se dedicaba presuntamente a otorgar préstamos bajo la modalidad \"gota a gota\". El hombre ingresó a Bolivia en 2017 y habría exigido el pago de $us 21.000 a las víctimas, informó el comandante general de la Policía Boliviana, Adrián Álvarez. \"De acuerdo a la información que fue requerida a la…",
-   "fecha": "2026-12-29T16:20:53+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/lucha-narcotrafico-exige-firmeza-cooperacion-internacional-paz-justifica-viaje-eeuu_1798561187",
-   "titulo": "\"La lucha contra el narcotráfico exige firmeza y cooperación internacional\": Paz justifica su viaje a EEUU",
-   "resumen": "El presidente afirmó que Bolivia debe fortalecer la cooperación internacional contra las redes criminales.",
-   "fecha": "2026-12-29T16:19:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/ante-violencia-en-santa-cruz-gobierno-alista-expulsion-de-extranjeros-que-ingresaron-ilegalmente-al-pais/?utm_source=rss&utm_medium=rss&utm_campaign=ante-violencia-en-santa-cruz-gobierno-alista-expulsion-de-extranjeros-que-ingresaron-ilegalmente-al-pais",
-   "titulo": "Ante violencia en Santa Cruz, Gobierno alista expulsión de extranjeros que ingresaron ilegalmente al país",
-   "resumen": "Ante la ola de violencia en el departamento de Santa Cruz, el Ministerio de Gobierno alista un plan para la expulsión de extranjeros que ingresaron al país de manera ilegal… The post Ante violencia en Santa Cruz, Gobierno alista expulsión de extranjeros que ingresaron ilegalmente al país first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-29T16:17:24+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://oxigeno.bo/en-medio-de-la-crisis-por-los-desastres-naturales-paz-viaja-a-eeuu-para-la-reunion-del-escudo-de-las-americas/?utm_source=rss&utm_medium=rss&utm_campaign=en-medio-de-la-crisis-por-los-desastres-naturales-paz-viaja-a-eeuu-para-la-reunion-del-escudo-de-las-americas",
-   "titulo": "En medio de la crisis por los desastres naturales, Paz viaja a EEUU para la reunión del Escudo de las Américas",
-   "resumen": "En medio de la crisis generada en el país por las lluvias y los desastres naturales, que ya dejó 20 muertes en el país, el presidente del Estado, Rodrigo Paz,… The post En medio de la crisis por los desastres naturales, Paz viaja a EEUU para la reunión del Escudo de las Américas first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-29T16:13:13+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://otrokanal.com/videos/todo-por-partes-repris-2/",
-   "titulo": "TODO POR PARTES (REPRÍS)",
-   "resumen": "🔴 *¡LOS MARTES SON DE TODO POR PARTES!* Dos espacios para despertar la curiosidad, ampliar nuestra mirada y descubrir nuevas perspectivas sobre el mundo que habitamos. 🌎 *Sociología Vagabunda* 🌌 *Un grano en el universo* Una invitación a pensar, aprender y sorprendernos. 🕛 Desde las 12:00. 📲 ¡Conéctate y sé parte de nuestra programación! #TodoPorPartes #SociologíaVagabunda #UnGranoEnElUniverso #Cultura #Ciencia #Sociedad",
-   "fecha": "2026-12-29T16:11:58+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/comandante-ernesto-alfaro-marino-volvio-bucear-rescatar-26-mineros_1798560592",
-   "titulo": "El comandante Ernesto Alfaro, el marino que volvió a bucear para rescatar a 26 mineros",
-   "resumen": "Llevaba más de 25 años sin bucear. Una hora antes del rescate aún no sabía que sería el primero en entrar al agua. Se trata del Comandante en jefe de las FF.AA. Hoy conversó con el grupo de EL DEBER.",
-   "fecha": "2026-12-29T16:09:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/hija-hermana-victimas-doble-crimen-era-pareja-del-prestamista-gota",
-   "titulo": "Hija y hermana de las víctimas de doble crimen era pareja del prestamista “gota a gota” que los asesinó",
-   "resumen": "Carla Lorena Fernández Cuéllar, hija y hermana de Ricardo y Kevin Fernández, asesinados en el Plan Tres Mil, Santa Cruz de la Sierra, fue aprehendida por su presunta participación en el caso, ya que era pareja del autor del doble crimen, un prestamista colombiano dedicado a los créditos “gota a gota”.",
-   "fecha": "2026-12-29T16:08:26+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://oxigeno.bo/el-gobierno-atribuye-a-la-especulacion-las-largas-filas-en-surtidores-y-reitera-no-incrementara-el-precio-de-la-gasolina/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-atribuye-a-la-especulacion-las-largas-filas-en-surtidores-y-reitera-no-incrementara-el-precio-de-la-gasolina",
-   "titulo": "El Gobierno atribuye a la especulación las largas filas en surtidores y reitera no incrementará el precio de la gasolina",
-   "resumen": "El ministro de Hidrocarburos y Energías, Marcelo Blanco, ratificó este martes que no se incrementará el precio de la gasolina y responsabilizó a la especulación y desinformación que circula en… The post El Gobierno atribuye a la especulación las largas filas en surtidores y reitera no incrementará el precio de la gasolina first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-29T15:59:35+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/gobierno-descarta-subir-precio-gasolina-asegura-mantiene-bs-6-96_1798559841",
-   "titulo": "Gobierno descarta subir el precio de la gasolina y asegura que se mantiene en Bs 6,96",
-   "resumen": "Ante los rumores de un posible \"gasolinazo\" y las largas filas en algunos surtidores, el vocero presidencial aseguró que el Gobierno no subirá el precio de la gasolina. Atribuyó la falta de combustible a una sobredemanda y descartó ajustes en los próximos meses.",
-   "fecha": "2026-12-29T15:57:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-recibe-us-35-millones-bid-enfrentar-sequia-reporta-bs-117-8-millones-ejecutados-emergencias_1798559793",
-   "titulo": "Gobierno recibe $us 35 millones del BID para enfrentar la sequía",
-   "resumen": "El Gobierno reportó que los recursos del organismo internacional ya fueron depositados y se trabaja en su ejecución. También confirmó asistencia extranjera en combustible, vituallas y equipamiento para atender los desastres naturales.",
-   "fecha": "2026-12-29T15:56:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/segun-un-estudio-de-dos-anos-el-voluntariado-en-estados-unidos-alcanzo-el-nivel-mas-alto-registrado-hasta-la-fecha/",
-   "titulo": "Según un estudio de dos años, el voluntariado en Estados Unidos alcanzó el nivel más alto registrado hasta la fecha",
-   "resumen": "Más de 83,8 millones de personas colaboraron a través de organizaciones, mientras 143,7 millones ayudaron de manera informal a sus vecinos",
-   "fecha": "2026-12-29T15:55:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/lluvias-dejan-20-fallecidos-y-gobierno-dice-que-ya-ejecuto-bs-1178-millones-para-atender-emergencias-y-prevencion-PJ25797899",
-   "titulo": "Lluvias dejan 20 fallecidos y Gobierno dice que ya ejecutó Bs 117,8 millones para atender emergencias y prevención",
-   "resumen": "El ministro de Defensa informó del registro de 89.815 familias damnificadas en 125 municipios de los nueve departamentos",
-   "fecha": "2026-12-29T15:55:31.748144+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/infaltables-estas-son-las-cabalas-para-recibir-el-ano-nuevo-2027-FJ25796146",
-   "titulo": "¡Infaltables! Estas son las cábalas para recibir el Año Nuevo 2027",
-   "resumen": "Las tradicionales cábalas vuelven a cobrar protagonismo, para atraer amor, abundancia, salud y viajes en el nuevo año",
-   "fecha": "2026-12-29T15:55:31.748144+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/villegas-siente-respaldo-costa-defiende-proceso-rumbo-proximo-mundial/202612291152531001186.html",
-   "titulo": "Villegas siente el respaldo de Costa y defiende su proceso rumbo al próximo Mundial",
-   "resumen": "El entrenador de la Selección Boliviana, Óscar Villegas, aseguró que cuenta con el apoyo del presidente federativo Fernando Costa tras reunirse con él recientemente en la sede de gobierno. En el encuentro, ambos analizaron el presente de la...",
-   "fecha": "2026-12-29T15:52:53+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/roy-lichtenstein-murio-antes-de-ejecutar-un-mural-para-un-hotel-de-las-vegas-29-anos-despues-500-personas-lo-completaron-en-siete-horas/",
-   "titulo": "Roy Lichtenstein murió antes de ejecutar un mural para un hotel de Las Vegas: 29 años después, 500 personas lo completaron en siete horas",
-   "resumen": "La intervención colectiva convirtió en Manhattan un boceto de 1997 para el hotel Bellagio, que el artista no ejecutó antes de morir, y permanecerá expuesta hasta el 17 de enero de 2027",
-   "fecha": "2026-12-29T15:52:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/la-ciudad-de-nueva-york-inaugurara-janartsnyc-con-mas-de-600-propuestas-escenicas-durante-19-dias-de-enero/",
-   "titulo": "La ciudad de Nueva York inaugurará JanArtsNYC con más de 600 propuestas escénicas durante 19 días de enero",
-   "resumen": "La decimocuarta edición reunirá catorce festivales de teatro, danza, jazz, ópera contemporánea y música internacional entre el 6 y el 24, con actividades en Manhattan y Brooklyn, en salas de gran escala y espacios independientes",
-   "fecha": "2026-12-29T15:48:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ffaa-envian-buzos-comarapa-destrabar-valvula-represa_1798559329",
-   "titulo": "Las FFAA envían buzos a Comarapa para destrabar una válvula de la represa",
-   "resumen": "La Gobernación teme un rebalse en La Cañada. El alcalde de Comarapa advirtió que la obstrucción podría dejar sin riego a unas 2.300 hectáreas en Saipina.",
-   "fecha": "2026-12-29T15:48:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261229/cuba-aseguran-que-raul-castro-pidio-familia-que-maten-si-ee-uu-busca",
-   "titulo": "Cuba: aseguran que Raúl Castro pidió a la familia que lo maten si EE. UU. busca capturarlo",
-   "resumen": "Según informa The Telegraph, citando una fuente cercana al Ministerio de Relaciones Exteriores cubano, Raúl Castro ha pedido a su familia que lo maten para evitar ser capturado con vida si Estados Unidos invade Cuba. El expresidente cubano, de 95 años, explicó a sus colaboradores más cercanos que preferiría morir antes que ser capturado por las fuerzas estadounidenses. Su determinación de evitar la captura se ha reforzado tras la intervención…",
-   "fecha": "2026-12-29T15:47:31+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-colcapirhua-activa-plan-control-operativos-fin-ano/202612291145441001185.html",
-   "titulo": "Alcaldía de Colcapirhua activa plan de control y operativos de fin de año",
-   "resumen": "El Intendente recordó que la Intendencia cuenta con balanzas en sus oficinas para que el consumidor pueda verificar el peso de lo que compra.",
-   "fecha": "2026-12-29T15:45:44+00:00",
-   "medio": "Opinión"
   }
  ]
 }
