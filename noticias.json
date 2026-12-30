@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:06:31.599597+00:00",
+ "actualizado": "2026-12-30T02:57:16.485400+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/exministra-de-comunicacion-denuncia-ante-la-policia-una-estafa-digital-JO25810081",
+   "titulo": "Exministra de Comunicación denuncia ante la Policía una estafa digital",
+   "resumen": "“Los delitos hasta ahora que hemos identificado son estafa, extorsión, al mismo tiempo, intención de difamación”, contó la exministra",
+   "fecha": "2026-12-30T02:57:16.485400+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/empresarios-piden-al-gobierno-no-postergar-medidas-para-superar-la-crisis-HO25810272",
+   "titulo": "Empresarios piden al Gobierno no postergar medidas para superar la crisis",
+   "resumen": "El directivo de la CEPB alertó que “las decisiones improvisadas o apresuradas pueden provocar una caída todavía peor y profundizar la crisis”, aunque matizó ...",
+   "fecha": "2026-12-30T02:57:16.485400+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/pasajeros-denuncian-nuevas-demoras-en-vuelos-de-boa-el-gobierno-las-atribuye-al-clima-CP25809931",
+   "titulo": "Pasajeros denuncian nuevas demoras en vuelos de BoA; el Gobierno las atribuye al clima",
+   "resumen": "Pasajeros del aeropuerto de El Alto denunciaron retrasos de hasta dos horas en los vuelos de BoA. El ministro de Obras Públicas, Mauricio Zamora, atribuyó la...",
+   "fecha": "2026-12-30T02:57:16.485400+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-tiene-22-municipios-desastre-3-829-familias-afectadas-lluvias_1798598454",
+   "titulo": "Santa Cruz tiene 22 municipios en desastre y 3.829 familias afectadas por las lluvias",
+   "resumen": "La Gobernación distribuye alimentos y ayuda para el ganado, mientras alerta sobre el riesgo de inundación en Comarapa por un dique y posibles nuevos derrumbes en Camiri. Si los municipios afectados aumentan a 30, solicitará al Gobierno nacional declarar desastre departamental",
+   "fecha": "2026-12-30T02:40:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-frente-a-trump-todo-lo-que-avance-hacia-la-paz-y-la-democracia-en-cuba-lo-celebramos/?utm_source=rss&utm_medium=rss&utm_campaign=paz-frente-a-trump-todo-lo-que-avance-hacia-la-paz-y-la-democracia-en-cuba-lo-celebramos",
+   "titulo": "Paz frente a Trump: “Todo lo que avance hacia la paz y la democracia en Cuba lo celebramos”",
+   "resumen": "Frente al presidente de Estados Unidos, Donald Trump, en la cena de la Cumbre de las Américas, el mandatario boliviano, Rodrigo Paz, afirmó que “todo lo que avance hacia la… The post Paz frente a Trump: “Todo lo que avance hacia la paz y la democracia en Cuba lo celebramos” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T02:34:38+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-refuerza-santa-cruz-500-policias-controles-migratorios/202612292229081001213.html",
+   "titulo": "Gobierno refuerza Santa Cruz con 500 policías y controles migratorios",
+   "resumen": "El Ejecutivo determinó sumar 500 efectivos policiales al departamento oriental y activar operativos de control migratorio en todo el territorio boliviano para frenar los hechos delictivos recientes. Santa Cruz. Ante el incremento de la...",
+   "fecha": "2026-12-30T02:29:08+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/paz-en-el-escudo-de-las-americas-vimos-a-nuestro-pais-devastado-y-aislado-del-mundo-como-cuba-KP25809553",
    "titulo": "Paz en el Escudo de las Américas: “Vimos a nuestro país devastado y aislado del mundo, como Cuba”",
@@ -43,11 +85,25 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://eldeber.com.bo/pais/gobierno-admite-desembolso-us-35-millones-atender-emergencias-nino_1798596051",
+   "titulo": "Gobierno admite desembolso de $us 35 millones para atender emergencias por El Niño",
+   "resumen": "Las riadas registradas en el norte de La Paz y en comunidades del sur del país dejaron un saldo de al menos 10 personas desaparecidas, informó este martes el director nacional de Bomberos, coronel Mauricio Pérez",
+   "fecha": "2026-12-30T02:00:51+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/paz-califica-estados-unidos-como-aliado-estrategico-anuncia-avances-cooperacion/202612292157541001211.html",
    "titulo": "Paz califica a Estados Unidos como aliado estratégico y anuncia avances en cooperación",
    "resumen": "El mandatario destacó acuerdos y acercamientos en materia de lucha contra el narcotráfico, comercio e inversión. Su visita se enmarca en la convocatoria de Donald Trump para participar en el encuentro del Escudo de las Américas.",
    "fecha": "2026-12-30T01:57:54+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/test-madera-boliviana-chile-no-detecto-drogas-fue-accesible-recien",
+   "titulo": "Test a madera boliviana en Chile no detectó drogas y fue accesible recién hace una semana",
+   "resumen": "Un informe de la Policía de Investigaciones (PDI) fechado el 11 de noviembre de 2025 (…) estableció que el primer cargamento de madera (boliviana) incautado (en Chile) no contenía sustancias ilícitas”, informa el Centro de Investigación Periodística (Ciper) de Chile, en un artículo titulado ‘Informe de la PDI descartó presencia de droga en el decomiso que originó el caso de la histórica incautación de ‘narcomaderas”. Los resultados de las…",
+   "fecha": "2026-12-30T01:49:54+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/policial/fiscal-dice-que-extranjero-habia-amenazado-muerte-suegro-cunado/202612292148591001209.html",
@@ -69,6 +125,13 @@
    "resumen": "El presidente está en una cena trabajo en Florida, Estados Unidos, para participando del encuentro de líderes del denominado Escudo de las Américas",
    "fecha": "2026-12-30T01:30:13+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/policia-chilena-determino-que-madera-bolivia-arica-no-contenia-droga",
+   "titulo": "Policía chilena determinó que madera de Bolivia en Arica no contenía droga",
+   "resumen": "Un informe de la Policía de Investigaciones (PDI) de Chile estableció que por lo menos el primer cargamento de madera boliviana incautado en el puerto de Arica, en noviembre de 2025, no contenía sustancias ilícitas. Tampoco el escáner del puerto estableció que hubiera habido droga. El documento de la PDI de Chile, elaborado dos días después del decomiso, señala que los análisis de laboratorio no detectaron drogas ni otros elementos de interés…",
+   "fecha": "2026-12-30T01:28:30+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/todo-avance-paz-democracia-cuba-celebramos-dice-presidente-paz-frente-donald-trump_1798593563",
@@ -372,6 +435,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/despiden-personal-medico-demorar-atender-policia-herido-que-luego",
+   "titulo": "Despiden a personal médico por demorar en atender a policía herido que luego murió",
+   "resumen": "El gobernador Juan Pablo Velasco anunció la desvinculación de los funcionarios del Hospital San Juan de Dios involucrados en la negativa de atención a uno de los uniformados que participaron en el operativo para atrapar al colombiano que había ejecutado a un padre y su hijo, el lunes en Santa Cruz de la Sierra. \"Todas las personas involucradas en el lamentable episodio de anoche, en el que un policía no recibió atención en el Hospital San Juan…",
+   "fecha": "2026-12-29T23:10:09+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/gobierno-anuncia-equipamiento-policial-operativos-control-migratorio-ola-violencia_1798585760",
    "titulo": "Gobierno anuncia más equipamiento policial y operativos de control migratorio ante ola de violencia",
    "resumen": "El vocero presidencial reconoció que el país atraviesa una “ola de violencia” y sostuvo que los recientes hechos no responden necesariamente, en su totalidad, a la desestructuración de redes criminales, sino también a prácticas violentas",
@@ -475,6 +545,13 @@
    "resumen": "El joven de 19 años enfrenta tres cargos federales por el homicidio de Joseph Andrus, ocurrido en Albuquerque en 2025",
    "fecha": "2026-12-29T22:34:31+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261229/justiniano-nuevo-estado-excepcion-sera-evaluado-enero",
+   "titulo": "Justiniano: nuevo estado de excepción será evaluado en enero",
+   "resumen": "El Gobierno evaluará en enero un posible nuevo estado de excepción, ratificó este martes el ministro de Defensa, Ernesto Justiniano, antes de agregar que en este momento “no hay ningún apuro” debido a que el país se encuentra en “normalidad” y sin bloqueos, aunque el evismo anunció este mismo día hace movilizaciones a partir del 3 de enero.",
+   "fecha": "2026-12-29T22:34:10+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/oriente-petrolero-condicionado-tres-prohibiciones-fifa-inscribir-jugadores_1798583624",
@@ -685,6 +762,13 @@
    "resumen": "Árboles caídos y accidentes en Virginia y Nueva York cobraron al menos cinco vidas, mientras California se alista para una semana de lluvias extremas con riesgo de inundaciones mortales en Año Nuevo",
    "fecha": "2026-12-29T21:22:06+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261229/solo-colombia-argentina-aprueban-onu-ataque-eeuu-cuba",
+   "titulo": "Solo Colombia y Argentina aprueban en la ONU el ataque de EEUU a Cuba",
+   "resumen": "EEUU fue blanco de duras críticas este martes en una reunión de urgencia del Consejo de Seguridad de la ONU, dominada por las condenas de Rusia y China por el ataque contra Cuba. Aunque la sesión concluyó sin la votación de una resolución, la mayoría de países rechazó también el ataque. La reunión en Nueva York fue convocada justamente por Moscú y Pekín un día después de que Washington atacara instalaciones en el puerto de La Habana, la primera…",
+   "fecha": "2026-12-29T21:19:29+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/sociales/murio-ana-gabriela-quinones-esposa-julian-quinones_1798579039",
@@ -3429,90 +3513,6 @@
    "resumen": "La institución registró 27.610 quejas por presuntas vulneraciones de derechos humanos durante 2026. El Órgano Judicial encabeza la lista con 1.797 denuncias, seguido del Ministerio Público, con 1.716, y la Policía Boliviana, con 1.146.",
    "fecha": "2026-12-28T19:54:40+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/ypfb-refinacion-aclara-que-las-filas-de-cisternas-no-tienen-relacion-con-sus-operaciones/",
-   "titulo": "YPFB Refinación aclara que las filas de cisternas no tienen relación con sus operaciones",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) Refinación S.A. aclaró que las filas de camiones cisterna registradas en zonas aledañas a sus refinerías Guillermo Elder Bell, en Santa Cruz, y Gualberto Villarroel, en Cochabamba, no están vinculadas con sus operaciones ni actividades productivas. “YPFB Refinación aclara que las […] La entrada YPFB Refinación aclara que las filas de cisternas no tienen…",
-   "fecha": "2026-12-28T19:54:14+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
-   "titulo": "Economía creativa Evolución en Cochabamba",
-   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
-   "fecha": "2026-12-28T19:53:27.487606+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-paz-mas-de-2500-familias-afectadas-por-inundaciones-y-riadas-reporta-la-gobernacion-CH25777885",
-   "titulo": "La Paz: Más de 2.500 familias afectadas por inundaciones y riadas, reporta la Gobernación",
-   "resumen": "La Gobernación de La Paz declaró estado de desastre departamental debido a las intensas lluvias, inundaciones y riadas que afectan principalmente al norte pa...",
-   "fecha": "2026-12-28T19:53:27.487606+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/como-y-por-que-fue-el-ataque-de-eeuu-a-cuba-estas-son-las-claves-para-entender-el-conflicto-OH25779106",
-   "titulo": "¿Cómo y por qué fue el ataque de EEUU a Cuba? Estas son las claves para entender el conflicto",
-   "resumen": "Este lunes por la madrugada el gobierno de Donald Trump puso en marcha un operativo militar para atacar a Cuba por un supuesto programa ofensivo de drones y ...",
-   "fecha": "2026-12-28T19:53:27.487606+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/restablecen-circulacion-por-la-carretera-antigua-que-une-santa-cruz-con-cochabamba-FH25778049",
-   "titulo": "Restablecen circulación por la carretera antigua que une Santa Cruz con Cochabamba",
-   "resumen": "La Administradora Boliviana de Carreteras (ABC) comunicó que se restableció la circulación por los dos carriles que une la capital cruceña con los valles. Ta...",
-   "fecha": "2026-12-28T19:53:27.487606+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/28/marco-rubio-exigio-el-inicio-de-un-cambio-politico-en-cuba-tras-la-operacion-en-la-habana-el-proceso-debe-comenzar/",
-   "titulo": "Marco Rubio exigió el inicio de un cambio político en Cuba tras la operación en La Habana: “El proceso debe comenzar”",
-   "resumen": "El jefe de la diplomacia estadounidense aseguró que existen funcionarios dentro del sistema cubano que reconocen el fracaso del modelo vigente y podrían convertirse en interlocutores de Washington para avanzar hacia una transformación política en la isla",
-   "fecha": "2026-12-28T19:53:11+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/jhonny-fernandez-busca-salir-carcel-este-martes-audiencia-apelacion_1798487554",
-   "titulo": "Jhonny Fernández busca salir de la cárcel este martes en audiencia de apelación",
-   "resumen": "La audiencia fue fijada para las 15:00 de este martes 29 de diciembre, mediante decreto del Tribunal Departamental de Justicia de Santa Cruz, y se desarrollará de manera virtual para el exalcalde",
-   "fecha": "2026-12-28T19:52:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/texas-fijo-la-ejecucion-de-melissa-lucio-para-abril-de-2027-sera-la-tercera-en-tres-dias-consecutivos/",
-   "titulo": "Texas fijó la ejecución de Melissa Lucio para abril de 2027: será la tercera en tres días consecutivos",
-   "resumen": "El proceso reabre dudas sobre su condena por homicidio infantil, mientras autoridades estatales afrontan restricciones jurídicas que impiden detener las sentencias capitales previstas",
-   "fecha": "2026-12-28T19:47:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/propiedad-pablo-escobar-goias-sera-escuela-internacional-narcoterrorismo/202612281546131001143.html",
-   "titulo": "La propiedad del “Pablo Escobar de Goiás” será una escuela internacional contra el narcoterrorismo",
-   "resumen": "El ministro de Gobierno, Marco Antonio Oviedo, informó que el inmueble incautado a Henry Alves Almeida en Concepción, Santa Cruz, pasará a manos de la Policía Boliviana para instalar un centro de capacitación con instructores internacionales y una unidad de élite que operará en la frontera con Brasil.",
-   "fecha": "2026-12-28T19:46:13+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/fiestas-ano-nuevo-pueden-ser-6-manana-preven-controles/202612281542521001141.html",
-   "titulo": "Las fiestas de Año Nuevo pueden ser hasta las 6 de la mañana; prevén controles",
-   "resumen": "La Alcaldía puede imponer multas pecuniarias, decomisos, clausuras temporales o definitivas a los infractores. El consumo de bebidas alcohólicas en vía pública está prohibido.",
-   "fecha": "2026-12-28T19:42:52+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/intensas-lluvias-dejan-severas-afectaciones-en-el-municipio-de-pojo/",
-   "titulo": "Intensas lluvias dejan severas afectaciones en el municipio de Pojo",
-   "resumen": "Cochabamba, 28 de diciembre de 2026 (ABI).- Así se encuentra el Municipio de Pojo, debido a las intensas lluvias. De acuerdo con el reporte de las autoridades, hubo afectación en caminos y puentes, y seis comunidades afectadas, además de 20 hectáreas de producción agrícola y 10 viviendas, se recuperar el cuerpo sin vida de un […] La entrada Intensas lluvias dejan severas afectaciones en el municipio de Pojo se publicó primero en ABI .",
-   "fecha": "2026-12-28T19:40:48+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/recuperan-el-cuerpo-sin-vida-de-un-adulto-mayor-en-pojo-alcaldia-pide-ayuda-con-maquinaria-y-viveres/",
-   "titulo": "Recuperan el cuerpo sin vida de un adulto mayor en Pojo; alcaldía pide ayuda con maquinaria y víveres",
-   "resumen": "Cochabamba, 28 de diciembre de 2026 (ABI). – El Gobierno Autónomo Departamental de Cochabamba informó que se logró recuperar este lunes el cuerpo de Luis Sipriano Herrera Lazarte, de 76 años, quien fue arrastrado por la crecida del río San Miguel en el municipio de Pojo. Explicó que la entidad, a través de la Unidad […] La entrada Recuperan el cuerpo sin vida de un adulto mayor en Pojo; alcaldía pide ayuda con maquinaria y víveres se publicó…",
-   "fecha": "2026-12-28T19:40:43+00:00",
-   "medio": "ABI"
   }
  ]
 }
