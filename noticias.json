@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T14:05:04.977638+00:00",
+ "actualizado": "2026-12-30T14:57:50.862408+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,164 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-tras-el-escudo-de-las-americas-estamos-dando-pasos-para-mejorar-el-ingreso-de-productos-bolivianos-a-eeuu-CO25817432",
+   "titulo": "Paz tras el Escudo de las Américas: “Estamos dando pasos para mejorar el ingreso de productos bolivianos a EEUU”",
+   "resumen": "El presidente Rodrigo Paz, destacó que el mercado de Estados Unidos, es el más grande del mundo, por lo que se busca el ingreso de más productos bolivianos",
+   "fecha": "2026-12-30T14:57:50.862408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/caso-maletas-suspenden-sin-fecha-la-audiencia-cautelar-del-supuesto-testaferro-de-romer-saucedo-IO25817078",
+   "titulo": "Caso maletas: Suspenden sin fecha la audiencia cautelar del supuesto testaferro de Romer Saucedo",
+   "resumen": "El presunto testaferro de Romer Saucedo fue aprehendido y este miércoles fue sometido a una audiencia, aunque la misma se suspendió sin nueva fecha",
+   "fecha": "2026-12-30T14:57:50.862408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/univida-reporta-baja-venta-del-soat-a-un-dia-del-cierre-santa-cruz-suma-149-mil-compras-PO25817190",
+   "titulo": "Univida reporta baja venta del SOAT a un día del cierre; Santa Cruz suma 149 mil compras",
+   "resumen": "A nivel nacional registra una venta de 500 mil, la mitad de lo alcanzado con relación a la fecha del año pasado",
+   "fecha": "2026-12-30T14:57:50.862408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-dice-que-hablo-con-putin-y-que-tiene-la-firme-impresion-de-que-quiere-poner-fin-a-la-guerra-en-ucrania-KO25818112",
+   "titulo": "Trump dice que habló con Putin y que tiene la “firme impresión” de que quiere poner fin a la guerra en Ucrania",
+   "resumen": "El presidente estadounidense anunció en su red social Truth Social añadió que, en su opinión, “los líderes europeos también querían la paz. ¡Es una combinaci...",
+   "fecha": "2026-12-30T14:57:50.862408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/para-entender-a-bolivia-en-2027-habra-que-mirar-afuera-FO25818490",
+   "titulo": "Para entender a Bolivia en 2027 habrá que mirar afuera",
+   "resumen": "",
+   "fecha": "2026-12-30T14:57:50.862408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/el-real-madrid-expresa-su-pesar-por-el-fallecimiento-de-diogenes-vinicius-PO25818025",
+   "titulo": "El Real Madrid expresa su pesar por el fallecimiento de Diógenes Vinicius",
+   "resumen": "La junta directiva del Real Madrid y su presidente, Florentino Pérez, han emitido un comunicado en el que “lamentan profundamente” el fallecimiento del brasileño Diógenes Vinicius da Silva en un accidente marítimo. El cuerpo del futbolista brasileño Diógenes Vinicius da Silva, portero del club Santo...",
+   "fecha": "2026-12-30T14:57:50.862408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/ypfb-proyecta-traslado-de-una-termoel%C3%A9ctrica-del-tr%C3%B3pico-caranavi-para-aprovechar-el-gas-de",
+   "titulo": "YPFB proyecta traslado de una termoeléctrica del Trópico a Caranavi para aprovechar el gas de Mayaya",
+   "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) informó que proyecta trasladar una de las centrales termoeléctricas de Bulo Bulo, en el Trópico de Cochabamba, hasta Caranavi, en el norte del departamento de La Paz, para aprovechar el gas que produzca el campo Mayaya en la generación eléctrica. La propuesta forma parte de un plan integral para desarrollar Mayaya Centro y otras estructuras del Área Lliquimuni. La iniciativa busca monetizar los…",
+   "fecha": "2026-12-30T14:54:39+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/la-pareja-de-elizabeth-holmes-denuncio-que-los-fiscales-ocultaron-28-millones-de-archivos-que-demostrarian-que-la-tecnologia-de-theranos-funcionaba/",
+   "titulo": "La pareja de Elizabeth Holmes denunció que los fiscales ocultaron 28 millones de archivos que demostrarían que la tecnología de Theranos funcionaba",
+   "resumen": "Billy Evans habló ante los medios a la salida del juzgado federal en San José, California, tras una conferencia de estado en la que el juez Edward Davila no emitió resolución y fijó una nueva cita para el 9 de febrero",
+   "fecha": "2026-12-30T14:53:04+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/adios-a-resolver-todo-con-chatbots-california-exigira-que-grandes-empresas-ofrezcan-atencion-humana-desde-2027/",
+   "titulo": "Adiós a resolver todo con chatbots: California exigirá que grandes empresas ofrezcan atención humana desde 2027",
+   "resumen": "Los consumidores tendrán la posibilidad de solicitar asistencia directa de un agente, incluso cuando comiencen su consulta mediante sistemas automatizados",
+   "fecha": "2026-12-30T14:44:02+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/11-parques-cochabamba-centro-recreacional-cona-cona-atenderan-feriado/202612301042341001232.html",
+   "titulo": "Los 11 parques de Cochabamba y la Playa Turquesa atenderán durante el feriado",
+   "resumen": "Los espacios recreativos municipales abrirán sus puertas con horarios habituales durante el fin de semana. Los niños y niñas de hasta 12 años ingresan gratis.",
+   "fecha": "2026-12-30T14:42:34+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/camion-placa-boliviana-cae-chile-mas-200-kilos-cocaina/202612301032471001230.html",
+   "titulo": "Camión con placa boliviana cae en Chile con más de 200 kilos de cocaína",
+   "resumen": "Funcionarios de Aduanas de Chile incautaron 219 kilos y 100 gramos de cocaína, entre clorhidrato y pasta base, ocultos en la estructura de un camión con matrícula boliviana que circulaba en la región de Tarapacá. El hallazgo se produjo durante...",
+   "fecha": "2026-12-30T14:32:47+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/papa-urge-ee-uu-cuba-establecer-dialogo-constructivo-evitar-violencia_1798641134",
+   "titulo": "El papa urge a EE. UU. y a Cuba a establecer un diálogo constructivo y evitar la violencia",
+   "resumen": "Pidió evitar \"cualquier iniciativa que pueda agravar aún más la situación de un pueblo ya duramente afectado por una grave crisis económica\" y subrayó que \"el bien del pueblo cubano debe situarse en el centro de toda consideración y debe orientar cada decisión\".",
+   "fecha": "2026-12-30T14:32:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/lindsay-clancy-regresa-a-la-corte-y-el-juez-debe-decidir-si-habra-transmision-en-vivo-de-su-segundo-juicio/",
+   "titulo": "Lindsay Clancy regresa a la corte y el juez debe decidir si habrá transmisión en vivo durante su segundo juicio",
+   "resumen": "Una audiencia en Plymouth define hoy las reglas del nuevo proceso contra la enfermera acusada de matar a sus tres hijos en 2023, con el jurado dividido y el doble juzgamiento en debate",
+   "fecha": "2026-12-30T14:30:42+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/verdades-convencionales-repris-5/",
+   "titulo": "VERDADES CONVENCIONALES (REPRÍS)",
+   "resumen": "Otro Kanal - Emisión miércoles 30 de diciembre, 2026.",
+   "fecha": "2026-12-30T14:25:40+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/evo-propone-reunirse-con-el-gobierno-en-lauca-%C3%B1-para-hablar-de-salud-educaci%C3%B3n-producci%C3%B3n-y",
+   "titulo": "Evo propone reunirse con el Gobierno en Lauca Ñ para hablar de salud, educación, producción y coca",
+   "resumen": "Mediante una carta, el líder de las Seis Federaciones del Trópico de Cochabamba ha propuesto al Gobierno entablar una reunión de evaluación y planificación de la gestión 2027 junto con ministros, para el 2 de enero en la región de Lauca Ñ. El viceministro de Desarrollo Agropecuario, Karel Rivero, convocó públicamente a la Coordinadora de las Seis Federaciones para reunirse en la localidad de Entre Ríos, sede de la Federación Mamoré-Bulo Bulo,…",
+   "fecha": "2026-12-30T14:25:37+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/sanciones-conmebol-actos-discriminacion-caen-menos-mitad-frente-2025_1798640659",
+   "titulo": "Sanciones de Conmebol por actos de discriminación caen a menos de la mitad frente a 2025",
+   "resumen": "La entidad sudamericana destacó los resultados de su campaña contra estas conductas en los estadios. En 2025 se habían registrado 18 sanciones por hechos de racismo y discriminación.",
+   "fecha": "2026-12-30T14:24:19+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/cuba-una-pieza-sensible-del-avance-de-china-en-america-latina-que-dice-el-nuevo-informe-del-pentagono/",
+   "titulo": "Cuba, una pieza sensible del avance de China en América Latina: qué dice el nuevo informe del Pentágono",
+   "resumen": "El régimen de Xi Jinping amplía sus capacidades de inteligencia cerca de La Habana. También identifica una creciente presencia espacial china en el resto de la región. El paper se conoce días después del operativo norteamericano en la isla",
+   "fecha": "2026-12-30T14:17:33+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/detectan-en-arizona-al-tercer-jaguar-en-peligro-de-extincion-que-cruza-desde-mexico-en-18-meses/",
+   "titulo": "Detectan en Arizona al tercer jaguar en peligro de extinción que cruza desde México en 18 meses",
+   "resumen": "El gran felino, un macho joven bautizado “Seis”, fue captado por cámaras científicas en el suroeste de Estados Unidos, donde los investigadores ya monitorean a dos ejemplares de forma simultánea",
+   "fecha": "2026-12-30T14:15:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/entretenimiento/2026/12/30/diddy-saldra-de-prision-el-7-de-enero-de-2028-15-dias-antes-de-lo-previsto/",
+   "titulo": "Diddy saldrá de prisión el 7 de enero de 2028, 15 días antes de lo previsto",
+   "resumen": "La Oficina Federal de Prisiones modificó otra vez el registro del productor, que cumple 50 meses de cárcel en Pensilvania por transporte con fines de prostitución",
+   "fecha": "2026-12-30T14:11:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/mexico/2026/12/29/ana-araujo-expareja-de-pablo-lyle-reaparecio-con-mensaje-en-redes-a-pocas-horas-de-su-liberacion/",
+   "titulo": "Ana Araujo, expareja de Pablo Lyle, reapareció con mensaje en redes a pocas horas de su liberación",
+   "resumen": "La empresaria suspendió su vida después de la detención del actor para acompañarlo durante parte del proceso y cuidar la dinámica de sus hijos",
+   "fecha": "2026-12-30T14:07:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/mexico/2026/12/30/pablo-lyle-ya-no-aparece-en-el-registro-publico-del-ice-tras-salir-de-prision/",
+   "titulo": "Pablo Lyle ya no aparece en el registro público del ICE tras salir de prisión",
+   "resumen": "La plataforma migratoria estadounidense dejó de mostrar información del intérprete un día después de concluir su condena",
+   "fecha": "2026-12-30T14:07:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/florida-estrena-en-2027-cambios-en-impuestos-elecciones-y-seguros/",
+   "titulo": "Florida estrena en 2027 cambios en impuestos, elecciones y seguros",
+   "resumen": "Las nuevas leyes aumentan la exención fiscal para viviendas, exigen prueba de ciudadanía para votar y prohíben financiar programas de diversidad e inclusión en gobiernos locales",
+   "fecha": "2026-12-30T14:06:56+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/gobernacion-crucena-inicia-desvinculacion-de-una-doctora-y-un-camillero-por-caso-del-policia-baleado-BO25815884",
    "titulo": "Gobernación cruceña inicia desvinculación de una doctora y un camillero por caso del policía baleado",
@@ -57,11 +211,39 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/deportes/blooming-apuesta-experimentados_1798639297",
+   "titulo": "Blooming apuesta por los experimentados",
+   "resumen": "Mientras la dirigencia trabaja en reforzar el plantel con futbolistas de experiencia, los juveniles podrían perder protagonismo. Además, el equipo aún espera el pago de tres meses de salarios y un premio por la clasificación a la Sudamericana.",
+   "fecha": "2026-12-30T14:01:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-unico-club-momento-no-tiene-entrenador_1798639207",
+   "titulo": "Oriente es el único club que hasta el momento no tiene entrenador",
+   "resumen": "No hay información oficial si continuará Gustavo Florentín al mando. Diez profesionales fueron ratificados en sus cargos",
+   "fecha": "2026-12-30T14:00:07+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/seis-federaciones-tropico-proponen-reunirse-gobierno-2-enero-lauca-n/202612300959231001228.html",
    "titulo": "Las Seis Federaciones del Trópico proponen reunirse con el Gobierno el 2 de enero en Lauca Ñ",
    "resumen": "La organización cocalera, liderada por Evo Morales, respondió a la convocatoria del Viceministerio de Desarrollo Agropecuario y Agroforestal, difundida en redes sociales, y planteó que la reunión se realice en el Trópico de Cochabamba, con la participación de ministros de Estado.",
    "fecha": "2026-12-30T13:59:23+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-intendencia-decomisa-265-8-kilos-pollo-mal-estado-sidras-registro_1798638589",
+   "titulo": "La Paz: Intendencia decomisa 265,8 kilos de pollo en mal estado y sidras sin registro",
+   "resumen": "La Intendencia Municipal intervino comercios en las zonas Max Paredes, Villa Fátima, Villa Copacabana y Bajo San Antonio. También encontró leche evaporada falsificada, suspendió preventivamente una actividad económica y anunció que continuará con los controles en distintas zonas de la ciudad de La Paz.",
+   "fecha": "2026-12-30T13:49:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/colegio-medico-exige-auditoria-determinar-responsabilidades-despidos-falta-atencion-policia-herido_1798638317",
+   "titulo": "Colegio Médico exige una auditoría para determinar responsabilidades tras despidos por falta de atención a un policía herido",
+   "resumen": "Inicialmente, la Gobernación de Santa Cruz anunció la desvinculación de dos personas que fueron grabadas no brindando atención inmediata y oportuna a un policía herido de bala, quien infortunadamente falleció. El Colegio Médico rechaza los despidos del personal de salud",
+   "fecha": "2026-12-30T13:45:17+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/guabira-da-cerrado-fichajes_1798637675",
@@ -71,11 +253,46 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261230/libros-que-adaptara-hollywood-proximo-ano",
+   "titulo": "Los libros que adaptará Hollywood el próximo año",
+   "resumen": "Las adaptaciones de libros a cine dejaron de ser un recurso ocasional de la industria para convertirse en uno de sus pilares comerciales. Según datos de The Numbers, las películas basadas en novelas o relatos cortos representaron el 17% de la recaudación de los 100 estrenos más taquilleros de Estados Unidos en 2026, frente al 13,5% registrado el año anterior. Si se suma La Odisea, de Christopher Nolan, basada en el poema épico de Homero, los…",
+   "fecha": "2026-12-30T13:23:35+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/revelan-nuevos-videos-de-rick-ross-esposado-tras-su-arresto-por-violencia-domestica-en-miami-beach/",
    "titulo": "Revelan nuevos videos de Rick Ross esposado tras su arresto por violencia doméstica en Miami Beach",
    "resumen": "Las imágenes de cámara corporal muestran al rapero William Leonard Roberts II durante su detención; la Fiscalía de Miami-Dade retiró el cargo grave por estrangulamiento por falta de pruebas suficientes",
    "fecha": "2026-12-30T13:23:29+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261230/wilstermann-pierde-titulo-mesa-impugnacion-mi-llajta-torneo",
+   "titulo": "Wilstermann pierde el título en mesa por una impugnación de Mi Llajta en el torneo de la “A”",
+   "resumen": "A través de una resolución que fue comunicada ayer, el Tribunal Superior de Apelación (TSA) de la Federación Boliviana de Fútbol (FBF) revocó los puntos que el club Wilstermann ganó en mesa a Mi Llajta, con lo que la tabla de posiciones del campeonato de la Primera A 2026, de la Asociación de Fútbol Cochabamba (AFC), se modificó y coronó a Tiquipaya como campeón de esta temporada.",
+   "fecha": "2026-12-30T13:20:41+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261230/banco-sangre-cochabamba-alerta-reservas-criticas-convoca-donar",
+   "titulo": "El Banco de Sangre de Cochabamba alerta sobre reservas críticas y convoca a donar",
+   "resumen": "El Banco de Sangre de Referencia Departamental de Cochabamba atraviesa una situación de bajo stock de componentes sanguíneos y convoca a la población a realizar donaciones voluntarias para garantizar la atención de los pacientes que requieren transfusiones. La mayor preocupación está en las plaquetas, que tienen un periodo de vida de apenas cinco días una vez extraídas y son necesarias, principalmente, para personas que reciben tratamientos…",
+   "fecha": "2026-12-30T13:19:05+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261230/senamhi-mantiene-alerta-crecidas-pojo-se-declara-desastre",
+   "titulo": "Senamhi mantiene la alerta por crecidas y Pojo se declara en desastre",
+   "resumen": "La alerta hidrológica naranja por la crecida de ríos continúa vigente en Cochabamba hasta el 4 de enero debido a las lluvias que mantienen el riesgo de desbordes en el trópico y el cono sur. El Senamhi identificó posibles crecidas en los ríos Ichilo, Ivirgarzama, Chimoré, Sajta, Chapare e Ichoa, además de los ríos de Pojo, Huayculi y Mizque. En la ciudad se prevén cielos nubosos y precipitaciones leves y temperaturas máximas de 23 y 27 grados.",
+   "fecha": "2026-12-30T13:17:09+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/cobro-prestamo-gota-gota-ocasiona-muerte-cuatro-personas",
+   "titulo": "Cobro de un préstamo “gota a gota” ocasiona la muerte de cuatro personas",
+   "resumen": "Un padre y su hijo fueron asesinados presuntamente por una deuda de $us 21.000, que mantenían con el ciudadano colombiano Mauricio Velásquez. Horas después, el asesino y un policía tambien murieron en medio de un tiroteo. La tragedia, ocurrida en la zona del Plan 3000 de Santa Cruz, terminó con cuatro muertos. Préstamo Según la Policía, el origen de las primeras dos muertes sería un préstamo de dinero, denominado “gota a gota”, relacionado con…",
+   "fecha": "2026-12-30T13:14:52+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-hombre-lleva-40-anos-condenado-a-muerte-en-houston-y-un-tribunal-decidira-si-habra-nuevo-juicio/",
@@ -85,11 +302,32 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261230/nuevas-filas-gobierno-dijo-que-no-planea-subir-precio-gasolina",
+   "titulo": "Ante nuevas filas, el Gobierno dijo que no planea subir el precio de la gasolina",
+   "resumen": "Ante las filas por gasolina que se registran en las principales ciudades de Bolivia, como Cochabamba desde el pasado fin de semana, el ministro de Hidrocarburos y Energías, Marcelo Blanco, ratificó ayer martes que no se incrementará el precio de la gasolina y responsabilizó a la especulación y desinformación que circula en redes sociales por las filas en estaciones de servicio.",
+   "fecha": "2026-12-30T13:12:33+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261230/nino-ocasiona-20-muertos-139-municipios-emergencia",
+   "titulo": "El Niño ocasiona 20 muertos y 139 municipios en emergencia",
+   "resumen": "Al menos 20 personas fallecieron y 139 municipios se declararon en emergencia o tramitan esa medida debido a los desastres naturales provocados por el fenómeno climático de El Niño. “Bolivia ya está sintiendo los efectos del Niño, del Super Niño. A las familias que viven cerca de los ríos les pedimos que sigan atentas a las alertas (...) Hasta ayer teníamos 139 municipios, aproximadamente, en riesgo o emergencia. Hay una declaratoria de…",
+   "fecha": "2026-12-30T13:11:09+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/deportes/luto-santos-hallan-vida-arquero-diogenes-accidente-nautico/202612300910051001225.html",
    "titulo": "Luto en el Santos: hallan sin vida al arquero Diógenes tras accidente náutico",
    "resumen": "Diógenes Vinícius, arquero del Santos de 25 años, falleció tras sufrir un accidente náutico en Armação dos Búzios, en el estado de Río de Janeiro, Brasil. La Municipalidad de Búzios confirmó su muerte este miércoles 30 de diciembre, luego de que...",
    "fecha": "2026-12-30T13:10:05+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261230/paz-acude-llamado-trump-medio-ausencias-ataque-cuba",
+   "titulo": "Paz acude a llamado de Trump en medio de ausencias y ataque a Cuba",
+   "resumen": "El presidente del Estado, Rodrigo Paz , participó ayer en Estados Unidos en la reunión del denominado “Escudo de las Américas”, en medio de la ausencia de varios mandatarios de la región, principalmente debido a las emergencias climatológicas que enfrentan sus países y al reciente ataque estadounidense contra una base militar cubana. Hasta el cierre de esta edición, aún no había concluido la reunión de presidentes.",
+   "fecha": "2026-12-30T13:09:36+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/pais/avion-presidencial-esta-mantenimiento-eeuu_1798636150",
@@ -190,6 +428,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/policia-denuncia-que-personal-salud-se-nego-dos-ocasiones-atender",
+   "titulo": "Policía denuncia que personal de salud se negó en dos ocasiones a atender a efectivos heridos en Santa Cruz",
+   "resumen": "El subcomandante departamental de la Policía en Santa Cruz, coronel Julio Baldivieso, denunció ayer martes que el personal de salud del Hospital San Juan de Dios se negó en dos ocasiones a brindar atención médica a los policías que resultaron heridos tras un operativo. “Nosotros estamos pidiendo el apoyo para dos personas que estaban heridas. El motivo no lo sé, se negaron dos veces llegamos al lugar. Y posteriormente nos fuimos a un hospital…",
+   "fecha": "2026-12-30T12:37:33+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-busca-mejorar-acceso-de-productos-bolivianos-eeuu-y-negocia-bajar-aranceles",
    "titulo": "Gobierno busca mejorar acceso de productos bolivianos a EEUU y negocia bajar aranceles",
    "resumen": "El presidente Rodrigo Paz informó que el Gobierno boliviano avanza en negociaciones con Estados Unidos para reducir los aranceles y mejorar el ingreso de productos nacionales a ese mercado. El mandatario brindó la información mediante un video tras su participación en la reunión del Escudo de las Américas. Señaló que, durante su visita, sostuvo un encuentro con el representante comercial de Estados Unidos, Jamieson Greer, con quien abordó…",
@@ -230,6 +475,13 @@
    "resumen": "El gobernador Gavin Newsom necesita un cuarto voto en la Corte Suprema de California para su plan sobre 548 presos, y sus opositores sostienen que el magistrado es un aliado cercano",
    "fecha": "2026-12-30T12:09:11+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261230/gobierno-invierte-bs-81-millones-atender-emergencias-viales-reconstruccion",
+   "titulo": "Gobierno invierte Bs 81 millones para atender emergencias viales y reconstrucción de viviendas",
+   "resumen": "El Gobierno nacional declaró ayer martes alerta máxima en las nueve gerencias distritales de la Administradora Boliviana de Carreteras (ABC) y comprometió un desembolso inmediato de Bs 75 que serán destinados a la atención de la transitabilidad en las rutas afectadas por las lluvias, monto que se suma a otros 6 millones más para dotar de viviendas nuevas a las familias damnificadas.",
+   "fecha": "2026-12-30T12:06:06+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://otrokanal.com/videos/sin-maquillaje-repris-del-viernes-de-podcast-del-15-05-26/",
@@ -827,6 +1079,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/para-ellas/opciones-menu-fin-ano_1798590661",
+   "titulo": "Opciones de menú para fin de año",
+   "resumen": "Esta es una producción culinaria exclusiva del chef Fernando Catalán junto al equipo de profesionales en Gastronomía de la Universidad para el Desarrollo y la Innovación (UDI). Hoy celebramos con sabores frescos, un plato tradicional y el postre de fiesta. ¡Felicidades!",
+   "fecha": "2026-12-30T00:31:01+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-juez-de-florida-libero-al-abogado-de-78-anos-que-paso-nueve-meses-preso-por-no-revelar-los-nombres-de-dos-clientes/",
    "titulo": "Un juez de Florida liberó al abogado de 78 años que pasó nueve meses preso por no revelar los nombres de dos clientes",
    "resumen": "El magistrado citó la edad y las enfermedades respiratorias del letrado para ordenar su salida de la cárcel, pero mantuvo la multa de USD 500 diarios que ya acumula más de USD 150.000",
@@ -874,6 +1133,13 @@
    "resumen": "La nacional china Houzhen Gao, detenida en el Centro Correccional Turner Guilford Knight con una fianza de USD 60.000, se negó a declarar ante la policía e invocó su derecho a representación legal",
    "fecha": "2026-12-30T00:08:09+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/predicciones-horoscopo-2027_1798589144",
+   "titulo": "¡Feliz Año Nuevo!: Las predicciones del horóscopo 2027",
+   "resumen": "Con las recomendaciones de Feng Shui para cada signo del Zodiaco, depurar lo que ya no sirve y hacer una limpieza energética antes del 31 de diciembre.",
+   "fecha": "2026-12-30T00:05:44+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/acusan-complicidad-pareja-colombiano-asesinato-padre-hermano_1798589020",
@@ -993,6 +1259,13 @@
    "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, comunicó la desvinculación inmediata de los trabajadores involucrados en la presunta falta de auxilio oportuno al policía Mayberg Mora en el Hospital San Juan de Dios. La autoridad...",
    "fecha": "2026-12-29T23:31:12+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/para-ellas/natali-kathryn-camila-gley-deseos-2027_1798586448",
+   "titulo": "Natali, Kathryn, Camila y Gley con sus deseos para el 2027",
+   "resumen": "Queridas lectoras, es tiempo de compartir los buenos augurios de salud, paz y bienestar, y con las intenciones más concretas en los nuevos proyectos y en nuestra resiliencia para nunca rendirnos cuando el año apriete.",
+   "fecha": "2026-12-29T23:20:48+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/uno-de-los-condenados-por-los-asesinatos-de-christian-y-newsom-afronta-una-nueva-causa-con-pedido-de-pena-de-muerte/",
@@ -3240,279 +3513,6 @@
    "resumen": "",
    "fecha": "2026-12-29T03:09:30+00:00",
    "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261228/tarija-se-declara-situacion-desastre-departamental",
-   "titulo": "Tarija se declara en situación de desastre departamental",
-   "resumen": "La Gobernación de Tarija declaró en situación de desastre a ese departamento, luego de una evaluación técnica y económica que determinó que las afectaciones ocasionadas por fenómenos climatológicos adversos, como sequías, lluvias e incendios, superan sus capacidades de respuesta. El director de Medio Ambiente de la Gobernación, Marcelo Moscoso, informó que esta determinación fue asumida en el marco de la Ley 602 de Gestión de Riesgos, ante las…",
-   "fecha": "2026-12-29T03:05:42+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eju.tv/2026/12/la-verde-inicio-su-preparacion-con-miras-al-torneo-sudamericano-sub-20/",
-   "titulo": "La Verde inició su preparación con miras al torneo Sudamericano sub-20",
-   "resumen": "",
-   "fecha": "2026-12-29T03:05:13+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/capturan-dos-sospechosos-asesinato-padre-hijo-plan-tres-mil_1798512749",
-   "titulo": "Capturan a dos sospechosos del asesinato de padre e hijo en el Plan Tres Mil",
-   "resumen": "Los sospechosos fueron interceptados cuando huían en una motocicleta por una cancha próxima a la avenida Che Guevara. La Policía los trasladó a dependencias de la Felcc de la zona",
-   "fecha": "2026-12-29T02:53:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eju.tv/2026/12/vagoneta-choca-contra-una-volqueta-estacionada-en-la-cumbre-y-deja-siete-heridos-entre-ellos-ninos/",
-   "titulo": "Vagoneta choca contra una volqueta estacionada en la Cumbre y deja siete heridos, entre ellos niños",
-   "resumen": "",
-   "fecha": "2026-12-29T02:53:52+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/transito-reporta-avances-e-identifica-el-vehiculo-en-el-caso-del-musico-diego-montesinos-buscan-al-conductor/",
-   "titulo": "Tránsito reporta avances e identifica el vehículo en el caso del músico Diego Montesinos; buscan al conductor",
-   "resumen": "",
-   "fecha": "2026-12-29T02:51:50+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/anticiparse-fuerza-naturaleza_1798512674",
-   "titulo": "Anticiparse a la fuerza de la naturaleza",
-   "resumen": "",
-   "fecha": "2026-12-29T02:51:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1798512391",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-29T02:46:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cuba-patria-muerte-mafia-corrupcion_1798512198",
-   "titulo": "Cuba: De patria o muerte a mafia y corrupción",
-   "resumen": "",
-   "fecha": "2026-12-29T02:43:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/democracia-representacion-social_1798512063",
-   "titulo": "Democracia y representación social",
-   "resumen": "",
-   "fecha": "2026-12-29T02:41:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/fin_1798511915",
-   "titulo": "Por fin",
-   "resumen": "",
-   "fecha": "2026-12-29T02:38:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/2026_1798511774",
-   "titulo": "2026",
-   "resumen": "",
-   "fecha": "2026-12-29T02:36:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/malo-siempre-otro_1798511631",
-   "titulo": "El malo es siempre el otro",
-   "resumen": "",
-   "fecha": "2026-12-29T02:33:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/chuquisaca-hallan-vida-menor-reportado-desaparecido_1798511074",
-   "titulo": "Chuquisaca: hallan el cuerpo del niño que fue arrastrado por una riada",
-   "resumen": "La crecida del río Chico sorprendió a las personas que se encontraban en las comunidades de Lourdes y La Torre, y a su paso arrastró a dos personas y dos vehículos",
-   "fecha": "2026-12-29T02:24:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/tuto-quiroga-pide-una-transici%C3%B3n-democr%C3%A1tica-en-cuba-y-cuestiona-los-antiestadounidenses",
-   "titulo": "Tuto Quiroga pide una transición democrática en Cuba y cuestiona a los antiestadounidenses",
-   "resumen": "El expresidente Jorge Tuto Quiroga pidió que en 2027 comience una transición democrática en Cuba para poner fin a la \"dictadura castrista\" y cuestionó a quienes, por su postura antiestadounidense, terminan defendiendo regímenes totalitarios. \"A los que son tan anti-estadounidenses que terminan siendo pro-totalitarios, cabe preguntarles: ¿Por qué Cuba no tiene el mismo derecho que tenemos en México, Brasil, Bolivia, Ecuador, Argentina (...) de…",
-   "fecha": "2026-12-29T02:17:45+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/reportan-125-municipios-declarados-emergencia-fenomeno-nino_1798510581",
-   "titulo": "Van 125 municipios declarados en emergencia por el fenómeno de El Niño",
-   "resumen": "El presidente del Estado, Rodrigo Paz, sostuvo nueva reunión con su Gabinete de ministros, para tratar con especial atención los principales temas relacionados a las afectaciones por las lluvias que hoy marcan la agenda nacional",
-   "fecha": "2026-12-29T02:16:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/hallan-cuerpo-nino-que-fue-arrastrado-riada-chuquisaca/202612282208331001167.html",
-   "titulo": "Hallan el cuerpo del niño que fue arrastrado por una riada en Chuquisaca",
-   "resumen": "La alcaldesa de Villa Abecia, Lidia Galeán, confirmó el hallazgo a través de un comunicado, luego de un operativo de búsqueda coordinado entre personal municipal y comunarios de Camblaya.",
-   "fecha": "2026-12-29T02:08:33+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/vida/20261228/tilcayo-es-uno-6-hallazgos-cientificos-que-marcaron-2026",
-   "titulo": "El tilcayo es uno de los 6 hallazgos científicos que marcaron 2026",
-   "resumen": "El tilcayo, felino endémico de Bolivia, es una de las especies vivas que sorprendieron al mundo en 2026, y “nos recuerdan la inmensa diversidad de la vida que aún espera ser descubierta”, informa la reconocida revista de divulgación científica Science News. Esa publicación revista recopiló los descubrimientos más recientes, desde diminutos mamíferos andinos hasta extraños invertebrados marinos identificados mediante sofisticados análisis…",
-   "fecha": "2026-12-29T02:07:10+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/reportan-dos-muertos-arma-fuego-plan-tres-mil_1798509613",
-   "titulo": "Reportan dos muertos por arma de fuego en el Plan Tres Mil",
-   "resumen": "Los grupos especiales fueron desplegados por la zona, en busca de los autores del hecho. Los peritos policiales acudieron a levantar los cuerpos",
-   "fecha": "2026-12-29T02:00:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/defensoria-pueblo-informa-organismos-internacionales-situacion-anf-brujula-digital-correo-sur/202612282159381001165.html",
-   "titulo": "Defensoría del Pueblo informa a organismos internacionales sobre situación de ANF, Brújula Digital y Correo del Sur",
-   "resumen": "A criterio de la Defensoría del Pueblo, la decisión judicial no considera lo establecido en la Constitución Política del Estado, que contempla mecanismos de autorregulación ética y gremial, así como la aplicación de la Ley de Imprenta ante situaciones relacionadas con el ejercicio periodístico.",
-   "fecha": "2026-12-29T01:59:38+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/surtidores-del-eje-central-con-filas-por-gasolina-conductores-se-quejan-por-la-espera-GI25783072",
-   "titulo": "Surtidores del eje central con filas por gasolina; conductores se quejan por la espera",
-   "resumen": "Desde la petrolera estatal advierten dos factores: la especulación que se da en redes sociales en torno a un supuesto incremento del precio y el incremento d...",
-   "fecha": "2026-12-29T01:54:24.560697+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/en-medio-de-filas-en-surtidores-gobierno-descarta-incremento-del-precio-de-la-gasolina-EI25785809",
-   "titulo": "En medio de filas en surtidores, Gobierno descarta incremento del precio de la gasolina",
-   "resumen": "Según datos oficiales, el combustible se sigue comercializando en el país a Bs 6,96 el litro y el Ministerio de Hidrocarburos resaltó que no hay autorización...",
-   "fecha": "2026-12-29T01:54:24.560697+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/defensa-civil-confirma-tres-fallecidos-por-ola-de-calor-en-tarija-CI25786523",
-   "titulo": "Defensa Civil confirma tres fallecidos por ola de calor en Tarija",
-   "resumen": "Según el informe del Viceministerio de Defensa Civil, tres son las personas que fallecieron por la ola de calor, todas en el municipio de Villamontes, en Tar...",
-   "fecha": "2026-12-29T01:54:24.560697+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/vehiculos-de-sebastian-marset-y-hasta-una-avioneta-fueron-subastados-en-santa-cruz-OI25787876",
-   "titulo": "Vehículos de Sebastián Marset y hasta una avioneta fueron subastados en Santa Cruz",
-   "resumen": "Este 2026 es el primer año en que se realiza la subasta de avionetas. Uno de los vehículos subastados es un BMW que estuvo en poder de una alta autoridad jud...",
-   "fecha": "2026-12-29T01:54:24.560697+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/revelan-que-la-mujer-que-murio-quemada-por-su-pareja-estaba-embarazada-PI25786854",
-   "titulo": "Revelan que la mujer que murió quemada por su pareja estaba embarazada",
-   "resumen": "La víctima tenía el 80% del cuerpo quemado y falleció tras permanecer internada. El acusado cumple detención preventiva en San Pedro por feminicidio en grado...",
-   "fecha": "2026-12-29T01:54:24.560697+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tras-liberacion-de-mujer-secuestrada-en-montero-policia-avanza-en-identificacion-de-los-autores-EI25787829",
-   "titulo": "Tras liberación de mujer secuestrada en Montero, Policía avanza en identificación de los autores",
-   "resumen": "La mujer fue privada de libertad por sujetos que descendieron de un vehículo de manera violenta para llevársela con rumbo desconocido",
-   "fecha": "2026-12-29T01:54:24.560697+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/vicepresidenta-argentina-critica-relaciones-con-eeuu-no-creo-en-las-alianzas-serviles-NI25788104",
-   "titulo": "Vicepresidenta argentina critica relaciones con EEUU: “No creo en las alianzas serviles”",
-   "resumen": "“Las alianzas que haga Argentina las tiene que hacer con consciencia de sus propios recursos. No creo en las alianzas serviles”, indicó la vicepresidenta arg...",
-   "fecha": "2026-12-29T01:54:24.560697+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/la-sip-advierte-sobre-riesgos-de-censura-tras-decision-judicial-contra-tres-medios-de-bolivia/?utm_source=rss&utm_medium=rss&utm_campaign=la-sip-advierte-sobre-riesgos-de-censura-tras-decision-judicial-contra-tres-medios-de-bolivia",
-   "titulo": "La SIP advierte sobre riesgos de censura tras decisión judicial contra tres medios de Bolivia",
-   "resumen": "La Sociedad Interamericana de Prensa (SIP) expresó su preocupación por los riesgos de censura que plantea un reciente fallo judicial en contra de tres medios de comunicación en Bolivia. La… The post La SIP advierte sobre riesgos de censura tras decisión judicial contra tres medios de Bolivia first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-29T01:53:28+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-reune-gabinete-tratar-respuestas-emergencias-fenomeno-nino_1798509111",
-   "titulo": "Paz se reúne con su Gabinete para tratar respuestas a las emergencias por el Fenómeno de El Niño",
-   "resumen": "El encuentro permitió evaluar las respuestas que se está dando a las zonas afectadas, así como los posibles escenarios que se puedan tener más adelante por este fenómeno.",
-   "fecha": "2026-12-29T01:51:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261228/activistas-protestan-ataque-cuba-frente-embajada-eeuu",
-   "titulo": "Activistas protestan por ataque a Cuba frente a la embajada de EEUU",
-   "resumen": "Un contingente policial activó un operativo de cierre de vías en inmediaciones de la embajada de Estados Unidos en La Paz, este lunes en la zona de San Jorge. Alrededor de las 19:00, activistas llegaron hasta la esquina de la sede diplomática de EEUU para expresar su rechazo a las acciones militares estadounidenses en Cuba. Minutos después se registró un amague de enfrentamiento entre activistas que protestaban con banderas de Cuba y otras…",
-   "fecha": "2026-12-29T01:38:04+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/decreto-avala-contratacion-directa-cis-impresion-libro_1798507542",
-   "titulo": "Un decreto avala contratación directa del CIS para la impresión de un libro",
-   "resumen": "El director del CIS aclaró que el libro en cuestión forma parte de la colección de la Biblioteca del Bicentenario de Bolivia. Su impresión por contratación directa está respaldada por el Decreto supremo 0181.",
-   "fecha": "2026-12-29T01:25:42+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/decomisan-265-kilos-pollo-mal-estado-paz_1798507332",
-   "titulo": "Decomisan más de 265 kilos de pollo en mal estado en La Paz",
-   "resumen": "El operativo se desplegó en tiendas y puestos de venta instalados en las calles Mariano Baptista, Incachaca y Munaypata",
-   "fecha": "2026-12-29T01:22:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/despliegan-puente-aereo-llevar-alimentos-comunidades-incomunicadas-norte-paz_1798507110",
-   "titulo": "Despliegan puente aéreo para llevar alimentos a comunidades incomunicadas del norte de La Paz",
-   "resumen": "El helicóptero FAB-003 arribó aproximadamente a las 14.50 de este lunes a la población de Ocara, donde realizó el reabastecimiento de combustible para continuar con las operaciones de transporte de víveres hacia las comunidades afectadas",
-   "fecha": "2026-12-29T01:18:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261228/exesposa-spencer-desiste-su-denuncia",
-   "titulo": "Exesposa de Spencer desiste de su denuncia",
-   "resumen": "El expresidente del Consejo de la Magistratura, Carlos Spencer, y su exesposa firmaron un acuerdo conciliatorio tras la denuncia por violencia familiar que ella presentó en su contra, confirmó este lunes a Correo del Sur el abogado de la denunciante, Carmelo Torrico. Por este proceso, Spencer cumple 180 días de detención preventiva en el penal de Palmasola.",
-   "fecha": "2026-12-29T01:17:55+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/senador-democrata-pide-rubio-comparecer-congreso-explicar-ataque-cuba_1798506817",
-   "titulo": "Senador demócrata pide a Rubio comparecer ante el Congreso para explicar el ataque a Cuba",
-   "resumen": "En una carta dirigida a Rubio, Coons señaló que el comité necesita conocer \"qué motivó la decisión de lanzar un ataque contra Cuba y cuál es el plan del Gobierno para evitar una mayor escalada\"",
-   "fecha": "2026-12-29T01:13:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/aerolineas-suspenden-vuelos-cuba-restricciones-aereas-ataque-eeuu_1798506576",
-   "titulo": "Las aerolíneas suspenden vuelos a Cuba por las restricciones aéreas tras el ataque de EEUU",
-   "resumen": "La Administración Federal de Aviación de Estados Unidos (FAA, por sus siglas en inglés) restringió hasta la tarde de este lunes los vuelos en el espacio aéreo cubano por los riesgos derivados de la ofensiva militar. Además, prorrogó hasta el martes la prohibición de que sus aerolíneas sobrevuelen la isla",
-   "fecha": "2026-12-29T01:09:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/argentina-detecta-aguas-atlantico-jurisdiccion-pesquero-ruso_1798506439",
-   "titulo": "Argentina detecta en aguas del Atlántico bajo su jurisdicción a un pesquero ruso",
-   "resumen": "La Prefectura de Argentina informó -en un comunicado- que identificó a un buque pesquero con bandera de la Federación de Rusia",
-   "fecha": "2026-12-29T01:07:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261228/intensifican-control-migratorio-santa-cruz-500-nuevos-policias",
-   "titulo": "Intensifican control migratorio en Santa Cruz con 500 nuevos policías",
-   "resumen": "El Gobierno anunció este lunes el inicio de controles migratorios en el departamento de Santa Cruz para identificar y expulsar a ciudadanos extranjeros con antecedentes criminales o sin documentos en regla, y asignó un contingente de 500 policías adicionales para reforzar la seguridad en ese departamento. La medida fue presentada en el Comando Departamental de Santa Cruz por el ministro de Gobierno, Marco Antonio Oviedo, quien indicó que los…",
-   "fecha": "2026-12-29T00:56:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/desastres-climaticos-caros-le-cuestan-mundo-136-000-millones-dolares-2026_1798505463",
-   "titulo": "Los desastres climáticos más caros le cuestan al mundo 136.000 millones de dólares en 2026",
-   "resumen": "El estudio, elaborado a partir de datos de la correduría de seguros Aon, identifica los fenómenos meteorológicos influidos por el cambio climático \"con mayores daños directos a activos físicos del planeta\", aquellos que provocaron pérdidas valoradas en más de 2.500 millones de dólares, explica la ONG en nota de prensa",
-   "fecha": "2026-12-29T00:51:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/cuatro-cazas-bombas-pequenas-mal-tiempo-asi-fue-meticuloso-ataque-eeuu-cuba_1798505066",
-   "titulo": "Cuatro cazas, bombas pequeñas y mal tiempo: así fue el \"meticuloso\" ataque de EEUU a Cuba",
-   "resumen": "Durante una rueda de prensa -junto al mandatario Donald Trump- sobre la breve ofensiva que dejó un herido, según la isla, Caine reveló los detalles de la operación militar, la primera de Washington contra suelo cubano desde el fracasado desembarco de Bahía de Cochinos, en abril de 1961",
-   "fecha": "2026-12-29T00:44:26+00:00",
-   "medio": "El Deber"
   }
  ]
 }
