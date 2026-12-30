@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:57:16.485400+00:00",
+ "actualizado": "2026-12-30T03:58:29.030372+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,55 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-30T03:58:29.030372+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/30/salida-de-diplomaticos-de-estados-unidos-de-cuba-podria-tomar-entre-tres-y-cuatro-dias/",
+   "titulo": "Salida de diplomáticos de Estados Unidos de Cuba podría tomar entre tres y cuatro días",
+   "resumen": "La falta de conexiones comerciales podría obligar a Washington a utilizar un vuelo militar para trasladar a su personal, según una fuente citada por Fox News",
+   "fecha": "2026-12-30T03:50:51+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2026/12/el-dolar-sube-11-centavos-y-se-cotiza-en-bs-1180/",
+   "titulo": "El dólar sube 11 centavos y se cotiza en Bs 11,80",
+   "resumen": "",
+   "fecha": "2026-12-30T03:35:04+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/estados-unidos-flexibilizo-las-restricciones-aereas-sobre-cuba-pero-mantiene-limitaciones-en-el-este-de-la-isla/",
+   "titulo": "Estados Unidos flexibilizó las restricciones aéreas sobre Cuba, pero mantiene limitaciones en el este de la isla",
+   "resumen": "Las aerolíneas podrán recuperar sus operaciones en buena parte del espacio aéreo cubano, aunque deberán evitar sectores próximos a Santiago de Cuba y la bahía de Guantánamo",
+   "fecha": "2026-12-30T03:26:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2026/12/gobierno-prepara-ayuda-para-el-sector-agropecuario-golpeado-por-lluvias-y-sequia/",
+   "titulo": "Gobierno prepara ayuda para el sector agropecuario golpeado por lluvias y sequía",
+   "resumen": "",
+   "fecha": "2026-12-30T03:08:52+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-en-el-escudo-de-las-am%C3%A9ricas-vimos-nuestro-pa%C3%ADs-devastado-y-aislado-del-mundo-como-cuba",
+   "titulo": "Paz en el Escudo de las Américas: \"Vimos a nuestro país devastado y aislado del mundo como Cuba\"",
+   "resumen": "El presidente Rodrigo Paz afirmó que Bolivia atravesó un periodo de devastación y aislamiento similar al de Cuba, durante su intervención en el encuentro del Escudo de las Américas, en Estados Unidos, donde respaldó los avances hacia la libertad, la paz y la democracia en la isla. \"Coincido con las palabras del presidente de Panamá: todo lo que avance hacia la libertad, la paz y la democracia en Cuba lo celebramos, porque lo vivimos en nuestro…",
+   "fecha": "2026-12-30T03:06:57+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/rodrigo-paz-llama-invertir-bolivia-destaca-lucha-narcoterrorismo/202612292305071001216.html",
+   "titulo": "Rodrigo Paz llama a invertir en Bolivia y destaca lucha contra el narcoterrorismo",
+   "resumen": "El presidente de Bolivia, Rodrigo Paz, participó la noche de este martes en la cumbre del bloque de seguridad Escudo de las Américas, encuentro encabezado por su homólogo estadounidense, Donald Trump. Durante su intervención, a la que asistió...",
+   "fecha": "2026-12-30T03:05:07+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/exministra-de-comunicacion-denuncia-ante-la-policia-una-estafa-digital-JO25810081",
    "titulo": "Exministra de Comunicación denuncia ante la Policía una estafa digital",
@@ -36,6 +85,20 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.opinion.com.bo/pais/exministra-denuncia-vaciamiento-cuenta-bancaria-intento-extorsion-paz/202612292255461001214.html",
+   "titulo": "Exministra denuncia vaciamiento de su cuenta bancaria e intento de extorsión en La Paz",
+   "resumen": "Una denuncia formal por delitos financieros y extorsión presentó la exministra de Comunicación, Marianela Paco, ante la fuerza anticrimen de la sede de gobierno. La afectada reportó el retiro no autorizado de fondos de su entidad financiera y el...",
+   "fecha": "2026-12-30T02:55:46+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eju.tv/2026/12/mas-de-60-familias-en-riesgo-por-posibles-deslizamientos-en-bajo-llojeta/",
+   "titulo": "Más de 60 familias en riesgo por posibles deslizamientos en Bajo Llojeta",
+   "resumen": "",
+   "fecha": "2026-12-30T02:43:46+00:00",
+   "medio": "eju.tv"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-tiene-22-municipios-desastre-3-829-familias-afectadas-lluvias_1798598454",
    "titulo": "Santa Cruz tiene 22 municipios en desastre y 3.829 familias afectadas por las lluvias",
    "resumen": "La Gobernación distribuye alimentos y ayuda para el ganado, mientras alerta sobre el riesgo de inundación en Comarapa por un dique y posibles nuevos derrumbes en Camiri. Si los municipios afectados aumentan a 30, solicitará al Gobierno nacional declarar desastre departamental",
@@ -55,6 +118,13 @@
    "resumen": "El Ejecutivo determinó sumar 500 efectivos policiales al departamento oriental y activar operativos de control migratorio en todo el territorio boliviano para frenar los hechos delictivos recientes. Santa Cruz. Ante el incremento de la...",
    "fecha": "2026-12-30T02:29:08+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eju.tv/2026/12/paz-resalta-en-el-escudo-de-las-americas-apoyo-contra-el-narcoterrorismo-y-llama-a-invertir-en-bolivia/",
+   "titulo": "Paz resalta en el Escudo de las Américas apoyo contra el narcoterrorismo y llama a invertir en Bolivia",
+   "resumen": "",
+   "fecha": "2026-12-30T02:13:26+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://unitel.bo/noticias/politica/paz-en-el-escudo-de-las-americas-vimos-a-nuestro-pais-devastado-y-aislado-del-mundo-como-cuba-KP25809553",
@@ -331,7 +401,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-reune-en-mar-a-lago-a-sus-aliados-del-escudo-de-las-americas-en-medio-de-la-crisis-con-cuba/",
-   "titulo": "Trump reúne en Mar-a-Lago a sus aliados del Escudo de las Américas en medio de la crisis con Cuba",
+   "titulo": "Trump reunió en Mar-a-Lago a sus aliados del Escudo de las Américas en medio de la crisis con Cuba",
    "resumen": "Javier Milei, Rodrigo Paz, Luis Abinader y otros mandatarios y representantes de la región participan de la convocatoria, un día después de los bombardeos estadounidenses contra instalaciones militares en La Habana",
    "fecha": "2026-12-29T23:57:22+00:00",
    "medio": "Infobae"
@@ -3443,76 +3513,6 @@
    "resumen": "🔴 EN VIVO: Lunes 28 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
    "fecha": "2026-12-28T20:13:21+00:00",
    "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/univida-tres-dias-controles-solo-23-vehiculos-compro-soat-2027/202612281610311001152.html",
-   "titulo": "Univida: A tres días de los controles, solo el 23% de los vehículos compró el SOAT 2027",
-   "resumen": "La empresa de seguros y reaseguros personales Univida vendió a la fecha 386.591 pólizas del Seguro Obligatorio de Accidentes de Tránsito (SOAT) 2027, lo que significa que solo el 23% del parque automotor nacional lo adquirió a tres días de...",
-   "fecha": "2026-12-28T20:10:31+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/pojo-necesita-atencion-riadas-dejaron-fallecido-danos-varias-comunidades/202612281610251001151.html",
-   "titulo": "Pojo necesita atención; las riadas dejaron un fallecido y daños en varias comunidades",
-   "resumen": "Una persona perdió la vida en Pojo. La búsqueda comenzó la noche del domingo y concluyó la mañana de este lunes con el hallazgo del cuerpo de Luis Sipriano Herrera, de más de 70 años.",
-   "fecha": "2026-12-28T20:10:25+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tarija-55-pozos-agua-medio-supervivencia-sequia_1798488553",
-   "titulo": "Tarija: 55 pozos de agua son un medio de supervivencia ante la sequía",
-   "resumen": "Según Castillo, los 55 pozos de agua aportan entre el 60% y 70% de agua potable en los vecindarios de la capital tarijeña luego de la reducción del caudal del Rincón La Victoria, considerado el principal abastecedor superficial.",
-   "fecha": "2026-12-28T20:09:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/brasil-extiende-miercoles-alerta-maxima-intensa-ola-calor_1798488454",
-   "titulo": "Brasil extiende hasta el miércoles su alerta máxima por la intensa ola de calor",
-   "resumen": "La extensión se produjo después de que el Instituto Nacional de Meteorología (Inmet) emitiera este lunes dos nuevas alertas rojas de \"gran peligro\", una para el martes y otra para el miércoles, debido a las elevadas temperaturas que amenazan la salud de los habitantes de 16 de los 27 estados del país",
-   "fecha": "2026-12-28T20:07:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/justiniano-advierte-que-persiste-el-riesgo-de-desborde-del-rio-ichilo-y-anuncia-ayuda-para-el-norte-de-la-paz/",
-   "titulo": "Justiniano advierte que persiste el riesgo de desborde del río Ichilo y anuncia ayuda para el norte de La Paz",
-   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI).- El ministro de Defensa, Ernesto Justiniano Urenda, advirtió que persiste el riesgo de desborde de los ríos Ichilo y Yapacaní, en el departamento de Santa Cruz, e informó que un helicóptero ingresó a Ixiamas, en el norte de La Paz, para trasladar alimentos, medicamentos y otros insumos […] La entrada Justiniano advierte que persiste el riesgo de desborde del río Ichilo y anuncia ayuda para el norte de…",
-   "fecha": "2026-12-28T20:04:49+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobernacion-tarija-emite-declaratoria-desastre-departamental-sequia-riadas_1798488285",
-   "titulo": "Gobernación de Tarija emite declaratoria de desastre departamental por sequía y riadas",
-   "resumen": "El director de Medio Ambiente, Marcelo Moscoso, confirmó que la declaratoria está vigente luego que las capacidades técnicas y económicas de la entidad subnacional fueron rebasadas",
-   "fecha": "2026-12-28T20:04:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/transportistas-advierten-que-no-permitiran-un-incremento-en-el-precio-de-la-gasolina-hasta-que-paz-termine-su-gestion/?utm_source=rss&utm_medium=rss&utm_campaign=transportistas-advierten-que-no-permitiran-un-incremento-en-el-precio-de-la-gasolina-hasta-que-paz-termine-su-gestion",
-   "titulo": "Transportistas advierten que no permitirán un incremento en el precio de la gasolina “hasta que Paz termine su gestión”",
-   "resumen": "El dirigente del Transporte Libre, Limbert Tancara, advirtió que su sector iniciará movilizaciones a partir de enero y aseveró que no se permitirá un incremento en el precio de la… The post Transportistas advierten que no permitirán un incremento en el precio de la gasolina “hasta que Paz termine su gestión” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-28T20:01:57+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cultura/lunes-tendran-rostro-clint-eastwood-cinemateca-boliviana/202612281600571001147.html",
-   "titulo": "Los lunes tendrán el rostro de Clint Eastwood en la Cinemateca Boliviana",
-   "resumen": "La Cinemateca Boliviana dedicará un ciclo especial al actor y director estadounidense desde el 11 de enero, con funciones cada lunes para celebrar su legado cinematográfico.",
-   "fecha": "2026-12-28T20:00:57+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/gobierno-mantiene-alerta-naranja-y-activa-despliegue-para-atender-emergencias-en-23-municipios-del-pais/",
-   "titulo": "Gobierno mantiene alerta naranja y activa despliegue para atender emergencias en 23 municipios del país",
-   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – Hasta el 4 de enero de 2027, el Gobierno decidió mantener vigente la alerta naranja ante la persistencia de las crecidas de ríos e inundaciones que ya afectan a 23 municipios del país y dejan un saldo de 19 personas fallecidas. El peligro continúa incluso en […] La entrada Gobierno mantiene alerta naranja y activa despliegue para atender emergencias en 23 municipios del país se publicó primero en ABI .",
-   "fecha": "2026-12-28T19:55:55+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/organo-judicial-fiscalia-policia-concentran-mayores-denuncias-defensoria-pueblo/202612281554401001145.html",
-   "titulo": "Órgano Judicial, Fiscalía y Policía concentran las mayores denuncias ante la Defensoría del Pueblo",
-   "resumen": "La institución registró 27.610 quejas por presuntas vulneraciones de derechos humanos durante 2026. El Órgano Judicial encabeza la lista con 1.797 denuncias, seguido del Ministerio Público, con 1.716, y la Policía Boliviana, con 1.146.",
-   "fecha": "2026-12-28T19:54:40+00:00",
-   "medio": "Opinión"
   }
  ]
 }
