@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T15:55:30.295845+00:00",
+ "actualizado": "2026-12-30T16:53:51.261502+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,199 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/velasco-anuncia-denuncia-penal-contra-personal-de-salud-senalado-por-no-atender-a-policia-herido-de-bala-KN25820082",
+   "titulo": "Velasco anuncia denuncia penal contra personal de salud señalado por no atender a policía herido de bala",
+   "resumen": "El gobernador anunció denuncia penal por homicidio culposo, denegación de auxilio e incumplimiento de deberes, además de una auditoría médica independiente y...",
+   "fecha": "2026-12-30T16:53:51.261502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/diciembre-se-cerrara-con-us-2529-millones-de-reservas-anuncia-el-bcb-IO25819724",
+   "titulo": "Diciembre se cerrará con $us 2.529 millones de reservas, anuncia el BCB",
+   "resumen": "David Espinoza, presidente del BCB, destacó que, por primera vez, parte de ese incremento se logró mediante una “ganancia genuina de divisas”",
+   "fecha": "2026-12-30T16:53:51.261502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/allegados-velan-a-ricardo-y-kevin-fernandez-padre-e-hijo-asesinados-por-un-prestamista-en-el-plan-tres-mil-BO25819091",
+   "titulo": "Allegados velan a Ricardo y Kevin Fernández, padre e hijo asesinados por un prestamista en el Plan Tres Mil",
+   "resumen": "Familiares y amigos de las víctimas recordaron su trabajo en un taller de joyería y lamentaron que el joven deja en la orfandad a una niña de dos años",
+   "fecha": "2026-12-30T16:53:51.261502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/emergencia-por-el-nino-una-poblacion-de-paraguay-se-inunda-y-anuncian-evacuaciones-HN25820227",
+   "titulo": "Emergencia por El Niño: Una población de Paraguay se inunda y anuncian evacuaciones",
+   "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
+   "fecha": "2026-12-30T16:53:51.261502+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/bcb-destaca-que-se-lograr%C3%A1-el-%E2%80%9Cgran-objetivo%E2%80%9D-de-cerrar-la-gesti%C3%B3n-con-inflaci%C3%B3n-de-un",
+   "titulo": "BCB destaca que se logrará el “gran objetivo” de cerrar la gestión con inflación de un dígito",
+   "resumen": "El presidente del Banco Central de Bolivia (BCB), David Espinoza, afirmó que el país alcanzará el “gran objetivo” de cerrar la gestión 2026 con una inflación de un solo dígito, con una proyección preliminar cercana al 9%, como resultado de las medidas de política monetaria implementadas durante el año. “Vamos a cumplir el objetivo que nos habíamos planteado de que la inflación cierre este año en un dígito, sea menor al 10%”, manifestó Espinoza…",
+   "fecha": "2026-12-30T16:48:33+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/arrestan-a-conductor-de-uber-por-cobrar-mas-de-usd-26500-a-una-pasajera-de-90-anos/",
+   "titulo": "Arrestan a conductor de Uber por cobrar más de USD 26.500 a una pasajera de 90 años",
+   "resumen": "Admitió a la policía que eligió a la víctima porque vivía en una residencia para mayores y que ya había estafado a otra persona de esa edad",
+   "fecha": "2026-12-30T16:39:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/ferreco-defiende-al-sector-minero-ante-se%C3%B1alamientos-como-factor-de-las-inundaciones",
+   "titulo": "Ferreco defiende al sector minero ante señalamientos como factor de las inundaciones",
+   "resumen": "El presidente de Ferreco, Wilson Alanoca, defendió al sector minero ante los señalamientos sobre su incidencia en las inundaciones del norte de La Paz y afirmó que algunos de los ríos que provocaron daños atraviesan zonas donde no se realiza actividad minera. \"Hay ríos que han ingresado como el río Tora, Quilapituni y otros ríos que en esos sectores no se realiza actividad minera. Es el incremento del caudal de esos ríos lastimosamente…",
+   "fecha": "2026-12-30T16:38:10+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/fiscalia-cita-testigo-laura-rojas-investigacion-ex-fiscal-general-roger-mariaca_1798648488",
+   "titulo": "Fiscalía cita como testigo a Laura Rojas en investigación contra ex fiscal general Róger Mariaca",
+   "resumen": "La exdiputada fue citada a declarar como testigo en una investigación por presunto tráfico de sustancias controladas y organización criminal. Rojas afirma que lleva un año privada de libertad y acusa persecución",
+   "fecha": "2026-12-30T16:34:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/el-bcb-reporta-us-2-529-millones-en-reservas-y-proyecta-una-inflacion-del-9-para-2026/?utm_source=rss&utm_medium=rss&utm_campaign=el-bcb-reporta-us-2-529-millones-en-reservas-y-proyecta-una-inflacion-del-9-para-2026",
+   "titulo": "El BCB reporta $us 2.529 millones en reservas y proyecta una inflación del 9% para 2026",
+   "resumen": "El presidente del Banco Central de Bolivia (BCB), David Espinoza, reportó que el país cerrará el 2026 con reservas internacionales por $us 2.529 millones y una inflación del 9%. Para… The post El BCB reporta $us 2.529 millones en reservas y proyecta una inflación del 9% para 2026 first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T16:33:55+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/wilstermann-hace-oficial-rodrigo-venegas-como-nuevo-dt-liderar-proyecto-ascenso-2027/202612301232201001242.html",
+   "titulo": "Wilstermann hace oficial a Rodrigo Venegas como su nuevo DT para liderar el proyecto de ascenso 2027",
+   "resumen": "¡Habemus nuevo DT! Wilstermann anunció este miércoles de manera oficial la contratación del entrenador chileno Rodrigo Venegas como nuevo director técnico del primer plantel. El estratega de 38 años asume el desafío de conducir el proyecto...",
+   "fecha": "2026-12-30T16:32:20+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/los-cdc-confirmaron-la-muerte-numero-23-relacionada-con-el-brote-de-sarampion-en-estados-unidos-durante-2026/",
+   "titulo": "Los CDC confirmaron la muerte número 23 relacionada con el brote de sarampión en Estados Unidos durante 2026",
+   "resumen": "La agencia sanitaria registró casi 10.000 contagios durante el peor brote del país en más de tres décadas, con una cifra de fallecidos que supera ampliamente las tres registradas el año anterior",
+   "fecha": "2026-12-30T16:30:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jp-velasco-viajara-salvador-conocer-cecot_1798648085",
+   "titulo": "JP Velasco viajará a El Salvador para conocer el Cecot",
+   "resumen": "El gobernador quiere reunirse con los técnicos que diseñaron el penal salvadoreño y con quienes lo administran. Busca construir una cárcel de máxima seguridad en Santa Cruz.",
+   "fecha": "2026-12-30T16:28:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-reris/",
+   "titulo": "TODO POR PARTES (RERÍS)",
+   "resumen": "Otro Kanal Emisión - Miércoles 30 de diciembre, 2026. #bolivia #noticias #información #analisis #OtroKanal",
+   "fecha": "2026-12-30T16:22:06+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/dinero/sector-levanto-edificios-termina-2026-cimientos-debilitados_1798647709",
+   "titulo": "El sector que levantó edificios termina 2026 con los cimientos debilitados",
+   "resumen": "La construcción llegó a generar 500.000 empleos directos enfrenta costos de producción hasta 34% superiores, la falta de diésel y el alza del dólar fueron claves",
+   "fecha": "2026-12-30T16:21:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/banco-central-bolivia-preve-cerrar-2026-inflacion-9_1798647465",
+   "titulo": "Banco Central de Bolivia prevé cerrar el 2026 con una inflación del 9%",
+   "resumen": "El presidente del Banco Central de Bolivia (BCB), afirmó que las reservas internacionales en divisas cerrarán este año con $us 2.529 millones, cifra que ha fortalecido los activos internos",
+   "fecha": "2026-12-30T16:17:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-juez-rechazo-un-nuevo-juicio-para-el-hombre-que-baleo-a-tres-estudiantes-palestinos-en-vermont/",
+   "titulo": "Un juez rechazó un nuevo juicio para el hombre que baleó a tres estudiantes palestinos en Vermont",
+   "resumen": "La resolución mantiene vigente la condena por intentos múltiples de homicidio y deja al acusado pendiente de sentencia judicial prevista durante febrero próximo",
+   "fecha": "2026-12-30T16:14:29+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/dockweiler-dice-que-se-gesta-una-desestabilizacion-en-su-contra-para-impedir-investigaciones-a-gestiones-pasadas/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-dice-que-se-gesta-una-desestabilizacion-en-su-contra-para-impedir-investigaciones-a-gestiones-pasadas",
+   "titulo": "Dockweiler dice que se gesta una desestabilización en su contra para impedir investigaciones a gestiones pasadas",
+   "resumen": "El alcalde de La Paz, César Dockweiler, denunció este martes que desde hace varios meses se viene gestando un proceso de desestabilización contra el Gobierno Autónomo Municipal de La Paz… The post Dockweiler dice que se gesta una desestabilización en su contra para impedir investigaciones a gestiones pasadas first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T16:14:28+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/afecta-nada-yuri-gil-minimiza-quita-titulo-apunta-ascenso-2027/202612301211371001241.html",
+   "titulo": "\"No afecta en nada\", Yuri Gil minimiza la quita del título y apunta al ascenso en 2027",
+   "resumen": "La dirigencia de Wilstermann decidió restarle trascendencia al reciente fallo del Tribunal Superior de Apelación (TSA) de la Federación Boliviana de Fútbol, resolución que revocó los puntos ganados en mesa ante Mi Llajta y terminó por arrebatarle...",
+   "fecha": "2026-12-30T16:11:37+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/estan-desvinculados-sedes-confirma-destitucion-medico-auxiliar-enfermeria_1798646965",
+   "titulo": "\"Ya están desvinculados\": el Sedes confirma la destitución de una médico y un auxiliar de enfermería",
+   "resumen": "Tras la destitución de una médico emergencista y de un auxiliar de enfermería, se abrió un proceso administrativo y una auditoría interna. La desvinculación surge luego de la denuncia por la falta de atención a un policía herido de bala que terminó falleciendo",
+   "fecha": "2026-12-30T16:09:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/uagrm-habilita-10-000-cupos-ingreso-directo-bachilleres-destacados-2027_1798646920",
+   "titulo": "La Uagrm habilita 10.000 cupos para el ingreso directo de bachilleres destacados en 2027",
+   "resumen": "El rector de la 'U' confirmó que se ampliaron a 15 los espacios por cada unidad educativa. “Estamos premiando el buen desempeño de los estudiantes\", dijo",
+   "fecha": "2026-12-30T16:08:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-pasajero-de-united-airlines-sufrio-quemaduras-cuando-un-cargador-se-incendio-en-un-avion-listo-para-despegar-en-chicago/",
+   "titulo": "Un pasajero de United Airlines sufrió quemaduras cuando un cargador se incendió en un avión listo para despegar en Chicago",
+   "resumen": "Un vuelo con destino a Toronto regresó a la puerta de embarque antes del despegue; la Policía de Chicago clasificó el episodio como accidental",
+   "fecha": "2026-12-30T16:08:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/alguien-me-drogo-la-defensa-del-bombero-de-los-angeles-acusado-de-intentar-violar-a-una-mujer-sin-hogar/",
+   "titulo": "\"Alguien me drogó\": la defensa del bombero de Los Ángeles acusado de intentar violar a una mujer sin hogar",
+   "resumen": "Brandon Caro, investigador de incendios con 34 años y sin antecedentes penales, se declaró inocente y pagó una fianza de USD 1,1 millones tras ser detenido en las inmediaciones del barrio de Boyle Heights",
+   "fecha": "2026-12-30T16:05:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/presidente-tibetano-dice-dune-3-rompe-imagen-china-busca-dar-dalai-lama_1798646658",
+   "titulo": "Presidente tibetano dice que 'Dune 3' rompe la imagen que China busca dar del dalái lama",
+   "resumen": "Las declaraciones llegan en la víspera del estreno comercial de 'Dune: Part Three' en China, fijado para este jueves 31 de diciembre y rodeado de incertidumbre tras la anulación de dos rondas de preestrenos, la última prevista para los pasados 26 y 27 de diciembre.",
+   "fecha": "2026-12-30T16:04:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/ypfb-planea-llevar-termoelectrica-tropico-caranavi-usar-gas-mayaya/202612301204191001240.html",
+   "titulo": "YPFB planea llevar una termoeléctrica del Trópico a Caranavi para usar el gas de Mayaya",
+   "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) informó que proyecta trasladar una de las centrales termoeléctricas de Bulo Bulo, en el Trópico de Cochabamba, hasta Caranavi, en el norte del departamento de La Paz, para aprovechar el gas que...",
+   "fecha": "2026-12-30T16:04:19+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/alerta-maxima-tipuani-defensa-civil-gestiona-diesel-maquinaria-refuerza-defensivos_1798646406",
+   "titulo": "Alerta máxima en Tipuani: Defensa Civil gestiona diésel para maquinaria que refuerza defensivos",
+   "resumen": "Al menos 120 familias comenzaron a ser evacuadas hacia zonas altas ante el riesgo de inundación. El Gobierno asignó 500 horas de maquinaria, pero admite que la falta de combustible limita los trabajos para evitar que ceda el muro de contención.",
+   "fecha": "2026-12-30T16:00:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/informe-policial-de-chile-descarto-presencia-de-droga-en-madera-boliviana-comisada/?utm_source=rss&utm_medium=rss&utm_campaign=informe-policial-de-chile-descarto-presencia-de-droga-en-madera-boliviana-comisada",
+   "titulo": "Informe policial de Chile descartó presencia de droga en madera boliviana comisada",
+   "resumen": "De acuerdo con documentos a los que accedió el medio chileno CIPER, un informe de la Policía de Investigaciones (PDI) de Chile descartó la presencia de sustancias controladas en el… The post Informe policial de Chile descartó presencia de droga en madera boliviana comisada first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T15:56:50+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/futbol-brasileno-consternado-muerte-portero-santos-accidente-marino_1798646186",
+   "titulo": "El fútbol brasileño consternado por la muerte de portero del Santos en un accidente marino",
+   "resumen": "El fallecimiento del joven guardameta y sus familiares generó numerosas muestras de pesar en el fútbol mundial. Clubes como Real Madrid, además de la CBF y la Conmebol, expresaron sus condolencias al Santos y a los allegados de las víctimas.",
+   "fecha": "2026-12-30T15:56:26+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/hospital-el-bajio-explica-derivacion-de-policia-herido-y-remite-informe-al-sedes-FO25818094",
    "titulo": "Hospital El Bajío explica derivación de policía herido y remite informe al Sedes",
@@ -3324,195 +3513,6 @@
    "resumen": "La FAA extendió las restricciones hasta el martes y provocó desvíos y demoras de más de tres horas en todo el Caribe. American Airlines y Southwest también suspendieron sus operaciones hacia la isla en pleno pico de viajes de fin de año",
    "fecha": "2026-12-29T12:22:33+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/cuatro-fallecidos-santa-cruz-matan-padre-hijo-operativo-deja-muertos-presunto-autor-policia/202612290815151001169.html",
-   "titulo": "Cuatro fallecidos en Santa Cruz: matan a padre e hijo y operativo deja muertos al presunto autor y a un policía",
-   "resumen": "El asesinato a tiros de un padre y su hijo movilizó a unidades policiales en Santa Cruz. La búsqueda de los presuntos responsables terminó en un enfrentamiento armado en la zona de la doble vía a La Guardia, donde murió un efectivo policial y un ciudadano extranjero. Otros dos uniformados resultaron heridos.",
-   "fecha": "2026-12-29T12:15:15+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://otrokanal.com/videos/repris-del-viernes-de-podcast-del-16-10-2026/",
-   "titulo": "REPRÍS DEL VIERNES DE PODCAST DEL 16/10/2026",
-   "resumen": "🟣 REPRÍS DEL VIERNES DE PODCAST DEL 16/10/2026 ✅ DIEGO AYO: \"NOS QUEDAMOS A COMER ESTIÉRCOL CUANDO PODEMOS DAR EL SALTO TRANSFORMADOR\" ✅ Una conversación sin pelos en la lengua en la que Ayo caracteriza a 12 políticos bolivianos y reflexiona sobre la realidad nacional 🎙️ INVITADO: Diego Ayo, analista, académico, investigador, escritor y podcaster",
-   "fecha": "2026-12-29T12:07:43+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/operacion-militar-divide-america-latina_1798545954",
-   "titulo": "La operación militar divide a América Latina",
-   "resumen": "Rodrigo Paz pidió diálogo y protección para los civiles. México y Brasil condenaron el ataque y Milei lo apoyó.",
-   "fecha": "2026-12-29T12:06:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/dos-mujeres-murieron-en-un-accidente-en-florida-despues-de-que-el-conductor-de-una-camioneta-invadiera-el-carril-contrario/",
-   "titulo": "Dos mujeres murieron en un accidente en Florida después de que el conductor de una camioneta invadiera el carril contrario",
-   "resumen": "La Policía del Condado de Polk investiga si el hombre conducía bajo los efectos de alguna sustancia y con la licencia suspendida",
-   "fecha": "2026-12-29T12:03:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/violencia-santa-cruz-matan-padre-e-hijo-operativo-mueren-sicario",
-   "titulo": "Violencia en Santa Cruz: matan a padre e hijo y en el operativo mueren un sicario y un policía",
-   "resumen": "Un ataque armado ocurrido la noche del lunes en la zona del Plan Tres Mil, en Santa Cruz de la Sierra, dejó inicialmente dos personas fallecidas. Sin embargo, el posterior operativo policial para dar con los presuntos autores elevó a cuatro el número de muertos,según Unitel. Entre las víctimas se encuentran dos civiles, un supuesto autor del ataque y un efectivo policial. Es decir, cuatro fallecidos por este caso. El primer hecho se registró al…",
-   "fecha": "2026-12-29T12:02:58+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/eeuu-bombardea-puerto-habana-cuba-rompe-relaciones-diplomaticas_1798545729",
-   "titulo": "EEUU bombardea el puerto de La Habana y Cuba rompe relaciones diplomáticas",
-   "resumen": "Cuatro cazas atacaron un astillero 32 minutos después de la orden de Trump, quien dijo que había una amenaza. Fue la mayor acción militar de EEUU en Cuba desde 1961. Díaz-Canel negó que la isla preparara un ataque contra su vecino",
-   "fecha": "2026-12-29T12:02:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/identifican-policia-extranjero-fallecidos-operativo-doble-asesinato_1798545503",
-   "titulo": "Identifican al policía y al extranjero fallecidos durante operativo tras doble asesinato",
-   "resumen": "Como Diego Mauricio Velázquez Ríos fue identificado el ciudadano colombiano y Mayberg Gustavo Mora, el oficial de policía abatido durante el operativo en el barrio Tiluchi en la doble vía a La Guardia.",
-   "fecha": "2026-12-29T11:58:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/analisis-bbc-trump-opto-ataque-limitado-cuba-viene-ahora-incierto_1798545475",
-   "titulo": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
-   "resumen": "Los bombardeos fueron la primera fase de una campaña de presión para instaurar una Cuba \"libre\", les dijo Trump a los periodistas en Mar-a-Lago, su residencia en Florida. Asimismo, advirtió que EE.UU. podría intensificar la ofensiva si Cuba toma represalias.",
-   "fecha": "2026-12-29T11:57:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-hombre-que-mato-a-su-exesposa-y-tres-hijos-en-florida-tenia-antecedentes-de-violencia-domestica/",
-   "titulo": "El hombre que mató a su exesposa y tres hijos en Florida tenía antecedentes de violencia doméstica",
-   "resumen": "Jonathan Haight, de 38 años, fue detenido en 2010 y 2022 por denuncias contra parejas, y la segunda causa fue desestimada tras cumplir un programa para agresores. La investigación avanza mientras el atacante se encuentra hospitalizado",
-   "fecha": "2026-12-29T11:57:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/hallan-seis-antenas-starlink-area-restringida-palmasola_1798545396",
-   "titulo": "Hallan seis antenas Starlink en el área más restringida de Palmasola",
-   "resumen": "Los equipos estaban en los techos del penal. Los encontraron en un operativo sorpresa. Ahora rastrean códigos de compra para identificar quienes pagaron por las antenas de internet satelital",
-   "fecha": "2026-12-29T11:56:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/cuatro-muertos-en-santa-cruz-matan-a-padre-e-hijo-y-en-el-operativo-de-captura-mueren-el-pistolero-y-un-policia-PJ25794920",
-   "titulo": "Cuatro muertos en Santa Cruz: matan a padre e hijo y en el operativo de captura mueren el pistolero y un policía",
-   "resumen": "El colombiano que asesinó a padre e hijo murió en un intercambio de disparos en Tiluchi, donde también falleció el suboficial segundo Mayver Gustavo Mora Nav...",
-   "fecha": "2026-12-29T11:51:52.666888+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/vuelven-las-filas-por-gasolina-a-surtidores-a-dias-del-inicio-de-la-fiesta-de-ano-nuevo-FJ25794313",
-   "titulo": "Vuelven las filas por gasolina a surtidores a días del inicio de la fiesta de Año Nuevo",
-   "resumen": "Los conductores se quejan de la espera. En La Paz aseguran que deben estar en la fila por lo menos media hora. Desde YPFB aseguran que el precio de la gasoli...",
-   "fecha": "2026-12-29T11:51:52.666888+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/recuperan-el-cuerpo-sin-vida-de-dilan-el-nino-que-fue-arrastrado-por-la-crecida-del-rio-en-chuquisaca-NJ25794678",
-   "titulo": "Recuperan el cuerpo sin vida de Dilan, el niño que fue arrastrado por la crecida del río en Chuquisaca",
-   "resumen": "La alcaldesa de Villa Abecia, Lidia Galeán, confirmó la localización mediante un comunicado oficial, resultado de un operativo conjunto entre personal munici...",
-   "fecha": "2026-12-29T11:51:52.666888+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/mujer-denuncia-que-fue-violada-por-tres-sujetos-luego-de-abordar-un-taxi-al-salir-de-un-local-NJ25794867",
-   "titulo": "Mujer denuncia que fue violada por tres sujetos luego de abordar un taxi al salir de un local",
-   "resumen": "El hecho se registró en la ciudad de Cochabamba, la víctima asegura que el conductor se desvió de la ruta y dos sujetos más subieron al vehículo para agredir...",
-   "fecha": "2026-12-29T11:51:52.666888+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/una-ciudad-premiara-a-funcionarios-por-casarse-y-tener-hijos-conozca-donde-esta-ubicada-HJ25794751",
-   "titulo": "Una ciudad premiará a funcionarios por casarse y tener hijos; conozca dónde está ubicada",
-   "resumen": "La iniciativa fue aprobada este mes y rige para funcionarios públicos. Conozca de qué ciudad se trata y en qué país está ubicada",
-   "fecha": "2026-12-29T11:51:52.666888+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/vaticano-presenta-max-cachorro-chow-chow-toda-familia-pontificia_1798545021",
-   "titulo": "El Vaticano presenta a Max, el cachorro chow chow de toda \"la familia pontificia\"",
-   "resumen": "\"Max, un cachorro de chow chow de seis meses, llegó al Vaticano como un regalo para el papa León XIV de un donante que prefirió permanecer en el anonimato. Contrariamente a lo publicado en los medios, el cachorro llegó antes del viaje apostólico del Santo Padre a Perú y no tiene ninguna relación con la visita\", precisó el Vaticano.",
-   "fecha": "2026-12-29T11:50:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-incorpora-500-policias-anuncia-refuerzos-acuerda-nueva-carcel_1798544678",
-   "titulo": "Santa Cruz incorpora 500 policías, anuncia refuerzos y acuerda una nueva cárcel",
-   "resumen": "La reunión en el Comité pro Santa Cruz se realizó en medio de la preocupación por el sicariato, el crimen organizado, el narcotráfico y otros hechos violentos que golpearon a Santa Cruz en los últimos meses. Se avanza en la agenda",
-   "fecha": "2026-12-29T11:44:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/aumento-salarial-enfrenta-demandas-60-apuesta-dialogo-tripartito_1798544384",
-   "titulo": "Aumento salarial enfrenta demandas de hasta 60% y apuesta al diálogo tripartito",
-   "resumen": "La discusión para 2027 pondrá en consideración el encarecimiento del costo de vida, las dificultades del sector empresarial y la necesidad de equilibrar las demandas laborales con la sostenibilidad de las fuentes de trabajo.",
-   "fecha": "2026-12-29T11:39:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/retornan-filas-gasolina-ypfb-atribuye-inusual-sobredemanda_1798544135",
-   "titulo": "Retornan las filas por gasolina y YPFB las atribuye a una “inusual sobredemanda”",
-   "resumen": "La espera por el carburante se observó en el eje central del país, mientras que en las afueras de la refinería Guillermo Elder Bell cisternas aguardan para descargar. Marcelo Blanco manifestó que se incrementó los despachos hasta un 30%",
-   "fecha": "2026-12-29T11:35:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/la-oea-apela-al-respeto-del-derecho-internacional-y-una-soluci%C3%B3n-pac%C3%ADfica-tras-el-ataque-de",
-   "titulo": "La OEA apela al respeto del Derecho Internacional y a una \"solución pacífica\" tras el ataque de EEUU contra Cuba",
-   "resumen": "EUROPA PRESS El secretario general de la Organización de los Estados Americanos (OEA), Albert Ramdin, ha hecho un llamamiento a respetar el Derecho Internacional y ha apelado a una \"solución pacífica de controversias\" tras los bombardeos perpetrados el lunes por el Ejército de Estados Unidos contra la capital de Cuba, La Habana, que dejaron un herido y daños materiales, según las autoridades de la isla.",
-   "fecha": "2026-12-29T11:28:44+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/florida-aplica-cambios-tributarios-y-electorales-desde-el-1-de-enero/",
-   "titulo": "Florida aplica cambios tributarios y electorales desde el 1 de enero",
-   "resumen": "La ampliación de la exención para vivienda principal, nuevas exigencias para votantes y límites a los cajeros de criptomonedas forman parte de las medidas que regirán desde 2027",
-   "fecha": "2026-12-29T11:11:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/policia-extranjero-mueren-operativo-luego-asesinato-padre-hijo_1798541860",
-   "titulo": "Un policía y un extranjero mueren en operativo luego del asesinato de un padre y su hijo",
-   "resumen": "Tras el asesinato de un padre y su hijo en el Plan Tres Mil, la Policía desplegó un operativo para dar con los responsables. La intervención derivó en un enfrentamiento armado que dejó otros dos fallecidos, entre ellos un efectivo policial.",
-   "fecha": "2026-12-29T10:57:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/3-posibles-respuestas-cuba-ataque-ee-uu_1798541843",
-   "titulo": "Tres posibles respuestas de Cuba al ataque de EE.UU.",
-   "resumen": "\"No vamos a permitir que tengan torpedos, no vamos a permitir que tengan ninguna de las armas que tanto ansiaban conseguir\", aseveró el mandatario estadounidense horas después de la operación.",
-   "fecha": "2026-12-29T10:57:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/doble-crimen-en-el-plan-tres-mil-asesinan-a-un-padre-y-su-hijo-dentro-de-una-vivienda-PJ25794139",
-   "titulo": "Doble crimen en el Plan Tres Mil: asesinan a un padre y su hijo dentro de una vivienda",
-   "resumen": "Un sujeto presuntamente extranjero llegó en motocicleta y disparó contra las víctimas en el interior de una vivienda; la Policía activó el Plan Z para captur...",
-   "fecha": "2026-12-29T10:57:15.458189+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/llegan-a-la-morgue-dos-cuerpos-tras-operativo-contra-el-presunto-autor-del-doble-crimen-en-el-plan-tres-mil-EJ25794440",
-   "titulo": "Llegan a la morgue dos cuerpos tras operativo contra el presunto autor del doble crimen en el Plan Tres Mil",
-   "resumen": "Personal de Homicidios trasladó dos cuerpos, que se presume son del extranjero autor del doble crimen en el Plan Tres Mil y de un policía. En el operativo de...",
-   "fecha": "2026-12-29T10:57:15.458189+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/dos-policias-heridos-uno-en-terapia-intensiva-tras-operativo-por-el-doble-crimen-en-el-plan-tres-mil-MJ25794338",
-   "titulo": "Dos policías heridos, uno en terapia intensiva, tras operativo por el doble crimen en el Plan Tres Mil",
-   "resumen": "Un padre y su hijo fueron asesinados por un colombiano la noche del lunes; tras este hecho se activó un operativo para capturarlo produciéndose un intercambi...",
-   "fecha": "2026-12-29T10:57:15.458189+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/cuba-aboga-por-la-resistencia-ante-amenazas-de-nuevos-ataques-de-trump-HJ25794003",
-   "titulo": "Cuba aboga por la resistencia ante amenazas de nuevos ataques de Trump",
-   "resumen": "El ataque contra instalaciones militares y el astillero naval en el puerto de La Habana generó escenas de pánico en la capital cubana y una ola de protestas ...",
-   "fecha": "2026-12-29T10:57:15.458189+00:00",
-   "medio": "Unitel"
   }
  ]
 }
