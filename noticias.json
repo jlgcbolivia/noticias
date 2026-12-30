@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T22:47:26.869779+00:00",
+ "actualizado": "2026-12-30T23:43:43.449040+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,97 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-el-padre-asesinado-no-aprobaba-la-relacion-de-su-hija-con-el-prestamista-gota-a-gota-GM25832260",
+   "titulo": "Fiscalía: El padre asesinado no aprobaba la relación de su hija con el prestamista ‘gota a gota’",
+   "resumen": "Otro de los móviles fue el préstamo de dinero al padre, quien presuntamente tenía una deuda aproximada de más de $us 20.000 con el que compró un vehículo.",
+   "fecha": "2026-12-30T23:43:43.449040+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/ante-anuncio-de-movilizaciones-la-policia-senala-que-resguardara-las-carreteras-para-evitar-bloqueos-AM25832130",
+   "titulo": "Ante anuncio de movilizaciones, la Policía señala que resguardará las carreteras para evitar bloqueos",
+   "resumen": "El comandante departamental de la Policía de La Paz, Ricardo Terrazas, aseguró que las unidades policiales estarán atentas ante cualquier medida de presión q...",
+   "fecha": "2026-12-30T23:43:43.449040+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/muere-actor-espanol-al-caer-de-un-tejado-durante-el-rodaje-de-una-pelicula-KM25832877",
+   "titulo": "Muere actor español al caer de un tejado durante el rodaje de una película",
+   "resumen": "Robles se desempeñó como doble de riesgo y luchador profesional. Uno de sus trabajos más reconocidos fue como doble de Hovik Keuchkerian, quien interpretó a ...",
+   "fecha": "2026-12-30T23:43:43.449040+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/asambleistas-verifican-danos-riadas-tres-provincias-constatan-graves-perdidas-produccion-agricola_1798673602",
+   "titulo": "Asambleístas verifican daños por las riadas en tres provincias y constatan graves pérdidas en la producción agrícola",
+   "resumen": "Se estima que cerca del 80 % de los productores perdió sus cultivos por las inundaciones y el desborde de los ríos. Las autoridades confirmaron que se coordina acciones para gestionar maquinaria, asistencia y apoyo logístico a las zonas afectadas.",
+   "fecha": "2026-12-30T23:33:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-condenado-a-muerte-en-luisiana-pide-frenar-su-ejecucion-porque-el-juez-el-fiscal-y-el-metodo-ya-cambiaron-el-caso/",
+   "titulo": "Un condenado a muerte en Luisiana pide frenar su ejecución porque el juez, el fiscal y el método ya cambiaron el caso",
+   "resumen": "La defensa de Todd Wessinger acumula frentes abiertos a menos de un mes de la fecha programada: recusación del magistrado, recursos ante dos cortes supremas y una vía federal ya cerrada",
+   "fecha": "2026-12-30T23:31:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/veltz%C3%A9-cuestiona-que-bolivia-se-haya-enfilado-ayer-con-putin-y-hoy-con-trump-pide-volver-al",
+   "titulo": "Veltzé cuestiona que Bolivia se haya enfilado ayer con Putin y hoy con Trump; pide volver al no alineamiento",
+   "resumen": "El expresidente Eduardo Rodríguez Veltzé cuestionó los alineamientos de Bolivia con Rusia durante anteriores gobiernos y con Estados Unidos en la actual administración. Ante ello, planteó recuperar una estrategia diplomática de no alineamiento para fortalecer la soberanía del país. \"Los alineamientos de ayer con Putin y de hoy con Trump limitan la condena a agresiones territoriales contrarias a la Carta de la ONU\", escribió Rodríguez en una…",
+   "fecha": "2026-12-30T23:30:50+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/pagaron-us-200-000-libertad-productora-arroz-secuestrada-montero_1798672982",
+   "titulo": "Pagaron $us 200.000 por la libertad de la productora de arroz secuestrada en Montero",
+   "resumen": "La autoridad fiscal precisó que el pago se realizó en el Chapare, a través de un familiar cercano y sin la intervención del Ministerio Público ni de la Policía",
+   "fecha": "2026-12-30T23:23:02+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobernador-acude-sepelio-suboficial-mayberg-gustavo-mora_1798672712",
+   "titulo": "El gobernador acude al velorio del suboficial Mayberg Gustavo Mora",
+   "resumen": "Mora falleció el martes a consecuencia de las heridas sufridas durante el operativo",
+   "fecha": "2026-12-30T23:18:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/liverpool-dio-vuelta-partido-complicado-freno-racha-aston-villa_1798672640",
+   "titulo": "Liverpool dio vuelta un partido complicado y frenó la racha del Aston Villa",
+   "resumen": "Los dirigidos por Andoni Iraola se impusieron por 5-2 como visitantes y se consolidaron en el cuarto puesto de la Premier League.",
+   "fecha": "2026-12-30T23:17:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/gira-shakira-supera-cuatro-millones-entradas-vendidas-suma-nuevas-fechas_1798672403",
+   "titulo": "La gira de Shakira supera los cuatro millones de entradas vendidas y suma nuevas fechas",
+   "resumen": "La arrolladora demanda en taquilla ha llevado a la barranquillera a sumar cuatro nuevos conciertos en Latinoamérica para el arranque de 2027, tras agotar cinco funciones en la región.",
+   "fecha": "2026-12-30T23:13:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/nuevo-gobierno-lula-tendra-41-ministros-31-hombres-10-mujeres_1798672232",
+   "titulo": "El nuevo Gobierno de Lula tendrá 41 ministros: 31 hombres y 10 mujeres",
+   "resumen": "El cuarto mandato del dirigente progresista contará con cuatro carteras más con respecto a la actual administración, que empezó con 37, y tendrá el mayor número de despachos desde la redemocratización del país, en 1985",
+   "fecha": "2026-12-30T23:10:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/the-strongest-refuerza-ataque-incorporacion-cesar-menacho_1798671388",
+   "titulo": "The Strongest refuerza su ataque con la incorporación de César Menacho",
+   "resumen": "El atacante cruceño se suma al conjunto paceño, que continúa reforzando su plantel con la mira puesta en la Copa Libertadores 2027.",
+   "fecha": "2026-12-30T22:56:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/atracadores-golpean-roban-comerciante-cerca-cristo-redentor_1798671040",
+   "titulo": "Atracadores golpean y roban a una comerciante cerca del Cristo Redentor",
+   "resumen": "Testigos alertaron a la Policía, pero los sospechosos lograron darse a la fuga. Algunas personas que presenciaron el atraco fotografiaron a los sujetos mientras huían en la motocicleta",
+   "fecha": "2026-12-30T22:50:40+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/no-hay-plata-civico-exige-al-gobierno-que-de-la-cara-por-las-filas-por-gasolina-CM25831614",
    "titulo": "“¿No hay plata?” Cívico exige al Gobierno que dé la cara por las filas por gasolina",
@@ -48,6 +139,13 @@
    "resumen": "El presidente de Bolivia, Rodrigo Paz, fue uno de los 14 firmantes de la declaración impulsada por el mandatario de Estados Unidos, Donald Trump, que respalda el ataque del país… The post Paz firma la declaración del Escudo de las Américas que respalda ataque de EEUU a Cuba first appeared on Oxígeno Digital .",
    "fecha": "2026-12-30T22:47:03+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/fiscalia-asfi-asoban-articulan-acciones-combatir-estafas-digitales_1798670767",
+   "titulo": "Fiscalía, ASFI y Asoban articulan acciones para combatir las estafas digitales",
+   "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, informó que las diferentes instituciones asumirán el compromiso de tomar las medidas necesarias para atender las denuncias que se presenten",
+   "fecha": "2026-12-30T22:46:07+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/manchester-united-vuelve-ganar-aleja-zona-descenso_1798670105",
@@ -3415,104 +3513,6 @@
    "resumen": "En los videos se lo observa ser bajado de un taxi y luego caminar hacia una avenida donde termina siendo golpeado y arrollado",
    "fecha": "2026-12-29T16:56:18.849717+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/roban-instrumentos-y-equipos-de-sonido-de-mariachis-valuados-en-unos-bs-20000-OJ25799025",
-   "titulo": "Roban instrumentos y equipos de sonido de mariachis valuados en unos Bs 20.000",
-   "resumen": "Según la denuncia, el hecho se suscitó cuando las víctimas realizaban una presentación en pleno centro de Cochabamba",
-   "fecha": "2026-12-29T16:56:18.849717+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/rodrigo-paz-viaja-a-florida-para-participar-del-encuentro-del-escudo-de-las-americas-convocado-por-trump-IJ25795915",
-   "titulo": "Rodrigo Paz viaja a Florida para participar del encuentro del Escudo de las Américas convocado por Trump",
-   "resumen": "El encuentro se desarrollará un día después del ataque de EEUU a Cuba. Esta reunión forma parte de la iniciativa de cooperación regional contra el narcotráfi...",
-   "fecha": "2026-12-29T16:56:18.849717+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-descarta-subir-precio-gasolina-reporta-sobredemanda-20/202612291253381001191.html",
-   "titulo": "Gobierno descarta subir el precio de la gasolina y reporta sobredemanda de hasta el 20%",
-   "resumen": "El vocero presidencial, José Luis Gálvez, afirmó que el precio se mantiene en Bs 6,96 y que un eventual ajuste no está contemplado en la agenda del Gobierno. Explicó que existe una sobredemanda de entre el 17% y el 20% en distintos departamentos, pero aseguró que hay combustible suficiente para atender el mercado.",
-   "fecha": "2026-12-29T16:53:38+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/wilstermann-pierde-titulo-primera-ahora-municipal-tiquipaya-es-nuevo-campeon/202612291245131001189.html",
-   "titulo": "Wilstermann pierde el título de Primera A y ahora Municipal Tiquipaya es el nuevo campeón",
-   "resumen": "El Tribunal Superior de Apelación (TSA) de la Federación Boliviana de Fútbol (FBF) revocó los puntos que Wilstermann había ganado en mesa frente a Mi Llajta, modificando la tabla final de la Primera A de la Asociación de Fútbol de Cochabamba...",
-   "fecha": "2026-12-29T16:45:13+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261229/wilstermann-pierde-tres-puntos-tribunales-titulo-del-torneo-primera",
-   "titulo": "Wilstermann pierde tres puntos en los tribunales y el título del torneo de la primera \"A\"",
-   "resumen": "El club Jorge Wilstermann perdió tres puntos en los tribunales y el título del torneo de la Asociación de Fútbol de Cochabamba (AFC) como consecuencia de un fallo del Tribunal Superior de Apelación de la institución que le dio a la razón a “Mi Llajta F.C.”, según una resolución de la FBF.",
-   "fecha": "2026-12-29T16:43:34+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-envio-2-3-toneladas-alimentos-cinco-comunidades-norte-paceno_1798562592",
-   "titulo": "Gobierno envió 2,3 toneladas de alimentos a cinco comunidades del norte paceño",
-   "resumen": "La Fuerza Aérea y Defensa Civil reanudaron los vuelos este martes y el Gobierno trasladará su puesto de coordinación de Ocara a Guanay para organizar la asistencia y verificar qué poblaciones todavía necesitan ayuda.",
-   "fecha": "2026-12-29T16:43:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/evismo-denuncia-paz-para-juicio-de-responsabilidades-lo-acusa-desde-genocidio-hasta",
-   "titulo": "Evismo denuncia a Paz para juicio de responsabilidades; lo acusa desde genocidio hasta atentar contra la fauna",
-   "resumen": "El evismo del Trópico de Cochabamba ha formalizado este martes ante la Fiscalía General de Sucre una proposición acusatoria para juicio de responsabilidades contra el presidente Rodrigo Paz, sindicándolo de varios delitos. Los delitos que el evismo endilga a Paz son: traición a la patria, genocidio, privación de libertad, tortura, uso indebido de influencias, atentar contra la fauna silvestre, instigación pública a delinquir, apología del delito…",
-   "fecha": "2026-12-29T16:36:41+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-regimen-de-cuba-informo-la-identidad-del-hombre-herido-durante-el-operativo-de-eeuu-contra-objetivos-militares-en-la-habana/",
-   "titulo": "El régimen de Cuba informó la identidad del hombre herido durante el operativo de EEUU contra objetivos militares en La Habana",
-   "resumen": "Armando Iznaga Pérez trabaja como custodio en la instalación atacada y permanece hospitalizado con una esquirla en el muslo. El bombardeo dejó daños en la infraestructura y desató una crisis diplomática entre Washington y La Habana",
-   "fecha": "2026-12-29T16:34:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/el-salvador/2026/12/29/tps-para-salvadorenos-cierra-2026-en-el-limbo-efectos-en-empleos-pensiones-y-licencias/",
-   "titulo": "TPS para salvadoreños cierra 2026 en el limbo: Efectos en empleos, pensiones y licencias",
-   "resumen": "Las autoridades estadounidenses no han prorrogado ni cancelado el programa, cuya vigencia expiró el 9 de septiembre, mientras las familias beneficiarias pueden permanecer en el país hasta una resolución formal",
-   "fecha": "2026-12-29T16:34:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/crimen-en-caida-libre-asi-funciona-la-formula-que-redujo-los-homicidios-en-estados-unidos/",
-   "titulo": "Crimen en caída libre: así funciona la fórmula que redujo los homicidios en Estados Unidos",
-   "resumen": "Terapias, trabajo comunitario y policía focalizada explican cuatro años seguidos de descenso del delito, según un análisis que revisó cientos de estudios publicados en tres décadas",
-   "fecha": "2026-12-29T16:32:36+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/destinan-bs-6-millones-reponer-viviendas-familias-damnificadas-lluvias_1798561939",
-   "titulo": "Destinan más de Bs 6 millones para reponer viviendas de familias damnificadas por las lluvias",
-   "resumen": "El ministro de Obras Públicas, Mauricio Zamora, garantizó Bs 75 millones para el pago de las empresas encargadas del mantenimiento y rehabilitación de vías afectadas por las intensas precipitaciones",
-   "fecha": "2026-12-29T16:32:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/policia-declara-tres-dias-duelo-suboficial-fallecido-operativo-santa-cruz/202612291231461001188.html",
-   "titulo": "Policía declara tres días de duelo por suboficial fallecido en operativo en Santa Cruz",
-   "resumen": "El efectivo murió tras recibir un disparo durante un operativo para capturar al presunto autor del asesinato de un padre y su hijo, en Santa Cruz. Otros dos policías resultaron heridos.",
-   "fecha": "2026-12-29T16:31:46+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/cinco-lideres-tecnologicos-testificaran-ante-el-congreso-de-eeuu-sobre-la-seguridad-de-la-inteligencia-artificial/",
-   "titulo": "Cinco líderes tecnológicos testificarán ante el Congreso de EEUU sobre la seguridad de la inteligencia artificial",
-   "resumen": "La comparecencia programada para febrero ante el Comité de Energía y Comercio reunirá a Musk, Altman, Pichai, Zuckerberg y Amodei bajo la nueva mayoría demócrata de la Cámara de Representantes",
-   "fecha": "2026-12-29T16:30:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/periodistas-protestan-contra-fallo-y-piden-garant%C3%ADas-los-xxxxx-les-decimos-que-la-prensa-no",
-   "titulo": "Periodistas protestan contra fallo y piden garantías: \"A los 'XXXXX' les decimos que la prensa no se calla\"",
-   "resumen": "Periodistas y trabajadores de la prensa se movilizaron este martes en Plaza Murillo, en La Paz, con carteles que llevaban cadenas de \"X\" y mensajes contra la censura judicial. Exigieron garantías para informar y rechazaron el fallo constitucional que ordenó a tres medios rectificar publicaciones. \"A los ejecutivos ‘XXXXX’ les decimos que esta intentona de acallar el derecho a la información, el derecho a la libre expresión va a acaba\", manifestó…",
-   "fecha": "2026-12-29T16:27:00+00:00",
-   "medio": "Erbol"
   }
  ]
 }
