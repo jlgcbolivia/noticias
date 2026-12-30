@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T14:57:50.862408+00:00",
+ "actualizado": "2026-12-30T15:55:30.295845+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,139 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/hospital-el-bajio-explica-derivacion-de-policia-herido-y-remite-informe-al-sedes-FO25818094",
+   "titulo": "Hospital El Bajío explica derivación de policía herido y remite informe al Sedes",
+   "resumen": "Desde el hospital El Bajío informó, que se derivó al policía con código rojo hacia el Hospital San Juan de Dios, debido a que el cirujano de turno se encontr...",
+   "fecha": "2026-12-30T15:55:30.295845+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/gobernacion-crucena-inicia-desvinculacion-de-dos-personas-del-hospital-san-juan-de-dios-por-el-caso-del-policia-baleado-BO25815884",
+   "titulo": "Gobernación cruceña inicia desvinculación de dos personas del hospital San Juan de Dios por el caso del policía baleado",
+   "resumen": "“Es evidente su falta de empatía y su indolencia al momento de reaccionar en una situación de vida o muerte”, dijo el vocero de la Gobernación, Rolando Schru...",
+   "fecha": "2026-12-30T15:55:30.295845+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/refuerzan-muro-de-contencion-en-tipuani-ante-riesgo-alto-de-que-ceda-por-la-crecida-del-rio-NO25818432",
+   "titulo": "Refuerzan muro de contención en Tipuani ante riesgo alto de que ceda por la crecida del río",
+   "resumen": "El Ministerio de Defensa alertó esta semana sobre el riesgo de que el muro “ceda” ante la fuerza del agua por lo que advirtió que la población debe contempla...",
+   "fecha": "2026-12-30T15:55:30.295845+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/bcb-estima-que-bolivia-cerrara-el-ano-con-una-inflacion-acumulada-del-9-PO25818632",
+   "titulo": "BCB estima que Bolivia cerrará el año con una inflación acumulada del 9%",
+   "resumen": "El presidente del BCB, David Espinoza, brindó la cifra, pero pidió esperar los datos oficiales del INE",
+   "fecha": "2026-12-30T15:55:30.295845+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/camara-capta-cuando-un-vehiculo-impacta-a-dos-motocicletas-y-huye-sin-prestar-auxilio-HO25818861",
+   "titulo": "Cámara capta cuando un vehículo impacta a dos motocicletas y huye sin prestar auxilio",
+   "resumen": "El caso se registró en Cochabamba, cuando un auto, por causas que se desconocen, embiste a dos motos en las que iban cuatro personas",
+   "fecha": "2026-12-30T15:55:30.295845+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/que-se-sabe-del-accidente-maritimo-que-causo-la-muerte-del-arquero-del-santos-fc-BO25818801",
+   "titulo": "¿Qué se sabe del accidente marítimo que causó la muerte del arquero del Santos FC?",
+   "resumen": "La muerte del guardameta del Santos FC, Diógenes Vinicius da Silva, junto con su hijo de 11 meses y su madre, genera una investigación y un debate en Brasil. El futbolista brasileño, compañero del boliviano Miguelito Terceros, disfrutaba de sus vacaciones, pero perdió la vida tras un accidente en un...",
+   "fecha": "2026-12-30T15:55:30.295845+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/construir-trayectoria-academica-como-alianzas-entre-universidades-amplian-formacion-profesional/202612301151511001238.html",
+   "titulo": "Construir trayectoria académica: cómo las alianzas entre universidades amplían la formación profesional",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} El acuerdo entre ambas instituciones contempla tres alternativas de complementación curricular dirigidas a estudiantes de últimos semestres y graduados de Publicidad y Marketing y Diseño Digital y Producción Transmedia.",
+   "fecha": "2026-12-30T15:51:51+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/ypfb-proyecta-traslado-de-una-termoelectrica-del-tropico-a-caranavi-para-aprovechar-el-gas-de-mayaya/?utm_source=rss&utm_medium=rss&utm_campaign=ypfb-proyecta-traslado-de-una-termoelectrica-del-tropico-a-caranavi-para-aprovechar-el-gas-de-mayaya",
+   "titulo": "YPFB proyecta traslado de una termoeléctrica del Trópico a Caranavi para aprovechar el gas de Mayaya",
+   "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) proyecta implementar un plan integral para desarrollar el potencial hidrocarburífero de Mayaya Centro y de las estructuras que conforman el Área Lliquimuni, en el Subandino… The post YPFB proyecta traslado de una termoeléctrica del Trópico a Caranavi para aprovechar el gas de Mayaya first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T15:49:18+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/eeuu-registra-un-repunte-de-covid-19-y-gripe-estas-son-las-cifras-que-encienden-las-alertas/",
+   "titulo": "EEUU registra un repunte de COVID-19 y gripe: estas son las cifras que encienden las alertas",
+   "resumen": "Las autoridades sanitarias identificaron una mayor actividad de enfermedades respiratorias y un incremento de las visitas a emergencias, mientras una variante del coronavirus gana presencia",
+   "fecha": "2026-12-30T15:44:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/aloria-serum-desarrollado-estudiantes-unifranz-prevenir-envejecimiento-piel-ciudades-altura/202612301143061001236.html",
+   "titulo": "Aloria: el sérum desarrollado por estudiantes de Unifranz para prevenir el envejecimiento de la piel en ciudades de altura",
+   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} Para el equipo de Aloria esa mezcla de tradición y evidencia científica fue el punto de partida. El contraste les dio una idea, la de llevar esa planta a un sérum que cuide una piel expuesta diariamente a distintos factores ambientales, y una duda, la de cómo hacerlo.",
+   "fecha": "2026-12-30T15:43:06+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://oxigeno.bo/evo-y-las-seis-federaciones-del-tropico-aceptan-reunirse-con-el-gobierno-y-proponen-sea-en-lauca-n/?utm_source=rss&utm_medium=rss&utm_campaign=evo-y-las-seis-federaciones-del-tropico-aceptan-reunirse-con-el-gobierno-y-proponen-sea-en-lauca-n",
+   "titulo": "Evo y las Seis Federaciones del Trópico “aceptan” reunirse con el Gobierno y proponen sea en Lauca Ñ",
+   "resumen": "A la cabeza del expresidente Evo Morales, la Coordinadora de las Seis Federaciones del Trópico de Cochabamba “aceptó” la convocatoria del Viceministerio de Desarrollo Agropecuario y Agroforestal para sostener una… The post Evo y las Seis Federaciones del Trópico “aceptan” reunirse con el Gobierno y proponen sea en Lauca Ñ first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T15:40:29+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-temporal-en-california-obliga-a-cerrar-yosemite-y-a-cancelar-el-festejo-de-ano-nuevo-en-los-angeles/",
+   "titulo": "El temporal en California obliga a cerrar Yosemite y a cancelar el festejo de Año Nuevo en Los Ángeles",
+   "resumen": "El Servicio Meteorológico Nacional declaró alerta máxima por inundaciones repentinas y lluvias torrenciales que se extenderán hasta el viernes. Las autoridades piden evitar desplazamientos innecesarios durante las próximas 48 horas",
+   "fecha": "2026-12-30T15:38:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/trump-habla-putin-primera-fase-canje-prisioneros-rusia-ucrania_1798644866",
+   "titulo": "Trump habla con Putin tras primera fase de canje de prisioneros entre Rusia y Ucrania",
+   "resumen": "\"Acabo de hablar con el presidente Vladímir Putin sobre la guerra entre Rusia y Ucrania. Él acaba de liberar a 1.000 prisioneros y, además, llevará a cabo un intercambio de 1.404 prisioneros: 702 por cada bando\", escribió Trump en su red Truth Social al referirse a las liberaciones mutuas, que continuarán este jueves.",
+   "fecha": "2026-12-30T15:34:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/defensoria-pueblo-identifica-precariedad-atencion-migratoria-puerto-quijarro_1798644352",
+   "titulo": "La Defensoría del Pueblo identifica precariedad en la atención migratoria en Puerto Quijarro",
+   "resumen": "Durante la inspección observaron largas filas y precarias condiciones de atención, donde solo 5 funcionarios atienden aproximadamente a mil personas por día",
+   "fecha": "2026-12-30T15:25:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/una-fuerte-tormenta-azota-california-mientras-el-estado-se-prepara-para-recibir-el-2027-con-inundaciones-y-acumulaciones-de-nieve/",
+   "titulo": "Una fuerte tormenta azota California mientras el estado se prepara para recibir el 2027 con inundaciones y acumulaciones de nieve",
+   "resumen": "Las autoridades locales ordenaron desalojos cerca del arroyo San Anselmo, mientras varias personas fueron rescatadas en Fairfax y más de 70.000 hogares y negocios quedaron sin electricidad en toda la región",
+   "fecha": "2026-12-30T15:22:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/hablemos-del-pais-repris-3/",
+   "titulo": "HABLEMOS DEL PAÍS (REPRÍS)",
+   "resumen": "COSTOS OCULTOS Y CAMINOS DE TRANSICIÓN HACIA LA SOSTENIBILIDAD Otro Kanal Emisión - Miércoles 30 de diciembre, 2026. #bolivia #noticias #información #analisis #OtroKanal",
+   "fecha": "2026-12-30T15:19:51+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-extrano-caso-del-cartero-ladron-que-cayo-por-una-tarjeta-de-cumpleanos/",
+   "titulo": "El extraño caso del cartero ladrón que cayó por una tarjeta de cumpleaños",
+   "resumen": "Un mecánico del Servicio Postal de Estados Unidos fue acusado de robar tarjetas de regalo enviadas por correo tras usar una de ellas en una estación de servicio de Minnesota",
+   "fecha": "2026-12-30T15:08:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/policia-denuncia-que-personal-de-salud-se-nego-en-dos-ocasiones-a-atender-a-efectivos-heridos-en-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=policia-denuncia-que-personal-de-salud-se-nego-en-dos-ocasiones-a-atender-a-efectivos-heridos-en-santa-cruz",
+   "titulo": "Policía denuncia que personal de salud se negó en dos ocasiones a atender a efectivos heridos en Santa Cruz",
+   "resumen": "El subcomandante departamental de la Policía en Santa Cruz, coronel Julio Baldivieso, denunció este martes que el personal de salud del Hospital San Juan de Dios se negó en dos… The post Policía denuncia que personal de salud se negó en dos ocasiones a atender a efectivos heridos en Santa Cruz first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T15:05:06+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobernacion-inicia-desvinculacion-doctora-camillero-caso-policia-baleado-santa-cruz/202612301100091001234.html",
+   "titulo": "Gobernación inicia desvinculación de doctora y camillero por caso de policía baleado en Santa Cruz",
+   "resumen": "La Gobernación de Santa Cruz inició el proceso de desvinculación de dos funcionarios del área de salud que aparecen en un video sobre la falta de atención médica oportuna a un efectivo policial en el Hospital San Juan de Dios. El vocero de la...",
+   "fecha": "2026-12-30T15:00:09+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/paz-tras-el-escudo-de-las-americas-estamos-dando-pasos-para-mejorar-el-ingreso-de-productos-bolivianos-a-eeuu-CO25817432",
    "titulo": "Paz tras el Escudo de las Américas: “Estamos dando pasos para mejorar el ingreso de productos bolivianos a EEUU”",
@@ -57,6 +190,13 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/abogado-solicitara-libertad-irrestricta-novia-colombiano-sindicada-complicidad-doble-crimen_1798642565",
+   "titulo": "Abogado solicitará la libertad irrestricta de la novia del colombiano sindicada de complicidad del doble crimen",
+   "resumen": "La defensa alegó que Carla Lorena Fernández, quien es hija, hermana y novia de las tres personas que murieron en dos hechos violentos, tenga participación en el caso. Pide que su defendida quede en liberad",
+   "fecha": "2026-12-30T14:56:05+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/ypfb-proyecta-traslado-de-una-termoel%C3%A9ctrica-del-tr%C3%B3pico-caranavi-para-aprovechar-el-gas-de",
    "titulo": "YPFB proyecta traslado de una termoeléctrica del Trópico a Caranavi para aprovechar el gas de Mayaya",
    "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) informó que proyecta trasladar una de las centrales termoeléctricas de Bulo Bulo, en el Trópico de Cochabamba, hasta Caranavi, en el norte del departamento de La Paz, para aprovechar el gas que produzca el campo Mayaya en la generación eléctrica. La propuesta forma parte de un plan integral para desarrollar Mayaya Centro y otras estructuras del Área Lliquimuni. La iniciativa busca monetizar los…",
@@ -69,6 +209,13 @@
    "resumen": "Billy Evans habló ante los medios a la salida del juzgado federal en San José, California, tras una conferencia de estado en la que el juez Edward Davila no emitió resolución y fijó una nueva cita para el 9 de febrero",
    "fecha": "2026-12-30T14:53:04+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/poco-recibir-2027-filas-gasolina-extienden-estaciones-servicio-no-comercializan-carburante_1798642246",
+   "titulo": "A poco de recibir el 2027, las filas por gasolina se extienden y estaciones de servicio no comercializan el carburante",
+   "resumen": "En algunos surtidores de La Paz la carga del combustible se da con normalidad mientras que en la capital cruceña muchas estaciones de servicio dejaron de comercializar, aunque aseguran que la gasolina llegará mientras permanecen las filas",
+   "fecha": "2026-12-30T14:50:46+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/adios-a-resolver-todo-con-chatbots-california-exigira-que-grandes-empresas-ofrezcan-atencion-humana-desde-2027/",
@@ -156,7 +303,7 @@
   },
   {
    "url": "https://www.infobae.com/mexico/2026/12/30/pablo-lyle-ya-no-aparece-en-el-registro-publico-del-ice-tras-salir-de-prision/",
-   "titulo": "Pablo Lyle ya no aparece en el registro público del ICE tras salir de prisión",
+   "titulo": "¿Qué pasó con Pablo Lyle y dónde está tras salir de prisión? El registro que aclara su estatus",
    "resumen": "La plataforma migratoria estadounidense dejó de mostrar información del intérprete un día después de concluir su condena",
    "fecha": "2026-12-30T14:07:01+00:00",
    "medio": "Infobae"
@@ -3366,153 +3513,6 @@
    "resumen": "El ataque contra instalaciones militares y el astillero naval en el puerto de La Habana generó escenas de pánico en la capital cubana y una ola de protestas ...",
    "fecha": "2026-12-29T10:57:15.458189+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-ciudadano-de-georgia-se-declaro-culpable-de-lavado-de-dinero-vinculado-a-un-fraude-a-medicare-de-casi-usd-3000-millones/",
-   "titulo": "Un ciudadano de Georgia admitió lavar dinero para una red criminal con base en Rusia detrás de un fraude a Medicare de casi USD 3.000 millones",
-   "resumen": "Goga Danelia admitió en Florida haber blanqueado reembolsos sanitarios en la Operación Gold Rush. Enfrenta hasta 20 años de prisión por la trama que usó identidades robadas para facturar equipos médicos nunca entregados",
-   "fecha": "2026-12-29T10:49:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/al-menos-tres-personas-murieron-en-las-fuertes-tormentas-que-azotaron-la-costa-este-de-eeuu-con-lluvia-y-nieve/",
-   "titulo": "Al menos tres personas murieron en las fuertes tormentas que azotaron la costa este de EEUU con lluvia y nieve",
-   "resumen": "Localidades de Virginia acumularon nevadas que superaron todas las estimaciones, mientras ríos desbordados inundaron zonas costeras de Nueva Jersey. Los gobernadores de varios estados decretaron emergencias ante la magnitud del fenómeno",
-   "fecha": "2026-12-29T10:41:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/acosados-vigilados-y-sin-noticias-de-su-madre-la-hija-mayor-de-nancy-guthrie-hablo-por-primera-vez-desde-el-secuestro/",
-   "titulo": "Acosados, vigilados y sin noticias de su madre: la hija mayor de Nancy Guthrie habló por primera vez desde el secuestro",
-   "resumen": "Annie Guthrie y su esposo revelan cómo los streamers convirtieron el peor año de su vida en un calvario cotidiano",
-   "fecha": "2026-12-29T10:32:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tres-regiones-declaran-zonas-desastre_1798540349",
-   "titulo": "Tres regiones se declaran como zonas de desastre",
-   "resumen": "Las gobernaciones en crisis buscan más recursos del Estado y de la cooperación internacional por azotes del Súper Niño",
-   "fecha": "2026-12-29T10:32:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/camiri-busca-restablecer-servicio-agua-comarapa-teme-rebalse-represa_1798539618",
-   "titulo": "Camiri busca restablecer el servicio de agua y Comarapa teme rebalse de una represa",
-   "resumen": "Los trabajos en el municipio camireño se concentran en atender al barrio San Francisco y reparar las cañerías dañadas. La Gobernación envía técnicos para atender posibles obstrucciones en una de las válvulas de la represa",
-   "fecha": "2026-12-29T10:20:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/elizabeth-holmes-busca-anular-su-condena-por-fraude-con-nuevas-pruebas-sobre-la-tecnologia-de-theranos/",
-   "titulo": "Elizabeth Holmes busca anular su condena por fraude con nuevas pruebas sobre la tecnología de Theranos",
-   "resumen": "La defensa alega que los fiscales ocultaron casi 28 millones de archivos con datos de pacientes y resultados de laboratorio que podrían cambiar el resultado del caso",
-   "fecha": "2026-12-29T10:17:16+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/ataque-ee-uu-cuba-reflejo-divisiones-ideologicas-america-latina_1798537052",
-   "titulo": "Ataque de EE.UU. a Cuba, reflejo de las divisiones ideológicas en América Latina",
-   "resumen": "La presidenta de México, Claudia Sheinbaum condenó el ataque de Estados Unidos a Cuba calificándolo de contrario al derecho internacional. Los gobiernos de Argentina y Colombia, en cambio, aplaudieron la acción del presidente Trump.",
-   "fecha": "2026-12-29T09:37:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/tendencias/2026/12/29/como-la-ia-puede-transformar-la-vida-social-dentro-de-los-campus-universitarios-segun-un-estudio/",
-   "titulo": "Cómo la IA puede transformar la vida social dentro de los campus universitarios, según un estudio",
-   "resumen": "Profesores de distintas instituciones coinciden en un mismo diagnóstico, mientras intentan encontrar nuevas estrategias para recuperar el contacto presencial que antes definía la experiencia universitaria en el país",
-   "fecha": "2026-12-29T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/marco-rubio-figura-central-en-el-ataque-de-estados-unidos-contra-cuba/",
-   "titulo": "Marco Rubio, figura central en el ataque de Estados Unidos contra Cuba",
-   "resumen": "Para el secretario de Estado estadounidense, hijo de padres cubanos que abandonaron la isla, La Habana representa tanto una cuestión personal como una prioridad de larga data en su carrera política",
-   "fecha": "2026-12-29T07:25:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-consejo-de-seguridad-de-la-onu-celebrara-una-reunion-de-urgencia-tras-la-operacion-militar-de-estados-unidos-contra-cuba/",
-   "titulo": "El Consejo de Seguridad de la ONU se reunirá de urgencia tras la operación militar de Estados Unidos contra Cuba",
-   "resumen": "La convocatoria para este martes fue anunciada inicialmente por la Misión de Rusia ante Naciones Unidas, que informó que había solicitado el encuentro junto con la delegación del régimen chino, en medio de los cuestionamientos internacionales al ataque ordenado por Trump",
-   "fecha": "2026-12-29T07:09:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-recibe-a-los-lideres-del-escudo-de-las-americas-en-florida-tras-la-operacion-militar-de-eeuu-contra-objetivos-militares-en-cuba/",
-   "titulo": "Trump recibe a los líderes del Escudo de las Américas en Florida tras la operación militar de EEUU contra objetivos militares en Cuba",
-   "resumen": "La convocatoria reúne a los representantes de 14 países de América Latina y el Caribe que integran el mecanismo, creado en marzo de 2026. La Casa Blanca extendió invitaciones a Argentina, Bolivia, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guyana, Honduras, Panamá, Paraguay, Perú, República Dominicana y Trinidad y Tobago",
-   "fecha": "2026-12-29T06:14:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: El Departamento de Estado instó a los estadounidenses en Cuba a permanecer en sus casas en medio de la tensión con La Habana",
-   "resumen": "La advertencia señala que la situación de seguridad es compleja y puede modificarse con rapidez. También indica que la Administración Federal de Aviación (FAA) emitió un nuevo aviso a los aviadores que restringe de forma temporal el sobrevuelo del espacio aéreo cubano por aeronaves estadounidenses",
-   "fecha": "2026-12-29T05:43:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/imagenes-satelitales-mostraron-la-magnitud-de-los-danos-de-la-operacion-militar-de-eeuu-contra-una-instalacion-militar-en-la-habana/",
-   "titulo": "Imágenes satelitales revelaron la magnitud de los daños del ataque de EEUU contra una instalación militar en La Habana",
-   "resumen": "Los edificios afectados parecen corresponder a almacenes, oficinas o instalaciones de mantenimiento militares. Al menos cuatro recibieron impactos directos, mientras que los restantes sufrieron daños por las explosiones derivadas de los ataques",
-   "fecha": "2026-12-29T05:25:36+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/american-airlines-suspendio-sus-vuelos-a-cuba-hasta-el-1-de-enero-tras-el-ataque-de-estados-unidos-en-la-habana/",
-   "titulo": "American Airlines suspendió sus vuelos a Cuba hasta el 1 de enero tras el ataque de Estados Unidos en La Habana",
-   "resumen": "La aerolínea estadounidense informó que continuará evaluando las condiciones para operar en la región. La compañía realiza entre 22 y 24 vuelos diarios entre Miami y Cuba, una de las principales conexiones aéreas con la isla",
-   "fecha": "2026-12-29T05:00:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/resultados-de-powerball-todos-los-numeros-ganadores-del-28-de-diciembre-del-2026/",
-   "titulo": "Resultados de Powerball: todos los números ganadores del 28 de diciembre del 2026",
-   "resumen": "Como cada lunes, esta lotería estadounidense llevó a cabo su más reciente sorteo millonario",
-   "fecha": "2026-12-29T04:31:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/reportan-dos-hombres-asesinados-a-tiros-en-el-plan-tres-mil-EI25788419",
-   "titulo": "Reportan dos hombres asesinados a tiros en el Plan Tres Mil",
-   "resumen": "Los dos hombres fueron grabados tendidos en el piso, rodeados de personas que exigían justicia",
-   "fecha": "2026-12-29T04:06:31.354985+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/paz-se-reune-con-su-gabinete-para-abordar-la-atencion-de-emergencias-por-el-supernino-II25788145",
-   "titulo": "Paz se reúne con su gabinete para abordar la atención de emergencias por el Superniño",
-   "resumen": "Entre los asuntos abordados se encuentra el seguimiento a las acciones que se vienen realizando para enfrentar los efectos del Fenómeno del Superniño, así co...",
-   "fecha": "2026-12-29T04:06:31.354985+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/carlos-spencer-busca-salir-de-prision-este-martes-sera-su-audiencia-de-apelacion-BI25789549",
-   "titulo": "Carlos Spencer busca salir de prisión: Este martes será su audiencia de apelación",
-   "resumen": "El expresidente del Consejo de la Magistratura tiene un proceso en su contra por el presunto delito de violencia familiar, por lo que permanece recluido en e...",
-   "fecha": "2026-12-29T04:06:31.354985+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-embajador-de-eeuu-ante-la-onu-afirmo-que-el-regimen-cubano-habia-sido-advertido-sobre-su-programa-de-drones-ofensivos/",
-   "titulo": "El embajador de EEUU ante la ONU afirmó que el régimen cubano había sido advertido sobre su programa de drones suicidas",
-   "resumen": "Mike Waltz aseguró que el director de la CIA, John Ratcliffe, advirtió directamente a La Habana en mayo sobre el desarrollo de drones suicidas. Sin embargo, “el régimen continuó desarrollándolos y adquiriéndolos de todo el mundo”, afirmó el diplomático",
-   "fecha": "2026-12-29T03:56:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261228/ffaa-intensifican-tareas-auxilio-desastres-naturales",
-   "titulo": "FFAA intensifican tareas de auxilio por desastres naturales",
-   "resumen": "Las Fuerzas Armadas de Bolivia intensificaron este lunes las tareas de auxilio, evacuación y prevención en el norte del departamento de La Paz, luego de que las intensas lluvias provocaran el desborde de ríos y dejaran varias comunidades incomunicadas. Según el reporte oficial del Ministerio de Defensa, se dispuso el despliegue inmediato de tropas y aeronaves para atender tanto el riesgo de inundación en la población de Tipuani, como el…",
-   "fecha": "2026-12-29T03:21:45+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eju.tv/2026/12/como-mantener-fresca-tu-casa-este-es-el-sencillo-truco-para-bajar-la-temperatura/",
-   "titulo": "¿Cómo mantener fresca tu casa? Este es el sencillo truco para bajar la temperatura",
-   "resumen": "",
-   "fecha": "2026-12-29T03:09:30+00:00",
-   "medio": "eju.tv"
   }
  ]
 }
