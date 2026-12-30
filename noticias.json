@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T16:53:51.261502+00:00",
+ "actualizado": "2026-12-30T17:49:50.975084+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,87 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/pido-justicia-para-mi-hermano-familia-del-suboficial-mora-exige-esclarecer-su-muerte-tras-operativo-en-el-plan-tres-mil-FN25820555",
+   "titulo": "“Pido justicia para mi hermano”: familia del suboficial Mora exige esclarecer su muerte tras operativo en el Plan Tres Mil",
+   "resumen": "Desde el velorio en Santa Cruz, la hermana del suboficial Mora expresó su conmoción por la difusión de versiones en redes sociales, destacó la vocación del e...",
+   "fecha": "2026-12-30T17:49:50.975084+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/cochabamba-despedira-el-ano-con-lluvias-una-alerta-naranja-esta-vigente-para-el-departamento-DN25821103",
+   "titulo": "Cochabamba despedirá el año con lluvias, una alerta naranja está vigente para el departamento",
+   "resumen": "Desde Senamhi señalaron la probabilidad de desbordes de ríos es muy alta ante el pronóstico de fuertes precipitaciones para este jueves",
+   "fecha": "2026-12-30T17:49:50.975084+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/madre-de-hombre-acribillado-en-el-tropico-tiene-antecedentes-por-narcotrafico-dice-la-fiscalia-OO25819869",
+   "titulo": "Madre de hombre acribillado en el trópico tiene antecedentes por narcotráfico, dice la Fiscalía",
+   "resumen": "El sujeto fue hallado con más de 50 disparos de arma de fuego en el cuerpo, ahora se investiga a su entorno para conocer los posibles móviles",
+   "fecha": "2026-12-30T17:49:50.975084+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/emergencia-por-el-nino-una-poblacion-de-paraguay-se-inunda-y-alistan-evacuaciones-HN25820227",
+   "titulo": "Emergencia por El Niño: Una población de Paraguay se inunda y alistan evacuaciones",
+   "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
+   "fecha": "2026-12-30T17:49:50.975084+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/jefe-ia-meta-disculpa-llamar-retrasados-humanos_1798651706",
+   "titulo": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos",
+   "resumen": "\"Todos reconoceremos que obviamente la IA va a ser mejor para ganar dinero que nosotros\", afirmó entonces, antes de añadir: \"Somos muy retrasados. Los humanos son muy estúpidos. En definitiva, la IA va a ser mejor para crear empresas que los humanos\".",
+   "fecha": "2026-12-30T17:28:26+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/tres-nuevos-transformadores-fortaleceran-red-suministro-electrico-cochabamba/202612301324051001244.html",
+   "titulo": "Tres nuevos transformadores fortalecerán la red de suministro eléctrico de Cochabamba",
+   "resumen": "Tres nuevos transformadores de potencia, con una capacidad conjunta de 125 MVA, reforzarán el sistema eléctrico de Cochabamba y permitirán mejorar la confiabilidad del suministro y responder al crecimiento de la demanda residencial, comercial, industrial y productiva.",
+   "fecha": "2026-12-30T17:24:05+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/cuba-acusa-trump-de-intentar-comprar-la-complicidad-de-gobiernos-de-latinoam%C3%A9rica-con-el",
+   "titulo": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con el encuentro en Florida",
+   "resumen": "EUROPA PRESS El ministro de Exteriores de Cuba, Bruno Rodríguez, ha acusado este miércoles al presidente estadounidense, Donald Trump, de intentar \"imponer o comprar la complicidad\" de \"ciertos gobiernos\" de Latinoamérica con una reunión en su residencia de Mar-a-Lago, en Florida.",
+   "fecha": "2026-12-30T17:12:26+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/caso-maletas-supuesto-testaferro-expresidente-tsj-aguarda-audiencia-ser-suspendida_1798650733",
+   "titulo": "Caso 'Maletas': supuesto testaferro del expresidente del TSJ aguarda su audiencia tras ser suspendida",
+   "resumen": "La audiencia de Jorge Chavarría fue reprogramada para la tarde de este miércoles, 30 de diciembre. El allegado a Rómer Saucedo quedó aprehendido tras presentarse a declarar el pasado lunes",
+   "fecha": "2026-12-30T17:12:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/saipina-reporta-350-hectareas-afectadas-riadas-alerta-riesgo-represa_1798650553",
+   "titulo": "Saipina reporta 350 hectáreas afectadas por riadas y alerta por riesgo en la represa",
+   "resumen": "El alcalde de Saipina informó que una de las tres válvulas de la represa está obstruida y que buzos especializados de la Armada verificarán su estado. El municipio prepara una declaratoria de desastre ante los daños ocasionados por el desborde del río.",
+   "fecha": "2026-12-30T17:09:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/que-hay-detras-del-asesinato-del-templo-sij-en-california/",
+   "titulo": "Qué hay detrás del asesinato del templo sij en California",
+   "resumen": "La investigación mantiene abiertas varias líneas mientras seis familias esperan novedades. El ataque ocurrió durante una celebración religiosa, junto a numerosos asistentes, sin responsables bajo custodia por el momento",
+   "fecha": "2026-12-30T17:05:56+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/moderna-evita-un-pago-adicional-de-usd-1300-millones-al-ganar-su-apelacion-por-patentes-de-vacunas-covid/",
+   "titulo": "Moderna evita un pago adicional de USD 1.300 millones al ganar su apelación por patentes de vacunas COVID",
+   "resumen": "Un tribunal federal revocó el fallo que obligaba a la farmacéutica a abonar una suma extra a Arbutus Biopharma y Genevant Sciences, al reconocer su estatus de contratista del gobierno durante la pandemia",
+   "fecha": "2026-12-30T16:57:27+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/velasco-anuncia-denuncia-penal-contra-personal-de-salud-senalado-por-no-atender-a-policia-herido-de-bala-KN25820082",
    "titulo": "Velasco anuncia denuncia penal contra personal de salud señalado por no atender a policía herido de bala",
@@ -41,6 +118,20 @@
    "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
    "fecha": "2026-12-30T16:53:51.261502+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/muere-25-anos-diogenes-arquero-santos-brasil-accidente-lancha-junto-hijo_1798649501",
+   "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo",
+   "resumen": "Las investigaciones preliminares indican que no se trató de un choque, sino que una de las embarcaciones habría volcado debido a condiciones adversas para la navegación. En esa lancha viajaban unas 14 o 15 personas, incluido el piloto.",
+   "fecha": "2026-12-30T16:51:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/dinero/privados-cambian-estrategia-seguir-vigentes-mercado-inmobiliario_1798649477",
+   "titulo": "Privados cambian de estrategia para seguir vigentes en el mercado inmobiliario",
+   "resumen": "A pesar de la caída de la inversión pública, las empresas apuestan por un mercado alejado del Estado",
+   "fecha": "2026-12-30T16:51:17+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/econom%C3%ADa/bcb-destaca-que-se-lograr%C3%A1-el-%E2%80%9Cgran-objetivo%E2%80%9D-de-cerrar-la-gesti%C3%B3n-con-inflaci%C3%B3n-de-un",
@@ -436,7 +527,7 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/lindsay-clancy-regresa-a-la-corte-y-el-juez-debe-decidir-si-habra-transmision-en-vivo-de-su-segundo-juicio/",
-   "titulo": "Lindsay Clancy regresa a la corte y el juez debe decidir si habrá transmisión en vivo durante su segundo juicio",
+   "titulo": "Lindsay Clancy regresó a la corte y el juez deberá decidir si habrá transmisión en vivo durante su segundo juicio",
    "resumen": "Una audiencia en Plymouth define hoy las reglas del nuevo proceso contra la enfermera acusada de matar a sus tres hijos en 2023, con el jurado dividido y el doble juzgamiento en debate",
    "fecha": "2026-12-30T14:30:42+00:00",
    "medio": "Infobae"
@@ -3422,97 +3513,6 @@
    "resumen": "Dato. EEUU lanzó su mayor ataque contra Cuba en 65 años. Desde 2024, el reclamo de La Habana contra el bloqueo perdió votos en la ONU",
    "fecha": "2026-12-29T12:55:04+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261229/que-estados-unidos-ataco-cuba-ahora-otras-tres-preguntas-clave",
-   "titulo": "Por qué Estados Unidos atacó a Cuba ahora y otras tres preguntas clave",
-   "resumen": "Casi un año después de la sorpresiva y hasta entonces inédita operación militar contra Venezuela, Estados Unidos ha lanzado una serie de ataques contra Cuba. El presidente Donald Trump ha asegurado que, a primera hora de este lunes, su ejército llevó a cabo un “ataque de precisión” contra la isla caribeña, en el que fueron destruidos una instalación militar y un astillero naval en el puerto de La Habana. El secretario de Defensa, Pete Hegseth,…",
-   "fecha": "2026-12-29T12:52:44+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261229/woody-allen-maggie-ofarrell-javier-cercas-novedades-literarias-2027",
-   "titulo": "Woody Allen, Maggie O’Farrell, Javier Cercas, novedades literarias en 2027",
-   "resumen": "El arranque editorial de los primeros meses viene marcado por el regreso o las nuevas entregas de nombres destacados de la narrativa, el ensayo y la divulgación, como Woody Allen, Maggie O’Farrell, Han Kang, Javier Cercas, Luis Mateo Díez, David Trueba, Juan José Millás, Manuel Gutiérrez Aragón, Remedios Zafra, Marta Sanz, Marta Jiménez Serrano, Héctor Abad Faciolince o María Negroni, en un trimestre que también incluye hitos como el centenario…",
-   "fecha": "2026-12-29T12:49:31+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/ventura-sur-megainversion-marco-2026-santa-cruz-bolivia_1798548561",
-   "titulo": "Ventura Sur, la megainversión que marcó el 2026 en Santa Cruz y Bolivia",
-   "resumen": "El mall más grande del país abrió sus puertas y se convirtió en uno de los hitos del año para el desarrollo inmobiliario y comercial",
-   "fecha": "2026-12-29T12:49:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261229/lluvias-dejan-muerto-pojo-comunidades-aisladas-tropico",
-   "titulo": "Lluvias dejan un muerto en Pojo y comunidades aisladas en el trópico",
-   "resumen": "Las intensas lluvias registradas durante el fin de semana provocaron riadas, inundaciones y mazamorras en diferentes municipios de Cochabamba. La emergencia dejó un poblador fallecido en Pojo, comunidades aisladas, viviendas afectadas, daños en caminos y puentes, además de pérdidas en la producción agrícola. También se reportaron inundaciones en Villa Tunari, Tarata y Cliza. En Pojo, la riada dejó una víctima fatal. Ciprián Herrera, de 70 años,…",
-   "fecha": "2026-12-29T12:45:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/hallan-cuerpo-nino-dylan-tres-dias-busqueda-riada-chuquisaca_1798548249",
-   "titulo": "Hallan el cuerpo del niño Dylan tras tres días de búsqueda por la riada en Chuquisaca",
-   "resumen": "El menor de edad fue localizado en la confluencia de los ríos San Juan del Oro y Grande, en Camblaya. Su padre también perdió la vida tras ser arrastrado por la crecida del río Chico, en el municipio de Las Carreras.",
-   "fecha": "2026-12-29T12:44:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/multideportivo/20261229/101-corrida-san-silvestre-brasil-se-realizara-jueves-contar-atletas",
-   "titulo": "La 101 corrida de San Silvestre en Brasil se realizará el jueves sin contar con atletas bolivianos",
-   "resumen": "Rufino Flores, presidente de la Federación Atlética de Bolivia (FAB) , confirmó que este año no habrá presencia boliviana en la 101.º Corrida Internacional de San Silvestre que se realizará el jueves en San Pablo, de Brasil, sobre una distancia de 15 kilómetros, cuya largada y llegada se ubicarán en la Avenida Paulista y contará con la participación de unos 55 mil atletas.",
-   "fecha": "2026-12-29T12:42:32+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/historica-visita-papa-leon-xiv-3-paises-region_1798548044",
-   "titulo": "Histórica visita del papa León XIV a 3 países de la región",
-   "resumen": "Religión. El viaje del pontífice se realizó a pesar de que fue operado semanas antes de un nódulo pulmonar, por lo que estuvo internado",
-   "fecha": "2026-12-29T12:40:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261229/desastres-naturales-mueren-19-personas-hay-miles-damnificados",
-   "titulo": "Por desastres naturales mueren 19 personas y hay miles de damnificados",
-   "resumen": "En los últimos días la cifra de personas fallecidas por riadas, golpes de calor y otros eventos adversos en diferentes regiones de Bolivia subió a 19, mientras que otras cinco permanecen desaparecidas, según el reporte de ayer del Viceministerio de Defensa Civil. Según el informe oficial, el departamento de La Paz tiene la mayor cantidad de víctimas, con 10 fallecidos, principalmente en el norte paceño, como consecuencia de las riadas y otros…",
-   "fecha": "2026-12-29T12:40:41+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261229/cerca-ano-nuevo-vuelven-filas-gasolina-anh-activa-controles-eje",
-   "titulo": "Cerca de Año Nuevo vuelven las filas por la gasolina y la ANH activa los controles en el eje",
-   "resumen": "Ante la inusual sobredemanda de gasolina en las principales ciudades del país que están provocando nuevamente filas en las estaciones de servicio, la Agencia Nacional de Hidrocarburos (ANH) desplegó un operativo de control. En tanto, YPFB aclaró que las programaciones diarias de despacho de este combustible se mantienen sin modificaciones. La ANH ejecutó un operativo de control a nivel nacional para verificar las condiciones de abastecimiento y…",
-   "fecha": "2026-12-29T12:38:30+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/florida-fue-nombrada-el-mejor-estado-para-solteros-en-estados-unidos-asi-supero-a-nueva-york-por-apenas-dos-puntos/",
-   "titulo": "Florida fue nombrada el mejor estado para solteros en Estados Unidos: así superó a Nueva York por apenas dos puntos",
-   "resumen": "WalletHub evaluó los 50 estados en 29 indicadores y el estado del sol encabezó la tabla con 66,26 puntos, impulsado por su oferta de entretenimiento y su mercado laboral",
-   "fecha": "2026-12-29T12:36:31+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/murio-uno-de-los-seis-hombres-baleados-en-el-tiroteo-en-un-templo-sij-de-california/",
-   "titulo": "Murió uno de los seis hombres baleados en el tiroteo en un templo sij de California",
-   "resumen": "El ataque ocurrió el domingo durante una celebración religiosa con unas 300 personas dentro del establecimiento. Las autoridades descartan un crimen de odio y apuntan a una pelea previa entre los involucrados",
-   "fecha": "2026-12-29T12:33:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261229/paz-viaja-cumbre-trump-ataque-cuba-cita-tendra-ausencias",
-   "titulo": "Paz viaja a la cumbre de Trump tras el ataque a Cuba; la cita tendrá ausencias",
-   "resumen": "La noche de este martes 29 de diciembre, el presidente de Estados Unidos, Donald Trump, se reunirá con sus aliados del Escudo de las Américas, un día después de que ordenó el ataque militar contra Cuba. A diferencia de anteriores oportunidades, la cena en Mar-a-Lago no tendrá la presencia de los 14 mandatarios a los que el republicano invitó. Entre quienes sí participarán se encuentra el presidente boliviano Rodrigo Paz Pereira.",
-   "fecha": "2026-12-29T12:26:21+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/delta-cancela-su-vuelo-entre-miami-y-la-habana-tras-el-cierre-del-espacio-aereo-de-cuba-por-actividad-militar/",
-   "titulo": "Delta cancela vuelos entre Miami y La Habana tras el cierre del espacio aéreo de Cuba por actividad militar",
-   "resumen": "La FAA extendió las restricciones hasta el martes y provocó desvíos y demoras de más de tres horas en todo el Caribe. American Airlines y Southwest también suspendieron sus operaciones hacia la isla en pleno pico de viajes de fin de año",
-   "fecha": "2026-12-29T12:22:33+00:00",
-   "medio": "Infobae"
   }
  ]
 }
