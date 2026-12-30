@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:06:26.187600+00:00",
+ "actualizado": "2026-12-30T02:06:31.599597+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,73 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/paz-en-el-escudo-de-las-americas-vimos-a-nuestro-pais-devastado-y-aislado-del-mundo-como-cuba-KP25809553",
+   "titulo": "Paz en el Escudo de las Américas: “Vimos a nuestro país devastado y aislado del mundo, como Cuba”",
+   "resumen": "El presidente boliviano recodó que 20 años de socialismo en Bolivia se están revirtiendo y convocó a los miembros del Escudo de las Américas a participar del...",
+   "fecha": "2026-12-30T02:06:31.599597+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/velasco-visitara-a-finales-de-enero-el-cecot-la-megacarcel-de-bukele-en-el-salvador-BP25809811",
+   "titulo": "Velasco visitará a finales de enero el Cecot, la megacárcel de Bukele en El Salvador",
+   "resumen": "Velasco planteó construir una cárcel de máxima seguridad situada en el chaco cruceño para recluir a los reos más peligrosos",
+   "fecha": "2026-12-30T02:06:31.599597+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/la-destitucion-no-es-suficiente-lara-anuncia-investigacion-a-funcionarios-que-no-atendieron-a-policia-baleado-PP25809622",
+   "titulo": "“La destitución no es suficiente”: Lara anuncia investigación a funcionarios que no atendieron a policía baleado",
+   "resumen": "Lara manifestó que detrás de cada uniforme, existe un ser humano con familia que espera retornar a su hogar",
+   "fecha": "2026-12-30T02:06:31.599597+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/gobierno-anuncia-entrega-logistica-policial-rastrillajes-control-migratorio-santa-cruz-pais/202612292204271001212.html",
+   "titulo": "Gobierno anuncia entrega de logística policial para rastrillajes y control migratorio",
+   "resumen": "El vocero presidencial, José Luis Gálvez, informó que se reforzará la logística de la Policía y se realizarán rastrillajes para verificar la situación migratoria de extranjeros en Santa Cruz y el resto del país. También anunció el incremento paulatino de efectivos policiales.",
+   "fecha": "2026-12-30T02:04:27+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-califica-estados-unidos-como-aliado-estrategico-anuncia-avances-cooperacion/202612292157541001211.html",
+   "titulo": "Paz califica a Estados Unidos como aliado estratégico y anuncia avances en cooperación",
+   "resumen": "El mandatario destacó acuerdos y acercamientos en materia de lucha contra el narcotráfico, comercio e inversión. Su visita se enmarca en la convocatoria de Donald Trump para participar en el encuentro del Escudo de las Américas.",
+   "fecha": "2026-12-30T01:57:54+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/fiscal-dice-que-extranjero-habia-amenazado-muerte-suegro-cunado/202612292148591001209.html",
+   "titulo": "Fiscal dice que extranjero ya había amenazado de muerte a su suegro y cuñado",
+   "resumen": "El fiscal Daniel Ortuño reveló que la pareja del autor conocía las amenazas contra su padre y hermano. El caso también investiga a otras tres personas por presuntamente ayudar al acusado a ocultarse tras el doble crimen y el posterior ataque a policías.",
+   "fecha": "2026-12-30T01:48:59+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/pobladores-mapiri-encuentran-aislados-piden-reconstruccion-puente-llevo-rio_1798594448",
+   "titulo": "Pobladores de Mapiri se encuentran aislados y piden la reconstrucción del puente que se llevó el río",
+   "resumen": "Los pobladores de esta comunidad aseguraron que se encuentran aislados y se desplazan en pontones improvisados para salir del lugar",
+   "fecha": "2026-12-30T01:34:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/tuvimos-jueces-fiscales-instituciones-tomadas-narcoterrorismo-admite-presidente-boliviano_1798594213",
+   "titulo": "\"Tuvimos jueces, fiscales e instituciones tomadas por el narcoterrorismo\", admite el presidente boliviano",
+   "resumen": "El presidente está en una cena trabajo en Florida, Estados Unidos, para participando del encuentro de líderes del denominado Escudo de las Américas",
+   "fecha": "2026-12-30T01:30:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/todo-avance-paz-democracia-cuba-celebramos-dice-presidente-paz-frente-donald-trump_1798593563",
+   "titulo": "\"Todo lo que avance hacia la paz y la democracia en Cuba lo celebramos\", dice el presidente Paz frente a Donald Trump",
+   "resumen": "El presidente de Bolivia, Rodrigo Paz, llamó el lunes a evitar una escalada de tensiones y privilegiar el diálogo tras el ataque militar de Estados Unidos contra Cuba",
+   "fecha": "2026-12-30T01:19:23+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/alcalde-cruceno-respalda-despidos-ante-denuncias-de-negligencia-en-el-hospital-san-juan-de-dios-MP25809014",
    "titulo": "Alcalde cruceño respalda despidos ante denuncias de negligencia en el hospital San Juan de Dios",
@@ -3450,69 +3513,6 @@
    "resumen": "Cochabamba, 28 de diciembre de 2026 (ABI). – El Gobierno Autónomo Departamental de Cochabamba informó que se logró recuperar este lunes el cuerpo de Luis Sipriano Herrera Lazarte, de 76 años, quien fue arrastrado por la crecida del río San Miguel en el municipio de Pojo. Explicó que la entidad, a través de la Unidad […] La entrada Recuperan el cuerpo sin vida de un adulto mayor en Pojo; alcaldía pide ayuda con maquinaria y víveres se publicó…",
    "fecha": "2026-12-28T19:40:43+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-pide-tranquilidad-sobre-el-precio-de-la-gasolina-%E2%80%9Cno-hemos-tocado-ni-siquiera-el",
-   "titulo": "Gobierno pide tranquilidad sobre el precio de la gasolina: “no hemos tocado ni siquiera el tema”",
-   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, pidió tranquilidad a la población ante los rumores difundidos en redes sociales sobre una supuesta eliminación de la subvención a la gasolina a partir de enero de 2027 y aseguró que el Gobierno no tiene previsto incrementar el precio de este combustible ni ha abordado el asunto en las reuniones de gabinete. “No tenemos planeado tocar el precio de la gasolina”, afirmó la autoridad en el programa La…",
-   "fecha": "2026-12-28T19:40:19+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/20-fallecidos-riadas-calor-otros-eventos-adversos-pais/202612281538551001139.html",
-   "titulo": "20 fallecidos por riadas, calor y otros eventos adversos en el país",
-   "resumen": "Veinte personas han perdido la vida en Bolivia por riadas, golpes de calor y otros eventos adversos, y cinco siguen desaparecidas, según Defensa Civil, con datos hasta la mañana de este lunes. La Paz registra 10 decesos, principalmente en el...",
-   "fecha": "2026-12-28T19:38:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/ministerio-de-salud-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis/?utm_source=rss&utm_medium=rss&utm_campaign=ministerio-de-salud-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis",
-   "titulo": "Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis",
-   "resumen": "La ministra de Salud, Marcela Flores, confirmó este lunes el fallecimiento de 19 personas en todo el país producto de los fenómenos climáticos registrados los últimos días. “Hasta ayer (domingo)… The post Ministerio de Salud confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-28T19:31:29+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/fiestas-fin-ano-sacaba-intendencia-preve-mas-controles-mercados/202612281519501001137.html",
-   "titulo": "Por fiestas de fin de año, en Sacaba la Intendencia prevé más controles en mercados",
-   "resumen": "Verificarán condiciones de higiene, salubridad y manipulación de alimentos, además de revisar las fechas de vencimiento, el estado de conservación de los productos y las condiciones de almacenamiento.",
-   "fecha": "2026-12-28T19:19:50+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://abi.bo/impuestos-acerca-sus-servicios-a-comerciantes-de-desaguadero-para-facilitar-la-formalizacion-tributaria/",
-   "titulo": "Impuestos acerca sus servicios a comerciantes de Desaguadero para facilitar la formalización tributaria",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – Con el propósito de orientar a los comerciantes, facilitar el cumplimiento de sus obligaciones tributarias y promover la formalización de sus actividades económicas, el Servicio de Impuestos Nacionales (SIN) desarrolló un operativo de carácter preventivo y educativo en el municipio fronterizo de Desaguadero. La actividad se […] La entrada Impuestos acerca sus servicios a comerciantes de Desaguadero para…",
-   "fecha": "2026-12-28T19:17:08+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://oxigeno.bo/tras-ataque-de-eeuu-a-cuba-paz-pide-dialogo-y-reafirma-su-compromiso-con-la-paz-libertad-y-democracia/?utm_source=rss&utm_medium=rss&utm_campaign=tras-ataque-de-eeuu-a-cuba-paz-pide-dialogo-y-reafirma-su-compromiso-con-la-paz-libertad-y-democracia",
-   "titulo": "Tras ataque de EEUU a Cuba, Paz pide diálogo y reafirma su compromiso con la “paz, libertad y democracia”",
-   "resumen": "Tras el ataque de Estados Unidos a una presunta instalación militar de Cuba, el presidente del Estado boliviano, Rodrigo Paz, abogó por el diálogo t reafirmó su compromiso – y… The post Tras ataque de EEUU a Cuba, Paz pide diálogo y reafirma su compromiso con la “paz, libertad y democracia” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-28T19:13:51+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://abi.bo/salud-fortalece-capacidades-tecnicas-para-implementar-tamizaje-auditivo-en-ninos/",
-   "titulo": "Salud fortalece capacidades técnicas para implementar tamizaje auditivo en niños",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Ministerio de Salud y Deportes, a través de la Unidad de Gestión de la Política de Discapacidad, fortaleció las capacidades técnicas del personal de salud en los nueve departamentos del país para avanzar en la implementación progresiva del tamizaje auditivo universal en la primera infancia. […] La entrada Salud fortalece capacidades técnicas para implementar tamizaje auditivo en niños se publicó…",
-   "fecha": "2026-12-28T19:10:07+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/gestionan-bs-118-mil-para-el-psiquiatrico-de-sucre-provenientes-de-descuentos-y-multas-a-diputados/",
-   "titulo": "Gestionan Bs 118 mil para el psiquiátrico de Sucre, provenientes de descuentos y multas a diputados",
-   "resumen": "Chuquisaca, 28 de diciembre de 2026 (ABI).- La diputada Lenny Calderón (PDC) gestionó la transferencia de Bs 118 mil para fortalecer la atención de los pacientes del Instituto Nacional de Psiquiatría “Gregorio Pacheco”, en la ciudad de Sucre. Los recursos provienen de descuentos por atrasos y multas aplicadas a los legisladores de la Cámara de […] La entrada Gestionan Bs 118 mil para el psiquiátrico de Sucre, provenientes de descuentos y multas…",
-   "fecha": "2026-12-28T19:07:53+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/una-mujer-viajo-desde-texas-a-florida-para-recoger-usd-12-millones-en-oro-de-una-jubilada-estafada-el-operativo-del-fbi/",
-   "titulo": "Una mujer viajó desde Texas a Florida para recoger USD 1,2 millones en oro de una jubilada estafada: el operativo del FBI",
-   "resumen": "Empleada joyera detectó señales fraudulentas, alertó autoridades y permitió frustrar entrega tras semanas: engaños telefónicos contra víctima anciana mediante colaboración con investigadores federales bajo vigilancia encubierta policial",
-   "fecha": "2026-12-28T19:05:05+00:00",
-   "medio": "Infobae"
   }
  ]
 }
