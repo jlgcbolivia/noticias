@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T03:58:29.030372+00:00",
+ "actualizado": "2026-12-30T05:02:08.456254+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,31 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://oxigeno.bo/la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial/?utm_source=rss&utm_medium=rss&utm_campaign=la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial",
+   "titulo": "La plata baja 31% desde septiembre en la cotización oficial",
+   "resumen": "La onza de plata cuesta 44,50 dólares en la cotización oficial de Bolivia, 31% menos que a fines de septiembre. El dato corresponde a la segunda quincena de diciembre y proviene del SENARECOM y del Ministerio de Minería. The post La plata baja 31% desde septiembre en la cotización oficial first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-30T04:51:56+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/mega-millions-resultados-ganadores-del-29-de-diciembre-de-2026/",
+   "titulo": "Mega Millions: resultados ganadores del 29 de diciembre de 2026",
+   "resumen": "Esta lotería estadounidense hace dos sorteos a la semana, cada martes y viernes, en los que hay la posibilidad de conseguir varios millones de dólares",
+   "fecha": "2026-12-30T04:31:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/de-monroe-a-donroe-como-trump-revive-una-historica-doctrina-para-reafirmar-el-dominio-de-eeuu-en-america-latina/",
+   "titulo": "De Monroe a Donroe: cómo Trump revive una histórica doctrina para reafirmar el dominio de EEUU en América Latina",
+   "resumen": "La estrategia quedó plasmada en la Estrategia de Seguridad Nacional de 2025 bajo el nombre de “Corolario Trump a la Doctrina Monroe”. El documento plantea una política de mayor influencia estadounidense en el continente, con énfasis en la contención de la presencia de potencias extranjeras, el combate contra el narcotráfico, el control de la migración ilegal y la protección del acceso a recursos esenciales y rutas comerciales",
+   "fecha": "2026-12-30T04:30:51+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -2606,8 +2627,8 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: Estados Unidos flexibilizó las restricciones aéreas sobre Cuba, pero mantiene limitaciones en el este de la isla",
-   "resumen": "La FAA justificó la decisión por la continuidad de las operaciones militares, mientras que la Unión Europea mantendrá restricciones similares hasta el 4 de enero",
+   "titulo": "EN VIVO: El Departamento de Estado instó a los estadounidenses en Cuba a permanecer en sus casas en medio de la tensión con La Habana",
+   "resumen": "La advertencia señala que la situación de seguridad es compleja y puede modificarse con rapidez. También indica que la Administración Federal de Aviación (FAA) emitió un nuevo aviso a los aviadores que restringe de forma temporal el sobrevuelo del espacio aéreo cubano por aeronaves estadounidenses",
    "fecha": "2026-12-29T05:43:41+00:00",
    "medio": "Infobae"
   },
@@ -3492,27 +3513,6 @@
    "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – Con una inversión superior a los Bs 2,3 millones, Pro-Bolivia y el Gobierno Autónomo Municipal de Porongo avanzan en la consolidación del proyecto de equipamiento para la planta procesadora de cítricos y pulpa de achachairú. El proyecto apunta a transformar la producción frutícola de la zona […] La entrada Pro-Bolivia y Porongo avanzan en el emplazamiento de una procesadora de achachairú se publicó…",
    "fecha": "2026-12-28T20:21:17+00:00",
    "medio": "ABI"
-  },
-  {
-   "url": "https://abi.bo/programa-entra-en-su-tercera-etapa-para-regular-taxis-y-radiotaxis-en-la-paz/",
-   "titulo": "Programa entra en su tercera etapa para regular taxis y radiotaxis en La Paz",
-   "resumen": "La Paz, 28 de diciembre de 2026 (ABI). – El Gobierno Autónomo Municipal de La Paz informó que la implementación del programa Taxi Seguro, una iniciativa que busca ordenar, regular e identificar los servicios de taxis y radiotaxis para brindar mayor tranquilidad y confianza a la población, ingresó a su tercera fase. El secretario municipal […] La entrada Programa entra en su tercera etapa para regular taxis y radiotaxis en La Paz se publicó…",
-   "fecha": "2026-12-28T20:16:53+00:00",
-   "medio": "ABI"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/ministerio-defensa-pese-cese-lluvias-persiste-riesgo-desborde-rios-ichilo-yapacani_1798488803",
-   "titulo": "Ministerio de Defensa: pese al cese de lluvias, persiste el riesgo de desborde en los ríos Ichilo y Yapacaní",
-   "resumen": "El ministro del área afirmó que la alerta naranja sigue vigente en este y otras zonas del país, por lo que pidió a las familias que viven cerca de los ríos tomar las previsiones necesarias",
-   "fecha": "2026-12-28T20:13:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-lunes-28-de-diciembre-de-2026%f0%9f%94%b4/",
-   "titulo": "🔴 EN VIVO: Lunes 28 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Lunes 28 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-28T20:13:21+00:00",
-   "medio": "Otro Kanal"
   }
  ]
 }
