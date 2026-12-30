@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T20:50:44.301367+00:00",
+ "actualizado": "2026-12-30T21:47:28.528203+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,132 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tras-someterse-a-un-proceso-abreviado-sentencian-a-complices-del-colombiano-que-asesino-a-un-policia-y-dos-civiles-JN25829624",
+   "titulo": "Tras someterse a un proceso abreviado, sentencian a cómplices del colombiano que asesinó a un policía y dos civiles",
+   "resumen": "Según el reporte de la Fiscalía, las cuatro personas fueron sentenciadas a dos años de cárcel, lo que no amerita privación de libertad, es decir, reciben per...",
+   "fecha": "2026-12-30T21:47:28.528203+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/fiscalia-investiga-a-funcionarios-del-hospital-san-juan-de-dios-acusados-de-no-atender-a-un-policia-herido-AN25829449",
+   "titulo": "Fiscalía investiga a funcionarios del hospital San Juan de Dios acusados de no atender a un policía herido",
+   "resumen": "Los funcionarios públicos que presuntamente no atendieron oportunamente a un oficial herido serán investigados por incumplimiento de deberes, indicó la Fisca...",
+   "fecha": "2026-12-30T21:47:28.528203+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/bolivia-firma-la-declaracion-del-escudo-de-las-americas-que-acusa-a-cuba-de-desarrollar-drones-y-misiles-JN25828450",
+   "titulo": "Bolivia firma la declaración del Escudo de las Américas que acusa a Cuba de desarrollar drones y misiles",
+   "resumen": "El martes por la noche se desarrolló el encuentro del Escudo de las Américas que se realizó en Florida (Estados Unidos) tras convocatoria de Donald Trump",
+   "fecha": "2026-12-30T21:47:28.528203+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-jefe-de-ia-de-microsoft-hizo-15-predicciones-para-2027-espera-un-desastre-y-una-pausa-mundial/",
+   "titulo": "El jefe de IA de Microsoft hizo 15 predicciones para 2027: espera un desastre y una pausa mundial",
+   "resumen": "Mustafa Suleyman pide frenar una carrera que él mismo corre. Y le puso plazo a todo: los próximos 12 meses",
+   "fecha": "2026-12-30T21:40:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/sentencian-cuatro-complices-colombiano-que-asesino-padre-hijo-policia-santa-cruz/202612301737251001261.html",
+   "titulo": "Sentencian a cuatro cómplices del colombiano que asesinó a padre e hijo y a un policía en Santa Cruz",
+   "resumen": "Los cuatro acusados fueron sentenciados a dos años de cárcel por encubrimiento y podrían acogerse al perdón judicial para evitar ir a prisión, siempre que cumplan los requisitos establecidos.",
+   "fecha": "2026-12-30T21:37:25+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-cancela-deuda-impuestos-nacionales_1798666489",
+   "titulo": "Oriente Petrolero cancela su deuda con Impuestos Nacionales",
+   "resumen": "El vicepresidente René Urioste confirmó el pago de Bs 120.000 y adelantó que en las próximas horas también se cancelará una cuota salarial al primer plantel.",
+   "fecha": "2026-12-30T21:34:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-identifican-mas-2000-casos-malaria-chikungunya-dengue-municipios-afectados-lluvias/202612301723001001259.html",
+   "titulo": "La Paz: identifican más de 2.000 casos de malaria, chikungunya y dengue en municipios afectados por las lluvias",
+   "resumen": "El Servicio Departamental de Salud (SEDES) La Paz identificó más de 2.000 casos de malaria, chikungunya y dengue en municipios afectados por las intensas lluvias y la crecida de los ríos, principalmente en el norte paceño, informó el director de...",
+   "fecha": "2026-12-30T21:23:00+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/cabezas-reanudan-servicio-surtidor-acuerdo-ypfb_1798665685",
+   "titulo": "Cabezas: reanudan el servicio en el surtidor tras acuerdo con YPFB",
+   "resumen": "El acuerdo contempla la ejecución inmediata de trabajos destinados a reparar los daños ambientales identificados y adecuar sus cámaras sépticas",
+   "fecha": "2026-12-30T21:21:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/cainco-senores-gobierno-asamblea-prioricen-igual-cada-familia-recorten-sobra_1798665613",
+   "titulo": "Cainco: “Señores del Gobierno y Asamblea, prioricen igual que cada familia y recorten lo que sobra”",
+   "resumen": "El presidente de dicha entidad manifestó que este 2026 fue uno de los más duros para el empresariado por la fluctuación del dólar y los más de 50 días de bloqueos que causaron pérdidas irreparables",
+   "fecha": "2026-12-30T21:20:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/aliados-latinoamericanos-trump-reconocen-preocupaciones-seguridad-suscita-cuba_1798665462",
+   "titulo": "Aliados latinoamericanos de Trump reconocen \"preocupaciones de seguridad\" que suscita Cuba",
+   "resumen": "Trump había advertido previamente a La Habana de que Washington se reserva \"todas las opciones\" para defenderse y había reivindicado el uso de la fuerza militar en el continente",
+   "fecha": "2026-12-30T21:19:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/ajam-identifica-explotacion-minera-ilegal-calamarca/202612301716281001257.html",
+   "titulo": "AJAM identifica explotación minera ilegal en Calamarca",
+   "resumen": "La Cooperativa Minera Calamarca realizaba trabajos de explotación sin contar con derechos mineros ni autorización legal, según constató la Autoridad Jurisdiccional Administrativa Minera durante una inspección.",
+   "fecha": "2026-12-30T21:16:28+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/estamos-emergencia-recien-han-instalado-energia-electrica-confirman-tipuani_1798665136",
+   "titulo": "\"Estamos en emergencia, recién han instalado la energía eléctrica\", confirman desde Tipuani",
+   "resumen": "La situación por las lluvias en el municipio de Tipuani, en el norte de La Paz, es de “alto riesgo”, al punto que el Gobierno pidió ayer a los pobladores que se pongan a buen recaudo y que no se acerquen a la ribera del río ni a los muros de contención porque en cualquier momento puede llegar una nueva riada",
+   "fecha": "2026-12-30T21:12:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/comunicados/comunicados_1798665038",
+   "titulo": "COMUNICADOS",
+   "resumen": "",
+   "fecha": "2026-12-30T21:10:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/boliviano-domina-sudamerica-sebastian-chang-numero-uno-sub-16_1798664962",
+   "titulo": "El boliviano que domina Sudamérica: Sebastián Chang, el número uno de Sub-16",
+   "resumen": "La Cosat dio a conocer el ranking de sus categorías y el joven tenista nacional se ubica en la cima de la clasificación de su grupo tras brillar en los torneos de singles y dobles en los que participó",
+   "fecha": "2026-12-30T21:09:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-hombre-de-80-anos-irrumpio-con-su-auto-en-una-tienda-de-colorado-tres-personas-fueron-hospitalizadas/",
+   "titulo": "Un hombre de 80 años irrumpió con su auto en una tienda de Colorado: tres personas fueron hospitalizadas",
+   "resumen": "Los agentes indicaron que no encontraron indicios de intencionalidad ni señales de consumo de sustancias en el conductor, quien viajaba acompañado por un menor",
+   "fecha": "2026-12-30T21:07:34+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/colegio-m%C3%A9dico-y-jp-velasco-polemizan-por-las-desvinculaciones-tras-la-presunta-falta-de",
+   "titulo": "Colegio Médico y JP Velasco polemizan por las desvinculaciones tras la presunta falta de atención a un policía",
+   "resumen": "El presidente del Colegio Médico de Santa Cruz, Luis Gómez, y el gobernador Juan Pablo Velasco polemizaron por la desvinculación de una médica emergencista y un auxiliar de enfermería del Hospital San Juan de Dios, tras la denuncia por la presunta falta de atención al suboficial policial Mayberg Gustavo Mora, quien falleció luego de recibir un disparo durante un operativo.",
+   "fecha": "2026-12-30T21:06:02+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/paz-alto-despliegan-2-000-policias-reforzar-seguridad-ano-nuevo_1798664370",
+   "titulo": "La Paz y El Alto despliegan 2.000 policías para reforzar la seguridad por Año Nuevo",
+   "resumen": "El despliegue también contempla el reforzamiento de los controles en los principales accesos a ambas ciudades, entre ellos las avenidas Juan Pablo II, 6 de Marzo y Bolivia, así como la carretera a Viacha",
+   "fecha": "2026-12-30T20:59:30+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/estafas-digitales-fiscal-advierte-con-investigar-tambi%C3%A9n-las-denuncias-falsas",
+   "titulo": "Estafas digitales: fiscal advierte con investigar también las denuncias falsas",
+   "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, advirtió que el Ministerio Público también investigará y exigirá responsabilidades a las personas que presenten denuncias falsas o temerarias por presuntas estafas digitales, en el marco de las acciones que se impulsan para combatir el incremento de estos delitos.",
+   "fecha": "2026-12-30T20:55:13+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/mi-hermano-amaba-ser-policia-familia-del-suboficial-mora-exige-justicia-y-conocer-donde-estan-sus-cosas-FN25825321",
    "titulo": "“Mi hermano amaba ser policía”: Familia del suboficial Mora exige justicia y conocer dónde están sus cosas",
@@ -54,6 +180,13 @@
    "titulo": "¿Por qué Matías Abisab dejó Blooming? Su representante revela los detalles",
    "resumen": "En entrevista con Última Jugada de DIEZ, José Carlo ‘Gato’ Fernández explicó cómo se desarrollaron las negociaciones con la Academia cruceña y Always Ready.",
    "fecha": "2026-12-30T20:47:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobernacion-aclara-invirtio-bs-16-millones-mejoras-equipamiento-hospital-san-juan-dios_1798663531",
+   "titulo": "Gobernación aclara que invirtió más de Bs 16 millones en mejoras y equipamiento para el hospital San Juan de Dios",
+   "resumen": "Tras las críticas del sector médico sobre la falta de condiciones en este nosocomio y principalmente en el área de emergencia, el ente departamental indicó que aumentó a 14 profesionales de salud en este servicio para alcanzar una capacidad actual de 18 camas",
+   "fecha": "2026-12-30T20:45:31+00:00",
    "medio": "El Deber"
   },
   {
@@ -3380,139 +3513,6 @@
    "resumen": "El Intendente recordó que la Intendencia cuenta con balanzas en sus oficinas para que el consumidor pueda verificar el peso de lo que compra.",
    "fecha": "2026-12-29T15:45:44+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-teatro-apollo-de-nueva-york-completa-una-restauracion-de-usd-80-millones-y-preve-volver-a-funcionar-en-2027/",
-   "titulo": "El Teatro Apollo de Nueva York completa una restauración de USD 80 millones y prevé volver a funcionar en 2027",
-   "resumen": "La intervención en el histórico recinto de Harlem modernizó el vestíbulo, la sala y los sistemas técnicos, mientras la fecha de reapertura comercial permanece sin definir tras las obras iniciadas en 2025",
-   "fecha": "2026-12-29T15:45:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/planeas-viajar-en-2027-estos-son-los-paises-que-eeuu-recomienda-evitar-o-visitar-con-precaucion/",
-   "titulo": "¿Planeas viajar en 2027? Estos son los países que EEUU recomienda evitar o visitar con precaución",
-   "resumen": "El Departamento de Estado utiliza cuatro categorías para clasificar las amenazas en destinos internacionales, desde riesgos bajos hasta situaciones en las que puede estar en peligro la vida de los visitantes",
-   "fecha": "2026-12-29T15:45:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-exembajador-victor-manuel-rocha-pierde-la-ciudadania-estadounidense-por-una-orden-judicial-en-miami/",
-   "titulo": "El exembajador Víctor Manuel Rocha pierde la ciudadanía estadounidense por una orden judicial en Miami",
-   "resumen": "La decisión tiene efecto retroactivo al 17 de septiembre de 1978 y elimina los derechos y beneficios obtenidos mediante su naturalización, tras la condena por espionaje para Cuba que recibió en abril de 2024",
-   "fecha": "2026-12-29T15:43:36+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/gobierno-santa-cruz-envia-33-toneladas-alimentos-2-200-familias-afectadas-eventos-climaticos_1798558810",
-   "titulo": "Gobierno de Santa Cruz envía 33 toneladas de alimentos para 2.200 familias afectadas por eventos climáticos",
-   "resumen": "Vallegrande, El Trigal, El Puente y Yapacaní recibirán asistencia según las emergencias climáticas que afectan a sus pobladores y productores",
-   "fecha": "2026-12-29T15:40:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/guterres-pide-proteger-cubanos-consecuencias-escalada-ee-uu_1798558753",
-   "titulo": "Guterres pide proteger a los cubanos de las consecuencias de la escalada con EE.UU.",
-   "resumen": "El secretario general volvió a referirse a la ofensiva de EE.UU. como \"una violación del derecho internacional\" y recordó que la Carta de Naciones Unidas prohíbe \"la amenaza o el uso de la fuerza contra la integridad territorial o la independencia política de cualquier Estado\".",
-   "fecha": "2026-12-29T15:39:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-registra-20-fallecidos-cuatro-desaparecidos-medio-emergencias-lluvias-otros-eventos_1798558665",
-   "titulo": "Bolivia registra 20 fallecidos y cuatro desaparecidos en medio de las emergencias por lluvias y otros eventos",
-   "resumen": "El balance de Defensa Civil comprende hechos registrados entre el 21 y el 28 de diciembre. Tres personas continúan desaparecidas en Tipuani y una en Sorata, mientras el Gobierno mantiene operativos de rescate y asistencia en las regiones afectadas.",
-   "fecha": "2026-12-29T15:37:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/alina-fernandez-la-hija-de-fidel-castro-que-no-lleva-su-apellido-como-huyo-de-cuba-y-su-critica-al-regimen-desde-el-exilio-en-miami/",
-   "titulo": "Alina Fernández, la hija de Fidel Castro que no lleva su apellido: cómo huyó de Cuba y su crítica al régimen desde el exilio en Miami",
-   "resumen": "Su historia arranca antes del triunfo de la revolución cubana y tiene más capas de las que cualquiera imaginaría. A los 70 años, tomó posición pública tras los operativos militares estadounidenses en La Habana",
-   "fecha": "2026-12-29T15:36:36+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261229/chaco-paso-calor-extremo-deslizamientos-lluvias-intensas-que-persistiran",
-   "titulo": "El Chaco pasó de calor extremo a deslizamientos por lluvias intensas que persistirán esta semana",
-   "resumen": "El Chaco boliviano pasó de registrar temperaturas extremas que superaron los 44 °C la anterior semana a enfrentar lluvias intensas los últimos días de diciembre y los primeros días de enero. El Servicio Nacional de Meteorología e Hidrología (Semanhi) informó este martes que las precipitaciones podrían alcanzar los 50 milímetros, que representan riesgos para las actividades humanas y la infraestructura vial.",
-   "fecha": "2026-12-29T15:34:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/agua-continua-subiendo-nordeste-argentino-hay-25-puertos-nivel-evacuacion_1798558305",
-   "titulo": "El agua continúa subiendo en el nordeste argentino y hay 25 puertos en nivel de evacuación",
-   "resumen": "Las inundaciones asociadas al fenómeno climático de El Niño afectan a las provincias de Corrientes, Formosa, Entre Ríos, Chaco, Santa Fe y Misiones.",
-   "fecha": "2026-12-29T15:31:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/cobro-deuda-us-21-mil-desencadeno-doble-asesinato-plan-tres-mil_1798557937",
-   "titulo": "El cobro de una deuda de $us 21 mil desencadenó el doble asesinato en el Plan Tres Mil",
-   "resumen": "El autor del crimen era yerno y cuñado de las víctimas. La pareja del colombiano e hija del boliviano victimado, fue aprehendida por la Policía. El doble asesinato se registró en el Plan Tres Mil, la noche del lunes, 28 de diciembre",
-   "fecha": "2026-12-29T15:25:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ministro-blanco-no-hemos-tocado-gabinete-incremento-precio-gasolina_1798557696",
-   "titulo": "Ministro Blanco: \"No hemos tocado en gabinete el incremento en el precio en la gasolina\"",
-   "resumen": "El titular de Hidrocarburos manifestó que cualquier medida que se tome a una posible quita de la subvención de la gasolina será abordada con los sectores para que ninguno se vea perjudicado.",
-   "fecha": "2026-12-29T15:21:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/cuando-delito-vuelve-tendencia-donde-termina-libertad-expresion-que-rol-juega-educacion/202612291119151001183.html",
-   "titulo": "Cuando el delito se vuelve tendencia, ¿dónde termina la libertad de expresión y qué rol juega la educación?",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} En redes sociales, un contenido puede denunciar la violencia, pero también justificarla, celebrar al agresor o incitar a repetirla. Esa diferencia puede tener consecuencias jurídicas y plantea nuevos desafíos frente a la apología del delito y la formación en Derecho.",
-   "fecha": "2026-12-29T15:19:15+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/deportes/cristiano-ronaldo-rinde-kylian-mbappe-tuviera-velocidad-marcaria-2000-goles/202612291116271001181.html",
-   "titulo": "Cristiano Ronaldo se rinde ante Kylian Mbappé: “Si tuviera su velocidad, marcaría 2.000 goles”",
-   "resumen": "La 17ª edición de los Globe Soccer Awards dejó uno de los momentos más virales y emotivos del fútbol mundial en este cierre de año. Cristiano Ronaldo y Kylian Mbappé compartieron escenario por primera vez en una charla pública que combinó elogios...",
-   "fecha": "2026-12-29T15:16:27+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-aeropuerto-de-miami-advierte-de-posibles-interrupciones-en-los-viajes-al-caribe-tras-los-ataques-en-cuba/",
-   "titulo": "El aeropuerto de Miami advierte de posibles interrupciones en los viajes al Caribe tras los ataques en Cuba",
-   "resumen": "La terminal informó que vigila el impacto del cierre del espacio aéreo habanero sobre los itinerarios de vuelo, con retrasos en la entrega de equipaje y mayores esperas para reprogramar reservas de pasajeros afectados",
-   "fecha": "2026-12-29T15:12:25+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/innovacion-educativa/estudiantes-medicina-llevan-investigacion-nutricion-hidratacion-revista-cientifica/202612291103181001179.html",
-   "titulo": "Estudiantes de Medicina llevan su investigación sobre nutrición e hidratación a una revista científica",
-   "resumen": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'} p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 13.0px 'Helvetica Neue'; min-height: 15.0px} La investigación comprendió siete actividades durante siete semanas, con la participación de 20 estudiantes de segundo y tercer semestre de Medicina.",
-   "fecha": "2026-12-29T15:03:18+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://otrokanal.com/videos/hablemos-del-pais-repris-2/",
-   "titulo": "HABLEMOS DEL PAÍS (REPRÍS)",
-   "resumen": "Costos ocultos en Ascensión de Guarayos y San Andrés (REPRÍS) Otro Kanal - Emisión martes 29 de diciembre, 2026.",
-   "fecha": "2026-12-29T15:02:50+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/hija-y-hermana-de-las-victimas-de-doble-crimen-era-pareja-del-prestamista-gota-a-gota-que-los-asesino-HJ25797473",
-   "titulo": "Hija y hermana de las víctimas de doble crimen era pareja del prestamista “gota a gota” que los asesinó",
-   "resumen": "La mujer fue aprehendida. Su pareja, el colombiano Mauricio Velásquez, prestó $us 21.000 a los Fernández para la compra de un vehículo. El doble asesinato se...",
-   "fecha": "2026-12-29T14:56:58.423205+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-una-deuda-de-us-21000-derivo-en-el-asesinato-de-un-padre-y-su-hijo-se-aprehendio-a-tres-personas-KJ25796518",
-   "titulo": "Fiscalía: Una deuda de $us 21.000 derivó en el asesinato de un padre y su hijo; se aprehendió a tres personas",
-   "resumen": "El sospechoso del doble crimen es el ciudadano colombiano Diego Mauricio Velásquez Ruiz, quien fue abatido por la Policía en un cruce de fuego",
-   "fecha": "2026-12-29T14:56:58.423205+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/videos-captan-gritos-ruido-de-disparos-y-policias-armados-para-la-captura-del-colombiano-acusado-de-doble-crimen-AJ25796363",
-   "titulo": "Videos captan gritos, ruido de disparos y policías armados para la captura del colombiano acusado de doble crimen",
-   "resumen": "Un video muestra cómo policías armados rodean una casa y en otro se escucha los disparos en la movilización para la captura",
-   "fecha": "2026-12-29T14:56:58.423205+00:00",
-   "medio": "Unitel"
   }
  ]
 }
