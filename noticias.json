@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:49:50.975084+00:00",
+ "actualizado": "2026-12-30T18:57:01.876881+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/cainco-la-gente-hizo-su-parte-en-2026-en-2027-le-toca-demostrarlo-al-estado-GN25820897",
+   "titulo": "Cainco: “La gente hizo su parte en 2026, en 2027 le toca demostrarlo al Estado”",
+   "resumen": "Jean Pierre Antelo, presidente de Cainco, hizo un recuento sobre los hitos que se dieron en el año que cierra y planteó los desafíos que se vienen en 2027",
+   "fecha": "2026-12-30T18:57:01.876881+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/dijo-que-la-dejaria-por-una-hora-y-no-volvio-abandonan-a-una-nina-en-una-tienda-ON25821528",
+   "titulo": "“Dijo que la dejaría por una hora y no volvió”: Abandonan a una niña en una tienda",
+   "resumen": "La propietaria de una tienda, ubicada en la Villa Primero de Mayo, denunció que una niña fue abandonada por un hombre, que aseguró que volvería. La menor de ...",
+   "fecha": "2026-12-30T18:57:01.876881+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/policia-que-murio-baleado-es-velado-con-honores-por-sus-familiares-y-camaradas-CN25820662",
+   "titulo": "Policía que murió baleado es velado con honores por sus familiares y camaradas",
+   "resumen": "Familiares y allegados participan del velorio del suboficial Mayberg Gustavo Mora Navarro",
+   "fecha": "2026-12-30T18:57:01.876881+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/los-angeles-habilita-refugios-temporales-por-las-tormentas-donde-estaran-y-que-ayuda-ofreceran/",
+   "titulo": "Los Ángeles habilita refugios temporales por las tormentas: dónde estarán y qué ayuda ofrecerán",
+   "resumen": "Tres centros abrirán en North Hollywood, Sawtelle y Manchester Square, con 198 camas, 465 vales de motel y asistencia para trasladar a personas sin vivienda",
+   "fecha": "2026-12-30T18:22:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/capturan-brasil-sospechoso-asesinato-medico-trinidad-bolivia-pide-extradicion/202612301414221001248.html",
+   "titulo": "Capturan en Brasil al sospechoso del asesinato de un médico en Trinidad y Bolivia pide su extradición",
+   "resumen": "La Fiscalía informó que el sospechoso, vinculado también a otros hechos violentos en Beni, fue capturado a requerimiento de Bolivia, que ya solicitó su extradición para que responda ante la justicia.",
+   "fecha": "2026-12-30T18:14:22+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/defensa-civil-reporta-33036-familias-afectadas-damnificadas-31-municipios-cochabamba/202612301406331001246.html",
+   "titulo": "Defensa Civil reporta 33.036 familias afectadas y damnificadas en 31 municipios de Cochabamba",
+   "resumen": "El balance departamental con corte al 30 de diciembre registra 21.016 familias afectadas y 12.020 damnificadas por nevadas, heladas, sequía, incendios e inundaciones. 16 municipios cuentan con declaratoria municipal de desastre.",
+   "fecha": "2026-12-30T18:06:33+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/wydad-demanda-paniagua-complica-salida-futbol-marroqui_1798653095",
+   "titulo": "Wydad demanda a Paniagua y complica su salida del fútbol marroquí",
+   "resumen": "El club marroquí llevó el caso del futbolista boliviano ante el Tribunal de Disciplina de la Liga de Marruecos, argumentando que retuvo sus salarios por su presunta falta de compromiso en las prácticas. La defensa del jugador rechazó esa acusación.",
+   "fecha": "2026-12-30T17:51:35+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/six-flags-demolera-una-de-sus-montanas-rusas-mas-famosas-en-eeuu-el-permiso-ya-fue-aprobado/",
+   "titulo": "Six Flags demolerá una de sus montañas rusas más famosas en EEUU: el permiso ya fue aprobado",
+   "resumen": "La atracción cerró definitivamente en septiembre, después de casi dos décadas de funcionamiento y una serie de denuncias por presuntas lesiones cerebrales de pasajeros",
+   "fecha": "2026-12-30T17:51:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/presidente-rodrigo-paz-asistira-toma-posesion-lula-brasil_1798653063",
+   "titulo": "Presidente Rodrigo Paz asistirá a la toma de posesión de Lula en Brasil",
+   "resumen": "Lula asumirá en esa fecha su cuarto mandato presidencial en Brasilia, con la sesión solemne en el Congreso Nacional y actividades protocolares en el Palacio de Planalto y el Palacio Itamaraty",
+   "fecha": "2026-12-30T17:51:03+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/pido-justicia-para-mi-hermano-familia-del-suboficial-mora-exige-esclarecer-su-muerte-tras-operativo-en-el-plan-tres-mil-FN25820555",
    "titulo": "“Pido justicia para mi hermano”: familia del suboficial Mora exige esclarecer su muerte tras operativo en el Plan Tres Mil",
@@ -41,6 +104,13 @@
    "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
    "fecha": "2026-12-30T17:49:50.975084+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/moneda-bolivia-fue-deprecio-mundo-2026-revela-economia-pais_1798651854",
+   "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+   "resumen": "La moneda boliviana perdió el 41,53% de su valor frente al dólar en los primeros once meses de 2026, según datos de Bloomberg, que la situó en noviembre como la que más se depreció del mundo este año.",
+   "fecha": "2026-12-30T17:30:54+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/jefe-ia-meta-disculpa-llamar-retrasados-humanos_1798651706",
@@ -3443,76 +3513,6 @@
    "resumen": "“Lo que la población está sufriendo es el ejercicio de la violencia” entre grupos delictivos, lamentó el vocero presidencial, horas después de un nuevo ataqu...",
    "fecha": "2026-12-29T13:02:02.893419+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/tilcayo-el-gato-boliviano-figura-entre-los-descubrimientos-cientificos-mas-importantes-de-2026-FJ25795347",
-   "titulo": "Tilcayo, el ‘gato boliviano’, figura entre los descubrimientos científicos más importantes de 2026",
-   "resumen": "Tilcayo, una nueva especie de felino silvestre descubierta en los Yungas de La Paz, fue destacado por BBC News Mundo entre los seis mayores descubrimientos c...",
-   "fecha": "2026-12-29T13:02:02.893419+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tarija-declara-desastre-departamental-ante-el-impacto-de-eventos-climaticos-HJ25795121",
-   "titulo": "Tarija declara desastre departamental ante el impacto de eventos climáticos",
-   "resumen": "Las autoridades remiten los informes municipales al Viceministerio de Defensa Civil para gestionar ayuda del Gobierno central, mientras anuncian la habilitac...",
-   "fecha": "2026-12-29T13:02:02.893419+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/detienen-en-cuba-a-lider-opositor-tras-ataques-de-eeuu-NJ25794696",
-   "titulo": "Detienen en Cuba a líder opositor tras ataques de EEUU",
-   "resumen": "Cuesta, de 63 años, fue detenido por agentes de la seguridad del Estado en su domicilio en Alamar, en Cuba",
-   "fecha": "2026-12-29T13:02:02.893419+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/incendio-en-hawai-el-fuego-arraso-57-hectareas-en-kailua-kona-y-amplian-las-evacuaciones-por-el-cambio-de-vientos/",
-   "titulo": "Incendio en Hawái: el fuego arrasó 57 hectáreas en Kailua-Kona y amplían las evacuaciones por el cambio de vientos",
-   "resumen": "Las llamas consumieron 140 acres en Big Island. Bomberos y helicópteros combaten el siniestro con refugios abiertos; en paralelo, habilitaron refugios y el alcalde Kimo Alameda anticipó que solicitará apoyo de la Guardia Nacional",
-   "fecha": "2026-12-29T13:02:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/carlos-lampe-cuenta-pendiente-jugar-clasico-cruceno_1798549270",
-   "titulo": "Carlos Lampe y una cuenta pendiente: jugar el clásico cruceño",
-   "resumen": "El arquero de Bolívar y de la selección boliviana confesó, en una entrevista exclusiva con DIEZ, que durante su juventud soñaba con disputar el duelo entre Oriente Petrolero y Blooming. Aunque su carrera tomó otro rumbo, no descarta la posibilidad de regresar a Santa Cruz en los últimos años de su trayectoria.",
-   "fecha": "2026-12-29T13:01:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/jesus-maraude-mejor-sub-23-bolivia-cuarto-latinoamerica_1798549144",
-   "titulo": "Jesús Maraude, el mejor Sub-23 de Bolivia y cuarto de Latinoamérica",
-   "resumen": "El joven delantero de Always Ready, de apenas 18 años, aparece entre los futbolistas Sub-23 más destacados de la región, según el ranking del portal estadístico SofaScore. Sus números durante la temporada respaldan su proyección.",
-   "fecha": "2026-12-29T12:59:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-viaja-cumbre-trump-ataque-cuba-cita-tendra-ausencias/202612290858291001171.html",
-   "titulo": "Paz viaja a la cumbre de Trump tras el ataque a Cuba; la cita tendrá ausencias",
-   "resumen": "Rodrigo Paz figura entre los cinco mandatarios que confirmaron su asistencia al encuentro convocado por Trump en Florida, mientras otros líderes invitados estarán ausentes.",
-   "fecha": "2026-12-29T12:58:29+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261229/paz-pide-dialogo-tres-expresidentes-condenan-agresion-eeuu-cuba",
-   "titulo": "Paz pide diálogo y tres expresidentes condenan la agresión de EEUU a Cuba",
-   "resumen": "El presidente del Estado, Rodrigo Paz, abogó por el diálogo y reafirmó su compromiso - y del país, según dijo- con “la paz, la libertad y la democracia”, tras el ataque de Estados Unidos (EEUU) a una presunta instalación militar de Cuba. “Bolivia reafirma su compromiso con la paz, la libertad y la democracia en las Américas ante los recientes acontecimientos en Cuba”, señaló. El Jefe de Estado añadió que “los principios de la libertad y la paz…",
-   "fecha": "2026-12-29T12:57:41+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261229/criticas-internacionales-ataques-eeuu-cuba-llamado-desescalada",
-   "titulo": "Críticas internacionales a los ataques de EEUU a Cuba y llamado a la desescalada",
-   "resumen": "Los ataques estadounidense contra instalaciones militares en La Habana la pasada madrugada ha provocado reacciones en todo el mundo. Aquí un resumen de las principales. Alemania El Gobierno alemán no “dispone hasta ahora de elementos suficientes” que puedan justificar el ataque estadounidense contra Cuba en virtud del derecho internacional, declaró tras los ataques llevados a cabo por el ejército estadounidense contra instalaciones militares y…",
-   "fecha": "2026-12-29T12:55:27+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/tension-ataque-cuba-precedentes_1798548904",
-   "titulo": "Tensión: un ataque a Cuba sin precedentes",
-   "resumen": "Dato. EEUU lanzó su mayor ataque contra Cuba en 65 años. Desde 2024, el reclamo de La Habana contra el bloqueo perdió votos en la ONU",
-   "fecha": "2026-12-29T12:55:04+00:00",
-   "medio": "El Deber"
   }
  ]
 }
