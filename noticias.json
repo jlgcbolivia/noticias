@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T05:57:52.530571+00:00",
+ "actualizado": "2026-12-30T07:13:54.084564+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
+   "titulo": "EN VIVO: El Departamento de Estado instó a los estadounidenses en Cuba a permanecer en sus casas en medio de la tensión con La Habana",
+   "resumen": "La advertencia señala que la situación de seguridad es compleja y puede modificarse con rapidez. También indica que la Administración Federal de Aviación (FAA) emitió un nuevo aviso a los aviadores que restringe de forma temporal el sobrevuelo del espacio aéreo cubano por aeronaves estadounidenses",
+   "fecha": "2026-12-30T07:08:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/trump-y-los-paises-del-escudo-de-las-americas-instaron-al-regimen-cubano-a-no-escalar-la-violencia-contra-su-propio-pueblo/",
+   "titulo": "Trump y los países del Escudo de las Américas instaron al régimen cubano a no “escalar la violencia” contra su propio pueblo",
+   "resumen": "“Apoyamos a la población cubana en sus aspiraciones de libertad”, afirma el comunicado conjunto que el mandatario estadounidense firmó junto a los líderes de la coalición. El documento también respalda “las preocupaciones de seguridad expresadas por EEUU en relación con el desarrollo de capacidades de drones y misiles en Cuba”",
+   "fecha": "2026-12-30T06:59:02+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/rubio-aseguro-que-eeuu-no-busca-dominar-cuba-y-afirmo-que-el-pueblo-merece-determinar-quien-lo-gobierna-y-el-rumbo-de-su-pais/",
+   "titulo": "Marco Rubio afirmó que EEUU no busca dominar Cuba y sostuvo que la democracia es el objetivo final de Washington para la isla",
+   "resumen": "“No queremos dominio. No queremos dominación. Ni siquiera buscamos interferir”, afirmó el canciller estadounidense. Luego agregó que los cubanos merecen “la capacidad de determinar quién los gobierna y el rumbo que puede tomar su país”",
+   "fecha": "2026-12-30T06:18:30+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://oxigeno.bo/la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial/?utm_source=rss&utm_medium=rss&utm_campaign=la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial",
    "titulo": "La plata baja 31% desde septiembre en la cotización oficial",
@@ -3492,27 +3513,6 @@
    "resumen": "El documento, firmado por Spencer, su exesposa y el abogado de la víctima, Carmelo Torrico, incluye un acuerdo conciliatorio en el que ambas partes manifiestan su voluntad de alcanzar una convivencia pacífica",
    "fecha": "2026-12-28T20:29:21+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-transfieren-bs-900-000-irupana-atender-240-familias-damnificadas_1798489440",
-   "titulo": "La Paz: transfieren Bs 900.000 a Irupana para atender a 240 familias damnificadas",
-   "resumen": "Además, el gobernador paceño dispuso la entrega de paquetes alimenticios con fideo, arroz y frijol, entre otros productos, destinados a cerca de 240 familias damnificadas",
-   "fecha": "2026-12-28T20:24:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/sedes-tarija-aclara-cuatro-personas-murieron-golpe-calor-cinco-deshidratacion_1798489368",
-   "titulo": "Sedes Tarija aclara que cuatro personas murieron por golpe de calor y cinco por deshidratación",
-   "resumen": "El cuadro estadístico del SEDES menciona dos mujeres de 94 y 88 años, y un adulto mayor de 94 años fallecieron en Villa Montes. Mientras la cuarta persona es una mujer, de 71 años, registrada en Bermejo.",
-   "fecha": "2026-12-28T20:22:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://abi.bo/pro-bolivia-y-porongo-avanzan-en-el-emplazamiento-de-una-procesadora-de-achachairu/",
-   "titulo": "Pro-Bolivia y Porongo avanzan en el emplazamiento de una procesadora de achachairú",
-   "resumen": "Santa Cruz, 28 de diciembre de 2026 (ABI). – Con una inversión superior a los Bs 2,3 millones, Pro-Bolivia y el Gobierno Autónomo Municipal de Porongo avanzan en la consolidación del proyecto de equipamiento para la planta procesadora de cítricos y pulpa de achachairú. El proyecto apunta a transformar la producción frutícola de la zona […] La entrada Pro-Bolivia y Porongo avanzan en el emplazamiento de una procesadora de achachairú se publicó…",
-   "fecha": "2026-12-28T20:21:17+00:00",
-   "medio": "ABI"
   }
  ]
 }
