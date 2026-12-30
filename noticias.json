@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T10:52:33.210344+00:00",
+ "actualizado": "2026-12-30T11:47:42.494315+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/inundaciones-en-tipuani-dejan-viviendas-bajo-el-agua-y-comunidades-sin-acceso-a-alimentos-ni-combustible-LO25814528",
+   "titulo": "Inundaciones en Tipuani dejan viviendas bajo el agua y comunidades sin acceso a alimentos ni combustible",
+   "resumen": "El desborde del río y las intensas lluvias en el norte de La Paz provocaron inundaciones, filtraciones y arrastre de material en Tipuani, donde las familias ...",
+   "fecha": "2026-12-30T11:47:42.494315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/hay-surtidores-sin-gasolina-y-otras-con-filas-a-poco-mas-de-24-horas-del-inicio-del-nuevo-ano-FO25814670",
+   "titulo": "Hay surtidores sin gasolina y otras con filas a poco más de 24 horas del inicio del nuevo año",
+   "resumen": "En Santa Cruz los conductores reclaman que no pueden cargar con regularidad gasolina porque el suministro no es normal. En La Paz hay filas, pero de solo alg...",
+   "fecha": "2026-12-30T11:47:42.494315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/salud/hospitales-de-segundo-nivel-de-cochabamba-en-emergencia-por-falta-de-personal-en-uti-LO25814924",
+   "titulo": "Hospitales de segundo nivel de Cochabamba en emergencia por falta de personal en UTI",
+   "resumen": "Personal municipal no renovó el contrato de gran parte del personal de salud ante la falta de recursos, lo que provocó que se suspenda la atención en algunas...",
+   "fecha": "2026-12-30T11:47:42.494315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/toma-previsiones-como-estara-el-clima-para-recibir-el-ano-nuevo-2027-LO25814816",
+   "titulo": "Toma previsiones: ¿Cómo estará el clima para recibir el Año Nuevo 2027?",
+   "resumen": "El Senamhi pronostica una temperatura máxima de 29 grados y se recomienda a la población tomar previsiones ante las condiciones climáticas",
+   "fecha": "2026-12-30T11:47:42.494315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-dice-que-eeuu-mantiene-conversaciones-extremadamente-buenas-con-cuba-HO25814982",
+   "titulo": "Trump dice que EEUU mantiene “conversaciones extremadamente buenas” con Cuba",
+   "resumen": "“El secretario Rubio ha sido enviado para transmitir nuestras condiciones y ha estado hablando con ellos a diario, a todas horas”, agregó Donald Trump",
+   "fecha": "2026-12-30T11:47:42.494315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-hacker-robo-codigo-fuente-de-gemini-en-navidad-y-google-tardo-dias-en-revelarlo-lo-que-se-llevo-y-lo-que-aun-se-desconoce/",
+   "titulo": "Un hacker robó código fuente de Gemini en Navidad y Google tardó días en revelarlo: lo que se llevó y lo que aún se desconoce",
+   "resumen": "Heather Adkins y Chris Betz, los máximos responsables de seguridad de la compañía, confirmaron que las fuerzas del orden ya investigan el caso",
+   "fecha": "2026-12-30T11:44:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/15-mejores-bachilleres-cada-colegio-tienen-ingreso-directo-uagrm_1798630855",
+   "titulo": "Los 15 mejores bachilleres de cada colegio tienen ingreso directo a la Uagrm",
+   "resumen": "La universidad pública cruceña amplió los cupos para estudiantes destacados, con el fin de premiar la excelencia académica. Plazo de registro es hasta el 21 de enero",
+   "fecha": "2026-12-30T11:41:01+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/murio-barry-cutler-el-actor-de-days-of-our-lives-y-seinfeld-a-los-79-anos/",
+   "titulo": "Murió Barry Cutler, el actor de \"Days of Our Lives\" y \"Seinfeld\", a los 79 años",
+   "resumen": "El actor falleció el 22 de diciembre en Palm Springs a causa de una sepsis tras el tratamiento de un cálculo biliar, con una carrera que abarcó décadas en televisión, cine y teatro",
+   "fecha": "2026-12-30T11:20:14+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/the-new-york-times/2026/12/29/bill-gates-ha-donado-al-menos-10-millardos-de-dolares-a-una-nueva-organizacion/",
+   "titulo": "Bill Gates donó al menos USD 10.000 millones a una nueva organización con influencia global",
+   "resumen": "La entidad sin fines de lucro recibió acciones de empresas cotizadas no identificadas durante 2025, según una declaración fiscal, y busca reducir la desigualdad en el mundo",
+   "fecha": "2026-12-30T11:13:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-basquetbolista-de-la-nba-terance-mann-transfirio-usd-120000-a-un-joven-vinculado-a-una-investigacion-por-presunta-estafa/",
+   "titulo": "El basquetbolista de la NBA Terance Mann transfirió USD 120.000 a un joven vinculado a una investigación por presunta estafa",
+   "resumen": "El FBI busca potenciales víctimas de The Vent Motion LLC, mientras la muerte de Mohamed Coulibaly en una piscina de Nueva Jersey sigue bajo investigación",
+   "fecha": "2026-12-30T11:12:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/vientos-de-mas-de-100-kmh-derribaron-vagones-de-un-tren-de-carga-desde-un-puente-en-el-norte-de-california/",
+   "titulo": "Vientos de más de 100 km/h derribaron vagones de un tren de carga desde un puente en el norte de California",
+   "resumen": "El incidente ocurrió en el condado de Siskiyou horas antes de que un río atmosférico amenace la región con ráfagas aún más intensas",
+   "fecha": "2026-12-30T11:10:45+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/tras-video-del-policia-herido-colegio-medico-rechaza-despidos-en-el-san-juan-de-dios-y-exige-investigacion-imparcial-IO25814387",
    "titulo": "Tras video del policía herido, Colegio Médico rechaza despidos en el San Juan de Dios y exige investigación imparcial",
@@ -83,6 +160,13 @@
    "resumen": "",
    "fecha": "2026-12-30T10:10:23+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/cuba-opositor-boris-gonzalez-denuncia-detencion-opositores-complicidad-izquierda-latinoamericana_1798625061",
+   "titulo": "Cuba: el opositor Boris González denuncia detención de opositores y complicidad de la izquierda latinoamericana",
+   "resumen": "Boris González Arenas (La Habana, 1976) es un periodista independiente, historiador, cineasta y opositor político cubano. En entrevista telefónica con RFI, relató el martes el ambiente que se vive en Cuba tras el ataque estadounidense el lunes contra un astillero de la isla.",
+   "fecha": "2026-12-30T10:04:21+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/cultura/cinemateca-abrira-2027-ciclo-dedicado-cineasta-paolo-agazzi/202612300603241001219.html",
@@ -3429,90 +3513,6 @@
    "resumen": "Los cubanos amanecieron este lunes con la noticia de que aviones militares de Estados Unidos atacaron en la madrugada una instalación del sistema empresarial de las Fuerzas Armadas en el puerto de La Habana",
    "fecha": "2026-12-28T22:18:25+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/exinvestigadores-de-openai-y-anthropic-declararon-que-las-empresas-redujeron-controles-de-seguridad-de-sus-modelos/",
-   "titulo": "Exinvestigadores de OpenAI y Anthropic declararon que las empresas redujeron controles de seguridad de sus modelos",
-   "resumen": "Acusaciones aparecen en documentos judiciales presentados por cuatro estados, mientras ambas compañías niegan haber omitido evaluaciones previas a nuevos lanzamientos tecnológicos",
-   "fecha": "2026-12-28T22:17:07+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/colapso-ueno-bank-desata-crisis-politica-paraguay_1798496156",
-   "titulo": "Colapso del Ueno Bank desata crisis política en Paraguay",
-   "resumen": "Los créditos vinculados que tenía la entidad bancaria terminaron con la destitución del presidente Santiago Peña",
-   "fecha": "2026-12-28T22:15:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-senamhi-advierte-alerta-naranja-vientos-moderados-fuertes_1798495359",
-   "titulo": "Santa Cruz: Senamhi advierte alerta naranja por vientos entre moderados a fuertes",
-   "resumen": "La alerta meteorológica rige para este martes, 29 y el miércoles, 30 de diciembre",
-   "fecha": "2026-12-28T22:02:39+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/acribillan-joven-dentro-vivienda-tropico-cochabamba_1798495300",
-   "titulo": "Acribillan a un joven dentro de su vivienda en el Trópico de Cochabamba",
-   "resumen": "De acuerdo con los datos preliminares, el hombre presentaba impactos de bala en la cabeza y el cuello. El hecho fue reportado a la Policía el pasado 26 de diciembre",
-   "fecha": "2026-12-28T22:01:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/se-reactivan-filas-en-surtidores-por-gasolina-ypfb-advierte-sobredemanda-inusual-GI25783072",
-   "titulo": "Se reactivan filas en surtidores por gasolina; YPFB advierte “sobredemanda inusual”",
-   "resumen": "Desde la petrolera estatal advierten dos factores: la especulación que se da en redes sociales en torno a un supuesto incremento del precio y el incremento d...",
-   "fecha": "2026-12-28T21:46:54.953415+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/camiri-acompana-a-su-ultima-morada-a-la-mama-y-sus-tres-hijos-que-fallecieron-sepultados-por-lodo-y-escombros-LI25782876",
-   "titulo": "Camiri acompaña a su última morada a la mamá y sus tres hijos que fallecieron sepultados por lodo y escombros",
-   "resumen": "Hay dolor en Camiri por la forma en que murieron una joven mamá y sus tres hijos. El papá, que trabajaba en Cochabamba, evitó el contacto con la prensa, impa...",
-   "fecha": "2026-12-28T21:46:54.953415+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/comarapa-alcalde-estima-mas-de-200-hectareas-de-cultivos-agricolas-perdidas-CI25780121",
-   "titulo": "Comarapa: Alcalde estima más de 200 hectáreas de cultivos agrícolas perdidas",
-   "resumen": "El municipio cruceño de Comarapa es uno de los más afectados por las lluvias e inundaciones de los últimos días en Santa Cruz.”Después del año 2003 nos tocó ...",
-   "fecha": "2026-12-28T21:46:54.953415+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/presidentes-de-chile-peru-paraguay-colombia-y-ecuador-declinan-asistencia-al-escudo-de-las-americas-NI25782807",
-   "titulo": "Presidentes de Chile, Perú, Paraguay, Colombia y Ecuador declinan asistencia al Escudo de las Américas",
-   "resumen": "Uno de los últimos presidentes en declinar la invitación fue el de Chile, José Antonio Kast",
-   "fecha": "2026-12-28T21:46:54.953415+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/tras-operacion-militar-de-eeuu-en-cuba-boa-dice-que-tuvo-que-reprogramar-un-vuelo-miami-santa-cruz-DI25783462",
-   "titulo": "Tras operación militar de EEUU en Cuba, BoA dice que tuvo que reprogramar un vuelo Miami-Santa Cruz",
-   "resumen": "El Ejército estadounidense bombardeó de madrugada este lunes instalaciones militares y navales en La Habana",
-   "fecha": "2026-12-28T21:46:54.953415+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tragedia-en-camiri-gobernacion-cubre-gastos-funebres-de-maria-fernanda-y-sus-tres-hijos-JH25779451",
-   "titulo": "Tragedia en Camiri: Gobernación cubre gastos fúnebres de María Fernanda y sus tres hijos",
-   "resumen": "María Fernanda Delgado y sus tres hijos perdieron la vida el fin de semana tras un deslizamiento registrado en el municipio chaqueño. Desde la Gobernación ap...",
-   "fecha": "2026-12-28T21:46:54.953415+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ypfb-asegura-suministro-regular-pese-filas-reporta-sobredemanda-inusual-gasolina_1798493867",
-   "titulo": "YPFB asegura suministro regular pese a las filas y reporta sobredemanda \"inusual\" de gasolina",
-   "resumen": "Un recorrido realizado por EL DEBER constató que no se está comercializando el carburante en algunas estaciones de servicios",
-   "fecha": "2026-12-28T21:37:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/jueces-fiscales-policias-mas-denunciados-defensoria",
-   "titulo": "Jueces, fiscales y policías, los más denunciados en la Defensoría",
-   "resumen": "El Órgano Judicial, el Ministerio Público y la Policía Boliviana encabezan la lista de instituciones con más denuncias interpuestas en su contra en la Defensoría del Pueblo, durante 2026, según el informe preliminar de cierre de gestión presentado por el defensor Pedro Callisaya. \"El Órgano Judicial, el Ministerio Público, la Policía Boliviana y el Régimen Penitenciario son las instituciones más denunciadas\" este año que termina, afirmó…",
-   "fecha": "2026-12-28T21:36:31+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
