@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T09:54:24.592831+00:00",
+ "actualizado": "2026-12-30T10:52:33.210344+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tras-video-del-policia-herido-colegio-medico-rechaza-despidos-en-el-san-juan-de-dios-y-exige-investigacion-imparcial-IO25814387",
+   "titulo": "Tras video del policía herido, Colegio Médico rechaza despidos en el San Juan de Dios y exige investigación imparcial",
+   "resumen": "La entidad expresó sus condolencias por la muerte del suboficial Mora, pero advirtió que ninguna responsabilidad puede establecerse por presión mediática y p...",
+   "fecha": "2026-12-30T10:52:33.210344+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/por-indolentes-velasco-dice-que-desvincularon-al-personal-que-no-atendio-a-policia-baleado-BP25807035",
+   "titulo": "“Por indolentes”, Velasco dice que desvincularon al personal que no atendió a policía baleado",
+   "resumen": "“Todas las personas involucradas en el lamentable episodio de anoche, en el que un policía no recibió atención en el Hospital San Juan de Dios, ya fueron des...",
+   "fecha": "2026-12-30T10:52:33.210344+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/el-asesinato-de-un-policia-a-manos-de-un-prestamista-enluta-a-una-familia-con-cuatro-hijos-entre-ellos-un-par-de-gemelos-BP25805958",
+   "titulo": "El asesinato de un policía a manos de un prestamista enluta a una familia con cuatro hijos, entre ellos un par de gemelos",
+   "resumen": "Hace un mes, el suboficial segundo Mayberg Gustavo Mora Navarro, cumplía 44 años. La mitad de su vida fue dedicada a la institución verde olivo donde lo recu...",
+   "fecha": "2026-12-30T10:52:33.210344+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/el-papa-llama-a-un-dialogo-constructivo-entre-eeuu-y-cuba-y-evitar-la-violencia-LO25814359",
+   "titulo": "El papa llama a un “diálogo constructivo” entre EEUU y Cuba y evitar la violencia",
+   "resumen": "El papa León XIV condenó “todas las formas de violencia” y pidió que se respete “la soberanía nacional”",
+   "fecha": "2026-12-30T10:52:33.210344+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/jacobo-bucaram-hijo-del-expresidente-de-ecuador-abdala-bucaram-seria-extraditado-en-enero-a-nueva-york-por-narcotrafico/",
+   "titulo": "Jacobo Bucaram, hijo del expresidente de Ecuador Abdalá Bucaram, sería extraditado a Nueva York en enero por narcotráfico",
+   "resumen": "La fiscalía federal estadounidense le imputa tres cargos graves: conspiración para importar estupefacientes, posesión de ametralladoras y asociación ilícita, delitos que pueden acarrear cadena perpetua",
+   "fecha": "2026-12-30T10:48:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-video-del-momento-en-que-dos-aviones-de-combate-f-16-de-taiwan-se-incendian-tras-chocar-en-el-aeropuerto-de-tucson/",
+   "titulo": "El video del momento en que dos aviones de combate F-16 de Taiwán se incendian tras chocar en el aeropuerto de Tucson",
+   "resumen": "La colisión ocurrió durante ejercicios de entrenamiento militar en la base de la Guardia Nacional de Arizona; la Administración Federal de Aviación (FAA) ya investiga las causas del incidente",
+   "fecha": "2026-12-30T10:26:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2026/12/gobierno-garantiza-seguridad-alimentaria-pese-a-los-efectos-de-el-nino/",
+   "titulo": "Gobierno garantiza seguridad alimentaria pese a los efectos de El Niño",
+   "resumen": "",
+   "fecha": "2026-12-30T10:23:57+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/trabajo-amplia-por-60-dias-el-plazo-para-declarar-adecuacion-salarial/",
+   "titulo": "Trabajo amplía por 60 días el plazo para declarar adecuación salarial",
+   "resumen": "",
+   "fecha": "2026-12-30T10:22:24+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/el-gobierno-aclara-que-no-ha-anunciado-ni-dispuesto-ningun-incremento-en-el-precio-de-la-gasolina/",
+   "titulo": "El Gobierno aclara que «no ha anunciado ni dispuesto ningún incremento en el precio de la gasolina»",
+   "resumen": "",
+   "fecha": "2026-12-30T10:15:21+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/el-ano-mas-duro-rodrigo-paz-entre-la-estabilidad-y-la-desconfianza/",
+   "titulo": "El año más duro: Rodrigo Paz entre la estabilidad y la desconfianza",
+   "resumen": "",
+   "fecha": "2026-12-30T10:10:23+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cultura/cinemateca-abrira-2027-ciclo-dedicado-cineasta-paolo-agazzi/202612300603241001219.html",
+   "titulo": "La Cinemateca abrirá 2027 con un ciclo dedicado al cineasta Paolo Agazzi",
+   "resumen": "La Cinemateca Boliviana abrirá su programación de 2027 con ocho películas del cineasta Paolo Agazzi, del 3 al 6 de enero.",
+   "fecha": "2026-12-30T10:03:24+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://oxigeno.bo/la-zanahoria-sube-150-en-un-ano-en-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=la-zanahoria-sube-150-en-un-ano-en-santa-cruz",
    "titulo": "La zanahoria sube 150% en un año en Santa Cruz",
@@ -90,6 +167,13 @@
    "resumen": "Las aerolíneas podrán recuperar sus operaciones en buena parte del espacio aéreo cubano, aunque deberán evitar sectores próximos a Santiago de Cuba y la bahía de Guantánamo",
    "fecha": "2026-12-30T03:26:15+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/bolivia-registra-promedio-40-siniestros-transito-dia/202612292313341001217.html",
+   "titulo": "El eje central concentra casi el 92% de los siniestros de tránsito en Bolivia",
+   "resumen": "Santa Cruz, La Paz y Cochabamba acumulan 18.544 de los 20.175 casos registrados en el país. Los accidentes dejaron 24.922 personas afectadas y casi la mitad tiene entre 21 y 40 años.",
+   "fecha": "2026-12-30T03:13:34+00:00",
+   "medio": "Opinión"
   },
   {
    "url": "https://eju.tv/2026/12/gobierno-prepara-ayuda-para-el-sector-agropecuario-golpeado-por-lluvias-y-sequia/",
@@ -3429,90 +3513,6 @@
    "resumen": "El Órgano Judicial, el Ministerio Público y la Policía Boliviana encabezan la lista de instituciones con más denuncias interpuestas en su contra en la Defensoría del Pueblo, durante 2026, según el informe preliminar de cierre de gestión presentado por el defensor Pedro Callisaya. \"El Órgano Judicial, el Ministerio Público, la Policía Boliviana y el Régimen Penitenciario son las instituciones más denunciadas\" este año que termina, afirmó…",
    "fecha": "2026-12-28T21:36:31+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/despues-tragedia-camiri-aun-hay-amenaza-nuevos-desbordes-deslizamientos_1798493647",
-   "titulo": "Después de la tragedia en Camiri, aún hay amenaza de nuevos desbordes y deslizamientos",
-   "resumen": "Autoridades de Camiri trabajan en la evacuación y reubicación de las familias vecinas a la vivienda que se derrumbó. Instaron a los dragueros y personas que viven cerca a las riberas de los ríos, salir y trasladar sus pertenencias a otro lugar",
-   "fecha": "2026-12-28T21:34:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/beni/riberalta-investigan-asesinato-joven-arma-blanca_1798493374",
-   "titulo": "Riberalta: investigan asesinato de un joven con arma blanca",
-   "resumen": "Dos personas son investigadas por este hecho tipificado como asesinato. La Fiscalía toma declaración de los testigos y busca esclarecer las circunstancias del crimen",
-   "fecha": "2026-12-28T21:29:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/la-sip-advierte-riesgo-de-censura-en-bolivia-tras-resoluci%C3%B3n-constitucional-contra-tres",
-   "titulo": "La SIP advierte riesgo de censura en Bolivia tras resolución constitucional contra tres medios",
-   "resumen": "La Sociedad Interamericana de Prensa (SIP) advirtió sobre los riesgos de censura en Bolivia que plantea el fallo judicial contra Agencia de Noticias Fides (ANF), Correo del Sur y Brújula Digital, al considerar que las restricciones impuestas pueden inhibir el trabajo periodístico y limitar la difusión de información de interés público. \"Este tipo de decisiones puede exceder los límites de una controversia sobre derechos individuales y…",
-   "fecha": "2026-12-28T21:28:09+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261228/anh-supervisa-reparacion-del-gasoducto-carrasco-cochabamba-sillar",
-   "titulo": "ANH supervisa la reparación del gasoducto Carrasco-Cochabamba en El Sillar",
-   "resumen": "La Agencia Nacional de Hidrocarburos (ANH), informó a través de sus redes sociales que, en su calidad de Ente Regulador, realiza el seguimiento a las labores ejecutadas por YPFB Transporte S.A., con el propósito de verificar las condiciones para la normalización operativa del gasoducto Carrasco- Cochabamba en el sector de El Sillar, Barros Negros. YPFB Transporte S.A.",
-   "fecha": "2026-12-28T21:21:44+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/consejo-seguridad-onu-celebrara-este-martes-sesion-ataques-eeuu-cuba_1798492889",
-   "titulo": "Consejo de Seguridad de ONU celebrará este martes una sesión sobre ataques de EEUU a Cuba",
-   "resumen": "El órgano de paz de Naciones Unidas se reunirá después de que Washington lanzara un ataque contra instalaciones militares en el puerto de La Habana donde, según el presidente Donald Trump, Cuba albergaba un programa secreto de armamento de drones aéreos, misiles y drones submarinos",
-   "fecha": "2026-12-28T21:21:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/felcc-la-paz-atendi%C3%B3-11-casos-de-muerte-en-el-fin-de-semana-tras-navidad",
-   "titulo": "FELCC-La Paz atendió 11 casos de muerte en el fin de semana tras Navidad",
-   "resumen": "La División Homicidios de la Fuerza Especial de Lucha Contra el Crimen (FELCC) de La Paz atendió 11 casos durante el fin de semana posterior a Navidad. El jefe de esta unidad policial, coronel René Tambo, explicó que entre las causas de los decesos se encuentran enfermedades patológicas, el consumo excesivo de bebidas alcohólicas y hechos relacionados con personas de la tercera edad.",
-   "fecha": "2026-12-28T21:16:33+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/diaz-canel-dialogo-ataque-totalmente-falso-no-dialogamos-presion_1798492587",
-   "titulo": "Díaz-Canel sobre diálogo tras ataque: \"Es totalmente falso. No dialogamos bajo presión\"",
-   "resumen": "Aseguró que \"históricamente Cuba ha demostrado la disposición a un entendimiento con Estados Unidos sobre la base de respeto mutuo y la no injerencia en los asuntos internos\" de ese país, ni de \"ninguna nación del mundo\"",
-   "fecha": "2026-12-28T21:16:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/miles-cubanos-marchan-frente-embajada-ee-uu-diaz-canel-vestido-militar_1798492437",
-   "titulo": "Miles de cubanos marchan frente a la Embajada de EE.UU. con Díaz-Canel vestido de militar",
-   "resumen": "El recorrido de la protesta, que se inició tras un discurso en el que Díaz-Canel prometió que \"ninguna acción extranjera desembocará en concesiones por parte de Cuba\", discurrió desde la Tribuna Antiimperialista, avanzando por el Malecón -al lado de la sede diplomática estadounidense- hasta el barrio del Vedado",
-   "fecha": "2026-12-28T21:13:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-defendera-detencion-jhonny-fernandez-audiencia-apelacion_1798491986",
-   "titulo": "Alcaldía defenderá la detención de Jhonny Fernández en audiencia de apelación",
-   "resumen": "El proceso investiga el presunto manejo irregular de Bs 190 millones provenientes de créditos municipales, destinados a 17 proyectos de infraestructura, algunos de los cuales no habrían sido ejecutados",
-   "fecha": "2026-12-28T21:06:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261228/que-eeuu-ataco-cuba-ahora-otras-3-preguntas-clave",
-   "titulo": "Por qué EEUU atacó a Cuba ahora y otras 3 preguntas clave",
-   "resumen": "Casi un año después de la sorpresiva y hasta entonces inédita operación militar contra Venezuela, Estados Unidos ha lanzado una serie de ataques contra Cuba. El presidente Donald Trump ha asegurado que, a primera hora de este lunes, su ejército llevó a cabo un \"ataque de precisión\" contra la isla caribeña, en el que fueron destruidos una instalación militar y un astillero naval situados en el puerto de La Habana. El secretario de Defensa, Pete…",
-   "fecha": "2026-12-28T21:03:49+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/dicen-expertos-drones-cuba-trump-considera-amenaza-cual-capacidad-militar-isla_1798491745",
-   "titulo": "Qué dicen los expertos sobre los drones de Cuba que Trump considera una amenaza (y cuál es la capacidad militar de la isla)",
-   "resumen": "Drones aéreos, misiles y sistemas de ataque submarinos no tripulados. Según el presidente Donald Trump, Cuba había desarrollado y adquirido en secreto estas armas, lo que constituía una amenaza directa para la seguridad nacional de Estados Unidos.",
-   "fecha": "2026-12-28T21:02:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/argentina-otorga-incentivos-proyecto-nuevo-oleoducto-vaca-muerta_1798491561",
-   "titulo": "Argentina otorga incentivos a proyecto de nuevo oleoducto desde Vaca Muerta",
-   "resumen": "Según informó el ministro de Economía argentino, Luis Caputo, el comité evaluador del RIGI aprobó el proyecto Duplicar Norte, de Oldelval, que implica una inversión de 382 millones de dólares",
-   "fecha": "2026-12-28T20:59:21+00:00",
-   "medio": "El Deber"
   }
  ]
 }
