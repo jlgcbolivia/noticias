@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:47:42.494315+00:00",
+ "actualizado": "2026-12-30T13:00:29.336269+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,129 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/comunarios-de-tipuani-recurren-a-lanchas-por-las-riadas-para-trasladarse-y-buscar-alimentos-HO25815156",
+   "titulo": "Comunarios de Tipuani recurren a lanchas por las riadas para trasladarse y buscar alimentos",
+   "resumen": "Las crecidas del río Tipuani mantienen aisladas a localidades como Chuquini y San Juanito, donde los pobladores dependen de lanchas y rutas precarias para ab...",
+   "fecha": "2026-12-30T13:00:29.336269+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/filas-por-gasolina-experto-advierte-falta-de-planificacion-y-transparencia-ante-una-subida-inevitable-BO25815613",
+   "titulo": "Filas por gasolina: experto advierte falta de planificación y transparencia ante una subida “inevitable”",
+   "resumen": "En la recta final del año han regresado las filas de vehículos en surtidores. Los conductores reclaman por el tiempo que deben esperar para poder cargar gaso...",
+   "fecha": "2026-12-30T13:00:29.336269+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/prestamos-gota-a-gota-deudores-bolivianos-son-obligados-a-cobrar-con-violencia-advierte-exdirector-de-la-felcc-AO25815234",
+   "titulo": "Préstamos gota a gota: deudores bolivianos son obligados a cobrar con violencia, advierte exdirector de la Felcc",
+   "resumen": "”Cuando la persona que tiene que devolver el crédito no lo hace, se ejerce violencia quitando objetos de valor u obligar a los allegados a realizar actividad...",
+   "fecha": "2026-12-30T13:00:29.336269+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/basta-de-abusos-en-hospitales-aguirre-dice-que-los-sindicatos-son-el-cancer-y-hay-que-extirparlos-DO25815251",
+   "titulo": "“Basta de abusos” en hospitales: Aguirre dice que los sindicatos “son el cáncer y hay que extirparlos”",
+   "resumen": "Un video evidencia el reclamo de una persona que pide atención oportuna para un policía herido de bala. El gobernador Juan Pablo Velasco anunció desvinculaci...",
+   "fecha": "2026-12-30T13:00:29.336269+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tenia-mas-de-50-impactos-de-bala-fiscalia-investiga-al-entorno-familiar-del-acribillado-en-entre-rios-HO25815561",
+   "titulo": "“Tenía más de 50 impactos de bala”: Fiscalía investiga al entorno familiar del acribillado en Entre Ríos",
+   "resumen": "Desde el Ministerio Público señalaron que se secuestró los celulares de la víctimas y los familiares para buscar algún indicio que pueda ayudar a conocer los...",
+   "fecha": "2026-12-30T13:00:29.336269+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/companero-de-miguelito-en-el-santos-esta-desaparecido-tras-un-accidente-de-lanchas-en-rio-de-janeiro-JO25815837",
+   "titulo": "Compañero de Miguelito en el Santos está desaparecido tras un accidente de lanchas en Rio de Janeiro",
+   "resumen": "El portero del Santos Diógenes se encuentra desaparecido tras un accidente de lanchas el martes que dejó tres muertos y 25 rescatados en Búzios, un exclusivo balneario al este de Rio de Janeiro, informaron el club brasileño y las autoridades. El Santos sigue “con atención el caso del accidente” y “l...",
+   "fecha": "2026-12-30T13:00:29.336269+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/una-tormenta-arrastro-una-casa-flotante-hasta-las-rocas-del-aeropuerto-logan-de-boston/",
+   "titulo": "Una tormenta arrastró una casa flotante hasta las rocas del aeropuerto Logan de Boston",
+   "resumen": "La embarcación, con techo de tejas y puerta roja, recorrió casi un kilómetro a la deriva sin tripulación mientras los vuelos operaban con normalidad",
+   "fecha": "2026-12-30T12:48:10+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/habilitan-vias-dos-comunidades-pojo-afectadas-deslizamientos/202612300837361001221.html",
+   "titulo": "Habilitan vías en dos comunidades de Pojo afectadas por deslizamientos",
+   "resumen": "Uno de los comunarios afectados, relató que el agua y la mazamorra ingresaron a su vivienda, de manera sorpresiva, durante la noche, la fuerza del líquido elemento arrastró a su esposa e hijo a quienes rescató y llevó a un lugar estable.",
+   "fecha": "2026-12-30T12:37:36+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-busca-mejorar-acceso-de-productos-bolivianos-eeuu-y-negocia-bajar-aranceles",
+   "titulo": "Gobierno busca mejorar acceso de productos bolivianos a EEUU y negocia bajar aranceles",
+   "resumen": "El presidente Rodrigo Paz informó que el Gobierno boliviano avanza en negociaciones con Estados Unidos para reducir los aranceles y mejorar el ingreso de productos nacionales a ese mercado. El mandatario brindó la información mediante un video tras su participación en la reunión del Escudo de las Américas. Señaló que, durante su visita, sostuvo un encuentro con el representante comercial de Estados Unidos, Jamieson Greer, con quien abordó…",
+   "fecha": "2026-12-30T12:35:51+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/america-latina-vuelve-dividirse-ee-uu-cuba_1798632892",
+   "titulo": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+   "resumen": "Mientras que los gobiernos de izquierda de Brasil y México se opusieron públicamente a la acción militar contra Cuba, los de derecha de Argentina y Colombia respaldaron al presidente de Estados Unidos, Donald Trump.",
+   "fecha": "2026-12-30T12:14:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/deber-medio-numero-1-ranking-reputacion-merco_1798632864",
+   "titulo": "EL DEBER es el medio número 1 en el ranking de reputación de Merco",
+   "resumen": "El grupo multimedia ocupa la primera posición entre las empresas periodísticas y se ubica entre las 50 organizaciones con mejor reputación de nuestro país. La metodología del estudio es gratuita y auditada",
+   "fecha": "2026-12-30T12:14:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/florida-cierra-el-2026-con-22-ejecuciones-y-un-record-historico/",
+   "titulo": "Florida cierra el 2026 con 22 ejecuciones y un récord histórico",
+   "resumen": "El estado superó la marca de 19 ejecuciones de 2025 durante el último año de Ron DeSantis; Byron Donalds asumirá el 5 de enero bajo presión para revisar el sistema",
+   "fecha": "2026-12-30T12:13:59+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/las-claves-de-la-nueva-batalla-judicial-de-elizabeth-holmes-para-anular-su-condena-por-fraude-en-el-caso-theranos/",
+   "titulo": "Las claves de la nueva batalla judicial de Elizabeth Holmes para anular su condena por fraude en el caso Theranos",
+   "resumen": "La exempresaria de Silicon Valley acusa a los fiscales de haber ocultado datos que podrían respaldar su inocencia. Un juez federal decidirá si admite los nuevos argumentos en febrero de 2027",
+   "fecha": "2026-12-30T12:12:02+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/familias-de-victimas-piden-que-el-nuevo-juez-darrell-steinberg-no-decida-en-las-conmutaciones-de-pena-de-muerte-en-california/",
+   "titulo": "Familias de víctimas piden que el nuevo juez Darrell Steinberg no decida en las conmutaciones de pena de muerte en California",
+   "resumen": "El gobernador Gavin Newsom necesita un cuarto voto en la Corte Suprema de California para su plan sobre 548 presos, y sus opositores sostienen que el magistrado es un aliado cercano",
+   "fecha": "2026-12-30T12:09:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/sin-maquillaje-repris-del-viernes-de-podcast-del-15-05-26/",
+   "titulo": "SIN MAQUILLAJE – REPRÍS DEL VIERNES DE PODCAST DEL 15/05/26",
+   "resumen": "🟣REPRÍS DEL VIERNES DE PODCAST DEL 15/05/26 ✳️SONIA MONTAÑO HABLA DE SUS DOS EXILIOS, DE CÓMO SOBREVIVIÓ A LA V1OLENC14 S3XUAL Y DE SU APORTE A LA DEMOCRACIA Y A LA IGUALDAD ✅Socióloga feminista y especialista en gobernabilidad y democracia, Sonia Montaño abrió su corazón en el Viernes de Podcast. ✅Y, siendo ella una aguda analista política, hablamos de cómo estamos como país. #SoniaMontaño #ViernesdePodcast #Historiadevida #Exilio #democracia",
+   "fecha": "2026-12-30T11:59:47+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/activan-alerta-evacuacion-tipuani-hay-riesgo-riadas-seis-departamentos_1798631914",
+   "titulo": "Activan alerta de evacuación en Tipuani y hay riesgo de riadas en seis departamentos",
+   "resumen": "Para este jueves 31 de diciembre hay pronósticos de una “lluvia fuerte” en los departamentos de Santa Cruz y Cochabamba. Hay declaratoria de “amenaza roja” por el riesgo de desbordes del río Ichilo cerca a Puerto Villarroel, en el Chapare",
+   "fecha": "2026-12-30T11:58:40+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/extienden-300-permisos-viaje-menores-edad-linea_1798631395",
+   "titulo": "Extienden más de 300 permisos de viaje para menores de edad en línea",
+   "resumen": "La Defensoría de la Niñez habilitó la plataforma digital para facilitar los trámites para los menores de edad",
+   "fecha": "2026-12-30T11:50:00+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/inundaciones-en-tipuani-dejan-viviendas-bajo-el-agua-y-comunidades-sin-acceso-a-alimentos-ni-combustible-LO25814528",
    "titulo": "Inundaciones en Tipuani dejan viviendas bajo el agua y comunidades sin acceso a alimentos ni combustible",
@@ -61,6 +180,20 @@
    "titulo": "Los 15 mejores bachilleres de cada colegio tienen ingreso directo a la Uagrm",
    "resumen": "La universidad pública cruceña amplió los cupos para estudiantes destacados, con el fin de premiar la excelencia académica. Plazo de registro es hasta el 21 de enero",
    "fecha": "2026-12-30T11:41:01+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-anuncia-facilidades-exportar-productos-bolivianos-eeuu_1798630753",
+   "titulo": "Paz anuncia facilidades para exportar más productos bolivianos a EEUU",
+   "resumen": "El mandatario aseguró que Bolivia logró mayores facilidades para la venta de quinua, café, textiles, castaña y joyería en el mercado estadounidense. También anticipó que habrá “grandes noticias en el corto plazo”, luego de las negociaciones comerciales iniciadas antes de julio.",
+   "fecha": "2026-12-30T11:39:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/6-teorias-puedes-verlo-todo-documental-elizabeth-holmes-convirtio-fenomeno-cinematografico-2026_1798629844",
+   "titulo": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
+   "resumen": "Sin duda, es la que más ha dado que hablar en 2026, con un sinfín de artículos y publicaciones en redes sociales que debaten qué tenían exactamente en mente sus codirectores, Nathan Fielder y Lance Oppenheim.",
+   "fecha": "2026-12-30T11:24:04+00:00",
    "medio": "El Deber"
   },
   {
@@ -125,6 +258,13 @@
    "resumen": "La fiscalía federal estadounidense le imputa tres cargos graves: conspiración para importar estupefacientes, posesión de ametralladoras y asociación ilícita, delitos que pueden acarrear cadena perpetua",
    "fecha": "2026-12-30T10:48:40+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/babuinos-majestuosos-elefante-duelo-mejores-fotos-naturaleza-2026_1798627125",
+   "titulo": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
+   "resumen": "En la impactante fotografía de arriba, un babuino gelada macho vigila a dos crías en la cima de un acantilado, en las montañas Simien de Etiopía.",
+   "fecha": "2026-12-30T10:38:45+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-video-del-momento-en-que-dos-aviones-de-combate-f-16-de-taiwan-se-incendian-tras-chocar-en-el-aeropuerto-de-tucson/",
@@ -202,6 +342,13 @@
    "resumen": "“No queremos dominio. No queremos dominación. Ni siquiera buscamos interferir”, afirmó el canciller estadounidense. Luego agregó que los cubanos merecen “la capacidad de determinar quién los gobierna y el rumbo que puede tomar su país”",
    "fecha": "2026-12-30T06:18:30+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/marco-rubio-hijo-migrantes-cubanos-influye-dura-politica-trump-america-latina_1798606708",
+   "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+   "resumen": "El lunes, Rubio estuvo al lado de Trump defendiendo que el \"ataque de precisión\" contra una instalación militar en La Habana era necesario para proteger a EE.UU. ante lo que describieron como una amenaza a la seguridad nacional.",
+   "fecha": "2026-12-30T04:58:28+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial/?utm_source=rss&utm_medium=rss&utm_campaign=la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial",
@@ -3366,153 +3513,6 @@
    "resumen": "Este fenómeno amenaza con lluvias intensas sobre San Francisco, deslizamientos montañosos, vientos fuertes, cortes eléctricos, nevadas excepcionales en amplias zonas durante el Año Nuevo",
    "fecha": "2026-12-28T23:39:04+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/marco-velasco-tenia-esperanza-poder-quedarme-oriente_1798501024",
-   "titulo": "Marco Velasco: “Tenía la esperanza de poder quedarme en Oriente”",
-   "resumen": "En entrevista con Última Jugada de DIEZ, el joven futbolista se refirió a su conflictiva salida del conjunto albiverde y expresó sus expectativas de cara a la temporada 2027 con Aurora.",
-   "fecha": "2026-12-28T23:37:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261228/blanco-asegura-que-gobierno-no-proyecta-encarecer-gasolina",
-   "titulo": "Blanco asegura que el Gobierno no proyecta encarecer la gasolina",
-   "resumen": "El ministro de Hidrocarburos, Marcelo Blanco, pidió tranquilidad a la población ante los rumores difundidos en redes sociales sobre una supuesta eliminación de la subvención a la gasolina a partir de enero de 2027 y aseguró que el Gobierno no tiene previsto incrementar el precio de este combustible ni ha abordado el asunto en las reuniones de gabinete. “No tenemos planeado tocar el precio de la gasolina”, afirmó la autoridad en el programa La…",
-   "fecha": "2026-12-28T23:13:33+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/bolivia-fija-postura-cuba-pide-paz-dialogo-respeto-derecho-internacional_1798498755",
-   "titulo": "Bolivia fija postura sobre Cuba: pide paz, diálogo y respeto al derecho internacional",
-   "resumen": "El pronunciamiento de la Cancillería boliviana se produce después de los ataques militares de Estados Unidos contra instalaciones en el puerto de La Habana, acción que generó el rechazo del Gobierno cubano",
-   "fecha": "2026-12-28T22:59:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/hallan-antenas-starlink-en-palmasola-y-jp-velasco-protesta-no-puede-ser-que-presos-tengan",
-   "titulo": "Hallan antenas Starlink en Palmasola y JP Velasco protesta \"no puede ser que presos tengan mejor internet que nosotros\"",
-   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, cuestionó que privados de libertad de Palmasola tengan acceso a internet satelital, luego del hallazgo de seis antenas Starlink instaladas en los techos de distintos pabellones del penal. \"No puede ser que los presos tengan mejor internet que incluso nosotros. Tienen internet satelital, nosotros a veces sufrimos por las empresas que proveen el servicio\", manifestó Velasco al referirse al…",
-   "fecha": "2026-12-28T22:57:21+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/bolivia-sub-20-pone-marcha-preparacion-rumbo-sudamericano-colombia_1798498610",
-   "titulo": "Bolivia Sub-20 pone en marcha su preparación rumbo al Sudamericano de Colombia",
-   "resumen": "El seleccionador nacional habló con Última Jugada de DIEZ sobre la preparación de Bolivia para el Sudamericano, que se disputará del 22 de enero al 7 de febrero en Colombia.",
-   "fecha": "2026-12-28T22:56:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/envian-agua-alimento-familias-afectadas-sequia-desbordes-rios-municipios-crucenos_1798498385",
-   "titulo": "Envían agua y alimento para familias afectadas por sequía y desbordes de ríos en municipios cruceños",
-   "resumen": "La ayuda fue destinada para beneficiar a 2.200 familias de tres municipios de los valles cruceños y Yapacaní. Asimismo, permitirá contribuir en la recuperación de las actividades agropecuarias de estas zonas productivas",
-   "fecha": "2026-12-28T22:53:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/canal-rural/incertidumbre-en-el-sector-agropecuario-cao-alerta-sobre-los-efectos-del-super-nino-BI25784588",
-   "titulo": "Incertidumbre en el sector agropecuario: CAO alerta sobre los efectos del Súper Niño",
-   "resumen": "“En los próximos días vamos a presentar un informe, como CAO, para ver qué porcentaje de siembra tenemos y cuáles son las proyecciones para febrero y marzo q...",
-   "fecha": "2026-12-28T22:49:04.006593+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-ingresa-a-la-ultima-semana-de-2026-con-efecto-bochorno-a-cuanto-llegara-la-temperatura-BI25783626",
-   "titulo": "Santa Cruz ingresa a la última semana de 2026 con ‘efecto bochorno’: ¿a cuánto llegará la temperatura?",
-   "resumen": "El especialista Luis Alpire advirtió que se registrará sensación térmica de por lo menos 5°C adicionales a la temperatura ambiente. También advirtió el ingre...",
-   "fecha": "2026-12-28T22:49:04.006593+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/vestido-de-militar-el-presidente-de-cuba-encabeza-protesta-en-la-habana-tras-ataque-de-eeuu-FI25784463",
-   "titulo": "Vestido de militar, el presidente de Cuba encabeza protesta en La Habana tras ataque de EEUU",
-   "resumen": "En tanto, la agencia EFE no pudo constatar la asistencia a la protesta de ningún integrante de la familia Castro",
-   "fecha": "2026-12-28T22:49:04.006593+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/consejo-de-seguridad-de-la-onu-convoca-reunion-de-urgencia-sobre-cuba-para-este-martes-II25784738",
-   "titulo": "Consejo de Seguridad de la ONU convoca reunión de urgencia sobre Cuba para este martes",
-   "resumen": "Cuba, que rechaza la acusación del gobierno de Trump de que la isla representaba una amenaza inminente para Estados Unidos, también pidió la reunión de urgen...",
-   "fecha": "2026-12-28T22:49:04.006593+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/jhonny-fernandez-estara-ante-un-juez-este-martes-en-busca-de-salir-de-la-carcel-MI25783609",
-   "titulo": "Jhonny Fernández estará ante un juez este martes en busca de salir de la cárcel",
-   "resumen": "La Alcaldía de Santa Cruz de la Sierra confirmó que este martes 29 de diciembre, el exalcalde cruceño Jhonny Fernández buscará su libertad en una audiencia d...",
-   "fecha": "2026-12-28T22:49:04.006593+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/los-presos-tienen-mejor-internet-que-nosotros-gobernador-velasco-sobre-las-antenas-satelitales-en-palmasola-EI25784365",
-   "titulo": "“Los presos tienen mejor internet que nosotros”: Gobernador Velasco sobre las antenas satelitales en Palmasola",
-   "resumen": "El gobernador de Santa Cruz cuestionó el hallazgo de antenas de internet satelital en Palmasola y señaló que el departamento necesita una nueva cárcel",
-   "fecha": "2026-12-28T22:49:04.006593+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/legisladores-de-libre-cuestionan-y-dicen-que-el-gobierno-aprobara-el-pge-2027-por-decreto-en-enero-BI25783552",
-   "titulo": "Legisladores de Libre cuestionan y dicen que el Gobierno aprobará el PGE 2027 por decreto en enero",
-   "resumen": "Los legisladores Armin Lluta y Elena Pachacute cuestionaron que el PGE 2027 no haya sido debatido en la Asamblea Legislativa y señalaron que el Gobierno de R...",
-   "fecha": "2026-12-28T22:49:04.006593+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/aceleran-descarga-580-cisternas-varadas-refineria-estatal-petrolera-preve-normalizar-operaciones-proximos-dias_1798497851",
-   "titulo": "Aceleran descarga de 580 cisternas varadas en la refinería y estatal petrolera prevé normalizar operaciones en los próximos días",
-   "resumen": "Algunos conductores afirmaron que permanecen en las afueras de la refinería desde hace dos semanas, incluso pasaron la Nochebuena en sus cisternas para no perder su lugar en la fila.",
-   "fecha": "2026-12-28T22:44:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/sequias-lluvias-golpean-45-municipios-paz/202612281842191001163.html",
-   "titulo": "Sequías y lluvias golpean a 45 municipios de La Paz",
-   "resumen": "El gobernador Luis Revilla señaló que la Gobernación ya ejecutaba acciones para atender a las familias perjudicadas por la falta de agua, en coordinación con los gobiernos municipales.",
-   "fecha": "2026-12-28T22:42:19+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/jueces-santa-cruz-encarcelados-continuan-cargos-dejan-que-magistratura-defina-situacion/202612281836391001161.html",
-   "titulo": "Jueces de Santa Cruz encarcelados continúan en sus cargos y dejan que Magistratura defina su situación",
-   "resumen": "Los jueces cruceños Carla Lorena Áñez y Álvaro Gutiérrez se mantienen en sus cargos pese a tener detención preventiva. Se espera que el Consejo de la Magistratura defina la situación de ambos juristas.",
-   "fecha": "2026-12-28T22:36:39+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/curso-boliviano-de-sistemas-complejos-explor%C3%B3-los-fen%C3%B3menos-de-consenso-y-polarizaci%C3%B3n-en-la",
-   "titulo": "Curso Boliviano de Sistemas Complejos exploró los fenómenos de consenso y polarización en la sociedad",
-   "resumen": "Desde la física, la matemática y la ciencia de la complejidad, el vigésimo cuarto Curso Boliviano de Sistemas Complejos exploró a la sociedad como un entramado dinámico de individuos cuyas interacciones dan lugar a fenómenos colectivos emergentes, además examinó los mecanismos que conducen al consenso, la fragmentación, la polarización y la formación de comunidades en escenarios sociales, políticos, electorales y de movilización colectiva.",
-   "fecha": "2026-12-28T22:35:39+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261228/santa-cruz-tendra-carcel-nueva-mas-policias-otras-mejoras-seguridad",
-   "titulo": "Santa Cruz tendrá cárcel nueva, más policías y otras mejoras de seguridad",
-   "resumen": "El Gobierno y autoridades departamentales, judiciales, policiales y militares, además de líderes cívicos de Santa Cruz establecieron cinco líneas de trabajo para combatir el crimen organizado y reforzar la seguridad ciudadana en ese departamento, entre ellas la construcción de un nuevo centro penitenciario, modificaciones a la normativa penal y el fortalecimiento de la vigilancia fronteriza.",
-   "fecha": "2026-12-28T22:33:14+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/restablecen-transitabilidad-carretera-nueva-cochabamba-santa-cruz-valles-crucenos_1798496503",
-   "titulo": "Restablecen la transitabilidad en la carretera nueva Cochabamba – Santa Cruz y los valles cruceños",
-   "resumen": "La ABC todavía opera en varios puntos de la carretera realizando la limpieza y despeje de vías. Piden a los transportistas conducir con precaución.",
-   "fecha": "2026-12-28T22:21:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/mexico-reporta-1-592-connacionales-cuba-asistencia-consular-ataque-ee-uu_1798496469",
-   "titulo": "México reporta 1.592 connacionales en Cuba para asistencia consular, tras ataque de EE.UU.",
-   "resumen": "En un comunicado, la dependencia apuntó que la protección, seguridad e integridad de las personas mexicanas en Cuba \"son una prioridad de la SRE\"",
-   "fecha": "2026-12-28T22:21:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/sorpresa-desaprobacion-cubanos-primera-jornada-ataque-ee-uu_1798496305",
-   "titulo": "\"Sorpresa\" y \"desaprobación\" entre los cubanos en la primera jornada tras ataque de EE.UU.",
-   "resumen": "Los cubanos amanecieron este lunes con la noticia de que aviones militares de Estados Unidos atacaron en la madrugada una instalación del sistema empresarial de las Fuerzas Armadas en el puerto de La Habana",
-   "fecha": "2026-12-28T22:18:25+00:00",
-   "medio": "El Deber"
   }
  ]
 }
