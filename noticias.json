@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:52:32.045324+00:00",
+ "actualizado": "2026-12-31T19:49:49.101427+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,101 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/ministro-de-hidrocarburos-la-subvencion-a-la-gasolina-y-al-glp-va-a-continuar-PL25848698",
+   "titulo": "Ministro de Hidrocarburos: “La subvención a la gasolina y al GLP va a continuar”",
+   "resumen": "El ministro de Hidrocarburos aseguró que se mantienen las subvenciones y destacó un decreto que congela el precio del GLP hasta diciembre de 2027. Pidió calm...",
+   "fecha": "2026-12-31T19:49:49.101427+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/viajes-entre-cochabamba-y-santa-cruz-solo-se-realizan-por-la-ruta-antigua-debido-a-deslizamientos-BL25849448",
+   "titulo": "Viajes entre Cochabamba y Santa Cruz solo se realizan por la ruta antigua debido a deslizamientos",
+   "resumen": "Las intensas lluvias han provocado la caída de mazamorra en al menos tres puntos de la ruta nueva que une oriente con occidente",
+   "fecha": "2026-12-31T19:49:49.101427+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/esposa-de-ivan-arias-advirtio-que-estaba-muy-enfermo-antes-de-que-fuera-trasladado-a-una-clinica-FK25850207",
+   "titulo": "Esposa de Iván Arias advirtió que estaba “muy enfermo” antes de que fuera trasladado a una clínica",
+   "resumen": "El exalcalde fue aprehendido la mañana de este jueves por la investigación de incumplimiento de deberes",
+   "fecha": "2026-12-31T19:49:49.101427+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/unidad-nacional-cuestiona-la-promulgacion-por-decreto-del-pge-2027-LL25848232",
+   "titulo": "Unidad Nacional cuestiona la promulgación por decreto del PGE 2027",
+   "resumen": "Unidad Nacional cuestionó que la norma fuera promulgada por decreto este 31 de diciembre sin la aprobación de la Asamblea Legislativa Plurinacional",
+   "fecha": "2026-12-31T19:49:49.101427+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/ano-nuevo-con-practica-vieja-tuto-cuestiona-la-promulgacion-del-pge-2027-BK25850573",
+   "titulo": "“Año Nuevo con práctica vieja”: Tuto cuestiona la promulgación del PGE 2027",
+   "resumen": "Este jueves, el presidente Rodrigo Paz promulgó la Ley 1819 del Presupuesto General del Estado (PGE) del 2027 sin la aprobación de la Asamblea",
+   "fecha": "2026-12-31T19:49:49.101427+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/el-papa-lamenta-un-mundo-que-se-siente-atraido-por-lo-que-es-poderoso-rico-y-eficiente-CK25851146",
+   "titulo": "El papa lamenta un mundo que se siente atraído por lo que es “poderoso, rico y eficiente”",
+   "resumen": "En esta última celebración del año, el papa en su homilía afirmó que “mientras que el mundo se siente atraído por lo que es poderoso, rico y eficiente, y tie...",
+   "fecha": "2026-12-31T19:49:49.101427+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/una-avioneta-cayo-en-florida-durante-un-examen-de-piloto-tras-simular-la-falla-de-un-motor/",
+   "titulo": "Una avioneta cayó en Florida durante un examen de piloto tras simular la falla de un motor",
+   "resumen": "El informe de la NTSB describe una pérdida de control en la aproximación y un aterrizaje forzoso que dejó a un piloto grave y a su examinador con heridas leves",
+   "fecha": "2026-12-31T19:33:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/uscis-actualizara-sus-reglas-para-compartir-datos-migratorios-quienes-podran-acceder-a-la-informacion/",
+   "titulo": "USCIS actualizará sus reglas para compartir datos migratorios: quiénes podrán acceder a la información",
+   "resumen": "La agencia federal precisó en qué circunstancias podrá responder a solicitudes de organismos gubernamentales, incluidos los trámites de beneficios públicos, licencias y registros electorales",
+   "fecha": "2026-12-31T19:26:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/monica-teresa-ayala-nueva-embajadora-bolivia-uruguay_1798743874",
+   "titulo": "Mónica Teresa Ayala es la nueva embajadora de Bolivia en Uruguay",
+   "resumen": "Con esta designación, Ayala asume la misión diplomática con el objetivo de fortalecer los lazos de amistad, cooperación e integración entre Bolivia y Uruguay",
+   "fecha": "2026-12-31T19:04:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/buscan-en-florida-a-un-sospechoso-acusado-de-matar-a-dos-hombres-en-un-club-nocturno/",
+   "titulo": "Buscan en Florida a un sospechoso acusado de matar a dos hombres en un club nocturno",
+   "resumen": "Vonques Thompson, de 35 años, es buscado tras el tiroteo del 19 de diciembre en The Hive, en St. Petersburg, que dejó además un herido grave",
+   "fecha": "2026-12-31T19:03:36+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/ivan-arias-internado-clinica-descompensarse-celdas-policiales_1798743752",
+   "titulo": "Iván Arias es internado en una clínica, tras descompensarse en celdas policiales",
+   "resumen": "Su abogado informó que Arias se desvaneció cuando se encontraba junto a su esposa y que un paramédico de Bomberos recomendó su traslado inmediato en camilla",
+   "fecha": "2026-12-31T19:02:32+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/reaparece-saucedo-arremete-gobierno-implica-oviedo-narcovinculos/202612311459101001309.html",
+   "titulo": "Reaparece Saucedo, arremete contra el Gobierno e implica a Oviedo de “narcovínculos”",
+   "resumen": "El expresidente del Tribunal Supremo de Justicia (TSJ), Romer Saucedo, reapareció este jueves con un mensaje en redes sociales en el que arremetió contra el Gobierno y vinculó al ministro Marco Antonio Oviedo con el caso de los \"narcovínculos\"...",
+   "fecha": "2026-12-31T18:59:10+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/viabilizan-paseos-aereos-lago-abre-nuevas-oportunidades-copacabana/202612311455581001308.html",
+   "titulo": "Viabilizan paseos aéreos sobre el lago y abre nuevas oportunidades para Copacabana",
+   "resumen": "La Gobernación de La Paz viabilizó la autorización para realizar paseos turísticos en autogiro sobre el lago Titicaca, luego de que la empresa Gyro Adventure Bolivia obtuviera su matrícula de operación ante la Dirección General de Aeronáutica...",
+   "fecha": "2026-12-31T18:55:58+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
    "titulo": "Economía creativa Evolución en Cochabamba",
@@ -48,6 +139,34 @@
    "resumen": "El cantante boliviano y el reconocido artista chileno estrenaron su nueva colaboración que se encuentra disponible con su videoclip",
    "fecha": "2026-12-31T18:52:32.045324+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/bcb-certifica-100-reservas-oro-respalda-24-4-toneladas-estandares-internacionales_1798743107",
+   "titulo": "BCB certifica el 100% de sus reservas de oro y respalda 24,4 toneladas bajo estándares internacionales",
+   "resumen": "De acuerdo con el reporte del ente emisor, la totalidad de oro se encuentra depositada e invertida en el exterior, en entidades financieras internacionales de reconocido prestigio",
+   "fecha": "2026-12-31T18:51:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/monica-teresa-ayala-jura-como-embajadora-bolivia-uruguay/202612311451321001306.html",
+   "titulo": "Mónica Teresa Ayala jura como embajadora de Bolivia en Uruguay",
+   "resumen": "Mónica Teresa Ayala juró como embajadora de Bolivia en la República Oriental del Uruguay, ante el ministro de Relaciones Exteriores, Héctor Huanca, informó la Cancillería. Ayala es diplomática de carrera y cuenta con más de 25 años de...",
+   "fecha": "2026-12-31T18:51:32+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/cinco-estados-de-eeuu-enfrentan-tormentas-invernales-por-ano-nuevo-donde-se-esperan-nevadas-y-lluvias/",
+   "titulo": "Cinco estados de EEUU enfrentan tormentas invernales por Año Nuevo: dónde se esperan nevadas y lluvias",
+   "resumen": "El Servicio Meteorológico Nacional advirtió sobre acumulaciones importantes en zonas montañosas, ráfagas de viento y posibles inundaciones en sectores del oeste del país",
+   "fecha": "2026-12-31T18:51:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/searpi-mantiene-vigilancia-crecidas-rios-yapacani-surutu_1798743056",
+   "titulo": "Searpi mantiene vigilancia tras crecidas en los ríos Yapacaní y Surutú",
+   "resumen": "Según los datos del boletín hidrológico publicado por el Searpi, el río Yapacaní alcanzó un nivel de 4,73 metros, y 2 metros el río Surutú. En la región metropolitana las crecidas fueron pequeñas",
+   "fecha": "2026-12-31T18:50:56+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/industriales-cuestionan-alza-impuesto-bebidas-piden-dialogo/202612311434101001300.html",
@@ -274,6 +393,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/caso-policia-herido-no-atendido-abre-paso-reestructuracion-hospitales-publicos_1798734456",
+   "titulo": "El caso del policía herido no atendido abre paso a una reestructuración de los hospitales públicos",
+   "resumen": "El Gobierno de Santa Cruz presentó una denuncia contra dos exfuncionarios del San Juan de Dios y anunció que el hecho será un punto de inflexión para una reestructuración del sistema hospitalario.",
+   "fecha": "2026-12-31T16:27:36+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/sociales/comparsas-participaran-primera-precarnavalera_1798734396",
    "titulo": "¿Qué comparsas participarán en la primera precarnavalera?",
    "resumen": "Este sábado, 2 de enero, comparsas coreográficas y tradicionales darán vida al primer recorrido precarnavalero",
@@ -428,6 +554,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/pais/aramayo-admite-reforma-judicial-requiere-acuerdo-nacional-apunta-desmontar-redes-corrupcion_1798730910",
+   "titulo": "Aramayo admite que la reforma judicial requiere un acuerdo nacional y apunta a desmontar redes de corrupción",
+   "resumen": "El ministro de la Presidencia manifestó que la justicia arrastra décadas de problemas institucionales y anunció que el Gobierno buscará coordinar con los órganos del Estado una transformación del sistema. La propuesta será presentada el 4 de enero, durante la inauguración del año judicial.",
+   "fecha": "2026-12-31T15:28:30+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/estados-unidos-declara-la-ruta-66-sendero-historico-nacional/",
    "titulo": "Estados Unidos declara la Ruta 66 sendero histórico nacional",
    "resumen": "La “Carretera Madre” cumple 100 años con protección federal. Ahora, una ley preserva sus 3.862 kilómetros a lo largo de ocho estados",
@@ -461,6 +594,13 @@
    "resumen": "Desde el primer mes del año, entrarán en vigor disposiciones que modificarán montos de inversión, documentos y fechas para presentar solicitudes ante las autoridades federales",
    "fecha": "2026-12-31T15:21:13+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/ministro-aramayo-afirma-rodrigo-paz-llego-quedarse-niega-disputas-dentro-gabinete_1798729948",
+   "titulo": "Ministro Aramayo afirma que Rodrigo Paz “llegó para quedarse” y niega disputas dentro del gabinete",
+   "resumen": "El Ministro de la Presidencia aseguró que existe una buena relación entre los integrantes del Ejecutivo y rechaza tener injerencia en la Cancillería. Destacó el liderazgo del mandatario y su presencia permanente en las actividades de Gobierno.",
+   "fecha": "2026-12-31T15:12:28+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/mundo/rusia-ucrania-iniciaron-nueva-tregua-48-horas-ano-nuevo/202612311108501001284.html",
@@ -3373,146 +3513,6 @@
    "resumen": "El gobernador Gavin Newsom necesita un cuarto voto en la Corte Suprema de California para su plan sobre 548 presos, y sus opositores sostienen que el magistrado es un aliado cercano",
    "fecha": "2026-12-30T12:09:11+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261230/gobierno-invierte-bs-81-millones-atender-emergencias-viales-reconstruccion",
-   "titulo": "Gobierno invierte Bs 81 millones para atender emergencias viales y reconstrucción de viviendas",
-   "resumen": "El Gobierno nacional declaró ayer martes alerta máxima en las nueve gerencias distritales de la Administradora Boliviana de Carreteras (ABC) y comprometió un desembolso inmediato de Bs 75 que serán destinados a la atención de la transitabilidad en las rutas afectadas por las lluvias, monto que se suma a otros 6 millones más para dotar de viviendas nuevas a las familias damnificadas.",
-   "fecha": "2026-12-30T12:06:06+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://otrokanal.com/videos/sin-maquillaje-repris-del-viernes-de-podcast-del-15-05-26/",
-   "titulo": "SIN MAQUILLAJE – REPRÍS DEL VIERNES DE PODCAST DEL 15/05/26",
-   "resumen": "🟣REPRÍS DEL VIERNES DE PODCAST DEL 15/05/26 ✳️SONIA MONTAÑO HABLA DE SUS DOS EXILIOS, DE CÓMO SOBREVIVIÓ A LA V1OLENC14 S3XUAL Y DE SU APORTE A LA DEMOCRACIA Y A LA IGUALDAD ✅Socióloga feminista y especialista en gobernabilidad y democracia, Sonia Montaño abrió su corazón en el Viernes de Podcast. ✅Y, siendo ella una aguda analista política, hablamos de cómo estamos como país. #SoniaMontaño #ViernesdePodcast #Historiadevida #Exilio #democracia",
-   "fecha": "2026-12-30T11:59:47+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/activan-alerta-evacuacion-tipuani-hay-riesgo-riadas-seis-departamentos_1798631914",
-   "titulo": "Activan alerta de evacuación en Tipuani y hay riesgo de riadas en seis departamentos",
-   "resumen": "Para este jueves 31 de diciembre hay pronósticos de una “lluvia fuerte” en los departamentos de Santa Cruz y Cochabamba. Hay declaratoria de “amenaza roja” por el riesgo de desbordes del río Ichilo cerca a Puerto Villarroel, en el Chapare",
-   "fecha": "2026-12-30T11:58:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/extienden-300-permisos-viaje-menores-edad-linea_1798631395",
-   "titulo": "Extienden más de 300 permisos de viaje para menores de edad en línea",
-   "resumen": "La Defensoría de la Niñez habilitó la plataforma digital para facilitar los trámites para los menores de edad",
-   "fecha": "2026-12-30T11:50:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/inundaciones-en-tipuani-dejan-viviendas-bajo-el-agua-y-comunidades-sin-acceso-a-alimentos-ni-combustible-LO25814528",
-   "titulo": "Inundaciones en Tipuani dejan viviendas bajo el agua y comunidades sin acceso a alimentos ni combustible",
-   "resumen": "El desborde del río y las intensas lluvias en el norte de La Paz provocaron inundaciones, filtraciones y arrastre de material en Tipuani, donde las familias ...",
-   "fecha": "2026-12-30T11:47:42.494315+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/hay-surtidores-sin-gasolina-y-otras-con-filas-a-poco-mas-de-24-horas-del-inicio-del-nuevo-ano-FO25814670",
-   "titulo": "Hay surtidores sin gasolina y otras con filas a poco más de 24 horas del inicio del nuevo año",
-   "resumen": "En Santa Cruz los conductores reclaman que no pueden cargar con regularidad gasolina porque el suministro no es normal. En La Paz hay filas, pero de solo alg...",
-   "fecha": "2026-12-30T11:47:42.494315+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/salud/hospitales-de-segundo-nivel-de-cochabamba-en-emergencia-por-falta-de-personal-en-uti-LO25814924",
-   "titulo": "Hospitales de segundo nivel de Cochabamba en emergencia por falta de personal en UTI",
-   "resumen": "Personal municipal no renovó el contrato de gran parte del personal de salud ante la falta de recursos, lo que provocó que se suspenda la atención en algunas...",
-   "fecha": "2026-12-30T11:47:42.494315+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/toma-previsiones-como-estara-el-clima-para-recibir-el-ano-nuevo-2027-LO25814816",
-   "titulo": "Toma previsiones: ¿Cómo estará el clima para recibir el Año Nuevo 2027?",
-   "resumen": "El Senamhi pronostica una temperatura máxima de 29 grados y se recomienda a la población tomar previsiones ante las condiciones climáticas",
-   "fecha": "2026-12-30T11:47:42.494315+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/trump-dice-que-eeuu-mantiene-conversaciones-extremadamente-buenas-con-cuba-HO25814982",
-   "titulo": "Trump dice que EEUU mantiene “conversaciones extremadamente buenas” con Cuba",
-   "resumen": "“El secretario Rubio ha sido enviado para transmitir nuestras condiciones y ha estado hablando con ellos a diario, a todas horas”, agregó Donald Trump",
-   "fecha": "2026-12-30T11:47:42.494315+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-hacker-robo-codigo-fuente-de-gemini-en-navidad-y-google-tardo-dias-en-revelarlo-lo-que-se-llevo-y-lo-que-aun-se-desconoce/",
-   "titulo": "Un hacker robó código fuente de Gemini en Navidad y Google tardó días en revelarlo: lo que se llevó y lo que aún se desconoce",
-   "resumen": "Heather Adkins y Chris Betz, los máximos responsables de seguridad de la compañía, confirmaron que las fuerzas del orden ya investigan el caso",
-   "fecha": "2026-12-30T11:44:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/15-mejores-bachilleres-cada-colegio-tienen-ingreso-directo-uagrm_1798630855",
-   "titulo": "Los 15 mejores bachilleres de cada colegio tienen ingreso directo a la Uagrm",
-   "resumen": "La universidad pública cruceña amplió los cupos para estudiantes destacados, con el fin de premiar la excelencia académica. Plazo de registro es hasta el 21 de enero",
-   "fecha": "2026-12-30T11:41:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/paz-anuncia-facilidades-exportar-productos-bolivianos-eeuu_1798630753",
-   "titulo": "Paz anuncia facilidades para exportar más productos bolivianos a EEUU",
-   "resumen": "El mandatario aseguró que Bolivia logró mayores facilidades para la venta de quinua, café, textiles, castaña y joyería en el mercado estadounidense. También anticipó que habrá “grandes noticias en el corto plazo”, luego de las negociaciones comerciales iniciadas antes de julio.",
-   "fecha": "2026-12-30T11:39:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/6-teorias-puedes-verlo-todo-documental-elizabeth-holmes-convirtio-fenomeno-cinematografico-2026_1798629844",
-   "titulo": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
-   "resumen": "Sin duda, es la que más ha dado que hablar en 2026, con un sinfín de artículos y publicaciones en redes sociales que debaten qué tenían exactamente en mente sus codirectores, Nathan Fielder y Lance Oppenheim.",
-   "fecha": "2026-12-30T11:24:04+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/murio-barry-cutler-el-actor-de-days-of-our-lives-y-seinfeld-a-los-79-anos/",
-   "titulo": "Murió Barry Cutler, el actor de \"Days of Our Lives\" y \"Seinfeld\", a los 79 años",
-   "resumen": "El actor falleció el 22 de diciembre en Palm Springs a causa de una sepsis tras el tratamiento de un cálculo biliar, con una carrera que abarcó décadas en televisión, cine y teatro",
-   "fecha": "2026-12-30T11:20:14+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/the-new-york-times/2026/12/29/bill-gates-ha-donado-al-menos-10-millardos-de-dolares-a-una-nueva-organizacion/",
-   "titulo": "Bill Gates donó al menos USD 10.000 millones a una nueva organización con influencia global",
-   "resumen": "La entidad sin fines de lucro recibió acciones de empresas cotizadas no identificadas durante 2025, según una declaración fiscal, y busca reducir la desigualdad en el mundo",
-   "fecha": "2026-12-30T11:13:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-basquetbolista-de-la-nba-terance-mann-transfirio-usd-120000-a-un-joven-vinculado-a-una-investigacion-por-presunta-estafa/",
-   "titulo": "El basquetbolista de la NBA Terance Mann transfirió USD 120.000 a un joven vinculado a una investigación por presunta estafa",
-   "resumen": "El FBI busca potenciales víctimas de The Vent Motion LLC, mientras la muerte de Mohamed Coulibaly en una piscina de Nueva Jersey sigue bajo investigación",
-   "fecha": "2026-12-30T11:12:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/vientos-de-mas-de-100-kmh-derribaron-vagones-de-un-tren-de-carga-desde-un-puente-en-el-norte-de-california/",
-   "titulo": "Vientos de más de 100 km/h derribaron vagones de un tren de carga desde un puente en el norte de California",
-   "resumen": "El incidente ocurrió en el condado de Siskiyou horas antes de que un río atmosférico amenace la región con ráfagas aún más intensas",
-   "fecha": "2026-12-30T11:10:45+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tras-video-del-policia-herido-colegio-medico-rechaza-despidos-en-el-san-juan-de-dios-y-exige-investigacion-imparcial-IO25814387",
-   "titulo": "Tras video del policía herido, Colegio Médico rechaza despidos en el San Juan de Dios y exige investigación imparcial",
-   "resumen": "La entidad expresó sus condolencias por la muerte del suboficial Mora, pero advirtió que ninguna responsabilidad puede establecerse por presión mediática y p...",
-   "fecha": "2026-12-30T10:52:33.210344+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/por-indolentes-velasco-dice-que-desvincularon-al-personal-que-no-atendio-a-policia-baleado-BP25807035",
-   "titulo": "“Por indolentes”, Velasco dice que desvincularon al personal que no atendió a policía baleado",
-   "resumen": "“Todas las personas involucradas en el lamentable episodio de anoche, en el que un policía no recibió atención en el Hospital San Juan de Dios, ya fueron des...",
-   "fecha": "2026-12-30T10:52:33.210344+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/el-asesinato-de-un-policia-a-manos-de-un-prestamista-enluta-a-una-familia-con-cuatro-hijos-entre-ellos-un-par-de-gemelos-BP25805958",
-   "titulo": "El asesinato de un policía a manos de un prestamista enluta a una familia con cuatro hijos, entre ellos un par de gemelos",
-   "resumen": "Hace un mes, el suboficial segundo Mayberg Gustavo Mora Navarro, cumplía 44 años. La mitad de su vida fue dedicada a la institución verde olivo donde lo recu...",
-   "fecha": "2026-12-30T10:52:33.210344+00:00",
-   "medio": "Unitel"
   }
  ]
 }
