@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T02:57:15.506023+00:00",
+ "actualizado": "2026-12-31T03:58:09.474597+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eju.tv/2026/12/la-dictadura-de-cuba-desafio-a-trump-y-descarto-negociaciones-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
+   "titulo": "La dictadura de Cuba desafió a Trump y descartó negociaciones con Estados Unidos tras la operación militar en La Habana",
+   "resumen": "",
+   "fecha": "2026-12-31T03:42:34+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/gobernacion-habilita-una-ruta-alterna-entre-tipuani-y-san-juanito-tras-el-cierre-del-tramo-a-chima/",
+   "titulo": "Gobernación habilita una ruta alterna entre Tipuani y San Juanito tras el cierre del tramo a Chima",
+   "resumen": "",
+   "fecha": "2026-12-31T03:40:19+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/atencion-viajeros-en-la-paz-y-santa-cruz-estas-son-las-horas-en-las-que-parten-las-ultimas-flotas/",
+   "titulo": "¡Atención viajeros en La Paz y Santa Cruz! Estas son las horas en las que parten las últimas flotas",
+   "resumen": "",
+   "fecha": "2026-12-31T03:36:58+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/netanyahu-revela-en-que-unico-asunto-apoyara-al-nuevo-gobierno/",
+   "titulo": "Netanyahu revela en qué único asunto apoyará al nuevo Gobierno",
+   "resumen": "",
+   "fecha": "2026-12-31T03:33:38+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.infobae.com/generacion-silver/2026/12/31/por-primera-vez-en-la-historia-hay-mas-ancianos-que-ninos-en-el-mundo-el-envejecimiento-global-que-lo-cambiara-todo/",
+   "titulo": "Por primera vez en la historia, hay más ancianos que niños en el mundo: el envejecimiento global que lo cambiará todo",
+   "resumen": "Un informe del organismo estadístico de Estados Unidos revela el momento exacto en que ocurrió este cruce demográfico y anticipa qué países sentirán primero las consecuencias sobre sus sistemas de salud y jubilaciones",
+   "fecha": "2026-12-31T03:03:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-mantendra-las-deportaciones-de-cubanos-a-terceros-paises-pese-a-la-suspension-de-los-vuelos-de-repatriacion-a-la-isla/",
+   "titulo": "EEUU mantendrá las deportaciones de cubanos a terceros países pese a la suspensión de los vuelos de repatriación a la isla",
+   "resumen": "“Si eres un extranjero ilegal de Cuba y se ordena tu deportación de este país, no vamos a esperar a que Cuba cambie su postura diplomática hacia nosotros. Simplemente los pondremos en un avión rumbo a África o Sudamérica”, afirmó Tom Homan, coordinador de la frontera de la Casa Blanca",
+   "fecha": "2026-12-31T03:01:35+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/presidente-cubano-promete-no-arrodillarse-ante-el-imperio-de-eeuu-PM25838601",
    "titulo": "Presidente cubano promete no arrodillarse “ante el imperio” de EEUU",
@@ -3470,48 +3512,6 @@
    "titulo": "Informe de la Policía de Investigaciones de Chile descartó droga en cargamento de madera boliviana incautada",
    "resumen": "De acuerdo al reporte oficial, los análisis del Laboratorio de Criminalística de Iquique no detectaron drogas ni otras sustancias de interés criminalístico en las muestras examinadas del primer cargamento retenido",
    "fecha": "2026-12-29T19:50:59+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/uscis-debera-responder-a-los-estados-que-consulten-el-estatus-migratorio-o-la-ciudadania-de-una-persona/",
-   "titulo": "USCIS deberá responder a los estados que consulten el estatus migratorio o la ciudadanía de una persona",
-   "resumen": "La nueva guía del manual de políticas menciona la verificación de votantes y permite contestar aun fuera del sistema SAVE; el público puede opinar hasta el 29 de enero",
-   "fecha": "2026-12-29T19:47:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/suspenden-audiencia-jhonny-fernandez-buscaba-quedar-libertad_1798573329",
-   "titulo": "Suspenden la audiencia de Jhonny Fernández en la que buscaba quedar en libertad",
-   "resumen": "La Justicia reprogramó la audiencia de apelación del exalcalde para el miércoles 13 de enero de 2027, a las 08:30. La Alcaldía de Santa Cruz de la Sierra exigirá que Fernández se mantenga detenido en Palmasola",
-   "fecha": "2026-12-29T19:42:09+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/granizada-riada-potosi-dejan-fallecido-mas-80-ovejas-vida/202612291535471001197.html",
-   "titulo": "Granizada y riada en Potosí dejan un fallecido y más de 80 ovejas sin vida",
-   "resumen": "La Gobernación de Potosí informó este martes que una intensa granizada, seguida de una riada, dejó el saldo de una persona fallecida y más de 80 ovejas muertas en el municipio de Ckochas. El fenómeno climatológico se registró el fin de semana...",
-   "fecha": "2026-12-29T19:35:47+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/alcaldia-ejecuta-demolicion-construcciones-ilegales-tres-notificaciones/202612291531311001194.html",
-   "titulo": "Alcaldía ejecuta demolición de construcciones ilegales tras tres notificaciones",
-   "resumen": "Se trata de edificaciones situadas en la avenida Santa Cruz, detrás de Las Islas. La Subalcaldesa de Adela Zamudio aseguró que se enmarcan en la normativa vigente.",
-   "fecha": "2026-12-29T19:31:31+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/millones-podrian-perder-medicaid-en-2027-que-deberan-demostrar-para-conservar-la-cobertura/",
-   "titulo": "Millones podrían perder Medicaid en 2027: qué deberán demostrar para conservar la cobertura",
-   "resumen": "Las nuevas reglas federales exigirán acreditar 80 horas mensuales de trabajo, estudio u otras actividades habilitadas, salvo para quienes cumplan las exenciones previstas",
-   "fecha": "2026-12-29T19:16:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/galvez-niega-familia-paz-haya-viajado-eeuu-acusa-evo-mentir_1798571413",
-   "titulo": "Gálvez niega que la familia de Paz haya viajado a EEUU y acusa a Evo de mentir",
-   "resumen": "El vocero presidencial aseguró que los familiares del mandatario se encuentran en Tarija y sostuvo que el avión oficial siguió una ruta por Ecuador. También cuestionó la convocatoria del expresidente Evo Morales a una movilización para el 3 de enero, en medio de las emergencias por las riadas.",
-   "fecha": "2026-12-29T19:10:13+00:00",
    "medio": "El Deber"
   }
  ]
