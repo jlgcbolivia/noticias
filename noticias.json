@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:51:22.084947+00:00",
+ "actualizado": "2026-12-31T18:52:32.045324+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,104 @@
  },
  "noticias": [
   {
+   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
+   "titulo": "Economía creativa Evolución en Cochabamba",
+   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
+   "fecha": "2026-12-31T18:52:32.045324+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ministro-de-hidrocarburos-la-subvencion-a-la-gasolina-y-al-glp-va-continuar-PL25848698",
+   "titulo": "Ministro de Hidrocarburos: “La subvención a la gasolina y al GLP va continuar”",
+   "resumen": "El ministro de Hidrocarburos aseguró que se mantienen las subvenciones y destacó un decreto que congela el precio del GLP hasta diciembre de 2027. Pidió calm...",
+   "fecha": "2026-12-31T18:52:32.045324+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tras-su-aprehension-ivan-arias-es-trasladado-a-una-clinica-por-una-descompensacion-en-celdas-de-la-felcc-BL25849923",
+   "titulo": "Tras su aprehensión, Iván Arias es trasladado a una clínica por una descompensación en celdas de la Felcc",
+   "resumen": "El exalcalde de La Paz Iván Arias fue aprehendido por una denuncia por presuntas irregularidades en la contratación de maquinaria, financiamiento y demás obs...",
+   "fecha": "2026-12-31T18:52:32.045324+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/romer-saucedo-reaparece-en-redes-y-acusa-al-ministro-oviedo-HL25847437",
+   "titulo": "Romer Saucedo reaparece en redes y acusa al ministro Oviedo",
+   "resumen": "Romer Saucedo, acusado de tráfico de marihuana líquida y formar parte de una organización que utilizaba la justicia para favorecer a narcotraficante, reapare...",
+   "fecha": "2026-12-31T18:52:32.045324+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/farandula/luis-vega-y-americo-unen-sus-voces-y-estrenan-su-tema-perro-fiel-DL25845512",
+   "titulo": "Luis Vega y Américo unen sus voces y estrenan su tema ‘Perro Fiel’",
+   "resumen": "El cantante boliviano y el reconocido artista chileno estrenaron su nueva colaboración que se encuentra disponible con su videoclip",
+   "fecha": "2026-12-31T18:52:32.045324+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/industriales-cuestionan-alza-impuesto-bebidas-piden-dialogo/202612311434101001300.html",
+   "titulo": "Industriales cuestionan alza del impuesto a las bebidas y piden diálogo",
+   "resumen": "Organizaciones de industriales denunciaron un incremento cercano al 11,8% en las alícuotas específicas del Impuesto a los Consumos Específicos (ICE) para bebidas alcohólicas y no alcohólicas, vigente desde el 1 de enero de 2027, y pidieron al...",
+   "fecha": "2026-12-31T18:34:10+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/peru-extiende-60-dias-estado-emergencia-cinco-principales-carceles_1798741609",
+   "titulo": "Perú extiende por 60 días más el estado de emergencia en cinco de sus principales cárceles",
+   "resumen": "Las cárceles bajo el estado de emergencia, declarado por el Ejecutivo de la presidenta Keiko Fujimori desde el pasado septiembre, son las de Ancón I y Miguel Castro Castro, en la capital Lima; y la prisión de El Porvenir, en la norteña ciudad de Trujillo",
+   "fecha": "2026-12-31T18:26:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/16-estados-de-eeuu-aumentaran-el-salario-minimo-desde-enero-de-2027-cuales-son-y-cuanto-cobraran-los-trabajadores/",
+   "titulo": "16 estados de EEUU aumentarán el salario mínimo desde enero de 2027: cuáles son y cuánto cobrarán los trabajadores",
+   "resumen": "Los ajustes alcanzarán a más de 6,6 millones de empleados y responderán a mecanismos vinculados con la inflación y leyes aprobadas previamente",
+   "fecha": "2026-12-31T18:18:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/estoy-muriendo-sorpresa-aprehenden-exalcalde-ivan-arias/202612311409121001299.html",
+   "titulo": "\"Me estoy muriendo de sorpresa\", aprehenden al exalcalde Iván Arias",
+   "resumen": "El exalcalde de La Paz, Iván Arias, fue aprehendido este jueves tras acudir a declarar junto a otros exfuncionarios municipales por los presuntos delitos de incumplimiento de deberes y contratos lesivos al Estado. “Me estoy muriendo de...",
+   "fecha": "2026-12-31T18:09:12+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/decision-politica-yo-no-he-escapado-dice-arias-aprehension_1798740537",
+   "titulo": "“Es una decisión política. Yo no he escapado”, dice Arias tras su aprehensión",
+   "resumen": "El exalcalde de La Paz fue trasladado a celdas policiales. Su defensa cuestiona la orden fiscal y asegura que no existen elementos suficientes para justificar la medida",
+   "fecha": "2026-12-31T18:08:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/tragedias-enlutaron-deporte-americano-2026_1798740394",
+   "titulo": "Las tragedias que enlutaron al deporte americano en 2026",
+   "resumen": "Accidentes de tránsito, hechos violentos y un siniestro marítimo marcaron un año de dolor para distintas disciplinas deportivas en el continente.",
+   "fecha": "2026-12-31T18:06:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/comarapa-militares-inspeccionan-valvulas-danadas-represa-canada_1798740167",
+   "titulo": "Comarapa: militares inspeccionan las válvulas dañadas de la represa La Cañada",
+   "resumen": "Las lluvias, desborde de ríos y deslizamientos causaron estragos en la provincia cruceña Manuel María Caballero, entre ellos, provocó el taponamiento de las válvulas en la represa, hecho que generó preocupación a las autoridades",
+   "fecha": "2026-12-31T18:02:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/agua-gris-pueblo-esta-usando-evitar-peores-efectos-sequia_1798739999",
+   "titulo": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
+   "resumen": "Cada gota de agua que bebes ha sido reciclada durante miles de millones de años a través de un proceso de evaporación, formación de nubes y lluvias que reabastecen los océanos, lagos, ríos y acuíferos cuyas aguas vuelven a evaporarse, reiniciando así el ciclo permanente",
+   "fecha": "2026-12-31T17:59:59+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/aprehenden-al-exalcalde-ivan-arias-este-denuncia-ensanamiento-y-dice-es-un-proceso-politico/?utm_source=rss&utm_medium=rss&utm_campaign=aprehenden-al-exalcalde-ivan-arias-este-denuncia-ensanamiento-y-dice-es-un-proceso-politico",
+   "titulo": "Aprehenden al exalcalde Iván Arias; éste denuncia “ensañamiento” y dice es un proceso político",
+   "resumen": "La tarde de este jueves, fue aprehendido el exalcalde de La Paz, Iván Arias, acusado por un presunto incumplimiento de deberes. Arias se presentó a declarar ante la Fiscalía y… The post Aprehenden al exalcalde Iván Arias; éste denuncia “ensañamiento” y dice es un proceso político first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-31T17:58:44+00:00",
+   "medio": "Oxígeno"
+  },
+  {
    "url": "https://unitel.bo/noticias/seguridad/aprehenden-al-exalcalde-paceno-ivan-arias-por-presunto-incumplimiento-de-deberes-ML25848895",
    "titulo": "Aprehenden al exalcalde paceño Iván Arias por presunto incumplimiento de deberes",
    "resumen": "La exautoridad municipal es investigada por presuntas irregularidades en la contrataciones y demás observaciones durante su gestión",
@@ -27,6 +125,13 @@
    "resumen": "Este 31 de diciembre, recordamos algunos de los memes que sacaron carcajadas y se apoderaron de las redes sociales durante el año",
    "fecha": "2026-12-31T17:51:22.084947+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/paniagua-sigue-resolver-wydad-peligra-presencia-sudamericano_1798739410",
+   "titulo": "Paniagua sigue sin resolver con Wydad y peligra su presencia el Sudamericano",
+   "resumen": "El delantero boliviano permanece en Tarija y no puede incorporarse a la selección nacional por la negativa del club marroquí. Su representante, Silvio Fontana, explicó en DIEZ que el conflicto es económico y que todavía no hay una solución.",
+   "fecha": "2026-12-31T17:50:10+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/jamir-berdecio-cruza-vereda-convierte-nuevo-jugador-blooming_1798738868",
@@ -44,7 +149,7 @@
   },
   {
    "url": "https://eldeber.com.bo/la-paz/aprehenden-ivan-arias-presuntas-irregularidades-puente-paz_1798738786",
-   "titulo": "Aprehenden a Iván Arias por presuntas irregularidades en el puente de La Paz",
+   "titulo": "Aprehenden a Iván Arias por presuntas irregularidades en la construcción de un puente en La Paz",
    "resumen": "El exalcalde de La Paz fue trasladado a celdas de la Felcc tras acudir a declarar por presuntas irregularidades en la construcción del puente Víctor Paz Estenssoro",
    "fecha": "2026-12-31T17:39:46+00:00",
    "medio": "El Deber"
@@ -68,6 +173,13 @@
    "titulo": "Gobierno realiza su último gabinete ministerial y aprueba seis decretos",
    "resumen": "El Ejecutivo aseguró que la garrafa no subirá de precio durante los próximos meses. Las normas fueron aprobadas en el último gabinete ministerial de 2026, que también evaluó los avances y desafíos de la gestión",
    "fecha": "2026-12-31T17:25:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/egresados-academia-diplomatica-piden-reglas-claras-acceder-servicio-exterior_1798737916",
+   "titulo": "Egresados de la Academia Diplomática piden reglas claras para acceder al Servicio Exterior",
+   "resumen": "La directiva, presidida por Patricia Sanjinés Álvarez, informó que ya tuvo una reunión preparatoria con funcionarios de la Cancillería. Gestiona una audiencia con el canciller Héctor Huanca para proponer cambios en las normas que rigen la carrera diplomática",
+   "fecha": "2026-12-31T17:25:16+00:00",
    "medio": "El Deber"
   },
   {
@@ -120,6 +232,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/seis-canes-reforzaran-controles-ingreso-palmasola_1798736029",
+   "titulo": "Seis canes reforzarán los controles de ingreso a Palmasola",
+   "resumen": "Palmasola es la cárcel más poblada de Bolivia y enfrenta un grave problema de hacinamiento. De los casi 10.000 internos del penal, cerca de 5.000 viven en el PC-4, el sector de régimen abierto.",
+   "fecha": "2026-12-31T16:53:49+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/falta-volcar-mirada-regiones-santa-cruz-cierra-ano-50-50-exige-cambios-2027_1798735967",
    "titulo": "\"Falta volcar la mirada a las regiones\": Santa Cruz cierra el año sin el 50/50 y exige cambios para 2027",
    "resumen": "La vicegobernadora de Santa Cruz señaló que las regiones esperaban avances en la redistribución de recursos y anunció que insistirán en el pacto fiscal durante 2027.",
@@ -167,6 +286,13 @@
    "resumen": "El expresidente del Tribunal Supremo de Justicia (TSJ), Romer Saucedo, reapareció este jueves con un mensaje en redes sociales en el que arremetió contra el Gobierno y vinculó al ministro Marco Antonio Oviedo con el caso de los \"narcovínculos\" registrado durante la época del Movimiento de Izquierda Revolucionaria (MIR). También rechazó las acusaciones en su contra y aseguró que se defenderá cuando exista independencia judicial. \"Me dicen a mí…",
    "fecha": "2026-12-31T16:23:31+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/historia-1-500-millones-personas-museo-grande-mundo-inaugura-india_1798733896",
+   "titulo": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
+   "resumen": "Cuando Kulapat Yantrasast tenía 7 años, una noche se quedó dormido en su habitación y a la mañana siguiente se despertó afuera",
+   "fecha": "2026-12-31T16:18:16+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-presunto-autor-de-un-asesinato-en-1993-fue-capturado-gracias-al-adn-de-su-propia-basura-botellas-de-agua-y-maquinitas-desechadas-lo-delataron/",
@@ -3387,132 +3513,6 @@
    "resumen": "Hace un mes, el suboficial segundo Mayberg Gustavo Mora Navarro, cumplía 44 años. La mitad de su vida fue dedicada a la institución verde olivo donde lo recu...",
    "fecha": "2026-12-30T10:52:33.210344+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/el-papa-llama-a-un-dialogo-constructivo-entre-eeuu-y-cuba-y-evitar-la-violencia-LO25814359",
-   "titulo": "El papa llama a un “diálogo constructivo” entre EEUU y Cuba y evitar la violencia",
-   "resumen": "El papa León XIV condenó “todas las formas de violencia” y pidió que se respete “la soberanía nacional”",
-   "fecha": "2026-12-30T10:52:33.210344+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/jacobo-bucaram-hijo-del-expresidente-de-ecuador-abdala-bucaram-seria-extraditado-en-enero-a-nueva-york-por-narcotrafico/",
-   "titulo": "Jacobo Bucaram, hijo del expresidente de Ecuador Abdalá Bucaram, sería extraditado a Nueva York en enero por narcotráfico",
-   "resumen": "La fiscalía federal estadounidense le imputa tres cargos graves: conspiración para importar estupefacientes, posesión de ametralladoras y asociación ilícita, delitos que pueden acarrear cadena perpetua",
-   "fecha": "2026-12-30T10:48:40+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/babuinos-majestuosos-elefante-duelo-mejores-fotos-naturaleza-2026_1798627125",
-   "titulo": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
-   "resumen": "En la impactante fotografía de arriba, un babuino gelada macho vigila a dos crías en la cima de un acantilado, en las montañas Simien de Etiopía.",
-   "fecha": "2026-12-30T10:38:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-video-del-momento-en-que-dos-aviones-de-combate-f-16-de-taiwan-se-incendian-tras-chocar-en-el-aeropuerto-de-tucson/",
-   "titulo": "El video del momento en que dos aviones de combate F-16 de Taiwán se incendian tras chocar en el aeropuerto de Tucson",
-   "resumen": "La colisión ocurrió durante ejercicios de entrenamiento militar en la base de la Guardia Nacional de Arizona; la Administración Federal de Aviación (FAA) ya investiga las causas del incidente",
-   "fecha": "2026-12-30T10:26:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eju.tv/2026/12/gobierno-garantiza-seguridad-alimentaria-pese-a-los-efectos-de-el-nino/",
-   "titulo": "Gobierno garantiza seguridad alimentaria pese a los efectos de El Niño",
-   "resumen": "",
-   "fecha": "2026-12-30T10:23:57+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/trabajo-amplia-por-60-dias-el-plazo-para-declarar-adecuacion-salarial/",
-   "titulo": "Trabajo amplía por 60 días el plazo para declarar adecuación salarial",
-   "resumen": "",
-   "fecha": "2026-12-30T10:22:24+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-gobierno-aclara-que-no-ha-anunciado-ni-dispuesto-ningun-incremento-en-el-precio-de-la-gasolina/",
-   "titulo": "El Gobierno aclara que «no ha anunciado ni dispuesto ningún incremento en el precio de la gasolina»",
-   "resumen": "",
-   "fecha": "2026-12-30T10:15:21+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-ano-mas-duro-rodrigo-paz-entre-la-estabilidad-y-la-desconfianza/",
-   "titulo": "El año más duro: Rodrigo Paz entre la estabilidad y la desconfianza",
-   "resumen": "",
-   "fecha": "2026-12-30T10:10:23+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/cuba-opositor-boris-gonzalez-denuncia-detencion-opositores-complicidad-izquierda-latinoamericana_1798625061",
-   "titulo": "Cuba: el opositor Boris González denuncia detención de opositores y complicidad de la izquierda latinoamericana",
-   "resumen": "Boris González Arenas (La Habana, 1976) es un periodista independiente, historiador, cineasta y opositor político cubano. En entrevista telefónica con RFI, relató el martes el ambiente que se vive en Cuba tras el ataque estadounidense el lunes contra un astillero de la isla.",
-   "fecha": "2026-12-30T10:04:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cultura/cinemateca-abrira-2027-ciclo-dedicado-cineasta-paolo-agazzi/202612300603241001219.html",
-   "titulo": "La Cinemateca abrirá 2027 con un ciclo dedicado al cineasta Paolo Agazzi",
-   "resumen": "La Cinemateca Boliviana abrirá su programación de 2027 con ocho películas del cineasta Paolo Agazzi, del 3 al 6 de enero.",
-   "fecha": "2026-12-30T10:03:24+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://oxigeno.bo/la-zanahoria-sube-150-en-un-ano-en-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=la-zanahoria-sube-150-en-un-ano-en-santa-cruz",
-   "titulo": "La zanahoria sube 150% en un año en Santa Cruz",
-   "resumen": "El kilo de zanahoria cuesta Bs 20 en el supermercado en Santa Cruz, 150% más que hace un año. Este producto subió más del doble de lo que subió la compra básica de la ciudad, que se encareció 4,6%. The post La zanahoria sube 150% en un año en Santa Cruz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-30T07:28:14+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/",
-   "titulo": "EN VIVO: El Departamento de Estado instó a los estadounidenses en Cuba a permanecer en sus casas en medio de la tensión con La Habana",
-   "resumen": "La advertencia señala que la situación de seguridad es compleja y puede modificarse con rapidez. También indica que la Administración Federal de Aviación (FAA) emitió un nuevo aviso a los aviadores que restringe de forma temporal el sobrevuelo del espacio aéreo cubano por aeronaves estadounidenses",
-   "fecha": "2026-12-30T07:08:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/trump-y-los-paises-del-escudo-de-las-americas-instaron-al-regimen-cubano-a-no-escalar-la-violencia-contra-su-propio-pueblo/",
-   "titulo": "Trump y los países del Escudo de las Américas instaron al régimen cubano a no “escalar la violencia” contra su propio pueblo",
-   "resumen": "“Apoyamos a la población cubana en sus aspiraciones de libertad”, afirma el comunicado conjunto que el mandatario estadounidense firmó junto a los líderes de la coalición. El documento también respalda “las preocupaciones de seguridad expresadas por EEUU en relación con el desarrollo de capacidades de drones y misiles en Cuba”",
-   "fecha": "2026-12-30T06:59:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/rubio-aseguro-que-eeuu-no-busca-dominar-cuba-y-afirmo-que-el-pueblo-merece-determinar-quien-lo-gobierna-y-el-rumbo-de-su-pais/",
-   "titulo": "Marco Rubio afirmó que EEUU no busca dominar Cuba y sostuvo que la democracia es el objetivo final de Washington para la isla",
-   "resumen": "“No queremos dominio. No queremos dominación. Ni siquiera buscamos interferir”, afirmó el canciller estadounidense. Luego agregó que los cubanos merecen “la capacidad de determinar quién los gobierna y el rumbo que puede tomar su país”",
-   "fecha": "2026-12-30T06:18:30+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/marco-rubio-hijo-migrantes-cubanos-influye-dura-politica-trump-america-latina_1798606708",
-   "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
-   "resumen": "El lunes, Rubio estuvo al lado de Trump defendiendo que el \"ataque de precisión\" contra una instalación militar en La Habana era necesario para proteger a EE.UU. ante lo que describieron como una amenaza a la seguridad nacional.",
-   "fecha": "2026-12-30T04:58:28+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial/?utm_source=rss&utm_medium=rss&utm_campaign=la-plata-baja-31-desde-septiembre-en-la-cotizacion-oficial",
-   "titulo": "La plata baja 31% desde septiembre en la cotización oficial",
-   "resumen": "La onza de plata cuesta 44,50 dólares en la cotización oficial de Bolivia, 31% menos que a fines de septiembre. El dato corresponde a la segunda quincena de diciembre y proviene del SENARECOM y del Ministerio de Minería. The post La plata baja 31% desde septiembre en la cotización oficial first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-30T04:51:56+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/mega-millions-resultados-ganadores-del-29-de-diciembre-de-2026/",
-   "titulo": "Mega Millions: resultados ganadores del 29 de diciembre de 2026",
-   "resumen": "Esta lotería estadounidense hace dos sorteos a la semana, cada martes y viernes, en los que hay la posibilidad de conseguir varios millones de dólares",
-   "fecha": "2026-12-30T04:31:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/de-monroe-a-donroe-como-trump-revive-una-historica-doctrina-para-reafirmar-el-dominio-de-eeuu-en-america-latina/",
-   "titulo": "De Monroe a Donroe: cómo Trump revive una histórica doctrina para reafirmar el dominio de EEUU en América Latina",
-   "resumen": "La estrategia quedó plasmada en la Estrategia de Seguridad Nacional de 2025 bajo el nombre de “Corolario Trump a la Doctrina Monroe”. El documento plantea una política de mayor influencia estadounidense en el continente, con énfasis en la contención de la presencia de potencias extranjeras, el combate contra el narcotráfico, el control de la migración ilegal y la protección del acceso a recursos esenciales y rutas comerciales",
-   "fecha": "2026-12-30T04:30:51+00:00",
-   "medio": "Infobae"
   }
  ]
 }
