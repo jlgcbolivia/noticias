@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T02:03:45.913831+00:00",
+ "actualizado": "2026-12-31T02:57:15.506023+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,24 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/presidente-cubano-promete-no-arrodillarse-ante-el-imperio-de-eeuu-PM25838601",
+   "titulo": "Presidente cubano promete no arrodillarse “ante el imperio” de EEUU",
+   "resumen": "Dos días después del ataque de cazas estadounidenses contra instalaciones militares, los habaneros han vuelto a su rutina en medio de las penurias económicas",
+   "fecha": "2026-12-31T02:57:15.506023+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/4-meses-detencion-preventiva-presunto-testaferro-romer-saucedo",
+   "titulo": "4 meses de detención preventiva para presunto testaferro de Romer Saucedo",
+   "resumen": "La Justicia determinó este miércoles la detención preventiva por 120 días en la cárcel de Palmasola para Jorge C., presunto testaferro del expresidente del Tribunal Supremo de Justicia (TSJ), Romer Saucedo, dentro del proceso que se sigue por el caso Maletas. La fiscal Rocío Medrano informó que, durante la audiencia de medidas cautelares, la autoridad jurisdiccional valoró los indicios presentados que vinculan al hombre con el magistrado y con…",
+   "fecha": "2026-12-31T02:17:11+00:00",
+   "medio": "Los Tiempos"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/a-horas-del-ano-nuevo-persisten-filas-y-reclamos-por-abastecimiento-de-gasolina-BM25837457",
    "titulo": "A horas del Año Nuevo, persisten filas y reclamos por abastecimiento de gasolina",
@@ -57,11 +71,25 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261230/miedo-zozobra-tipuani-azote-riadas",
+   "titulo": "Miedo y zozobra en Tipuani por el azote de las riadas",
+   "resumen": "El miedo a una nueva inundación mantiene en constante alerta a las familias de la comunidad de La Rinconada, en el municipio de Tipuani, a menos de 300 kilómetros por carretera al norte de la sede de gobierno, donde el desborde del río dejó viviendas inundadas y pertenencias cubiertas de lodo. Un equipo de Notivisión llegó hasta esta población y evidenció la magnitud de los daños ocasionados por la fuerza del agua, que en cuestión de minutos…",
+   "fecha": "2026-12-31T02:03:06+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/costa-rica/2026/12/31/banda-cedes-don-bosco-de-costa-rica-brilla-en-estados-unidos-y-se-prepara-para-el-desfile-de-las-rosas/",
    "titulo": "Banda CEDES Don Bosco de Costa Rica brilla en Estados Unidos y se prepara para el Desfile de las Rosas",
    "resumen": "La agrupación conquistó al público de Disneyland y se convertirá en la primera banda colegial costarricense en participar en el tradicional evento de Año Nuevo en California.",
    "fecha": "2026-12-31T01:59:50+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/caso-maderas-forestales-perdieron-us-30-millones-piden-ayuda-gobierno-reactivar-mercado_1798681383",
+   "titulo": "Caso maderas: forestales perdieron $us 30 millones y piden ayuda al Gobierno para reactivar el mercado",
+   "resumen": "El sector señaló que a causa de esta negligencia el sector perdió el mercado internacional que tenía, pues de 33 países a los que exportaba, ahora solo llega a diez",
+   "fecha": "2026-12-31T01:43:03+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/veltze-cuestiona-que-bolivia-haya-enfilado-ayer-putin-hoy-trump-pide-volver-alineamiento/202612302136031001271.html",
@@ -85,6 +113,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261230/ola-calor-norte-argentina-deja-al-menos-37-muertos",
+   "titulo": "Ola de calor en el norte de Argentina deja al menos 37 muertos",
+   "resumen": "Al menos 37 personas murieron durante la semana de Navidad en dos provincias del noroeste de Argentina, durante una ola de calor extremo que elevó las temperaturas en algunas zonas a 55 grados Celsius, informaron este miércoles las autoridades sanitarias locales. En zonas de Brasil o Bolivia se han dado estos días también olas de calor. \"Tenemos un registro de 34 personas fallecidas. Muchas con alguna patología preexistente pero complicada por…",
+   "fecha": "2026-12-31T01:22:41+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/envian-palmasola-120-dias-presunto-testaferro-saucedo/202612302108551001268.html",
    "titulo": "Envían a Palmasola por 120 días a presunto “testaferro” de Saucedo",
    "resumen": "El abogado Jorge Chavarría fue enviado con detención preventiva al centro penitenciario de Palmasola, en el marco del denominado caso Maletas. La Fiscalía fundamentó los indicios que sustentan la imputación y señaló que las investigaciones continúan.",
@@ -97,6 +132,13 @@
    "resumen": "Identificaron como puntos críticos el kilómetro 93, la zona de Copacabana y Siete Curvas, debido a deslizamientos. Existe congestionamiento vehicular.",
    "fecha": "2026-12-31T01:06:00+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261230/disponen-cierre-temporal-caverna-umajalanta-prevenir-su-deterioro",
+   "titulo": "Disponen el cierre temporal de la Caverna Umajalanta para prevenir su deterioro",
+   "resumen": "La Caverna de Umajalanta permanecerá cerrada temporalmente del 15 de enero al 28 de febrero de 2027, con el objetivo de prevenir el deterioro de sus formaciones calcáreas y facilitar su regeneración ambiental. La Dirección del Parque Nacional Torotoro dio a conocer la determinación mediante un comunicado, en cumplimiento de la Resolución Administrativa N° 0021/2026 de Cierre Técnico Ambiental del sitio turístico, ubicado en el norte de Potosí.",
+   "fecha": "2026-12-31T01:05:35+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/politica/velasco-dice-que-el-problema-del-combustible-se-puede-solucionar-en-48-horas-pero-hay-alguien-que-no-quiere-KM25834349",
@@ -211,6 +253,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/santa-cruz/dejar-atras-pesa-enfocarse-esencial-claves-cumplir-metas-2027_1798676660",
+   "titulo": "Dejar atrás lo que pesa y enfocarse en lo esencial: las claves para cumplir las metas en 2027",
+   "resumen": "Rosario Moreno, Life & Executive Coach, conferencista y directora de Liderazgo Integral, sostuvo que los deseos necesitan un plan, un sistema y constancia para convertirse en realidad, y recordó que el mejor momento para comenzar es el presente",
+   "fecha": "2026-12-31T00:24:20+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/cuba/2026/12/31/trump-notifico-formalmente-al-congreso-de-estados-unidos-sobre-la-operacion-militar-en-el-puerto-de-la-habana/",
    "titulo": "Trump notificó formalmente al Congreso de Estados Unidos sobre la operación militar en el puerto de La Habana",
    "resumen": "El mandatario sostuvo que la ofensiva del 28 de diciembre destruyó instalaciones vinculadas al desarrollo y almacenamiento de armamento no tripulado. Aseguró que no participaron tropas terrestres y que la intervención buscó proteger los intereses estadounidenses",
@@ -295,11 +344,25 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261230/este-jueves-habra-lluvias-intensas-4-departamentos",
+   "titulo": "Este jueves habrá lluvias intensas en 4 departamentos",
+   "resumen": "Lluvias intensas, superiores a los 20 milímetros (mm), caerán este jueves 31 de diciembre a los departamentos de Cochabamba, Chuquisaca, Santa Cruz y Tarija, es el pronóstico del Servicio Nacional de Meteorología e Hidrología (Senamhi) según una nota de prensa que el Gobierno difundió este miércoles. El pronóstico, elaborado con datos de 100 estaciones meteorológicas, recogidos el 27 de diciembre, precisa que el fenómeno ocurrirá en el último…",
+   "fecha": "2026-12-30T23:29:00+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/pagaron-us-200-000-libertad-productora-arroz-secuestrada-montero_1798672982",
    "titulo": "Pagaron $us 200.000 por la libertad de la productora de arroz secuestrada en Montero",
    "resumen": "La autoridad fiscal precisó que el pago se realizó en el Chapare, a través de un familiar cercano y sin la intervención del Ministerio Público ni de la Policía",
    "fecha": "2026-12-30T23:23:02+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261230/hubo-33036-familias-afectadas-fenomenos-naturales-cochabamba-este-ano",
+   "titulo": "Hubo 33.036 familias afectadas por fenómenos naturales en Cochabamba este año",
+   "resumen": "Un total de 33.036 familias fueron afectadas y damnificadas por nevadas, heladas, sequías, incendios e inundaciones en 31 municipios de Cochabamba durante la gestión 2026, según el balance departamental del Viceministerio de Defensa Civil, con corte al 30 de diciembre. El reporte del Sistema Integrado de Información y Alerta para la Gestión del Riesgo de Desastres (Sinager-SAT) contabiliza 21.016 familias afectadas y 12.020 damnificadas.…",
+   "fecha": "2026-12-30T23:20:23+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/gobernador-acude-sepelio-suboficial-mayberg-gustavo-mora_1798672712",
@@ -328,6 +391,13 @@
    "resumen": "El cuarto mandato del dirigente progresista contará con cuatro carteras más con respecto a la actual administración, que empezó con 37, y tendrá el mayor número de despachos desde la redemocratización del país, en 1985",
    "fecha": "2026-12-30T23:10:32+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/estafas-digitales-fiscalia-investigara-tambien-denuncias-falsas",
+   "titulo": "Estafas digitales: fiscalía investigará también las denuncias falsas",
+   "resumen": "El Ministerio Público investigará y exigirá responsabilidades a las personas que presenten denuncias falsas o temerarias por presuntas estafas digitales, en el marco de las acciones que se impulsan para combatir el incremento de estos delitos, informó este jueves el fiscal departamental de La Paz, Gabriel Quiroga. “Vamos a investigar porque tenemos que ser muy rígidos y frontales contra los delincuentes que están haciendo esto, pero también…",
+   "fecha": "2026-12-30T23:06:52+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/the-strongest-refuerza-ataque-incorporacion-cesar-menacho_1798671388",
@@ -603,6 +673,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261230/gobierno-negocia-mejores-condiciones-exportar-eeuu",
+   "titulo": "Gobierno negocia mejores condiciones para exportar a EEUU",
+   "resumen": "El Gobierno boliviano avanza en negociaciones con Estados Unidos para reducir los aranceles que afectan a los productos nacionales y ampliar sus posibilidades de ingreso a ese mercado, informó el presidente Rodrigo Paz, agregando luego que en el corto plazo podrían conocerse resultados de las gestiones.",
+   "fecha": "2026-12-30T21:04:43+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/la-paz/paz-alto-despliegan-2-000-policias-reforzar-seguridad-ano-nuevo_1798664370",
    "titulo": "La Paz y El Alto despliegan 2.000 policías para reforzar la seguridad por Año Nuevo",
    "resumen": "El despliegue también contempla el reforzamiento de los controles en los principales accesos a ambas ciudades, entre ellos las avenidas Juan Pablo II, 6 de Marzo y Bolivia, así como la carretera a Viacha",
@@ -615,6 +692,13 @@
    "resumen": "El periodista independiente Harol Salvatierra perdió su vehículo y equipos valuados en $us 20.000, durante los enfrentamientos del 30 de diciembre de 2022 en Santa Cruz. Denuncia que nunca recibió resarcimiento y que la investigación no avanzó",
    "fecha": "2026-12-30T20:58:31+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/gobernador-cruceno-quiere-juicio-penal-policia-muerto-hospital-publico",
+   "titulo": "Gobernador cruceño quiere juicio penal por policía muerto en hospital público",
+   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, anunció que presentará una denuncia penal ante el Ministerio Público por la presunta negligencia y denegación de auxilio al efectivo policial que falleció desangrado después de llegar al Hospital San Juan de Dios con una herida de bala en el abdomen. Además, Velasco instruirá una auditoría médica independiente y activará procesos administrativos para establecer responsabilidades.",
+   "fecha": "2026-12-30T20:57:38+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://erbol.com.bo/seguridad/estafas-digitales-fiscal-advierte-con-investigar-tambi%C3%A9n-las-denuncias-falsas",
@@ -3428,90 +3512,6 @@
    "titulo": "Gálvez niega que la familia de Paz haya viajado a EEUU y acusa a Evo de mentir",
    "resumen": "El vocero presidencial aseguró que los familiares del mandatario se encuentran en Tarija y sostuvo que el avión oficial siguió una ruta por Ecuador. También cuestionó la convocatoria del expresidente Evo Morales a una movilización para el 3 de enero, en medio de las emergencias por las riadas.",
    "fecha": "2026-12-29T19:10:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/ministerio-de-defensa-alerta-sobre-riesgo-alto-de-que-ceda-el-muro-de-contencion-de-tipuani-HP25800171",
-   "titulo": "Ministerio de Defensa alerta sobre “riesgo alto” de que ceda el muro de contención de Tipuani",
-   "resumen": "Entre el 21 y el 28 de diciembre se reportaron tres desaparecidos en este municipio por causas vinculadas al clima, mientras que el saldo nacional asciende a...",
-   "fecha": "2026-12-29T18:58:56.753367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/evismo-confirma-movilizaciones-para-el-3-de-enero-y-declara-alerta-en-defensa-de-evo-morales-BP25801473",
-   "titulo": "Evismo confirma movilizaciones para el 3 de enero y declara alerta en defensa de Evo Morales",
-   "resumen": "Tras un ampliado de las Seis Federaciones del Trópico de Cochabamba, también se declaró estado de alerta en defensa de Evo Morales, así como también se diero...",
-   "fecha": "2026-12-29T18:58:56.753367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-expresa-sus-condolencias-a-la-familia-del-suboficial-mora-y-promete-apoyo-del-estado-IP25800686",
-   "titulo": "Paz expresa sus condolencias a la familia del suboficial Mora y promete apoyo del Estado",
-   "resumen": "El suboficial segundo Mayber Gustavo Mora fue asesinado durante el operativo para capturar a un extranjero que había acribillado a un padre y a su hijo en un...",
-   "fecha": "2026-12-29T18:58:56.753367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/potencias-mundiales-instan-a-eeuu-a-no-volver-a-atacar-a-cuba-LP25801291",
-   "titulo": "Potencias mundiales instan a EEUU a no volver a atacar a Cuba",
-   "resumen": "El ataque ordenado por Trump arrastra a Estados Unidos a un nuevo conflicto en un año marcado por la captura del expresidente venezolano Nicolás Maduro y la ...",
-   "fecha": "2026-12-29T18:58:56.753367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/viviendas-danadas-caminos-afectados-y-cultivos-perdidos-entre-las-afectaciones-por-el-clima-en-cochabamba-EP25800703",
-   "titulo": "Viviendas dañadas, caminos afectados y cultivos perdidos, entre las afectaciones por el clima en Cochabamba",
-   "resumen": "Las constantes lluvias y la sequía en regiones cochabambinas están causando grandes pérdidas en el departamento",
-   "fecha": "2026-12-29T18:58:56.753367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/los-clubes-bolivianos-eligen-entrenadores-bajo-la-consigna-de-no-fallar-OJ25798363",
-   "titulo": "Los clubes bolivianos eligen entrenadores bajo la consigna de no fallar",
-   "resumen": "Los dirigentes de los 16 clubes de la División Profesional realizan un minucioso análisis para evitar equivocarse con la elección de entrenadores para el próximo año. En la temporada anterior, ningún club mantuvo a su director técnico desde el principio hasta el final. Se ha vuelto habitual que el p...",
-   "fecha": "2026-12-29T18:58:56.753367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/max-verstappen-elegido-piloto-del-ano-por-los-directores-de-equipo-de-f1-BJ25797420",
-   "titulo": "Max Verstappen, elegido piloto del año por los directores de equipo de F1",
-   "resumen": "El neerlandés Max Verstappen ha sido elegido piloto del año por sexta temporada consecutiva por los directores de equipo de la Fórmula 1 por delante del campeón, el italiano Kimi Antonelli, anunció este martes la competición en un comunicado. Pese a que el tetracampeón finalizó en segunda posición e...",
-   "fecha": "2026-12-29T18:58:56.753367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/opositores-denuncian-cercos-detenciones-cuba-ataque-estados-unidos_1798570565",
-   "titulo": "Opositores denuncian cercos y detenciones en Cuba tras el ataque de Estados Unidos",
-   "resumen": "De acuerdo con su relato, Soler junto a su esposo, el expreso político Ángel Moya, se encuentran \"bajo vigilancia y sin servicio de internet\" en estos momentos, y fueron advertidos por la Seguridad del Estado de que serían detenidos si abandonan su vivienda, ubicada en el barrio habanero de Lawton.",
-   "fecha": "2026-12-29T18:56:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261229/gobierno-desmiente-evo-niega-que-familia-paz-haya-acompanado-eeuu",
-   "titulo": "Gobierno desmiente a Evo y niega que la familia de Paz lo haya acompañado a EEUU",
-   "resumen": "El Gobierno desmintió las aseveraciones de Evo Morales, quien este martes sostuvo que la familia del presidente Rodrigo Paz había viajado a Boca Ratón en Estados Unidos, usando recursos del Estado. \"Evo Morales Ayma es un mentiroso que está utilizando información de manera sesgada, afirmando cosas que no son verdad. Está afirmando que la familia del Presidente está de vacaciones en los Estados Unidos, que se había utilizado el avión en esa…",
-   "fecha": "2026-12-29T18:55:12+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/galvez-admite-ola-violencia-santa-cruz-descarta-vinculo-directo-redes-criminales_1798570077",
-   "titulo": "Gálvez admite ola de violencia en Santa Cruz y descarta vínculo directo con redes criminales",
-   "resumen": "El vocero presidencial reconoció la preocupación del Gobierno por la escalada de violencia y anunció más acciones de seguridad, entre ellas controles migratorios y refuerzo de equipamiento. El departamento cruceño cuenta con 7.511 policías, tras la incorporación de 500 nuevos efectivos.",
-   "fecha": "2026-12-29T18:47:57+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/quienes-usan-sus-vehiculos-para-trabajar-en-eeuu-tendran-una-nueva-deduccion-desde-enero-de-2027/",
-   "titulo": "Quienes usan sus vehículos para trabajar en EEUU tendrán una nueva deducción desde enero de 2027",
-   "resumen": "La modificación también contempla cambios en los montos aplicables a traslados médicos y determinadas reubicaciones por motivos laborales",
-   "fecha": "2026-12-29T18:47:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tres-operativos-dieron-colombiano-asesino-suegro-cunado-cobrarle-us-21mil_1798569957",
-   "titulo": "Tres operativos dieron con el colombiano que asesinó a su suegro y a su cuñado tras cobrarle $us 21mil",
-   "resumen": "El extranjero huyó en una motocicleta luego de asesinar al padre y hermano de su pareja, recorrió varios inmuebles, en una de ellas dejó las prendas que vestía y terminó refugiándose en la zona Sur, donde fue localizado y abatido por la Policía.",
-   "fecha": "2026-12-29T18:45:57+00:00",
    "medio": "El Deber"
   }
  ]
