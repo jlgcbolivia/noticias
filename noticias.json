@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:01:04.044767+00:00",
+ "actualizado": "2026-12-31T05:58:22.693512+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-firmo-la-orden-ejecutiva-que-prohibe-las-transferencias-de-dinero-de-estados-unidos-a-somalia/",
+   "titulo": "Trump firmó la orden ejecutiva que prohíbe las transferencias de dinero de Estados Unidos a Somalia",
+   "resumen": "La Casa Blanca justificó la medida ante el riesgo de que los fondos lleguen a Al-Shabaab, un grupo terrorista vinculado con Al-Qaeda que combate al Gobierno somalí desde hace dos décadas",
+   "fecha": "2026-12-31T05:38:46+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/estados-unidos-pidio-acelerar-el-reemplazo-de-algoritmos-vulnerables-en-entidades-publicas-ante-los-avances-de-la-ia/",
+   "titulo": "Estados Unidos pidió acelerar el reemplazo de algoritmos vulnerables en entidades públicas ante los avances de la IA",
+   "resumen": "La futura capacidad de los ordenadores cuánticos para vulnerar sistemas de cifrado criptográficos surge como una de las principales preocupaciones para Washington en materia de seguridad estatal y privada",
+   "fecha": "2026-12-31T05:32:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-ratifico-su-defensa-de-la-operacion-militar-contra-cuba-y-advirtio-que-no-permitira-que-un-regimen-hostil-amenace-su-seguridad/",
+   "titulo": "EEUU ratificó su defensa de la operación militar contra Cuba y advirtió que no permitirá que un “régimen hostil” amenace su seguridad",
+   "resumen": "“Esta es nuestra patria, colonizada por nuestros antepasados, y no nos disculpamos por defenderla”, afirmó el asesor de la Casa Blanca Stephen Miller en un comunicado publicado en su cuenta de X",
+   "fecha": "2026-12-31T05:01:24+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/el-diesel-baja-nuevamente-y-cierra-el-ano-en-bs-1689-por-litro-NL25840379",
    "titulo": "El diésel baja nuevamente y cierra el año en Bs 16,89 por litro",
@@ -3490,27 +3511,6 @@
    "url": "https://unitel.bo/noticias/economia/ministro-blanco-sobre-las-filas-por-gasolina-la-gente-esta-especulando-y-causando-zozobra-AP25802299",
    "titulo": "Ministro Blanco sobre las filas por gasolina: “La gente está especulando y causando zozobra”",
    "resumen": "El ministro de Hidrocarburos aseguró que no está previsto un incremento al precio de los combustibles y anunció que el decreto que regula el precio de la gas...",
-   "fecha": "2026-12-29T19:55:48.740156+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/cual-es-el-estado-de-salud-de-los-policias-heridos-en-el-enfrentamiento-en-santa-cruz-DP25801839",
-   "titulo": "¿Cuál es el estado de salud de los policías heridos en el enfrentamiento en Santa Cruz?",
-   "resumen": "Uno de los uniformados permanece en terapia intensiva y será intervenido quirúrgicamente la tarde de este martes",
-   "fecha": "2026-12-29T19:55:48.740156+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/lluvias-provocan-derrumbes-y-dejan-intransitables-algunas-rutas-hacia-los-yungas-de-la-paz-AP25801771",
-   "titulo": "Lluvias provocan derrumbes y dejan intransitables algunas rutas hacia los Yungas de La Paz",
-   "resumen": "Los derrumbes, deslizamientos y daños en las plataformas afectan la circulación hacia Chulumani, La Asunta y Caranavi. La Policía recomienda utilizar rutas a...",
-   "fecha": "2026-12-29T19:55:48.740156+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/clubes-bolivianos-eligen-a-sus-tecnicos-bajo-la-consigna-de-no-fallar-OJ25798363",
-   "titulo": "Clubes bolivianos eligen a sus técnicos bajo la consigna de no fallar",
-   "resumen": "Los dirigentes de los 16 clubes de la División Profesional realizan un minucioso análisis para evitar equivocarse con la elección de entrenadores para el próximo año. En la temporada anterior, ningún club mantuvo a su director técnico desde el principio hasta el final. Se ha vuelto habitual que el p...",
    "fecha": "2026-12-29T19:55:48.740156+00:00",
    "medio": "Unitel"
   }
