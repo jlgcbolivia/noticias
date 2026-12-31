@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:20:02.662333+00:00",
+ "actualizado": "2026-12-31T09:55:30.236616+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/del-desierto-al-entretenimiento-como-las-vegas-se-convirtio-en-uno-de-los-principales-destinos-turisticos/",
+   "titulo": "Del desierto al entretenimiento: cómo Las Vegas se convirtió en uno de los principales destinos turísticos",
+   "resumen": "La localidad de Nevada pasó de ser una ciudad de paso a un centro de diversión y luces gracias a dos cambios históricos en la zona",
+   "fecha": "2026-12-31T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/casi-6-kilometros-y-una-autopista-como-barrera-la-historia-del-leon-marino-que-sorprendio-a-una-familia-de-california/",
+   "titulo": "Casi 6 kilómetros y una autopista como barrera: la historia del león marino que sorprendió a una familia de California",
+   "resumen": "El animal fue hallado circulando sobre la vía antes de quedar confinado en una vivienda, y los exámenes posteriores revelaron una condición médica que explicaría por qué se alejó tanto de su hábitat natural",
+   "fecha": "2026-12-31T09:00:01+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/la-embajada-de-estados-unidos-en-cuba-renovo-la-alerta-de-seguridad-y-pidio-a-sus-ciudadanos-que-consideren-abandonar-la-isla/",
    "titulo": "La Embajada de Estados Unidos en Cuba renovó la alerta de seguridad y pidió a sus ciudadanos que consideren abandonar la isla",
@@ -62,6 +76,13 @@
    "resumen": "Esta lotería estadounidense lleva a cabo tres sorteos a la semana, los lunes, miércoles y sábados, en los que puedes ganar varios millones de dólares",
    "fecha": "2026-12-31T04:31:34+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261230/comienza-tregua-rusia-ucrania-marcada-ataques-previos",
+   "titulo": "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
+   "resumen": "La tregua de fin de año entre Rusia y Ucrania entró en vigor el miércoles poco después de acusaciones mutuas de ataques mortales en la antesala del segundo de los tres altos al fuego pactados entre ambas partes con la mediación de Estados Unidos para las fiestas navideñas. El alto al fuego entró en vigor a las 21:01 GMT y durará hasta la misma hora del 1 de enero, indicaron las fuerzas armadas de ambos países. El acuerdo se aplica al uso de…",
+   "fecha": "2026-12-31T03:56:38+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eju.tv/2026/12/la-dictadura-de-cuba-desafio-a-trump-y-descarto-negociaciones-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
@@ -491,10 +512,24 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://eldeber.com.bo/opinion/deber-salvar-vidas-encima-cualquier-excusa_1798671427",
+   "titulo": "El deber de salvar vidas por encima de cualquier excusa",
+   "resumen": "",
+   "fecha": "2026-12-30T22:57:07+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/the-strongest-refuerza-ataque-incorporacion-cesar-menacho_1798671388",
    "titulo": "The Strongest refuerza su ataque con la incorporación de César Menacho",
    "resumen": "El atacante cruceño se suma al conjunto paceño, que continúa reforzando su plantel con la mira puesta en la Copa Libertadores 2027.",
    "fecha": "2026-12-30T22:56:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1798671257",
+   "titulo": "Cara a cara",
+   "resumen": "",
+   "fecha": "2026-12-30T22:54:17+00:00",
    "medio": "El Deber"
   },
   {
@@ -509,6 +544,13 @@
    "titulo": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
    "resumen": "El presidente de Cuba, Miguel Díaz-Canel, dijo que su gobierno no está dispuesto a \"rendirse y arrodillarse ante el imperio\" dos días después de que el ejército estadounidense atacara una instalación militar en La Habana, la capital cubana.",
    "fecha": "2026-12-30T22:48:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/remembranzas-ano-nuevo_1798670896",
+   "titulo": "Remembranzas del Año Nuevo",
+   "resumen": "",
+   "fecha": "2026-12-30T22:48:16+00:00",
    "medio": "El Deber"
   },
   {
@@ -551,6 +593,27 @@
    "titulo": "Fiscalía, ASFI y Asoban articulan acciones para combatir las estafas digitales",
    "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, informó que las diferentes instituciones asumirán el compromiso de tomar las medidas necesarias para atender las denuncias que se presenten",
    "fecha": "2026-12-30T22:46:07+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/otra-mitad-cuenta_1798670652",
+   "titulo": "La otra mitad de la cuenta",
+   "resumen": "",
+   "fecha": "2026-12-30T22:44:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/urupabol-valor-geoestrategico-diplomatico_1798670473",
+   "titulo": "URUPABOL: su valor geoestratégico y diplomático",
+   "resumen": "",
+   "fecha": "2026-12-30T22:41:13+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/educacion-bolivia-no-podemos-seguir-ensenando-pasado_1798670153",
+   "titulo": "Educación en Bolivia: no podemos seguir enseñando para el pasado",
+   "resumen": "",
+   "fecha": "2026-12-30T22:35:53+00:00",
    "medio": "El Deber"
   },
   {
@@ -3449,69 +3512,6 @@
    "titulo": "Nació Mariah, la quinta hija de Neymar",
    "resumen": "\"Día 29 de diciembre, 8 de la mañana, todo el mundo aquí y la sala de espera llena. Estoy feliz de estar viviendo este momento. Es para que sepas que desde el primer día de tu vida fuiste amada\", afirmó el atacante, usando una bata de hospital, en un vídeo publicado por su esposa en redes sociales y en el que aparecen diferentes tomas de la preparación para el parto y de la niña recién nacida en brazos de sus padres.",
    "fecha": "2026-12-29T20:18:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/deuda-us-21000-desencadeno-doble-crimen-que-termino-asesino-policia-muertos/202612291609481001201.html",
-   "titulo": "Deuda de $us 21.000 desencadenó doble crimen que terminó con el asesino y un policía muertos",
-   "resumen": "El comandante general de la Policía, Adrián Álvarez, reveló nuevos detalles del doble asesinato en el Plan 3.000. La pareja del colombiano conocía la deuda y los conflictos previos con su padre y hermano. También fueron aprehendidos un presunto socio del extranjero y la pareja de este.",
-   "fecha": "2026-12-29T20:09:48+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/ana-fabia-i-sera-arcangel-primera-precarnavalera-este-sabado_1798574924",
-   "titulo": "Ana Fabia I será un arcángel en la primera precarnavalera, este sábado",
-   "resumen": "La primera precarnavalera del Carnaval Cruceño 2027 transportará al público a una época de historia, arte y esplendor",
-   "fecha": "2026-12-29T20:08:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/ministro-camacho-anticipa-dialogo-tripartito-determinar-posible-incremento-salarial_1798574919",
-   "titulo": "Ministro Camacho anticipa diálogo tripartito para determinar el posible incremento salarial",
-   "resumen": "\"Eso significa que 14 de 100 bolivianos tienen un sueldo, 14 de 100 bolivianos reciben una atención de salud y 14 de 100 bolivianos tienen acceso a la jubilación. El 86% no tiene esos beneficios\", mencionó.",
-   "fecha": "2026-12-29T20:08:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/una-amenaza-anonima-aislo-un-vuelo-de-air-france-en-miami-y-freno-las-llegadas-al-aeropuerto-por-mas-de-una-hora/",
-   "titulo": "Una amenaza anónima aisló un vuelo de Air France en Miami y frenó las llegadas al aeropuerto por más de una hora",
-   "resumen": "El Boeing 777 procedente de París fue trasladado a una zona remota del aeródromo, donde agentes del sheriff realizaron un barrido que concluyó pasada la medianoche sin arrestos ni heridos",
-   "fecha": "2026-12-29T20:05:25+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/tensa-sesion-onu-rechaza-ataque-ee-uu-cuba-pide-levantar-embargo_1798574703",
-   "titulo": "Una tensa sesión de la ONU rechaza el ataque de EE.UU. a Cuba y pide levantar el embargo",
-   "resumen": "La reunión, que se extendió más de tres horas y en la que comparecieron más de 30 países, fue convocada por vía de emergencia a petición de Cuba con el apoyo de Rusia y China, después de que EE.UU. atacara este lunes una base militar del puerto de La Habana",
-   "fecha": "2026-12-29T20:05:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/magisterio-rural-cumple-octava-marcha-rechaza-politicas-gobierno/202612291603511001200.html",
-   "titulo": "Magisterio rural cumple su octava marcha y rechaza las políticas del Gobierno",
-   "resumen": "La ejecutiva Margarita Veneros Rojas cuestionó la gestión del Gobierno central y exigió más presupuesto para educación, infraestructura y equipamiento.",
-   "fecha": "2026-12-29T20:03:51+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/costa-rica/2026/12/29/policias-de-costa-rica-se-capacitaron-con-protocolos-del-ejercito-de-estados-unidos-para-salvar-vidas-durante-operativos/",
-   "titulo": "Policías de Costa Rica se capacitaron con protocolos del Ejército de Estados Unidos para salvar vidas durante operativos",
-   "resumen": "La formación reunió a 30 oficiales de cinco cuerpos de seguridad, quienes también recibieron equipos individuales de primeros auxilios para utilizar durante sus labores.",
-   "fecha": "2026-12-29T20:03:41+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/acusan-a-21-personas-en-texas-por-un-fraude-bancario-que-apunto-a-cuentas-con-usd-373-millones/",
-   "titulo": "Acusan a 21 personas en Texas por un fraude bancario que apuntó a cuentas con USD 373 millones",
-   "resumen": "La red usó Telegram, documentos falsos y empleados sobornados de AT&T; otro caso acusa a dos directivos de Spectra Bank de cobrar USD 785.000 por aprobar préstamos",
-   "fecha": "2026-12-29T20:01:38+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/campana-solidaria-atiende-cientos-personas-situacion-calle-bolivia_1798574490",
-   "titulo": "Una campaña solidaria atiende a cientos de personas en situación de calle en Bolivia",
-   "resumen": "La iniciativa, denominada 'El buen samaritano', entregó a estas personas alimentos, ropa nueva o en buen estado y les ofrecieron atención médica, baño, corte de cabello y la emisión de carnet de identidad en caso de no tenerlo",
-   "fecha": "2026-12-29T20:01:30+00:00",
    "medio": "El Deber"
   }
  ]
