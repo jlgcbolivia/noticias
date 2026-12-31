@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:55:30.236616+00:00",
+ "actualizado": "2026-12-31T10:54:08.874611+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/tendencias/la-remota-isla-navidad-en-kiribati-el-primer-lugar-en-dar-la-bienvenida-a-2027-NL25842719",
+   "titulo": "La remota Isla Navidad, en Kiribati, el primer lugar en dar la bienvenida a 2027",
+   "resumen": "Kiritimati, en Kiribati, se convirtió en el primer territorio del mundo en recibir el 2027, dando inicio a las celebraciones de Año Nuevo en el Pacífico",
+   "fecha": "2026-12-31T10:54:08.874611+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/el-precio-del-di%C3%A9sel-cae-por-debajo-de-bs-17-para-terminar-el-a%C3%B1o",
+   "titulo": "El precio del diésel cae por debajo de Bs 17 para terminar el año",
+   "resumen": "El precio del litro de diésel disminuyó a Bs 16,89 desde las cero horas de este jueves 31 fe diciembre, con lo que el combustible termina el año 2026 por debajo de los Bs 17, según la actualización difundida por la Agencia Nacional de Hidrocarburos (ANH). La nueva tarifa representa una reducción de Bs 0,29 respecto al precio de Bs 17,18 que estaba vigente desde el 24 de diciembre. Se trata de una nueva disminución consecutiva en el precio del…",
+   "fecha": "2026-12-31T10:48:31+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/pescado-pollo-verduras-recomendado-festejos-ano-nuevo_1798713905",
+   "titulo": "Pescado, pollo y verduras es lo recomendado tras los festejos de Año Nuevo",
+   "resumen": "Si bien el fricasé y la patasca son algunos de los platos más solicitados para aliviar la resaca tras la despedida del Año Viejo, nutricionistas recomiendan optar por alimentos de fácil digestión para favorecer la recuperación del organismo",
+   "fecha": "2026-12-31T10:45:05+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/tecno/2026/12/31/los-nih-enviaran-a-investigacion-las-sospechas-de-fraude-que-la-ia-hallo-en-estudios-cientificos/",
+   "titulo": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
+   "resumen": "Las listas salieron de auditorías externas y los propios autores de los análisis advierten que coincidir con un generador de números no prueba mala conducta",
+   "fecha": "2026-12-31T10:41:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/uagrm-habilita-10-000-cupos-bachilleres-destacados_1798713622",
+   "titulo": "La Uagrm habilita 10.000 cupos para bachilleres destacados",
+   "resumen": "El rector Reinerio Vargas confirmó que se ampliaron a 15 los espacios por cada unidad educativa",
+   "fecha": "2026-12-31T10:40:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/diesel-registra-nueva-rebaja-fija-1689-bolivianos/202612310637261001272.html",
+   "titulo": "El diésel registra una nueva rebaja y se fija en 16,89 bolivianos",
+   "resumen": "La nueva tarifa representa una reducción de 29 centavos respecto al precio fijado hace una semana, cuando el litro se comercializaba en 17,18 bolivianos.",
+   "fecha": "2026-12-31T10:37:26+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hay-tres-alternativas-desvincularse-deudas-vehiculos-vendidos_1798713410",
+   "titulo": "Hay tres alternativas para desvincularse de deudas por vehículos vendidos",
+   "resumen": "El Gobierno Municipal de Santa Cruz de la Sierra habilitó distintas vías de regularización, según el caso. La medida ha generado bastante interés de la población capitalina, que acude a la Quinta Municipal a realizar sus trámites",
+   "fecha": "2026-12-31T10:36:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/murio-a-los-99-anos-peter-walker-el-hombre-marlboro-que-tambien-brillo-en-broadway-y-en-la-television-estadounidense/",
+   "titulo": "Murió a los 99 años Peter Walker, el Hombre Marlboro que también brilló en Broadway y en la televisión estadounidense",
+   "resumen": "El actor falleció en Connecticut tras cinco décadas en cine y teatro, con recordados papeles en Somerset, The Twilight Zone y la mítica campaña de los 50",
+   "fecha": "2026-12-31T10:30:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/antes-despedir-2026-diesel-baja-llega-bs-16-89-litro_1798712878",
+   "titulo": "Antes de despedir el 2026, el diésel baja y llega a Bs 16,89 el litro",
+   "resumen": "El precio de este combustible alcanzó su cotización más baja desde la implementación del mecanismo dinámico.",
+   "fecha": "2026-12-31T10:27:58+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://www.infobae.com/america/mundo/2026/12/31/del-desierto-al-entretenimiento-como-las-vegas-se-convirtio-en-uno-de-los-principales-destinos-turisticos/",
    "titulo": "Del desierto al entretenimiento: cómo Las Vegas se convirtió en uno de los principales destinos turísticos",
@@ -3450,69 +3513,6 @@
    "resumen": "Kawaskii Blanche fue condenado en 1999 por la muerte de un menor de 11 años; ahora la propia acusación admite que el jurado fue engañado con testigos falsos y pruebas ocultadas",
    "fecha": "2026-12-29T20:36:52+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/comarapa-pojo-tiraque-concentraron-niveles-altos-acumulacion-lluvia_1798576610",
-   "titulo": "Comarapa, Pojo y Tiraque concentraron los niveles más altos de acumulación de lluvia",
-   "resumen": "Del jueves 24 en la noche al lunes 28 de madrugada, los departamentos de Santa Cruz y Cochabamba concentraron los niveles de acumulación de agua por lluvia. En Comarapa las precipitaciones alcanzaron 185 milímetros",
-   "fecha": "2026-12-29T20:36:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-hombre-fue-acusado-de-matar-a-tiros-en-navidad-a-su-madre-enferma-de-cancer-en-florida/",
-   "titulo": "Un hombre fue acusado de matar a tiros en Navidad a su madre, enferma de cáncer, en Florida",
-   "resumen": "Cuidador de la mujer durante años, el detenido de 67 años se negó a declarar y la fiscalía pide que siga preso sin fianza",
-   "fecha": "2026-12-29T20:35:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/comarapa-pojo-tiraque-registran-mayores-acumulados-lluvia-ultimos-dias/202612291635441001205.html",
-   "titulo": "Comarapa, Pojo y Tiraque registran los mayores acumulados de lluvia en los últimos días",
-   "resumen": "Las precipitaciones alcanzaron 185 milímetros en Comarapa, 178 en Pojo y 169 en Tiraque. El monitoreo hidrológico advierte sobre el riesgo de crecida del río Ichilo en Puerto Villarroel y mantiene bajo vigilancia otras cuencas del país. Las lluvias y riadas dejaron 17 personas fallecidas a nivel nacional.",
-   "fecha": "2026-12-29T20:35:44+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/eeuu-revoca-ciudadan%C3%ADa-al-exembajador-en-bolivia-por-ser-esp%C3%ADa-de-cuba",
-   "titulo": "EEUU revoca ciudadanía al exembajador en Bolivia por ser espía de Cuba",
-   "resumen": "Un tribunal federal del Distrito Sur de Florida en Estados Unidos revocó la ciudadanía estadounidense de Manuel Rocha, exembajador de ese país en Bolivia, quien reconoció haber actuado durante décadas como agente encubierto de los servicios de inteligencia de Cuba. La decisión judicial anuló la naturalización que Rocha había obtenido en 1978. Según el Departamento de Justicia, el exdiplomático consiguió la ciudadanía mediante declaraciones…",
-   "fecha": "2026-12-29T20:34:29+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/avengers-doomsday-domina-taquilla-navidena-acumula-1-545-millones-dolares_1798576458",
-   "titulo": "'Avengers: Doomsday' domina la taquilla navideña y acumula 1.545 millones de dólares",
-   "resumen": "Hasta el momento, la nueva entrega de la saga de Marvel es el tercer mejor estreno del año tras 'Spider-Man: Brand New Day' ('Spider-Man: Un Nuevo Día'), que suma 2.540 millones de dólares desde su estreno en todo el mundo; y 'La Odisea' ('The Odyssey') que acumula 1.810 millones dólares.",
-   "fecha": "2026-12-29T20:34:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-lunes-28-de-diciembre-de-2026%f0%9f%94%b4-2/",
-   "titulo": "🔴 EN VIVO: Lunes 28 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Lunes 28 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-29T20:19:34+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-arriba-florida-ser-parte-reunion-escudo-americas-convocada-trump/202612291618501001203.html",
-   "titulo": "Paz arriba a Florida para ser parte de la reunión del Escudo de las Américas convocada por Trump",
-   "resumen": "El presidente Rodrigo Paz participará este martes en una cena convocada por Donald Trump en su residencia de Mar-a-Lago, Florida, junto a otros mandatarios de la región que integran la alianza Escudo de las Américas.",
-   "fecha": "2026-12-29T20:18:50+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/experto-atribuye-desastres-naturales-transicion-geologica-tierra_1798575521",
-   "titulo": "Experto atribuye desastres naturales a la transición geológica de la Tierra",
-   "resumen": "Según reporte del Sistema Nacional de Alerta Temprana de Desastres, Comarapa, Pojo y Tiraque registraron los mayores acumulados de lluvia en el país, entre el 24 y 28 de este mes, con 185, 178 y 169 milímetros, respectivamente",
-   "fecha": "2026-12-29T20:18:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/nacio-mariah-quinta-hija-neymar_1798575487",
-   "titulo": "Nació Mariah, la quinta hija de Neymar",
-   "resumen": "\"Día 29 de diciembre, 8 de la mañana, todo el mundo aquí y la sala de espera llena. Estoy feliz de estar viviendo este momento. Es para que sepas que desde el primer día de tu vida fuiste amada\", afirmó el atacante, usando una bata de hospital, en un vídeo publicado por su esposa en redes sociales y en el que aparecen diferentes tomas de la preparación para el parto y de la niña recién nacida en brazos de sus padres.",
-   "fecha": "2026-12-29T20:18:12+00:00",
-   "medio": "El Deber"
   }
  ]
 }
