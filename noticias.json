@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T16:55:00.054001+00:00",
+ "actualizado": "2026-12-31T17:51:22.084947+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,87 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/aprehenden-al-exalcalde-paceno-ivan-arias-por-presunto-incumplimiento-de-deberes-ML25848895",
+   "titulo": "Aprehenden al exalcalde paceño Iván Arias por presunto incumplimiento de deberes",
+   "resumen": "La exautoridad municipal es investigada por presuntas irregularidades en la contrataciones y demás observaciones durante su gestión",
+   "fecha": "2026-12-31T17:51:22.084947+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/virales/de-los-therians-hasta-farmear-aura-estos-son-los-memes-virales-y-tendencias-del-2026-GL25847357",
+   "titulo": "¡De los therians hasta farmear aura! Estos son los memes virales y tendencias del 2026",
+   "resumen": "Este 31 de diciembre, recordamos algunos de los memes que sacaron carcajadas y se apoderaron de las redes sociales durante el año",
+   "fecha": "2026-12-31T17:51:22.084947+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/jamir-berdecio-cruza-vereda-convierte-nuevo-jugador-blooming_1798738868",
+   "titulo": "Jamir Berdecio cruza la vereda y se convierte en nuevo jugador de Blooming",
+   "resumen": "El volante de 24 años estampó su firma este jueves y dejó Oriente Petrolero para incorporarse a la academia celeste. Llega con experiencia internacional, recorrido en la selección boliviana y el visto bueno del entrenador Cristian Díaz.",
+   "fecha": "2026-12-31T17:41:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/saucedo-vincula-al-ministro-oviedo-con-el-narcotrafico-y-afirma-se-defendera-cuando-la-justicia-sea-independiente/?utm_source=rss&utm_medium=rss&utm_campaign=saucedo-vincula-al-ministro-oviedo-con-el-narcotrafico-y-afirma-se-defendera-cuando-la-justicia-sea-independiente",
+   "titulo": "Saucedo vincula al ministro Oviedo con el narcotráfico y afirma se defenderá “cuando la justicia sea independiente”",
+   "resumen": "El expresidente del Tribunal Supremo de Justicia (TSJ), desde su autoexilio, publicó un mensaje en su cuenta de ‘X’ en la que vinculó al ministro de Gobierno, Marco Antonio Oviedo,… The post Saucedo vincula al ministro Oviedo con el narcotráfico y afirma se defenderá “cuando la justicia sea independiente” first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-31T17:40:06+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/la-paz/aprehenden-ivan-arias-presuntas-irregularidades-puente-paz_1798738786",
+   "titulo": "Aprehenden a Iván Arias por presuntas irregularidades en el puente de La Paz",
+   "resumen": "El exalcalde de La Paz fue trasladado a celdas de la Felcc tras acudir a declarar por presuntas irregularidades en la construcción del puente Víctor Paz Estenssoro",
+   "fecha": "2026-12-31T17:39:46+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/aprehenden-al-exalcalde-iv%C3%A1n-arias-y-%C3%A9ste-denuncia-ensa%C3%B1amiento",
+   "titulo": "Aprehenden al exalcalde Iván Arias y éste denuncia \"ensañamiento\"",
+   "resumen": "El exalcalde Iván Arias ha sido aprehendido este jueves en La Paz, luego de haberse presentado a declarar por un caso de incumplimiento de deberes. Arias fue conducido a celdas policiales, donde pasará Año Nuevo, a la espera de su audiencia de medidas cautelares. La abogada defensora Sarina Guardia evitó precisar el caso por el cual Arias fue aprehendido, puesto que carecen de detalles al respecto, sin embargo, indicó que el denunciante sería el…",
+   "fecha": "2026-12-31T17:27:51+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-emitio-nuevas-alertas-de-viaje-en-tres-paises-que-deben-saber-los-pasajeros/",
+   "titulo": "EEUU emitió nuevas alertas de viaje en tres países: qué deben saber los pasajeros",
+   "resumen": "Las representaciones diplomáticas recomendaron verificar los itinerarios con las aerolíneas y contemplar alternativas ante posibles modificaciones en las operaciones aéreas",
+   "fecha": "2026-12-31T17:25:58+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/gobierno-realiza-ultimo-gabinete-ministerial-aprueba-seis-decretos_1798737955",
+   "titulo": "Gobierno realiza su último gabinete ministerial y aprueba seis decretos",
+   "resumen": "El Ejecutivo aseguró que la garrafa no subirá de precio durante los próximos meses. Las normas fueron aprobadas en el último gabinete ministerial de 2026, que también evaluó los avances y desafíos de la gestión",
+   "fecha": "2026-12-31T17:25:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/derrumbe-corta-paso-paz-caranavi-piden-maquinaria-urgente-abc_1798736750",
+   "titulo": "Un derrumbe corta el paso entre La Paz y Caranavi; piden maquinaria urgente a la ABC",
+   "resumen": "El deslizamiento cayó sobre el puente Armas, en el kilómetro 75. El paso está completamente imposibilitado y ni siquiera se puede cruzar a pie por el riesgo de nuevos desprendimientos.",
+   "fecha": "2026-12-31T17:05:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/temor-a-un-exodo-desde-cuba-la-guardia-costera-de-estados-unidos-endurece-su-advertencia-y-alerta-sobre-deportaciones-a-terceros-paises/",
+   "titulo": "Temor a un éxodo desde Cuba: la Guardia Costera de Estados Unidos endurece su advertencia y alerta sobre deportaciones a terceros países",
+   "resumen": "Las autoridades remarcaron el estricto control en el estrecho de Florida y los graves riesgos de intentar el cruce irregular por vía marítima. El comunicado llega en medio de la escalada diplomática entre Washington y La Habana",
+   "fecha": "2026-12-31T16:57:46+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/tipuani-no-logra-contener-turbiones-agua-ingresa-rinconada-emergencia-no-cede_1798736257",
+   "titulo": "Tipuani no logra contener los turbiones: el agua ingresa a La Rinconada y la emergencia no cede",
+   "resumen": "Los pobladores trabajaron durante toda la noche para reforzar los defensivos, mientras más de 400 familias ya fueron afectadas por las inundaciones.",
+   "fecha": "2026-12-31T16:57:37+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/como-estan-las-carreteras-para-viajar-en-ano-nuevo-abc-reporta-cierres-o-restricciones-en-tramos-de-tres-departamentos-HL25846724",
    "titulo": "¿Cómo están las carreteras para viajar en Año Nuevo? ABC reporta cierres o restricciones en tramos de tres departamentos",
@@ -41,6 +118,13 @@
    "resumen": "Organizaciones de industriales denunciaron un incremento cercano al 11,8% en las alícuotas específicas del Impuesto a los Consumos Específicos (ICE) para bebidas alcohólicas y no alcohólicas, vigente desde el 1 de enero de 2027, y pidieron al Gobierno evaluar sus efectos sobre la producción nacional y abrir espacios de diálogo. La actualización tributaria fue establecida mediante la Resolución Normativa de Directorio N.º 102600000056 del…",
    "fecha": "2026-12-31T16:54:42+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/falta-volcar-mirada-regiones-santa-cruz-cierra-ano-50-50-exige-cambios-2027_1798735967",
+   "titulo": "\"Falta volcar la mirada a las regiones\": Santa Cruz cierra el año sin el 50/50 y exige cambios para 2027",
+   "resumen": "La vicegobernadora de Santa Cruz señaló que las regiones esperaban avances en la redistribución de recursos y anunció que insistirán en el pacto fiscal durante 2027.",
+   "fecha": "2026-12-31T16:52:47+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/un-matrimonio-y-su-hija-fueron-asesinados-dentro-de-su-casa-en-florida/",
@@ -418,6 +502,13 @@
    "titulo": "Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía",
    "resumen": "La ciudad recibió el nuevo año a las 13.00 GMT, con miles de personas congregadas en los distintos puntos de observación del frente marítimo y millones de espectadores siguiendo la retransmisión.",
    "fecha": "2026-12-31T14:23:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/ejercicio-fisico-protege-obesidad-toda-vida_1798726651",
+   "titulo": "El ejercicio físico protege de la obesidad durante toda la vida",
+   "resumen": "El estudio revela que la evolución del índice de masa corporal es mucho mejor en aquellas personas que practican ejercicio físico y la buena noticia es que este efecto se mantiene durante toda la vida.",
+   "fecha": "2026-12-31T14:17:31+00:00",
    "medio": "El Deber"
   },
   {
@@ -3422,97 +3513,6 @@
    "resumen": "La estrategia quedó plasmada en la Estrategia de Seguridad Nacional de 2025 bajo el nombre de “Corolario Trump a la Doctrina Monroe”. El documento plantea una política de mayor influencia estadounidense en el continente, con énfasis en la contención de la presencia de potencias extranjeras, el combate contra el narcotráfico, el control de la migración ilegal y la protección del acceso a recursos esenciales y rutas comerciales",
    "fecha": "2026-12-30T04:30:51+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/oh/economia-creativa-evolucion-cochabamba",
-   "titulo": "Economía creativa Evolución en Cochabamba",
-   "resumen": "En una profunda inmersión en el mundo de la economía creativa, hemos tenido el privilegio de conversar con Roberto Araníbar, el incansable artista y prestigioso diseñador encargado de la Red Cultural Mercosur en Bolivia. Con una experiencia de más de dos décadas en la gestión cultural, Araníbar ha impulsado la bandera de la economía naranja en Cochabamba, sembrando las bases para un desarrollo sostenible e innovador. A lo largo de esta…",
-   "fecha": "2026-12-30T03:58:29.030372+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/30/salida-de-diplomaticos-de-estados-unidos-de-cuba-podria-tomar-entre-tres-y-cuatro-dias/",
-   "titulo": "Salida de diplomáticos de Estados Unidos de Cuba podría tomar entre tres y cuatro días",
-   "resumen": "La falta de conexiones comerciales podría obligar a Washington a utilizar un vuelo militar para trasladar a su personal, según una fuente citada por Fox News",
-   "fecha": "2026-12-30T03:50:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-dolar-sube-11-centavos-y-se-cotiza-en-bs-1180/",
-   "titulo": "El dólar sube 11 centavos y se cotiza en Bs 11,80",
-   "resumen": "",
-   "fecha": "2026-12-30T03:35:04+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/estados-unidos-flexibilizo-las-restricciones-aereas-sobre-cuba-pero-mantiene-limitaciones-en-el-este-de-la-isla/",
-   "titulo": "Estados Unidos flexibilizó las restricciones aéreas sobre Cuba, pero mantiene limitaciones en el este de la isla",
-   "resumen": "Las aerolíneas podrán recuperar sus operaciones en buena parte del espacio aéreo cubano, aunque deberán evitar sectores próximos a Santiago de Cuba y la bahía de Guantánamo",
-   "fecha": "2026-12-30T03:26:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/bolivia-registra-promedio-40-siniestros-transito-dia/202612292313341001217.html",
-   "titulo": "El eje central concentra casi el 92% de los siniestros de tránsito en Bolivia",
-   "resumen": "Santa Cruz, La Paz y Cochabamba acumulan 18.544 de los 20.175 casos registrados en el país. Los accidentes dejaron 24.922 personas afectadas y casi la mitad tiene entre 21 y 40 años.",
-   "fecha": "2026-12-30T03:13:34+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eju.tv/2026/12/gobierno-prepara-ayuda-para-el-sector-agropecuario-golpeado-por-lluvias-y-sequia/",
-   "titulo": "Gobierno prepara ayuda para el sector agropecuario golpeado por lluvias y sequía",
-   "resumen": "",
-   "fecha": "2026-12-30T03:08:52+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/paz-en-el-escudo-de-las-am%C3%A9ricas-vimos-nuestro-pa%C3%ADs-devastado-y-aislado-del-mundo-como-cuba",
-   "titulo": "Paz en el Escudo de las Américas: \"Vimos a nuestro país devastado y aislado del mundo como Cuba\"",
-   "resumen": "El presidente Rodrigo Paz afirmó que Bolivia atravesó un periodo de devastación y aislamiento similar al de Cuba, durante su intervención en el encuentro del Escudo de las Américas, en Estados Unidos, donde respaldó los avances hacia la libertad, la paz y la democracia en la isla. \"Coincido con las palabras del presidente de Panamá: todo lo que avance hacia la libertad, la paz y la democracia en Cuba lo celebramos, porque lo vivimos en nuestro…",
-   "fecha": "2026-12-30T03:06:57+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/rodrigo-paz-llama-invertir-bolivia-destaca-lucha-narcoterrorismo/202612292305071001216.html",
-   "titulo": "Rodrigo Paz llama a invertir en Bolivia y destaca lucha contra el narcoterrorismo",
-   "resumen": "El presidente de Bolivia, Rodrigo Paz, participó la noche de este martes en la cumbre del bloque de seguridad Escudo de las Américas, encuentro encabezado por su homólogo estadounidense, Donald Trump. Durante su intervención, a la que asistió...",
-   "fecha": "2026-12-30T03:05:07+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261229/ministro-confirma-dialogo-tripartito-incremento-salarial",
-   "titulo": "Ministro confirma diálogo tripartito sobre el incremento salarial",
-   "resumen": "El ministro de Trabajo, Pablo Camacho, ratificó este martes en Tarija que el incremento salarial será tratado en un diálogo tripartito y evitó mencionar cifras. Los dirigentes de las Centrales Obreras Departamentales (COD) de Tarija y Cochabamba plantean porcentajes de entre el 30% y el 60%. “Vamos a conversar; este es un tema que será parte del diálogo y seguramente de un diálogo tripartito”, declaró Camacho a la prensa de Tarija. “El diálogo…",
-   "fecha": "2026-12-30T02:58:34+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/exministra-de-comunicacion-denuncia-ante-la-policia-una-estafa-digital-JO25810081",
-   "titulo": "Exministra de Comunicación denuncia ante la Policía una estafa digital",
-   "resumen": "“Los delitos hasta ahora que hemos identificado son estafa, extorsión, al mismo tiempo, intención de difamación”, contó la exministra",
-   "fecha": "2026-12-30T02:57:16.485400+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/empresarios-piden-al-gobierno-no-postergar-medidas-para-superar-la-crisis-HO25810272",
-   "titulo": "Empresarios piden al Gobierno no postergar medidas para superar la crisis",
-   "resumen": "El directivo de la CEPB alertó que “las decisiones improvisadas o apresuradas pueden provocar una caída todavía peor y profundizar la crisis”, aunque matizó ...",
-   "fecha": "2026-12-30T02:57:16.485400+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/pasajeros-denuncian-nuevas-demoras-en-vuelos-de-boa-el-gobierno-las-atribuye-al-clima-CP25809931",
-   "titulo": "Pasajeros denuncian nuevas demoras en vuelos de BoA; el Gobierno las atribuye al clima",
-   "resumen": "Pasajeros del aeropuerto de El Alto denunciaron retrasos de hasta dos horas en los vuelos de BoA. El ministro de Obras Públicas, Mauricio Zamora, atribuyó la...",
-   "fecha": "2026-12-30T02:57:16.485400+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/exministra-denuncia-vaciamiento-cuenta-bancaria-intento-extorsion-paz/202612292255461001214.html",
-   "titulo": "Exministra denuncia vaciamiento de su cuenta bancaria e intento de extorsión en La Paz",
-   "resumen": "Una denuncia formal por delitos financieros y extorsión presentó la exministra de Comunicación, Marianela Paco, ante la fuerza anticrimen de la sede de gobierno. La afectada reportó el retiro no autorizado de fondos de su entidad financiera y el...",
-   "fecha": "2026-12-30T02:55:46+00:00",
-   "medio": "Opinión"
   }
  ]
 }
