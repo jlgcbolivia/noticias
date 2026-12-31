@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:44:05.757053+00:00",
+ "actualizado": "2026-12-31T22:45:10.237878+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,90 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/violencia-sin-tregua-matan-a-balazos-a-una-pareja-en-el-tropico-de-cochabamba-BK25853103",
+   "titulo": "Violencia sin tregua: Matan a balazos a una pareja en el trópico de Cochabamba",
+   "resumen": "De acuerdo a declaraciones de testigos, dos personas en moto interceptaron a las víctimas y comenzaron a realizar disparos",
+   "fecha": "2026-12-31T22:45:10.237878+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/ypfb-niega-restricciones-para-comprar-dolares-al-bcb-destinados-a-importar-combustibles-FK25853240",
+   "titulo": "YPFB niega restricciones para comprar dólares al BCB destinados a importar combustibles",
+   "resumen": "La aclaración surge ante las versiones sobre una eventual restricción para que la petrolera estatal acuda al BCB a adquirir divisas destinadas al pago de las...",
+   "fecha": "2026-12-31T22:45:10.237878+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/mas-de-2000-personas-recuperan-el-servicio-electrico-tras-las-riadas-en-el-norte-de-la-paz-NK25853086",
+   "titulo": "Más de 2.000 personas recuperan el servicio eléctrico tras las riadas en el norte de La Paz",
+   "resumen": "De 2.600 usuarios que quedaron sin energía eléctrica en 20 comunidades entre Tipuani y Sorata, solo 243 continúan sin el servicio, según DeLaPaz",
+   "fecha": "2026-12-31T22:45:10.237878+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/atencion-viajeros-abc-habilita-la-ruta-nueva-cochabamba-santa-cruz-tras-derrumbes-en-tres-sectores-EK25853034",
+   "titulo": "¡Atención viajeros! ABC habilita la ruta nueva Cochabamba - Santa Cruz tras derrumbes en tres sectores",
+   "resumen": "Desde la Terminal de Buses de Cochabamba informaron que se retomaron las salidas al oriente por la ruta nueva",
+   "fecha": "2026-12-31T22:45:10.237878+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/comarapa-se-declara-en-desastre-tras-perder-el-90-de-su-produccion-por-el-desborde-de-rios-CK25852617",
+   "titulo": "Comarapa se declara en desastre tras perder el 90% de su producción por el desborde de ríos",
+   "resumen": "La ley establece como acciones prioritarias la asistencia humanitaria, atenciones a familias afectadas, restablecimiento de los sistemas de agua potable y li...",
+   "fecha": "2026-12-31T22:45:10.237878+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/pareja-muere-acribillada-entre-rios/202612311829401001315.html",
+   "titulo": "Una pareja muere acribillada en Entre Ríos",
+   "resumen": "El doble crimen se registró durante el último día de 2026 en el municipio del Trópico de Cochabamba. Las víctimas, un hombre y una mujer de entre 25 y 30 años, fueron atacadas a tiros por dos personas que se desplazaban en una motocicleta.",
+   "fecha": "2026-12-31T22:29:40+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/honores-ascenso-postumo-dan-ultimo-adios-suboficial-mayberg-mora_1798755890",
+   "titulo": "Con honores y ascenso póstumo, dan el último adiós al suboficial Mayberg Mora",
+   "resumen": "El policía, que murió durante un operativo en el Plan Tres Mil, recibió el ascenso al grado de suboficial primero. Sus restos fueron sepultados entre salvas de honor y con la presencia del ministro de Gobierno y altos mandos policiales",
+   "fecha": "2026-12-31T22:24:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/jp-velasco-mensaje-fin-ano-sueno-santa-cruz-nazca-nueva-forma-hacer-politica_1798755317",
+   "titulo": "JP Velasco en su mensaje de fin de año: “Sueño con que desde Santa Cruz nazca una nueva forma de hacer política”",
+   "resumen": "El gobernador cruceño hizo un balance positivo de su gestión, en medio de días buenos pero también difíciles. Aseguró que aún queda mucho por hacer por Santa Cruz y pidió a sus críticos dejar atrás las diferencias",
+   "fecha": "2026-12-31T22:15:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/en-vivo-ano-nuevo-2027-en-el-mundo/",
+   "titulo": "EN VIVO | Año Nuevo en el mundo: Grecia le dio la bienvenida al 2027",
+   "resumen": "El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos",
+   "fecha": "2026-12-31T22:13:03+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-oficializa-gaston-rodriguez-renueva-gustavo-almada_1798754754",
+   "titulo": "Blooming oficializa a Gastón Rodríguez y renueva con Gustavo Almada",
+   "resumen": "La Academia cruceña comienza a definir su portería para 2027 con la incorporación del arquero uruguayo, procedente de Montevideo City Torque. Por su parte, Gustavo Almada renovó su contrato con la institución.",
+   "fecha": "2026-12-31T22:05:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/trump-dice-ee-uu-esta-trabajando-sacar-estadounidenses-cuba_1798753875",
+   "titulo": "Trump dice que EE.UU. está trabajando para sacar a los estadounidenses de Cuba",
+   "resumen": "\"Estamos trabajando para sacarlos\", dijo el mandatario -en una entrevista telefónica con la cadena NBC News- sin revelar más detalles.",
+   "fecha": "2026-12-31T21:51:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/medio-ambiente/marcelo-otterburg-el-bi%C3%B3logo-que-desarroll%C3%B3-el-daec-para-fortalecer-la-gesti%C3%B3n",
+   "titulo": "Marcelo Otterburg: el biólogo que desarrolló el DAEC para fortalecer la gestión territorial y la conservación",
+   "resumen": "Agencia de Noticias Ambientales El biólogo Marcelo Otterburg creó el Diagnóstico de Áreas y Espacios para la Conservación (DAEC), una herramienta digital para apoyar a la Plataforma por la Áreas Protegidas y Ecosistemas Estratégicos, que integra información abierta de la web y pone a disposición datos técnicos satelitales y normativos. “Creo que es importante mostrar los esfuerzos que se están realizando desde diferentes lugares; en este caso…",
+   "fecha": "2026-12-31T21:45:09+00:00",
+   "medio": "Erbol"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/ministro-anuncia-modificacion-de-un-decreto-para-mantener-el-precio-de-la-gasolina-en-bs-696-EK25851353",
    "titulo": "Ministro anuncia modificación de un decreto para mantener el precio de la gasolina en Bs 6,96",
@@ -55,6 +139,20 @@
    "resumen": "El vicepresidente del Estado, Edmand Lara, cuestionó que el presidente Rodrigo Paz haya puesto en vigencia el Presupuesto General del Estado 2027 a través de una ley y sin que… The post Lara cuestiona que Paz active el PGE 2027 sin aval legislativo: “Es una señal de retroceso institucional” first appeared on Oxígeno Digital .",
    "fecha": "2026-12-31T21:39:13+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/eutanasia-y-los-pacientes-de-c%C3%A1ncer-las-historias-detr%C3%A1s-del-debate-cuando-vivir-tambi%C3%A9n",
+   "titulo": "Eutanasia y los pacientes de cáncer: las historias detrás del debate. Cuando vivir también significa sufrir",
+   "resumen": "Por Israel Hurtado Calderón La habitación del hospital permanece en silencio. El monitor cardíaco marca un ritmo cada vez más lento. Una esposa sostiene la mano de su compañero de vida mientras los médicos le explican que ya no existen tratamientos capaces de detener la enfermedad. El dolor ha ganado terreno. La esperanza de una cura se ha agotado. Ese es el testimonio de Sonia, cuyo esposo falleció con cáncer cerebral tras un largo proceso que…",
+   "fecha": "2026-12-31T21:35:13+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-emergencia-ambulancias-feriado-hospitales_1798752775",
+   "titulo": "Garantizan atención de emergencia y ambulancias durante el feriado en hospitales",
+   "resumen": "La alcaldía informó que los servicios de emergencia estarán disponibles para atender cualquier eventualidad que requiera asistencia médica, así como las ambulancias que estarán desplegadas según un cronograma de turno.",
+   "fecha": "2026-12-31T21:32:55+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/blooming-pierde-capitan-moises-villarroel-anuncia-salida_1798752717",
@@ -771,6 +869,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/la-velada-amenaza-de-xi-jinping-a-taiwan-en-su-mensaje-de-ano-nuevo/",
+   "titulo": "La velada amenaza de Xi Jinping a Taiwán en su mensaje de Año Nuevo",
+   "resumen": "El líder chino convocó a “los hijos e hijas de la nación china” a respaldar el proyecto de Beijing sobre la isla autogobernada que reclama como propia",
+   "fecha": "2026-12-31T15:55:58+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://unitel.bo/noticias/economia/en-medio-de-filas-por-gasolina-ypfb-dice-que-incremento-un-25-el-despacho-para-santa-cruz-OL25846822",
    "titulo": "En medio de filas por gasolina, YPFB dice que incrementó un 25% el despacho para Santa Cruz",
    "resumen": "En un comunicado de YPFB se detalla la cantidad que se entregará por día en el departamento, que registra largas filas en busca de combustible",
@@ -831,6 +936,13 @@
    "titulo": "Florida cambia las reglas para votar en 2027: cuáles son las nuevas identificaciones válidas y cómo será la verificación de ciudadanía",
    "resumen": "La Ley HB 991 elimina varios documentos aceptados hasta ahora en las urnas e incorpora un nuevo proceso de acreditación para el registro electoral, con vigencia desde el 1 de enero",
    "fecha": "2026-12-31T15:40:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/sobrevivio-cuatro-dias-bajo-la-nieve-rescataron-a-un-conductor-atrapado-por-una-avalancha-en-india/",
+   "titulo": "Sobrevivió cuatro días bajo la nieve: rescataron a un conductor atrapado por una avalancha en India",
+   "resumen": "Fayaz Ahmad Tantray fue localizado en Minimarg, en la zona administrada por India, y trasladado en helicóptero a un centro médico, donde agradeció la intervención de las autoridades",
+   "fecha": "2026-12-31T15:32:04+00:00",
    "medio": "Infobae"
   },
   {
@@ -916,6 +1028,13 @@
    "resumen": "¿QUIÉN PAGA LOS COSTOS OCULTOS QUE NO VEMOS DE LA AGRICULTURA?",
    "fecha": "2026-12-31T15:06:27+00:00",
    "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/corea-del-sur-cerrara-el-2026-sin-adopciones-internacionales-por-primera-vez-en-mas-de-siete-decadas/",
+   "titulo": "Corea del Sur cerrará el 2026 sin adopciones internacionales por primera vez en más de siete décadas",
+   "resumen": "El gobierno tomó en julio de 2025 la gestión que durante décadas estuvo en manos de agencias privadas; desde entonces no aprobó adopciones extranjeras por personas ajenas a la familia y prevén eliminarlo por completo para 2029",
+   "fecha": "2026-12-31T14:59:27+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/tragedia-camiri-hallan-vida-nino-rio-parapeti_1798729090",
@@ -1457,6 +1576,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/al-menos-once-turistas-quedaron-atrapados-en-una-caverna-de-siberia-tras-un-derrumbe/",
+   "titulo": "Al menos once turistas quedaron atrapados en una caverna de Siberia tras un derrumbe",
+   "resumen": "Los servicios de emergencias indicaron que se trata de parte de un grupo integrado inicialmente por 15 personas, de las cuales cuatro lograron salir e informaron sobre lo que le pasa al resto",
+   "fecha": "2026-12-31T12:14:46+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/torneo-todos-todos-2026-tuvo-menos-cantidad-goles_1798719041",
    "titulo": "Torneo todos contra todos 2026 registró menos goles que en 2025",
    "resumen": "Hay campeonatos con más conquistas en los últimos seis años, por ejemplo la campaña de 2025 pasó la barrera de los 800 tantos",
@@ -1482,6 +1608,13 @@
    "titulo": "El Desfile de las Rosas en California se postergó por primera vez en su historia por mal tiempo",
    "resumen": "Una peligrosa tormenta en Pasadena obligó a frenar el evento del 1 de enero; qué fecha analizan los organizadores y qué pasará con el Rose Bowl",
    "fecha": "2026-12-31T12:06:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/ano-nuevo-2027-cuales-son-los-primeros-paises-en-recibirlo-y-cuales-los-ultimos/",
+   "titulo": "Año Nuevo 2027: cuáles son los primeros países en recibirlo y cuáles los últimos",
+   "resumen": "El recorrido estará marcado por la Línea Internacional de Cambio de Fecha, que determina cuándo comienza un nuevo día en cada región del mundo",
+   "fecha": "2026-12-31T12:02:46+00:00",
    "medio": "Infobae"
   },
   {
@@ -1525,6 +1658,20 @@
    "resumen": "El barril West Texas Intermediate, para entrega en febrero, se encarecía más del 5,7% hasta superar los 80 dólares.",
    "fecha": "2026-12-31T11:49:47.971653+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/ascendio-a-21-el-numero-de-muertos-al-estallar-una-fabrica-de-explosivos-en-serbia-investigan-si-rusia-estuvo-detras/",
+   "titulo": "Ascendió a 21 el número de muertos al estallar una fábrica de explosivos en Serbia: investigan si Rusia estuvo detrás",
+   "resumen": "El ministro del Interior en funciones, Ivica Dačić, confirmó el nuevo balance tras una autopsia; las detonaciones del 12 de diciembre dejaron además más de 1.700 personas lesionadas en Barič, al suroeste de Belgrado",
+   "fecha": "2026-12-31T11:47:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/como-es-la-carretera-de-mas-de-1300-kilometros-que-une-toda-islandia/",
+   "titulo": "Cómo es la carretera de más de 1.300 kilómetros que une toda Islandia",
+   "resumen": "La Hringvegur, también conocida como Ruta 1 o Ring Road, forma un circuito que conecta ciudades, paisajes volcánicos, glaciares y zonas costeras del país",
+   "fecha": "2026-12-31T11:45:24+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/pais/paz-promulga-pge-2027-aprobacion-legislativa-presupuesto-asciende-bs-335-139-millones_1798717434",
@@ -1632,6 +1779,13 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/rusia-y-ucrania-realizaron-un-segundo-canje-de-350-prisioneros-de-guerra-de-cada-bando/",
+   "titulo": "Rusia y Ucrania realizaron un segundo canje de 350 prisioneros de guerra de cada bando",
+   "resumen": "La operación se realizó este jueves en el paso de Novaya Guta, en la región bielorrusa de Gómel, durante una tregua de Año Nuevo negociada con mediación de Estados Unidos",
+   "fecha": "2026-12-31T10:47:12+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/pescado-pollo-verduras-recomendado-festejos-ano-nuevo_1798713905",
    "titulo": "Pescado, pollo y verduras es lo recomendado tras los festejos de Año Nuevo",
    "resumen": "Si bien el fricasé y la patasca son algunos de los platos más solicitados para aliviar la resaca tras la despedida del Año Viejo, nutricionistas recomiendan optar por alimentos de fácil digestión para favorecer la recuperación del organismo",
@@ -1688,6 +1842,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/a-horas-del-ano-nuevo-iran-eleva-la-tension-con-estados-unidos-e-israel-tenemos-las-armas-cargadas/",
+   "titulo": "A horas del Año Nuevo, Irán eleva la tensión con Estados Unidos e Israel: “Tenemos las armas cargadas”",
+   "resumen": "El canciller iraní Abbas Araghchi respondió así a los reportes de que Donald Trump analiza una nueva ronda de bombardeos. Mientras, el gobierno del primer ministro israelí Gadi Eisenkot elevó la alerta de sus fuerzas de seguridad",
+   "fecha": "2026-12-31T10:16:27+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/america/mundo/2026/12/31/del-desierto-al-entretenimiento-como-las-vegas-se-convirtio-en-uno-de-los-principales-destinos-turisticos/",
    "titulo": "Del desierto al entretenimiento: cómo Las Vegas se convirtió en uno de los principales destinos turísticos",
    "resumen": "La localidad de Nevada pasó de ser una ciudad de paso a un centro de diversión y luces gracias a dos cambios históricos en la zona",
@@ -1698,6 +1859,41 @@
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/casi-6-kilometros-y-una-autopista-como-barrera-la-historia-del-leon-marino-que-sorprendio-a-una-familia-de-california/",
    "titulo": "Casi 6 kilómetros y una autopista como barrera: la historia del león marino que sorprendió a una familia de California",
    "resumen": "El animal fue hallado circulando sobre la vía antes de quedar confinado en una vivienda, y los exámenes posteriores revelaron una condición médica que explicaría por qué se alejó tanto de su hábitat natural",
+   "fecha": "2026-12-31T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/tras-siglos-ocultos-en-grecia-hallan-un-templo-con-dos-puertas-y-116-tumbas-romanas-que-desconcierta-a-los-arqueologos/",
+   "titulo": "Tras siglos ocultos en Grecia, hallan un templo con dos puertas y 116 tumbas romanas que desconcierta a los arqueólogos",
+   "resumen": "En el yacimiento de Tenea, cerca de Corinto, un equipo liderado por Elena Korka halló una construcción única que podría cambiar lo que se sabe sobre los cultos al inframundo en el mundo heleno",
+   "fecha": "2026-12-31T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/buenos-aires-dentro-de-las-10-ciudades-mas-amigables-del-mundo-para-visitar-en-2027/",
+   "titulo": "Buenos Aires dentro de las 10 ciudades más amigables del mundo para visitar en 2027",
+   "resumen": "El listado de Condé Nast Traveller, basado en votos de miles de lectores, destacó la hospitalidad porteña y la vida social alrededor de la mesa; Melbourne encabezó la clasificación",
+   "fecha": "2026-12-31T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/entre-mascaras-funerarias-y-ladrillos-de-barro-asi-una-muestra-reconstruye-la-desconocida-vida-de-los-trabajadores-de-luxor/",
+   "titulo": "Entre máscaras funerarias y ladrillos de barro: así una muestra reconstruye la desconocida vida de los trabajadores de Luxor",
+   "resumen": "Una selección de 130 piezas incorpora hallazgos de la Ciudad Dorada, en el Antiguo Egipto. El recorrido documenta rutinas domésticas y oficios de quienes estuvieron vinculados al poder real hace unos tres mil años",
+   "fecha": "2026-12-31T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/del-calendario-gregoriano-al-ciclo-hebreo-5-celebraciones-para-recibir-un-ano-nuevo/",
+   "titulo": "Del calendario gregoriano al ciclo hebreo: 5 celebraciones para recibir un año nuevo",
+   "resumen": "Multitudes en todo el mundo siguen fases lunares, astronómicas y esquemas cronológicos para dar comienzo a una etapa diferente. Esos festejos suman desde vestimentas rojas y mesas decoradas con pureza primaveral a ofrendas familiares para atraer buenos augurios",
+   "fecha": "2026-12-31T09:00:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/de-suecia-a-alemania-los-aeropuertos-europeos-que-habilitaron-espacios-para-mascotas-durante-la-noche-de-ano-nuevo/",
+   "titulo": "De Suecia a Alemania: los aeropuertos europeos que habilitaron espacios para mascotas durante la noche de Año Nuevo",
+   "resumen": "Las iniciativas incluyen estacionamientos gratuitos, acceso a terminales y alojamientos especiales para quienes buscan evitar los estruendos de las celebraciones",
    "fecha": "2026-12-31T09:00:01+00:00",
    "medio": "Infobae"
   },
@@ -1723,10 +1919,38 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/las-fuerzas-armadas-de-ucrania-pidieron-a-rusia-cumplir-con-la-tregua-tras-denunciar-violaciones-anteriores/",
+   "titulo": "Ucrania instó a Rusia a respetar la tregua de Año Nuevo tras denunciar violaciones de altos el fuego anteriores",
+   "resumen": "Las autoridades ucranianas confían en que Moscú respete sus obligaciones esta vez, pese a los incumplimientos atribuidos al Kremlin durante el alto el fuego por Navidad",
+   "fecha": "2026-12-31T05:37:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/a-un-ano-del-tragico-incendio-en-suiza-que-dejo-41-muertos-sobrevivientes-y-familiares-de-victimas-haran-un-homenaje-frente-al-bar/",
+   "titulo": "A un año del trágico incendio en Suiza que dejó 41 muertos: sobrevivientes y familiares de víctimas harán un homenaje frente al bar",
+   "resumen": "El encuentro tendrá lugar a la 01:26 de la madrugada, horario del inicio de las llamas en el local, este próximo 1 de enero. Las iglesias de Crans-Montana harán sonar sus campanas un minuto más tarde",
+   "fecha": "2026-12-31T05:34:18+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/estados-unidos-pidio-acelerar-el-reemplazo-de-algoritmos-vulnerables-en-entidades-publicas-ante-los-avances-de-la-ia/",
    "titulo": "Estados Unidos pidió acelerar el reemplazo de algoritmos vulnerables en entidades públicas ante los avances de la IA",
    "resumen": "La futura capacidad de los ordenadores cuánticos para vulnerar sistemas de cifrado criptográficos surge como una de las principales preocupaciones para Washington en materia de seguridad estatal y privada",
    "fecha": "2026-12-31T05:32:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/el-ejercito-de-israel-destruyo-un-cargamento-de-armas-en-libano-que-estaba-destinado-a-hezbollah/",
+   "titulo": "El Ejército de Israel destruyó un cargamento de armas en Líbano que estaba destinado a Hezbollah",
+   "resumen": "Las fuerzas libanesas detuvieron a dos ciudadanos sirios que abandonaron el autobús poco antes del impacto y ambos quedaron bajo interrogatorio por orden de las autoridades judiciales",
+   "fecha": "2026-12-31T05:30:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/canada-y-la-oea-discutieron-sobre-las-iniciativas-para-reducir-las-tensiones-entre-estados-unidos-y-cuba/",
+   "titulo": "Canadá y la OEA discutieron sobre las iniciativas para reducir las tensiones entre Estados Unidos y Cuba",
+   "resumen": "La canciller Anita Anand y el secretario general del organismo continental, Albert Ramdin, abordaron el miércoles vías de distensión al conflicto, con prioridad en la protección de la población civil",
+   "fecha": "2026-12-31T05:29:27+00:00",
    "medio": "Infobae"
   },
   {
@@ -1805,6 +2029,13 @@
    "resumen": "Dos días después del ataque de cazas estadounidenses contra instalaciones militares, los habaneros han vuelto a su rutina en medio de las penurias económicas",
    "fecha": "2026-12-31T02:57:15.506023+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/31/la-mision-de-paz-de-naciones-unidas-en-el-libano-concluyo-su-mandato-y-prepara-su-retirada/",
+   "titulo": "La misión de paz de Naciones Unidas en el Líbano concluyó su mandato y prepara su retirada",
+   "resumen": "El Consejo de Seguridad fijó un plazo de doce meses para completar la salida, durante el cual los efectivos mantendrán las funciones prioritarias previstas en las resoluciones 2790 de 2025 y 2844 de 2026",
+   "fecha": "2026-12-31T02:56:27+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/4-meses-detencion-preventiva-presunto-testaferro-romer-saucedo",
@@ -2073,6 +2304,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2026/12/30/gadi-eisenkot-advirtio-que-israel-todavia-tiene-objetivos-pendientes-en-la-guerra-contra-hamas/",
+   "titulo": "Gadi Eisenkot advirtió que Israel todavía tiene objetivos pendientes en la guerra contra Hamas",
+   "resumen": "El primer ministro israelí anunció que presentará una nueva doctrina de seguridad nacional en un plazo de 140 días, con mayor énfasis en la protección interna",
+   "fecha": "2026-12-30T23:46:37+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/descartan-suboficial-mora-haya-llegado-hospital-san-juan-dios-pedir-atencion-medica_1798674312",
    "titulo": "Colegio Médico descarta que el suboficial Mora haya llegado al hospital San Juan de Dios a pedir atención médica",
    "resumen": "La Fiscalía abrió un proceso de investigación, de oficio, contra el personal de salud del San Juan de Dios que supuestamente no atendió de manera oportuna al policía herido",
@@ -2105,6 +2343,13 @@
    "titulo": "Un juez rechazó aislar al jurado durante el nuevo juicio de Lindsay Clancy y postergó la decisión sobre transmitirlo en vivo",
    "resumen": "La causa por la muerte de sus tres hijos volverá a los tribunales en marzo, tras un primer debate que terminó sin veredicto unánime",
    "fecha": "2026-12-30T23:43:32+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2026/12/30/los-huties-lanzaron-ataques-contra-cuatro-objetivos-estrategicos-de-arabia-saudita-y-amenazaron-con-intensificar-la-ofensiva/",
+   "titulo": "Los hutíes lanzaron ataques contra cuatro objetivos estratégicos de Arabia Saudita y amenazaron con intensificar la ofensiva",
+   "resumen": "El portavoz militar Yahya Sarea aseguró que las operaciones alcanzaron una central eléctrica en Riad, dos puertos y el aeropuerto de Abha, pero las autoridades del reino no confirmaron de inmediato los hechos",
+   "fecha": "2026-12-30T23:37:34+00:00",
    "medio": "Infobae"
   },
   {
@@ -3268,251 +3513,6 @@
    "resumen": "A la cabeza del expresidente Evo Morales, la Coordinadora de las Seis Federaciones del Trópico de Cochabamba “aceptó” la convocatoria del Viceministerio de Desarrollo Agropecuario y Agroforestal para sostener una… The post Evo y las Seis Federaciones del Trópico “aceptan” reunirse con el Gobierno y proponen sea en Lauca Ñ first appeared on Oxígeno Digital .",
    "fecha": "2026-12-30T15:40:29+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-temporal-en-california-obliga-a-cerrar-yosemite-y-a-cancelar-el-festejo-de-ano-nuevo-en-los-angeles/",
-   "titulo": "El temporal en California obliga a cerrar Yosemite y a cancelar el festejo de Año Nuevo en Los Ángeles",
-   "resumen": "El Servicio Meteorológico Nacional declaró alerta máxima por inundaciones repentinas y lluvias torrenciales que se extenderán hasta el viernes. Las autoridades piden evitar desplazamientos innecesarios durante las próximas 48 horas",
-   "fecha": "2026-12-30T15:38:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/trump-habla-putin-primera-fase-canje-prisioneros-rusia-ucrania_1798644866",
-   "titulo": "Trump habla con Putin tras primera fase de canje de prisioneros entre Rusia y Ucrania",
-   "resumen": "\"Acabo de hablar con el presidente Vladímir Putin sobre la guerra entre Rusia y Ucrania. Él acaba de liberar a 1.000 prisioneros y, además, llevará a cabo un intercambio de 1.404 prisioneros: 702 por cada bando\", escribió Trump en su red Truth Social al referirse a las liberaciones mutuas, que continuarán este jueves.",
-   "fecha": "2026-12-30T15:34:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/defensoria-pueblo-identifica-precariedad-atencion-migratoria-puerto-quijarro_1798644352",
-   "titulo": "La Defensoría del Pueblo identifica precariedad en la atención migratoria en Puerto Quijarro",
-   "resumen": "Durante la inspección observaron largas filas y precarias condiciones de atención, donde solo 5 funcionarios atienden aproximadamente a mil personas por día",
-   "fecha": "2026-12-30T15:25:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/una-fuerte-tormenta-azota-california-mientras-el-estado-se-prepara-para-recibir-el-2027-con-inundaciones-y-acumulaciones-de-nieve/",
-   "titulo": "Una fuerte tormenta azota California mientras el estado se prepara para recibir el 2027 con inundaciones y acumulaciones de nieve",
-   "resumen": "Las autoridades locales ordenaron desalojos cerca del arroyo San Anselmo, mientras varias personas fueron rescatadas en Fairfax y más de 70.000 hogares y negocios quedaron sin electricidad en toda la región",
-   "fecha": "2026-12-30T15:22:05+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/hablemos-del-pais-repris-3/",
-   "titulo": "HABLEMOS DEL PAÍS (REPRÍS)",
-   "resumen": "COSTOS OCULTOS Y CAMINOS DE TRANSICIÓN HACIA LA SOSTENIBILIDAD Otro Kanal Emisión - Miércoles 30 de diciembre, 2026. #bolivia #noticias #información #analisis #OtroKanal",
-   "fecha": "2026-12-30T15:19:51+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-extrano-caso-del-cartero-ladron-que-cayo-por-una-tarjeta-de-cumpleanos/",
-   "titulo": "El extraño caso del cartero ladrón que cayó por una tarjeta de cumpleaños",
-   "resumen": "Un mecánico del Servicio Postal de Estados Unidos fue acusado de robar tarjetas de regalo enviadas por correo tras usar una de ellas en una estación de servicio de Minnesota",
-   "fecha": "2026-12-30T15:08:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/policia-denuncia-que-personal-de-salud-se-nego-en-dos-ocasiones-a-atender-a-efectivos-heridos-en-santa-cruz/?utm_source=rss&utm_medium=rss&utm_campaign=policia-denuncia-que-personal-de-salud-se-nego-en-dos-ocasiones-a-atender-a-efectivos-heridos-en-santa-cruz",
-   "titulo": "Policía denuncia que personal de salud se negó en dos ocasiones a atender a efectivos heridos en Santa Cruz",
-   "resumen": "El subcomandante departamental de la Policía en Santa Cruz, coronel Julio Baldivieso, denunció este martes que el personal de salud del Hospital San Juan de Dios se negó en dos… The post Policía denuncia que personal de salud se negó en dos ocasiones a atender a efectivos heridos en Santa Cruz first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-30T15:05:06+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobernacion-inicia-desvinculacion-doctora-camillero-caso-policia-baleado-santa-cruz/202612301100091001234.html",
-   "titulo": "Gobernación inicia desvinculación de doctora y camillero por caso de policía baleado en Santa Cruz",
-   "resumen": "La Gobernación de Santa Cruz inició el proceso de desvinculación de dos funcionarios del área de salud que aparecen en un video sobre la falta de atención médica oportuna a un efectivo policial en el Hospital San Juan de Dios. El vocero de la...",
-   "fecha": "2026-12-30T15:00:09+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-tras-el-escudo-de-las-americas-estamos-dando-pasos-para-mejorar-el-ingreso-de-productos-bolivianos-a-eeuu-CO25817432",
-   "titulo": "Paz tras el Escudo de las Américas: “Estamos dando pasos para mejorar el ingreso de productos bolivianos a EEUU”",
-   "resumen": "El presidente Rodrigo Paz, destacó que el mercado de Estados Unidos, es el más grande del mundo, por lo que se busca el ingreso de más productos bolivianos",
-   "fecha": "2026-12-30T14:57:50.862408+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/caso-maletas-suspenden-sin-fecha-la-audiencia-cautelar-del-supuesto-testaferro-de-romer-saucedo-IO25817078",
-   "titulo": "Caso maletas: Suspenden sin fecha la audiencia cautelar del supuesto testaferro de Romer Saucedo",
-   "resumen": "El presunto testaferro de Romer Saucedo fue aprehendido y este miércoles fue sometido a una audiencia, aunque la misma se suspendió sin nueva fecha",
-   "fecha": "2026-12-30T14:57:50.862408+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/univida-reporta-baja-venta-del-soat-a-un-dia-del-cierre-santa-cruz-suma-149-mil-compras-PO25817190",
-   "titulo": "Univida reporta baja venta del SOAT a un día del cierre; Santa Cruz suma 149 mil compras",
-   "resumen": "A nivel nacional registra una venta de 500 mil, la mitad de lo alcanzado con relación a la fecha del año pasado",
-   "fecha": "2026-12-30T14:57:50.862408+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/trump-dice-que-hablo-con-putin-y-que-tiene-la-firme-impresion-de-que-quiere-poner-fin-a-la-guerra-en-ucrania-KO25818112",
-   "titulo": "Trump dice que habló con Putin y que tiene la “firme impresión” de que quiere poner fin a la guerra en Ucrania",
-   "resumen": "El presidente estadounidense anunció en su red social Truth Social añadió que, en su opinión, “los líderes europeos también querían la paz. ¡Es una combinaci...",
-   "fecha": "2026-12-30T14:57:50.862408+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/para-entender-a-bolivia-en-2027-habra-que-mirar-afuera-FO25818490",
-   "titulo": "Para entender a Bolivia en 2027 habrá que mirar afuera",
-   "resumen": "",
-   "fecha": "2026-12-30T14:57:50.862408+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/el-real-madrid-expresa-su-pesar-por-el-fallecimiento-de-diogenes-vinicius-PO25818025",
-   "titulo": "El Real Madrid expresa su pesar por el fallecimiento de Diógenes Vinicius",
-   "resumen": "La junta directiva del Real Madrid y su presidente, Florentino Pérez, han emitido un comunicado en el que “lamentan profundamente” el fallecimiento del brasileño Diógenes Vinicius da Silva en un accidente marítimo. El cuerpo del futbolista brasileño Diógenes Vinicius da Silva, portero del club Santo...",
-   "fecha": "2026-12-30T14:57:50.862408+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/abogado-solicitara-libertad-irrestricta-novia-colombiano-sindicada-complicidad-doble-crimen_1798642565",
-   "titulo": "Abogado solicitará la libertad irrestricta de la novia del colombiano sindicada de complicidad del doble crimen",
-   "resumen": "La defensa alegó que Carla Lorena Fernández, quien es hija, hermana y novia de las tres personas que murieron en dos hechos violentos, tenga participación en el caso. Pide que su defendida quede en liberad",
-   "fecha": "2026-12-30T14:56:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/ypfb-proyecta-traslado-de-una-termoel%C3%A9ctrica-del-tr%C3%B3pico-caranavi-para-aprovechar-el-gas-de",
-   "titulo": "YPFB proyecta traslado de una termoeléctrica del Trópico a Caranavi para aprovechar el gas de Mayaya",
-   "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) informó que proyecta trasladar una de las centrales termoeléctricas de Bulo Bulo, en el Trópico de Cochabamba, hasta Caranavi, en el norte del departamento de La Paz, para aprovechar el gas que produzca el campo Mayaya en la generación eléctrica. La propuesta forma parte de un plan integral para desarrollar Mayaya Centro y otras estructuras del Área Lliquimuni. La iniciativa busca monetizar los…",
-   "fecha": "2026-12-30T14:54:39+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/la-pareja-de-elizabeth-holmes-denuncio-que-los-fiscales-ocultaron-28-millones-de-archivos-que-demostrarian-que-la-tecnologia-de-theranos-funcionaba/",
-   "titulo": "La pareja de Elizabeth Holmes denunció que los fiscales ocultaron 28 millones de archivos que demostrarían que la tecnología de Theranos funcionaba",
-   "resumen": "Billy Evans habló ante los medios a la salida del juzgado federal en San José, California, tras una conferencia de estado en la que el juez Edward Davila no emitió resolución y fijó una nueva cita para el 9 de febrero",
-   "fecha": "2026-12-30T14:53:04+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/poco-recibir-2027-filas-gasolina-extienden-estaciones-servicio-no-comercializan-carburante_1798642246",
-   "titulo": "A poco de recibir el 2027, las filas por gasolina se extienden y estaciones de servicio no comercializan el carburante",
-   "resumen": "En algunos surtidores de La Paz la carga del combustible se da con normalidad mientras que en la capital cruceña muchas estaciones de servicio dejaron de comercializar, aunque aseguran que la gasolina llegará mientras permanecen las filas",
-   "fecha": "2026-12-30T14:50:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/adios-a-resolver-todo-con-chatbots-california-exigira-que-grandes-empresas-ofrezcan-atencion-humana-desde-2027/",
-   "titulo": "Adiós a resolver todo con chatbots: California exigirá que grandes empresas ofrezcan atención humana desde 2027",
-   "resumen": "Los consumidores tendrán la posibilidad de solicitar asistencia directa de un agente, incluso cuando comiencen su consulta mediante sistemas automatizados",
-   "fecha": "2026-12-30T14:44:02+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/11-parques-cochabamba-centro-recreacional-cona-cona-atenderan-feriado/202612301042341001232.html",
-   "titulo": "Los 11 parques de Cochabamba y la Playa Turquesa atenderán durante el feriado",
-   "resumen": "Los espacios recreativos municipales abrirán sus puertas con horarios habituales durante el fin de semana. Los niños y niñas de hasta 12 años ingresan gratis.",
-   "fecha": "2026-12-30T14:42:34+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/camion-placa-boliviana-cae-chile-mas-200-kilos-cocaina/202612301032471001230.html",
-   "titulo": "Camión con placa boliviana cae en Chile con más de 200 kilos de cocaína",
-   "resumen": "Funcionarios de Aduanas de Chile incautaron 219 kilos y 100 gramos de cocaína, entre clorhidrato y pasta base, ocultos en la estructura de un camión con matrícula boliviana que circulaba en la región de Tarapacá. El hallazgo se produjo durante...",
-   "fecha": "2026-12-30T14:32:47+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/papa-urge-ee-uu-cuba-establecer-dialogo-constructivo-evitar-violencia_1798641134",
-   "titulo": "El papa urge a EE. UU. y a Cuba a establecer un diálogo constructivo y evitar la violencia",
-   "resumen": "Pidió evitar \"cualquier iniciativa que pueda agravar aún más la situación de un pueblo ya duramente afectado por una grave crisis económica\" y subrayó que \"el bien del pueblo cubano debe situarse en el centro de toda consideración y debe orientar cada decisión\".",
-   "fecha": "2026-12-30T14:32:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/lindsay-clancy-regresa-a-la-corte-y-el-juez-debe-decidir-si-habra-transmision-en-vivo-de-su-segundo-juicio/",
-   "titulo": "Lindsay Clancy regresó a la corte y el juez deberá decidir si habrá transmisión en vivo durante su segundo juicio",
-   "resumen": "Una audiencia en Plymouth define hoy las reglas del nuevo proceso contra la enfermera acusada de matar a sus tres hijos en 2023, con el jurado dividido y el doble juzgamiento en debate",
-   "fecha": "2026-12-30T14:30:42+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/verdades-convencionales-repris-5/",
-   "titulo": "VERDADES CONVENCIONALES (REPRÍS)",
-   "resumen": "Otro Kanal - Emisión miércoles 30 de diciembre, 2026.",
-   "fecha": "2026-12-30T14:25:40+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/evo-propone-reunirse-con-el-gobierno-en-lauca-%C3%B1-para-hablar-de-salud-educaci%C3%B3n-producci%C3%B3n-y",
-   "titulo": "Evo propone reunirse con el Gobierno en Lauca Ñ para hablar de salud, educación, producción y coca",
-   "resumen": "Mediante una carta, el líder de las Seis Federaciones del Trópico de Cochabamba ha propuesto al Gobierno entablar una reunión de evaluación y planificación de la gestión 2027 junto con ministros, para el 2 de enero en la región de Lauca Ñ. El viceministro de Desarrollo Agropecuario, Karel Rivero, convocó públicamente a la Coordinadora de las Seis Federaciones para reunirse en la localidad de Entre Ríos, sede de la Federación Mamoré-Bulo Bulo,…",
-   "fecha": "2026-12-30T14:25:37+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/sanciones-conmebol-actos-discriminacion-caen-menos-mitad-frente-2025_1798640659",
-   "titulo": "Sanciones de Conmebol por actos de discriminación caen a menos de la mitad frente a 2025",
-   "resumen": "La entidad sudamericana destacó los resultados de su campaña contra estas conductas en los estadios. En 2025 se habían registrado 18 sanciones por hechos de racismo y discriminación.",
-   "fecha": "2026-12-30T14:24:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/cuba-una-pieza-sensible-del-avance-de-china-en-america-latina-que-dice-el-nuevo-informe-del-pentagono/",
-   "titulo": "Cuba, una pieza sensible del avance de China en América Latina: qué dice el nuevo informe del Pentágono",
-   "resumen": "El régimen de Xi Jinping amplía sus capacidades de inteligencia cerca de La Habana. También identifica una creciente presencia espacial china en el resto de la región. El paper se conoce días después del operativo norteamericano en la isla",
-   "fecha": "2026-12-30T14:17:33+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/detectan-en-arizona-al-tercer-jaguar-en-peligro-de-extincion-que-cruza-desde-mexico-en-18-meses/",
-   "titulo": "Detectan en Arizona al tercer jaguar en peligro de extinción que cruza desde México en 18 meses",
-   "resumen": "El gran felino, un macho joven bautizado “Seis”, fue captado por cámaras científicas en el suroeste de Estados Unidos, donde los investigadores ya monitorean a dos ejemplares de forma simultánea",
-   "fecha": "2026-12-30T14:15:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/entretenimiento/2026/12/30/diddy-saldra-de-prision-el-7-de-enero-de-2028-15-dias-antes-de-lo-previsto/",
-   "titulo": "Diddy saldrá de prisión el 7 de enero de 2028, 15 días antes de lo previsto",
-   "resumen": "La Oficina Federal de Prisiones modificó otra vez el registro del productor, que cumple 50 meses de cárcel en Pensilvania por transporte con fines de prostitución",
-   "fecha": "2026-12-30T14:11:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/mexico/2026/12/29/ana-araujo-expareja-de-pablo-lyle-reaparecio-con-mensaje-en-redes-a-pocas-horas-de-su-liberacion/",
-   "titulo": "Ana Araujo, expareja de Pablo Lyle, reapareció con mensaje en redes a pocas horas de su liberación",
-   "resumen": "La empresaria suspendió su vida después de la detención del actor para acompañarlo durante parte del proceso y cuidar la dinámica de sus hijos",
-   "fecha": "2026-12-30T14:07:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/mexico/2026/12/30/pablo-lyle-ya-no-aparece-en-el-registro-publico-del-ice-tras-salir-de-prision/",
-   "titulo": "¿Qué pasó con Pablo Lyle y dónde está tras salir de prisión? El registro que aclara su estatus",
-   "resumen": "La plataforma migratoria estadounidense dejó de mostrar información del intérprete un día después de concluir su condena",
-   "fecha": "2026-12-30T14:07:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/florida-estrena-en-2027-cambios-en-impuestos-elecciones-y-seguros/",
-   "titulo": "Florida estrena en 2027 cambios en impuestos, elecciones y seguros",
-   "resumen": "Las nuevas leyes aumentan la exención fiscal para viviendas, exigen prueba de ciudadanía para votar y prohíben financiar programas de diversidad e inclusión en gobiernos locales",
-   "fecha": "2026-12-30T14:06:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/gobernacion-crucena-inicia-desvinculacion-de-una-doctora-y-un-camillero-por-caso-del-policia-baleado-BO25815884",
-   "titulo": "Gobernación cruceña inicia desvinculación de una doctora y un camillero por caso del policía baleado",
-   "resumen": "“Es evidente su falta de empatía y su indolencia al momento de reaccionar en una situación de vida o muerte”, dijo el vocero de la Gobernación, Rolando Schru...",
-   "fecha": "2026-12-30T14:05:04.977638+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/de-octubre-a-diciembre-se-han-registrado-10-asesinatos-en-cochabamba-seis-se-dieron-en-el-tropico-HO25817415",
-   "titulo": "De octubre a diciembre se han registrado 10 asesinatos en Cochabamba, seis se dieron en el trópico",
-   "resumen": "Desde la Fiscalía indicaron que los casos de violencia no cesan en esta región, lo cual atribuye a la poca accesibilidad que se tiene en la zona, además de l...",
-   "fecha": "2026-12-30T14:05:04.977638+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/nuevo-aprehendido-por-el-caso-maletas-es-llevado-a-su-audiencia-cautelar-IO25817078",
-   "titulo": "Nuevo aprehendido por el caso Maletas es llevado a su audiencia cautelar",
-   "resumen": "El presunto testaferro de Romer Saucedo fue aprehendido y este miércoles se conocerá sobre su situación jurídica",
-   "fecha": "2026-12-30T14:05:04.977638+00:00",
-   "medio": "Unitel"
   }
  ]
 }
