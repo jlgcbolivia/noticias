@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T10:54:08.874611+00:00",
+ "actualizado": "2026-12-31T11:49:47.971653+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,109 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/sociedad/cae-mazamorra-sobre-la-ruta-nueva-cochabamba-santa-cruz-y-afecta-la-circulacion-de-vehiculos-ML25843294",
+   "titulo": "Cae mazamorra sobre la ruta nueva Cochabamba - Santa Cruz y afecta la circulación de vehículos",
+   "resumen": "Según los datos, la zona afectada en Cristal Mayu, sector de El Sillar, donde conductores se vieron obligados a detenerse",
+   "fecha": "2026-12-31T11:49:47.971653+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/senamhi-activa-alerta-por-lluvias-y-tormentas-electricas-en-cinco-departamentos-para-despedir-el-2026-KL25843081",
+   "titulo": "Senamhi activa alerta por lluvias y tormentas eléctricas en cinco departamentos para despedir el 2026",
+   "resumen": "El último día del año estará marcado por precipitaciones moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas",
+   "fecha": "2026-12-31T11:49:47.971653+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/el-petroleo-sube-mas-del-5-ante-temor-de-nuevos-ataques-de-eeuu-a-iran-GL25843104",
+   "titulo": "El petróleo sube más del 5% ante temor de nuevos ataques de EEUU a Irán",
+   "resumen": "El barril West Texas Intermediate, para entrega en febrero, se encarecía más del 5,7% hasta superar los 80 dólares.",
+   "fecha": "2026-12-31T11:49:47.971653+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-firmo-la-ley-que-prohibe-los-autos-chinos-en-estados-unidos-por-al-menos-15-anos/",
+   "titulo": "Trump firmó la ley que prohíbe los autos chinos en Estados Unidos por al menos 15 años",
+   "resumen": "La norma, aprobada con amplio respaldo de republicanos y demócratas, formaliza un bloqueo que ya existía en los hechos por los aranceles y se extiende al software y a los componentes de conexión de los vehículos. China expresó su “firme oposición”",
+   "fecha": "2026-12-31T11:26:31+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/mandan-palmasola-presunto-palo-blanco-romer-saucedo_1798716132",
+   "titulo": "Mandan a Palmasola a presunto ‘palo blanco’ de Rómer Saucedo",
+   "resumen": "Según Aldo Quezada, el expresidente del TSJ tenía casas a nombre de Jorge Chavarría, imputado por el ‘caso maletas’",
+   "fecha": "2026-12-31T11:22:12+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/falta-auxilio-policia-enfrenta-gobernacion-sector-salud_1798715890",
+   "titulo": "Falta de auxilio a policía enfrenta a la Gobernación con el sector de la salud",
+   "resumen": "La Policía denunció que dos de sus efectivos heridos no recibieron atención oportuna en el San Juan de Dios. La Gobernación decidió despedir a dos funcionarios del hospital público, pero el Colegio Médico pide que antes de sancionar se les realice un proceso",
+   "fecha": "2026-12-31T11:18:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/una-ley-de-estados-unidos-prohibe-vender-a-china-los-chips-de-ia-mas-avanzados/",
+   "titulo": "Una ley de Estados Unidos prohíbe vender a China los chips de IA más avanzados",
+   "resumen": "La ley entra en vigor el 1 de enero sin la firma de Donald Trump, eleva las multas y busca impedir que empresas chinas accedan a procesadores avanzados mediante intermediarios o servicios remotos",
+   "fecha": "2026-12-31T11:11:34+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/vuelven-lluvias-302-municipios-llegan-ano-nuevo-alerta-riadas_1798715303",
+   "titulo": "Vuelven las lluvias y 302 municipios llegan al Año Nuevo en alerta por riadas",
+   "resumen": "El Senamhi prevé lluvias fuertes en Santa Cruz, Cochabamba, Chuquisaca y Tarija. La alerta rige hasta el 4 de enero. Tipuani y Sorata, en el norte de La Paz, concentran 750 de las 790 familias damnificadas entre el 21 y el 27 de diciembre",
+   "fecha": "2026-12-31T11:08:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/la-faa-ordena-inspecciones-urgentes-en-40-boeing-757-200-por-grietas-en-las-alas/",
+   "titulo": "La FAA ordena inspecciones urgentes en 40 Boeing 757-200 por grietas en las alas",
+   "resumen": "La medida del organismo estadounidense entra en vigor el 12 de enero de 2027 tras detectar 13 fisuras en aviones equipados con winglets scimitar; United Airlines concentraría toda la flota afectada",
+   "fecha": "2026-12-31T11:05:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/capturaron-en-rhode-island-a-un-hombre-acusado-de-matar-a-un-padre-y-herir-a-su-hijo-durante-un-tiroteo-en-illinois/",
+   "titulo": "Capturaron en Rhode Island a un hombre acusado de matar a un padre y herir a su hijo durante un tiroteo en Illinois",
+   "resumen": "Los alguaciles federales encontraron a Ivan Mendez en Providence cuatro meses después del tiroteo en Wheeling, y ahora espera su traslado para presentarse ante un juez",
+   "fecha": "2026-12-31T11:02:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/exdirectivo-acuso-bajo-juramento-al-dueno-de-oakes-farms-de-montar-una-empresa-pantalla-para-desviar-usd-5-millones-en-fondos-federales/",
+   "titulo": "Exdirectivo acusó bajo juramento al dueño de Oakes Farms de montar una empresa pantalla para desviar USD 5 millones en fondos federales",
+   "resumen": "La investigación suma un cuarto exempleado declarado culpable, acusado de falsificar solicitudes ante el USDA para cobrar ayudas agrícolas de emergencia que nunca llegaron a pagarse",
+   "fecha": "2026-12-31T10:59:09+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/malestar-demoras-despachos-combustible_1798714730",
+   "titulo": "Malestar por demoras en los despachos de combustible",
+   "resumen": "Más de 300 cisternas provenientes de Argentina y Paraguay llevan al menos dos semanas esperando para descargar gasolina y diésel en Santa Cruz.",
+   "fecha": "2026-12-31T10:58:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/rutas-estan-habilitadas-puntos-criticos-viajar-bolivia-ano-nuevo_1798714571",
+   "titulo": "Rutas están habilitadas, con puntos críticos para viajar por Bolivia en Año Nuevo",
+   "resumen": "Derrumbes y precipitaciones obligan a extremar precauciones en las conexiones entre Santa Cruz, Cochabamba y La Paz. No hay restricciones horarias",
+   "fecha": "2026-12-31T10:56:11+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/tendencias/la-remota-isla-navidad-en-kiribati-el-primer-lugar-en-dar-la-bienvenida-a-2027-NL25842719",
    "titulo": "La remota Isla Navidad, en Kiribati, el primer lugar en dar la bienvenida a 2027",
    "resumen": "Kiritimati, en Kiribati, se convirtió en el primer territorio del mundo en recibir el 2027, dando inicio a las celebraciones de Año Nuevo en el Pacífico",
    "fecha": "2026-12-31T10:54:08.874611+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/reservas-internacionales-divisas-crecen-48-veces-respecto-2025_1798714328",
+   "titulo": "Reservas internacionales en divisas crecen 48 veces respecto al 2025",
+   "resumen": "El Banco Central de Bolivia destacó el incremento de las reservas internacionales en divisas y señaló que estos recursos permitirán respaldar los pagos al exterior y contribuir a la estabilidad cambiaria del país",
+   "fecha": "2026-12-31T10:53:22+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/econom%C3%ADa/el-precio-del-di%C3%A9sel-cae-por-debajo-de-bs-17-para-terminar-el-a%C3%B1o",
@@ -3415,104 +3513,6 @@
    "resumen": "EEUU fue blanco de duras críticas este martes en una reunión de urgencia del Consejo de Seguridad de la ONU, dominada por las condenas de Rusia y China por el ataque contra Cuba. Aunque la sesión concluyó sin la votación de una resolución, la mayoría de países rechazó también el ataque. La reunión en Nueva York fue convocada justamente por Moscú y Pekín un día después de que Washington atacara instalaciones en el puerto de La Habana, la primera…",
    "fecha": "2026-12-29T21:19:29+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/murio-ana-gabriela-quinones-esposa-julian-quinones_1798579039",
-   "titulo": "¿De qué murió Ana Gabriela Quiñones, esposa de Julián Quiñones?",
-   "resumen": "Esto se sabe sobre la inesperada muerte de la esposa del futbolista colombiano",
-   "fecha": "2026-12-29T21:17:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-dijo-que-iran-esta-desesperado-por-llegar-a-un-acuerdo-en-plena-crisis-con-cuba/",
-   "titulo": "Trump dijo que Irán “está desesperado por llegar a un acuerdo” en plena crisis con Cuba",
-   "resumen": "El mandatario estadounidense señaló que está “a un paso de la meta con Irán: su capacidad militar ha desaparecido, su economía se ha derrumbado, su petróleo ya no cuenta, sus fondos se han esfumado y su moral está por los suelos”",
-   "fecha": "2026-12-29T21:13:58+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/medio-ambiente/meta-30%C3%9730-11-propuestas-para-promover-la-diversificaci%C3%B3n-productiva-basada-en-la",
-   "titulo": "Meta 30×30: 11 propuestas para promover la diversificación productiva basada en la biodiversidad",
-   "resumen": "AGENCIA DE NOTICIAS AMBIENTALES Frente al modelo extractivista basado en la extracción intensiva y exportación de recursos naturales no renovables, el biólogo Marco Octavio Ribera, planteó al menos 11 propuestas para promover alternativas productivas y económicas basadas en la biodiversidad, rumbo a cumplir la Meta 30×30.",
-   "fecha": "2026-12-29T21:12:26+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/fiscalizan-abastecimiento-combustible-largas-filas-surtidores_1798578003",
-   "titulo": "Fiscalizan el abastecimiento de combustible ante largas filas en los surtidores",
-   "resumen": "Como resultado del operativo YPFB y la ANH descartaron cualquier anormalidad en la provisión de combustibles y que las filas responden a una ola especulativa en el incremento del precio.",
-   "fecha": "2026-12-29T21:00:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/atacan-tiros-periodista-frente-emisora-escolta-murio-atentado/202612291659401001207.html",
-   "titulo": "Periodista es atacado a tiros en Colombia; uno de sus escoltas murió",
-   "resumen": "El periodista José Antonio Hurtado Zocadagüí, director de la emisora Kapital Stereo, fue atacado a tiros frente a su medio de comunicación en Arauca, Colombia. Su vehículo recibió más de 22 impactos de bala; él y uno de sus escoltas resultaron heridos, mientras que otro guardia de seguridad falleció.",
-   "fecha": "2026-12-29T20:59:40+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/fallo-tsa-deja-wilstermann-titulo-primera-cochabamba_1798577807",
-   "titulo": "Un fallo del TSA deja a Wilstermann sin el título de la Primera A de Cochabamba",
-   "resumen": "El conjunto aviador pasó de 95 a 93 puntos tras la resolución del ente federativo, mientras que Municipal Tiquipaya quedó en lo más alto de la tabla con 94 unidades.",
-   "fecha": "2026-12-29T20:56:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-arriba-a-eeuu-para-asistir-a-la-reunion-del-escudo-de-las-americas-convocada-por-trump-LP25803668",
-   "titulo": "Paz arriba a EEUU para asistir a la reunión del Escudo de las Américas convocada por Trump",
-   "resumen": "Rodrigo Paz y el argentino Javier Milei están entre los presidentes que confirmaron su asistencia al encuentro convocado por Donald Trump en Florida, EEUU",
-   "fecha": "2026-12-29T20:51:25.813947+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/camiri-se-queda-sin-agua-tras-los-deslizamientos-por-lluvias-el-pasado-fin-de-semana-DP25804711",
-   "titulo": "Camiri se queda sin agua tras los deslizamientos por lluvias el pasado fin de semana",
-   "resumen": "El alcalde de Camiri explicó que el domingo se logró restableces el camino de acceso hacia esta zona donde se encuentra la tubería afectada",
-   "fecha": "2026-12-29T20:51:25.813947+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/militares-ejecutan-labores-de-limpieza-en-camiri-y-familias-evacuan-ante-prevision-de-lluvias-JP25802847",
-   "titulo": "Militares ejecutan labores de limpieza en Camiri y familias evacúan ante previsión de lluvias",
-   "resumen": "Vecinos destacaron la limpieza realizada por militares para evitar que el agua se estanque y fluya con normalidad",
-   "fecha": "2026-12-29T20:51:25.813947+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/brasil-arrancara-2027-con-dos-duelos-amistosos-ante-polonia-y-suecia-KP25803911",
-   "titulo": "Brasil arrancará 2027 con dos duelos amistosos ante Polonia y Suecia",
-   "resumen": "La selección de Brasil comenzará 2027 con sendos amistosos en Europa en marzo, contra Polonia y Suecia, anunció este martes la Confederación Brasileña de Fútbol (CBF). Los dirigidos por el italiano Carlo Ancelotti medirán fuerzas con los polacos el 26 de marzo en Inglaterra y cuatro días después vis...",
-   "fecha": "2026-12-29T20:51:25.813947+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/pochettino-considera-que-el-caso-balogun-perjudico-a-estados-unidos-en-el-mundial-OP25801582",
-   "titulo": "Pochettino considera que el caso Balogun perjudicó a Estados Unidos en el Mundial",
-   "resumen": "Mauricio Pochettino cree que el revuelo causado por la suspensión de la sanción al delantero estadounidense Folarin Balogun fue en parte responsable de la eliminación de Estados Unidos a manos de Bélgica en los octavos de final del Mundial 2026. Luego de haber sido expulsado contra Bosnia y Herzegov...",
-   "fecha": "2026-12-29T20:51:25.813947+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/wilstermann-se-queda-sin-el-titulo-de-la-primera-a-tras-fallo-del-tribunal-por-impugnacion-EP25800026",
-   "titulo": "Wilstermann se queda sin el título de la Primera A tras fallo del Tribunal por impugnación",
-   "resumen": "Wilstermann perdió el título que había conseguido en la Primera A de la Asociación de Fútbol Cochabamba (AFC) en esta temporada. El Tribunal Superior de Apelaciones de la Federación Boliviana de Fútbol (FBF) le revocó los puntos que el cuadro Rojo había ganado en mesa frente a Mi Llajta, por lo que ...",
-   "fecha": "2026-12-29T20:51:25.813947+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/nuevo-video-revela-llegada-colombiano-asesino-suegro-cunado-plan-tres-mil_1798577247",
-   "titulo": "Nuevo video revela la llegada del colombiano que asesinó a su suegro y cuñado en el Plan Tres Mil",
-   "resumen": "De acuerdo con el informe policial, el conflicto se originó por el cobro de la deuda que las víctimas mantenían con el ciudadano colombiano, quien habría prestado el dinero para la compra de un vehículo",
-   "fecha": "2026-12-29T20:47:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/la-fiscalia-de-minneapolis-pide-anular-la-perpetua-de-un-hombre-preso-hace-25-anos-por-matar-a-un-nino/",
-   "titulo": "La fiscalía de Minneapolis pide anular la perpetua de un hombre preso hace 25 años por matar a un niño",
-   "resumen": "Kawaskii Blanche fue condenado en 1999 por la muerte de un menor de 11 años; ahora la propia acusación admite que el jurado fue engañado con testigos falsos y pruebas ocultadas",
-   "fecha": "2026-12-29T20:36:52+00:00",
-   "medio": "Infobae"
   }
  ]
 }
