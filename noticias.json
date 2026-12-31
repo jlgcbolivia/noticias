@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T03:58:09.474597+00:00",
+ "actualizado": "2026-12-31T05:01:04.044767+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/el-diesel-baja-nuevamente-y-cierra-el-ano-en-bs-1689-por-litro-NL25840379",
+   "titulo": "El diésel baja nuevamente y cierra el año en Bs 16,89 por litro",
+   "resumen": "La Agencia Nacional de Hidrocarburos difundió este miércoles por la noche el nuevo precio del diésel que rige desde este 31 de diciembre de 2026",
+   "fecha": "2026-12-31T05:01:04.044767+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/resultados-loteria-powerball-numeros-ganadores-del-miercoles-30-de-diciembre-de-2026/",
+   "titulo": "Resultados Lotería Powerball: números ganadores del miércoles 30 de diciembre de 2026",
+   "resumen": "Esta lotería estadounidense lleva a cabo tres sorteos a la semana, los lunes, miércoles y sábados, en los que puedes ganar varios millones de dólares",
+   "fecha": "2026-12-31T04:31:34+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://eju.tv/2026/12/la-dictadura-de-cuba-desafio-a-trump-y-descarto-negociaciones-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
    "titulo": "La dictadura de Cuba desafió a Trump y descartó negociaciones con Estados Unidos tras la operación militar en La Habana",
@@ -3499,20 +3513,6 @@
    "resumen": "Los dirigentes de los 16 clubes de la División Profesional realizan un minucioso análisis para evitar equivocarse con la elección de entrenadores para el próximo año. En la temporada anterior, ningún club mantuvo a su director técnico desde el principio hasta el final. Se ha vuelto habitual que el p...",
    "fecha": "2026-12-29T19:55:48.740156+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/la-defensa-de-lindsay-clancy-se-opone-a-retirar-las-camaras-del-nuevo-juicio-la-mejor-respuesta-a-un-video-falso-es-uno-real/",
-   "titulo": "La defensa de Lindsay Clancy se opone a retirar las cámaras del nuevo juicio: “La mejor respuesta a un video falso es uno real”",
-   "resumen": "El abogado Kevin Reddington sostuvo que la fiscalía no acreditó un riesgo concreto y que eliminar el registro audiovisual no resolvería los cuestionamientos sobre publicaciones en internet ni los incidentes fuera del juzgado",
-   "fecha": "2026-12-29T19:53:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/informe-policia-investigaciones-chile-descarto-droga-cargamento-madera-boliviana-incautada_1798573859",
-   "titulo": "Informe de la Policía de Investigaciones de Chile descartó droga en cargamento de madera boliviana incautada",
-   "resumen": "De acuerdo al reporte oficial, los análisis del Laboratorio de Criminalística de Iquique no detectaron drogas ni otras sustancias de interés criminalístico en las muestras examinadas del primer cargamento retenido",
-   "fecha": "2026-12-29T19:50:59+00:00",
-   "medio": "El Deber"
   }
  ]
 }
