@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T14:57:45.004072+00:00",
+ "actualizado": "2026-12-31T15:53:48.171489+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,97 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/en-medio-de-filas-por-gasolina-ypfb-dice-que-incremento-un-25-el-despacho-para-santa-cruz-OL25846822",
+   "titulo": "En medio de filas por gasolina, YPFB dice que incrementó un 25% el despacho para Santa Cruz",
+   "resumen": "En un comunicado de YPFB se detalla la cantidad que se entregará por día en el departamento, que registra largas filas en busca de combustible",
+   "fecha": "2026-12-31T15:53:48.171489+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/vicegobernadora-presenta-denuncia-contra-doctora-y-auxiliar-por-denegacion-de-auxilio-a-policia-baleado-EL25846103",
+   "titulo": "Vicegobernadora presenta denuncia contra doctora y auxiliar por denegación de auxilio a policía baleado",
+   "resumen": "La vicegobernadora, Paola Aguirre, presentó la denuncia penal este jueves y confirmó que la Gobernación comenzó el proceso de desvinculación",
+   "fecha": "2026-12-31T15:53:48.171489+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-el-cuerpo-sin-vida-de-un-nino-que-fue-arrastrado-por-el-rio-parapeti-GL25846044",
+   "titulo": "Hallan el cuerpo sin vida de un niño que fue arrastrado por el río Parapetí",
+   "resumen": "El cuerpo del menor de edad fue encontrado la mañana de este jueves 31 de diciembre a casi un kilómetro aguas abajo en el municipio de Camiri, Santa Cruz",
+   "fecha": "2026-12-31T15:53:48.171489+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cultura/crc-impulso-58-creaciones-artisticas-llevo-actividades-culturales-nueve-departamentos-2026/202612311145101001290.html",
+   "titulo": "El CRC impulsó 58 creaciones artísticas y llevó actividades culturales a los nueve departamentos en 2026",
+   "resumen": "Según el balance institucional, la 4.ª Convocatoria de Fomento a la Productividad Cultural y la Creación Artística recibió 556 postulaciones de todo el país y seleccionó 36 proyectos en artes visuales, audiovisuales, musicales y escénicas.",
+   "fecha": "2026-12-31T15:45:10+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/que-cambia-para-votar-en-florida-en-2027-nuevas-identificaciones-validas-y-verificacion-de-ciudadania/",
+   "titulo": "Qué cambia para votar en Florida en 2027: nuevas identificaciones válidas y verificación de ciudadanía",
+   "resumen": "La Ley HB 991 elimina varios documentos aceptados hasta ahora en las urnas e incorpora un nuevo proceso de acreditación para el registro electoral, con vigencia desde el 1 de enero",
+   "fecha": "2026-12-31T15:40:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/estados-unidos-declara-la-ruta-66-sendero-historico-nacional/",
+   "titulo": "Estados Unidos declara la Ruta 66 sendero histórico nacional",
+   "resumen": "La “Carretera Madre” cumple 100 años con protección federal. Ahora, una ley preserva sus 3.862 kilómetros a lo largo de ocho estados",
+   "fecha": "2026-12-31T15:26:55+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/camara-diputados-apuesta-digitalizacion-anuncia-voto-electronico/202612311125571001288.html",
+   "titulo": "Cámara de Diputados apuesta por la digitalización y anuncia voto electrónico",
+   "resumen": "La Cámara de Diputados, presidida por Roberto Castro, destacó sus nuevas plataformas digitales con inteligencia artificial (IA) para peticiones de informe y homenajes, y anunció el voto electrónico para 2027. La herramienta para Peticiones de...",
+   "fecha": "2026-12-31T15:25:57+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/los-clubes-nocturnos-de-brooklyn-refuerzan-la-seguridad-para-ano-nuevo-tras-la-cuarta-muerte-en-un-canal/",
+   "titulo": "Los clubes nocturnos de Brooklyn refuerzan la seguridad para Año Nuevo tras la cuarta muerte en un arroyo cercano",
+   "resumen": "El cuerpo de Keith Nakanishi fue recuperado el 22 de diciembre del arroyo Newtown Creek, cerca del boliche Pacha New York. Algunos establecimientos triplicarán sus guardias en la entrada y contratarán personal adicional",
+   "fecha": "2026-12-31T15:24:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/deportes/rodrigo-venegas-envia-mensaje-compromiso-conviccion-hinchada-wilstermann/202612311123121001286.html",
+   "titulo": "Rodrigo Venegas envía un mensaje de compromiso y convicción a la hinchada de Wilstermann",
+   "resumen": "Tras ser anunciado oficialmente como el nuevo director técnico de Jorge Wilstermann, el estratega chileno Rodrigo Venegas compartió sus primeras palabras a través de sus redes sociales, dejando en claro la mentalidad con la que asume el reto al...",
+   "fecha": "2026-12-31T15:23:12+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-aplicara-nuevos-cambios-migratorios-en-2027-que-pasara-con-la-green-card-las-visas-y-la-ciudadania/",
+   "titulo": "EEUU aplicará nuevos cambios migratorios en 2027: qué pasará con la Green Card, las visas y la ciudadanía",
+   "resumen": "Desde el primer mes del año, entrarán en vigor disposiciones que modificarán montos de inversión, documentos y fechas para presentar solicitudes ante las autoridades federales",
+   "fecha": "2026-12-31T15:21:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/rusia-ucrania-iniciaron-nueva-tregua-48-horas-ano-nuevo/202612311108501001284.html",
+   "titulo": "Rusia y Ucrania iniciaron una nueva tregua de 48 horas por Año Nuevo",
+   "resumen": "Rusia y Ucrania pusieron en marcha una nueva tregua de 48 horas con motivo de las celebraciones de Año Nuevo. El cese de hostilidades comenzó a las 00.01 de este jueves, hora de Moscú, y constituye la segunda de las tres pausas acordadas por...",
+   "fecha": "2026-12-31T15:08:50+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://otrokanal.com/videos/hablemos-del-pais-repris-4/",
+   "titulo": "HABLEMOS DEL PAÍS (REPRÍS)",
+   "resumen": "¿QUIÉN PAGA LOS COSTOS OCULTOS QUE NO VEMOS DE LA AGRICULTURA?",
+   "fecha": "2026-12-31T15:06:27+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/tragedia-camiri-hallan-vida-nino-rio-parapeti_1798729090",
+   "titulo": "Tragedia en Camiri: hallan sin vida a un niño en el río Parapetí",
+   "resumen": "El menor de 12 años, que pertenecía al Hogar de Niños Huérfanos ‘Niño Jesús’, era buscado desde el miércoles. Su cuerpo fue encontrado la mañana de este jueves, 31 de diciembre, durante un operativo interinstitucional.",
+   "fecha": "2026-12-31T14:58:10+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/suspenden-declaracion-de-la-exdiputada-laura-rojas-en-el-caso-mariaca-FL25845734",
    "titulo": "Suspenden declaración de la exdiputada Laura Rojas en el caso Mariaca",
@@ -43,11 +134,46 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/mexico-detiene-presunto-mando-operativo-chapos-sinaloa_1798728932",
+   "titulo": "México detiene a presunto mando operativo de Los Chapos en Sinaloa",
+   "resumen": "La captura se produjo el miércoles como resultado de trabajos de inteligencia e investigación realizados por elementos de la Marina, en coordinación con la Secretaría de Seguridad y Protección Ciudadana (SSPC) y la Fiscalía General de la República (FGR).",
+   "fecha": "2026-12-31T14:55:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/ypfb-asegura-elevo-25-despachos-gasolina-reforzar-suministro_1798728705",
+   "titulo": "YPFB asegura que se elevó en 25% los despachos de gasolina para reforzar el suministro",
+   "resumen": "La estatal petrolera YPFB informó que realizará un despacho de 3 millones de litros de gasolina tanto para la capital cruceña como para las provincias",
+   "fecha": "2026-12-31T14:51:45+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://erbol.com.bo/nacional/paz-pone-en-vigencia-el-presupuesto-2027-tras-transcurrir-plazo-sin-aprobaci%C3%B3n-de-la",
    "titulo": "Paz pone en vigencia el Presupuesto 2027 tras transcurrir plazo sin aprobación de la Asamblea",
    "resumen": "El presidente Rodrigo Paz puso en vigencia el Presupuesto General del Estado (PGE) 2027 mediante la promulgación de la Ley 1819, este 31 de diciembre de 2026, después de transcurrir el plazo constitucional de 60 días sin que la Asamblea Legislativa aprobara el proyecto presentado por el Órgano Ejecutivo. La disposición establece que el presupuesto entra en vigencia a partir de su publicación, en aplicación de la Constitución Política del Estado…",
    "fecha": "2026-12-31T14:51:05+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-iniciara-2027-agenda-brasil-panama_1798728583",
+   "titulo": "Paz iniciará el 2027 con agenda en Brasil y Panamá",
+   "resumen": "El presidente asistirá a la posesión de Luiz Inácio Lula da Silva y participará en el Foro Económico Latinoamericano de la CAF. Aramayo afirmó que Bolivia aspira a restablecer relaciones diplomáticas plenas con Chile, aunque reconoce que existen asuntos pendientes.",
+   "fecha": "2026-12-31T14:49:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261231/kiribati-nueva-zelanda-inauguran-celebraciones-ano-nuevo-2027",
+   "titulo": "Kiribati y Nueva Zelanda inauguran las celebraciones de Año Nuevo 2027",
+   "resumen": "Las primeras celebraciones por la llegada del Año Nuevo comenzaron en Oceanía y avanzan progresivamente por Asia, Europa, África y América. En distintas ciudades del mundo, miles de personas se congregan para recibir el 2027 con espectáculos de luces, fuegos artificiales, música y tradiciones. Mientras millones se preparan para despedir el 2026, en algunos rincones del planeta la celebración ya comenzó. Las costumbres varían según el país: desde…",
+   "fecha": "2026-12-31T14:49:08+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/explota-creacion-contenido-pedofilo-producido-ia-2026_1798728431",
+   "titulo": "Explota la creación de contenido pedófilo producido con IA en 2026",
+   "resumen": "Un informe en Francia de la Fundación por la Infancia señala que, según datos del National Center for Missing and Exploited Children, de 4.700 señalamientos de contenidos pedocriminales a nivel mundial en 2023, hemos pasado —solo en la primera mitad de 2026— a más de 440.000.",
+   "fecha": "2026-12-31T14:47:11+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-sur-de-florida-se-prepara-para-diferentes-celebraciones-de-nochevieja-que-hay-que-saber/",
@@ -97,6 +223,13 @@
    "resumen": "Ante publicaciones que generan alarma e incertidumbre en la población mediante información imprecisa sobre la situación geológica en Bajo Llojeta, el Gobierno Autónomo Municipal de La Paz (GAMLP) afirmó que… The post La Paz: Alcaldía descarta riesgo para el albergue Peluchín y que 60 familias estén afectadas en Bajo Llojeta first appeared on Oxígeno Digital .",
    "fecha": "2026-12-31T14:28:56+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/aramayo-retirar-subvencion-gasolina-no-esta-agenda-gobierno_1798727325",
+   "titulo": "Aramayo: Retirar la subvención a la gasolina no está en la agenda del Gobierno",
+   "resumen": "El ministro de la Presidencia descartó cambios en los próximos meses y anunció que el Ejecutivo priorizará el abastecimiento de combustibles. En su balance económico, destacó la reducción de la inflación y del riesgo país, aunque admitió que todavía falta trasladar la estabilización a los bolsillos de las familias.",
+   "fecha": "2026-12-31T14:28:45+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://oxigeno.bo/el-precio-del-diesel-vuelve-a-bajar-a-horas-de-iniciar-el-2027-y-cuesta-bs-1689/?utm_source=rss&utm_medium=rss&utm_campaign=el-precio-del-diesel-vuelve-a-bajar-a-horas-de-iniciar-el-2027-y-cuesta-bs-1689",
@@ -159,6 +292,13 @@
    "titulo": "Aramayo descarta una reforma constitucional en 2027 y pide acelerar leyes estructurales",
    "resumen": "El Ministro de la Presidencia considera que el siguiente año debe concentrarse en la reactivación económica, la producción y el empleo. Reconoce que la Asamblea aprobó más de 130 normas, pero admite que se necesita mayor celeridad para las reformas pendientes.",
    "fecha": "2026-12-31T14:07:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/venezuela-ano-captura-maduro-sabor-agridulce-lentitud-cambio_1798725994",
+   "titulo": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
+   "resumen": "\"No more Trump, ni para Venezuela ni para la humanidad”, decía Delcy Rodríguez, entonces vicepresidenta de Venezuela, sobre Donald Trump en 2019. Siete años más tarde, y ahora como presidenta encargada del país, lo califica como su amigo.",
+   "fecha": "2026-12-31T14:06:34+00:00",
    "medio": "El Deber"
   },
   {
@@ -232,6 +372,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261231/aprobacion-del-legislativo-paz-promulga-ley-del-presupuesto-general-del",
+   "titulo": "Sin aprobación del Legislativo, Paz promulga la ley del Presupuesto General del Estado 2027",
+   "resumen": "El presidente de Bolivia, Rodrigo Paz, promulgó este jueves la ley de Presupuesto General del Estado (PGE) 2027, luego de haber pasado el plazo de 60 días para que la Asamblea Legislativa Plurinacional (ALP) lo apruebe. \"Por cuanto, habiendo transcurrido el término de 60 días, sin haber sido aprobado por la asamblea legislativa plurinacional la ley del Presupuesto General del Estado – gestión 2027, en el marco del numeral 11 del parágrafo I del…",
+   "fecha": "2026-12-31T13:41:38+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/mundo/kiribati-nueva-zelanda-inauguran-celebraciones-ano-nuevo-2027/202612310932391001276.html",
    "titulo": "Kiribati y Nueva Zelanda inauguran las celebraciones de Año Nuevo 2027",
    "resumen": "Las primeras celebraciones por la llegada del Año Nuevo comenzaron en Oceanía y avanzan progresivamente por Asia, Europa, África y América. En distintas ciudades del mundo, miles de personas se congregan para recibir el 2027 con espectáculos de...",
@@ -260,11 +407,53 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.lostiempos.com/doble-click/cultura/20261231/34-artistas-nacionales-impulsan-arte-miniatura-cochabamba",
+   "titulo": "34 artistas nacionales impulsan el arte en miniatura en Cochabamba",
+   "resumen": "Unos 34 artistas toman parte de la segunda versión de la muestra “Arte en miniatura”, que se desarrolla en el salón Melchor Pérez de Holguín. El público puede apreciar más de 200 obras en la exposición que se extenderá hasta el martes 12 de enero del próximo año. Artistas plásticos de La Paz, Oruro y Cochabamba exhiben su destreza en las técnicas de pintura al óleo acuarela batik acrílicos, grabado, cerámica, tallado en madera, dibujos a tinta y…",
+   "fecha": "2026-12-31T13:24:48+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/un-juez-rechazo-el-pedido-de-google-meta-y-tiktok-para-bloquear-la-ley-de-redes-sociales-para-menores-en-california/",
    "titulo": "Un juez rechazó el pedido de Google, Meta y TikTok para bloquear la ley de redes sociales para menores en California",
    "resumen": "La decisión de Edward Davila permite que la norma del estado entre en vigor el 1 de enero de 2027, tras denegar la medida cautelar solicitada por las tres compañías tecnológicas",
    "fecha": "2026-12-31T13:24:37+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/tendencias/interesante/20261231/cabalas-ano-nuevo-marcan-inicio-2027-suenos-renovados",
+   "titulo": "Las cábalas de Año Nuevo marcan el inicio de 2027 con sueños renovados",
+   "resumen": "Las prendas de colores, las q’oas y los cotillones son los elementos más buscados durante la última semana de diciembre para recibir un nuevo año, el 2027. “Rojo para el amor, amarillo para el dinero”, ofrecen las comerciantes para cumplir con las tradicionales cábalas que se practican para recibir un nuevo año. Las cábalas “son rituales personales y su origen está en la psicología de los individuos. Las utilizan para calmar la ansiedad por el…",
+   "fecha": "2026-12-31T13:22:39+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/deportes/futbol/20261231/rodrigo-venegas-es-nuevo-entrenador-wilstermann-operacion-retorno",
+   "titulo": "Rodrigo Venegas es el nuevo entrenador de Wilstermann para la “Operación Retorno”",
+   "resumen": "Con el desafío de ascender a la División Profesional con el plantel, ayer fue presentado el chileno Rodrigo Venegas, de 38 años, como nuevo entrenador del club Wilstermann. El dirigente Jorge Ferrufino anunció que con la formación del cuerpo técnico se inició “formalmente la Operación Retorno 2027”. “Pedimos análisis técnicos, propuestas para el plantel que primaron para que quienes se encargaron de revisar decidan ya sea por A o B, de la misma…",
+   "fecha": "2026-12-31T13:20:13+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261231/loza-constata-mal-estado-carretera-principal-al-oriente",
+   "titulo": "Loza constata el mal estado de la carretera principal al oriente",
+   "resumen": "El gobernador de Cochabamba, Leonardo Loza, inspeccionó ayer junto a dirigentes del transporte libre la carretera principal que une a Cochabamba con Santa Cruz y constató el grave deterioro de la vía, el abandono y la falta de mantenimiento rutinario de parte del Gobierno.",
+   "fecha": "2026-12-31T13:18:11+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261231/uvas-cotillones-cabalas-protagonizan-compras-fin-ano",
+   "titulo": "Uvas, cotillones y cábalas protagonizan las compras de fin de año",
+   "resumen": "A pocas horas de recibir el Año Nuevo, los mercados y comercios de Cochabamba registran movimiento de compradores que buscan productos para las celebraciones y las tradicionales cábalas de medianoche. Entre los artículos más requeridos están las uvas, los cotillones y las prendas de distintos colores, cuyos precios varían según el tipo, modelo y la calidad. En el mercado, la uva es uno de los productos más buscados para cumplir con la tradición…",
+   "fecha": "2026-12-31T13:16:29+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261231/riadas-aislan-tipuani-defensa-activa-evacuacion-todo-pais-esta-afectado",
+   "titulo": "Riadas aíslan Tipuani y Defensa activa evacuación; todo el país está afectado",
+   "resumen": "Las intensas lluvias ocurridas en el norte del departamento de La Paz provocaron ayer el desborde del río Tipuani y filtraciones que mantienen bajo el agua a viviendas, calles y negocios en ese municipio. El repentino incremento del caudal dejó incomunicadas a varias localidades rurales, obligando a los comunarios a recurrir a lanchas y embarcaciones para trasladarse hacia el área urbana en busca de alimentos y productos de primera necesidad.",
+   "fecha": "2026-12-31T13:12:54+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/gretchen-whitmer-conmuto-la-perpetua-de-una-mujer-condenada-por-matar-a-una-oftalmologa/",
@@ -281,11 +470,39 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261231/persisten-filas-gasolina-gobierno-ratifica-que-no-planea-eliminar",
+   "titulo": "Persisten las filas por gasolina y el Gobierno ratifica que no planea eliminar la subvención",
+   "resumen": "Cerca del comienzo de un nuevo año, el 2027, las filas de vehículos en las estaciones de servicio del eje central persisten y algunos surtidores han anunciado a través de letreros improvisados que ya no cuentan con el combustible. En tanto, el representante de los carros cisternas señaló que el sector trabaja con normalidad, pero advirtió que las inundaciones han afectado a las plantas de abastecimiento de Paraguay, uno de los proveedores del…",
+   "fecha": "2026-12-31T13:10:46+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261231/sicario-acribilla-joven-55-tiros-rios-policia-indaga-motivos",
+   "titulo": "Sicario acribilla a joven con 55 tiros en Entre Ríos; la Policía indaga los motivos",
+   "resumen": "Un hombre de 26 años fue encontrado muerto con heridas provocadas por 55 proyectiles de arma de fuego en el municipio de Entre Ríos, en el trópico de Cochabamba. La Policía abrió una investigación para reconstruir las circunstancias del crimen y dar con el autor o los autores del ataque, según reporte de Brújula Digital. El comandante departamental de la Policía Henry Ontiveros identificó a la víctima como Carlos Gutiérrez Aragón e informó que…",
+   "fecha": "2026-12-31T13:08:51+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261231/fiscalia-procesara-personal-salud-cruceno-medicos-salen-su-defensa",
+   "titulo": "Fiscalía procesará a personal de salud cruceño; médicos salen en su defensa",
+   "resumen": "La Fiscalía de Santa Cruz abrió un proceso de oficio en contra del personal médico del Hospital San Juan de Dios, por el presunto delito de incumplimiento de deberes. La acción surge luego de conocer la falta de atención al suboficial Mayberg Mora. El policía quedó herido en un operativo cuando junto a sus camaradas atendía un caso de doble crimen ocurrido en el Plan 3000, en la ciudad de Santa Cruz de la Sierra. La fiscal departamental, Rose…",
+   "fecha": "2026-12-31T13:07:06+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/capital-crucena-despide-2026-lluvias-hay-calles-anegadas-dificultades-circular_1798722367",
    "titulo": "La capital cruceña despide el 2026 con lluvias: hay calles anegadas y dificultades para circular",
    "resumen": "Las calles anegadas y las dificultades para trasladarse marcan la última jornada del año en Santa Cruz de la Sierra.",
    "fecha": "2026-12-31T13:06:07+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261231/socios-del-escudo-americas-cierran-filas-donald-trump",
+   "titulo": "Los socios del Escudo de las Américas cierran filas ante Donald Trump",
+   "resumen": "Los mandatarios y representantes de los 14 países latinoamericanos y caribeños reunidos en Mar-a-Lago (Florida) en la cumbre del Escudo de las Américas han cerrado filas con el presidente de Estados Unidos, Donald Trump, en su rechazo al Gobierno cubano tras el ataque aéreo estadounidense contra La Habana, si bien han expresado distintos matices entre el respaldo contundente a las acciones de Washington y el llamamiento a una transición pacífica…",
+   "fecha": "2026-12-31T13:04:48+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/deportes/oriente-petrolero-despide-ano-turbulento-comienza-otro-lleno-incertidumbre_1798722232",
@@ -440,6 +657,13 @@
    "resumen": "La medida rige desde el 1 de enero y se duplicará dentro de un año. Washington busca reducir su dependencia del suministro externo y fortalecer su industria de refinación. La noticia sorprendió a los inversionistas en la última jornada bursátil del año",
    "fecha": "2026-12-31T11:59:26+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261231/diesel-vuelve-bajar-ahora-esta-bs-1686-litro",
+   "titulo": "El diésel vuelve a bajar y ahora está en Bs 16,86 el litro",
+   "resumen": "El litro de diésel volvió a bajar y desde este viernes el litro se encuentra en Bs 16,86, de acuerdo con la última actualización difundida por la Agencia Nacional de Hidrocarburos (ANH). El nuevo precio representa una disminución de 0,32 centavos, tras que el 24 de diciembre de 2026 el carburante se encontraba en Bs 17,18 por litro. La actualización estará vigente desde las 00.00 de este 31 de diciembre en las estaciones de servicio y puestos de…",
+   "fecha": "2026-12-31T11:52:46+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://unitel.bo/noticias/sociedad/cae-mazamorra-sobre-la-ruta-nueva-cochabamba-santa-cruz-y-afecta-la-circulacion-de-vehiculos-ML25843294",
@@ -3288,230 +3512,6 @@
    "titulo": "Brighton empata con Tottenham y se rezaga en la pelea por la Premier League",
    "resumen": "El Brighton dejó escapar este martes la oportunidad de situarse a dos puntos del líder Arsenal al empatar 1-1 en su visita al Tottenham, mientras el Leeds aplastó 5-0 al Hull y escaló hasta la cuarta posición, en la jornada 18 de la Premier League. Omar Marmoush adelantó al Tottenham a los 4 minutos...",
    "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/trump-advirtio-que-eeuu-se-reserva-todas-las-opciones-frente-a-cuba-nuestra-paciencia-no-es-ilimitada/",
-   "titulo": "Trump advirtió que EEUU se reserva “todas las opciones” frente a Cuba: \"Nuestra paciencia no es ilimitada\"",
-   "resumen": "Durante una cumbre con líderes latinoamericanos en Florida, el presidente estadounidense defendió el ataque contra objetivos cubanos y reivindicó una política regional basada en la presión militar",
-   "fecha": "2026-12-30T00:58:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/mariana-envian-carcel-dos-jovenes-homicidio-hombre-fiesta_1798591748",
-   "titulo": "Mairana: envían a la cárcel a dos jóvenes por el homicidio de un hombre en una fiesta",
-   "resumen": "El hecho ocurrió la mañana del sábado 26 de diciembre, después de una fiesta en el municipio de Mairana. La Policía tomó conocimiento del caso y capturó a dos personas",
-   "fecha": "2026-12-30T00:49:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/trump-dice-ee-uu-no-pide-permiso-defenderse-disculpara-usar-fuerza_1798591592",
-   "titulo": "Trump dice que EE.UU. no pide permiso para defenderse ni se disculpará por usar la fuerza",
-   "resumen": "Trump defendió el reciente ataque militar estadounidense contra Cuba, nación a la que calificó de \"gran amenaza\" para los países del hemisferio",
-   "fecha": "2026-12-30T00:46:32+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-acusado-de-asesinar-a-su-padre-y-madrastra-en-ohio-se-declaro-inocente-podria-enfrentarse-a-la-pena-de-muerte/",
-   "titulo": "El acusado de asesinar a su padre y madrastra en Ohio se declaró inocente: podría enfrentarse a la pena de muerte",
-   "resumen": "La fiscalía atribuye a Asia Nguyen-Duy, de 32 años, los homicidios del profesor Pipo Nguyen-Duy y Tran Thi Phong, hallados con heridas de bala en su vivienda el 28 de octubre",
-   "fecha": "2026-12-30T00:43:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/trump-afirma-ha-transmitido-condiciones-cuba-reservan-todas-opciones_1798591393",
-   "titulo": "Trump afirma que ha transmitido sus condiciones a Cuba y se reservan todas las opciones",
-   "resumen": "\"Ha estado hablando con ellos a diario, cada hora\", dijo Trump sobre los contactos de Rubio con La Habana, antes de asegurar que su Gobierno hará \"lo que sea necesario\" con respecto a Cuba",
-   "fecha": "2026-12-30T00:43:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/cae-puente-carretera-panamericana-crecida-rio-deja-incomunicado-norte-peru_1798590802",
-   "titulo": "Cae puente en Carretera Panamericana por crecida de río y deja incomunicado norte de Perú",
-   "resumen": "La activación de quebradas (cauces secos) en Piura ocasionó hoy el derrumbe del puente Pariñas, integrado por tres tramos que suman una extensión cercana a los trescientos metros, a la altura del kilómetro 1.098+300 de la Panamericana Norte, la principal vía que atraviesa toda la costa peruana",
-   "fecha": "2026-12-30T00:33:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/potosi/prestamista-hallado-vida-golpes-cabeza-quebrada-tupiza_1798590754",
-   "titulo": "Prestamista es hallado sin vida y con golpes en la cabeza en una quebrada de Tupiza",
-   "resumen": "La víctima fue identificada por sus familiares como Moisés L. V. El examen médico forense estableció que murió por traumatismo craneoencefálico",
-   "fecha": "2026-12-30T00:32:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/camiri-pronostico-lluvias-alistan-albergues-evacuar-familias-desplazan-maquinaria-limpiar-calles_1798590721",
-   "titulo": "Camiri: Ante pronóstico de más lluvias, alistan albergues para evacuar a familias y desplazan maquinaria para limpiar las calles",
-   "resumen": "Las unidades educativas de Camiri se convertirán en albergues transitorios, en tanto dure la emergencia. Autoridades detectaron zonas de posible riesgo para advertir a las familias que habitan en estos sectores y facilitar una evacuación oportuna.",
-   "fecha": "2026-12-30T00:32:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/estados-unidos-presiona-al-regimen-cubano-pero-mantiene-abierta-la-via-de-un-acuerdo-con-el-entorno-de-raul-castro/",
-   "titulo": "Estados Unidos presiona al régimen cubano, pero mantiene abierta la vía de un acuerdo con el entorno de Raúl Castro",
-   "resumen": "Según fuentes citadas por CNN y The New York Times, el secretario de Estado, Marco Rubio, comunicó al nieto de Raúl Castro que Washington mantiene abierta la vía diplomática para impulsar un cambio político en la isla, aunque advirtió sobre la posibilidad de nuevas acciones militares",
-   "fecha": "2026-12-30T00:31:55+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/ciudadano-colombiano-ya-hab%C3%ADa-amenazado-de-muerte-su-suegro-y-cu%C3%B1ado-seg%C3%BAn-fiscal",
-   "titulo": "Ciudadano colombiano ya había amenazado de muerte a su suegro y cuñado, según fiscal",
-   "resumen": "La Fiscalía informó que el ciudadano colombiano que asesinó a su suegro y cuñado en Santa Cruz ya había amenazado anteriormente a ambas víctimas. La pareja del hombre conocía esas advertencias, según el fiscal de materia Daniel Ortuño. \"Ya conocía que en diferentes oportunidades había amenazado con ejecutarlo (...) a su padre y a su hermano\", afirmó Ortuño a ERBOL, al referirse a la también hija y hermana de los dos fallecidos. El doble…",
-   "fecha": "2026-12-30T00:31:43+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/opciones-menu-fin-ano_1798590661",
-   "titulo": "Opciones de menú para fin de año",
-   "resumen": "Esta es una producción culinaria exclusiva del chef Fernando Catalán junto al equipo de profesionales en Gastronomía de la Universidad para el Desarrollo y la Innovación (UDI). Hoy celebramos con sabores frescos, un plato tradicional y el postre de fiesta. ¡Felicidades!",
-   "fecha": "2026-12-30T00:31:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-juez-de-florida-libero-al-abogado-de-78-anos-que-paso-nueve-meses-preso-por-no-revelar-los-nombres-de-dos-clientes/",
-   "titulo": "Un juez de Florida liberó al abogado de 78 años que pasó nueve meses preso por no revelar los nombres de dos clientes",
-   "resumen": "El magistrado citó la edad y las enfermedades respiratorias del letrado para ordenar su salida de la cárcel, pero mantuvo la multa de USD 500 diarios que ya acumula más de USD 150.000",
-   "fecha": "2026-12-30T00:25:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/conmocion-brasil-arquero-santos-desaparece-accidente-lancha_1798589781",
-   "titulo": "Conmoción en Brasil: arquero del Santos desaparece tras un accidente de lancha",
-   "resumen": "El arquero del Santos, Diógenes Vinícius da Silva, sufrió un accidente marítimo este martes en Búzios, Río de Janeiro. Las autoridades continúan con las labores de búsqueda y rescate para dar con su paradero.",
-   "fecha": "2026-12-30T00:16:21+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/el-salvador/2026/12/30/salvadorenos-enviados-a-terceros-paises-el-nuevo-mapa-de-una-politica-migratoria-en-2026/",
-   "titulo": "Salvadoreños enviados a terceros países: el nuevo mapa de una política migratoria en 2026",
-   "resumen": "Cerca de 480 migrantes de El Salvador fueron trasladados desde Estados Unidos a otros destinos entre enero de 2025 y julio de 2026. México concentró la mayoría de los casos, según datos citados por la experta Celia Medrano",
-   "fecha": "2026-12-30T00:15:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/evo-denuncia-que-la-familia-del-presidente-paz-viajo-a-boca-raton-el-vocero-lo-llama-mentiroso-y-niega-las-acusaciones/?utm_source=rss&utm_medium=rss&utm_campaign=evo-denuncia-que-la-familia-del-presidente-paz-viajo-a-boca-raton-el-vocero-lo-llama-mentiroso-y-niega-las-acusaciones",
-   "titulo": "Evo denuncia que la familia del presidente Paz viajó a Boca Ratón; el Vocero lo llama “mentiroso” y niega las acusaciones",
-   "resumen": "El expresidente del Estado, Evo Morales, denunció, a través de sus cuentas en las redes sociales, que la familia del actual mandatario del Estado, Rodrigo Paz, viajó a Boca Ratón,… The post Evo denuncia que la familia del presidente Paz viajó a Boca Ratón; el Vocero lo llama “mentiroso” y niega las acusaciones first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-30T00:14:49+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/nueva-york-ofrece-empleos-que-pagan-usd-331-al-dia-y-no-exigen-estudios-ni-experiencia/",
-   "titulo": "Nueva York ofrece empleos que pagan USD 331 al día y no exigen estudios ni experiencia",
-   "resumen": "El Departamento Correccional busca obreros municipales para Queens; la convocatoria estará disponible hasta el 6 de enero de 2027",
-   "fecha": "2026-12-30T00:14:43+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-chef-con-estrella-michelin-fue-condenado-a-10-anos-de-prision-por-atacar-a-su-exesposa/",
-   "titulo": "Un chef con estrella Michelin fue condenado a 10 años de prisión por atacar a su exesposa",
-   "resumen": "Jacob Bickelhaupt se declaró culpable de intento de homicidio y privación ilegítima de la libertad tras la agresión ocurrida en 2025 en West Palm Beach",
-   "fecha": "2026-12-30T00:12:52+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/masajista-acusada-de-abusar-de-un-menor-de-14-anos-en-navidad-niega-los-cargos-y-enfrenta-una-retencion-migratoria/",
-   "titulo": "Masajista acusada de abusar de un menor de 14 años en Navidad niega los cargos y enfrenta una retención migratoria",
-   "resumen": "La nacional china Houzhen Gao, detenida en el Centro Correccional Turner Guilford Knight con una fianza de USD 60.000, se negó a declarar ante la policía e invocó su derecho a representación legal",
-   "fecha": "2026-12-30T00:08:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/predicciones-horoscopo-2027_1798589144",
-   "titulo": "¡Feliz Año Nuevo!: Las predicciones del horóscopo 2027",
-   "resumen": "Con las recomendaciones de Feng Shui para cada signo del Zodiaco, depurar lo que ya no sirve y hacer una limpieza energética antes del 31 de diciembre.",
-   "fecha": "2026-12-30T00:05:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/acusan-complicidad-pareja-colombiano-asesinato-padre-hermano_1798589020",
-   "titulo": "Acusan de complicidad a la pareja del colombiano por el asesinato de su padre y su hermano",
-   "resumen": "El comandante general de la Policía, Adrián Álvarez, informó que la aprehendida tenía conocimiento de la deuda de $us 21.000 que su pareja reclamaba a sus familiares, así como de las amenazas y los cobros previos al ataque",
-   "fecha": "2026-12-30T00:03:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/the-strongest-tiene-definidos-rivales-serie-rio-plata-uruguay_1798588905",
-   "titulo": "The Strongest tiene definidos sus rivales para la Serie Río de la Plata en Uruguay",
-   "resumen": "El Tigre se medirá con dos equipos uruguayos: Colón FC el martes 19 de enero y Miramar Misiones el viernes 22, como parte de su preparación para la temporada 2027 y la Copa Libertadores.",
-   "fecha": "2026-12-30T00:01:45+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/trump-reune-mar-lago-seis-presidentes-latinoamericanos-cuba-foco_1798588853",
-   "titulo": "Trump reúne en Mar-a-Lago a seis presidentes latinoamericanos con Cuba en el foco",
-   "resumen": "La cita, a la que también asiste la primera ministra de Trinidad y Tobago, Kamla Persad-Bissessar, se da en un momento de tensión regional y con Cuba en el centro de la discusión sobre seguridad hemisférica",
-   "fecha": "2026-12-30T00:00:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/cara-cara_1798588806",
-   "titulo": "Cara a cara",
-   "resumen": "",
-   "fecha": "2026-12-30T00:00:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/trump-reune-en-mar-a-lago-a-sus-aliados-del-escudo-de-las-americas-en-medio-de-la-crisis-con-cuba/",
-   "titulo": "Trump reunió en Mar-a-Lago a sus aliados del Escudo de las Américas en medio de la crisis con Cuba",
-   "resumen": "Javier Milei, Rodrigo Paz, Luis Abinader y otros mandatarios y representantes de la región participan de la convocatoria, un día después de los bombardeos estadounidenses contra instalaciones militares en La Habana",
-   "fecha": "2026-12-29T23:57:22+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-destaca-a-eeuu-como-aliado-estrategico-y-anuncia-avances-en-cooperacion/?utm_source=rss&utm_medium=rss&utm_campaign=paz-destaca-a-eeuu-como-aliado-estrategico-y-anuncia-avances-en-cooperacion",
-   "titulo": "Paz destaca a EEUU como aliado estratégico y anuncia avances en cooperación",
-   "resumen": "El presidente Rodrigo Paz destacó este martes a Estados Unidos como un aliado estratégico para Bolivia y anunció avances en temas de cooperación para la lucha contra el narcotráfico, comercio… The post Paz destaca a EEUU como aliado estratégico y anuncia avances en cooperación first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-29T23:55:18+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eju.tv/2026/12/todo-he-perdido-el-drama-de-un-vecino-que-vio-su-casa-quedar-bajo-el-lodo-en-tipuani/",
-   "titulo": "«Todo he perdido», el drama de un vecino que vio su casa quedar bajo el lodo en Tipuani",
-   "resumen": "",
-   "fecha": "2026-12-29T23:52:23+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/ano-nuevo-policia-no-permitira-shows-con-bandas-o-grupos-en-la-plaza-principal-de-sucre/",
-   "titulo": "Año Nuevo: Policía no permitirá shows con bandas o grupos en la plaza principal de Sucre",
-   "resumen": "",
-   "fecha": "2026-12-29T23:46:45+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/evo-dice-que-rodrigo-paz-viajo-en-familia-a-eeuu-que-informe-quienes-viajaron-y-quien-pago-los-gastos-FP25807637",
-   "titulo": "Evo dice que Rodrigo Paz viajó en familia a EEUU: “Que informe quiénes viajaron y quién pagó los gastos”",
-   "resumen": "El presidente Paz viajó al país norteamericano para participar de un encuentro del Escudo der las Américas convocado por Donald Trump, según la información d...",
-   "fecha": "2026-12-29T23:43:11.723031+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/evo-morales-es-un-mentiroso-vocero-niega-viaje-de-la-familia-de-paz-a-eeuu-en-el-avion-presidencial-NP25807578",
-   "titulo": "“Evo Morales es un mentiroso”: Vocero niega viaje de la familia de Paz a EEUU en el avión presidencial",
-   "resumen": "José Luis Gálvez, vocero presidencial, señaló que si Evo Morales miente con información sesgada y que si falta a la verdad en esto, también lo hace con la na...",
-   "fecha": "2026-12-29T23:43:11.723031+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/anuncian-el-cierre-de-la-autopista-la-paz-el-alto-para-este-30-de-diciembre-conoce-los-horarios-NP25807758",
-   "titulo": "Anuncian el cierre de la Autopista La Paz-El Alto para este 30 de diciembre: Conoce los horarios",
-   "resumen": "El cierre afectará ambos sentidos de circulación de esta vía que conecta las ciudades de La Paz y El Alto y es una de las principales rutas de acceso al Aero...",
-   "fecha": "2026-12-29T23:43:11.723031+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobernacion-crucena-alista-desvinculacion-del-personal-de-salud-que-no-presto-atencion-a-policia-baleado-IP25806583",
-   "titulo": "Gobernación cruceña alista desvinculación del personal de salud que no prestó atención a policía baleado",
-   "resumen": "“Todos los que actuaron con indolencia se van. Estamos empezando inmediatamente el proceso de desvinculación, sin excepciones, sin padrinos y sin excusas.”, ...",
-   "fecha": "2026-12-29T23:43:11.723031+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/la-hija-de-fidel-castro-defiende-la-presion-de-eeuu-sobre-cuba-y-pide-sentarse-a-negociar-AP25807896",
-   "titulo": "La hija de Fidel Castro defiende la presión de EEUU sobre Cuba y pide sentarse a negociar",
-   "resumen": "“Cuba no es esa pequeña víctima del malvado imperialismo que todo el mundo se empeña en ver y que han implantado y condicionado a la gente a pensar”, indicó ...",
-   "fecha": "2026-12-29T23:43:11.723031+00:00",
    "medio": "Unitel"
   }
  ]
