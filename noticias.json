@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:43:43.449040+00:00",
+ "actualizado": "2026-12-31T01:03:23.150471+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,150 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/velasco-dice-que-el-problema-del-combustible-se-puede-solucionar-en-48-horas-pero-hay-alguien-que-no-quiere-KM25834349",
+   "titulo": "Velasco dice que el problema del combustible se puede solucionar en 48 horas, “pero hay alguien que no quiere”",
+   "resumen": "El gobernador cruceño, Juan Pablo Velasco, responsabiliza al Ministerio de Hidrocarburos y a la petrolera estatal de los problemas con el abastecimiento de c...",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/velasco-confirma-viaje-a-el-salvador-y-reuniones-con-autoridades-que-administran-el-cecot-la-megacarcel-de-bukele-GM25834332",
+   "titulo": "Velasco confirma viaje a El Salvador y reuniones con autoridades que administran el Cecot, la megacárcel de Bukele",
+   "resumen": "Se conoce que Velasco viajará a El Salvador el próximo 28 de enero del 2027, para visitar este centro penitenciario",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/trasladan-a-presunto-testaferro-de-romer-saucedo-a-palmasola-para-cumplir-120-dias-de-detencion-preventiva-CM25835447",
+   "titulo": "Trasladan a presunto testaferro de Romer Saucedo a Palmasola para cumplir 120 días de detención preventiva",
+   "resumen": "Los presuntos delitos que se le atribuyen son tráfico de sustancias controladas, organización criminal, asociación delictuosa y confabulación",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/sala-plena-del-consejo-de-la-magistratura-solicita-al-tse-habilitar-al-suplente-de-carlos-spencer-DM25834043",
+   "titulo": "Sala Plena del Consejo de la Magistratura solicita al TSE habilitar al suplente de Carlos Spencer",
+   "resumen": "Los magistrados remitieron un informe a la Asamblea Legislativa Plurinacional para que asuman acciones legales por abandono de funciones",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/el-boliviano-se-convirtio-en-la-moneda-mas-depreciada-del-mundo-en-2026-segun-medio-internacional-EM25832237",
+   "titulo": "El boliviano se convirtió en la “moneda más depreciada del mundo en 2026”, según medio internacional",
+   "resumen": "Según el reporte, la moneda nacional perdió el 41,53% de su valor en este 2026, año en el que también se dejó atrás el tipo de cambio fijo para pasar a un ré...",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-paz-casas-destruidas-vehiculos-sepultados-y-familias-que-lo-perdieron-todo-tras-la-riada-en-la-rinconada-OM25832837",
+   "titulo": "La Paz: Casas destruidas, vehículos sepultados y familias que lo perdieron todo tras la riada en La Rinconada",
+   "resumen": "La riada destruyó viviendas y sepultó varios vehículos. Uno de los afectados contó que perdió todas sus pertenencias y ahora intenta rescatar lo poco que que...",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/dirigente-del-transporte-pesado-al-gobierno-levanten-la-subvencion-de-la-gasolina-asi-no-va-a-faltar-OM25833508",
+   "titulo": "Dirigente del transporte pesado al Gobierno: “Levanten la subvención de la gasolina, así no va a faltar”",
+   "resumen": "En medio de las filas que se registran en los surtidores a poco de que se acabe el año, el dirigente Pedro Quispe pidió claridad en torno a la subvención y e...",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://futbol.unitel.bo/aurora-refuerza-su-ofensiva-con-el-fichaje-del-delantero-victor-abrego-FM25834155",
+   "titulo": "Aurora refuerza su ofensiva con el fichaje del delantero Víctor Ábrego",
+   "resumen": "Aurora suma un nuevo futbolista para afrontar la temporada 2027. Se trata del delantero Víctor Ábrego, quien reforzará el plantel celeste de cara al torneo de la División Profesional y la participación en la fase inicial de la Copa Sudamericana. “Damos la bienvenida a nuestro nuevo guerrero celeste ...",
+   "fecha": "2026-12-31T01:03:23.150471+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/carta-organica-paso-control-constitucionalidad-resta-consulta-poblacion/202612302057301001264.html",
+   "titulo": "Carta Orgánica ya pasó Control de Constitucionalidad, resta la consulta a la población",
+   "resumen": "El Concejo Municipal explica que al no existir Sala Plena en el Tribunal C Plurinacional, aún no se puede cumplir este último paso.",
+   "fecha": "2026-12-31T00:57:30+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/relator%C3%ADa-de-la-cidh-escuchar%C3%A1-periodistas-bolivianos-por-el-fallo-contra-tres-medios",
+   "titulo": "Relatoría de la CIDH escuchará a periodistas bolivianos por el fallo contra tres medios",
+   "resumen": "La Relatoría Especial para la Libertad de Expresión (RELE) de la Comisión Interamericana de Derechos Humanos (CIDH) escuchará a representantes del periodismo boliviano el próximo 5 de enero, en una reunión virtual tras el fallo judicial que obligó a tres medios de comunicación a rectificar sus publicaciones.",
+   "fecha": "2026-12-31T00:52:32+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/dejan-manos-alp-cargo-consejero-carlos-spencer_1798678009",
+   "titulo": "Dejan en manos de la ALP el cargo de consejero de Carlos Spencer",
+   "resumen": "Carlos Spencer está detenido preventivamente en Palmasola, por un caso de violencia intrafamiliar",
+   "fecha": "2026-12-31T00:46:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/caso-maletas-envian-palmasola-120-dias-presunto-testaferro-romer-saucedo_1798677938",
+   "titulo": "Caso Maletas: envían a Palmasola por 120 días al presunto testaferro de Rómer Saucedo",
+   "resumen": "Saucedo continúa prófugo y tiene un mandamiento de aprehensión vigente. El exmagistrado afirmó encontrarse en el exilio el 4 de noviembre",
+   "fecha": "2026-12-31T00:45:38+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/este-jueves-31-diciembre-viernes-1-enero-defensoria-ninez-atendera-8-00-20-00_1798677709",
+   "titulo": "Este jueves 31 de diciembre y viernes 1 de enero, la Defensoría de la Niñez atenderá de 8:00 a 20:00",
+   "resumen": "Desde la Defensoría de la Niñez y Adolescencia advierte que la atención será, principalmente, para la emisión de los permisos de viajes de los menores de edad",
+   "fecha": "2026-12-31T00:41:49+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/la-hermana-del-acusado-de-poner-una-bomba-en-la-base-de-la-fuerza-aerea-macdill-pidio-al-juez-salir-de-prision/",
+   "titulo": "La hermana del acusado de poner una bomba en la Base de la Fuerza Aérea MacDill pidió al juez salir de prisión",
+   "resumen": "Ann Mary Zheng ofrece declarar en el caso de su hermano y propone arresto domiciliario con GPS, mientras la Fiscalía federal se opone a su liberación en cualquier condición",
+   "fecha": "2026-12-31T00:39:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-noveno-circuito-frena-las-tres-ordenes-que-obligaban-a-abrir-la-loteria-de-green-cards-para-2027/",
+   "titulo": "El Noveno Circuito frena las tres órdenes que obligaban a abrir la lotería de green cards para 2027",
+   "resumen": "Con la pausa del juez Birotte a su propio fallo en Ivannikov v. Rubio, el Departamento de Estado no tiene ningún plazo judicial vigente para anunciar ni abrir el registro de visas de diversidad",
+   "fecha": "2026-12-31T00:36:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/31/trump-notifico-formalmente-al-congreso-de-estados-unidos-sobre-la-operacion-militar-en-el-puerto-de-la-habana/",
+   "titulo": "Trump notificó formalmente al Congreso de Estados Unidos sobre la operación militar en el puerto de La Habana",
+   "resumen": "El mandatario sostuvo que la ofensiva del 28 de diciembre destruyó instalaciones vinculadas al desarrollo y almacenamiento de armamento no tripulado. Aseguró que no participaron tropas terrestres y que la intervención buscó proteger los intereses estadounidenses",
+   "fecha": "2026-12-31T00:20:28+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hospital-catolico-santa-cruz-inaugura-bloque-papa-francisco-ocho-modernas-habitaciones-internacion_1798676033",
+   "titulo": "Hospital Católico de Santa Cruz inaugura el bloque Papa Francisco con ocho modernas habitaciones de internación",
+   "resumen": "La nueva infraestructura fortalecerá la atención hospitalaria y ofrecerá a los pacientes un ambiente de mayor calidez, comodidad y bienestar durante su proceso de recuperación. El Monseñor Estanislao Dowlaszewicz, bendijo los ambientes",
+   "fecha": "2026-12-31T00:13:53+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/condenaron-a-173-anos-a-la-mujer-que-encerro-a-un-hombre-en-un-auto-y-lo-prendio-fuego-en-indiana/",
+   "titulo": "Condenaron a 173 años a la mujer que encerró a un hombre en un auto y lo prendió fuego en Indiana",
+   "resumen": "El fiscal la describió en la audiencia como la arquitecta del crimen; otro coacusado ya cumple 86 años de prisión y tres más esperan juicio en 2027",
+   "fecha": "2026-12-31T00:02:34+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/ajedrez-tendra-28-torneos-seis-primeros-meses-ano-incluido-final-nacional_1798674492",
+   "titulo": "El ajedrez tendrá 28 torneos en los seis primeros meses del año, incluido la Final Nacional",
+   "resumen": "En los últimos días se aprobó el rol de competencias del deporte ciencia del país. El principal evento se disputará en Samaipata a mediados de febrero con los mejores de Bolivia",
+   "fecha": "2026-12-30T23:48:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/descartan-suboficial-mora-haya-llegado-hospital-san-juan-dios-pedir-atencion-medica_1798674312",
+   "titulo": "Colegio Médico descarta que el suboficial Mora haya llegado al hospital San Juan de Dios a pedir atención médica",
+   "resumen": "La Fiscalía abrió un proceso de investigación, de oficio, contra el personal de salud del San Juan de Dios que supuestamente no atendió de manera oportuna al policía herido",
+   "fecha": "2026-12-30T23:45:12+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/fiscalia-el-padre-asesinado-no-aprobaba-la-relacion-de-su-hija-con-el-prestamista-gota-a-gota-GM25832260",
    "titulo": "Fiscalía: El padre asesinado no aprobaba la relación de su hija con el prestamista ‘gota a gota’",
@@ -34,6 +174,13 @@
    "resumen": "Robles se desempeñó como doble de riesgo y luchador profesional. Uno de sus trabajos más reconocidos fue como doble de Hovik Keuchkerian, quien interpretó a ...",
    "fecha": "2026-12-30T23:43:43.449040+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-juez-rechazo-aislar-al-jurado-durante-el-nuevo-juicio-de-lindsay-clancy-y-postergo-la-decision-sobre-la-transmision-en-vivo/",
+   "titulo": "Un juez rechazó aislar al jurado durante el nuevo juicio de Lindsay Clancy y postergó la decisión sobre transmitirlo en vivo",
+   "resumen": "La causa por la muerte de sus tres hijos volverá a los tribunales en marzo, tras un primer debate que terminó sin veredicto unánime",
+   "fecha": "2026-12-30T23:43:32+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/asambleistas-verifican-danos-riadas-tres-provincias-constatan-graves-perdidas-produccion-agricola_1798673602",
@@ -198,7 +345,7 @@
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/investigan-oficio-delito-incumplimiento-deberes-personal-salud-hizo-caso-omiso-pedido-atencion-medica-policia-herido_1798668575",
-   "titulo": "Investigan de oficio, por el delito de incumplimiento de deberes, al personal de salud que \"hizo caso omiso\" al pedido atención médica para el policía herido",
+   "titulo": "Investigan de oficio, por el delito de incumplimiento de deberes, al personal de salud acusado de omitir el pedido de atención médica para el policía herido",
    "resumen": "Dos profesionales de salud fueron desvinculados del hospital San Juan de Dios, luego de ser denunciados públicamente tras la difusión de videos donde se observa la falta de atención oportuna a un efectivo policial que fue herido de bala y posterior a ello, murió",
    "fecha": "2026-12-30T22:09:35+00:00",
    "medio": "El Deber"
@@ -3366,153 +3513,6 @@
    "resumen": "Bajo la lluvia y con un fuerte resguardo policial, periodistas protestaron en Plaza Murillo contra el fallo judicial que obligó a la rectificación a tres medios y en defensa de… The post Bajo la lluvia y con resguardo policial, periodistas protestan por fallo judicial y en defensa de la libertad de expresión first appeared on Oxígeno Digital .",
    "fecha": "2026-12-29T17:55:11+00:00",
    "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/jubilados-en-eeuu-pueden-excluir-hasta-usd-3000-de-sus-ingresos-imponibles-quienes-califican/",
-   "titulo": "Jubilados en EEUU pueden excluir hasta USD 3.000 de sus ingresos imponibles: quiénes califican",
-   "resumen": "La disposición federal contempla a expolicías, bomberos y personal de rescate que cumplan condiciones específicas sobre su retiro y el origen de sus pagos",
-   "fecha": "2026-12-29T17:52:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/video-muestra-la-llegada-del-colombiano-al-lugar-donde-mato-a-su-suegro-y-su-cunado-por-una-deuda-de-us-21000-FJ25799936",
-   "titulo": "Video muestra la llegada del colombiano al lugar donde mató a su suegro y su cuñado por una deuda de $us 21.000",
-   "resumen": "En el video también se escuchan al menos seis disparos. El sujeto estaba como pasajero en una motocicleta, que se estacionó una cuadra antes de la casa de la...",
-   "fecha": "2026-12-29T17:50:59.397502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/retiran-de-la-morgue-el-cuerpo-del-suboficial-mora-caido-en-operativo-de-captura-de-colombiano-en-santa-cruz-IJ25799230",
-   "titulo": "Retiran de la morgue el cuerpo del suboficial Mora, caído en operativo de captura de colombiano en Santa Cruz",
-   "resumen": "Camaradas trasladaron a una funeraria los restos del efectivo fallecido en un operativo de un extranjero que horas antes disparó y asesinó a un padre y su hi...",
-   "fecha": "2026-12-29T17:50:59.397502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/policia-declara-tres-dias-de-duelo-institucional-y-ascenso-postumo-para-el-suboficial-caido-en-operativo-en-santa-cruz-IJ25797539",
-   "titulo": "Policía declara tres días de duelo institucional y ascenso póstumo para el suboficial caído en operativo en Santa Cruz",
-   "resumen": "Se rendirá un homenaje al suboficial Mayberg Gustavo Mora Navarro, efectivo del grupo CEIP fallecido tras un cruce de fuego con un ciudadano colombiano acusa...",
-   "fecha": "2026-12-29T17:50:59.397502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/farandula/especial-de-unitel-estos-son-los-artistas-bolivianos-que-marcaron-el-2026-DJ25799875",
-   "titulo": "Especial de Unitel: estos son los artistas bolivianos que marcaron el 2026",
-   "resumen": "Desde el folclore hasta los sonidos urbanos, músicos nacionales destacaron este año en las plataformas digitales",
-   "fecha": "2026-12-29T17:50:59.397502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-entre-la-terapia-intensiva-y-el-espejismo-de-la-recuperacion-JF25752568",
-   "titulo": "Bolivia 2026: Entre la terapia intensiva y el espejismo de la recuperación",
-   "resumen": "Mucha patria en los discursos, poca economía en los resultados",
-   "fecha": "2026-12-29T17:50:59.397502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/wilstermann-se-queda-sin-el-titulo-del-futbol-cochabambino-por-fallo-del-tribunal-superior-de-apelaciones-EP25800026",
-   "titulo": "Wilstermann se queda sin el título del fútbol cochabambino por fallo del Tribunal Superior de Apelaciones",
-   "resumen": "Wilstermann perdió el título que había conseguido en la Primera A de la Asociación de Fútbol Cochabamba (AFC) en esta temporada. El Tribunal Superior de Apelaciones de la Federación Boliviana de Fútbol (FBF) le revocó los puntos que el cuadro Rojo había ganado en mesa frente a Mi Llajta, por lo que ...",
-   "fecha": "2026-12-29T17:50:59.397502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/3-momentos-tensos-turbulenta-relacion-cuba-ee-uu_1798565727",
-   "titulo": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EEUU",
-   "resumen": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo",
-   "fecha": "2026-12-29T17:35:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/seleccion-brasilena-abre-temporada-2027-amistosos-frente-polonia-suecia_1798565511",
-   "titulo": "La selección brasileña abre la temporada 2027 con amistosos frente a Polonia y Suecia",
-   "resumen": "Brasil abrirá la temporada de 2027 con dos amistosos en Europa frente a Polonia y Suecia durante la fecha FIFA de marzo, según informó este martes la Confederación Brasileña de Fútbol (CBF).",
-   "fecha": "2026-12-29T17:31:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/s%C3%BAperni%C3%B1o-efectos-del-clima-dejan-20-fallecidos-en-una-semana-y-cuatro-desaparecidos",
-   "titulo": "Súperniño: Efectos del clima dejan 20 fallecidos en una semana y cuatro desaparecidos",
-   "resumen": "Los efectos de los fenómenos climáticos asociados al denominado Súperniño dejaron 20 personas fallecidas y cuatro desaparecidas en Bolivia entre el 21 y el 28 de diciembre, según el balance nacional presentado este martes por el ministro de Defensa, Ernesto Justiniano. Asimismo, el reporte señala que tres personas permanecen desaparecidas en Tipuani y una en Sorata, en el departamento de La Paz. Durante la conferencia de prensa, Justiniano…",
-   "fecha": "2026-12-29T17:20:58+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/super-nino-deja-20-fallecidos-bolivia-gobierno-moviliza-casi-bs-118",
-   "titulo": "Súper Niño deja 20 fallecidos en Bolivia y Gobierno moviliza casi Bs 118 millones para atender emergencias",
-   "resumen": "El fenómeno del Súper Niño dejó a la fecha en Bolivia 20 fallecidos y el Gobierno nacional destinó casi Bs 118 millones para atender emergencias, afirmó el ministro de Defensa, Ernesto Justiniano. \"El balance nacional de Defensa Civil, de las nueve de la mañana de hoy día, registra 20 fallecidos por diferentes hechos\", informó la autoridad gubernamental este martes en conferencia de prensa. Explicó que además se reportó cuatro desaparecidos,…",
-   "fecha": "2026-12-29T17:16:16+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/el-usps-aplicara-nuevas-tarifas-en-eeuu-desde-enero-de-2027-quienes-pagaran-mas-por-enviar-paquetes/",
-   "titulo": "El USPS aplicará nuevas tarifas en EEUU desde enero de 2027: quiénes pagarán más por enviar paquetes",
-   "resumen": "Los ajustes contemplan variaciones de hasta 7,9% en determinadas modalidades y un recargo por combustible que también modificará el costo final",
-   "fecha": "2026-12-29T17:08:51+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261229/galvez-gobierno-no-planea-subir-precio-gasolina-ni-preve-tratar-tema",
-   "titulo": "Gálvez: Gobierno no planea subir el precio de la gasolina ni prevé tratar el tema en los próximos meses",
-   "resumen": "En medio de largas filas en los surtidores, el vocero presidencial, José Luis Gálvez, aclaró este martes que el precio de la gasolina se mantendrá a Bs 6,96 el litro y que el Gobierno no tiene la intensión de subir el precio ni tratar el tema en los próximos meses. “Enfatizar que no está en los planes del Gobierno modificar el precio de la gasolina, eso no ha entrado a gabinete, no está siendo atentado de manera tal que podamos tener algún…",
-   "fecha": "2026-12-29T17:05:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/riesgo-colapso-muro-tipuani-obliga-activar-alerta-evacuacion_1798563898",
-   "titulo": "Riesgo de colapso de un muro en Tipuani obliga a activar una alerta de evacuación",
-   "resumen": "El Ministro de Defensa pidió a las familias alejarse de las riberas y acatar cualquier instrucción de evacuación. El Ejército y la Armada refuerzan los defensivos ante la crecida del río.",
-   "fecha": "2026-12-29T17:04:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/imagenes-satelitales-muestran-antes-despues-ataque-ee-uu-cuba_1798563584",
-   "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-   "resumen": "Trump afirmó que el ataque fue llevado a cabo por aviones de combate que lanzaron 32 bombas, las cuales impactaron en los objetivos previstos en su totalidad.",
-   "fecha": "2026-12-29T16:59:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-regulador-estadounidense-extiende-a-37-millones-de-vehiculos-tesla-la-investigacion-por-las-manijas-electronicas/",
-   "titulo": "Un regulador estadounidense extiende a 3,7 millones de vehículos Tesla la investigación por las manijas electrónicas",
-   "resumen": "La NHTSA elevó la pesquisa a análisis de ingeniería, una etapa previa a un posible retiro del mercado que abarca casi toda la flota de la marca en circulación nacional",
-   "fecha": "2026-12-29T16:57:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/una-mujer-es-presentada-como-complice-del-asesinato-de-su-padre-y-su-hermano-su-pareja-es-autor-del-doble-crimen-HJ25797473",
-   "titulo": "Una mujer es presentada como cómplice del asesinato de su padre y su hermano; su pareja es autor del doble crimen",
-   "resumen": "La mujer fue aprehendida. Su pareja, el colombiano Mauricio Velásquez, prestó $us 21.000 a los Fernández para la compra de un vehículo. El doble asesinato se...",
-   "fecha": "2026-12-29T16:56:18.849717+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/vocero-presidencial-dice-que-plan-de-vuelo-de-paz-para-el-escudo-de-las-americas-se-aprobo-de-manera-inmediata-BJ25798090",
-   "titulo": "Vocero presidencial dice que plan de vuelo de Paz para el Escudo de las Américas se aprobó de “manera inmediata”",
-   "resumen": "José Luis Gálvez aseguró que el presidente decidió viajar al Escudo de las Américas después de la reunión de Gabinete del lunes y el plan de vuelo se tramitó...",
-   "fecha": "2026-12-29T16:56:18.849717+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/comandante-presume-que-extranjero-que-mato-a-un-policia-es-parte-de-una-organizacion-criminal-de-colombia-AJ25797326",
-   "titulo": "Comandante presume que extranjero que mató a un policía es parte de una organización criminal de Colombia",
-   "resumen": "El comandante nacional de la Policía, Adrián Álvarez, indicó que por la experticia del extranjero se presume que formaba parte de una organización criminal. ...",
-   "fecha": "2026-12-29T16:56:18.849717+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/carlos-spencer-acusa-de-injerencia-a-magistrada-del-tsj-tras-la-suspension-de-su-audiencia-de-apelacion-LJ25797972",
-   "titulo": "Carlos Spencer acusa de “injerencia” a magistrada del TSJ tras la suspensión de su audiencia de apelación",
-   "resumen": "El expresidente del Consejo de la Magistratura responsabilizó a la magistrada del Tribunal Supremo de Justicia y anunció acciones legales por presunto uso in...",
-   "fecha": "2026-12-29T16:56:18.849717+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/camaras-captan-momentos-antes-de-que-joven-musico-fallecido-sea-atropellado-y-abandonado-en-plena-via-OJ25798161",
-   "titulo": "Cámaras captan momentos antes de que joven músico fallecido sea atropellado y abandonado en plena vía",
-   "resumen": "En los videos se lo observa ser bajado de un taxi y luego caminar hacia una avenida donde termina siendo golpeado y arrollado",
-   "fecha": "2026-12-29T16:56:18.849717+00:00",
-   "medio": "Unitel"
   }
  ]
 }
