@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:58:22.693512+00:00",
+ "actualizado": "2026-12-31T07:16:47.903843+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/la-embajada-de-estados-unidos-en-cuba-renovo-la-alerta-de-seguridad-y-pidio-a-sus-ciudadanos-que-consideren-abandonar-la-isla/",
+   "titulo": "La Embajada de Estados Unidos en Cuba renovó la alerta de seguridad y pidió a sus ciudadanos que consideren abandonar la isla",
+   "resumen": "La representación diplomática advirtió que el escenario es “complejo y puede cambiar rápidamente” e instó a los estadounidenses a reducir su exposición en espacios públicos y evaluar la posibilidad de permanecer en sus hogares",
+   "fecha": "2026-12-31T07:01:18+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/entre-los-poderes-de-guerra-y-la-negociacion-presupuestaria-que-pasara-despues-de-que-los-democratas-tomen-el-control-del-capitolio/",
+   "titulo": "Entre los poderes de guerra y la negociación presupuestaria: qué pasará después de que los demócratas tomen el control del Capitolio",
+   "resumen": "El cambio de mayoría permitirá a los demócratas impulsar, entre otros proyectos, iniciativas sobre atención médica, aranceles, salarios y ética pública, además de investigar al Gobierno y limitar fondos para operaciones militares",
+   "fecha": "2026-12-31T06:45:20+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-firmo-la-orden-ejecutiva-que-prohibe-las-transferencias-de-dinero-de-estados-unidos-a-somalia/",
    "titulo": "Trump firmó la orden ejecutiva que prohíbe las transferencias de dinero de Estados Unidos a Somalia",
@@ -3499,20 +3513,6 @@
    "resumen": "La iniciativa, denominada 'El buen samaritano', entregó a estas personas alimentos, ropa nueva o en buen estado y les ofrecieron atención médica, baño, corte de cabello y la emisión de carnet de identidad en caso de no tenerlo",
    "fecha": "2026-12-29T20:01:30+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/vocero-presidencial-bolivia-no-conocia-este-nivel-de-violencia-HP25801754",
-   "titulo": "Vocero presidencial: “Bolivia no conocía este nivel de violencia”",
-   "resumen": "José Luis Gálvez, vocero presidencial, señaló que existe preocupación en el Gobierno y en la Policía por la violencia que se registra en Bolivia",
-   "fecha": "2026-12-29T19:55:48.740156+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/ministro-blanco-sobre-las-filas-por-gasolina-la-gente-esta-especulando-y-causando-zozobra-AP25802299",
-   "titulo": "Ministro Blanco sobre las filas por gasolina: “La gente está especulando y causando zozobra”",
-   "resumen": "El ministro de Hidrocarburos aseguró que no está previsto un incremento al precio de los combustibles y anunció que el decreto que regula el precio de la gas...",
-   "fecha": "2026-12-29T19:55:48.740156+00:00",
-   "medio": "Unitel"
   }
  ]
 }
