@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T14:03:45.850438+00:00",
+ "actualizado": "2026-12-31T14:57:45.004072+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,157 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 5,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/suspenden-declaracion-de-la-exdiputada-laura-rojas-en-el-caso-mariaca-FL25845734",
+   "titulo": "Suspenden declaración de la exdiputada Laura Rojas en el caso Mariaca",
+   "resumen": "La exlegisladora acudió este jueves a la Fiscalía de Sustancias Controladas tras ser citada por el Ministerio Público",
+   "fecha": "2026-12-31T14:57:45.004072+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/policia-asesinado-por-extranjero-es-velado-en-el-comando-donde-recibira-un-homenaje-y-ascenso-postumo-AL25846273",
+   "titulo": "Policía asesinado por extranjero es velado en el Comando donde recibirá un homenaje y ascenso póstumo",
+   "resumen": "Mayberg Gustavo Mora Navarro falleció producto de un disparo en el abdomen luego de enfrentarse a un extranjero acusado de un doble asesinato",
+   "fecha": "2026-12-31T14:57:45.004072+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/sidney-recibe-2027-con-fuegos-artificiales-sobre-su-emblematica-bahia-DL25845341",
+   "titulo": "Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía",
+   "resumen": "Sídney recibió el 2027 con fuegos artificiales que iluminó la bahía, el Harbour Bridge y la Ópera, convirtiéndose en uno de los primeros escenarios del Año N...",
+   "fecha": "2026-12-31T14:57:45.004072+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/analista-cuestiona-que-para-el-2027-la-politica-del-gobierno-sea-contractiva-y-proyecte-mayor-inflacion-JL25844159",
+   "titulo": "Analista cuestiona que para el 2027 la política del Gobierno sea contractiva y proyecte mayor inflación",
+   "resumen": "“Yo hubiera preferido que el Gobierno haga un esfuerzo y que si ya bajamos la inflación del 20% a menos del 10% este año, el próximo ya deberíamos estar casi...",
+   "fecha": "2026-12-31T14:57:45.004072+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/nacional/paz-pone-en-vigencia-el-presupuesto-2027-tras-transcurrir-plazo-sin-aprobaci%C3%B3n-de-la",
+   "titulo": "Paz pone en vigencia el Presupuesto 2027 tras transcurrir plazo sin aprobación de la Asamblea",
+   "resumen": "El presidente Rodrigo Paz puso en vigencia el Presupuesto General del Estado (PGE) 2027 mediante la promulgación de la Ley 1819, este 31 de diciembre de 2026, después de transcurrir el plazo constitucional de 60 días sin que la Asamblea Legislativa aprobara el proyecto presentado por el Órgano Ejecutivo. La disposición establece que el presupuesto entra en vigencia a partir de su publicación, en aplicación de la Constitución Política del Estado…",
+   "fecha": "2026-12-31T14:51:05+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-sur-de-florida-se-prepara-para-diferentes-celebraciones-de-nochevieja-que-hay-que-saber/",
+   "titulo": "El sur de Florida se prepara para diferentes celebraciones de Nochevieja: qué hay que saber",
+   "resumen": "El festejo más convocante en Miami comienza a las 17 y contará con artistas destacados, fuegos artificiales y el ascenso de la reconocida Gran Naranja por el hotel InterContinental",
+   "fecha": "2026-12-31T14:40:57+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/ine-bolivia-registra-un-superavit-comercial-de-us-2-634-millones-hasta-noviembre/?utm_source=rss&utm_medium=rss&utm_campaign=ine-bolivia-registra-un-superavit-comercial-de-us-2-634-millones-hasta-noviembre",
+   "titulo": "INE: Bolivia registra un superávit comercial de $us 2.634 millones hasta noviembre",
+   "resumen": "El intercambio comercial acumulado entre enero y noviembre de 2026 cerró con un superávit de $us 2.633,8 millones, el valor más alto de la última década. Este resultado contrasta con… The post INE: Bolivia registra un superávit comercial de $us 2.634 millones hasta noviembre first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-31T14:39:40+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/suspenden-declaracion-laura-rojas-ausencia-comision-fiscal_1798727958",
+   "titulo": "Suspenden declaración de Laura Rojas ante la ausencia de la comisión fiscal",
+   "resumen": "La exdiputada se presentó a la Fiscalía de Sustancias Controladas para brindar su declaración en calidad de testigo dentro de las investigaciones vinculadas a Róger Mariaca, por los presuntos delitos de tráfico de sustancias y organización criminal",
+   "fecha": "2026-12-31T14:39:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/combatir-resaca-ocho-recomendaciones-sentirte-mejor-festejos-ano-nuevo_1798727711",
+   "titulo": "¿Cómo combatir la resaca? Ocho recomendaciones para sentirte mejor tras los festejos de Año Nuevo",
+   "resumen": "La deshidratación, el dolor de cabeza y las náuseas pueden pasar factura tras los festejos. Conoce qué hacer para aliviar el malestar y cuándo es necesario buscar atención médica.",
+   "fecha": "2026-12-31T14:35:11+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2026/12/31/tras-la-operacion-militar-en-la-habana-el-mapa-del-poder-cubano-los-nombres-que-washington-evalua-para-un-eventual-relevo/",
+   "titulo": "La operación militar en La Habana y el mapa del poder cubano: los nombres que Washington evalúa para un eventual relevo",
+   "resumen": "Entre los candidatos hay un economista que anunció la apertura a los inversores exiliados y un nieto del líder histórico que se reunió en secreto con el secretario de Estado, Marco Rubio. La Habana niega que haya negociaciones",
+   "fecha": "2026-12-31T14:29:12+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/florida-blinda-su-orden-de-arresto-contra-raul-castro-ante-cualquier-indulto-presidencial/",
+   "titulo": "Florida blinda su orden de arresto contra Raúl Castro ante cualquier indulto presidencial",
+   "resumen": "El fiscal general James Uthmeier detalló la estrategia legal que complica el futuro judicial del exdictador cubano tras los bombardeos de Donald Trump en La Habana",
+   "fecha": "2026-12-31T14:29:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/la-paz-alcaldia-descarta-riesgo-para-el-albergue-peluchin-y-que-60-familias-esten-afectadas-en-bajo-llojeta/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-alcaldia-descarta-riesgo-para-el-albergue-peluchin-y-que-60-familias-esten-afectadas-en-bajo-llojeta",
+   "titulo": "La Paz: Alcaldía descarta riesgo para el albergue Peluchín y que 60 familias estén afectadas en Bajo Llojeta",
+   "resumen": "Ante publicaciones que generan alarma e incertidumbre en la población mediante información imprecisa sobre la situación geológica en Bajo Llojeta, el Gobierno Autónomo Municipal de La Paz (GAMLP) afirmó que… The post La Paz: Alcaldía descarta riesgo para el albergue Peluchín y que 60 familias estén afectadas en Bajo Llojeta first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-31T14:28:56+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://oxigeno.bo/el-precio-del-diesel-vuelve-a-bajar-a-horas-de-iniciar-el-2027-y-cuesta-bs-1689/?utm_source=rss&utm_medium=rss&utm_campaign=el-precio-del-diesel-vuelve-a-bajar-a-horas-de-iniciar-el-2027-y-cuesta-bs-1689",
+   "titulo": "El precio del diésel vuelve a bajar a horas de iniciar el 2027 y cuesta Bs 16,89",
+   "resumen": "El precio del diésel en Bolivia volvió a bajar a horas de iniciar el 2027 y ahora el litro del carburante se encuentra a Bs 16,89, de acuerdo con la… The post El precio del diésel vuelve a bajar a horas de iniciar el 2027 y cuesta Bs 16,89 first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-31T14:24:05+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/sidney-recibe-2027-fuegos-artificiales-emblematica-bahia_1798727007",
+   "titulo": "Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía",
+   "resumen": "La ciudad recibió el nuevo año a las 13.00 GMT, con miles de personas congregadas en los distintos puntos de observación del frente marítimo y millones de espectadores siguiendo la retransmisión.",
+   "fecha": "2026-12-31T14:23:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-pone-en-vigencia-el-presupuesto-general-del-estado-2027-mediante-ley-y-sin-aval-del-legislativo/?utm_source=rss&utm_medium=rss&utm_campaign=paz-pone-en-vigencia-el-presupuesto-general-del-estado-2027-mediante-ley-y-sin-aval-del-legislativo",
+   "titulo": "Paz pone en vigencia el Presupuesto General del Estado 2027 mediante Ley y sin aval del legislativo",
+   "resumen": "Después de que la Cámara de Diputados observara el proyecto, y a horas de que termine el 2026, el presidente del Estado, Rodrigo Paz, puso en vigencia el Presupuesto General… The post Paz pone en vigencia el Presupuesto General del Estado 2027 mediante Ley y sin aval del legislativo first appeared on Oxígeno Digital .",
+   "fecha": "2026-12-31T14:15:25+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/texas-tendra-nuevas-leyes-desde-enero-de-2027-estos-son-los-cambios-en-alimentos-impuestos-y-tribunales/",
+   "titulo": "Texas tendrá nuevas leyes desde enero de 2027: estos son los cambios en alimentos, impuestos y tribunales",
+   "resumen": "Los propietarios de ciertos inmuebles perderán una protección temporal, mientras algunas compañías podrán acceder a una tasa tributaria más baja",
+   "fecha": "2026-12-31T14:14:19+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/fiesta-musica-vivo-recibir-ano-nuevo-2027_1798726380",
+   "titulo": "Fiesta y música en vivo para recibir el Año Nuevo 2027",
+   "resumen": "La oferta incluye cenas, música en vivo, espectáculos y celebraciones pensadas para compartir con amigos y familiares, en una noche llena de alegría y buenos deseos",
+   "fecha": "2026-12-31T14:13:03+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/laura-rojas-presenta-declarar-testigo-dentro-investigaciones-vinculadas-mariaca_1798726308",
+   "titulo": "Laura Rojas se presenta a declarar como testigo dentro de las investigaciones vinculadas a Mariaca",
+   "resumen": "La exdiputada fue citada a declarar en el caso abierto en contra del exfiscal general del Estado Róger Mariaca, por el presunto tráfico de sustancias controladas y organización criminal",
+   "fecha": "2026-12-31T14:11:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/aprobacion-legislativo-paz-promulga-ley-presupuesto-general-estado-2027/202612311010071001279.html",
+   "titulo": "Sin aprobación del Legislativo, Paz promulga la ley del Presupuesto General del Estado 2027",
+   "resumen": "El presidente de Bolivia, Rodrigo Paz, promulgó este jueves la ley de Presupuesto General del Estado (PGE) 2027, luego de haber pasado el plazo de 60 días para que la Asamblea Legislativa Plurinacional (ALP) lo apruebe. \"Por cuanto, habiendo...",
+   "fecha": "2026-12-31T14:10:07+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://otrokanal.com/videos/verdades-convencionales-repris-6/",
+   "titulo": "VERDADES CONVENCIONALES (REPRÍS)",
+   "resumen": "Bolivia; El gas que se hizo gas",
+   "fecha": "2026-12-31T14:09:07+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/aramayo-descarta-reforma-constitucional-2027-pide-acelerar-leyes-estructurales_1798726075",
+   "titulo": "Aramayo descarta una reforma constitucional en 2027 y pide acelerar leyes estructurales",
+   "resumen": "El Ministro de la Presidencia considera que el siguiente año debe concentrarse en la reactivación económica, la producción y el empleo. Reconoce que la Asamblea aprobó más de 130 normas, pero admite que se necesita mayor celeridad para las reformas pendientes.",
+   "fecha": "2026-12-31T14:07:55+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/rodrigo-paz-pone-en-vigencia-el-presupuesto-general-del-estado-2027-sin-aprobacion-del-legislativo-JL25844195",
    "titulo": "Rodrigo Paz pone en vigencia el Presupuesto General del Estado 2027 sin aprobación del Legislativo",
@@ -279,6 +426,13 @@
    "resumen": "Una peligrosa tormenta en Pasadena obligó a frenar el evento del 1 de enero; qué fecha analizan los organizadores y qué pasará con el Rose Bowl",
    "fecha": "2026-12-31T12:06:37+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/sin-maquillaje-con-mery-vaca-repris-del-viernes-de-podcast-del-14-08-2026/",
+   "titulo": "SIN MAQUILLAJE CON MERY VACA – REPRÍS DEL VIERNES DE PODCAST DEL 14/08/2026",
+   "resumen": "🟣 REPRÍS DEL VIERNES DE PODCAST DEL 14/08/2026 ✅ H.C.F. MANSILLA: \"ME FALTÓ ASTUCIA, UN GRAN CAPITAL Y VIVEZA CRIOLLA PARA SER POLÍTICO\" ✅ En la entrevista, el filósofo y politólogo también lanzó una dura crítica al Gobierno: \"después de 20 años de un gobierno izquierdista, populista, extremandamente corrupto, e ineficiente, nos toca lo mismo que habíamos visto antes, o sea, un gobierno dirigido por una élite de blancos extremadamente…",
+   "fecha": "2026-12-31T12:02:40+00:00",
+   "medio": "Otro Kanal"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
@@ -1374,7 +1528,7 @@
   },
   {
    "url": "https://eldeber.com.bo/te-puede-interesar/ano-nuevo-byd-nuevo-bolivia-cambia-surtidor-enchufe-song-plus-dm-i-convierte-opcion-perfecta_1798662600",
-   "titulo": "Año nuevo, BYD nuevo: Bolivia cambia el surtidor por el enchufe y la Song Plus DM-i se convierte en la opción perfecta",
+   "titulo": "Año nuevo, BYD nuevo: Bolivia cambia el surtidor por el enchufe y la Song Plus se convierte en la opción perfecta",
    "resumen": "La crisis del combustible aceleró el interés por los vehículos eléctricos y súper híbridos. El Dolphin Mini, 100 % eléctrico, y los súper híbridos Song Plus y Yuan Pro DM-i lideran la propuesta de BYD para el 2027",
    "fecha": "2026-12-30T20:30:00+00:00",
    "medio": "El Deber"
@@ -3359,160 +3513,6 @@
    "resumen": "“Cuba no es esa pequeña víctima del malvado imperialismo que todo el mundo se empeña en ver y que han implantado y condicionado a la gente a pensar”, indicó ...",
    "fecha": "2026-12-29T23:43:11.723031+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eju.tv/2026/12/el-consejo-de-seguridad-de-la-onu-concluyo-su-sesion-y-pidio-evitar-una-escalada-entre-estados-unidos-y-cuba/",
-   "titulo": "El Consejo de Seguridad de la ONU concluyó su sesión y pidió evitar una escalada entre Estados Unidos y Cuba",
-   "resumen": "",
-   "fecha": "2026-12-29T23:41:59+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/paz-ve-a-eeuu-como-aliado-estrategico-y-destaca-avances-en-seguridad-comercio-e-inversion/",
-   "titulo": "Paz ve a EEUU como aliado estratégico y destaca avances en seguridad, comercio e inversión",
-   "resumen": "",
-   "fecha": "2026-12-29T23:41:51+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-supera-300-kilometros-canales-limpiados-capital-crucena_1798587575",
-   "titulo": "Alcaldía supera los 300 kilómetros de canales limpiados en la capital cruceña",
-   "resumen": "Los trabajos se agilizan para afrontar la temporada de lluvias y evitar el rebalse de los canales. También demandan la colaboración de los vecinos, evitando arrojar basura en los canales, calles y espacios públicos",
-   "fecha": "2026-12-29T23:39:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/jp-velasco-despide-funcionarios-salud-indolentes-muerte-policia-santa-cruz/202612291931121001208.html",
-   "titulo": "JP Velasco despide a funcionarios de salud “por indolentes\" tras muerte de policía en Santa Cruz",
-   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, comunicó la desvinculación inmediata de los trabajadores involucrados en la presunta falta de auxilio oportuno al policía Mayberg Mora en el Hospital San Juan de Dios. La autoridad...",
-   "fecha": "2026-12-29T23:31:12+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/para-ellas/natali-kathryn-camila-gley-deseos-2027_1798586448",
-   "titulo": "Natali, Kathryn, Camila y Gley con sus deseos para el 2027",
-   "resumen": "Queridas lectoras, es tiempo de compartir los buenos augurios de salud, paz y bienestar, y con las intenciones más concretas en los nuevos proyectos y en nuestra resiliencia para nunca rendirnos cuando el año apriete.",
-   "fecha": "2026-12-29T23:20:48+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/uno-de-los-condenados-por-los-asesinatos-de-christian-y-newsom-afronta-una-nueva-causa-con-pedido-de-pena-de-muerte/",
-   "titulo": "Uno de los condenados por los asesinatos de Christian y Newsom afronta una nueva causa con pedido de pena de muerte",
-   "resumen": "Letalvis Cobbins será juzgado tras homicidio carcelario en Tennessee; fiscales alegan tortura, antecedentes violentos, reclusión previa e involucran también a otros siete imputados dentro del expediente",
-   "fecha": "2026-12-29T23:19:58+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/paraguay-argentina-agilizan-transito-mercaderias-medio-emergencia-nino_1798585827",
-   "titulo": "Paraguay y Argentina agilizan tránsito de mercaderías en medio de emergencia por El Niño",
-   "resumen": "Un comunicado del Ministerio de Relaciones Exteriores paraguayo dio cuenta de una reunión hoy de autoridades de ambas naciones en la ciudad paraguaya de Encarnación (sur), vecina de la argentina Posadas",
-   "fecha": "2026-12-29T23:10:27+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/despiden-personal-medico-demorar-atender-policia-herido-que-luego",
-   "titulo": "Despiden a personal médico por demorar en atender a policía herido que luego murió",
-   "resumen": "El gobernador Juan Pablo Velasco anunció la desvinculación de los funcionarios del Hospital San Juan de Dios involucrados en la negativa de atención a uno de los uniformados que participaron en el operativo para atrapar al colombiano que había ejecutado a un padre y su hijo, el lunes en Santa Cruz de la Sierra. \"Todas las personas involucradas en el lamentable episodio de anoche, en el que un policía no recibió atención en el Hospital San Juan…",
-   "fecha": "2026-12-29T23:10:09+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-anuncia-equipamiento-policial-operativos-control-migratorio-ola-violencia_1798585760",
-   "titulo": "Gobierno anuncia más equipamiento policial y operativos de control migratorio ante ola de violencia",
-   "resumen": "El vocero presidencial reconoció que el país atraviesa una “ola de violencia” y sostuvo que los recientes hechos no responden necesariamente, en su totalidad, a la desestructuración de redes criminales, sino también a prácticas violentas",
-   "fecha": "2026-12-29T23:09:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/gente/por-desgraciados-desvinculan-al-personal-que-presuntamente-no-atendi%C3%B3-polic%C3%ADa-baleado",
-   "titulo": "\"Por desgraciados\": Desvinculan al personal que presuntamente no atendió a policía baleado",
-   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, informó que todas las personas involucradas en la presunta falta de atención médica al suboficial segundo Mayberg Gustavo Mora, herido de bala durante un operativo policial, ya fueron desvinculadas. \"La salud pública exige vocación de servicio, humanidad y responsabilidad. No vamos a tolerar lo contrario en nuestra gestión\", escribió Velasco en sus redes sociales. El caso se conoció tras la…",
-   "fecha": "2026-12-29T23:07:10+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/abt-inra-disponen-acciones-evitar-conflictos-zafra-castana_1798585529",
-   "titulo": "La ABT y el INRA disponen acciones para evitar conflictos durante la zafra de la castaña",
-   "resumen": "A través de un comunicado, se dio a conocer las medidas que se aplicarán durante la temporada de la cosecha de este fruto, que representa el motor económico y forestal más importante de la Amazonía boliviana.",
-   "fecha": "2026-12-29T23:05:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/un-vuelo-de-frontier-airlines-aterrizo-en-nueva-york-tras-recibir-una-amenaza-de-bomba/",
-   "titulo": "Un vuelo de Frontier Airlines aterrizó en Nueva York tras recibir una amenaza de bomba",
-   "resumen": "Los pasajeros descendieron sin lesiones del Airbus A320neo procedente de Detroit y fueron trasladados en autobuses a la terminal del aeropuerto LaGuardia. No se hallaron artefactos explosivos en la aeronave",
-   "fecha": "2026-12-29T23:03:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/reportan-menos-10-desaparecidos-emergencias-provocadas-lluvias_1798585279",
-   "titulo": "Reportan al menos 10 desaparecidos en emergencias provocadas por lluvias",
-   "resumen": "En las últimas horas, se logró recuperar el cuerpo de un niño que fue arrastrado por la crecida del río Chico, en el municipio de Las Carreras, del departamento de Chuquisaca",
-   "fecha": "2026-12-29T23:01:19+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/once-semanas-de-investigacion-terminaron-con-el-arresto-de-un-agente-por-la-muerte-de-una-detective-en-pensacola/",
-   "titulo": "Once semanas de investigación terminaron con el arresto de un agente por la muerte de una detective en Pensacola",
-   "resumen": "Justin Simmons, que conducía la moto en la que viajaba Angela Nieto, quedó detenido sin fianza y su primera audiencia quedó fijada para el 22 de enero",
-   "fecha": "2026-12-29T22:51:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/manchester-city-tropieza-everton-pierde-oportunidad-presionar-arsenal_1798584498",
-   "titulo": "Manchester City tropieza ante Everton y pierde la oportunidad de presionar al Arsenal",
-   "resumen": "El conjunto dirigido por Enzo Maresca igualó 0-0 este martes en condición de visitante y quedó a tres puntos del líder de la Premier League, que todavía debe disputar su encuentro.",
-   "fecha": "2026-12-29T22:48:18+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/estados-unidos-aliado-estrategico-bolivia-afirma-presidente-paz_1798584425",
-   "titulo": "\"Estados Unidos es un aliado estratégico (para Bolivia)\", afirma el presidente Paz",
-   "resumen": "El presidente Rodrigo Paz defendió este martes, 29 de diciembre, su decisión de viajar a Florida, Estados Unidos, para participar en el encuentro de líderes del denominado Escudo de las Américas",
-   "fecha": "2026-12-29T22:47:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/por-indolentes-velasco-dice-que-desvincularon-al-personal-que-no-atendio-a-policia-baleado-BP25807035",
-   "titulo": "“Por indolentes”, Velasco dice que desvincularon al personal que no atendió a policía baleado",
-   "resumen": "“Todas las personas involucradas en el lamentable episodio de anoche, en el que un policía no recibió atención en el Hospital San Juan de Dios, ya fueron des...",
-   "fecha": "2026-12-29T22:42:41.201956+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/la-muerte-del-policia-asesinado-por-un-prestamista-enluta-a-una-familia-con-cuatro-hijos-entre-ellos-un-par-de-gemelos-BP25805958",
-   "titulo": "La muerte del policía asesinado por un prestamista enluta a una familia con cuatro hijos, entre ellos un par de gemelos",
-   "resumen": "Hace un mes, el suboficial segundo Mayberg Gustavo Mora Navarro, cumplía 44 años. La mitad de su vida fue dedicada a la institución verde olivo donde lo recu...",
-   "fecha": "2026-12-29T22:42:41.201956+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tragedia-en-potosi-una-mujer-y-80-ovejas-mueren-tras-ser-arrastradas-por-una-riada-LP25806782",
-   "titulo": "Tragedia en Potosí: Una mujer y 80 ovejas mueren tras ser arrastradas por una riada",
-   "resumen": "Las granizadas provocaron daños en cultivos agrícolas y frutales de Betanzos, Cotagaita y Puna, donde se reportan 253 familias afectadas y 76 hectáreas de pr...",
-   "fecha": "2026-12-29T22:42:41.201956+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobernacion-crucena-alista-desvinculacion-del-personal-de-salud-que-no-presto-atencion-a-policia-herido-de-muerte-IP25806583",
-   "titulo": "Gobernación cruceña alista desvinculación del personal de salud que no prestó atención a policía herido de muerte",
-   "resumen": "“Todos los que actuaron con indolencia se van. Estamos empezando inmediatamente el proceso de desvinculación, sin excepciones, sin padrinos y sin excusas.”, ...",
-   "fecha": "2026-12-29T22:42:41.201956+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/eeuu-revoca-la-ciudadania-del-exembajador-en-bolivia-que-espio-para-cuba-CP25806307",
-   "titulo": "EEUU revoca la ciudadanía del exembajador en Bolivia que espió para Cuba",
-   "resumen": "Rocha cumple una condena de 15 años en una prisión federal tras admitir en 2024 que trabajó como agente extranjero durante su tiempo en el Departamento de Es...",
-   "fecha": "2026-12-29T22:42:41.201956+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/arrestaron-a-una-madre-que-dejo-a-su-bebe-de-un-ano-solo-en-un-auto-durante-mas-de-40-minutos-mientras-hacia-compras-en-florida/",
-   "titulo": "Arrestaron a una madre que dejó a su bebé de un año solo en un auto durante más de 40 minutos mientras hacía compras en Florida",
-   "resumen": "Melissa Buzar, 39 años, afronta cargos por negligencia infantil tras ser localizada por agentes dentro del centro comercial Miromar Outlets; bomberos rescataron al menor, ileso, del vehículo cerrado, sin lesiones",
-   "fecha": "2026-12-29T22:36:16+00:00",
-   "medio": "Infobae"
   }
  ]
 }
