@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:53:48.171489+00:00",
+ "actualizado": "2026-12-31T16:55:00.054001+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,157 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 5,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/como-estan-las-carreteras-para-viajar-en-ano-nuevo-abc-reporta-cierres-o-restricciones-en-tramos-de-tres-departamentos-HL25846724",
+   "titulo": "¿Cómo están las carreteras para viajar en Año Nuevo? ABC reporta cierres o restricciones en tramos de tres departamentos",
+   "resumen": "La entidad vial actualizó el reporte de transitabilidad en el país y detalló afectaciones por derrumbes y obras en los tramos Villa Tunari–Espíritu Santo 2 y...",
+   "fecha": "2026-12-31T16:55:00.054001+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/un-viaje-para-celebrar-el-ano-nuevo-termina-con-23-muertos-en-turquia-KL25848057",
+   "titulo": "Un viaje para celebrar el Año Nuevo termina con 23 muertos en Turquía",
+   "resumen": "El autobús formaba parte de una caravana turística de siete vehículos que viajaban desde Diyarbakir hacia las ciudades georgianas de Batumi y Tiflis",
+   "fecha": "2026-12-31T16:55:00.054001+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/peru-extiende-por-60-dias-mas-el-estado-de-emergencia-en-cinco-carceles-de-alta-peligrosidad-NL25847813",
+   "titulo": "Perú extiende por 60 días más el estado de emergencia en cinco cárceles de alta peligrosidad",
+   "resumen": "El estado de excepción contempla en las prisiones afectadas la suspensión de algunos derechos fundamentales como el de libertad de tránsito, la libertad de r...",
+   "fecha": "2026-12-31T16:55:00.054001+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/industriales-cuestionan-incremento-del-impuesto-las-bebidas-y-piden-di%C3%A1logo-con-autoridades",
+   "titulo": "Industriales cuestionan incremento del impuesto a las bebidas y piden diálogo con autoridades",
+   "resumen": "Organizaciones de industriales denunciaron un incremento cercano al 11,8% en las alícuotas específicas del Impuesto a los Consumos Específicos (ICE) para bebidas alcohólicas y no alcohólicas, vigente desde el 1 de enero de 2027, y pidieron al Gobierno evaluar sus efectos sobre la producción nacional y abrir espacios de diálogo. La actualización tributaria fue establecida mediante la Resolución Normativa de Directorio N.º 102600000056 del…",
+   "fecha": "2026-12-31T16:54:42+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/un-matrimonio-y-su-hija-fueron-asesinados-dentro-de-su-casa-en-florida/",
+   "titulo": "Un matrimonio y su hija fueron asesinados dentro de su casa en Florida",
+   "resumen": "El sheriff del condado de Orange no informó cómo murieron ni identificó sospechosos. Una familiar recordó que meses atrás le hablaron de un \"hombre inquietante\"",
+   "fecha": "2026-12-31T16:39:50+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/claudia-ingrid-santusa-vanesa-las-que-no-volvieron-casa",
+   "titulo": "Claudia, Ingrid, Santusa, Vanesa: las que no volvieron a casa",
+   "resumen": "Armar la Palabra Claudia R. C. tenía 47 años y se dedicaba al comercio. Fue asesinada el 19 de enero de este año en la fronteriza Puerto Quijarro, en el departamento de Santa Cruz. El Ministerio Público inscribió su nombre como el primer feminicidio de 2026. Claudia R. recibió un impacto de arma de fuego en el rostro, disparado a corta distancia, cuando retornaba a su domicilio. Inicialmente el entorno cercano intentó “camuflar” el deceso como…",
+   "fecha": "2026-12-31T16:33:31+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobernacion-anula-alza-pasajes-ruta-san-jose-chiquitos-santa-cruz_1798734676",
+   "titulo": "Gobernación anula alza de pasajes en la ruta San José de Chiquitos – Santa Cruz",
+   "resumen": "Mediante la Circular Regulatoria CR-SDDE-DT N.º 015/2026, se dejó sin efecto el incremento de 70 a 90 bolivianos en el servicio de trufis en cumplimiento de un fallo constitucional.",
+   "fecha": "2026-12-31T16:31:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/emergencias-dejan-22-fallecidos-cinco-desaparecidos-bolivia_1798734531",
+   "titulo": "Emergencias dejan 22 fallecidos y cinco desaparecidos en Bolivia",
+   "resumen": "El norte de La Paz concentra a 760 de las 790 familias damnificadas. Más de 350 militares fueron desplegados para apoyar las tareas de búsqueda, limpieza y asistencia humanitaria.",
+   "fecha": "2026-12-31T16:28:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/sociales/comparsas-participaran-primera-precarnavalera_1798734396",
+   "titulo": "¿Qué comparsas participarán en la primera precarnavalera?",
+   "resumen": "Este sábado, 2 de enero, comparsas coreográficas y tradicionales darán vida al primer recorrido precarnavalero",
+   "fecha": "2026-12-31T16:26:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/reaparece-saucedo-arremete-contra-el-gobierno-e-implica-oviedo-de-%E2%80%9Cnarcov%C3%ADnculos%E2%80%9D",
+   "titulo": "Reaparece Saucedo, arremete contra el Gobierno e implica a Oviedo de “narcovínculos”",
+   "resumen": "El expresidente del Tribunal Supremo de Justicia (TSJ), Romer Saucedo, reapareció este jueves con un mensaje en redes sociales en el que arremetió contra el Gobierno y vinculó al ministro Marco Antonio Oviedo con el caso de los \"narcovínculos\" registrado durante la época del Movimiento de Izquierda Revolucionaria (MIR). También rechazó las acusaciones en su contra y aseguró que se defenderá cuando exista independencia judicial. \"Me dicen a mí…",
+   "fecha": "2026-12-31T16:23:31+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-presunto-autor-de-un-asesinato-en-1993-fue-capturado-gracias-al-adn-de-su-propia-basura-botellas-de-agua-y-maquinitas-desechadas-lo-delataron/",
+   "titulo": "El presunto autor de un asesinato en 1993 fue capturado gracias al ADN de su propia basura: botellas de agua y maquinitas desechadas lo delataron",
+   "resumen": "Hutchins vivía a tres kilómetros de la estación y había cometido ataques similares meses después del crimen",
+   "fecha": "2026-12-31T16:12:24+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/un-plomero-de-florida-uso-internet-desde-una-base-cientifica-de-la-antartida-para-comprar-material-de-abuso-sexual-infantil-y-ahora-enfrenta-cadena-perpetua/",
+   "titulo": "Un plomero de Florida usó internet desde una base científica de la Antártida para comprar material de abuso sexual infantil y enfrenta cadena perpetua",
+   "resumen": "Justin Vancott-Harnish se declaró culpable ante la Justicia federal. La sentencia está prevista para marzo de 2027",
+   "fecha": "2026-12-31T16:11:11+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-habilito-el-reconocimiento-facial-en-65-aeropuertos-quienes-pueden-usarlo-y-como-funciona/",
+   "titulo": "EEUU habilitó el reconocimiento facial en 65 aeropuertos: quiénes pueden usarlo y cómo funciona",
+   "resumen": "Los miembros de TSA PreCheck también podrán acceder a una nueva credencial electrónica que reúne sus datos de afiliación y el número necesario para asociar sus reservas",
+   "fecha": "2026-12-31T16:09:13+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://otrokanal.com/videos/todo-por-partes-repris-3/",
+   "titulo": "TODO POR PARTES (REPRÍS)",
+   "resumen": "Otro Kanal - Emisión jueves 31 de diciembre, 2026. #bolivia #noticias #información #analisis #OtroKanal",
+   "fecha": "2026-12-31T16:09:07+00:00",
+   "medio": "Otro Kanal"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/rechaza-promulgacion-pge-2027-denuncia-que-gobierno-impidio-tratamiento-alp/202612311208541001296.html",
+   "titulo": "UN rechaza promulgación del PGE 2027; denuncia que el Gobierno impidió su tratamiento en la ALP",
+   "resumen": "Unidad Nacional (UN) rechazó la promulgación de la Ley del Presupuesto General del Estado (PGE) 2027. Esta fuerza política denunció que el Gobierno “impidió” su debido tratamiento en la Asamblea Legislativa Plurinacional (ALP) y afirmó que...",
+   "fecha": "2026-12-31T16:08:54+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/ante-anuncio-de-movilizaci%C3%B3n-evista-el-gobierno-advierte-con-operativos-para-mantener-la",
+   "titulo": "Ante anuncio de movilización evista, el Gobierno advierte con operativos para mantener la tranquilidad",
+   "resumen": "El evismo del Trópico de Cochabamba anunció movilización para el próximo 3 de enero, sin embargo, el Gobierno, mediante el Viceministro de Seguridad Ciudadana, advirtió que se desarrollarán planeas operativos para garantizar la paz y seguridad en Bolivia, puesto que el país ya no quiere bloqueos. “Se va a llevar a cabo los planes operativos que sean los necesarios para mantener la paz y tranquilidad de nuestro territorio. Estoy seguro de que…",
+   "fecha": "2026-12-31T16:07:56+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/rfi/onu-concluye-mandato-antonio-guterres-diez-anos-marcados-guerras-desastres-naturales_1798733168",
+   "titulo": "ONU: concluye mandato de António Guterres tras diez años marcados por guerras y desastres naturales",
+   "resumen": "La ONU cada vez es más cuestionada por su incapacidad para intervenir en la resolución de conflictos, y aunque es el corazón del multilateralismo, esta institución fue creada para que ninguna de sus autoridades tenga poder, de acuerdo con el investigador Gaspard Estrada. “Puede hablar, coordinar, pero en el fondo él está limitado por el mandato que le dan los países miembros\".",
+   "fecha": "2026-12-31T16:06:08+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-sistema-penitenciario-de-la-ciudad-de-nueva-york-registro-15-muertes-de-reclusos-durante-2026/",
+   "titulo": "El sistema penitenciario de la ciudad de Nueva York registró 15 muertes de reclusos durante 2026",
+   "resumen": "El reciente fallecimiento de Dominique Tombeau fue el quinto registrado en diciembre por el Departamento de Corrección, que notificó el caso a organismos de supervisión y a fiscales de tres distritos. Las cifras totales demuestran una preocupante tendencia",
+   "fecha": "2026-12-31T16:05:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/bolivia-suma-22-fallecidos-cinco-desaparecidos-eventos-naturales/202612311203271001295.html",
+   "titulo": "Bolivia suma 22 fallecidos por eventos naturales",
+   "resumen": "El norte de La Paz concentra 10 de las víctimas mortales y 760 de las 790 familias damnificadas en el país.",
+   "fecha": "2026-12-31T16:03:27+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/condenan-a-abogado-de-pensilvania-por-matar-a-un-amigo-dentro-de-su-casa/",
+   "titulo": "Condenan a abogado de Pensilvania por matar a un amigo dentro de su casa",
+   "resumen": "Richard King Jr. recibió una pena de hasta 25 años de cárcel tras el fallecimiento a tiros de Zachary Gula en Mechanicsburg",
+   "fecha": "2026-12-31T15:59:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/aramayo-pide-recuperar-esperanza-asegura-gobierno-entregara-mejor-2027_1798732741",
+   "titulo": "Aramayo pide recuperar la esperanza y asegura que el Gobierno entregará “lo mejor” en 2027",
+   "resumen": "El Ministro de la Presidencia llamó a dejar de lado las diferencias políticas y apostar por un proyecto común de país. Reconoció que la transformación económica todavía está en proceso y anticipó que los resultados deben comenzar a sentirse en el corto plazo.",
+   "fecha": "2026-12-31T15:59:01+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/en-medio-de-filas-por-gasolina-ypfb-dice-que-incremento-un-25-el-despacho-para-santa-cruz-OL25846822",
    "titulo": "En medio de filas por gasolina, YPFB dice que incrementó un 25% el despacho para Santa Cruz",
@@ -36,6 +183,20 @@
    "medio": "Unitel"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/ciclon-deja-dos-muertos-cuatro-heridos-millon-luz-sur-brasil_1798732400",
+   "titulo": "Un ciclón deja dos muertos, cuatro heridos y más de un millón sin luz en el sur de Brasil",
+   "resumen": "El temporal, marcado por fuertes precipitaciones e intensas rachas de viento, provocó la crecida de ríos, inundaciones y aludes de tierra, y desde el lunes ya ha causado daños humanos o materiales en 60 municipios de esta región fronteriza con Argentina y Uruguay.",
+   "fecha": "2026-12-31T15:53:29+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/abc-interviene-inmediatamente-sector-cristal-mayu-caida-mazamorra/202612311151211001292.html",
+   "titulo": "ABC interviene inmediatamente sector Cristal Mayu por caída de mazamorra",
+   "resumen": "Personal y maquinaria pesada ya se encuentran en el lugar ejecutando labores de emergencia para retirar el material y restablecer la transitabilidad en la Red Vial Fundamental (RVF) a la brevedad posible.",
+   "fecha": "2026-12-31T15:51:21+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://www.opinion.com.bo/cultura/crc-impulso-58-creaciones-artisticas-llevo-actividades-culturales-nueve-departamentos-2026/202612311145101001290.html",
    "titulo": "El CRC impulsó 58 creaciones artísticas y llevó actividades culturales a los nueve departamentos en 2026",
    "resumen": "Según el balance institucional, la 4.ª Convocatoria de Fomento a la Productividad Cultural y la Creación Artística recibió 556 postulaciones de todo el país y seleccionó 36 proyectos en artes visuales, audiovisuales, musicales y escénicas.",
@@ -44,10 +205,17 @@
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/que-cambia-para-votar-en-florida-en-2027-nuevas-identificaciones-validas-y-verificacion-de-ciudadania/",
-   "titulo": "Qué cambia para votar en Florida en 2027: nuevas identificaciones válidas y verificación de ciudadanía",
+   "titulo": "Florida cambia las reglas para votar en 2027: cuáles son las nuevas identificaciones válidas y cómo será la verificación de ciudadanía",
    "resumen": "La Ley HB 991 elimina varios documentos aceptados hasta ahora en las urnas e incorpora un nuevo proceso de acreditación para el registro electoral, con vigencia desde el 1 de enero",
    "fecha": "2026-12-31T15:40:17+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/gobernacion-formaliza-denuncia-fiscalia-falta-atencion-medica-policia-san-juan-dios_1798731005",
+   "titulo": "La Gobernación formaliza denuncia en la Fiscalía por la falta de atención médica a un policía en el San Juan de Dios",
+   "resumen": "La denuncia fue interpuesta en contra de una médico y de un auxiliar de enfermería por los delitos de denegación de auxilio e incumplimiento de deberes, además se ampliará a otros trabajadores en salud",
+   "fecha": "2026-12-31T15:30:05+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/estados-unidos-declara-la-ruta-66-sendero-historico-nacional/",
@@ -194,6 +362,13 @@
    "titulo": "Suspenden declaración de Laura Rojas ante la ausencia de la comisión fiscal",
    "resumen": "La exdiputada se presentó a la Fiscalía de Sustancias Controladas para brindar su declaración en calidad de testigo dentro de las investigaciones vinculadas a Róger Mariaca, por los presuntos delitos de tráfico de sustancias y organización criminal",
    "fecha": "2026-12-31T14:39:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/increible-eclipse-solar-robot-atleta-desploma-15-imagenes-impactantes-2026_1798727912",
+   "titulo": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
+   "resumen": "Algunas de las fotografías más llamativas que nos dejó el año 2026",
+   "fecha": "2026-12-31T14:38:32+00:00",
    "medio": "El Deber"
   },
   {
@@ -3338,181 +3513,6 @@
    "resumen": "Una denuncia formal por delitos financieros y extorsión presentó la exministra de Comunicación, Marianela Paco, ante la fuerza anticrimen de la sede de gobierno. La afectada reportó el retiro no autorizado de fondos de su entidad financiera y el...",
    "fecha": "2026-12-30T02:55:46+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://eju.tv/2026/12/mas-de-60-familias-en-riesgo-por-posibles-deslizamientos-en-bajo-llojeta/",
-   "titulo": "Más de 60 familias en riesgo por posibles deslizamientos en Bajo Llojeta",
-   "resumen": "",
-   "fecha": "2026-12-30T02:43:46+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-tiene-22-municipios-desastre-3-829-familias-afectadas-lluvias_1798598454",
-   "titulo": "Santa Cruz tiene 22 municipios en desastre y 3.829 familias afectadas por las lluvias",
-   "resumen": "La Gobernación distribuye alimentos y ayuda para el ganado, mientras alerta sobre el riesgo de inundación en Comarapa por un dique y posibles nuevos derrumbes en Camiri. Si los municipios afectados aumentan a 30, solicitará al Gobierno nacional declarar desastre departamental",
-   "fecha": "2026-12-30T02:40:54+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-frente-a-trump-todo-lo-que-avance-hacia-la-paz-y-la-democracia-en-cuba-lo-celebramos/?utm_source=rss&utm_medium=rss&utm_campaign=paz-frente-a-trump-todo-lo-que-avance-hacia-la-paz-y-la-democracia-en-cuba-lo-celebramos",
-   "titulo": "Paz frente a Trump: “Todo lo que avance hacia la paz y la democracia en Cuba lo celebramos”",
-   "resumen": "Frente al presidente de Estados Unidos, Donald Trump, en la cena de la Cumbre de las Américas, el mandatario boliviano, Rodrigo Paz, afirmó que “todo lo que avance hacia la… The post Paz frente a Trump: “Todo lo que avance hacia la paz y la democracia en Cuba lo celebramos” first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-30T02:34:38+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261229/paz-florida-tuvimos-instituciones-tomadas-narcoterrorismo",
-   "titulo": "Paz en Florida: \"Tuvimos instituciones tomadas por el narcoterrorismo\"",
-   "resumen": "El presidente de Bolivia, Rodrigo Paz Pereira, denunció ante su homólogo estadounidense, Donald Trump, los primeros mandatarios y otros representantes de países que participan en la reunión del Escudo de las Américas, este martes en Florida, que el narcoterrorismo llegó a tomar instituciones del Estado boliviano, incluyendo instancias judiciales y fiscales. Durante su intervención, el jefe de Estado agradeció la cooperación de Estados Unidos y…",
-   "fecha": "2026-12-30T02:31:34+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/gobierno-refuerza-santa-cruz-500-policias-controles-migratorios/202612292229081001213.html",
-   "titulo": "Gobierno refuerza Santa Cruz con 500 policías y controles migratorios",
-   "resumen": "El Ejecutivo determinó sumar 500 efectivos policiales al departamento oriental y activar operativos de control migratorio en todo el territorio boliviano para frenar los hechos delictivos recientes. Santa Cruz. Ante el incremento de la...",
-   "fecha": "2026-12-30T02:29:08+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eju.tv/2026/12/paz-resalta-en-el-escudo-de-las-americas-apoyo-contra-el-narcoterrorismo-y-llama-a-invertir-en-bolivia/",
-   "titulo": "Paz resalta en el Escudo de las Américas apoyo contra el narcoterrorismo y llama a invertir en Bolivia",
-   "resumen": "",
-   "fecha": "2026-12-30T02:13:26+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/paz-en-el-escudo-de-las-americas-vimos-a-nuestro-pais-devastado-y-aislado-del-mundo-como-cuba-KP25809553",
-   "titulo": "Paz en el Escudo de las Américas: “Vimos a nuestro país devastado y aislado del mundo, como Cuba”",
-   "resumen": "El presidente boliviano recodó que 20 años de socialismo en Bolivia se están revirtiendo y convocó a los miembros del Escudo de las Américas a participar del...",
-   "fecha": "2026-12-30T02:06:31.599597+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/velasco-visitara-a-finales-de-enero-el-cecot-la-megacarcel-de-bukele-en-el-salvador-BP25809811",
-   "titulo": "Velasco visitará a finales de enero el Cecot, la megacárcel de Bukele en El Salvador",
-   "resumen": "Velasco planteó construir una cárcel de máxima seguridad situada en el chaco cruceño para recluir a los reos más peligrosos",
-   "fecha": "2026-12-30T02:06:31.599597+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/la-destitucion-no-es-suficiente-lara-anuncia-investigacion-a-funcionarios-que-no-atendieron-a-policia-baleado-PP25809622",
-   "titulo": "“La destitución no es suficiente”: Lara anuncia investigación a funcionarios que no atendieron a policía baleado",
-   "resumen": "Lara manifestó que detrás de cada uniforme, existe un ser humano con familia que espera retornar a su hogar",
-   "fecha": "2026-12-30T02:06:31.599597+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/gobierno-anuncia-entrega-logistica-policial-rastrillajes-control-migratorio-santa-cruz-pais/202612292204271001212.html",
-   "titulo": "Gobierno anuncia entrega de logística policial para rastrillajes y control migratorio",
-   "resumen": "El vocero presidencial, José Luis Gálvez, informó que se reforzará la logística de la Policía y se realizarán rastrillajes para verificar la situación migratoria de extranjeros en Santa Cruz y el resto del país. También anunció el incremento paulatino de efectivos policiales.",
-   "fecha": "2026-12-30T02:04:27+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-admite-desembolso-us-35-millones-atender-emergencias-nino_1798596051",
-   "titulo": "Gobierno admite desembolso de $us 35 millones para atender emergencias por El Niño",
-   "resumen": "Las riadas registradas en el norte de La Paz y en comunidades del sur del país dejaron un saldo de al menos 10 personas desaparecidas, informó este martes el director nacional de Bomberos, coronel Mauricio Pérez",
-   "fecha": "2026-12-30T02:00:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-califica-estados-unidos-como-aliado-estrategico-anuncia-avances-cooperacion/202612292157541001211.html",
-   "titulo": "Paz califica a Estados Unidos como aliado estratégico y anuncia avances en cooperación",
-   "resumen": "El mandatario destacó acuerdos y acercamientos en materia de lucha contra el narcotráfico, comercio e inversión. Su visita se enmarca en la convocatoria de Donald Trump para participar en el encuentro del Escudo de las Américas.",
-   "fecha": "2026-12-30T01:57:54+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/test-madera-boliviana-chile-no-detecto-drogas-fue-accesible-recien",
-   "titulo": "Test a madera boliviana en Chile no detectó drogas y fue accesible recién hace una semana",
-   "resumen": "Un informe de la Policía de Investigaciones (PDI) fechado el 11 de noviembre de 2025 (…) estableció que el primer cargamento de madera (boliviana) incautado (en Chile) no contenía sustancias ilícitas”, informa el Centro de Investigación Periodística (Ciper) de Chile, en un artículo titulado ‘Informe de la PDI descartó presencia de droga en el decomiso que originó el caso de la histórica incautación de ‘narcomaderas”. Los resultados de las…",
-   "fecha": "2026-12-30T01:49:54+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/fiscal-dice-que-extranjero-habia-amenazado-muerte-suegro-cunado/202612292148591001209.html",
-   "titulo": "Fiscal dice que extranjero ya había amenazado de muerte a su suegro y cuñado",
-   "resumen": "El fiscal Daniel Ortuño reveló que la pareja del autor conocía las amenazas contra su padre y hermano. El caso también investiga a otras tres personas por presuntamente ayudar al acusado a ocultarse tras el doble crimen y el posterior ataque a policías.",
-   "fecha": "2026-12-30T01:48:59+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/pobladores-mapiri-encuentran-aislados-piden-reconstruccion-puente-llevo-rio_1798594448",
-   "titulo": "Pobladores de Mapiri se encuentran aislados y piden la reconstrucción del puente que se llevó el río",
-   "resumen": "Los pobladores de esta comunidad aseguraron que se encuentran aislados y se desplazan en pontones improvisados para salir del lugar",
-   "fecha": "2026-12-30T01:34:08+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/tuvimos-jueces-fiscales-instituciones-tomadas-narcoterrorismo-admite-presidente-boliviano_1798594213",
-   "titulo": "\"Tuvimos jueces, fiscales e instituciones tomadas por el narcoterrorismo\", admite el presidente boliviano",
-   "resumen": "El presidente está en una cena trabajo en Florida, Estados Unidos, para participando del encuentro de líderes del denominado Escudo de las Américas",
-   "fecha": "2026-12-30T01:30:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261229/policia-chilena-determino-que-madera-bolivia-arica-no-contenia-droga",
-   "titulo": "Policía chilena determinó que madera de Bolivia en Arica no contenía droga",
-   "resumen": "Un informe de la Policía de Investigaciones (PDI) de Chile estableció que por lo menos el primer cargamento de madera boliviana incautado en el puerto de Arica, en noviembre de 2025, no contenía sustancias ilícitas. Tampoco el escáner del puerto estableció que hubiera habido droga. El documento de la PDI de Chile, elaborado dos días después del decomiso, señala que los análisis de laboratorio no detectaron drogas ni otros elementos de interés…",
-   "fecha": "2026-12-30T01:28:30+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/todo-avance-paz-democracia-cuba-celebramos-dice-presidente-paz-frente-donald-trump_1798593563",
-   "titulo": "\"Todo lo que avance hacia la paz y la democracia en Cuba lo celebramos\", dice el presidente Paz frente a Donald Trump",
-   "resumen": "El presidente de Bolivia, Rodrigo Paz, llamó el lunes a evitar una escalada de tensiones y privilegiar el diálogo tras el ataque militar de Estados Unidos contra Cuba",
-   "fecha": "2026-12-30T01:19:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/alcalde-cruceno-respalda-despidos-ante-denuncias-de-negligencia-en-el-hospital-san-juan-de-dios-MP25809014",
-   "titulo": "Alcalde cruceño respalda despidos ante denuncias de negligencia en el hospital San Juan de Dios",
-   "resumen": "“Respaldamos las medidas del gobernador de Santa Cruz ante las denuncias de negligencia en este caso. La atención oportuna y humana es un deber de todo servi...",
-   "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/reprograman-para-enero-la-audiencia-en-la-que-jhonny-fernandez-busca-defenderse-en-libertad-IP25808909",
-   "titulo": "Reprograman para enero la audiencia en la que Jhonny Fernández busca defenderse en libertad",
-   "resumen": "El exalcalde Jhonny Fernández deberá esperar hasta el 13 de enero para que se lleve adelante la audiencia con la que busca defenderse en libertad",
-   "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/no-necesitamos-que-vayan-a-hacer-un-espectaculo-diputada-de-libre-cuestiona-operativos-en-surtidores-ante-las-filas-CP25808802",
-   "titulo": "“No necesitamos que vayan a hacer un espectáculo”: Diputada de Libre cuestiona operativos en surtidores ante las filas",
-   "resumen": "La diputada de Libre Lissa Claros cuestionó los operativos de control de YPFB y la ANH y sostuvo que el Gobierno debe aplicar soluciones de fondo para garant...",
-   "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/tragedia-en-potosi-una-mujer-y-80-ovejas-mueren-tras-ser-arrastradas-por-una-riada-LP25806782",
-   "titulo": "Tragedia en Potosí: Una mujer y 80 ovejas mueren tras ser arrastradas por una riada",
-   "resumen": "Las granizadas provocaron daños en cultivos agrícolas y frutales de Betanzos, Cotagaita y Puna, donde se reportan 253 familias afectadas y 76 hectáreas de pr...",
-   "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/aprehenden-a-tres-personas-vinculadas-al-extranjero-que-asesino-a-un-padre-y-su-hijo-KP25808929",
-   "titulo": "Aprehenden a tres personas vinculadas al extranjero que asesinó a un padre y su hijo",
-   "resumen": "El hecho ocurrió la noche del lunes, cuando un ciudadano extranjero mató a su suegro y cuñado por una presunta deuda de $us 21.000",
-   "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/manchester-city-vuelve-a-tropezar-en-la-premier-league-tras-igualar-con-everton-JP25809213",
-   "titulo": "Manchester City vuelve a tropezar en la Premier League tras igualar con Everton",
-   "resumen": "El Manchester City desaprovechó la oportunidad de presionar al Arsenal en la lucha por la Premier League tras empatar 0-0 este martes en casa de un Everton en apuros, mientras que el Brighton, tercero, también firmó tablas ante el Tottenham (1-1). Así, el Leeds fue el gran beneficiado en este inicio...",
-   "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/brighton-empata-con-tottenham-y-se-rezaga-en-la-pelea-por-la-premier-league-KP25808992",
-   "titulo": "Brighton empata con Tottenham y se rezaga en la pelea por la Premier League",
-   "resumen": "El Brighton dejó escapar este martes la oportunidad de situarse a dos puntos del líder Arsenal al empatar 1-1 en su visita al Tottenham, mientras el Leeds aplastó 5-0 al Hull y escaló hasta la cuarta posición, en la jornada 18 de la Premier League. Omar Marmoush adelantó al Tottenham a los 4 minutos...",
-   "fecha": "2026-12-30T01:06:26.187600+00:00",
-   "medio": "Unitel"
   }
  ]
 }
