@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T11:49:47.971653+00:00",
+ "actualizado": "2026-12-31T12:59:18.136242+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,143 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/a-horas-de-concluir-el-2026-santa-cruz-y-cochabamba-registran-filas-por-gasolina-FL25843363",
+   "titulo": "A horas de concluir el 2026, Santa Cruz y Cochabamba registran filas por gasolina",
+   "resumen": "En la ciudad de Cochabamba se observaron filas de varias cuadras mientras que en Santa Cruz los conductores indicaron que hay estaciones sin disponibilidad d...",
+   "fecha": "2026-12-31T12:59:18.136242+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-promulga-el-presupuesto-general-del-estado-2027-sin-aprobacion-del-legislativo-JL25844195",
+   "titulo": "Rodrigo Paz promulga el Presupuesto General del Estado 2027 sin aprobación del Legislativo",
+   "resumen": "La ley 1819 figura en la Gaceta del Estado desde este 31 de diciembre y precisa un monto consolidado Bs 335.139.831.134. El diputado Carlos Alarcón, recordó ...",
+   "fecha": "2026-12-31T12:59:18.136242+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/abc-reporta-corte-temporal-en-la-nueva-carretera-cochabamba-santa-cruz-por-caida-de-mazamorra-EL25844505",
+   "titulo": "ABC reporta corte temporal en la nueva carretera Cochabamba–Santa Cruz por caída de mazamorra",
+   "resumen": "La caída de mazamorra en el sector del Sillar (Cristal Mayu) interrumpió el paso desde la medianoche. Maquinaria pesada trabaja en el lugar",
+   "fecha": "2026-12-31T12:59:18.136242+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/masiva-afluencia-en-mercados-del-pais-por-compras-de-fin-de-ano-precios-del-cerdo-oscilan-entre-bs-35-y-bs-50-BL25843626",
+   "titulo": "Masiva afluencia en mercados del país por compras de fin de año; precios del cerdo oscilan entre Bs 35 y Bs 50",
+   "resumen": "Pese a las lluvias, la población acude a los centros de abasto en el eje troncal para adquirir los ingredientes de la cena de Año Nuevo",
+   "fecha": "2026-12-31T12:59:18.136242+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/faltan-2-dias-la-primera-precarnavalera-se-disfrutara-este-sabado-IL25844387",
+   "titulo": "¡Faltan 2 días! La primera precarnavalera se disfrutará este sábado",
+   "resumen": "Bajo la temática colonial y un recorrido de 11 cuadras, la primera precarnavalera dará inicio a las actividades del Carnaval cruceño 2027 en el centro de la ...",
+   "fecha": "2026-12-31T12:59:18.136242+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/choque-frontal-entre-una-vagoneta-y-una-cisterna-deja-un-herido-y-danos-materiales-JL25843820",
+   "titulo": "Choque frontal entre una vagoneta y una cisterna deja un herido y daños materiales",
+   "resumen": "El siniestro se suscitó en la carretera a Desaguadero, en circunstancias que aún se desconocen. El motorizado de alto tonelaje se salió de la vía, mientras q...",
+   "fecha": "2026-12-31T12:59:18.136242+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/hallan-marihuana-escondida-dentro-de-un-envase-de-yogurt-que-fue-enviado-al-penal-de-sacaba-con-un-delivery-CL25844457",
+   "titulo": "Hallan marihuana escondida dentro de un envase de yogurt que fue enviado al penal de Sacaba con un delivery",
+   "resumen": "El hallazgo se realizó durante un control rutinario por parte de la Policía. La sustancia estaba hábilmente camuflada dentro de un paquete",
+   "fecha": "2026-12-31T12:59:18.136242+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/dos-ventanas-habilitacion-asi-movera-mercado-pases-bolivia_1798721864",
+   "titulo": "Dos ventanas de habilitación: así se moverá el mercado de pases en Bolivia",
+   "resumen": "La Federación Boliviana de Fútbol (FBF) comunicó oficialmente a los clubes de la División Profesional las fechas de los dos periodos de habilitación y transferencia de futbolistas para 2027.",
+   "fecha": "2026-12-31T12:57:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/samuel-ve-un-auge-exportador-pero-advierte-que-el-problema-ser%C3%A1-la-recesi%C3%B3n-y-deuda-externa",
+   "titulo": "Samuel ve un \"auge exportador\", pero advierte que el problema será la recesión y deuda externa",
+   "resumen": "El empresario y político Samuel Doria Medina destacó el desempeño de las exportaciones bolivianas durante 2026, al que calificó como un \"auge exportador\", pero advirtió que la recesión económica y el crecimiento de la deuda externa se convertirán en los principales problemas del país. En una publicación en sus redes sociales, Doria Medina señaló que Bolivia registró un superávit comercial de 303 millones de dólares en noviembre, pese a que las…",
+   "fecha": "2026-12-31T12:54:50+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/una-joven-desaparecio-su-casa-fue-incendiada-y-su-cuerpo-jamas-se-encontro-su-exnovio-acaba-de-ser-acusado-de-asesinarla-12-anos-despues/",
+   "titulo": "Una joven desapareció, su casa fue incendiada y su cuerpo jamás se encontró: su exnovio acaba de ser acusado de asesinarla 12 años después",
+   "resumen": "Cuatro agencias investigaron durante 11 meses hasta lograr la imputación de Kevin Crozier, quien ya había cumplido condena por el incendio de la vivienda",
+   "fecha": "2026-12-31T12:43:48+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/leandro-paredes-nuevo-rey-america_1798720956",
+   "titulo": "Leandro Paredes es el nuevo 'Rey de América'",
+   "resumen": "El mediocampista de Boca Juniors obtuvo 70 votos de los 250 emitidos por periodistas de 16 países y superó a Gustavo Gómez y José Manuel López. Además, fue incluido en el once ideal de América de la temporada 2026.",
+   "fecha": "2026-12-31T12:42:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/fifa-modifica-reglamento-endurece-normas-contratos_1798720771",
+   "titulo": "FIFA modifica su reglamento y endurece las normas sobre contratos",
+   "resumen": "La nueva normativa contempla prohibiciones de inscripción de jugadores por hasta dos periodos consecutivos para los clubes que induzcan a futbolistas a incumplir sus contratos.",
+   "fecha": "2026-12-31T12:39:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/deporte/la-fbf-fija-el-calendario-2027-y-abre-el-libro-de-pases",
+   "titulo": "La FBF fija el calendario 2027 y abre el libro de pases",
+   "resumen": "La Federación Boliviana de Fútbol (FBF) notificó formalmente a los presidentes de los clubes de la División Profesional los nuevos periodos de habilitación y transferencia de jugadores que regirán durante la temporada 2027. Mediante la Circular DP. No. 88 /2025, fechada el 30 de diciembre en Cochabamba, la entidad matriz estableció además el marco temporal oficial para el desarrollo de las competiciones.",
+   "fecha": "2026-12-31T12:28:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/novedades-regresos-renacimientos-20-series-no-perdernos-2027_1798719434",
+   "titulo": "Novedades, regresos y renacimientos: 20 series para no perdernos en 2027",
+   "resumen": "Para el 2027 se anuncia la segunda temporada de 'Shogun', la quinta de los Bridgerton o la vuelta de 'Girls' diez años después de su sonado final.",
+   "fecha": "2026-12-31T12:17:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/torneo-todos-todos-2026-tuvo-menos-cantidad-goles_1798719041",
+   "titulo": "Torneo todos contra todos 2026 registró menos goles que en 2025",
+   "resumen": "Hay campeonatos con más conquistas en los últimos seis años, por ejemplo la campaña de 2025 pasó la barrera de los 800 tantos",
+   "fecha": "2026-12-31T12:10:52+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/liberan-a-un-hombre-de-indiana-tras-casi-30-anos-preso-por-un-asesinato-en-el-que-se-ocultaron-pruebas/",
+   "titulo": "Liberan a un hombre de Indiana tras casi 30 años preso por un asesinato en el que se ocultaron pruebas",
+   "resumen": "Los abogados de la Universidad de Notre Dame sostienen que las pruebas apuntan a otro hombre, condenado a muerte por un crimen parecido, y la fiscalía puede reabrir el caso",
+   "fecha": "2026-12-31T12:09:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/derrumbe-cristal-mayu-corta-circulacion-carretera-cochabamba-santa-cruz_1798718886",
+   "titulo": "Derrumbe en Cristal Mayu corta la circulación en la carretera Cochabamba-Santa Cruz",
+   "resumen": "La caída de rocas, lodo y troncos interrumpió la circulación en la vía Cochabamba-Santa Cruz. Los pasajeros deben caminar entre el material acumulado para atravesar el sector.",
+   "fecha": "2026-12-31T12:08:06+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-desfile-de-las-rosas-en-california-se-postergo-por-primera-vez-en-su-historia-por-mal-tiempo/",
+   "titulo": "El Desfile de las Rosas en California se postergó por primera vez en su historia por mal tiempo",
+   "resumen": "Una peligrosa tormenta en Pasadena obligó a frenar el evento del 1 de enero; qué fecha analizan los organizadores y qué pasará con el Rose Bowl",
+   "fecha": "2026-12-31T12:06:37+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
+   "titulo": "Trump impuso un arancel del 15% al cobre refinado y el precio del metal se disparó en el mundo",
+   "resumen": "La medida rige desde el 1 de enero y se duplicará dentro de un año. Washington busca reducir su dependencia del suministro externo y fortalecer su industria de refinación. La noticia sorprendió a los inversionistas en la última jornada bursátil del año",
+   "fecha": "2026-12-31T11:59:26+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/cae-mazamorra-sobre-la-ruta-nueva-cochabamba-santa-cruz-y-afecta-la-circulacion-de-vehiculos-ML25843294",
    "titulo": "Cae mazamorra sobre la ruta nueva Cochabamba - Santa Cruz y afecta la circulación de vehículos",
@@ -34,6 +167,20 @@
    "resumen": "El barril West Texas Intermediate, para entrega en febrero, se encarecía más del 5,7% hasta superar los 80 dólares.",
    "fecha": "2026-12-31T11:49:47.971653+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-promulga-pge-2027-aprobacion-legislativa-presupuesto-asciende-bs-335-139-millones_1798717434",
+   "titulo": "Paz promulga el PGE 2027 sin aprobación legislativa; el presupuesto asciende a Bs 335.139 millones",
+   "resumen": "La Ley 1819 fue publicada el 31 de diciembre, pese a que la Asamblea Legislativa devolvió el proyecto a comisión y no concluyó su tratamiento. Educación y Defensa registran reducciones en sus presupuestos ministeriales, mientras que Gobierno y Salud presentan incrementos.",
+   "fecha": "2026-12-31T11:43:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/funciona-quimica-da-color-fuegos-artificiales_1798716681",
+   "titulo": "Cómo funciona la química que da color a los fuegos artificiales",
+   "resumen": "Esos colores y formas espectaculares se crean mediante reacciones cuidadosamente controladas, en las que diferentes sustancias químicas producen distintos efectos en el cielo.",
+   "fecha": "2026-12-31T11:31:21+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-firmo-la-ley-que-prohibe-los-autos-chinos-en-estados-unidos-por-al-menos-15-anos/",
@@ -173,6 +320,13 @@
    "titulo": "Antes de despedir el 2026, el diésel baja y llega a Bs 16,89 el litro",
    "resumen": "El precio de este combustible alcanzó su cotización más baja desde la implementación del mecanismo dinámico.",
    "fecha": "2026-12-31T10:27:58+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/aprendi-emocion-incomprendida-analizar-26-000-cosas-arrepienten-personas_1798712793",
+   "titulo": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
+   "resumen": "El arrepentimiento se percibe como \"una toxina en el torrente sanguíneo de la felicidad\", cuando en realidad, indica, es valioso: \"Esclarece. Enseña. Bien hecho, no tiene por qué hundirnos, sino que nos eleva\".",
+   "fecha": "2026-12-31T10:26:33+00:00",
    "medio": "El Deber"
   },
   {
@@ -3359,160 +3513,6 @@
    "resumen": "El presidente de la CEPB sostuvo que este año fue difícil para las empresas porque soportaron restricciones en los costos, incertidumbre, dificultades para acceder a divisar, presión impositiva, desabastecimiento y amenazas en las actividades económicas",
    "fecha": "2026-12-29T21:50:49+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/ee-uu-revoca-ciudadania-exembajador-manuel-rocha-condenado-espiar-cuba_1798580974",
-   "titulo": "EE.UU. revoca la ciudadanía al exembajador Manuel Rocha, condenado por espiar para Cuba",
-   "resumen": "La Corte del Distrito Sur de Florida dictó el lunes la sentencia, aceptada por Rocha, que anula la naturalización que obtuvo en 1978, cinco años después de que, según el DOJ, comenzara a espiar para el Gobierno cubano",
-   "fecha": "2026-12-29T21:49:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/expertos-concluyen-ataque-ee-uu-cuba-ilegal-derecho-internacional_1798580936",
-   "titulo": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-   "resumen": "El secretario general de la ONU, António Guterres, dijo este martes que el ataque de EE.UU. a Cuba violó el derecho internacional",
-   "fecha": "2026-12-29T21:48:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/ano-nuevo-amarillo-dorado-imponen-yesquera_1798580936",
-   "titulo": "En Año Nuevo, el amarillo y dorado se imponen contra la ‘yesquera’",
-   "resumen": "Los sombreros, vinchas y otros cotillones forman parte casi obligatoria de las fiestas para recibir con las mejores vibras el año venidero. Hay una variedad de ofertas y novedades, como las corbatas con dólares",
-   "fecha": "2026-12-29T21:48:56+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/gobernacion-crucena-desvincula-a-personal-de-salud-que-no-presto-atencion-al-suboficial-mayberg-mora-IP25806583",
-   "titulo": "Gobernación cruceña desvincula a personal de salud que no prestó atención al suboficial Mayberg Mora",
-   "resumen": "“Todos los que actuaron con indolencia se van. Estamos empezando inmediatamente el proceso de desvinculación, sin excepciones, sin padrinos y sin excusas.”, ...",
-   "fecha": "2026-12-29T21:48:17.100909+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/carreteras-gobierno-instruye-desplazar-equipos-a-zonas-criticas-y-asigna-bs-75-millones-para-mantenimiento-FP25805264",
-   "titulo": "Carreteras: Gobierno instruye desplazar equipos a zonas críticas y asigna Bs 75 millones para mantenimiento",
-   "resumen": "“Tenemos puntos críticos porque hay una inestabilidad”, sostuvo el ministro Mauricio Zamora, en medio de la emergencia por la afectación de las lluvias",
-   "fecha": "2026-12-29T21:48:17.100909+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/esposas-de-policias-piden-destituir-a-personal-de-salud-que-presuntamente-no-atendio-al-suboficial-mora-EP25806046",
-   "titulo": "Esposas de policías piden destituir a personal de salud que presuntamente no atendió al suboficial Mora",
-   "resumen": "“No es la primera que los médicos no atienden a nuestros policías cuando han sido baleados,”, sostuvo una dirigente al denunciar que no hubo atención oportun...",
-   "fecha": "2026-12-29T21:48:17.100909+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/un-bebe-y-tres-ninos-estan-entre-los-10-heridos-del-accidente-en-la-ruta-a-los-yungas-dos-estan-en-terapia-intensiva-HP25803488",
-   "titulo": "Un bebé y tres niños están entre los 10 heridos del accidente en la ruta a los Yungas; dos están en terapia intensiva",
-   "resumen": "Un bebé de siete meses presenta lesiones en la cabeza y será sometido a una cirugía, mientras que otros dos pacientes permanecen en terapia intensiva",
-   "fecha": "2026-12-29T21:48:17.100909+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/ypfb-y-anh-realizan-controles-en-surtidores-ante-filas-por-gasolina-en-la-paz-y-el-alto-EP25805616",
-   "titulo": "YPFB y ANH realizan controles en surtidores ante filas por gasolina en La Paz y El Alto",
-   "resumen": "Las autoridades aseguraron que existen volúmenes suficientes de gasolina para garantizar el abastecimiento hasta fin de año. El Gobierno lo atribuye a la esp...",
-   "fecha": "2026-12-29T21:48:17.100909+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/condenan-a-10-anos-de-prision-a-instigador-de-amenazas-para-angel-di-maria-AP25806237",
-   "titulo": "Condenan a 10 años de prisión a instigador de amenazas para Ángel Di María",
-   "resumen": "La justicia argentina condenó a 10 años de prisión a un exjefe de la barra del club Newell’s Old Boys como instigador de dos atentados contra la familia del futbolista Ángel Di María en 2024. Alejandro ‘Rengo’ Ficcadenti fue condenado el lunes por hechos que ocurrieron mientras Di María negociaba co...",
-   "fecha": "2026-12-29T21:48:17.100909+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/real-madrid-cede-al-joven-volante-thiago-pitarch-al-racing-de-santander-GP25805829",
-   "titulo": "Real Madrid cede al joven volante Thiago Pitarch al Racing de Santander",
-   "resumen": "El jugador español del Real Madrid, Thiago Pitarch, jugará lo que resta de temporada en el Racing de Santander en calidad de cedido, anunciaron este martes ambos clubes de LaLiga española. Pitarch, de 19 años, suma 19 partidos oficiales con el conjunto merengue. Irrumpió en el conjunto merengue en l...",
-   "fecha": "2026-12-29T21:48:17.100909+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/nino-11-anos-elegido-lider-budista-mongolia-provoca-ira-china_1798580674",
-   "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-   "resumen": "Un niño de 11 años nacido en Estados Unidos se ha convertido en el líder budista de mayor rango en Mongolia tras una ceremonia celebrada en un monasterio de la capital, Ulán Bator",
-   "fecha": "2026-12-29T21:44:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/bolivia-nuevo-mundo_1798580651",
-   "titulo": "Bolivia en el nuevo mundo",
-   "resumen": "",
-   "fecha": "2026-12-29T21:44:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/dos-tipos-corrupcion-legado-funesto_1798580507",
-   "titulo": "Dos tipos de corrupción y un legado funesto más del MAS",
-   "resumen": "",
-   "fecha": "2026-12-29T21:41:47+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-2026-despedira-lluvia-2027-iniciara-temperaturas-agradables_1798580451",
-   "titulo": "Santa Cruz: el 2026 se despedirá con lluvia, pero el 2027 iniciará con temperaturas agradables",
-   "resumen": "Se descartan lluvias intensas en el municipio de Camiri, pero sí en Cabezas",
-   "fecha": "2026-12-29T21:40:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/yapacani-entregan-ocho-toneladas-alimentos-familias-indigenas-afectadas-lluvias_1798580386",
-   "titulo": "Yapacaní: entregan ocho toneladas de alimentos para familias indígenas afectadas por las lluvias",
-   "resumen": "Son 557 familias de 14 comunidades indígenas las que recibieron paquetes de alimentos. El alcalde de Yapacaní anunció la adquisición de una embarcación para facilitar el desplazamiento de los habitantes de estas que utilizan el río Ichilo como vía de comunicación",
-   "fecha": "2026-12-29T21:39:46+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/venezuela/2026/12/29/cayo-en-miami-un-empresario-ligado-al-regimen-de-maduro-acusado-de-lavar-dinero-con-contratos-de-alimentos-y-petroleo/",
-   "titulo": "Cayó en Miami un empresario ligado al régimen de Maduro acusado de lavar dinero con contratos de alimentos y petróleo",
-   "resumen": "El Departamento de Justicia de Estados Unidos sostiene que Walid Badih El Hage participó en una maniobra para obtener beneficios ilícitos a través de un programa estatal venezolano destinado a alimentar a los sectores más vulnerables",
-   "fecha": "2026-12-29T21:38:36+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/boa-reprograma-vuelos-miami-posterga-conexion-madrid_1798580152",
-   "titulo": "BoA reprograma vuelos desde Miami y posterga conexión con Madrid",
-   "resumen": "La demora del servicio Miami-Santa Cruz obligó a trasladar hasta el miércoles la salida del vuelo hacia la capital española. La aerolínea advierte posibles cambios en otras conexiones",
-   "fecha": "2026-12-29T21:35:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/chile-encuentran-m%C3%A1s-de-200-kilos-de-coca%C3%ADna-en-cami%C3%B3n-con-placa-boliviana",
-   "titulo": "Chile: Encuentran más de 200 kilos de cocaína en camión con placa boliviana",
-   "resumen": "Funcionarios de Aduanas de Chile incautaron 219 kilos y 100 gramos de cocaína, entre clorhidrato y pasta base, ocultos en la estructura de un camión con matrícula boliviana que circulaba en la región de Tarapacá. El hallazgo se produjo durante un operativo de fiscalización realizado mediante un escáner de la Aduana de Iquique. El vehículo, que viajaba vacío con destino a Antofagasta, fue seleccionado para una inspección en función de los…",
-   "fecha": "2026-12-29T21:23:44+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/ald-buscan-reconocer-dos-hermanos-logros-internacionales-robotica_1798579383",
-   "titulo": "ALD: buscan reconocer a dos hermanos por sus logros internacionales en robótica",
-   "resumen": "El secretario general de la Asamblea Legislativa Departamental de Santa Cruz, Luis Alberto Ruiz, destacó los logros de ambos estudiantes y consideró que las instituciones deben dar mayor visibilidad a los jóvenes que ponen en alto el nombre del país",
-   "fecha": "2026-12-29T21:23:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/verstappen-elegido-mejor-piloto-formula-1-sexto-ano-consecutivo_1798579368",
-   "titulo": "Verstappen, elegido el mejor piloto de la Fórmula 1 por sexto año consecutivo",
-   "resumen": "El neerlandés de Red Bull lideró la votación de los jefes de equipo de la categoría, por delante del campeón mundial Kimi Antonelli y del británico Lando Norris.",
-   "fecha": "2026-12-29T21:22:51+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/29/cinco-muertos-y-mas-de-medio-millon-sin-luz-deja-una-tormenta-invernal-en-el-noreste-de-estados-unidos/",
-   "titulo": "Cinco muertos y más de medio millón sin luz deja una tormenta invernal en el noreste de Estados Unidos",
-   "resumen": "Árboles caídos y accidentes en Virginia y Nueva York cobraron al menos cinco vidas, mientras California se alista para una semana de lluvias extremas con riesgo de inundaciones mortales en Año Nuevo",
-   "fecha": "2026-12-29T21:22:06+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261229/solo-colombia-argentina-aprueban-onu-ataque-eeuu-cuba",
-   "titulo": "Solo Colombia y Argentina aprueban en la ONU el ataque de EEUU a Cuba",
-   "resumen": "EEUU fue blanco de duras críticas este martes en una reunión de urgencia del Consejo de Seguridad de la ONU, dominada por las condenas de Rusia y China por el ataque contra Cuba. Aunque la sesión concluyó sin la votación de una resolución, la mayoría de países rechazó también el ataque. La reunión en Nueva York fue convocada justamente por Moscú y Pekín un día después de que Washington atacara instalaciones en el puerto de La Habana, la primera…",
-   "fecha": "2026-12-29T21:19:29+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
