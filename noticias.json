@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T22:42:45.382992+00:00",
+ "actualizado": "2027-01-01T23:40:29.599383+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-e-israel-lanzan-nueva-ronda-de-ataques-contra-iran-segun-medios-norteamericanos-KJ25866480",
+   "titulo": "EEUU e Israel lanzan nueva ronda de ataques contra Irán, según medios norteamericanos",
+   "resumen": "Tras reportarse explosiones en ciudades de Irán, medios norteamericanos reportaron que se trata de ataques coordinados entre EEUU e Israel",
+   "fecha": "2027-01-01T23:40:29.599383+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/insolito/imagenes-fuertes-tres-hombres-mueren-por-la-explosion-de-pirotecnia-con-la-que-celebraban-ano-nuevo-BJ25865712",
+   "titulo": "Imágenes fuertes: Tres hombres mueren por la explosión de pirotecnia con la que celebraban Año Nuevo",
+   "resumen": "Las tres víctimas pertenecen a una misma familia. Testigos señalaron que la explosión fue tan fuerte que hizo temblar la zona",
+   "fecha": "2027-01-01T23:40:29.599383+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/panama-decomisa-1-600-kilos-marihuana-operacion-litoral-pacifico_1798846137",
+   "titulo": "Panamá decomisa más 1.600 kilos de marihuana en una operación en su litoral del Pacífico",
+   "resumen": "Agentes del Servicio Nacional de Fronteras (Senafront), apoyados por el Servicio Nacional Aeronaval (Senan), interceptaron una embarcación en el sector Playa Muerta de la provincia de Darién, fronteriza con Colombia, en la que hallaron 42 bultos con un total de 1.670 paquetes de marihuana",
+   "fecha": "2027-01-01T23:28:57+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/alcaldesa-electa-peru-muere-horas-antes-asumir-cargo_1798845948",
+   "titulo": "Una alcaldesa electa en Perú muere horas antes de asumir el cargo",
+   "resumen": "Nancy Rojas, de 58 años, había ganado el pasado 4 de octubre las elecciones municipales para la alcaldía de Sumbilca, distrito de la provincia de Huaral, situada en el norte de la región de Lima, donde también se encuentra la capital del país andino",
+   "fecha": "2027-01-01T23:25:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/suenan-alarmas-todo-israel-prevencion-ataque-israeli_1798845776",
+   "titulo": "Suenan las alarmas en todo Israel en prevención de un ataque israelí",
+   "resumen": "Las alarmas antiaéreas sonaron en todo Israel rozando la una de la madrugada hora local \"para preparar a la población ante la posibilidad de que se lancen misiles hacia el Estado de Israel\", informó el Ejército israelí en un comunicado",
+   "fecha": "2027-01-01T23:22:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/cuba/2027/01/01/estados-unidos-extiende-hasta-el-3-de-enero-las-restricciones-aereas-sobre-el-oriente-de-cuba/",
+   "titulo": "Estados Unidos extiende hasta el 3 de enero las restricciones aéreas sobre el oriente de Cuba",
+   "resumen": "La disposición de la Administración Federal de Aviación, motivada por riesgos vinculados a la actividad militar, abarca el aeropuerto Antonio Maceo de Santiago y excluye el José Martí de La Habana",
+   "fecha": "2027-01-01T22:57:25+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/tres-integrantes-de-sabor-cumbiero-estan-internados-en-un-hospital-con-lesiones-en-el-craneo-y-rostro-JJ25863138",
    "titulo": "Tres integrantes de Sabor Cumbiero están internados en un hospital con lesiones en el cráneo y rostro",
@@ -69,6 +111,13 @@
    "resumen": "En el cierre de las celebraciones de fin de año, el Club The Strongest oficializó dos contrataciones de jerarquía para su plantilla profesional: el retorno del guardameta internacional Guillermo \"Billy\" Viscarra y el fichaje del mediocampista Moisés Villarroel. Ambos futbolistas se integrarán de inmediato a la concentración gualdinegra de cara a los torneos de la División Profesional y la fase preliminar de la Copa Libertadores 2027.",
    "fecha": "2027-01-01T22:21:29+00:00",
    "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/espriella-redobla-ofensiva-grupos-armados-colombia-operativo-deja-menos-29-muertos_1798841976",
+   "titulo": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 29 muertos",
+   "resumen": "Un operativo del ejército de Colombia en la madrugada del 1 de enero dejó al menos 29 personas muertas, todos presuntos miembros de la organización armada conocida como Conquistadores de la Sierra Nevada, según dijo el presidente Abelardo de la Espriella en su cuenta de X.",
+   "fecha": "2027-01-01T22:19:36+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/pais/paz-embarrancamiento-vehiculo-viajaba-grupo-musical-deja-menos-10-fallecidos_1798841359",
@@ -624,6 +673,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://eldeber.com.bo/bbc/escena-oscura-violenta-cuadro-1927-presagio-caida-alemania-surgimiento-nazismo_1798817344",
+   "titulo": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
+   "resumen": "El cuadro Variété (\"Show de variedades\"), pintado en 1927 por el artista alemán Max Beckman, muestra una función de cabaret vuelta patas arriba. Un hombre en un abrigo militar rojo yace de espaldas en el piso",
+   "fecha": "2027-01-01T15:29:04+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/pais/muertos-heridos-gravedad-vehiculo-grupo-musical-cae-barranco-paz_1798817305",
    "titulo": "Muertos y heridos de gravedad: vehículo de grupo musical cae a un barranco en La Paz",
    "resumen": "El fin de año moviliza a grupos musicales por distintas regiones del país para animar fiestas y celebraciones. En ese contexto, la agrupación Sabor Cumbiero se trasladaba a Consata cuando ocurrió el accidente",
@@ -754,6 +810,13 @@
    "titulo": "Patrulla policial choca a taxista y vecinos denuncian que hicieron escapar al conductor",
    "resumen": "El accidente ocurrió en las primeras horas de la mañana del 1 de enero, en la avenida Cumavi y séptimo anillo, y desató la indignación de vecinos, que acusan a los uniformados de actuar en estado de ebriedad",
    "fecha": "2027-01-01T14:28:00+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/cientificos-estan-cambiando-nuestra-forma-medir-tiempo-implicaciones-tiene-vida-cotidiana_1798812998",
+   "titulo": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
+   "resumen": "La forma en que los humanos medimos el tiempo y entendemos lo que significa un segundo está a punto de cambiar",
+   "fecha": "2027-01-01T14:16:38+00:00",
    "medio": "El Deber"
   },
   {
@@ -3450,69 +3513,6 @@
    "resumen": "La Fiscalía reportó 7.300 casos de estafas digitales durante el 2026, con mayor incidencia en Santa Cruz, La Paz y Cochabamba. La ASFI anuncia acciones ante ...",
    "fecha": "2026-12-31T02:03:45.913831+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/citan-a-laura-rojas-a-declarar-como-testigo-este-jueves-en-el-caso-mariaca-segun-abogado-LM25837590",
-   "titulo": "Citan a Laura Rojas a declarar como testigo este jueves en el caso Mariaca, según abogado",
-   "resumen": "“Hay un temor enorme en Laura, en la familia, porque la última vez que fue citada fue también de testigo y terminó aprehendida”, indicó la defensa de Rojas",
-   "fecha": "2026-12-31T02:03:45.913831+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/santa-cruz-surtidores-dispondran-3-millones-de-litros-de-gasolina-para-este-jueves-LM25835790",
-   "titulo": "Santa Cruz: Surtidores dispondrán 3 millones de litros de gasolina para este jueves",
-   "resumen": "Desde Asosur garantizan el abastecimiento de gasolina, sobre todo para este jueves, viernes, además del fin de semana",
-   "fecha": "2026-12-31T02:03:45.913831+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/opinion/bolivia-2026-entre-la-terapia-intensiva-y-el-espejismo-de-la-recuperacion-JF25752568",
-   "titulo": "Bolivia 2026: Entre la terapia intensiva y el espejismo de la recuperación",
-   "resumen": "Mucha patria en los discursos, poca economía en los resultados",
-   "fecha": "2026-12-31T02:03:45.913831+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261230/miedo-zozobra-tipuani-azote-riadas",
-   "titulo": "Miedo y zozobra en Tipuani por el azote de las riadas",
-   "resumen": "El miedo a una nueva inundación mantiene en constante alerta a las familias de la comunidad de La Rinconada, en el municipio de Tipuani, a menos de 300 kilómetros por carretera al norte de la sede de gobierno, donde el desborde del río dejó viviendas inundadas y pertenencias cubiertas de lodo. Un equipo de Notivisión llegó hasta esta población y evidenció la magnitud de los daños ocasionados por la fuerza del agua, que en cuestión de minutos…",
-   "fecha": "2026-12-31T02:03:06+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/costa-rica/2026/12/31/banda-cedes-don-bosco-de-costa-rica-brilla-en-estados-unidos-y-se-prepara-para-el-desfile-de-las-rosas/",
-   "titulo": "Banda CEDES Don Bosco de Costa Rica brilla en Estados Unidos y se prepara para el Desfile de las Rosas",
-   "resumen": "La agrupación conquistó al público de Disneyland y se convertirá en la primera banda colegial costarricense en participar en el tradicional evento de Año Nuevo en California.",
-   "fecha": "2026-12-31T01:59:50+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/caso-maderas-forestales-perdieron-us-30-millones-piden-ayuda-gobierno-reactivar-mercado_1798681383",
-   "titulo": "Caso maderas: forestales perdieron $us 30 millones y piden ayuda al Gobierno para reactivar el mercado",
-   "resumen": "El sector señaló que a causa de esta negligencia el sector perdió el mercado internacional que tenía, pues de 33 países a los que exportaba, ahora solo llega a diez",
-   "fecha": "2026-12-31T01:43:03+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/veltze-cuestiona-que-bolivia-haya-enfilado-ayer-putin-hoy-trump-pide-volver-alineamiento/202612302136031001271.html",
-   "titulo": "Veltzé cuestiona que Bolivia se haya enfilado ayer con Putin y hoy con Trump; pide volver al no alineamiento",
-   "resumen": "El expresidente plantea que Bolivia mantenga una posición propia frente a las potencias mundiales y priorice el multilateralismo y el respeto al derecho internacional.",
-   "fecha": "2026-12-31T01:36:03+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/relatoria-cidh-escuchara-prensa-boliviana-fallo-judicial-tres-medios/202612302128031001270.html",
-   "titulo": "Relatoría de la CIDH escuchará a la prensa boliviana por fallo judicial contra tres medios",
-   "resumen": "La reunión virtual está prevista para el 5 de enero. Representantes de la Asociación Nacional de Periodistas de Bolivia y de los medios afectados presentarán documentación sobre el fallo judicial que ordenó rectificar publicaciones de ANF, Brújula Digital y Correo del Sur.",
-   "fecha": "2026-12-31T01:28:03+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/fallece-armando-mariaca-valdez-fundador-anp-referente-periodismo-boliviano_1798680250",
-   "titulo": "Fallece Armando Mariaca Valdez, fundador de la ANP y referente del periodismo boliviano",
-   "resumen": "A lo largo de su trayectoria, Mariaca escribió durante 15 años para El Diario y colaboró con otros medios impresos como La Patria, La Razón y Última Hora",
-   "fecha": "2026-12-31T01:24:17+00:00",
-   "medio": "El Deber"
   }
  ]
 }
