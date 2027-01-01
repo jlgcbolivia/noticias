@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T09:54:56.273305+00:00",
+ "actualizado": "2027-01-01T10:53:32.657441+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,34 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/sobornos-en-efectivo-y-etiquetas-despegadas-con-secador-de-pelo-asi-desviaban-chips-de-nvidia-a-china-por-usd-2500-millones/",
+   "titulo": "Sobornos en efectivo y etiquetas despegadas con secador de pelo: así desviaban chips de Nvidia a China por USD 2.500 millones",
+   "resumen": "Una demanda contra Super Micro Computer revela cómo burlaban los controles de exportación sobre inteligencia artificial. Testimonios anónimos comprometen a ejecutivos en un escándalo que ya escaló al plano penal",
+   "fecha": "2027-01-01T10:48:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/la-reaccion-de-beijing-ante-la-prohibicion-estadounidense-de-vender-autos-chinos-amenazas-pero-ninguna-medida-concreta/",
+   "titulo": "La reacción de Beijing ante la prohibición estadounidense de vender autos chinos: amenazas, pero ninguna medida concreta",
+   "resumen": "El Ministerio de Comercio prometió represalias “contundentes” aunque no precisó cuáles serán. Donald Trump firmó la ley que veta los vehículos del gigante asiático hasta 2042",
+   "fecha": "2027-01-01T10:44:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/donald-trump-afirmo-que-no-hay-nada-inminente-sobre-ataques-contra-iran-pero-lo-acuso-de-portarse-mal/",
+   "titulo": "Donald Trump afirmó que “no hay nada inminente” sobre ataques contra Irán, pero lo acusó de “portarse mal”",
+   "resumen": "El mandatario norteamericano hizo las declaraciones en medio de reportes que lo señalan evaluando una nueva ofensiva militar contra Teherán",
+   "fecha": "2027-01-01T10:28:26+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/arrestan-en-miami-a-un-venezolano-acusado-de-falsificar-firmas-para-liberar-a-inmigrantes-que-esperaban-ser-deportados/",
+   "titulo": "Arrestan en Miami a un venezolano acusado de falsificar firmas para liberar a inmigrantes que esperaban ser deportados",
+   "resumen": "Un ciudadano venezolano enfrenta cargos federales por una operación que llegó a múltiples tribunales del país. Las autoridades abrieron además una causa civil para frenar su actividad de forma definitiva",
+   "fecha": "2027-01-01T10:09:27+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/01/trump-dijo-que-espera-que-la-familia-castro-abandone-cuba-y-advirtio-que-todas-las-opciones-estan-abiertas/",
    "titulo": "Trump dijo que espera que la familia Castro abandone Cuba y advirtió que “todas las opciones están abiertas”",
@@ -400,6 +428,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/sociales/nathalia-vaquero-vuela-alto-calendario-deber_1798756232",
+   "titulo": "Nathalia Vaquero vuela alto en el calendario EL DEBER",
+   "resumen": "La protagonista del calendario 2027 cuenta cómo se animó a mostrar su faceta más atrevida y recuerda el paseo en avioneta que cerró la jornada",
+   "fecha": "2026-12-31T22:30:32+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.opinion.com.bo/policial/pareja-muere-acribillada-entre-rios/202612311829401001315.html",
    "titulo": "Una pareja muere acribillada en Entre Ríos",
    "resumen": "El doble crimen se registró durante el último día de 2026 en el municipio del Trópico de Cochabamba. Las víctimas, un hombre y una mujer de entre 25 y 30 años, fueron atacadas a tiros por dos personas que se desplazaban en una motocicleta.",
@@ -428,10 +463,24 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/habana-habla-clave-ataque-eeuu-miedo-regimen_1798755808",
+   "titulo": "En La Habana se habla en clave del ataque de EEUU por miedo al régimen",
+   "resumen": "Tras el bombardeo, la periodista cubana Yoani Sánchez relató cómo sus vecinos salían a buscar comida y volvían de inmediato a sus casas. Denunció que la policía política vigiló su edificio. Cuando pudo salir, la palabra que más escuchó fue “cambio”",
+   "fecha": "2026-12-31T22:23:28+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/santa-cruz/jp-velasco-mensaje-fin-ano-sueno-santa-cruz-nazca-nueva-forma-hacer-politica_1798755317",
    "titulo": "JP Velasco en su mensaje de fin de año: “Sueño con que desde Santa Cruz nazca una nueva forma de hacer política”",
    "resumen": "El gobernador cruceño hizo un balance positivo de su gestión, en medio de días buenos pero también difíciles. Aseguró que aún queda mucho por hacer por Santa Cruz y pidió a sus críticos dejar atrás las diferencias",
    "fecha": "2026-12-31T22:15:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/enologo-lionel-messi-quiere-contribuir-vitivinicultura-tarija_1798755291",
+   "titulo": "Enólogo de Lionel Messi quiere contribuir a la vitivinicultura de Tarija",
+   "resumen": "Silvio Alberto es el creador del vino que es marca del astro del fútbol mundial. Estuvo catalogado entre los 100 mejores enólogos del mundo en 2025 y ahora pretende impulsar la carrera con una universidad del sur de nuestro país",
+   "fecha": "2026-12-31T22:14:51+00:00",
    "medio": "El Deber"
   },
   {
@@ -440,6 +489,13 @@
    "resumen": "El planeta cambia el calendario y celebra la fecha con pirotecnia, música y tradiciones desde el extremo oriental del archipiélago de Kiribati hasta Alaska y Hawaii, en el occidente de Estados Unidos",
    "fecha": "2026-12-31T22:13:03+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/entidades-financieras-apalancan-agropecuaria-region-chiquitana_1798754936",
+   "titulo": "Entidades financieras apalancan la agropecuaria en la región chiquitana",
+   "resumen": "Los bancos, las cooperativas de ahorro y crédito, y los fondos de desarrollo, atienden las vocaciones productivas de trabajadores y propietarios de campos ubicados en la provincia Velasco, la subregión ganadera de la Chiquitania Norte",
+   "fecha": "2026-12-31T22:08:56+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/deportes/blooming-oficializa-gaston-rodriguez-renueva-gustavo-almada_1798754754",
@@ -456,11 +512,25 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://eldeber.com.bo/pais/rivales-politicos-unen-desear-bolivia-recupere-ilusion-2027_1798754546",
+   "titulo": "Rivales políticos se unen para desear que Bolivia recupere la ilusión en 2027",
+   "resumen": "Diputados y senadores de distintas fuerzas políticas comparten sus aspiraciones. Aunque difieren en sus propuestas, coinciden en reclamar más oportunidades, afianzar la confiabilidad de las instituciones y mejorar las condiciones de vida",
+   "fecha": "2026-12-31T22:02:26+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/mas-de-100000-jovenes-inmigrantes-podrian-ver-en-riesgo-su-camino-a-la-green-card-por-un-cambio-de-uscis/",
    "titulo": "Más de 100.000 jóvenes inmigrantes podrían ver en riesgo su camino a la green card por un cambio de USCIS",
    "resumen": "Medidas federales habilitan controles adicionales sobre solicitudes vinculadas con menores víctimas por maltrato familiar; entidad jurídica reclama suspenderlas mediante demandas judiciales locales urgentes para protección",
    "fecha": "2026-12-31T21:59:08+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ano-nuevo-llega-buenos-deseos-metas-alcanzar_1798754254",
+   "titulo": "El Año Nuevo llega con buenos deseos y metas por alcanzar",
+   "resumen": "Las familias recibieron el 2027 con la ilusión de que este nuevo año traiga unión, bienestar y mejores oportunidades para todos. También es una etapa para reorganizar planes y establecer nuevos propósitos que permitan alcanzar metas y hacer realidad los sueños pendientes",
+   "fecha": "2026-12-31T21:57:34+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/trump-dice-ee-uu-esta-trabajando-sacar-estadounidenses-cuba_1798753875",
@@ -3443,76 +3513,6 @@
    "resumen": "Más de 20 toneladas de productos cosméticos y de cuidado personal de contrabando, valorados en más de Bs 13 millones, fueron destruidas e incineradas por personal de la Aduana Nacional en La Paz. El administrador de la Aduana Interior La Paz,...",
    "fecha": "2026-12-30T19:18:15+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/declaracion-de-impuestos-2027-cuanto-pueden-recibir-las-familias-de-nueva-york-por-el-credito-al-trabajo-y-el-credito-por-hijos/",
-   "titulo": "Declaración de impuestos 2027: cuánto pueden recibir las familias de Nueva York por el crédito al trabajo y el crédito por hijos",
-   "resumen": "Montos federales, estatales, municipales vigentes detallan requisitos, límites económicos, beneficios reembolsables disponibles durante próxima temporada tributaria para hogares elegibles residentes en cinco distritos neoyorquinos según situación individual",
-   "fecha": "2026-12-30T19:17:44+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/drones-helicopteros-y-miles-de-agentes-el-operativo-de-nueva-york-para-ano-nuevo-en-times-square/",
-   "titulo": "Drones, helicópteros y miles de agentes: el operativo de Nueva York para Año Nuevo en Times Square",
-   "resumen": "Las autoridades esperan a cerca de un millón de asistentes y anunciaron cierres viales, controles de acceso y restricciones para quienes acudan a la celebración del 31 de diciembre",
-   "fecha": "2026-12-30T19:05:06+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/que-pasa-si-renuncias-a-la-green-card-en-eeuu-el-tramite-los-requisitos-y-sus-consecuencias/",
-   "titulo": "Qué pasa si renuncias a la Green Card en EEUU: el trámite, los requisitos y sus consecuencias",
-   "resumen": "El USCIS cuenta con un documento específico para registrar esta decisión, cuya firma también implica renunciar a determinados derechos ante un juez de inmigración",
-   "fecha": "2026-12-30T18:58:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/cainco-la-gente-hizo-su-parte-en-2026-en-2027-le-toca-demostrarlo-al-estado-GN25820897",
-   "titulo": "Cainco: “La gente hizo su parte en 2026, en 2027 le toca demostrarlo al Estado”",
-   "resumen": "Jean Pierre Antelo, presidente de Cainco, hizo un recuento sobre los hitos que se dieron en el año que cierra y planteó los desafíos que se vienen en 2027",
-   "fecha": "2026-12-30T18:57:01.876881+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/dijo-que-la-dejaria-por-una-hora-y-no-volvio-abandonan-a-una-nina-en-una-tienda-ON25821528",
-   "titulo": "“Dijo que la dejaría por una hora y no volvió”: Abandonan a una niña en una tienda",
-   "resumen": "La propietaria de una tienda, ubicada en la Villa Primero de Mayo, denunció que una niña fue abandonada por un hombre, que aseguró que volvería. La menor de ...",
-   "fecha": "2026-12-30T18:57:01.876881+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/policia-que-murio-baleado-es-velado-con-honores-por-sus-familiares-y-camaradas-CN25820662",
-   "titulo": "Policía que murió baleado es velado con honores por sus familiares y camaradas",
-   "resumen": "Familiares y allegados participan del velorio del suboficial Mayberg Gustavo Mora Navarro",
-   "fecha": "2026-12-30T18:57:01.876881+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/planifico-triple-asesinato-plan-3-000-santa-cruz-fiscalia-da-detalles_1798656233",
-   "titulo": "¿Cómo se planificó el doble asesinato del Plan 3.000 de Santa Cruz? Fiscalía da detalles",
-   "resumen": "El Ministerio Público reconstruyó la secuencia del doble asesinato de un padre y su hijo, la posterior fuga del principal acusado y el operativo policial en el que murió un uniformado y el colombiano, autor del doble crimen. Cuatro personas fueron aprehendidas por su presunta colaboración con el ciudadano colombiano.",
-   "fecha": "2026-12-30T18:43:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261230/paz-invita-paises-del-escudo-americas-invertir-bolivia-plantea-capitalismo",
-   "titulo": "Paz invita a países del Escudo de las Américas a invertir en Bolivia y plantea el “capitalismo para todos”",
-   "resumen": "El presidente Rodrigo Paz invitó este martes a los países que conforman el Escudo de las Américas a invertir en Bolivia y afirmó que el país busca avanzar hacia el crecimiento económico bajo el lema “capitalismo para todos”. “Se están desarrollando nuevas leyes, nuevas regulaciones para dar la bienvenida a nuevos socios en Bolivia, no sólo Estados Unidos, no sólo a ustedes, sino a los participantes en el Escudo (de las Américas).",
-   "fecha": "2026-12-30T18:42:46+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261230/bcb-fortalece-reservas-internacionales-us-2529-millones-preve-inflacion",
-   "titulo": "BCB fortalece las reservas internacionales hasta $us 2.529 millones y prevé inflación de un dígito para cerrar 2026",
-   "resumen": "Bolivia cerrará 2026 con una inflación inferior al 10%, cercana al 9%, y con Reservas Internacionales Netas (RIN) proyectadas en $us 2.529 millones, informó este miércoles el presidente a.i. del Banco Central de Bolivia (BCB), David Espinoza. “La inflación va a estar por debajo del 10%, muy cercana al 9%”, afirmó la autoridad, quien señaló que, con datos preliminares, el país cumplirá el objetivo de terminar el año con una inflación de un solo…",
-   "fecha": "2026-12-30T18:30:16+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/ejecutivo-empresa-duena-gucci-balenciaga-disculpa-decir-ordenan-grandes-clientes-vacas_1798655147",
-   "titulo": "Un ejecutivo de la empresa dueña de Gucci y Balenciaga se disculpa por decir que \"ordeñan\" a sus grandes clientes como vacas",
-   "resumen": "El jefe de la empresa propietaria de Gucci se disculpó luego de decir que sus clientes de alto poder adquisitivo están \"locos\" y que se les puede ordeñar \"como a vacas\".",
-   "fecha": "2026-12-30T18:25:47+00:00",
-   "medio": "El Deber"
   }
  ]
 }
