@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:41:42.468663+00:00",
+ "actualizado": "2027-01-01T18:54:02.235692+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,83 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/decreto-5804-amplia-beneficio-para-la-importacion-jet-fuel-para-la-aviacion-BJ25860706",
+   "titulo": "Decreto 5804 amplía beneficio para la importación Jet Fuel para la aviación",
+   "resumen": "El presidente Rodrigo Paz aprobó el Decreto Supremo 5804 sobre el combustible que se utiliza para la aviación",
+   "fecha": "2027-01-01T18:54:02.235692+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/fiscalia-de-la-paz-confirma-que-presentara-imputacion-formal-contra-el-exalcalde-ivan-arias-NJ25861518",
+   "titulo": "Fiscalía de La Paz confirma que presentará imputación formal contra el exalcalde Iván Arias",
+   "resumen": "Se lo investiga por el presunto delito de incumplimiento de deberes durante su gestión municipal",
+   "fecha": "2027-01-01T18:54:02.235692+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/opinion/la-banca-a-engordar-el-patrimonio-y-apretarse-el-cinturon-LJ25862191",
+   "titulo": "La Banca: A engordar el patrimonio y apretarse el cinturón",
+   "resumen": "",
+   "fecha": "2027-01-01T18:54:02.235692+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/alcalde-inspecciona-hospitales-publicos-anuncia-control-total-sistema-salud-municipal_1798828776",
+   "titulo": "El alcalde inspecciona los hospitales públicos y anuncia control total en el sistema de salud municipal",
+   "resumen": "A partir del próximo lunes, se dará continuidad con la inspección integral de todo el sistema público de salud dependiente del municipio",
+   "fecha": "2027-01-01T18:39:36+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/grupo-de-cumbia-sufre-accidente-de-tr%C3%A1nsito-en-el-norte-pace%C3%B1o-y-hay-varios-fallecidos",
+   "titulo": "Grupo de cumbia sufre accidente de tránsito en el norte paceño y hay varios fallecidos",
+   "resumen": "En una tragedia registrada la noche de Año Nuevo, el vehículo que trasladaba al grupo Sangre Cumbiera se embarrancó durante un viaje en la provincia Larecaja, dejando como saldo la muerte de una decena de personas y otras heridas. El hecho se registró cuando el grupo viajaba hacia la localidad de Conzata, para cumplir un contrato. El accidente fue reportado alrededor de la medianoche. La Policía de Sorata informó a Unitel que se registraron 10…",
+   "fecha": "2027-01-01T18:34:12+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/moises-villarroel-cambia-camiseta-refuerza-mediocampo-the-strongest_1798828216",
+   "titulo": "Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest",
+   "resumen": "Tras cerrar su segundo ciclo en Blooming, el volante nacional afrontará un nuevo desafío con el conjunto atigrado, que disputará la Copa Libertadores.",
+   "fecha": "2027-01-01T18:30:16+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/feriados-2027-bolivia-estas-fechas-planificar-viajes-descansos_1798827759",
+   "titulo": "Feriados 2027 en Bolivia: estas son las fechas para planificar viajes y descansos",
+   "resumen": "El calendario de feriados nacionales de 2027 permite anticipar los descansos del año, con varias fechas que caen viernes o lunes y abren la posibilidad de viajar",
+   "fecha": "2027-01-01T18:22:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/luto-futbol-fallece-arthur-sales-24-anos-sufrir-lesion-entrenamiento_1798827622",
+   "titulo": "Luto en el fútbol: fallece Arthur Sales a los 24 años tras sufrir una lesión en un entrenamiento",
+   "resumen": "El Mamelodi Sundowns confirmó la muerte del delantero brasileño, quien permanecía hospitalizado desde el pasado 19 de diciembre.",
+   "fecha": "2027-01-01T18:20:22+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/banca-cuestiona-orden-asfi-capitalizar-100-ganancias-2026_1798827585",
+   "titulo": "La banca cuestiona la orden de la ASFI de capitalizar el 100% de sus ganancias de 2026",
+   "resumen": "Asoban advierte que la medida puede desincentivar la inversión privada y debilitar la confianza en las reglas del país, mientras que Asofin cuestiona que se aplique por igual a todos los bancos y que limite el reparto de dividendos a sus accionistas.",
+   "fecha": "2027-01-01T18:19:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/california-exige-a-las-redes-sociales-una-advertencia-de-salud-mental-que-no-se-puede-omitir-tras-tres-horas-de-uso/",
+   "titulo": "California exige a las redes sociales una advertencia de salud mental que no se puede omitir tras tres horas de uso",
+   "resumen": "Un juez federal rechazó frenar la norma, vigente desde este viernes para menores de 18 años, mientras el gremio NetChoice, que agrupa a Meta y TikTok, mantiene su demanda",
+   "fecha": "2027-01-01T17:56:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/alcaldia-retomara-este-sabado-minga-dengue-distrito-10_1798825525",
+   "titulo": "La Alcaldía retomará este sábado la minga contra el dengue en el Distrito 10",
+   "resumen": "Las lluvias obligaron a suspender la actividad prevista para mediados de diciembre, pero tras la mejoría del clima, prevén realizarla el sábado 2 de enero. Los trabajos se realizarán en la zona de El Bajío",
+   "fecha": "2027-01-01T17:45:25+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/policia-reporta-10-muertos-en-embarrancamiento-de-vehiculo-en-el-que-viajaban-integrantes-de-sabor-cumbiero-GJ25860688",
    "titulo": "Policía reporta 10 muertos en embarrancamiento de vehículo en el que viajaban integrantes de “Sabor Cumbiero",
@@ -34,6 +111,13 @@
    "resumen": "El entrenador del FC Barcelona, Hansi Flick, confirmó este viernes que su estrella Lamine Yamal está recuperado de su lesión y podría regresar para el partido del sábado ante el Espanyol. Lesionado en el muslo derecho a principios de diciembre, el joven campeón del mundo podría incluso salir de inic...",
    "fecha": "2027-01-01T17:41:42.468663+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/la-hermana-de-kohberger-admitio-ante-el-fbi-sus-dudas-sobre-el-mientras-el-condenado-pelea-por-ir-a-juicio/",
+   "titulo": "La hermana de Kohberger admitió ante el FBI sus dudas sobre él mientras el condenado pelea por ir a juicio",
+   "resumen": "Un audio de 66 minutos revela cómo la familia del asesino confeso de Idaho discutió en Nochebuena la posible culpabilidad de Bryan, quien desde prisión intenta anular su declaración de culpabilidad",
+   "fecha": "2027-01-01T17:40:48+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/01/la-fcc-autorizo-a-starcloud-operar-hasta-88000-satelites-con-centros-de-datos-de-inteligencia-artificial-en-orbita/",
@@ -3428,90 +3512,6 @@
    "titulo": "Atracadores golpean y roban a una comerciante cerca del Cristo Redentor",
    "resumen": "Testigos alertaron a la Policía, pero los sospechosos lograron darse a la fuga. Algunas personas que presenciaron el atraco fotografiaron a los sujetos mientras huían en la motocicleta",
    "fecha": "2026-12-30T22:50:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/no-estamos-dispuestos-rendirnos-arrodillarnos-imperio-desafio-presidente-diaz-canel-ee-uu-ataque-cuba_1798670923",
-   "titulo": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
-   "resumen": "El presidente de Cuba, Miguel Díaz-Canel, dijo que su gobierno no está dispuesto a \"rendirse y arrodillarse ante el imperio\" dos días después de que el ejército estadounidense atacara una instalación militar en La Habana, la capital cubana.",
-   "fecha": "2026-12-30T22:48:43+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/remembranzas-ano-nuevo_1798670896",
-   "titulo": "Remembranzas del Año Nuevo",
-   "resumen": "",
-   "fecha": "2026-12-30T22:48:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/no-hay-plata-civico-exige-al-gobierno-que-de-la-cara-por-las-filas-por-gasolina-CM25831614",
-   "titulo": "“¿No hay plata?” Cívico exige al Gobierno que dé la cara por las filas por gasolina",
-   "resumen": "Agustín Zambrana, vicepresidente del Comité pro Santa Cruz, exige que las autoridades expliquen los motivos por los que existen filas en los surtidores",
-   "fecha": "2026-12-30T22:47:26.869779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-familia-de-mujer-secuestrada-en-montero-pago-us-200000-para-que-la-liberaran-MM25830963",
-   "titulo": "Fiscalía: Familia de mujer secuestrada en Montero pagó $us 200.000 para que la liberaran",
-   "resumen": "La víctima fue secuestrada el pasado 22 de diciembre en la zona de Guabirá, cuando cinco sujetos llegaron hasta su empresa",
-   "fecha": "2026-12-30T22:47:26.869779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/abogado-denuncia-que-acusado-de-feminicidio-esta-vinculado-a-nombramientos-de-personal-en-la-aisem-GN25828781",
-   "titulo": "Abogado denuncia que acusado de feminicidio está vinculado a “nombramientos de personal en la Aisem”",
-   "resumen": "El abogado Eduardo León aseguró que Alejandro A., coordinaba contrataciones y despidos en la Aisem en conexión con la Asamblea Legislativa. El acusado cumple...",
-   "fecha": "2026-12-30T22:47:26.869779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/el-director-de-ia-de-meta-se-disculpa-luego-de-describir-a-los-humanos-como-estupidos-y-retrasados-HM25832500",
-   "titulo": "El director de IA de Meta se disculpa luego de describir a los humanos como “estúpidos” y “retrasados”",
-   "resumen": "La retractación responde a una exclusiva de The New York Times basada en una grabación correspondiente a una charla de 45 minutos que Alexandr Wang ofreció a...",
-   "fecha": "2026-12-30T22:47:26.869779+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://oxigeno.bo/paz-firma-la-declaracion-del-escudo-de-las-americas-que-respalda-ataque-de-eeuu-a-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=paz-firma-la-declaracion-del-escudo-de-las-americas-que-respalda-ataque-de-eeuu-a-cuba",
-   "titulo": "Paz firma la declaración del Escudo de las Américas que respalda ataque de EEUU a Cuba",
-   "resumen": "El presidente de Bolivia, Rodrigo Paz, fue uno de los 14 firmantes de la declaración impulsada por el mandatario de Estados Unidos, Donald Trump, que respalda el ataque del país… The post Paz firma la declaración del Escudo de las Américas que respalda ataque de EEUU a Cuba first appeared on Oxígeno Digital .",
-   "fecha": "2026-12-30T22:47:03+00:00",
-   "medio": "Oxígeno"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/fiscalia-asfi-asoban-articulan-acciones-combatir-estafas-digitales_1798670767",
-   "titulo": "Fiscalía, ASFI y Asoban articulan acciones para combatir las estafas digitales",
-   "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, informó que las diferentes instituciones asumirán el compromiso de tomar las medidas necesarias para atender las denuncias que se presenten",
-   "fecha": "2026-12-30T22:46:07+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/otra-mitad-cuenta_1798670652",
-   "titulo": "La otra mitad de la cuenta",
-   "resumen": "",
-   "fecha": "2026-12-30T22:44:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/urupabol-valor-geoestrategico-diplomatico_1798670473",
-   "titulo": "URUPABOL: su valor geoestratégico y diplomático",
-   "resumen": "",
-   "fecha": "2026-12-30T22:41:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/opinion/educacion-bolivia-no-podemos-seguir-ensenando-pasado_1798670153",
-   "titulo": "Educación en Bolivia: no podemos seguir enseñando para el pasado",
-   "resumen": "",
-   "fecha": "2026-12-30T22:35:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/manchester-united-vuelve-ganar-aleja-zona-descenso_1798670105",
-   "titulo": "El Manchester United vuelve a ganar y se aleja de la zona de descenso",
-   "resumen": "El conjunto de Mauricio Pochettino derrotó por 2-0 al Sunderland y quedó a cuatro puntos de los puestos de descenso.",
-   "fecha": "2026-12-30T22:35:05+00:00",
    "medio": "El Deber"
   }
  ]
