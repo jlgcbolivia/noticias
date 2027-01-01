@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:14:12.644377+00:00",
+ "actualizado": "2027-01-01T02:58:43.501326+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,17 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.opinion.com.bo/pais/paz-asegura-que-bolivia-empezara-crecer-2027-ano-dificil/202612312234031001325.html",
+   "titulo": "Paz asegura que Bolivia empezará a crecer en 2027 tras un año difícil",
+   "resumen": "El presidente Rodrigo Paz afirmó que Bolivia comenzará a crecer en 2027, al que proyectó como el año del despegue, después de un 2026 que calificó como difícil y duro. \"El 2027 será un año donde empezaremos a crecer, por eso esta noche...",
+   "fecha": "2027-01-01T02:34:03+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://erbol.com.bo/nacional/paz-asegura-que-bolivia-empezar%C3%A1-crecer-en-2027-tras-un-a%C3%B1o-dif%C3%ADcil",
    "titulo": "Paz asegura que Bolivia empezará a crecer en 2027 tras un año difícil",
@@ -3504,13 +3511,6 @@
    "url": "https://unitel.bo/noticias/sociedad/allegados-velan-a-ricardo-y-kevin-fernandez-padre-e-hijo-asesinados-por-un-prestamista-en-el-plan-tres-mil-BO25819091",
    "titulo": "Allegados velan a Ricardo y Kevin Fernández, padre e hijo asesinados por un prestamista en el Plan Tres Mil",
    "resumen": "Familiares y amigos de las víctimas recordaron su trabajo en un taller de joyería y lamentaron que el joven deja en la orfandad a una niña de dos años",
-   "fecha": "2026-12-30T16:53:51.261502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/emergencia-por-el-nino-una-poblacion-de-paraguay-se-inunda-y-anuncian-evacuaciones-HN25820227",
-   "titulo": "Emergencia por El Niño: Una población de Paraguay se inunda y anuncian evacuaciones",
-   "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
    "fecha": "2026-12-30T16:53:51.261502+00:00",
    "medio": "Unitel"
   }
