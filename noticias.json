@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:58:43.501326+00:00",
+ "actualizado": "2027-01-01T03:59:03.270351+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,16 +10,51 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://eju.tv/2026/12/bancos-rechazan-y-piden-revisar-la-disposicion-que-impide-la-distribucion-de-sus-utilidades/",
+   "titulo": "Bancos rechazan y piden revisar la disposición que impide la distribución de sus utilidades",
+   "resumen": "",
+   "fecha": "2027-01-01T03:02:46+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2026/12/refuerzan-patrullajes-policiales-en-santa-cruz-y-el-alcalde-advierte-a-antisociales-que-la-piensen-dos-veces/",
+   "titulo": "Refuerzan patrullajes policiales en Santa Cruz y el alcalde advierte a antisociales: “que la piensen dos veces”",
+   "resumen": "",
+   "fecha": "2027-01-01T02:48:57+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://www.opinion.com.bo/pais/paz-asegura-que-bolivia-empezara-crecer-2027-ano-dificil/202612312234031001325.html",
    "titulo": "Paz asegura que Bolivia empezará a crecer en 2027 tras un año difícil",
    "resumen": "El presidente Rodrigo Paz afirmó que Bolivia comenzará a crecer en 2027, al que proyectó como el año del despegue, después de un 2026 que calificó como difícil y duro. \"El 2027 será un año donde empezaremos a crecer, por eso esta noche...",
    "fecha": "2027-01-01T02:34:03+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://eju.tv/2026/12/trump-ordena-una-represion-al-estilo-de-la-era-mccarthy-contra-los-partidarios-de-cuba/",
+   "titulo": "Trump ordena una represión al estilo de la era McCarthy contra los partidarios de Cuba",
+   "resumen": "",
+   "fecha": "2027-01-01T02:32:35+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261231/2027-sera-ano-del-despegue-asegura-presidente",
+   "titulo": "2027 será \"el año del despegue\", asegura el presidente",
+   "resumen": "A pocas horas de recibir el Año Nuevo 2027, el presidente Rodrigo Paz compartió un mensaje dirigido a las familias bolivianas, en el que expresó sus deseos de esperanza y fortaleza, y anticipó que el próximo año marcará el inicio de una etapa de crecimiento para el país. \"Este ha sido un año difícil, ha sido un año duro, pero ha sido un año donde hemos logrado ordenar la casa, empezar de buena manera a ordenar una casa que estaba arrasada,…",
+   "fecha": "2027-01-01T02:30:54+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://eju.tv/2026/12/daroca-asegura-que-ypfb-cuenta-con-gasolina-suficiente-y-atribuye-filas-a-sobredemanda-por-fiestas-de-fin-de-ano/",
+   "titulo": "Daroca asegura que YPFB cuenta con gasolina suficiente y atribuye filas a sobredemanda por fiestas de fin de año",
+   "resumen": "",
+   "fecha": "2027-01-01T02:24:01+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://erbol.com.bo/nacional/paz-asegura-que-bolivia-empezar%C3%A1-crecer-en-2027-tras-un-a%C3%B1o-dif%C3%ADcil",
@@ -113,11 +148,25 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261231/nueva-cochabamba-santa-cruz-esta-habilitada",
+   "titulo": "La vía nueva Cochabamba-Santa Cruz está habilitada",
+   "resumen": "La Administradora Boliviana de Carreteras (ABC) logró despejar este jueves las obstrucciones en la carretera nueva hacia Santa Cruz tras realizar intensos trabajos con maquinaria pesada en tres puntos afectados por deslizamientos. Con la vía expedita desde las 13:30, la terminal de buses de Cochabamba terrestre reanudó las salidas hacia el oriente del país en una jornada marcada por el refuerzo de controles policiales y la caída en el precio de…",
+   "fecha": "2027-01-01T00:45:18+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/banco-central-apuesta-estabilidad-cambiaria-recuperacion-economica-bolivia_1798763185",
    "titulo": "Banco Central apuesta por la estabilidad cambiaria y la recuperación económica en Bolivia",
    "resumen": "El Banco Central respondió al artículo de BBC Mundo que situó a la moneda boliviana como la más depreciada del mundo en 2026. Sostiene que el cálculo parte del tipo de cambio oficial de Bs 6,96 y no considera la caída de valor que ya se había producido en el mercado paralelo",
    "fecha": "2027-01-01T00:26:25+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261231/ultima-reunion-gabinete-fue-virtual-aprobo-6-decretos",
+   "titulo": "Última reunión de Gabinete fue virtual y aprobó 6 decretos",
+   "resumen": "El Gobierno nacional realizó tuvo este jueves este 31 de diciembre su última reunión de gabinete del año, en la que evaluó los “avances” de su gestión y aprobó al menos seis decretos supremos orientados relacionados con los sectores de hidrocarburos, productivos y la gestión de desastres, según informó el Ministerio de la Presidencia.",
+   "fecha": "2026-12-31T23:59:07+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/despliegan-efectivos-policiales-provincia-ichilo-fiestas-fin-ano_1798761342",
@@ -253,6 +302,13 @@
    "medio": "Opinión"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20261231/que-se-esta-hundiendo-economia-cuba",
+   "titulo": "Por qué se está hundiendo la economía de Cuba",
+   "resumen": "¿Qué tan grave es la situación económica de Cuba? La economía cubana, sumida en su peor crisis en décadas, afronta nuevas dificultades después de que las fuerzas armadas de EEUU bombardearan en La Habana lo que, según el presidente Donald Trump, era una instalación de drones que representaba una amenaza para la seguridad estadounidense. El ataque se suma al bloqueo estadounidense del suministro de combustible a la isla caribeña, que se prolonga…",
+   "fecha": "2026-12-31T22:49:45+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://www.opinion.com.bo/pais/monica-teresa-ayala-jura-como-embajadora-bolivia-uruguay/202612311845571001317.html",
    "titulo": "Mónica Teresa Ayala jura como embajadora de Bolivia en Uruguay",
    "resumen": "Mónica Teresa Ayala juró como embajadora de Bolivia en la República Oriental del Uruguay, ante el ministro de Relaciones Exteriores, Héctor Huanca, informó la Cancillería. Ayala es diplomática de carrera y cuenta con más de 25 años de...",
@@ -321,6 +377,13 @@
    "resumen": "El policía, que murió durante un operativo en el Plan Tres Mil, recibió el ascenso al grado de suboficial primero. Sus restos fueron sepultados entre salvas de honor y con la presencia del ministro de Gobierno y altos mandos policiales",
    "fecha": "2026-12-31T22:24:50+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20261231/ministerio-gobierno-desmiente-acusaciones-saucedo-contra-oviedo",
+   "titulo": "Ministerio de Gobierno desmiente acusaciones de Saucedo contra Oviedo",
+   "resumen": "El Ministerio de Gobierno salió al paso de las acusaciones difundidas por Romer Saucedo contra el titular de esta cartera de Estado, Marco Antonio Oviedo Huerta, y calificó sus afirmaciones como falsas y carentes de fundamento. En un comunicado oficial escrito, esa instancia estatal formula tres precisiones sobre los antecedentes políticos del ministro y los cuestionamientos relacionados con el proceso de reforma de la justicia.",
+   "fecha": "2026-12-31T22:24:11+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/santa-cruz/jp-velasco-mensaje-fin-ano-sueno-santa-cruz-nazca-nueva-forma-hacer-politica_1798755317",
@@ -461,6 +524,13 @@
    "resumen": "La gobernadora Abigail Spanberger firmó una orden tras las intrusiones del 24 y el 25 de diciembre contra sistemas de los departamentos de Servicios Sociales y Recursos de Vida Silvestre",
    "fecha": "2026-12-31T21:08:22+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20261231/ministro-asegura-que-glp-mantendra-su-precio-ano-mas",
+   "titulo": "Ministro asegura que el GLP mantendrá su precio un año más",
+   "resumen": "El Gobierno promulgó un decreto supremo que garantiza la continuidad del precio subvencionado del gas licuado de petróleo (GLP) hasta el 31 de diciembre de 2027, sin aplicar incrementos, informó este jueves el ministro de Hidrocarburos, Marcelo Blanco. “Ya se ha promulgado hace una hora atrás el decreto mediante el cual no se incrementa el precio del GLP”, anunció la autoridad, quien remarcó que la política de subvenciones a los combustibles se…",
+   "fecha": "2026-12-31T21:07:13+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://eldeber.com.bo/la-paz/gobierno-responde-romer-saucedo-niega-vinculos-ministro-oviedo-capobianco_1798751219",
@@ -3443,76 +3513,6 @@
    "resumen": "La moneda boliviana perdió el 41,53% de su valor frente al dólar en los primeros once meses de 2026, según datos de Bloomberg, que la situó en noviembre como la que más se depreció del mundo este año.",
    "fecha": "2026-12-30T17:30:54+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/jefe-ia-meta-disculpa-llamar-retrasados-humanos_1798651706",
-   "titulo": "El jefe de IA de Meta se disculpa tras llamar \"retrasados\" a los humanos",
-   "resumen": "\"Todos reconoceremos que obviamente la IA va a ser mejor para ganar dinero que nosotros\", afirmó entonces, antes de añadir: \"Somos muy retrasados. Los humanos son muy estúpidos. En definitiva, la IA va a ser mejor para crear empresas que los humanos\".",
-   "fecha": "2026-12-30T17:28:26+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/tres-nuevos-transformadores-fortaleceran-red-suministro-electrico-cochabamba/202612301324051001244.html",
-   "titulo": "Tres nuevos transformadores fortalecerán la red de suministro eléctrico de Cochabamba",
-   "resumen": "Tres nuevos transformadores de potencia, con una capacidad conjunta de 125 MVA, reforzarán el sistema eléctrico de Cochabamba y permitirán mejorar la confiabilidad del suministro y responder al crecimiento de la demanda residencial, comercial, industrial y productiva.",
-   "fecha": "2026-12-30T17:24:05+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/mundo/cuba-acusa-trump-de-intentar-comprar-la-complicidad-de-gobiernos-de-latinoam%C3%A9rica-con-el",
-   "titulo": "Cuba acusa a Trump de intentar \"comprar la complicidad\" de gobiernos de Latinoamérica con el encuentro en Florida",
-   "resumen": "EUROPA PRESS El ministro de Exteriores de Cuba, Bruno Rodríguez, ha acusado este miércoles al presidente estadounidense, Donald Trump, de intentar \"imponer o comprar la complicidad\" de \"ciertos gobiernos\" de Latinoamérica con una reunión en su residencia de Mar-a-Lago, en Florida.",
-   "fecha": "2026-12-30T17:12:26+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/caso-maletas-supuesto-testaferro-expresidente-tsj-aguarda-audiencia-ser-suspendida_1798650733",
-   "titulo": "Caso 'Maletas': supuesto testaferro del expresidente del TSJ aguarda su audiencia tras ser suspendida",
-   "resumen": "La audiencia de Jorge Chavarría fue reprogramada para la tarde de este miércoles, 30 de diciembre. El allegado a Rómer Saucedo quedó aprehendido tras presentarse a declarar el pasado lunes",
-   "fecha": "2026-12-30T17:12:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/saipina-reporta-350-hectareas-afectadas-riadas-alerta-riesgo-represa_1798650553",
-   "titulo": "Saipina reporta 350 hectáreas afectadas por riadas y alerta por riesgo en la represa",
-   "resumen": "El alcalde de Saipina informó que una de las tres válvulas de la represa está obstruida y que buzos especializados de la Armada verificarán su estado. El municipio prepara una declaratoria de desastre ante los daños ocasionados por el desborde del río.",
-   "fecha": "2026-12-30T17:09:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/que-hay-detras-del-asesinato-del-templo-sij-en-california/",
-   "titulo": "Qué hay detrás del asesinato del templo sij en California",
-   "resumen": "La investigación mantiene abiertas varias líneas mientras seis familias esperan novedades. El ataque ocurrió durante una celebración religiosa, junto a numerosos asistentes, sin responsables bajo custodia por el momento",
-   "fecha": "2026-12-30T17:05:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/moderna-evita-un-pago-adicional-de-usd-1300-millones-al-ganar-su-apelacion-por-patentes-de-vacunas-covid/",
-   "titulo": "Moderna evita un pago adicional de USD 1.300 millones al ganar su apelación por patentes de vacunas COVID",
-   "resumen": "Un tribunal federal revocó el fallo que obligaba a la farmacéutica a abonar una suma extra a Arbutus Biopharma y Genevant Sciences, al reconocer su estatus de contratista del gobierno durante la pandemia",
-   "fecha": "2026-12-30T16:57:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/velasco-anuncia-denuncia-penal-contra-personal-de-salud-senalado-por-no-atender-a-policia-herido-de-bala-KN25820082",
-   "titulo": "Velasco anuncia denuncia penal contra personal de salud señalado por no atender a policía herido de bala",
-   "resumen": "El gobernador anunció denuncia penal por homicidio culposo, denegación de auxilio e incumplimiento de deberes, además de una auditoría médica independiente y...",
-   "fecha": "2026-12-30T16:53:51.261502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/diciembre-se-cerrara-con-us-2529-millones-de-reservas-anuncia-el-bcb-IO25819724",
-   "titulo": "Diciembre se cerrará con $us 2.529 millones de reservas, anuncia el BCB",
-   "resumen": "David Espinoza, presidente del BCB, destacó que, por primera vez, parte de ese incremento se logró mediante una “ganancia genuina de divisas”",
-   "fecha": "2026-12-30T16:53:51.261502+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/allegados-velan-a-ricardo-y-kevin-fernandez-padre-e-hijo-asesinados-por-un-prestamista-en-el-plan-tres-mil-BO25819091",
-   "titulo": "Allegados velan a Ricardo y Kevin Fernández, padre e hijo asesinados por un prestamista en el Plan Tres Mil",
-   "resumen": "Familiares y amigos de las víctimas recordaron su trabajo en un taller de joyería y lamentaron que el joven deja en la orfandad a una niña de dos años",
-   "fecha": "2026-12-30T16:53:51.261502+00:00",
-   "medio": "Unitel"
   }
  ]
 }
