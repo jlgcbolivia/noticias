@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:42:24.993567+00:00",
+ "actualizado": "2027-01-01T22:42:45.382992+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,111 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tres-integrantes-de-sabor-cumbiero-estan-internados-en-un-hospital-con-lesiones-en-el-craneo-y-rostro-JJ25863138",
+   "titulo": "Tres integrantes de Sabor Cumbiero están internados en un hospital con lesiones en el cráneo y rostro",
+   "resumen": "El embarrancamiento de la vagoneta dejó 10 personas fallecidas y cinco heridas. La agrupación musical se dirigía a la localidad paceña de Consata, en la prov...",
+   "fecha": "2027-01-01T22:42:45.382992+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/dockweiler-vincula-la-aprehension-de-arias-con-una-deuda-de-bs-65-millones-y-maquinaria-paralizada-GJ25865003",
+   "titulo": "Dockweiler vincula la aprehensión de Arias con una deuda de Bs 65 millones y maquinaria paralizada",
+   "resumen": "El alcalde paceño señaló que la anterior gestión municipal dejó una deuda de aproximadamente Bs 65 millones y que, de las más de 170 máquinas de la EDMME, ac...",
+   "fecha": "2027-01-01T22:42:45.382992+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/video-muestra-a-los-integrantes-de-sabor-cumbiero-antes-del-tragico-accidente-que-dejo-10-muertos-BJ25863705",
+   "titulo": "Video muestra a los integrantes de Sabor Cumbiero antes del trágico accidente que dejó 10 muertos",
+   "resumen": "Los músicos se dirigían a una localidad alejada para presentarse cuando ocurrió el trágico accidente",
+   "fecha": "2027-01-01T22:42:45.382992+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/imagenes-aereas-reflejan-la-magnitud-de-los-danos-en-bajo-llojeta-tras-talud-HJ25862948",
+   "titulo": "Imágenes aéreas reflejan la magnitud de los daños en Bajo Llojeta tras talud",
+   "resumen": "Un deslizamiento dejó una casa abandonada convertida en escombros. Hay temor entre los vecinos de la zona",
+   "fecha": "2027-01-01T22:42:45.382992+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/instalan-puntos-de-venta-del-soat-y-activan-controles-este-1-de-enero-en-las-principales-ciudades-GJ25864013",
+   "titulo": "Instalan puntos de venta del SOAT y activan controles este 1 de enero en las principales ciudades",
+   "resumen": "En La Paz, se habilitaron 14 puntos fijos y otros móviles de control para facilitar la compra de la roseta digital este feriado del 1 de enero",
+   "fecha": "2027-01-01T22:42:45.382992+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/al-menos-29-presuntos-paramilitares-mueren-en-un-bombardeo-del-gobierno-colombiano-FJ25865415",
+   "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+   "resumen": "El presidente Abelardo De la Espriella pidió “tranquilidad a los habitantes y turistas” del municipio caribeño de Santa Marta",
+   "fecha": "2027-01-01T22:42:45.382992+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/deporte/bol%C3%ADvar-inicia-el-a%C3%B1o-con-una-profunda-reestructuraci%C3%B3n",
+   "titulo": "Bolívar inicia el año con una profunda reestructuración",
+   "resumen": "El Club Bolívar abrió formalmente la temporada 2027 este viernes con la oficialización de nueve bajas en su primer plantel. A través de un afiche institucional difundido en sus canales oficiales con la leyenda \"Gracias por haber sido parte de nuestra historia\", la Academia paceña confirmó una renovación masiva, cuyo punto central es la partida del atacante argentino Patricio \"Patito\" Rodríguez. La desvinculación de Rodríguez marca el cierre de…",
+   "fecha": "2027-01-01T22:31:53+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/deporte/strongest-se-hace-de-guillermo-viscarra-y-mois%C3%A9s-villarroel-para-este-2027",
+   "titulo": "The Strongest se hace de Guillermo Viscarra y Moisés Villarroel para este 2027",
+   "resumen": "En el cierre de las celebraciones de fin de año, el Club The Strongest oficializó dos contrataciones de jerarquía para su plantilla profesional: el retorno del guardameta internacional Guillermo \"Billy\" Viscarra y el fichaje del mediocampista Moisés Villarroel. Ambos futbolistas se integrarán de inmediato a la concentración gualdinegra de cara a los torneos de la División Profesional y la fase preliminar de la Copa Libertadores 2027.",
+   "fecha": "2027-01-01T22:21:29+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-embarrancamiento-vehiculo-viajaba-grupo-musical-deja-menos-10-fallecidos_1798841359",
+   "titulo": "La Paz: embarrancamiento de vehículo en el que viajaba un grupo musical deja al menos 10 fallecidos",
+   "resumen": "La tragedia se registró en la ruta Sorata–Mapiri. Las víctimas fatales fueron trasladadas a Sorata y luego, derivadas a la ciudad de La Paz",
+   "fecha": "2027-01-01T22:09:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://oxigeno.bo/dockweiler-dice-que-presento-65-denuncias-a-la-fiscalia-y-arias-fue-aprehendido-por-dano-de-bs-65-mm-en-edmme/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-dice-que-presento-65-denuncias-a-la-fiscalia-y-arias-fue-aprehendido-por-dano-de-bs-65-mm-en-edmme",
+   "titulo": "Dockweiler dice que presentó 65 denuncias a la Fiscalía y Arias fue aprehendido por daño de Bs 65 MM en EDMME",
+   "resumen": "El alcalde de La Paz, César Dockweiler, se refirió a la aprehensión del exalcalde Iván Arias, registrada el jueves 31 de diciembre, en el marco de las investigaciones por presuntos… The post Dockweiler dice que presentó 65 denuncias a la Fiscalía y Arias fue aprehendido por daño de Bs 65 MM en EDMME first appeared on Oxígeno Digital .",
+   "fecha": "2027-01-01T22:01:22+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/estados-unidos-se-prepara-para-una-posible-segunda-ronda-de-ataques-contra-cuba-traslado-equipo-militar-cerca-de-la-isla/",
+   "titulo": "Estados Unidos se prepara para una posible segunda ronda de ataques contra Cuba: trasladó equipo militar cerca de la isla",
+   "resumen": "Donald Trump aún no ha tomado una decisión definitiva sobre otra ofensiva y busca dar margen a la diplomacia, según funcionarios citados por The Wall Street Journal tras el bombardeo del lunes",
+   "fecha": "2027-01-01T21:57:04+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-cierra-2026-4-medidas-economicas-impulsar-reactivacion-economica/202701011753181001353.html",
+   "titulo": "Gobierno cierra 2026 con 4 medidas económicas para “impulsar la reactivación económica”",
+   "resumen": "Entre las disposiciones se encuentra la ampliación del arancel cero para la importación de maquinaria y equipos destinados a los sectores alimentario, textil, metalúrgico y minero, además de neumáticos, lubricantes, baterías y repuestos de vehículos.",
+   "fecha": "2027-01-01T21:53:18+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/el-gobernador-de-wisconsin-conmuto-la-cadena-perpetua-de-brendan-dassey-y-podra-salir-de-prision-en-2036/",
+   "titulo": "El gobernador de Wisconsin conmutó la cadena perpetua de Brendan Dassey y podrá salir de prisión en 2036",
+   "resumen": "Evers firmó la medida en uno de sus últimos actos antes de dejar el cargo, pese a la oposición de la familia de Teresa Halbach, la víctima del caso que Netflix llevó al mundo",
+   "fecha": "2027-01-01T21:52:07+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/el-gobierno-descarta-dialogar-con-evo-porque-es-un-profugo-de-la-justicia/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-descarta-dialogar-con-evo-porque-es-un-profugo-de-la-justicia",
+   "titulo": "El Gobierno descarta dialogar con Evo porque es un “prófugo de la justicia”",
+   "resumen": "El ministro de la Presidencia, Fernando Aramayo, que se vaya a dialogar con Evo Morales y pidió a las organizaciones sociales, entre ellas a la Coordinadora de las Seis Federaciones… The post El Gobierno descarta dialogar con Evo porque es un “prófugo de la justicia” first appeared on Oxígeno Digital .",
+   "fecha": "2027-01-01T21:48:03+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/asi-sera-camino-oriente-blooming-guabira-san-juan-copa-2027_1798839901",
+   "titulo": "Así será el camino de Oriente, Blooming, Guabirá y San Juan en la Copa 2027",
+   "resumen": "El fixture del torneo seriado quedó definido, con los cuatro representantes cruceños distribuidos en dos grupos y dos jornadas destinadas a los clásicos interseries.",
+   "fecha": "2027-01-01T21:45:01+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/tres-integrantes-de-sabor-cumbiero-estan-internados-en-un-hospital-con-lesiones-en-el-craneo-y-la-region-facial-JJ25863138",
    "titulo": "Tres integrantes de Sabor Cumbiero están internados en un hospital con lesiones en el cráneo y la región facial",
@@ -68,6 +173,13 @@
    "titulo": "Fuga de gas provoca incendio en un restaurante y afecta a tres habitaciones aledañas",
    "resumen": "Tres unidades de bomberos atendieron la emergencia y tras más de tres horas de trabajo, controlaron el fuego. Un restaurante y tres habitaciones en un inmueble, fueron afectadas",
    "fecha": "2027-01-01T21:16:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/extienden-beneficios-arancelarios-importar-maquinaria-vehiculos-dispositivos-electronicos_1798838159",
+   "titulo": "Extienden los beneficios arancelarios para importar maquinaria, vehículos y dispositivos electrónicos",
+   "resumen": "El arancel cero para equipos electrónicos y maquinaria se mantendrá durante el primer semestre, mientras que los incentivos para automóviles eléctricos e híbridos llegarán hasta fin de año.",
+   "fecha": "2027-01-01T21:15:59+00:00",
    "medio": "El Deber"
   },
   {
@@ -3400,118 +3512,6 @@
    "titulo": "Fallece Armando Mariaca Valdez, fundador de la ANP y referente del periodismo boliviano",
    "resumen": "A lo largo de su trayectoria, Mariaca escribió durante 15 años para El Diario y colaboró con otros medios impresos como La Patria, La Razón y Última Hora",
    "fecha": "2026-12-31T01:24:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261230/ola-calor-norte-argentina-deja-al-menos-37-muertos",
-   "titulo": "Ola de calor en el norte de Argentina deja al menos 37 muertos",
-   "resumen": "Al menos 37 personas murieron durante la semana de Navidad en dos provincias del noroeste de Argentina, durante una ola de calor extremo que elevó las temperaturas en algunas zonas a 55 grados Celsius, informaron este miércoles las autoridades sanitarias locales. En zonas de Brasil o Bolivia se han dado estos días también olas de calor. \"Tenemos un registro de 34 personas fallecidas. Muchas con alguna patología preexistente pero complicada por…",
-   "fecha": "2026-12-31T01:22:41+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/envian-palmasola-120-dias-presunto-testaferro-saucedo/202612302108551001268.html",
-   "titulo": "Envían a Palmasola por 120 días a presunto “testaferro” de Saucedo",
-   "resumen": "El abogado Jorge Chavarría fue enviado con detención preventiva al centro penitenciario de Palmasola, en el marco del denominado caso Maletas. La Fiscalía fundamentó los indicios que sustentan la imputación y señaló que las investigaciones continúan.",
-   "fecha": "2026-12-31T01:08:55+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/gobernador-transportistas-inspeccionan-via-santa-cruz-exigen-atencion-inmediata-gobierno/202612302106001001267.html",
-   "titulo": "Gobernador y transportistas inspeccionan vía a Santa Cruz y exigen atención inmediata del Gobierno",
-   "resumen": "Identificaron como puntos críticos el kilómetro 93, la zona de Copacabana y Siete Curvas, debido a deslizamientos. Existe congestionamiento vehicular.",
-   "fecha": "2026-12-31T01:06:00+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261230/disponen-cierre-temporal-caverna-umajalanta-prevenir-su-deterioro",
-   "titulo": "Disponen el cierre temporal de la Caverna Umajalanta para prevenir su deterioro",
-   "resumen": "La Caverna de Umajalanta permanecerá cerrada temporalmente del 15 de enero al 28 de febrero de 2027, con el objetivo de prevenir el deterioro de sus formaciones calcáreas y facilitar su regeneración ambiental. La Dirección del Parque Nacional Torotoro dio a conocer la determinación mediante un comunicado, en cumplimiento de la Resolución Administrativa N° 0021/2026 de Cierre Técnico Ambiental del sitio turístico, ubicado en el norte de Potosí.",
-   "fecha": "2026-12-31T01:05:35+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/velasco-dice-que-el-problema-del-combustible-se-puede-solucionar-en-48-horas-pero-hay-alguien-que-no-quiere-KM25834349",
-   "titulo": "Velasco dice que el problema del combustible se puede solucionar en 48 horas, “pero hay alguien que no quiere”",
-   "resumen": "El gobernador cruceño, Juan Pablo Velasco, responsabiliza al Ministerio de Hidrocarburos y a la petrolera estatal de los problemas con el abastecimiento de c...",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/velasco-confirma-viaje-a-el-salvador-y-reuniones-con-autoridades-que-administran-el-cecot-la-megacarcel-de-bukele-GM25834332",
-   "titulo": "Velasco confirma viaje a El Salvador y reuniones con autoridades que administran el Cecot, la megacárcel de Bukele",
-   "resumen": "Se conoce que Velasco viajará a El Salvador el próximo 28 de enero del 2027, para visitar este centro penitenciario",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/trasladan-a-presunto-testaferro-de-romer-saucedo-a-palmasola-para-cumplir-120-dias-de-detencion-preventiva-CM25835447",
-   "titulo": "Trasladan a presunto testaferro de Romer Saucedo a Palmasola para cumplir 120 días de detención preventiva",
-   "resumen": "Los presuntos delitos que se le atribuyen son tráfico de sustancias controladas, organización criminal, asociación delictuosa y confabulación",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/sala-plena-del-consejo-de-la-magistratura-solicita-al-tse-habilitar-al-suplente-de-carlos-spencer-DM25834043",
-   "titulo": "Sala Plena del Consejo de la Magistratura solicita al TSE habilitar al suplente de Carlos Spencer",
-   "resumen": "Los magistrados remitieron un informe a la Asamblea Legislativa Plurinacional para que asuman acciones legales por abandono de funciones",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-boliviano-se-convirtio-en-la-moneda-mas-depreciada-del-mundo-en-2026-segun-medio-internacional-EM25832237",
-   "titulo": "El boliviano se convirtió en la “moneda más depreciada del mundo en 2026”, según medio internacional",
-   "resumen": "Según el reporte, la moneda nacional perdió el 41,53% de su valor en este 2026, año en el que también se dejó atrás el tipo de cambio fijo para pasar a un ré...",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/la-paz-casas-destruidas-vehiculos-sepultados-y-familias-que-lo-perdieron-todo-tras-la-riada-en-la-rinconada-OM25832837",
-   "titulo": "La Paz: Casas destruidas, vehículos sepultados y familias que lo perdieron todo tras la riada en La Rinconada",
-   "resumen": "La riada destruyó viviendas y sepultó varios vehículos. Uno de los afectados contó que perdió todas sus pertenencias y ahora intenta rescatar lo poco que que...",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/dirigente-del-transporte-pesado-al-gobierno-levanten-la-subvencion-de-la-gasolina-asi-no-va-a-faltar-OM25833508",
-   "titulo": "Dirigente del transporte pesado al Gobierno: “Levanten la subvención de la gasolina, así no va a faltar”",
-   "resumen": "En medio de las filas que se registran en los surtidores a poco de que se acabe el año, el dirigente Pedro Quispe pidió claridad en torno a la subvención y e...",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://futbol.unitel.bo/aurora-refuerza-su-ofensiva-con-el-fichaje-del-delantero-victor-abrego-FM25834155",
-   "titulo": "Aurora refuerza su ofensiva con el fichaje del delantero Víctor Ábrego",
-   "resumen": "Aurora suma un nuevo futbolista para afrontar la temporada 2027. Se trata del delantero Víctor Ábrego, quien reforzará el plantel celeste de cara al torneo de la División Profesional y la participación en la fase inicial de la Copa Sudamericana. “Damos la bienvenida a nuestro nuevo guerrero celeste ...",
-   "fecha": "2026-12-31T01:03:23.150471+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/defensoria-pueblo-inicia-investigacion-oficio-presunta-falta-atencion-medica-dos-policias-heridos-santa-cruz/202612302058561001265.html",
-   "titulo": "Defensoría del Pueblo inicia investigación por presunta falta de atención médica a dos policías heridos en Santa Cruz",
-   "resumen": "La institución realizará requerimientos de información e intervenciones en el Hospital San Juan de Dios y el SEDES para esclarecer las circunstancias del hecho. Además, verificará las condiciones de atención médica y el posible incumplimiento de los protocolos de emergencia.",
-   "fecha": "2026-12-31T00:58:56+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.opinion.com.bo/cochabamba/carta-organica-paso-control-constitucionalidad-resta-consulta-poblacion/202612302057301001264.html",
-   "titulo": "Carta Orgánica ya pasó Control de Constitucionalidad, resta la consulta a la población",
-   "resumen": "El Concejo Municipal explica que al no existir Sala Plena en el Tribunal Constitucional Plurinacional, aún no se puede cumplir este último paso.",
-   "fecha": "2026-12-31T00:57:30+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/relator%C3%ADa-de-la-cidh-escuchar%C3%A1-periodistas-bolivianos-por-el-fallo-contra-tres-medios",
-   "titulo": "Relatoría de la CIDH escuchará a periodistas bolivianos por el fallo contra tres medios",
-   "resumen": "La Relatoría Especial para la Libertad de Expresión (RELE) de la Comisión Interamericana de Derechos Humanos (CIDH) escuchará a representantes del periodismo boliviano el próximo 5 de enero, en una reunión virtual tras el fallo judicial que obligó a tres medios de comunicación a rectificar sus publicaciones.",
-   "fecha": "2026-12-31T00:52:32+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/dejan-manos-alp-cargo-consejero-carlos-spencer_1798678009",
-   "titulo": "Dejan en manos de la ALP el cargo de consejero de Carlos Spencer",
-   "resumen": "Carlos Spencer está detenido preventivamente en Palmasola, por un caso de violencia intrafamiliar",
-   "fecha": "2026-12-31T00:46:49+00:00",
    "medio": "El Deber"
   }
  ]
