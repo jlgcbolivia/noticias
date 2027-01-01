@@ -1,8 +1,8 @@
 {
- "actualizado": "2027-01-01T01:13:05.413370+00:00",
+ "actualizado": "2027-01-01T02:14:12.644377+00:00",
  "estado": {
   "Los Tiempos": 20,
-  "Opinión": 0,
+  "Opinión": 20,
   "El Deber": 25,
   "La Razón": 0,
   "Unitel": 20,
@@ -10,10 +10,38 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://erbol.com.bo/nacional/paz-asegura-que-bolivia-empezar%C3%A1-crecer-en-2027-tras-un-a%C3%B1o-dif%C3%ADcil",
+   "titulo": "Paz asegura que Bolivia empezará a crecer en 2027 tras un año difícil",
+   "resumen": "El presidente Rodrigo Paz afirmó que Bolivia comenzará a crecer en 2027, al que proyectó como el año del despegue, después de un 2026 que calificó como difícil y duro. \"El 2027 será un año donde empezaremos a crecer, por eso esta noche abrácense, sientan esa fuerza, sientan esa fortaleza, sientan esa esperanza de que este próximo año será un buen año para Bolivia, será un año del despegue\", manifestó en su mensaje de Año Nuevo. El mandatario…",
+   "fecha": "2027-01-01T02:08:27+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://oxigeno.bo/evo-advierte-este-2027-corresponde-recuperar-la-patria/?utm_source=rss&utm_medium=rss&utm_campaign=evo-advierte-este-2027-corresponde-recuperar-la-patria",
+   "titulo": "Evo advierte: “Este 2027 corresponde recuperar la patria”",
+   "resumen": "En un corto mensaje publicado en sus cuentas en las redes sociales por las fiestas de fin de año, el expresidente del Estado, Evo Morales, advirtió que el 2027 “corresponde… The post Evo advierte: “Este 2027 corresponde recuperar la patria” first appeared on Oxígeno Digital .",
+   "fecha": "2027-01-01T01:45:24+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://oxigeno.bo/paz-afirma-que-se-logro-ordenar-la-casa-y-asegura-que-el-2027-bolivia-empezara-a-crecer/?utm_source=rss&utm_medium=rss&utm_campaign=paz-afirma-que-se-logro-ordenar-la-casa-y-asegura-que-el-2027-bolivia-empezara-a-crecer",
+   "titulo": "Paz afirma que se logró “ordenar la casa” y asegura que el 2027 Bolivia “empezará a crecer”",
+   "resumen": "En su mensaje de fin de año, el presidente del Estado, Rodrigo Paz, afirmó que el 2026 “ha sido difícil”, pero aseguró que logró “ordenar la casa” y prometió que… The post Paz afirma que se logró “ordenar la casa” y asegura que el 2027 Bolivia “empezará a crecer” first appeared on Oxígeno Digital .",
+   "fecha": "2027-01-01T01:33:40+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/calendario-lunar-2027-como-se-vera-la-luna-en-enero-desde-estados-unidos/",
+   "titulo": "Calendario lunar 2027: cómo se verá la luna en enero desde Estados Unidos",
+   "resumen": "Cada semana trae nuevas etapas en el ciclo de la Luna. Descubre que nos depara en las siguientes noches",
+   "fecha": "2027-01-01T01:16:09+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/paz-dice-que-el-2027-sera-el-ano-del-despegue-y-el-cambio-climatico-sera-uno-de-los-retos-EK25855302",
    "titulo": "Paz dice que el 2027 será el año del “despegue” y el cambio climático será uno de los retos",
@@ -69,6 +97,13 @@
    "resumen": "El último Gabinete de ministros de 2026, realizado vía virtual, aprobó seis decretos supremos y garantizó que el precio del Gas Licuado de Petróleo (GLP) no sufrirá modificaciones durante los… The post Gabinete virtual aprueba seis decretos y garantiza que el precio del GLP no sufrirá modificaciones first appeared on Oxígeno Digital .",
    "fecha": "2027-01-01T01:13:05.413370+00:00",
    "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/2027-sera-ano-donde-empezaremos-crecer-afirma-presidente-paz_1798765699",
+   "titulo": "\"El 2027 será un año donde empezaremos a crecer\" afirma el presidente Paz",
+   "resumen": "Asimismo, el primer mandatario reconoció que \"tendremos retos varios, seguir ordenando, dando la estabilidad económica y la reactivación de la economía\"",
+   "fecha": "2027-01-01T01:08:19+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/economia/banco-central-apuesta-estabilidad-cambiaria-recuperacion-economica-bolivia_1798763185",
@@ -3478,41 +3513,6 @@
    "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
    "fecha": "2026-12-30T16:53:51.261502+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/muere-25-anos-diogenes-arquero-santos-brasil-accidente-lancha-junto-hijo_1798649501",
-   "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo",
-   "resumen": "Las investigaciones preliminares indican que no se trató de un choque, sino que una de las embarcaciones habría volcado debido a condiciones adversas para la navegación. En esa lancha viajaban unas 14 o 15 personas, incluido el piloto.",
-   "fecha": "2026-12-30T16:51:41+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/dinero/privados-cambian-estrategia-seguir-vigentes-mercado-inmobiliario_1798649477",
-   "titulo": "Privados cambian de estrategia para seguir vigentes en el mercado inmobiliario",
-   "resumen": "A pesar de la caída de la inversión pública, las empresas apuestan por un mercado alejado del Estado",
-   "fecha": "2026-12-30T16:51:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/bcb-destaca-que-se-lograr%C3%A1-el-%E2%80%9Cgran-objetivo%E2%80%9D-de-cerrar-la-gesti%C3%B3n-con-inflaci%C3%B3n-de-un",
-   "titulo": "BCB destaca que se logrará el “gran objetivo” de cerrar la gestión con inflación de un dígito",
-   "resumen": "El presidente del Banco Central de Bolivia (BCB), David Espinoza, afirmó que el país alcanzará el “gran objetivo” de cerrar la gestión 2026 con una inflación de un solo dígito, con una proyección preliminar cercana al 9%, como resultado de las medidas de política monetaria implementadas durante el año. “Vamos a cumplir el objetivo que nos habíamos planteado de que la inflación cierre este año en un dígito, sea menor al 10%”, manifestó Espinoza…",
-   "fecha": "2026-12-30T16:48:33+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/fiscalia-cita-laura-rojas-como-testigo-caso-contra-roger-mariaca",
-   "titulo": "Fiscalía cita a Laura Rojas como testigo en caso contra Roger Mariaca",
-   "resumen": "El Ministerio Público convocó a la exdiputada Laura Rojas para declarar como testigo dentro de una investigación penal en la que figura como denunciado el exfiscal general del Estado Roger Mariaca Montenegro y otras personas. La citación fue emitida por la Fiscalía Departamental de La Paz, aunque no detalla los hechos específicos que motivaron el proceso. La orden fiscal, fechada el 23 de diciembre, corresponde al caso con CUD 201102062600155,…",
-   "fecha": "2026-12-30T16:41:07+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/arrestan-a-conductor-de-uber-por-cobrar-mas-de-usd-26500-a-una-pasajera-de-90-anos/",
-   "titulo": "Arrestan a conductor de Uber por cobrar más de USD 26.500 a una pasajera de 90 años",
-   "resumen": "Admitió a la policía que eligió a la víctima porque vivía en una residencia para mayores y que ya había estafado a otra persona de esa edad",
-   "fecha": "2026-12-30T16:39:08+00:00",
-   "medio": "Infobae"
   }
  ]
 }
