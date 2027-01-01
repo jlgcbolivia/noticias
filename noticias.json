@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T15:53:41.674888+00:00",
+ "actualizado": "2027-01-01T16:52:44.546408+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,83 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/la-paz-reportan-10-muertos-en-embarrancamiento-de-vehiculo-en-el-que-viajaban-integrantes-de-sabor-cumbiero-GJ25860688",
+   "titulo": "La Paz: Reportan 10 muertos en embarrancamiento de vehículo en el que viajaban integrantes de “Sabor Cumbiero”",
+   "resumen": "Una vagoneta roja en la que viajaban integrantes de la agrupación “Sabor Cumbiero” se embarrancó entre 250 y 300 metros en la ruta hacia Sorata y Consata, en...",
+   "fecha": "2027-01-01T16:52:44.546408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/amplian-vigencia-de-cero-arancel-para-importar-maquinaria-repuestos-de-autos-y-dispositivos-electronicos-BJ25860089",
+   "titulo": "Amplian vigencia de cero arancel para importar maquinaria, repuestos de autos y dispositivos electrónicos",
+   "resumen": "Con el Decreto Supremo 5805, el presidente Rodrigo Paz amplió hasta el 30 de junio de este año la vigencia de cero gravamen arancelario para imporar equipos ...",
+   "fecha": "2027-01-01T16:52:44.546408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/alcalde-de-la-paz-atribuye-deslizamiento-en-bajo-llojeta-a-filtraciones-de-agua-pero-descarta-riesgo-en-mas-casas-LK25859534",
+   "titulo": "Alcalde de La Paz atribuye deslizamiento en Bajo Llojeta a filtraciones de agua, pero descarta riesgo en más casas",
+   "resumen": "La autoridad municipal verificó el talud de este viernes y cuestionó versiones que calificó de alarmistas. Ante ello anunció monitoreo permanente sobre la av...",
+   "fecha": "2027-01-01T16:52:44.546408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-primera-precarnavalera-se-disfrutara-este-sabado-IL25844387",
+   "titulo": "La primera precarnavalera se disfrutará este sábado",
+   "resumen": "Bajo la temática colonial y un recorrido de 11 cuadras, la primera precarnavalera dará inicio a las actividades del Carnaval cruceño 2027 en el centro de la ...",
+   "fecha": "2027-01-01T16:52:44.546408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/choque-en-la-avenida-cumavi-y-septimo-anillo-involucra-a-una-patrulla-policial-en-santa-cruz-FJ25860234",
+   "titulo": "Choque en la avenida Cumavi y séptimo anillo involucra a una patrulla policial en Santa Cruz",
+   "resumen": "El hecho ocurrió a primeras horas de este viernes y movilizó a equipos de auxilio y efectivos de la EPI Villa 1.º de Mayo; aún no se se conocer el reporte of...",
+   "fecha": "2027-01-01T16:52:44.546408+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/dockweiler-niega-%E2%80%9Censa%C3%B1amiento%E2%80%9D-contra-arias-afirma-que-auditor%C3%ADas-derivaron-en-22",
+   "titulo": "Dockweiler niega “ensañamiento” contra Arias; afirma que auditorías derivaron en 22 denuncias contra el exalcalde",
+   "resumen": "El alcalde de La Paz, César Dockweiler, negó este viernes que exista “ensañamiento” o persecución política contra el exalcalde Iván Arias, tras su aprehensión, y afirmó que las auditorías realizadas por la actual administración municipal derivaron en 22 denuncias contra la exautoridad, de un total de 65 presentadas ante el Ministerio Público. Dockweiler explicó que, al asumir la gestión municipal, cumplió su compromiso de realizar auditorías…",
+   "fecha": "2027-01-01T16:43:22+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/millones-personas-alerta-maxima-fuertes-lluvias-inundaciones-california_1798820270",
+   "titulo": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California",
+   "resumen": "Una masa de aire cargada de humedad procedente del Pacífico, conocida como río atmosférico, descargará con su máxima intensidad hoy viernes en el sur del territorio",
+   "fecha": "2027-01-01T16:17:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/bolivia-acumula-1315-feminicidios-y-solo-el-3118-tiene-sentencia",
+   "titulo": "Bolivia acumula 1.315 feminicidios y solo el 31,18% tiene sentencia",
+   "resumen": "Iván Ramos - Periodismo que Cuenta Bolivia cerró 2026 con 92 feminicidios y un acumulado de 1.315 casos desde 2013. De ese total, apenas 410 tienen sentencia, equivalente al 31,18%, según el Sistema de Monitoreo de Progresos en Derechos Humanos de la Comunidad de Derechos Humanos, con datos del Ministerio Público. La directora ejecutiva de la Coordinadora de la Mujer, Tania Sánchez, y la presidenta de la Red de Lucha Contra la Violencia de…",
+   "fecha": "2027-01-01T16:06:16+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/nueva-york-puso-en-vigor-una-ley-que-obliga-a-las-empresas-de-ia-a-reportar-incidentes-criticos-de-seguridad-en-72-horas/",
+   "titulo": "Nueva York puso en vigor una ley que obliga a las empresas de IA a reportar incidentes críticos de seguridad en 72 horas",
+   "resumen": "La normativa suma transparencia para gigantes tecnológicos y abre un portal ciudadano. Los detalles",
+   "fecha": "2027-01-01T16:00:40+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/que-es-burnout-como-saber-cansancio-convirtio-agotamiento-laboral/202701011157121001345.html",
+   "titulo": "¿Qué es el burnout y cómo saber si el cansancio se convirtió en agotamiento laboral?",
+   "resumen": "La Organización Mundial de la Salud (OMS) reconoce el burnout en la Clasificación Internacional de Enfermedades (CIE-11) como un fenómeno ocupacional asociado al estrés laboral crónico que no ha sido gestionado con éxito. No lo clasifica como una enfermedad médica independiente y aclara que el concepto se limita al contexto del trabajo.",
+   "fecha": "2027-01-01T15:57:12+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/tendencias/harry-potter-rompe-records-hbo-pese-boicot-j-k-rowling/202701011155041001343.html",
+   "titulo": "Harry Potter rompe récords en HBO pese al boicot contra J.K. Rowling",
+   "resumen": "La adaptación de HBO de Harry Potter y la piedra filosofal arrasó en su estreno, pese a los llamados a boicotearla por las posturas de J.K. Rowling sobre los derechos de las personas trans. El primero de los dos episodios lanzados en Navidad...",
+   "fecha": "2027-01-01T15:55:04+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://unitel.bo/noticias/economia/conductores-de-cisternas-lamentan-que-pasaron-ano-nuevo-en-la-fila-en-la-refineria-MK25859566",
    "titulo": "Conductores de cisternas lamentan que pasaron Año Nuevo en la fila en la refinería",
    "resumen": "Los conductores indicaron que esperan hace más de una semana poder descargar combustible en la refinería de Palmasola y no tienen respuesta",
@@ -27,6 +104,13 @@
    "resumen": "De acuerdo con los registros audiovisuales circulantes, el vehículo habría caído a un barranco y en las imágenes se escucha a uno de los ocupantes pedir auxi...",
    "fecha": "2027-01-01T15:53:41.674888+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/pedido-evo-reunion-gobierno-dice-no-dialoga-profugos-justicia_1798818709",
+   "titulo": "Pedido de Evo por reunión: Gobierno dice que no dialoga con prófugos de la justicia",
+   "resumen": "Evo Morales propuso trasladar la reunión con las Seis Federaciones del Trópico a Lauca Ñ. El Gobierno rechazó la invitación y planteó dialogar solo con dirigencias legítimas y legales",
+   "fecha": "2027-01-01T15:51:49+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/innovacion-educativa/basta-saber-comunicar-profesion-tambien-construye-reputacion-digital/202701011148161001341.html",
@@ -3428,90 +3512,6 @@
    "titulo": "Investigan de oficio, por el delito de incumplimiento de deberes, al personal de salud acusado de omitir el pedido de atención médica para el policía herido",
    "resumen": "Dos profesionales de salud fueron desvinculados del hospital San Juan de Dios, luego de ser denunciados públicamente tras la difusión de videos donde se observa la falta de atención oportuna a un efectivo policial que fue herido de bala y posterior a ello, murió",
    "fecha": "2026-12-30T22:09:35+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/opinion/la-unidad-educativa-como-fuente-de-vida-de-la-comunidad",
-   "titulo": "La unidad educativa como fuente de vida de la comunidad",
-   "resumen": "Por: Angela Sigrid Uruchi Garcia* Los mejores años de mi juventud los pasé viajando, conociendo lugares, unidades educativas, distritos y distintos contextos que me ayudaron a ver la realidad. Esa realidad no se parece a ninguna otra, aunque sea el mismo distrito, porque cada unidad educativa aporta vida a las comunidades pequeñas. Las escuelas generan economía, son un medio de socialización y un espacio esperado donde los padres de familia…",
-   "fecha": "2026-12-30T22:08:40+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-tribunal-de-estados-unidos-nego-a-tres-cubanos-con-i-220a-la-posibilidad-de-reabrir-sus-casos-migratorios/",
-   "titulo": "Un tribunal de Estados Unidos negó a tres cubanos con I-220A la posibilidad de reabrir sus casos migratorios",
-   "resumen": "El panel aplicó un precedente de noviembre vigente en Florida, Georgia y Alabama: solo sirve el parole humanitario, no la liberación bajo palabra que documenta ese formulario",
-   "fecha": "2026-12-30T22:03:08+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/gobierno-destinara-bs-6-2-millones-atender-viviendas-afectadas-desastres-naturales_1798667380",
-   "titulo": "Gobierno destinará Bs 6,2 millones para atender viviendas afectadas por desastres naturales",
-   "resumen": "El director ejecutivo de la Agencia Estatal de Vivienda (AEVivienda), Jorge Vaca, informó que se atenderán las emergencias relacionadas con viviendas afectadas, siempre y cuando las gobernaciones o los municipios declaren el estado de emergencia y adjunten la lista de personas damnificadas",
-   "fecha": "2026-12-30T21:49:40+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/tras-someterse-a-un-proceso-abreviado-sentencian-a-complices-del-colombiano-que-asesino-a-un-policia-y-dos-civiles-JN25829624",
-   "titulo": "Tras someterse a un proceso abreviado, sentencian a cómplices del colombiano que asesinó a un policía y dos civiles",
-   "resumen": "Según el reporte de la Fiscalía, las cuatro personas fueron sentenciadas a dos años de cárcel, lo que no amerita privación de libertad, es decir, reciben per...",
-   "fecha": "2026-12-30T21:47:28.528203+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-investiga-a-funcionarios-del-hospital-san-juan-de-dios-acusados-de-no-atender-a-un-policia-herido-AN25829449",
-   "titulo": "Fiscalía investiga a funcionarios del hospital San Juan de Dios acusados de no atender a un policía herido",
-   "resumen": "Los funcionarios públicos que presuntamente no atendieron oportunamente a un oficial herido serán investigados por incumplimiento de deberes, indicó la Fisca...",
-   "fecha": "2026-12-30T21:47:28.528203+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/politica/bolivia-firma-la-declaracion-del-escudo-de-las-americas-que-acusa-a-cuba-de-desarrollar-drones-y-misiles-JN25828450",
-   "titulo": "Bolivia firma la declaración del Escudo de las Américas que acusa a Cuba de desarrollar drones y misiles",
-   "resumen": "El martes por la noche se desarrolló el encuentro del Escudo de las Américas que se realizó en Florida (Estados Unidos) tras convocatoria de Donald Trump",
-   "fecha": "2026-12-30T21:47:28.528203+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/mujer-encubrio-asesino-padre-hermano-recibe-dos-anos-condena_1798667131",
-   "titulo": "Mujer que encubrió al asesino de su padre y hermano recibe dos años de condena",
-   "resumen": "Según la Policía, la mujer tenía conocimiento de la deuda de $us 21.000 que su pareja reclamaba a sus familiares, así como de las amenazas y los cobros previos al ataque",
-   "fecha": "2026-12-30T21:45:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/el-jefe-de-ia-de-microsoft-hizo-15-predicciones-para-2027-espera-un-desastre-y-una-pausa-mundial/",
-   "titulo": "El jefe de IA de Microsoft hizo 15 predicciones para 2027: espera un desastre y una pausa mundial",
-   "resumen": "Mustafa Suleyman pide frenar una carrera que él mismo corre. Y le puso plazo a todo: los próximos 12 meses",
-   "fecha": "2026-12-30T21:40:57+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/oruro-alcaldia-acfo-llevan-pugna-carnaval-justicia_1798666717",
-   "titulo": "Oruro: Alcaldía y ACFO llevan la pugna por el Carnaval a la justicia",
-   "resumen": "Este martes, el alcalde Iván Quispe aseguró que envió hace unas semanas varias notas a la ACFO con una propuesta del municipio para apoyar en la organización del Carnaval y sostener reuniones de coordinación, pero no recibió respuesta ni contó con la asistencia de los representantes de los folkloristas",
-   "fecha": "2026-12-30T21:38:37+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/sentencian-cuatro-complices-colombiano-que-asesino-padre-hijo-policia-santa-cruz/202612301737251001261.html",
-   "titulo": "Sentencian a cuatro cómplices del colombiano que asesinó a padre e hijo y a un policía en Santa Cruz",
-   "resumen": "Los cuatro acusados fueron sentenciados a dos años de cárcel por encubrimiento y podrían acogerse al perdón judicial para evitar ir a prisión, siempre que cumplan los requisitos establecidos.",
-   "fecha": "2026-12-30T21:37:25+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/yungas-camion-embarranca-20-metros-bomberos-buscan-conductor_1798666635",
-   "titulo": "Yungas: un camión se embarranca más de 20 metros y bomberos buscan al conductor",
-   "resumen": "Equipos especializados realizan las labores de búsqueda; sin embargo, el elevado caudal del río y la fuerza de la corriente dificultan el trabajo de los rescatistas",
-   "fecha": "2026-12-30T21:37:15+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/oriente-petrolero-cancela-deuda-impuestos-nacionales_1798666489",
-   "titulo": "Oriente Petrolero cancela su deuda con Impuestos Nacionales",
-   "resumen": "El vicepresidente René Urioste confirmó el pago de Bs 120.000 y adelantó que en las próximas horas también se cancelará una cuota salarial al primer plantel.",
-   "fecha": "2026-12-30T21:34:49+00:00",
    "medio": "El Deber"
   }
  ]
