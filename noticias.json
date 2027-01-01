@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T05:04:56.344708+00:00",
+ "actualizado": "2027-01-01T06:00:34.098641+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,27 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/",
+   "titulo": "El exdictador cubano Raúl Castro se pronunció por primera vez tras el ataque de Estados Unidos: “Venceremos todos los obstáculos”",
+   "resumen": "El exlíder del régimen comunista, de 95 años, no transmitió directamente el comunicado, sino que su contenido se dio a conocer a través de los medios oficiales de la isla",
+   "fecha": "2027-01-01T05:30:54+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/los-democratas-asumiran-el-control-del-congreso-de-eeuu-y-abriran-un-frente-de-confrontacion-con-trump-por-su-politica-exterior/",
+   "titulo": "Los demócratas asumirán el control del Congreso de EEUU y abrirán un frente de confrontación con Trump por su política exterior",
+   "resumen": "A partir del domingo, la oposición controlará ambas cámaras del Legislativo por primera vez desde el regreso del republicano a la Casa Blanca y podrá impulsar investigaciones, bloquear nominaciones y cuestionar sus decisiones militares",
+   "fecha": "2027-01-01T05:18:47+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/hospitales-cochabamba-tienen-equipos-carecen-especialistas-utilizarlos/202701010105001001329.html",
+   "titulo": "Hospitales en Cochabamba tienen equipos, pero carecen de especialistas para utilizarlos",
+   "resumen": "Nelson Gallinate advirtió que algunos establecimientos, como en Aiquile, cuentan con equipamiento nuevo que no puede aprovecharse por la falta de profesionales.",
+   "fecha": "2027-01-01T05:05:00+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://www.opinion.com.bo/cochabamba/puntos-criticos-via-congestionamiento-lluvias-dificultan-viajes-tropico/202701010102091001328.html",
    "titulo": "Puntos críticos en la vía, congestionamiento y lluvias dificultan viajes al Trópico",
@@ -244,6 +265,13 @@
    "resumen": "",
    "fecha": "2026-12-31T23:41:36.100069+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/policial/bolivia-registra-promedio-26-casos-mes-violencia-sexual-digital-menores-edad/202612311927471001323.html",
+   "titulo": "Bolivia registra en promedio 26 casos al mes de violencia sexual digital contra menores de edad",
+   "resumen": "La Fiscalía reportó 286 casos entre enero y noviembre de 2026, en el marco de la Ley 1636. La Paz, Santa Cruz y Cochabamba concentran la mayor cantidad de registros.",
+   "fecha": "2026-12-31T23:27:47+00:00",
+   "medio": "Opinión"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-designo-a-lee-zeldin-como-embajador-interino-de-estados-unidos-ante-la-onu/",
@@ -3485,34 +3513,6 @@
    "resumen": "Lula asumirá en esa fecha su cuarto mandato presidencial en Brasilia, con la sesión solemne en el Congreso Nacional y actividades protocolares en el Palacio de Planalto y el Palacio Itamaraty",
    "fecha": "2026-12-30T17:51:03+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/pido-justicia-para-mi-hermano-familia-del-suboficial-mora-exige-esclarecer-su-muerte-tras-operativo-en-el-plan-tres-mil-FN25820555",
-   "titulo": "“Pido justicia para mi hermano”: familia del suboficial Mora exige esclarecer su muerte tras operativo en el Plan Tres Mil",
-   "resumen": "Desde el velorio en Santa Cruz, la hermana del suboficial Mora expresó su conmoción por la difusión de versiones en redes sociales, destacó la vocación del e...",
-   "fecha": "2026-12-30T17:49:50.975084+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/cochabamba-despedira-el-ano-con-lluvias-una-alerta-naranja-esta-vigente-para-el-departamento-DN25821103",
-   "titulo": "Cochabamba despedirá el año con lluvias, una alerta naranja está vigente para el departamento",
-   "resumen": "Desde Senamhi señalaron la probabilidad de desbordes de ríos es muy alta ante el pronóstico de fuertes precipitaciones para este jueves",
-   "fecha": "2026-12-30T17:49:50.975084+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/madre-de-hombre-acribillado-en-el-tropico-tiene-antecedentes-por-narcotrafico-dice-la-fiscalia-OO25819869",
-   "titulo": "Madre de hombre acribillado en el trópico tiene antecedentes por narcotráfico, dice la Fiscalía",
-   "resumen": "El sujeto fue hallado con más de 50 disparos de arma de fuego en el cuerpo, ahora se investiga a su entorno para conocer los posibles móviles",
-   "fecha": "2026-12-30T17:49:50.975084+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/emergencia-por-el-nino-una-poblacion-de-paraguay-se-inunda-y-alistan-evacuaciones-HN25820227",
-   "titulo": "Emergencia por El Niño: Una población de Paraguay se inunda y alistan evacuaciones",
-   "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
-   "fecha": "2026-12-30T17:49:50.975084+00:00",
-   "medio": "Unitel"
   }
  ]
 }
