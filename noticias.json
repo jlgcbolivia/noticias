@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T03:59:03.270351+00:00",
+ "actualizado": "2027-01-01T05:04:56.344708+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/puntos-criticos-via-congestionamiento-lluvias-dificultan-viajes-tropico/202701010102091001328.html",
+   "titulo": "Puntos críticos en la vía, congestionamiento y lluvias dificultan viajes al Trópico",
+   "resumen": "Solo en días recientes, Mario Ramos, dirigente del transporte Libre, reportó una veintena de accidentes por la situación de la carretera.",
+   "fecha": "2027-01-01T05:02:09+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://eju.tv/2026/12/bancos-rechazan-y-piden-revisar-la-disposicion-que-impide-la-distribucion-de-sus-utilidades/",
    "titulo": "Bancos rechazan y piden revisar la disposición que impide la distribución de sus utilidades",
@@ -3506,13 +3513,6 @@
    "resumen": "”El 95% de Villa Oliva está con agua. Vamos a evacuar en el transcurso del día de hoy”, dijo a la radio ABC Cardinal el comandante de las Fuerzas Militares, ...",
    "fecha": "2026-12-30T17:49:50.975084+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/moneda-bolivia-fue-deprecio-mundo-2026-revela-economia-pais_1798651854",
-   "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-   "resumen": "La moneda boliviana perdió el 41,53% de su valor frente al dólar en los primeros once meses de 2026, según datos de Bloomberg, que la situó en noviembre como la que más se depreció del mundo este año.",
-   "fecha": "2026-12-30T17:30:54+00:00",
-   "medio": "El Deber"
   }
  ]
 }
