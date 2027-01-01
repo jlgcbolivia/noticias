@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:46:00.458627+00:00",
+ "actualizado": "2027-01-01T21:42:24.993567+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,83 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/seguridad/tres-integrantes-de-sabor-cumbiero-estan-internados-en-un-hospital-con-lesiones-en-el-craneo-y-la-region-facial-JJ25863138",
+   "titulo": "Tres integrantes de Sabor Cumbiero están internados en un hospital con lesiones en el cráneo y la región facial",
+   "resumen": "El embarrancamiento de la vagoneta dejó 10 personas fallecidas y cinco heridas. La agrupación musical se dirigía a la localidad paceña de Consata, en la prov...",
+   "fecha": "2027-01-01T21:42:24.993567+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/no-trabajamos-con-armamento-ofensivo-dice-militar-cubano-tras-reconocer-que-fabricaban-drones-aereos-y-navales-HJ25864838",
+   "titulo": "“No trabajamos con armamento ofensivo”, dice militar cubano tras reconocer que fabricaban drones aéreos y navales",
+   "resumen": "Para justificar sus bombardeos del lunes, Estados Unidos afirmó que Cuba desarrollaba un programa de drones y misiles capaz de alcanzar su territorio.",
+   "fecha": "2027-01-01T21:42:24.993567+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/las-carreteras-cobran-vidas-cada-mes-el-reclamo-de-lara-tras-el-embarrancamiento-con-10-muertos-en-la-paz-JJ25863749",
+   "titulo": "“Las carreteras cobran vidas cada mes”, el reclamo de Lara tras el embarrancamiento con 10 muertos en La Paz",
+   "resumen": "La autoridad también expresó sus condolencias a las familias de las víctimas e instó a la ABC, la Gobernación de La Paz y los municipios a intervenir rutas d...",
+   "fecha": "2027-01-01T21:42:24.993567+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/que-se-sabe-de-la-investigacion-sobre-el-asesinato-de-una-pareja-en-el-tropico-de-cochabamba-FJ25861114",
+   "titulo": "¿Qué se sabe de la investigación sobre el asesinato de una pareja en el trópico de Cochabamba?",
+   "resumen": "Un hombre y una mujer fueron acribilladas dentro de una vagoneta tipo Noah por sujetos en motocicleta en Entre Ríos, Trópico de Cochabamba.",
+   "fecha": "2027-01-01T21:42:24.993567+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/santa-cruz-recibe-el-ano-nuevo-con-dos-nacimientos-en-el-hospital-de-la-mujer-BJ25862883",
+   "titulo": "Santa Cruz recibe el Año Nuevo con dos nacimientos en el Hospital de la Mujer",
+   "resumen": "El reporte médico señala que las madres y los recién nacidos se encuentran estables y no requieren cuidados especiales",
+   "fecha": "2027-01-01T21:42:24.993567+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/cuba-reconoce-programa-de-drones-defensivos-pero-niega-amenaza-a-eeuu-CJ25864125",
+   "titulo": "Cuba reconoce programa de drones defensivos, pero niega amenaza a EEUU",
+   "resumen": "El reconocimiento cubano llega después de que un informe de inteligencia estadounidense advirtiera sobre el desarrollo de drones armados en la isla",
+   "fecha": "2027-01-01T21:42:24.993567+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/gery-vargas-jordy-aleman-fifa-dio-conocer-lista-arbitros-bolivianos-2027_1798838554",
+   "titulo": "Sin Gery Vargas y con Jordy Alemán, la FIFA dio a conocer la lista de árbitros bolivianos para 2027",
+   "resumen": "La nómina internacional presenta ocho novedades para esta temporada y mantiene al cuestionado árbitro tarijeño, quien afronta un proceso disciplinario.",
+   "fecha": "2027-01-01T21:22:34+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/fuga-gas-provoca-incendio-restaurante-afecta-tres-habitaciones-aledanas_1798838067",
+   "titulo": "Fuga de gas provoca incendio en un restaurante y afecta a tres habitaciones aledañas",
+   "resumen": "Tres unidades de bomberos atendieron la emergencia y tras más de tres horas de trabajo, controlaron el fuego. Un restaurante y tres habitaciones en un inmueble, fueron afectadas",
+   "fecha": "2027-01-01T21:16:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/propuesta-dialogo-evo-gobierno-responde-dialogamos-profugos-justicia/202701011708111001351.html",
+   "titulo": "Tras propuesta de diálogo de Evo, Gobierno responde: “No dialogamos con prófugos de la justicia”",
+   "resumen": "La respuesta surge después de que Morales enviara una carta en la que invitó a ministros de Estado a participar este 2 de enero, a las 10:00, en una reunión de evaluación y planificación de la gestión 2027 con representantes de las Seis Federaciones del Trópico, en Lauca Ñ.",
+   "fecha": "2027-01-01T21:08:11+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20270101/cuba-reconoce-fabrica-drones-pero-niega-amenaza-eeuu",
+   "titulo": "Cuba reconoce fábrica de drones, pero niega amenaza a EEUU",
+   "resumen": "Cuba reconoció este viernes que fabricaba drones \"aéreos\" y \"navales\" defensivos en la instalación bombardeada el lunes por Estados Unidos, según un responsable militar cubano. La agencia AFP participó en una visita para la prensa en la Empresa Militar Industrial Granma, situada en el barrio Casablanca de La Habana. Allí, el capitán Lázaro Hernández Gómez, director de la empresa, estimó que en la fábrica \"habrían de los (drones) aéreos 20, 30\" y…",
+   "fecha": "2027-01-01T20:50:23+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/canada-rechazo-los-aranceles-anunciados-por-trump-y-analiza-represalias/",
+   "titulo": "Canadá rechazó los aranceles anunciados por Trump y analiza represalias",
+   "resumen": "Las autoridades canadienses consideran injustificado el aumento del gravamen automotor y el jefe de Gobierno afirmó que no dudará en adoptar las medidas necesarias para proteger a los trabajadores del país",
+   "fecha": "2027-01-01T20:46:21+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://unitel.bo/noticias/sociedad/familias-de-tipuani-pasan-el-primer-dia-del-2027-buscando-sus-pertenencias-entre-el-lodo-que-dejo-la-riada-PJ25862368",
    "titulo": "Familias de Tipuani pasan el primer día del 2027 buscando sus pertenencias entre el lodo que dejó la riada",
    "resumen": "Tras la riada de hace unos días, que destruyó viviendas y arrastró vehículos, muebles y otros objetos de valor, las familias damnificadas pasaron el Año Nuev...",
@@ -27,6 +104,20 @@
    "resumen": "Bomberos tratan de controlar el fuego que afecta al negocio de venta de comida que funciona en el lugar ubicado en la ciudad de Santa Cruz de la Sierra",
    "fecha": "2027-01-01T20:46:00.458627+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/raul-castro-pronuncia-primera-vez-ataque-eeuu-cuba-venceremos-todos-obstaculos/202701011645371001349.html",
+   "titulo": "Raúl Castro se pronuncia por primera vez desde el ataque de EEUU a Cuba: \"Venceremos todos los obstáculos\"",
+   "resumen": "Se trata de la primera vez que Castro, de 95 años, se pronuncia públicamente tras el ataque de Estados Unidos contra La Habana del pasado lunes.",
+   "fecha": "2027-01-01T20:45:37+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20270101/gobierno-cierra-2026-cuatro-medidas-economicas-impulsar-reactivacion",
+   "titulo": "Gobierno cierra 2026 con cuatro medidas económicas para impulsar la reactivación",
+   "resumen": "El Gobierno cerró la gestión 2026 con la aprobación de cuatro decretos supremos que dan continuidad a medidas económicas destinadas a aliviar los costos de importación, fortalecer la actividad productiva y generar mejores condiciones para la reactivación económica del país en 2027, según un reporte del Ministerio de Economía.",
+   "fecha": "2027-01-01T20:44:17+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://oxigeno.bo/la-paz-alcaldia-identifica-tres-factores-por-deslizamiento-en-bajo-llojeta-y-reitera-albergue-peluchin-no-corre-riesgo/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-alcaldia-identifica-tres-factores-por-deslizamiento-en-bajo-llojeta-y-reitera-albergue-peluchin-no-corre-riesgo",
@@ -295,6 +386,20 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://www.lostiempos.com/actualidad/economia/20270101/asfi-ordena-bancos-no-redistribuir-sus-utilidades-asoban-piden",
+   "titulo": "La ASFI ordena a los bancos no redistribuir sus utilidades y Asoban piden reconsiderar la medida",
+   "resumen": "El último día del 2026, la Autoridad de Supervisión del Sistema Financiero (Asfi) emitió una carta circular dirigida a los bancos múltiples y Pyme, en la que les instruye capitalizar el 100% de sus utilidades de 2026. La medida significa que la ganancia se queda en el banco como capital propio en lugar de repartirse, lo que ha provocado que Asoban pide reconsiderar la disposición.",
+   "fecha": "2027-01-01T16:42:18+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/pais/20270101/llojeta-sufre-nuevo-problemas-deslizamiento",
+   "titulo": "Bajo Llojeta sufre de nuevo problemas de deslizamiento",
+   "resumen": "La madrugada de este viernes, en medio de una intensa lluvia, ocurrió un deslizamiento en un punto de Bajo Llojeta, en la ciudad de La Paz. El hecho ocurrió cerca del albergue de animales Peluchín y los vecinos reclaman la reacción de las autoridades municipales. Desde principios de esta semana, vecinos de la calle Nogales en Bajo Llojeta informaron de que las intentas lluvias provocaron el movimiento de tierras y que al menos 60 viviendas…",
+   "fecha": "2027-01-01T16:33:23+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/millones-personas-alerta-maxima-fuertes-lluvias-inundaciones-california_1798820270",
    "titulo": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California",
    "resumen": "Una masa de aire cargada de humedad procedente del Pacífico, conocida como río atmosférico, descargará con su máxima intensidad hoy viernes en el sur del territorio",
@@ -314,6 +419,13 @@
    "resumen": "La normativa suma transparencia para gigantes tecnológicos y abre un portal ciudadano. Los detalles",
    "fecha": "2027-01-01T16:00:40+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/economia/20270101/gobierno-amplia-junio-2027-arancel-cero-importar-maquinaria-repuestos",
+   "titulo": "Gobierno amplía hasta junio de 2027 el arancel cero para importar maquinaria, repuestos y dispositivos electrónicos",
+   "resumen": "El presidente del Estado, Rodrigo Paz, amplió hasta el 30 de junio de 2027 la aplicación del Gravamen Arancelario (GA) del 0% para la importación de maquinaria, equipos, unidades funcionales, repuestos para vehículos y dispositivos electrónicos. La medida fue establecida en el Decreto Supremo 5805, promulgado el 31 de diciembre de 2026. La norma amplía el plazo que inicialmente estaba previsto hasta el 31 de diciembre de 2026, mediante los…",
+   "fecha": "2027-01-01T15:58:11+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/innovacion-educativa/que-es-burnout-como-saber-cansancio-convirtio-agotamiento-laboral/202701011157121001345.html",
@@ -3401,118 +3513,6 @@
    "resumen": "Carlos Spencer está detenido preventivamente en Palmasola, por un caso de violencia intrafamiliar",
    "fecha": "2026-12-31T00:46:49+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/caso-maletas-envian-palmasola-120-dias-presunto-testaferro-romer-saucedo_1798677938",
-   "titulo": "Caso Maletas: envían a Palmasola por 120 días al presunto testaferro de Rómer Saucedo",
-   "resumen": "Saucedo continúa prófugo y tiene un mandamiento de aprehensión vigente. El exmagistrado afirmó encontrarse en el exilio el 4 de noviembre",
-   "fecha": "2026-12-31T00:45:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/este-jueves-31-diciembre-viernes-1-enero-defensoria-ninez-atendera-8-00-20-00_1798677709",
-   "titulo": "Este jueves 31 de diciembre y viernes 1 de enero, la Defensoría de la Niñez atenderá de 8:00 a 20:00",
-   "resumen": "Desde la Defensoría de la Niñez y Adolescencia advierte que la atención será, principalmente, para la emisión de los permisos de viajes de los menores de edad",
-   "fecha": "2026-12-31T00:41:49+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/la-hermana-del-acusado-de-poner-una-bomba-en-la-base-de-la-fuerza-aerea-macdill-pidio-al-juez-salir-de-prision/",
-   "titulo": "La hermana del acusado de poner una bomba en la Base de la Fuerza Aérea MacDill pidió al juez salir de prisión",
-   "resumen": "Ann Mary Zheng ofrece declarar en el caso de su hermano y propone arresto domiciliario con GPS, mientras la Fiscalía federal se opone a su liberación en cualquier condición",
-   "fecha": "2026-12-31T00:39:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-noveno-circuito-frena-las-tres-ordenes-que-obligaban-a-abrir-la-loteria-de-green-cards-para-2027/",
-   "titulo": "El Noveno Circuito frena las tres órdenes que obligaban a abrir la lotería de green cards para 2027",
-   "resumen": "Con la pausa del juez Birotte a su propio fallo en Ivannikov v. Rubio, el Departamento de Estado no tiene ningún plazo judicial vigente para anunciar ni abrir el registro de visas de diversidad",
-   "fecha": "2026-12-31T00:36:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/dejar-atras-pesa-enfocarse-esencial-claves-cumplir-metas-2027_1798676660",
-   "titulo": "Dejar atrás lo que pesa y enfocarse en lo esencial: las claves para cumplir las metas en 2027",
-   "resumen": "Rosario Moreno, Life & Executive Coach, conferencista y directora de Liderazgo Integral, sostuvo que los deseos necesitan un plan, un sistema y constancia para convertirse en realidad, y recordó que el mejor momento para comenzar es el presente",
-   "fecha": "2026-12-31T00:24:20+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/cuba/2026/12/31/trump-notifico-formalmente-al-congreso-de-estados-unidos-sobre-la-operacion-militar-en-el-puerto-de-la-habana/",
-   "titulo": "Trump notificó formalmente al Congreso de Estados Unidos sobre la operación militar en el puerto de La Habana",
-   "resumen": "El mandatario sostuvo que la ofensiva del 28 de diciembre destruyó instalaciones vinculadas al desarrollo y almacenamiento de armamento no tripulado. Aseguró que no participaron tropas terrestres y que la intervención buscó proteger los intereses estadounidenses",
-   "fecha": "2026-12-31T00:20:28+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/hospital-catolico-santa-cruz-inaugura-bloque-papa-francisco-ocho-modernas-habitaciones-internacion_1798676033",
-   "titulo": "Hospital Católico de Santa Cruz inaugura el bloque Papa Francisco con ocho modernas habitaciones de internación",
-   "resumen": "La nueva infraestructura fortalecerá la atención hospitalaria y ofrecerá a los pacientes un ambiente de mayor calidez, comodidad y bienestar durante su proceso de recuperación. El Monseñor Estanislao Dowlaszewicz, bendijo los ambientes",
-   "fecha": "2026-12-31T00:13:53+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/condenaron-a-173-anos-a-la-mujer-que-encerro-a-un-hombre-en-un-auto-y-lo-prendio-fuego-en-indiana/",
-   "titulo": "Condenaron a 173 años a la mujer que encerró a un hombre en un auto y lo prendió fuego en Indiana",
-   "resumen": "El fiscal la describió en la audiencia como la arquitecta del crimen; otro coacusado ya cumple 86 años de prisión y tres más esperan juicio en 2027",
-   "fecha": "2026-12-31T00:02:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/ajedrez-tendra-28-torneos-seis-primeros-meses-ano-incluido-final-nacional_1798674492",
-   "titulo": "El ajedrez tendrá 28 torneos en los seis primeros meses del año, incluido la Final Nacional",
-   "resumen": "En los últimos días se aprobó el rol de competencias del deporte ciencia del país. El principal evento se disputará en Samaipata a mediados de febrero con los mejores de Bolivia",
-   "fecha": "2026-12-30T23:48:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/30/gadi-eisenkot-advirtio-que-israel-todavia-tiene-objetivos-pendientes-en-la-guerra-contra-hamas/",
-   "titulo": "Gadi Eisenkot advirtió que Israel todavía tiene objetivos pendientes en la guerra contra Hamas",
-   "resumen": "El primer ministro israelí anunció que presentará una nueva doctrina de seguridad nacional en un plazo de 140 días, con mayor énfasis en la protección interna",
-   "fecha": "2026-12-30T23:46:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/descartan-suboficial-mora-haya-llegado-hospital-san-juan-dios-pedir-atencion-medica_1798674312",
-   "titulo": "Colegio Médico descarta que el suboficial Mora haya llegado al hospital San Juan de Dios a pedir atención médica",
-   "resumen": "La Fiscalía abrió un proceso de investigación, de oficio, contra el personal de salud del San Juan de Dios que supuestamente no atendió de manera oportuna al policía herido",
-   "fecha": "2026-12-30T23:45:12+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/fiscalia-el-padre-asesinado-no-aprobaba-la-relacion-de-su-hija-con-el-prestamista-gota-a-gota-GM25832260",
-   "titulo": "Fiscalía: El padre asesinado no aprobaba la relación de su hija con el prestamista ‘gota a gota’",
-   "resumen": "Otro de los móviles fue el préstamo de dinero al padre, quien presuntamente tenía una deuda aproximada de más de $us 20.000 con el que compró un vehículo.",
-   "fecha": "2026-12-30T23:43:43.449040+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/ante-anuncio-de-movilizaciones-la-policia-senala-que-resguardara-las-carreteras-para-evitar-bloqueos-AM25832130",
-   "titulo": "Ante anuncio de movilizaciones, la Policía señala que resguardará las carreteras para evitar bloqueos",
-   "resumen": "El comandante departamental de la Policía de La Paz, Ricardo Terrazas, aseguró que las unidades policiales estarán atentas ante cualquier medida de presión q...",
-   "fecha": "2026-12-30T23:43:43.449040+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/muere-actor-espanol-al-caer-de-un-tejado-durante-el-rodaje-de-una-pelicula-KM25832877",
-   "titulo": "Muere actor español al caer de un tejado durante el rodaje de una película",
-   "resumen": "Robles se desempeñó como doble de riesgo y luchador profesional. Uno de sus trabajos más reconocidos fue como doble de Hovik Keuchkerian, quien interpretó a ...",
-   "fecha": "2026-12-30T23:43:43.449040+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-juez-rechazo-aislar-al-jurado-durante-el-nuevo-juicio-de-lindsay-clancy-y-postergo-la-decision-sobre-la-transmision-en-vivo/",
-   "titulo": "Un juez rechazó aislar al jurado durante el nuevo juicio de Lindsay Clancy y postergó la decisión sobre transmitirlo en vivo",
-   "resumen": "La causa por la muerte de sus tres hijos volverá a los tribunales en marzo, tras un primer debate que terminó sin veredicto unánime",
-   "fecha": "2026-12-30T23:43:32+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/30/los-huties-lanzaron-ataques-contra-cuatro-objetivos-estrategicos-de-arabia-saudita-y-amenazaron-con-intensificar-la-ofensiva/",
-   "titulo": "Los hutíes lanzaron ataques contra cuatro objetivos estratégicos de Arabia Saudita y amenazaron con intensificar la ofensiva",
-   "resumen": "El portavoz militar Yahya Sarea aseguró que las operaciones alcanzaron una central eléctrica en Riad, dos puertos y el aeropuerto de Abha, pero las autoridades del reino no confirmaron de inmediato los hechos",
-   "fecha": "2026-12-30T23:37:34+00:00",
-   "medio": "Infobae"
   }
  ]
 }
