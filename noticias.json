@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T19:49:52.372255+00:00",
+ "actualizado": "2027-01-01T20:46:00.458627+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,48 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/familias-de-tipuani-pasan-el-primer-dia-del-2027-buscando-sus-pertenencias-entre-el-lodo-que-dejo-la-riada-PJ25862368",
+   "titulo": "Familias de Tipuani pasan el primer día del 2027 buscando sus pertenencias entre el lodo que dejó la riada",
+   "resumen": "Tras la riada de hace unos días, que destruyó viviendas y arrastró vehículos, muebles y otros objetos de valor, las familias damnificadas pasaron el Año Nuev...",
+   "fecha": "2027-01-01T20:46:00.458627+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/incendio-consume-un-negocio-de-comida-que-funcionaba-en-una-casa-del-plan-tres-mil-FJ25862403",
+   "titulo": "Incendio consume un negocio de comida que funcionaba en una casa del Plan Tres Mil",
+   "resumen": "Bomberos tratan de controlar el fuego que afecta al negocio de venta de comida que funciona en el lugar ubicado en la ciudad de Santa Cruz de la Sierra",
+   "fecha": "2027-01-01T20:46:00.458627+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/la-paz-alcaldia-identifica-tres-factores-por-deslizamiento-en-bajo-llojeta-y-reitera-albergue-peluchin-no-corre-riesgo/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-alcaldia-identifica-tres-factores-por-deslizamiento-en-bajo-llojeta-y-reitera-albergue-peluchin-no-corre-riesgo",
+   "titulo": "La Paz: Alcaldía identifica tres factores por deslizamiento en Bajo Llojeta y reitera Albergue Peluchín no corre riesgo",
+   "resumen": "Los antecedentes de deslizamiento activo del terreno, la utilización de material inapropiado para la habilitación de la plataforma vial y las intensas precipitaciones pluviales registradas durante las primeras horas de… The post La Paz: Alcaldía identifica tres factores por deslizamiento en Bajo Llojeta y reitera Albergue Peluchín no corre riesgo first appeared on Oxígeno Digital .",
+   "fecha": "2027-01-01T20:20:26+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/nabil-nacif-recibio-propuesta-blooming-oriente-tiene-prioridad_1798834195",
+   "titulo": "Nabil Nacif recibió una propuesta de Blooming, pero Oriente tiene la prioridad",
+   "resumen": "Desde el entorno del delantero confirmaron el acercamiento de la Academia cruceña. Sin embargo, su prioridad es renovar su vínculo con el club refinero para la temporada 2027.",
+   "fecha": "2027-01-01T20:09:55+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-derrumbes-lodo-hundimientos-ponen-riesgo-viajes-yungas_1798833344",
+   "titulo": "La Paz: derrumbes, lodo y hundimientos ponen en riesgo los viajes a los Yungas",
+   "resumen": "Transportistas advierten que no hay atención oportuna a los tramos críticos y alertan que cada temporada de lluvias vuelven a enfrentar problemas de transitabilidad. La situación afecta el traslado de pasajeros y ocasionan un perjuicio a los productores.",
+   "fecha": "2027-01-01T19:55:44+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/bolivar-comienza-2027-salida-nueve-jugadores_1798833104",
+   "titulo": "Bolívar comienza el 2027 con la salida de nueve jugadores",
+   "resumen": "La Academia paceña anunció mediante sus redes sociales las bajas de Erwin Saavedra, Patricio Rodríguez, Martín Cauteruccio y Dorny Romero, entre otros.",
+   "fecha": "2027-01-01T19:51:44+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/seguridad/nunca-pense-que-mi-hijito-estaria-empezando-asi-el-2027-la-angustia-de-una-mama-tras-el-accidente-de-sabor-cumbiero-AJ25862637",
    "titulo": "“Nunca pensé que mi hijito estaría empezando así el 2027”, la angustia de una mamá tras el accidente de Sabor Cumbiero",
@@ -48,6 +90,13 @@
    "resumen": "El reporte señala que nueve varones y una mujer perdieron la vida. Sus cuerpos fueron encontrados en el lugar del siniestro y aún permanecen sin identificar.",
    "fecha": "2027-01-01T19:29:56+00:00",
    "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/seguridad/exvocal-castro-admiti%C3%B3-tr%C3%A1fico-de-influencias-en-caso-consorcio-pero-tribunal-rechaz%C3%B3",
+   "titulo": "Exvocal Castro admitió tráfico de influencias en caso consorcio, pero tribunal rechazó darle juicio abreviado",
+   "resumen": "La exvocal del Tribunal Departamental de Justicia (TDJ) de La Paz, Claudia Castro, admitió su participación en los hechos investigados en el caso consorcio y acordó con el Ministerio Público someterse a un procedimiento abreviado; sin embargo, el Tribunal Segundo de Sentencia rechazó la solicitud, decisión que fue apelada por su defensa.",
+   "fecha": "2027-01-01T19:28:34+00:00",
+   "medio": "Erbol"
   },
   {
    "url": "https://eldeber.com.bo/mundo/menos-29-presuntos-paramilitares-mueren-bombardeo-gobierno-colombiano_1798831695",
@@ -3464,55 +3513,6 @@
    "resumen": "El portavoz militar Yahya Sarea aseguró que las operaciones alcanzaron una central eléctrica en Riad, dos puertos y el aeropuerto de Abha, pero las autoridades del reino no confirmaron de inmediato los hechos",
    "fecha": "2026-12-30T23:37:34+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/asambleistas-verifican-danos-riadas-tres-provincias-constatan-graves-perdidas-produccion-agricola_1798673602",
-   "titulo": "Asambleístas verifican daños por las riadas en tres provincias y constatan graves pérdidas en la producción agrícola",
-   "resumen": "Se estima que cerca del 80 % de los productores perdió sus cultivos por las inundaciones y el desborde de los ríos. Las autoridades confirmaron que se coordina acciones para gestionar maquinaria, asistencia y apoyo logístico a las zonas afectadas.",
-   "fecha": "2026-12-30T23:33:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-condenado-a-muerte-en-luisiana-pide-frenar-su-ejecucion-porque-el-juez-el-fiscal-y-el-metodo-ya-cambiaron-el-caso/",
-   "titulo": "Un condenado a muerte en Luisiana pide frenar su ejecución porque el juez, el fiscal y el método ya cambiaron el caso",
-   "resumen": "La defensa de Todd Wessinger acumula frentes abiertos a menos de un mes de la fecha programada: recusación del magistrado, recursos ante dos cortes supremas y una vía federal ya cerrada",
-   "fecha": "2026-12-30T23:31:15+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/veltz%C3%A9-cuestiona-que-bolivia-se-haya-enfilado-ayer-con-putin-y-hoy-con-trump-pide-volver-al",
-   "titulo": "Veltzé cuestiona que Bolivia se haya enfilado ayer con Putin y hoy con Trump; pide volver al no alineamiento",
-   "resumen": "El expresidente Eduardo Rodríguez Veltzé cuestionó los alineamientos de Bolivia con Rusia durante anteriores gobiernos y con Estados Unidos en la actual administración. Ante ello, planteó recuperar una estrategia diplomática de no alineamiento para fortalecer la soberanía del país. \"Los alineamientos de ayer con Putin y de hoy con Trump limitan la condena a agresiones territoriales contrarias a la Carta de la ONU\", escribió Rodríguez en una…",
-   "fecha": "2026-12-30T23:30:50+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261230/este-jueves-habra-lluvias-intensas-4-departamentos",
-   "titulo": "Este jueves habrá lluvias intensas en 4 departamentos",
-   "resumen": "Lluvias intensas, superiores a los 20 milímetros (mm), caerán este jueves 31 de diciembre a los departamentos de Cochabamba, Chuquisaca, Santa Cruz y Tarija, es el pronóstico del Servicio Nacional de Meteorología e Hidrología (Senamhi) según una nota de prensa que el Gobierno difundió este miércoles. El pronóstico, elaborado con datos de 100 estaciones meteorológicas, recogidos el 27 de diciembre, precisa que el fenómeno ocurrirá en el último…",
-   "fecha": "2026-12-30T23:29:00+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/pagaron-us-200-000-libertad-productora-arroz-secuestrada-montero_1798672982",
-   "titulo": "Pagaron $us 200.000 por la libertad de la productora de arroz secuestrada en Montero",
-   "resumen": "La autoridad fiscal precisó que el pago se realizó en el Chapare, a través de un familiar cercano y sin la intervención del Ministerio Público ni de la Policía",
-   "fecha": "2026-12-30T23:23:02+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261230/hubo-33036-familias-afectadas-fenomenos-naturales-cochabamba-este-ano",
-   "titulo": "Hubo 33.036 familias afectadas por fenómenos naturales en Cochabamba este año",
-   "resumen": "Un total de 33.036 familias fueron afectadas y damnificadas por nevadas, heladas, sequías, incendios e inundaciones en 31 municipios de Cochabamba durante la gestión 2026, según el balance departamental del Viceministerio de Defensa Civil, con corte al 30 de diciembre. El reporte del Sistema Integrado de Información y Alerta para la Gestión del Riesgo de Desastres (Sinager-SAT) contabiliza 21.016 familias afectadas y 12.020 damnificadas.…",
-   "fecha": "2026-12-30T23:20:23+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/gobernador-acude-sepelio-suboficial-mayberg-gustavo-mora_1798672712",
-   "titulo": "El gobernador acude al velorio del suboficial Mayberg Gustavo Mora",
-   "resumen": "Mora falleció el martes a consecuencia de las heridas sufridas durante el operativo",
-   "fecha": "2026-12-30T23:18:32+00:00",
-   "medio": "El Deber"
   }
  ]
 }
