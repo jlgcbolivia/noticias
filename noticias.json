@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T10:53:32.657441+00:00",
+ "actualizado": "2027-01-01T11:48:26.581682+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,34 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/dos-usuarios-demandaron-a-anthropic-por-un-programa-oculto-en-claude-desktop-que-revisaba-sus-computadoras/",
+   "titulo": "Dos usuarios demandaron a Anthropic por un programa oculto en Claude Desktop que revisaba sus computadoras",
+   "resumen": "La empresa reconoció que su código recopiló números de serie y datos de seguridad en menos del 10% de las cuentas entre el 15 y el 27 de diciembre",
+   "fecha": "2027-01-01T11:43:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2027/01/se-mantiene-la-subvencion-para-el-glp-en-2027-el-gobierno-estima-destinar-bs-48421-millones-para-mantener-el-precio-en-bs-2250/",
+   "titulo": "Se mantiene la subvención para el GLP en 2027; el Gobierno estima destinar Bs 484,21 millones para mantener el precio en Bs 22,50",
+   "resumen": "",
+   "fecha": "2027-01-01T11:24:39+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/un-informe-preliminar-reconstruyo-los-ultimos-minutos-del-vuelo-de-carga-de-ryan-air-que-cayo-en-alaska/",
+   "titulo": "Un informe preliminar reconstruyó los últimos minutos del vuelo de carga de Ryan Air que cayó en Alaska",
+   "resumen": "La agencia federal de seguridad aérea documentó las condiciones que rodearon la tragedia cerca de Bethel. El único ocupante a bordo perdió la vida",
+   "fecha": "2027-01-01T11:05:15+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eju.tv/2027/01/el-dolar-oficial-comienza-el-nuevo-ano-con-una-cotizacion-de-bs-1190/",
+   "titulo": "El dólar oficial comienza el nuevo año con una cotización de Bs 11,90",
+   "resumen": "",
+   "fecha": "2027-01-01T11:04:18+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/01/sobornos-en-efectivo-y-etiquetas-despegadas-con-secador-de-pelo-asi-desviaban-chips-de-nvidia-a-china-por-usd-2500-millones/",
    "titulo": "Sobornos en efectivo y etiquetas despegadas con secador de pelo: así desviaban chips de Nvidia a China por USD 2.500 millones",
@@ -3485,34 +3513,6 @@
    "resumen": "El Sedcam desplazó maquinarias en aquellas rutas intransitables por las precipitaciones que se han dado en los últimos días",
    "fecha": "2026-12-30T19:42:46+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/policial/joven-que-tomo-taxi-volver-casa-es-victima-violacion-grupal-cochabamba-es-claro-directo-pone-foco-hecho/202612301531021001252.html",
-   "titulo": "Joven que tomó un taxi para volver a casa es víctima de violación grupal en Cochabamba",
-   "resumen": "El fiscal departamental de Cochabamba, Eddy Ordóñez, informó que el caso está en investigación y que existen avances para identificar a los responsables. Al menos tres hombres habrían participado en la agresión sexual y posteriormente abandonaron a la víctima en la vía pública.",
-   "fecha": "2026-12-30T19:31:02+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/una-avioneta-cayo-boca-abajo-en-plena-hora-pico-en-canton-y-su-piloto-salio-caminando-con-heridas-leves/",
-   "titulo": "Una avioneta cayó boca abajo en plena hora pico en Canton y su piloto salió caminando con heridas leves",
-   "resumen": "La Cessna 150H matrícula N23085 se estrelló el 28 de diciembre en la esquina de Ford y Morton Taylor cuando el motor falló al acercarse al aeropuerto local; la causa sigue sin determinarse",
-   "fecha": "2026-12-30T19:26:47+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/agrometeorologo-alpire-nino-va-prevalecer-cuatro-cinco-meses_1798658353",
-   "titulo": "Agrometeorólogo Alpire: \"El Niño va a prevalecer entre cuatro a cinco meses más\"",
-   "resumen": "Consultado sobre si las altas temperaturas continuarán afectando al departamento de Santa Cruz, Alpire respondió que sí. \"Vamos a tener la siguiente perspectiva del tiempo durante estos próximos tres meses. Incluso yo diría que El Niño va a prevalecer hasta cuatro o cinco meses más con cierta intensidad\".",
-   "fecha": "2026-12-30T19:19:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/incineran-mas-20-toneladas-productos-cosmeticos-contrabando-valuados-mas-bs-13-millones/202612301518151001250.html",
-   "titulo": "Incineran más de 20 toneladas de productos cosméticos de contrabando valuados en más de Bs 13 millones",
-   "resumen": "Más de 20 toneladas de productos cosméticos y de cuidado personal de contrabando, valorados en más de Bs 13 millones, fueron destruidas e incineradas por personal de la Aduana Nacional en La Paz. El administrador de la Aduana Interior La Paz,...",
-   "fecha": "2026-12-30T19:18:15+00:00",
-   "medio": "Opinión"
   }
  ]
 }
