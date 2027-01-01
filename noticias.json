@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T06:00:34.098641+00:00",
+ "actualizado": "2027-01-01T07:18:10.613043+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/trump-dijo-que-espera-que-la-familia-castro-abandone-cuba-y-advirtio-que-todas-las-opciones-estan-abiertas/",
+   "titulo": "Trump dijo que espera que la familia Castro abandone Cuba y advirtió que “todas las opciones están abiertas”",
+   "resumen": "El presidente de Estados Unidos aseguró que los integrantes de la cúpula del régimen cubano “se acabarán yendo” y dejó abierta la posibilidad de nuevas operaciones militares contra la isla",
+   "fecha": "2027-01-01T06:35:21+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/",
    "titulo": "El exdictador cubano Raúl Castro se pronunció por primera vez tras el ataque de Estados Unidos: “Venceremos todos los obstáculos”",
@@ -3506,13 +3513,6 @@
    "resumen": "La atracción cerró definitivamente en septiembre, después de casi dos décadas de funcionamiento y una serie de denuncias por presuntas lesiones cerebrales de pasajeros",
    "fecha": "2026-12-30T17:51:06+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/presidente-rodrigo-paz-asistira-toma-posesion-lula-brasil_1798653063",
-   "titulo": "Presidente Rodrigo Paz asistirá a la toma de posesión de Lula en Brasil",
-   "resumen": "Lula asumirá en esa fecha su cuarto mandato presidencial en Brasilia, con la sesión solemne en el Congreso Nacional y actividades protocolares en el Palacio de Planalto y el Palacio Itamaraty",
-   "fecha": "2026-12-30T17:51:03+00:00",
-   "medio": "El Deber"
   }
  ]
 }
