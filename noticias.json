@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:59:47.748479+00:00",
+ "actualizado": "2027-01-01T14:55:04.384425+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,76 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/sociedad/emergencia-en-bajo-llojeta-talud-cae-sobre-dos-casas-y-vecinos-alertan-que-otras-60-estan-en-riesgo-JK25858809",
+   "titulo": "Emergencia en Bajo Llojeta: talud cae sobre dos casas y vecinos alertan que otras 60 están en riesgo",
+   "resumen": "Un talud cedió sobre dos casas deshabitadas en La Paz cerca de la 1:30 de la madrugada de este viernes. La Junta de Vecinos advierte filtraciones en un pluvi...",
+   "fecha": "2027-01-01T14:55:04.384425+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/la-paz-agrupacion-sabor-cumbiero-sufre-un-accidente-en-una-ruta-en-la-paz-BK25859091",
+   "titulo": "La Paz: Agrupación “Sabor Cumbiero” sufre un accidente en una ruta en La Paz",
+   "resumen": "De acuerdo con los registros audiovisuales circulantes, el vehículo habría caído a un barranco y en las imágenes se escucha a uno de los ocupantes pedir auxi...",
+   "fecha": "2027-01-01T14:55:04.384425+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/economia/compramos-entre-us-70-y-80-millones-a-la-semana-ypfb-descarta-problemas-de-acceso-a-dolares-HK25852775",
+   "titulo": "“Compramos entre $us 70 y 80 millones a la semana”: YPFB descarta problemas de acceso a dólares",
+   "resumen": "Estos recursos se destinan a “garantizar los pagos en la provisión de combustible”, según el presidente de la petrolera estatal",
+   "fecha": "2027-01-01T14:55:04.384425+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/tragedia-en-la-paz-una-nina-de-seis-anos-muere-tras-el-desplome-de-una-lavanderia-de-concreto-CK25855142",
+   "titulo": "Tragedia en La Paz: Una niña de seis años muere tras el desplome de una lavandería de concreto",
+   "resumen": "Tras el hecho, el jefe de la División de Homicidios de la Felcc recomendó a los padres de familia no dejar solos a los niños de corta edad",
+   "fecha": "2027-01-01T14:55:04.384425+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/raul-castro-afirma-que-cuba-vencera-todos-los-obstaculos-en-primer-mensaje-tras-ataque-de-eeuu-AK25859283",
+   "titulo": "Raúl Castro afirma que Cuba vencerá “todos los obstáculos”, en primer mensaje tras ataque de EEUU",
+   "resumen": "En declaraciones durante su fiesta de Año Nuevo en Florida el jueves, Trump dijo a los periodistas: “Yo pensaría que se irán”, dando a entender que prevé la ...",
+   "fecha": "2027-01-01T14:55:04.384425+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/llojeta-sufre-nuevo-problemas-deslizamiento/202701011049561001331.html",
+   "titulo": "Bajo Llojeta sufre de nuevo problemas de deslizamiento",
+   "resumen": "Desde principios de esta semana, vecinos de la calle Nogales en Bajo Llojeta informaron de que las intentas lluvias provocaron el movimiento de tierras y que al menos 60 viviendas resultaron afectadas por rajaduras, filtraciones y sifonamientos.",
+   "fecha": "2027-01-01T14:49:56+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/bancos-rechazan-instructivo-de-la-asfi-para-capitalizar-100-de-sus-utilidades-2026-y-piden",
+   "titulo": "Bancos rechazan instructivo de la ASFI para capitalizar 100% de sus utilidades 2026 y piden reconsiderar",
+   "resumen": "La Asociación de Bancos Privados de Bolivia (ASOBAN) y la Asociación de Entidades Financieras Especializadas en Micro Finanzas (ASOFIN) expresaron su desacuerdo con la instrucción de la Autoridad de Supervisión del Sistema Financiero (ASFI) para que los bancos múltiples y PYME capitalicen el 100% de sus utilidades correspondientes a la gestión 2026, y solicitaron a las autoridades revisar la medida. En comunicados, ambas organizaciones…",
+   "fecha": "2027-01-01T14:32:26+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/desfile-de-las-rosas-2027-en-pasadena-california-nueva-fecha-y-como-verlo-en-vivo/",
+   "titulo": "Desfile de las Rosas 2027 en Pasadena, California: nueva fecha y cómo verlo en vivo",
+   "resumen": "El pronóstico de lluvias intensas obligó a postergar la tradicional celebración de Año Nuevo por primera vez en 136 años. Los organizadores confirmaron el horario definitivo y las opciones de televisión y streaming para seguir el recorrido",
+   "fecha": "2027-01-01T14:30:23+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/paz-reportan-deslizamiento-llojeta-cerca-albergue-animales_1798813721",
+   "titulo": "La Paz: reportan un deslizamiento en Bajo Llojeta, cerca de un albergue de animales",
+   "resumen": "El hecho se registró en horas de la madrugada de este viernes, tras registrarse una lluvia en la noche del 31 de diciembre",
+   "fecha": "2027-01-01T14:28:41+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/patrulla-policial-choca-taxista-vecinos-denuncian-hicieron-escapar-conductor_1798813680",
+   "titulo": "Patrulla policial choca a taxista y vecinos denuncian que hicieron escapar al conductor",
+   "resumen": "El accidente ocurrió en las primeras horas de la mañana del 1 de enero, en la avenida Cumavi y séptimo anillo, y desató la indignación de vecinos, que acusan a los uniformados de actuar en estado de ebriedad",
+   "fecha": "2027-01-01T14:28:00+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/economia/por-decreto-amplian-la-subvencion-al-glp-hasta-el-31-de-diciembre-de-2027-NK25858746",
    "titulo": "Por decreto amplían la subvención al GLP hasta el 31 de diciembre de 2027",
@@ -3443,76 +3513,6 @@
    "resumen": "El Senamhi pronostica lluvias intensas en cuatro departamentos del país para este jueves 31 de diciembre y recomienda tomar precauciones ante posibles inundaciones, crecidas de ríos y deslizamientos.",
    "fecha": "2026-12-30T20:49:51+00:00",
    "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/matias-abisab-dejo-blooming-representante-revela-detalles_1798663637",
-   "titulo": "¿Por qué Matías Abisab dejó Blooming? Su representante revela los detalles",
-   "resumen": "En entrevista con Última Jugada de DIEZ, José Carlo ‘Gato’ Fernández explicó cómo se desarrollaron las negociaciones con la Academia cruceña y Always Ready.",
-   "fecha": "2026-12-30T20:47:17+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/gobernacion-aclara-invirtio-bs-16-millones-mejoras-equipamiento-hospital-san-juan-dios_1798663531",
-   "titulo": "Gobernación aclara que invirtió más de Bs 16 millones en mejoras y equipamiento para el hospital San Juan de Dios",
-   "resumen": "Tras las críticas del sector médico sobre la falta de condiciones en este nosocomio y principalmente en el área de emergencia, el ente departamental indicó que aumentó a 14 profesionales de salud en este servicio para alcanzar una capacidad actual de 18 camas",
-   "fecha": "2026-12-30T20:45:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/fiscalia-imputa-cuatro-personas-triple-asesinato-santa-cruz",
-   "titulo": "Fiscalía imputa a cuatro personas por el triple asesinato en Santa Cruz",
-   "resumen": "El fiscal general del Estado a.i., José Armando Urioste Viera, informó este miércoles que la Fiscalía pondrá a disposición de un juez cautelar a Cinthya Viviana Méndez Rivarola, Jorge Dely Méndez Rivarola, Vera Lucía Mareca Campos y Carla Lorena Fernández Cuéllar, aprehendidos en acción directa dentro del caso que dejó cuatro muertos y dos heridos en el departamento de Santa Cruz, entre ellos, padre e hijo, un colombiano y un policía.",
-   "fecha": "2026-12-30T20:30:42+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/te-puede-interesar/ano-nuevo-byd-nuevo-bolivia-cambia-surtidor-enchufe-song-plus-dm-i-convierte-opcion-perfecta_1798662600",
-   "titulo": "Año nuevo, BYD nuevo: Bolivia cambia el surtidor por el enchufe y la Song Plus se convierte en la opción perfecta",
-   "resumen": "La crisis del combustible aceleró el interés por los vehículos eléctricos y súper híbridos. El Dolphin Mini, 100 % eléctrico, y los súper híbridos Song Plus y Yuan Pro DM-i lideran la propuesta de BYD para el 2027",
-   "fecha": "2026-12-30T20:30:00+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/cochabamba/rios-joven-asesinado-vivienda-recibio-55-impactos-bala_1798662576",
-   "titulo": "Entre Ríos: joven asesinado en su vivienda recibió 55 impactos de bala",
-   "resumen": "El fiscal departamental de Cochabamba confirmó que la madre del joven registra antecedentes relacionados con sustancias controladas, aunque aclaró que este dato todavía es parte de las investigaciones",
-   "fecha": "2026-12-30T20:29:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://otrokanal.com/videos/%f0%9f%94%b4-en-vivo-miercoles-30-de-diciembre-de-2026%f0%9f%94%b4/",
-   "titulo": "🔴 EN VIVO: Miércoles 30 de Diciembre de 2026🔴",
-   "resumen": "🔴 EN VIVO: Miércoles 30 de Diciembre de 2026🔴 🎙️ Encontrados con Gonzalo Rivera #Encontrados #noticiasboliviaBolivia #EncontradosEnVivo #Bolivia 🌐Para contactarse con nosotros y publicitar en nuestros espacios, marque al 📱75236772 o escríbanos al correo: 📧odec2024mgrd@gmail.com Síganos todas nuestras redes: 📌Grupo WhatsApp: https://acortar.link/dyvQ28 📌Facebook: https://www.facebook.com/encontradosodec 📌Tik Tok:…",
-   "fecha": "2026-12-30T20:29:35+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/mujeres-ocuparon-21-puestos-claves-cine-2026-estudio_1798662241",
-   "titulo": "Las mujeres ocuparon el 21 % de los puestos claves en el cine en 2026, según un estudio",
-   "resumen": "\"Las mujeres representaron en 2026 el 21 % de las personas que ocupaban puestos clave detrás de las cámaras en las 250 películas con mayor recaudación (a esfera nacional). Esta cifra supone un descenso respecto al 23 % registrado en 2025 y al máximo del 25 % alcanzado en 2021\", indicó en un escrito",
-   "fecha": "2026-12-30T20:24:01+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/la-fiscalia-respondio-a-la-apelacion-de-michelle-troconis-por-la-desaparicion-de-jennifer-dulos/",
-   "titulo": "La fiscalía respondió a la apelación de Michelle Troconis por la desaparición de Jennifer Dulos",
-   "resumen": "Estado solicitó plazo adicional para corregir su presentación mientras defensa cuestiona condenas vinculadas al caso ocurrido en Connecticut durante 2019",
-   "fecha": "2026-12-30T20:21:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/dos-adolescentes-de-florida-reciben-cadena-perpetua-por-matar-a-un-hombre-que-fue-a-vender-unos-auriculares-usados/",
-   "titulo": "Dos adolescentes de Florida reciben cadena perpetua por matar a un hombre que fue a vender unos auriculares usados",
-   "resumen": "Un juez del condado de Seminole condenó a William Smith y Dra'Shawn Williams, quienes eran menores cuando emboscaron y asesinaron a Brandon Leo, de 22 años, en Sanford",
-   "fecha": "2026-12-30T20:21:06+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/trump-envia-carta-congreso-notificar-ataque-cuba-pasado-lunes_1798662013",
-   "titulo": "Trump envía una carta al Congreso para notificar el ataque a Cuba del pasado lunes",
-   "resumen": "\"El 28 de diciembre de 2026, por orden mía, el ejército de Estados Unidos lanzó ataques de precisión contra instalaciones utilizadas para desarrollar y almacenar los sistemas de armas no tripuladas de Cuba, y las destruyó\", comienza la misiva del mandatario",
-   "fecha": "2026-12-30T20:20:13+00:00",
-   "medio": "El Deber"
   }
  ]
 }
