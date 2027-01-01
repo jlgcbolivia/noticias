@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T14:55:04.384425+00:00",
+ "actualizado": "2027-01-01T15:53:41.674888+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,118 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/economia/conductores-de-cisternas-lamentan-que-pasaron-ano-nuevo-en-la-fila-en-la-refineria-MK25859566",
+   "titulo": "Conductores de cisternas lamentan que pasaron Año Nuevo en la fila en la refinería",
+   "resumen": "Los conductores indicaron que esperan hace más de una semana poder descargar combustible en la refinería de Palmasola y no tienen respuesta",
+   "fecha": "2027-01-01T15:53:41.674888+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/agrupacion-sabor-cumbiero-sufre-un-accidente-en-una-ruta-en-la-paz-BK25859091",
+   "titulo": "Agrupación “Sabor Cumbiero” sufre un accidente en una ruta en La Paz",
+   "resumen": "De acuerdo con los registros audiovisuales circulantes, el vehículo habría caído a un barranco y en las imágenes se escucha a uno de los ocupantes pedir auxi...",
+   "fecha": "2027-01-01T15:53:41.674888+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.opinion.com.bo/innovacion-educativa/basta-saber-comunicar-profesion-tambien-construye-reputacion-digital/202701011148161001341.html",
+   "titulo": "Ya no basta con saber: comunicar tu profesión también construye reputación digital",
+   "resumen": "Cada vez más profesionales encuentran en las redes sociales un espacio para compartir lo que saben, ganar visibilidad y generar oportunidades laborales. El conocimiento que antes circulaba en aulas y congresos ahora circula en formatos digitales para acercarse a miles usuarios.",
+   "fecha": "2027-01-01T15:48:16+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/india-cachemira-muertos-nieve/202701011144271001339.html",
+   "titulo": "Tragedia en India: la nieve sepulta Cachemira y deja al menos 40 fallecidos",
+   "resumen": "Al menos 40 personas perdieron la vida por una avalancha en el valle de Gurez, en la Cachemira, India, las autoridades preven que la cifra supere las 60. Una fuente oficial confirmó a EMOL que los rescatistas recuperaron 40 cuerpos. El jefe de...",
+   "fecha": "2027-01-01T15:44:27+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/alud-provoca-13-muertos-cachemira-india-pleno-rescate-otro-65-fallecidos_1798818250",
+   "titulo": "Alud provoca 13 muertos en la Cachemira india en pleno rescate por otro con 65 fallecidos",
+   "resumen": "El último desprendimiento afectó a Abdulahan, una localidad de unos 500 habitantes situada junto a la Línea de Control, la frontera de facto con Pakistán, donde los equipos de emergencia recuperaron 13 cuerpos y buscan a un desaparecido, indicó en su parte la Policía de Jammu y Cachemira",
+   "fecha": "2027-01-01T15:44:10+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/peru-cierra-2026-inflacion-7-10-alta-2022_1798817922",
+   "titulo": "Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022",
+   "resumen": "De acuerdo a los datos difundidos este viernes por el Instituto Nacional de Estadística e Informática (INEI), la inflación en la capital Lima, donde vive un tercio de la población del país, fue todavía más alta al registrar 7,46 %, si bien hay ciudades con mayor incremento como Puerto Maldonado (11,46 %), Huancavelica (9,74%) y Cerro de pasco (9,61 %), entre otras",
+   "fecha": "2027-01-01T15:38:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/murio-un-nino-de-10-anos-tras-caer-32-pisos-desde-un-balcon-en-queens-nueva-york/",
+   "titulo": "Murió un niño de 10 años tras caer 32 pisos desde un balcón en Queens, Nueva York",
+   "resumen": "El trágico episodio ocurrió en un edificio residencial de Long Island City y el menor fue trasladado de urgencia al Bellevue Hospital. El NYPD investiga las circunstancias del hecho",
+   "fecha": "2027-01-01T15:35:36+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/el-papa-advierte-que-el-culto-al-poder-y-la-aceleraci%C3%B3n-tecnol%C3%B3gica-no-pueden-garantizar-la",
+   "titulo": "El Papa advierte que el culto al poder y la aceleración tecnológica \"no pueden garantizar\" la salvación",
+   "resumen": "EUROPA PRESS El Papa León XIV ha advertido este viernes, 1 de enero, de que \"el culto al poder y la aceleración tecnológica\" no pueden garantizar la salvación que necesita la humanidad. Lo ha hecho durante la homilía de la primera misa del año celebrada en la basílica de San Pedro y de la Jornada Mundial de la Paz. \"Hoy en todo el mundo sentimos una gran necesidad de salvación, que el culto al poder y la aceleración tecnológica no pueden…",
+   "fecha": "2027-01-01T15:35:28+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/asciende-114-numero-fallecidos-fenomeno-nino-ecuador_1798817437",
+   "titulo": "Asciende a 114 el número de fallecidos por el fenómeno de El Niño en Ecuador",
+   "resumen": "De acuerdo con la institución, dos personas continúan desaparecidas en la provincia costera de Manabí, mientras otras 93 han resultado heridas en diferentes eventos ocurridos en varias provincias",
+   "fecha": "2027-01-01T15:30:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/muertos-heridos-gravedad-vehiculo-grupo-musical-cae-barranco-paz_1798817305",
+   "titulo": "Muertos y heridos de gravedad: vehículo de grupo musical cae a un barranco en La Paz",
+   "resumen": "El fin de año moviliza a grupos musicales por distintas regiones del país para animar fiestas y celebraciones. En ese contexto, la agrupación Sabor Cumbiero se trasladaba a Consata cuando ocurrió el accidente",
+   "fecha": "2027-01-01T15:28:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/llojeta-vivienda-desploma-lluvia-vecinos-temen-derrumbes_1798816815",
+   "titulo": "Bajo Llojeta: una vivienda se desploma tras la lluvia y vecinos temen más derrumbes",
+   "resumen": "La canalización se desbordó pocos minutos después de recibir 2027 y una vivienda deshabitada se desplomó. El concejal Fernando Ruiz Saldias cuestiona que la Alcaldía haya descartado riesgos un día antes y exige una intervención integral para evitar que otras casas colapsen",
+   "fecha": "2027-01-01T15:20:15+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/cochabamba/20270101/intendencia-operativos-ano-nuevo-concluyeron-incidentes-cochabamba",
+   "titulo": "Intendencia: Operativos de Año Nuevo concluyeron sin incidentes en Cochabamba",
+   "resumen": "El intendente municipal de Cochabamba, Enrique Navia, informó este viernes que los operativos de control por Año Nuevo se realizaron desde horas de la noche hasta la madrugada, en los puntos álgidos de concentración de fiestas y locales de la ciudad. Durante el despliegue, el personal de la Intendencia verificó el cumplimiento de los horarios de funcionamiento, las licencias y las medidas de seguridad en los establecimientos.",
+   "fecha": "2027-01-01T15:16:47+00:00",
+   "medio": "Los Tiempos"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/gobierno-extiende-la-subvenci%C3%B3n-al-glp-hasta-el-31-de-diciembre-de-2027",
+   "titulo": "Gobierno extiende la subvención al GLP hasta el 31 de diciembre de 2027",
+   "resumen": "El Gobierno amplió hasta el 31 de diciembre de 2027 el plazo de subvención al Gas Licuado de Petróleo (GLP) producido en plantas y refinerías, mediante el Decreto Supremo 5803. La norma, firmada por el presidente Rodrigo Paz, amplía por un año más el plazo establecido en el Decreto Supremo 5667, de julio de 2026, que fijaba la vigencia de la subvención hasta el 31 de diciembre de 2026. El decreto señala que la medida tiene la finalidad de…",
+   "fecha": "2027-01-01T15:11:36+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/bancos-rechazan-instructivo-asfi-capitalizar-100-utilidades-2026-piden-reconsiderar/202701011101451001337.html",
+   "titulo": "Bancos rechazan instructivo de la ASFI para capitalizar 100% de sus utilidades 2026 y piden reconsiderar",
+   "resumen": "La asociación advirtió que medidas de este tipo pueden desincentivar la inversión privada y debilitar la confianza en la previsibilidad regulatoria del país, especialmente cuando Bolivia necesita atraer capitales.",
+   "fecha": "2027-01-01T15:01:45+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-amplia-junio-2027-arancel-cero-importar-maquinaria-repuestos-dispositivos-electronicos/202701011058521001335.html",
+   "titulo": "Gobierno amplía hasta junio de 2027 el arancel cero para importar maquinaria, repuestos y dispositivos electrónicos",
+   "resumen": "La medida fue establecida en el Decreto Supremo 5805, promulgado el 31 de diciembre de 2026. La norma amplía el plazo que inicialmente estaba previsto hasta el 31 de diciembre de 2026, mediante los decretos supremos 5516 y 5518, ambos aprobados el 13 de enero de 2026.",
+   "fecha": "2027-01-01T14:58:52+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-amplia-subvencion-glp-fija-precio-garrafa-bs-2250-diciembre-2027/202701011056081001333.html",
+   "titulo": "Gobierno amplía subvención al GLP y fija el precio de la garrafa en Bs 22,50 hasta diciembre de 2027",
+   "resumen": "La determinación está establecida en el Decreto Supremo 5803, que fue firmado el 31 de diciembre de 2026 y modifica el plazo dispuesto en el Decreto Supremo 5667 que establecía que la subvención al GLP se mantendría hasta el 31 de diciembre de 2026.",
+   "fecha": "2027-01-01T14:56:08+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://unitel.bo/noticias/sociedad/emergencia-en-bajo-llojeta-talud-cae-sobre-dos-casas-y-vecinos-alertan-que-otras-60-estan-en-riesgo-JK25858809",
    "titulo": "Emergencia en Bajo Llojeta: talud cae sobre dos casas y vecinos alertan que otras 60 están en riesgo",
@@ -48,6 +160,20 @@
    "resumen": "En declaraciones durante su fiesta de Año Nuevo en Florida el jueves, Trump dijo a los periodistas: “Yo pensaría que se irán”, dando a entender que prevé la ...",
    "fecha": "2027-01-01T14:55:04.384425+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/este-sabado-arranca-agenda-carnavalera-centro-cruceno_1798815223",
+   "titulo": "Este sábado arranca la agenda carnavalera en el centro cruceño",
+   "resumen": "El recorrido comenzará en la calle Ingavi, continuará por la calle 24 de Septiembre y concluirá en la plaza del Estudiante, donde se realizará una verbena popular y la proclamación oficial de Ana Fabia I como soberana de los Tremendazos",
+   "fecha": "2027-01-01T14:53:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/maternidad-inicia-2027-dos-nuevos-crucenos_1798815080",
+   "titulo": "La Maternidad inicia el 2027 con dos nuevos cruceños",
+   "resumen": "Mientras la ciudad todavía dormía tras los festejos, en la maternidad se escuchaban los primeros llantos de 2027: dos nacimientos que marcaron el inicio de un nuevo año con nueva vida",
+   "fecha": "2027-01-01T14:51:20+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/pais/llojeta-sufre-nuevo-problemas-deslizamiento/202701011049561001331.html",
@@ -97,6 +223,13 @@
    "resumen": "El gobernador del penal de Palmasola coronel Víctor Ponce confirmó que los controles fueron intensificados con la presencia de seis canes adiestrados en detección de metales, además de sustancias prohibidas y otros elementos",
    "fecha": "2027-01-01T13:52:28+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/mundo/20270101/mundo-recibe-2027-esperanza-incertidumbre",
+   "titulo": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+   "resumen": "El mundo recibe 2027 este viernes dejando atrás un 2026 marcado por la guerra en Oriente Medio, la inquietud por el desarrollo descontrolado de la inteligencia artificial y los desastres naturales vinculados al cambio climático y al intenso fenómeno de El Niño. En la ciudad brasileña de Río de Janeiro unos 2,5 millones de personas llegaron a la famosa playa de Copacabana para celebrar la llegada del nuevo año, en plena ola de calor provocada por…",
+   "fecha": "2027-01-01T13:46:53+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/01/la-corte-suprema-de-california-freno-el-plan-de-gavin-newsom-para-conmutar-la-pena-de-muerte-a-382-presos/",
@@ -279,6 +412,13 @@
    "resumen": "",
    "fecha": "2027-01-01T02:48:57+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.lostiempos.com/actualidad/seguridad/20261231/acribillan-pareja-rios-tropico-bordo-vagoneta",
+   "titulo": "Acribillan a una pareja en Entre Ríos, en el trópico, a bordo de una vagoneta",
+   "resumen": "Un ataque armado contra una vagoneta Toyota Noah dejó dos personas fallecidas en el municipio de Entre Ríos, en el trópico de Cochabamba. Las víctimas se desplazaban en un vehículo, que terminó estrellándose contra una vivienda después de recibir varios impactos de bala. De acuerdo con los primeros reportes, el motorizado circulaba sin placa de control cuando fue perseguido por un sujeto que se desplazaba en una motocicleta y que habría…",
+   "fecha": "2027-01-01T02:46:21+00:00",
+   "medio": "Los Tiempos"
   },
   {
    "url": "https://www.opinion.com.bo/pais/paz-asegura-que-bolivia-empezara-crecer-2027-ano-dificil/202612312234031001325.html",
@@ -3373,146 +3513,6 @@
    "resumen": "El vicepresidente René Urioste confirmó el pago de Bs 120.000 y adelantó que en las próximas horas también se cancelará una cuota salarial al primer plantel.",
    "fecha": "2026-12-30T21:34:49+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/paz-identifican-mas-2000-casos-malaria-chikungunya-dengue-municipios-afectados-lluvias/202612301723001001259.html",
-   "titulo": "La Paz: identifican más de 2.000 casos de malaria, chikungunya y dengue en municipios afectados por las lluvias",
-   "resumen": "El Servicio Departamental de Salud (SEDES) La Paz identificó más de 2.000 casos de malaria, chikungunya y dengue en municipios afectados por las intensas lluvias y la crecida de los ríos, principalmente en el norte paceño, informó el director de...",
-   "fecha": "2026-12-30T21:23:00+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/cabezas-reanudan-servicio-surtidor-acuerdo-ypfb_1798665685",
-   "titulo": "Cabezas: reanudan el servicio en el surtidor tras acuerdo con YPFB",
-   "resumen": "El acuerdo contempla la ejecución inmediata de trabajos destinados a reparar los daños ambientales identificados y adecuar sus cámaras sépticas",
-   "fecha": "2026-12-30T21:21:25+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/cainco-senores-gobierno-asamblea-prioricen-igual-cada-familia-recorten-sobra_1798665613",
-   "titulo": "Cainco: “Señores del Gobierno y Asamblea, prioricen igual que cada familia y recorten lo que sobra”",
-   "resumen": "El presidente de dicha entidad manifestó que este 2026 fue uno de los más duros para el empresariado por la fluctuación del dólar y los más de 50 días de bloqueos que causaron pérdidas irreparables",
-   "fecha": "2026-12-30T21:20:13+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/mundo/aliados-latinoamericanos-trump-reconocen-preocupaciones-seguridad-suscita-cuba_1798665462",
-   "titulo": "Aliados latinoamericanos de Trump reconocen \"preocupaciones de seguridad\" que suscita Cuba",
-   "resumen": "Trump había advertido previamente a La Habana de que Washington se reserva \"todas las opciones\" para defenderse y había reivindicado el uso de la fuerza militar en el continente",
-   "fecha": "2026-12-30T21:19:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/ajam-identifica-explotacion-minera-ilegal-calamarca/202612301716281001257.html",
-   "titulo": "AJAM identifica explotación minera ilegal en Calamarca",
-   "resumen": "La Cooperativa Minera Calamarca realizaba trabajos de explotación sin contar con derechos mineros ni autorización legal, según constató la Autoridad Jurisdiccional Administrativa Minera durante una inspección.",
-   "fecha": "2026-12-30T21:16:28+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/estamos-emergencia-recien-han-instalado-energia-electrica-confirman-tipuani_1798665136",
-   "titulo": "\"Estamos en emergencia, recién han instalado la energía eléctrica\", confirman desde Tipuani",
-   "resumen": "La situación por las lluvias en el municipio de Tipuani, en el norte de La Paz, es de “alto riesgo”, al punto que el Gobierno pidió ayer a los pobladores que se pongan a buen recaudo y que no se acerquen a la ribera del río ni a los muros de contención porque en cualquier momento puede llegar una nueva riada",
-   "fecha": "2026-12-30T21:12:16+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/comunicados/comunicados_1798665038",
-   "titulo": "COMUNICADOS",
-   "resumen": "",
-   "fecha": "2026-12-30T21:10:38+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/boliviano-domina-sudamerica-sebastian-chang-numero-uno-sub-16_1798664962",
-   "titulo": "El boliviano que domina Sudamérica: Sebastián Chang, el número uno de Sub-16",
-   "resumen": "La Cosat dio a conocer el ranking de sus categorías y el joven tenista nacional se ubica en la cima de la clasificación de su grupo tras brillar en los torneos de singles y dobles en los que participó",
-   "fecha": "2026-12-30T21:09:22+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/30/un-hombre-de-80-anos-irrumpio-con-su-auto-en-una-tienda-de-colorado-tres-personas-fueron-hospitalizadas/",
-   "titulo": "Un hombre de 80 años irrumpió con su auto en una tienda de Colorado: tres personas fueron hospitalizadas",
-   "resumen": "Los agentes indicaron que no encontraron indicios de intencionalidad ni señales de consumo de sustancias en el conductor, quien viajaba acompañado por un menor",
-   "fecha": "2026-12-30T21:07:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://erbol.com.bo/nacional/colegio-m%C3%A9dico-y-jp-velasco-polemizan-por-las-desvinculaciones-tras-la-presunta-falta-de",
-   "titulo": "Colegio Médico y JP Velasco polemizan por las desvinculaciones tras la presunta falta de atención a un policía",
-   "resumen": "El presidente del Colegio Médico de Santa Cruz, Luis Gómez, y el gobernador Juan Pablo Velasco polemizaron por la desvinculación de una médica emergencista y un auxiliar de enfermería del Hospital San Juan de Dios, tras la denuncia por la presunta falta de atención al suboficial policial Mayberg Gustavo Mora, quien falleció luego de recibir un disparo durante un operativo.",
-   "fecha": "2026-12-30T21:06:02+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/economia/20261230/gobierno-negocia-mejores-condiciones-exportar-eeuu",
-   "titulo": "Gobierno negocia mejores condiciones para exportar a EEUU",
-   "resumen": "El Gobierno boliviano avanza en negociaciones con Estados Unidos para reducir los aranceles que afectan a los productos nacionales y ampliar sus posibilidades de ingreso a ese mercado, informó el presidente Rodrigo Paz, agregando luego que en el corto plazo podrían conocerse resultados de las gestiones.",
-   "fecha": "2026-12-30T21:04:43+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eldeber.com.bo/la-paz/paz-alto-despliegan-2-000-policias-reforzar-seguridad-ano-nuevo_1798664370",
-   "titulo": "La Paz y El Alto despliegan 2.000 policías para reforzar la seguridad por Año Nuevo",
-   "resumen": "El despliegue también contempla el reforzamiento de los controles en los principales accesos a ambas ciudades, entre ellos las avenidas Juan Pablo II, 6 de Marzo y Bolivia, así como la carretera a Viacha",
-   "fecha": "2026-12-30T20:59:30+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/periodista-reclama-justicia-quema-vehiculo-conflictos-2022_1798664311",
-   "titulo": "Un periodista reclama justicia por la quema de su vehículo en los conflictos de 2022",
-   "resumen": "El periodista independiente Harol Salvatierra perdió su vehículo y equipos valuados en $us 20.000, durante los enfrentamientos del 30 de diciembre de 2022 en Santa Cruz. Denuncia que nunca recibió resarcimiento y que la investigación no avanzó",
-   "fecha": "2026-12-30T20:58:31+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/gobernador-cruceno-quiere-juicio-penal-policia-muerto-hospital-publico",
-   "titulo": "Gobernador cruceño quiere juicio penal por policía muerto en hospital público",
-   "resumen": "El gobernador de Santa Cruz, Juan Pablo Velasco, anunció que presentará una denuncia penal ante el Ministerio Público por la presunta negligencia y denegación de auxilio al efectivo policial que falleció desangrado después de llegar al Hospital San Juan de Dios con una herida de bala en el abdomen. Además, Velasco instruirá una auditoría médica independiente y activará procesos administrativos para establecer responsabilidades.",
-   "fecha": "2026-12-30T20:57:38+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://erbol.com.bo/seguridad/estafas-digitales-fiscal-advierte-con-investigar-tambi%C3%A9n-las-denuncias-falsas",
-   "titulo": "Estafas digitales: fiscal advierte con investigar también las denuncias falsas",
-   "resumen": "El fiscal departamental de La Paz, Gabriel Quiroga, advirtió que el Ministerio Público también investigará y exigirá responsabilidades a las personas que presenten denuncias falsas o temerarias por presuntas estafas digitales, en el marco de las acciones que se impulsan para combatir el incremento de estos delitos.",
-   "fecha": "2026-12-30T20:55:13+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/mi-hermano-amaba-ser-policia-familia-del-suboficial-mora-exige-justicia-y-conocer-donde-estan-sus-cosas-FN25825321",
-   "titulo": "“Mi hermano amaba ser policía”: Familia del suboficial Mora exige justicia y conocer dónde están sus cosas",
-   "resumen": "Helen Mora vive en el extranjero y regresó a Bolivia hace unas semanas. Tenía previsto encontrarse con su hermano para darle un fuerte abrazo, pero murió ase...",
-   "fecha": "2026-12-30T20:50:44.301367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/llovera-este-jueves-en-cochabamba-para-recibir-el-ano-nuevo-esto-dice-el-pronostico-FN25827828",
-   "titulo": "¿Lloverá este jueves en Cochabamba para recibir el Año Nuevo? Esto dice el pronóstico",
-   "resumen": "Para este miércoles no se registrarán precipitaciones, pero para el fin de semana, se prevé que las lluvias estén rondando los seis milímetros",
-   "fecha": "2026-12-30T20:50:44.301367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/comunarios-usan-botes-y-caminan-largas-distancias-para-conseguir-alimentos-tras-la-riada-en-tipuani-DN25826702",
-   "titulo": "Comunarios usan botes y caminan largas distancias para conseguir alimentos tras la riada en Tipuani",
-   "resumen": "La riada dejó caminos inundados e intransitables, además de cortes de energía eléctrica y señal telefónica. Los pobladores de Chima y La Arrinconada deben ca...",
-   "fecha": "2026-12-30T20:50:44.301367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/no-saben-si-va-a-llegar-o-no-conductores-reclaman-por-las-horas-de-espera-para-cargar-gasolina-en-santa-cruz-JN25825963",
-   "titulo": "“No saben si va a llegar o no”: Conductores reclaman por las horas de espera para cargar gasolina en Santa Cruz",
-   "resumen": "A pocas horas del inicio de 2027, vuelven las filas de vehículos por gasolina en algunos surtidores del país",
-   "fecha": "2026-12-30T20:50:44.301367+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/fuertes-lluvias-afectaran-cuatro-departamentos-ultimo-dia-ano/202612301649511001255.html",
-   "titulo": "Fuertes lluvias afectarán a cuatro departamentos el último día del año",
-   "resumen": "El Senamhi pronostica lluvias intensas en cuatro departamentos del país para este jueves 31 de diciembre y recomienda tomar precauciones ante posibles inundaciones, crecidas de ríos y deslizamientos.",
-   "fecha": "2026-12-30T20:49:51+00:00",
-   "medio": "Opinión"
   }
  ]
 }
