@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T13:50:59.114525+00:00",
+ "actualizado": "2027-01-02T14:43:03.383257+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,76 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/mundo/asi-es-la-madre-de-todas-las-bombas-que-estados-unidos-lanzo-contra-iran-FI25875725",
+   "titulo": "Así es la “madre de todas las bombas” que Estados Unidos lanzó contra Irán",
+   "resumen": "El uso de esta bomba de casi diez toneladas, muestra la escala de esta nueva ola de ataques conjuntos de Estados Unidos e Israel contra Irán",
+   "fecha": "2027-01-02T14:43:03.383257+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/deforestacion-factor-agrava-inundaciones-deja-fenomeno-nino_1798900631",
+   "titulo": "La deforestación, el factor que agrava las inundaciones que deja el fenómeno El Niño",
+   "resumen": "El río, que recorre Paraguay de norte a sur, ha superado las cotas históricas de altura, al alcanzar en Asunción, la capital de este país suramericano, los 9,01 metros, su registro máximo desde hace 43 años.",
+   "fecha": "2027-01-02T14:37:18+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/dirigente-de-la-paz-si-sube-la-gasolina-las-tarifas-del-transporte-subir%C3%A1n-de-inmediato",
+   "titulo": "Dirigente de La Paz: Si sube la gasolina, las tarifas del transporte subirán de inmediato",
+   "resumen": "Los transportistas de La Paz subirán de forma automática las tarifas si es que el Gobierno determina la eliminación de la subvención de la gasolina y un aumento del precio de este combustible, según el secretario ejecutivo de la Federación Departamental de Choferes Primero de Mayo, Edson Valdez. En entrevista con el programa La Mañana en Directo de Erbol, el dirigente dijo que no será necesario un paro o movilizaciones porque la determinación de…",
+   "fecha": "2027-01-02T14:36:01+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://erbol.com.bo/econom%C3%ADa/ypfb-programa-el-despacho-diario-de-144-millones-de-litros-de-gasolina-y-di%C3%A9sel",
+   "titulo": "YPFB programa el despacho diario de 14,4 millones de litros de gasolina y diésel",
+   "resumen": "Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) programó despachar un promedio de 14,4 millones de litros diarios de gasolina Especial y diésel durante el fin de semana, además de 1.343 toneladas métricas de Gas Licuado de Petróleo (GLP) por día a nivel nacional. “De este volumen programado, aproximadamente 7,4 millones de litros corresponden a gasolina y 7,0 millones a diésel”, informó la Gerencia de Comercialización de la estatal petrolera.",
+   "fecha": "2027-01-02T14:16:30+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/boliviano-transforma-metal-andadores-gratuitos-personas-discapacidad_1798899259",
+   "titulo": "Un boliviano transforma el metal en andadores gratuitos para personas con discapacidad",
+   "resumen": "El también electricista contó que una familia con un niño con discapacidad vio una de sus creaciones y le pidió que fabricara un andador para el pequeño. \"Cuando vi al niño, yo sentí que me perdí, no podía hablar, él me hablaba y no podía contestarle. Me ganó la emoción de verlo al niño en ese estado. Entonces, lo último que atiné a decir fue 'sí, está bien, se lo vamos a hacer'\", afirmó.",
+   "fecha": "2027-01-02T14:14:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/sabor-cumbiero-estas-victimas-fatales-accidente-paz_1798898922",
+   "titulo": "Sabor Cumbiero: estas son las víctimas fatales del accidente en La Paz",
+   "resumen": "El accidente se produjo en el municipio de Sorata, a 149 kilómetros de la ciudad de La Paz, una zona de los valles del departamento",
+   "fecha": "2027-01-02T14:08:42+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/california-bajo-los-efectos-de-una-tormenta-invernal-que-paso-con-las-carreteras-la-electricidad-y-los-servicios/",
+   "titulo": "California bajo los efectos de una tormenta invernal: qué pasó con las carreteras, la electricidad y los servicios",
+   "resumen": "Las lluvias intensas dejaron cientos de emergencias en Los Ángeles, mientras miles de usuarios sufrieron interrupciones del suministro y varias vías permanecieron restringidas",
+   "fecha": "2027-01-02T14:02:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/fingio-estar-a-punto-de-morir-para-escapar-de-una-golpiza-extorsion-y-secuestro-tras-una-cita-por-app-en-el-seminole-hard-rock-de-florida/",
+   "titulo": "Fingió estar a punto de morir para escapar de una golpiza, extorsión y secuestro tras una cita por app en el Seminole Hard Rock de Florida",
+   "resumen": "Un hombre perdió el conocimiento dentro de una habitación del casino mientras sus atacantes vaciaban sus cuentas bancarias. El presunto responsable tiene antecedentes por delitos graves",
+   "fecha": "2027-01-02T14:01:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/ataques-iran-reavivan-temor-petroleo-encima-100-dolares_1798898436",
+   "titulo": "Los ataques a Irán reavivan el temor a un petróleo por encima de los 100 dólares",
+   "resumen": "Desde que comenzó el conflicto en Irán, el precio del barril de brent se revaloriza más de un 24 % al pasar de los 72,48 dólares a los 90 actuales. En todo el año 2026, se incrementó casi un 50 %",
+   "fecha": "2027-01-02T14:00:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.opinion.com.bo/pais/lara-exige-seguridad-vial-fatal-accidente-musicos-sorata/202701020958201001360.html",
+   "titulo": "Lara exige seguridad vial tras fatal accidente de músicos en Sorata",
+   "resumen": "Tras el embarrancamiento de un vehículo en la ruta hacia Sorata que dejó 10 fallecidos y cinco heridos, el vicepresidente Edmand Lara demandó este viernes 1 de enero acciones urgentes para proteger las carreteras del país. Mediante...",
+   "fecha": "2027-01-02T13:58:20+00:00",
+   "medio": "Opinión"
+  },
+  {
    "url": "https://unitel.bo/noticias/politica/comite-pro-santa-cruz-zambrana-pide-licencia-temporal-en-su-cargo-para-participar-de-las-elecciones-HI25875266",
    "titulo": "Comité pro Santa Cruz: Zambrana pide licencia temporal en su cargo para participar de las elecciones",
    "resumen": "El 31 de diciembre, el Comité Cívico pro Santa Cruz lanzó la convocatoria para iniciar su proceso de renovación de la directiva para el periodo 2027-2029",
@@ -29,10 +99,31 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://eldeber.com.bo/mundo/rescatan-vida-mujer-seis-dias-sepultada-alud-cachemira_1798897449",
+   "titulo": "Rescatan con vida a una mujer tras seis días sepultada por un alud en Cachemira",
+   "resumen": "El hallazgo se produjo mientras continúan los trabajos para dar con el resto de desaparecidos, en un momento en que crecía el temor de que ya no fuera posible encontrar a más personas con vida bajo los metros de nieve acumulada desde que la avalancha sepultó el asentamiento el pasado 27 de diciembre.",
+   "fecha": "2027-01-02T13:44:14+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/emergencias-climaticas-desbordan-capacidad-respuesta-bolivia_1798897152",
+   "titulo": "¿Las emergencias climáticas desbordan la capacidad de respuesta en Bolivia?",
+   "resumen": "Las riadas, inundaciones y deslizamientos dejaron 22 fallecidos, cinco desaparecidos y 790 familias damnificadas. El norte paceño enfrenta los mayores daños, mientras persisten las alertas y los pedidos de ayuda.",
+   "fecha": "2027-01-02T13:39:12+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://eldeber.com.bo/economia/ypfb-despacha-14-4-millones-litros-combustibles-fin-semana_1798896381",
    "titulo": "YPFB despacha 14,4 millones de litros de combustibles para el fin de semana",
    "resumen": "De este volumen programado, aproximadamente 7,4 millones de litros corresponden a gasolina y 7,0 millones a diésel.",
    "fecha": "2027-01-02T13:26:25+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/realmente-mejor-tribus-indigenas-aisladas-no-tengamos-contacto-ellas_1798895922",
+   "titulo": "¿Es realmente lo mejor para las tribus indígenas aisladas que no tengamos contacto con ellas?",
+   "resumen": "Los videos que mostraban el encuentro, ocurrido en noviembre, dieron la vuelta al mundo. Según los registros oficiales, era la primera vez en décadas que este grupo particular de indígenas awá salía de su aislamiento voluntario en una zona de la selva amazónica del estado de Maranhão, en el noreste de Brasil.",
+   "fecha": "2027-01-02T13:18:42+00:00",
    "medio": "El Deber"
   },
   {
@@ -3422,97 +3513,6 @@
    "resumen": "La academia paceña trabaja en la conformación de su plantel para la temporada 2027 y tiene encaminada la continuidad de tres referentes. Lampe, Justiniano y Melgar seguirían en la Academia, mientras que cinco futbolistas ya dejaron el club.",
    "fecha": "2026-12-31T13:49:10+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261231/aprobacion-del-legislativo-paz-promulga-ley-del-presupuesto-general-del",
-   "titulo": "Sin aprobación del Legislativo, Paz promulga la ley del Presupuesto General del Estado 2027",
-   "resumen": "El presidente de Bolivia, Rodrigo Paz, promulgó este jueves la ley de Presupuesto General del Estado (PGE) 2027, luego de haber pasado el plazo de 60 días para que la Asamblea Legislativa Plurinacional (ALP) lo apruebe. \"Por cuanto, habiendo transcurrido el término de 60 días, sin haber sido aprobado por la asamblea legislativa plurinacional la ley del Presupuesto General del Estado – gestión 2027, en el marco del numeral 11 del parágrafo I del…",
-   "fecha": "2026-12-31T13:41:38+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261231/muere-peter-walker-iconico-rostro-cigarros-marlboro-99-anos",
-   "titulo": "Muere Peter Walker, el icónico rostro de los cigarros Marlboro a los 99 años",
-   "resumen": "Peter Walker, el icónico rostro de los cigarrillos Marlboro y actor de cine y televisión, murió a los 99 años, informa The Hollywood Reporter este 30 de diciembre. Walker falleció el 12 de diciembre en el West Haven VA Medical Center de Connecticut (EE.UU.), según informó su sobrina, la actriz Susan Thomas Walker. Ella lo describió como una persona \"divertida, dulce y amable, un verdadero hombre del Renacimiento\".",
-   "fecha": "2026-12-31T13:37:17+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/kiribati-nueva-zelanda-inauguran-celebraciones-ano-nuevo-2027/202612310932391001276.html",
-   "titulo": "Kiribati y Nueva Zelanda inauguran las celebraciones de Año Nuevo 2027",
-   "resumen": "Las primeras celebraciones por la llegada del Año Nuevo comenzaron en Oceanía y avanzan progresivamente por Asia, Europa, África y América. En distintas ciudades del mundo, miles de personas se congregan para recibir el 2027 con espectáculos de...",
-   "fecha": "2026-12-31T13:32:39+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/inspeccionaron-un-avion-de-frontier-airlines-en-el-aeropuerto-laguardia-de-nueva-york-tras-una-amenaza-de-bomba-que-revelo-el-operativo/",
-   "titulo": "Inspeccionaron un avión de Frontier Airlines en el aeropuerto LaGuardia de Nueva York tras una amenaza de bomba: qué reveló el operativo",
-   "resumen": "El vuelo 2652 procedente de Detroit aterrizó ante la alerta del piloto por posibles explosivos. Las fuerzas de seguridad evacuaron a los pasajeros y revisaron la aeronave junto con el equipaje",
-   "fecha": "2026-12-31T13:31:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/reinado-messi-continua-fue-elegido-nuevamente-mejor-mls_1798723805",
-   "titulo": "El reinado de Messi continúa: fue elegido nuevamente el mejor de la MLS",
-   "resumen": "Lionel Messi volvió a ser elegido como el mejor futbolista de la MLS de Estados Unidos en la tradicional encuesta ‘América le responde a El País’, reafirmando su protagonismo en el fútbol del continente.",
-   "fecha": "2026-12-31T13:30:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/oregon-acusa-a-un-dueno-de-clinica-de-texas-por-un-fraude-de-usd-14-millones-a-medicaid-con-identidades-robadas/",
-   "titulo": "Oregón acusa a un dueño de clínica de Texas por un fraude de USD 1,4 millones a Medicaid con identidades robadas",
-   "resumen": "El fiscal general Dan Rayfield anunció siete procesos judiciales contra proveedores y familiares que desviaron fondos públicos de salud y pusieron en riesgo a pacientes vulnerables en distintos condados del estado",
-   "fecha": "2026-12-31T13:28:56+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/doble-click/cultura/20261231/34-artistas-nacionales-impulsan-arte-miniatura-cochabamba",
-   "titulo": "34 artistas nacionales impulsan el arte en miniatura en Cochabamba",
-   "resumen": "Unos 34 artistas toman parte de la segunda versión de la muestra “Arte en miniatura”, que se desarrolla en el salón Melchor Pérez de Holguín. El público puede apreciar más de 200 obras en la exposición que se extenderá hasta el martes 12 de enero del próximo año. Artistas plásticos de La Paz, Oruro y Cochabamba exhiben su destreza en las técnicas de pintura al óleo acuarela batik acrílicos, grabado, cerámica, tallado en madera, dibujos a tinta y…",
-   "fecha": "2026-12-31T13:24:48+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/un-juez-rechazo-el-pedido-de-google-meta-y-tiktok-para-bloquear-la-ley-de-redes-sociales-para-menores-en-california/",
-   "titulo": "Un juez rechazó el pedido de Google, Meta y TikTok para bloquear la ley de redes sociales para menores en California",
-   "resumen": "La decisión de Edward Davila permite que la norma del estado entre en vigor el 1 de enero de 2027, tras denegar la medida cautelar solicitada por las tres compañías tecnológicas",
-   "fecha": "2026-12-31T13:24:37+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/tendencias/interesante/20261231/cabalas-ano-nuevo-marcan-inicio-2027-suenos-renovados",
-   "titulo": "Las cábalas de Año Nuevo marcan el inicio de 2027 con sueños renovados",
-   "resumen": "Las prendas de colores, las q’oas y los cotillones son los elementos más buscados durante la última semana de diciembre para recibir un nuevo año, el 2027. “Rojo para el amor, amarillo para el dinero”, ofrecen las comerciantes para cumplir con las tradicionales cábalas que se practican para recibir un nuevo año. Las cábalas “son rituales personales y su origen está en la psicología de los individuos. Las utilizan para calmar la ansiedad por el…",
-   "fecha": "2026-12-31T13:22:39+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/deportes/futbol/20261231/rodrigo-venegas-es-nuevo-entrenador-wilstermann-operacion-retorno",
-   "titulo": "Rodrigo Venegas es el nuevo entrenador de Wilstermann para la “Operación Retorno”",
-   "resumen": "Con el desafío de ascender a la División Profesional con el plantel, ayer fue presentado el chileno Rodrigo Venegas, de 38 años, como nuevo entrenador del club Wilstermann. El dirigente Jorge Ferrufino anunció que con la formación del cuerpo técnico se inició “formalmente la Operación Retorno 2027”. “Pedimos análisis técnicos, propuestas para el plantel que primaron para que quienes se encargaron de revisar decidan ya sea por A o B, de la misma…",
-   "fecha": "2026-12-31T13:20:13+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261231/loza-constata-mal-estado-carretera-principal-al-oriente",
-   "titulo": "Loza constata el mal estado de la carretera principal al oriente",
-   "resumen": "El gobernador de Cochabamba, Leonardo Loza, inspeccionó ayer junto a dirigentes del transporte libre la carretera principal que une a Cochabamba con Santa Cruz y constató el grave deterioro de la vía, el abandono y la falta de mantenimiento rutinario de parte del Gobierno.",
-   "fecha": "2026-12-31T13:18:11+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/cochabamba/20261231/uvas-cotillones-cabalas-protagonizan-compras-fin-ano",
-   "titulo": "Uvas, cotillones y cábalas protagonizan las compras de fin de año",
-   "resumen": "A pocas horas de recibir el Año Nuevo, los mercados y comercios de Cochabamba registran movimiento de compradores que buscan productos para las celebraciones y las tradicionales cábalas de medianoche. Entre los artículos más requeridos están las uvas, los cotillones y las prendas de distintos colores, cuyos precios varían según el tipo, modelo y la calidad. En el mercado, la uva es uno de los productos más buscados para cumplir con la tradición…",
-   "fecha": "2026-12-31T13:16:29+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/pais/20261231/riadas-aislan-tipuani-defensa-activa-evacuacion-todo-pais-esta-afectado",
-   "titulo": "Riadas aíslan Tipuani y Defensa activa evacuación; todo el país está afectado",
-   "resumen": "Las intensas lluvias ocurridas en el norte del departamento de La Paz provocaron ayer el desborde del río Tipuani y filtraciones que mantienen bajo el agua a viviendas, calles y negocios en ese municipio. El repentino incremento del caudal dejó incomunicadas a varias localidades rurales, obligando a los comunarios a recurrir a lanchas y embarcaciones para trasladarse hacia el área urbana en busca de alimentos y productos de primera necesidad.",
-   "fecha": "2026-12-31T13:12:54+00:00",
-   "medio": "Los Tiempos"
   }
  ]
 }
