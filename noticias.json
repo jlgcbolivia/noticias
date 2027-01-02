@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T14:43:03.383257+00:00",
+ "actualizado": "2027-01-02T15:39:52.404961+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,90 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/no-vamos-a-abandonar-ninguna-guerra-la-advertencia-de-trump-a-la-proxima-mayoria-democrata-en-el-congreso-OI25876293",
+   "titulo": "“No vamos a abandonar ninguna guerra”: la advertencia de Trump a la próxima mayoría demócrata en el Congreso",
+   "resumen": "Los ataques militares de Trump contra Irán sitúan al presidente en una trayectoria de confrontación con los legisladores entrantes, quienes han prometido for...",
+   "fecha": "2027-01-02T15:39:52.404961+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/el-exjefe-de-inteligencia-de-hugo-chavez-revela-en-estados-unidos-la-presunta-financiacion-de-cuba-y-venezuela-a-lideres-de-izquierda/",
+   "titulo": "El exjefe de inteligencia de Hugo Chávez revela en Estados Unidos la presunta financiación de Cuba y Venezuela a líderes de izquierda",
+   "resumen": "“El Pollo” Carvajal colabora con la Justicia norteamericana. Aportó documentación sobre una supuesta red que habría canalizado fondos desde Caracas hacia partidos y dirigentes de América Latina y Europa",
+   "fecha": "2027-01-02T15:28:05+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.opinion.com.bo/cochabamba/sequia-pasorapa-hubo-lluvias-siembra-restan-proyectos/202701021126571001357.html",
+   "titulo": "Tras la sequía, en Pasorapa hubo lluvias y siembra, pero restan proyectos",
+   "resumen": "A mediados de noviembre, el Concejo Municipal en pleno llegó a la ciudad de Cochabamba y entregó carpetas a Emagua para que se puedan ejecutar tres proyectos de agua.",
+   "fecha": "2027-01-02T15:26:57+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.opinion.com.bo/mundo/ee-uu-israel-lanzan-ofensiva-militar-conjunta-gran-escala-iran/202701021125041001362.html",
+   "titulo": "EE. UU. e Israel lanzan ofensiva militar conjunta a gran escala contra Irán",
+   "resumen": "Estados Unidos e Israel iniciaron este sábado una operación militar conjunta de gran escala contra territorio iraní, reanudando los enfrentamientos directos en Oriente Medio tras meses de negociaciones diplomáticas estancadas. El presidente...",
+   "fecha": "2027-01-02T15:25:04+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/la-reduccion-del-impuesto-a-la-propiedad-en-florida-entra-en-vigor-lo-que-los-propietarios-deben-saber/",
+   "titulo": "La reducción del impuesto a la propiedad en Florida entra en vigor: lo que los propietarios deben saber",
+   "resumen": "La Enmienda 3 amplía la exención fiscal para viviendas principales, pero condados y municipios advierten que la menor recaudación podría afectar servicios públicos",
+   "fecha": "2027-01-02T15:19:49+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/hay-20-excursionistas-atrapadas-cuevas-proximas-horas-preve-rescate_1798902834",
+   "titulo": "Veinte excursionistas quedaron atrapados en Cuevas; la Gobernación alista el rescate",
+   "resumen": "Los excursionistas acamparon antes de ingresar al cañadón y fueron sorprendidos por la crecida del río. Por lo que han quedado aislados y deben esperar el respectivo rescate, que solo puede darse por tierra, según explicó el secretario Departamental de Seguridad",
+   "fecha": "2027-01-02T15:13:54+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/suben-161-muertos-765-heridos-ataques-eeuu-israel-iran_1798901169",
+   "titulo": "Suben a 161 los muertos y a 765 los heridos en los ataques de EEUU e Israel contra Irán",
+   "resumen": "La provincia de Teherán registra el mayor número de fallecidos, con 48, seguida de las de Fars y de Sistán y Baluchistán, con 18 cada una.",
+   "fecha": "2027-01-02T15:04:23+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/motociclista-queda-herido-gravedad-ser-impactado-vagoneta_1798902136",
+   "titulo": "Motociclista queda herido de gravedad tras ser impactado por una vagoneta",
+   "resumen": "",
+   "fecha": "2027-01-02T15:02:21+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/advierten-restriccion-vehicular-carretera-nueva-cochabamba-santa-cruz_1798901925",
+   "titulo": "Advierten restricción vehicular en la carretera nueva Cochabamba - Santa Cruz",
+   "resumen": "La entidad recomendó a los transportistas, pasajeros y usuarios tomar las previsiones necesarias, respetar las indicaciones del personal encargado y programar sus viajes considerando el horario establecido",
+   "fecha": "2027-01-02T14:58:45+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/descartan-cierre-areas-falta-atencion-hospital-pampa-isla_1798901448",
+   "titulo": "Descartan cierre de áreas o falta de atención en el hospital de la Pampa de la Isla",
+   "resumen": "Para corroborarlo, se realizó una verificación en el área de Emergencias, donde Nava mostró al personal médico y de apoyo cumpliendo sus funciones, además del funcionamiento de laboratorio y farmacia. Asimismo, confirmó que los cuatro servicios básicos de atención se encuentran operativos para atender a la población.",
+   "fecha": "2027-01-02T14:50:48+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/dolar-bs-13-inflacion-15-escenario-economico-anticipa-bolivia-2027_1798901431",
+   "titulo": "¿Dólar a Bs 13 e inflación del 15%? El escenario económico que se anticipa para Bolivia en 2027",
+   "resumen": "Juan Fernando Subirana advierte que la eliminación de la subvención a los carburantes podría encarecer la canasta familiar y considera que 2027 será decisivo para cambiar el modelo económico y abrir paso a una recuperación en 2028.",
+   "fecha": "2027-01-02T14:50:31+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/ninos-de-preescolar-descubrieron-una-de-las-aranas-mas-raras-de-michigan-durante-una-actividad-de-aprendizaje-al-aire-libre-estan-muy-bien-escondidas/",
+   "titulo": "Niños de preescolar descubrieron una de las arañas más raras de Michigan durante una actividad de aprendizaje al aire libre: \"Están muy bien escondidas\"",
+   "resumen": "Una fotografía tomada por una docente permitió identificar al arácnido, una especie de escasos registros en el estado",
+   "fecha": "2027-01-02T14:43:31+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/asi-es-la-madre-de-todas-las-bombas-que-estados-unidos-lanzo-contra-iran-FI25875725",
    "titulo": "Así es la “madre de todas las bombas” que Estados Unidos lanzó contra Irán",
@@ -3429,90 +3513,6 @@
    "resumen": "Bolivia; El gas que se hizo gas",
    "fecha": "2026-12-31T14:09:07+00:00",
    "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/aramayo-descarta-reforma-constitucional-2027-pide-acelerar-leyes-estructurales_1798726075",
-   "titulo": "Aramayo descarta una reforma constitucional en 2027 y pide acelerar leyes estructurales",
-   "resumen": "El Ministro de la Presidencia considera que el siguiente año debe concentrarse en la reactivación económica, la producción y el empleo. Reconoce que la Asamblea aprobó más de 130 normas, pero admite que se necesita mayor celeridad para las reformas pendientes.",
-   "fecha": "2026-12-31T14:07:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/rfi/venezuela-ano-captura-maduro-sabor-agridulce-lentitud-cambio_1798725994",
-   "titulo": "Venezuela: A un año de la captura de Maduro, un sabor agridulce por la lentitud del cambio",
-   "resumen": "\"No more Trump, ni para Venezuela ni para la humanidad”, decía Delcy Rodríguez, entonces vicepresidenta de Venezuela, sobre Donald Trump en 2019. Siete años más tarde, y ahora como presidenta encargada del país, lo califica como su amigo.",
-   "fecha": "2026-12-31T14:06:34+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/rodrigo-paz-pone-en-vigencia-el-presupuesto-general-del-estado-2027-sin-aprobacion-del-legislativo-JL25844195",
-   "titulo": "Rodrigo Paz pone en vigencia el Presupuesto General del Estado 2027 sin aprobación del Legislativo",
-   "resumen": "La ley 1819 figura en la Gaceta del Estado desde este 31 de diciembre y precisa un monto consolidado Bs 335.139.831.134. El diputado Carlos Alarcón, recordó ...",
-   "fecha": "2026-12-31T14:03:45.850438+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/anuario-te-contamos-que-paso-en-bolivia-en-2026-en-8-minutos-IL25845296",
-   "titulo": "Anuario: Te contamos qué pasó en Bolivia en 2026 en 8 minutos",
-   "resumen": "Cerramos un año tan sorprendente como desafiante, en UNITEL te contamos en un video cómo vivimos estos doce meses que quedarán para la historia. Dale play",
-   "fecha": "2026-12-31T14:03:45.850438+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/no-hay-paso-por-la-nueva-carretera-cochabamba-santa-cruz-por-la-caida-de-mazamorra-EL25844505",
-   "titulo": "No hay paso por la nueva carretera Cochabamba–Santa Cruz por la caída de mazamorra",
-   "resumen": "La caída de mazamorra en el sector del Sillar (Cristal Mayu) interrumpió el paso desde la medianoche confirmó la Administradora Boliviana de Carreteras. Maqu...",
-   "fecha": "2026-12-31T14:03:45.850438+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/amor-dinero-o-paz-ropa-interior-de-colores-se-convierte-en-una-de-las-cabalas-mas-buscadas-en-los-mercados-IL25844936",
-   "titulo": "¿Amor, dinero o paz?: Ropa interior de colores se convierte en una de las cábalas más buscadas en los mercados",
-   "resumen": "Entre las cábalas más tradicionales está la ropa interior de colores que desde tempranas horas se comercializan en los mercados cruceños",
-   "fecha": "2026-12-31T14:03:45.850438+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/video-gobernador-loza-quedo-varado-en-plena-carretera-por-los-deslizamientos-en-la-ruta-nueva-cochabamba-santa-cruz-LL25845068",
-   "titulo": "Video: Gobernador Loza quedó varado en plena carretera por los deslizamientos en la ruta nueva Cochabamba – Santa Cruz",
-   "resumen": "La caída de mazamorra afectó a la zona de Cristal Mayu dejando a una serie de vehículos sin poder circular. El gobernador de Cochabamba es uno de los afectad...",
-   "fecha": "2026-12-31T14:03:45.850438+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/un-pasajero-ebrio-golpeo-a-una-mujer-que-protegio-a-su-hija-en-un-vuelo-de-frontier-a-florida/",
-   "titulo": "Un pasajero ebrio golpeó a una mujer que protegió a su hija en un vuelo de Frontier a Florida",
-   "resumen": "Patrick Graham, de Ohio, quedó preso en Fort Myers tras el aterrizaje; otros pasajeros lo sujetaron hasta que llegó la policía y deberá comparecer el 25 de enero",
-   "fecha": "2026-12-31T13:59:17+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/una-filtracion-en-el-sistema-de-salud-baylor-scott-white-expuso-datos-de-casi-8-millones-de-texanos/",
-   "titulo": "Una filtración en el sistema de salud Baylor Scott & White expuso datos de casi 8 millones de texanos",
-   "resumen": "Un intruso accedió durante cuatro días a nombres, fechas de nacimiento, información de contacto y números de Seguro Social de pacientes de la red hospitalaria más grande del estado",
-   "fecha": "2026-12-31T13:58:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/comite-pro-santa-cruz-convoca-elecciones-renovar-directorio-febrero-2027_1798725170",
-   "titulo": "El Comité pro Santa Cruz convoca a elecciones para renovar su directorio en febrero de 2027",
-   "resumen": "La renovación de la dirigencia cívica se definirá el 13 de febrero. Antes, los 24 sectores institucionales elegirán a sus delegados y representantes.",
-   "fecha": "2026-12-31T13:52:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/sociales/nuevos-suenos-recibir-2027_1798725141",
-   "titulo": "Nuevos sueños para recibir el 2027",
-   "resumen": "María René Pomacusi, Mikaela Byren y Fiorella Zamora comparten sus deseos, proyectos y tradiciones para recibir el 2027.",
-   "fecha": "2026-12-31T13:52:29+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/bolivar-ratifica-tres-columna-vertebral_1798724678",
-   "titulo": "Bolívar ratifica a tres de su columna vertebral",
-   "resumen": "La academia paceña trabaja en la conformación de su plantel para la temporada 2027 y tiene encaminada la continuidad de tres referentes. Lampe, Justiniano y Melgar seguirían en la Academia, mientras que cinco futbolistas ya dejaron el club.",
-   "fecha": "2026-12-31T13:49:10+00:00",
-   "medio": "El Deber"
   }
  ]
 }
