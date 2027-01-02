@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T11:39:30.218389+00:00",
+ "actualizado": "2027-01-02T12:53:47.247315+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,69 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/israel-ataca-a-gran-escala-natanz-el-mayor-centro-de-enriquecimiento-de-uranio-de-iran-AI25874224",
+   "titulo": "Israel ataca a gran escala Natanz, el mayor centro de enriquecimiento de uranio de Irán",
+   "resumen": "Israel sostiene que su ofensiva contra la República Islámica busca frustrar sus esfuerzos para el desarrollo de capacidades nucleares",
+   "fecha": "2027-01-02T12:53:47.247315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-e-israel-abatieron-a-dos-destacados-dirigentes-del-regimen-irani-FI25874032",
+   "titulo": "EEUU e Israel abatieron a dos destacados dirigentes del régimen iraní",
+   "resumen": "Estados Unidos e Israel reanudaron los ataques aéreos contra Irán, que alcanzaron más de 27 de las 31 provincias del país, según la Media Luna Roja iraní",
+   "fecha": "2027-01-02T12:53:47.247315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/al-menos-97-muertos-en-los-ataques-de-eeuu-e-israel-contra-iran-segun-el-balance-oficial-irani-CI25874512",
+   "titulo": "Al menos 97 muertos en los ataques de EEUU e Israel contra Irán, según el balance oficial iraní",
+   "resumen": "El presidente de la Media Luna Roja iraní, Pirhosein Kolivand, informó de que más de 27 de las 31 provincias del país han sido objeto de ataques aéreos desde...",
+   "fecha": "2027-01-02T12:53:47.247315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/la-paz-transportistas-dicen-que-tardan-hasta-12-horas-en-llegar-a-la-asunta-por-el-mal-estado-de-la-carretera-OJ25868262",
+   "titulo": "La Paz: Transportistas dicen que tardan hasta 12 horas en llegar a La Asunta por el mal estado de la carretera",
+   "resumen": "Las malas condiciones de las rutas obligan a los transportistas a utilizar rutas alternas lo que incrementa el tiempo de viaje y el costo de los pasajes",
+   "fecha": "2027-01-02T12:53:47.247315+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/comarapa-buzos-retiran-parte-palizada-acumulada-rejilla-conexion-tercera-valvula-represa-canada_1798892751",
+   "titulo": "Comarapa: buzos retiran parte de la palizada acumulada en la rejilla de conexión a la tercera válvula en la represa La Cañada",
+   "resumen": "El Concejo Municipal de Comarapa sancionó la normativa que declara esta localidad como zona de desastre",
+   "fecha": "2027-01-02T12:25:51+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/159-ubicaciones-en-27-provincias-donald-trump-compartio-un-mapa-que-mostro-la-magnitud-de-los-ataques-en-todo-iran/",
+   "titulo": "\"159 ubicaciones en 27 provincias\": Donald Trump compartió un mapa que mostró la magnitud de los ataques en todo Irán",
+   "resumen": "La infografía difundida por el presidente estadounidense señaló puntos alcanzados durante la ofensiva militar y coincidió con reportes de bombardeos de fuerzas de Estados Unidos e Israel contra objetivos iraníes",
+   "fecha": "2027-01-02T12:07:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/la-casa-blanca-afirmo-que-el-regimen-de-iran-amplio-sus-planes-de-asesinato-contra-donald-trump-y-altos-funcionarios-de-eeuu/",
+   "titulo": "La Casa Blanca afirmó que el régimen de Irán amplió sus planes de asesinato contra Donald Trump y altos funcionarios de EEUU",
+   "resumen": "El vocero presidencial Mike Waltz alertó sobre una escalada en las tramas atribuidas a la Guardia Revolucionaria Islámica de Irán. La denuncia se basa en un informe de inteligencia desclasificado",
+   "fecha": "2027-01-02T12:05:08+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/menos-97-muertos-ataques-eeuu-israel-iran-balance-oficial_1798890867",
+   "titulo": "Al menos 97 muertos en los ataques de EEUU e Israel contra Irán, según el balance oficial",
+   "resumen": "Entre los heridos figuran 91 mujeres y 25 menores de edad, mientras que la víctima mortal de menor edad tenía un año y medio y falleció en la provincia sureña de Hormozgán, indicó el ministerio en un comunicado recogido por la televisión estatal",
+   "fecha": "2027-01-02T11:54:27+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/ataque-dron-causa-danos-embajada-eeuu-catar-causar-heridos_1798890184",
+   "titulo": "Un ataque con dron causa daños en la Embajada de EEUU en Catar sin causar heridos",
+   "resumen": "En un comunicado, el departamento indicó que las autoridades de seguridad y los equipos de Defensa Civil intervinieron tras recibir un aviso sobre el ataque contra la sede diplomática estadounidense, sin precisar la procedencia del aparato no tripulado ni ofrecer detalles sobre el alcance de los daños",
+   "fecha": "2027-01-02T11:43:04+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/02/gavin-newsom-conmuto-167-penas-de-muerte-y-volvio-a-pedir-a-la-corte-suprema-que-avale-otras-380/",
    "titulo": "Gavin Newsom conmutó 167 penas de muerte y volvió a pedir a la Corte Suprema que avale otras 380",
@@ -3450,69 +3513,6 @@
    "resumen": "La caída de mazamorra en el sector del Sillar (Cristal Mayu) interrumpió el paso desde la medianoche. Maquinaria pesada trabaja en el lugar",
    "fecha": "2026-12-31T12:59:18.136242+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/masiva-afluencia-en-mercados-del-pais-por-compras-de-fin-de-ano-precios-del-cerdo-oscilan-entre-bs-35-y-bs-50-BL25843626",
-   "titulo": "Masiva afluencia en mercados del país por compras de fin de año; precios del cerdo oscilan entre Bs 35 y Bs 50",
-   "resumen": "Pese a las lluvias, la población acude a los centros de abasto en el eje troncal para adquirir los ingredientes de la cena de Año Nuevo",
-   "fecha": "2026-12-31T12:59:18.136242+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/faltan-2-dias-la-primera-precarnavalera-se-disfrutara-este-sabado-IL25844387",
-   "titulo": "¡Faltan 2 días! La primera precarnavalera se disfrutará este sábado",
-   "resumen": "Bajo la temática colonial y un recorrido de 11 cuadras, la primera precarnavalera dará inicio a las actividades del Carnaval cruceño 2027 en el centro de la ...",
-   "fecha": "2026-12-31T12:59:18.136242+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/choque-frontal-entre-una-vagoneta-y-una-cisterna-deja-un-herido-y-danos-materiales-JL25843820",
-   "titulo": "Choque frontal entre una vagoneta y una cisterna deja un herido y daños materiales",
-   "resumen": "El siniestro se suscitó en la carretera a Desaguadero, en circunstancias que aún se desconocen. El motorizado de alto tonelaje se salió de la vía, mientras q...",
-   "fecha": "2026-12-31T12:59:18.136242+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/hallan-marihuana-escondida-dentro-de-un-envase-de-yogurt-que-fue-enviado-al-penal-de-sacaba-con-un-delivery-CL25844457",
-   "titulo": "Hallan marihuana escondida dentro de un envase de yogurt que fue enviado al penal de Sacaba con un delivery",
-   "resumen": "El hallazgo se realizó durante un control rutinario por parte de la Policía. La sustancia estaba hábilmente camuflada dentro de un paquete",
-   "fecha": "2026-12-31T12:59:18.136242+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/dos-ventanas-habilitacion-asi-movera-mercado-pases-bolivia_1798721864",
-   "titulo": "Dos ventanas de habilitación: así se moverá el mercado de pases en Bolivia",
-   "resumen": "La Federación Boliviana de Fútbol (FBF) comunicó oficialmente a los clubes de la División Profesional las fechas de los dos periodos de habilitación y transferencia de futbolistas para 2027.",
-   "fecha": "2026-12-31T12:57:44+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/samuel-ve-un-auge-exportador-pero-advierte-que-el-problema-ser%C3%A1-la-recesi%C3%B3n-y-deuda-externa",
-   "titulo": "Samuel ve un \"auge exportador\", pero advierte que el problema será la recesión y deuda externa",
-   "resumen": "El empresario y político Samuel Doria Medina destacó el desempeño de las exportaciones bolivianas durante 2026, al que calificó como un \"auge exportador\", pero advirtió que la recesión económica y el crecimiento de la deuda externa se convertirán en los principales problemas del país. En una publicación en sus redes sociales, Doria Medina señaló que Bolivia registró un superávit comercial de 303 millones de dólares en noviembre, pese a que las…",
-   "fecha": "2026-12-31T12:54:50+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/una-joven-desaparecio-su-casa-fue-incendiada-y-su-cuerpo-jamas-se-encontro-su-exnovio-acaba-de-ser-acusado-de-asesinarla-12-anos-despues/",
-   "titulo": "Una joven desapareció, su casa fue incendiada y su cuerpo jamás se encontró: su exnovio acaba de ser acusado de asesinarla 12 años después",
-   "resumen": "Cuatro agencias investigaron durante 11 meses hasta lograr la imputación de Kevin Crozier, quien ya había cumplido condena por el incendio de la vivienda",
-   "fecha": "2026-12-31T12:43:48+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/leandro-paredes-nuevo-rey-america_1798720956",
-   "titulo": "Leandro Paredes es el nuevo 'Rey de América'",
-   "resumen": "El mediocampista de Boca Juniors obtuvo 70 votos de los 250 emitidos por periodistas de 16 países y superó a Gustavo Gómez y José Manuel López. Además, fue incluido en el once ideal de América de la temporada 2026.",
-   "fecha": "2026-12-31T12:42:36+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/fifa-modifica-reglamento-endurece-normas-contratos_1798720771",
-   "titulo": "FIFA modifica su reglamento y endurece las normas sobre contratos",
-   "resumen": "La nueva normativa contempla prohibiciones de inscripción de jugadores por hasta dos periodos consecutivos para los clubes que induzcan a futbolistas a incumplir sus contratos.",
-   "fecha": "2026-12-31T12:39:31+00:00",
-   "medio": "El Deber"
   }
  ]
 }
