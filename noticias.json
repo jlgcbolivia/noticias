@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T16:44:14.254012+00:00",
+ "actualizado": "2027-01-02T17:38:45.427741+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,55 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/director-de-la-cia-asegura-que-iran-estaba-desarrollando-misiles-cargados-con-carfentanilo-OI25878152",
+   "titulo": "Director de la CIA asegura que Irán estaba desarrollando misiles cargados con carfentanilo",
+   "resumen": "Ratcliffe aseguró también que Irán “tenía el deseo” de ampliar el rango de sus misiles intermedios con la intención de, “en última instancia, llegar hasta te...",
+   "fecha": "2027-01-02T17:38:45.427741+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/los-han-llevado-con-mentiras-mama-de-uno-de-los-fallecidos-de-sabor-cumbiero-exige-explicaciones-al-director-FI25877929",
+   "titulo": "“Los han llevado con mentiras”, mamá de uno de los fallecidos de Sabor Cumbiero exige explicaciones al director",
+   "resumen": "La mujer cuestionó las circunstancias del viaje hacia Consata y aseguró que se enteró del accidente por redes sociales, después de perder contacto con su hij...",
+   "fecha": "2027-01-02T17:38:45.427741+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/la-cia-acuso-al-regimen-de-iran-de-preparar-ataques-quimicos-y-biologicos-contra-objetivos-estadounidenses/",
+   "titulo": "La CIA acusó al régimen de Irán de preparar ataques químicos y biológicos contra objetivos estadounidenses",
+   "resumen": "La inteligencia estadounidense afirmó que Teherán aceleró el desarrollo de ojivas con agentes químicos y autorizó su posible uso contra instalaciones militares de Estados Unidos en Oriente Medio",
+   "fecha": "2027-01-02T17:10:17+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://oxigeno.bo/el-evismo-advierte-que-no-permitira-una-erradicacion-forzosa-de-la-coca-y-denuncia-se-busca-masacrar-al-tropico/?utm_source=rss&utm_medium=rss&utm_campaign=el-evismo-advierte-que-no-permitira-una-erradicacion-forzosa-de-la-coca-y-denuncia-se-busca-masacrar-al-tropico",
+   "titulo": "El evismo advierte que no permitirá una “erradicación forzosa” de la coca y denuncia se busca “masacrar” al Trópico",
+   "resumen": "Los seguidores del expresidente Evo Morales, a la cabeza de los dirigentes de las Seis Federaciones del Trópico, advirtieron que no permitirán una “erradicación forzosa” de los catos de coca… The post El evismo advierte que no permitirá una “erradicación forzosa” de la coca y denuncia se busca “masacrar” al Trópico first appeared on Oxígeno Digital .",
+   "fecha": "2027-01-02T17:09:10+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/ubican-excursionistas-quedaron-atrapados-canon-almas_1798909556",
+   "titulo": "Ubican a los excursionistas que quedaron atrapados en el Cañón de las Almas",
+   "resumen": "Fueron a una excursión al Cañón de las Almas y la crecida del río los dejó aislados, informó este sábado el secretario departamental de Seguridad, Jorge Santistevan, en el programa ¡Qué Semana!, de EL DEBER",
+   "fecha": "2027-01-02T17:05:56+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/trump-prepara-una-investigacion-penal-en-el-sur-de-florida-contra-activistas-pro-cuba/",
+   "titulo": "Trump prepara una investigación penal en el sur de Florida contra activistas pro-Cuba",
+   "resumen": "El Departamento de Justicia abrirá una causa centrada en Miami contra organizaciones y personas señaladas de apoyar al régimen de La Habana, en el marco de una ley anticomunista de la era McCarthy",
+   "fecha": "2027-01-02T17:03:27+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/economia/camara-comercio-pide-evaluar-banco-banco-capitalizacion-100-utilidades_1798908645",
+   "titulo": "Cámara de Comercio pide evaluar banco por banco la capitalización del 100% de utilidades",
+   "resumen": "El sector empresarial considera que la instrucción de la ASFI no debe aplicarse de manera uniforme y propone definir porcentajes según la situación financiera de cada entidad",
+   "fecha": "2027-01-02T16:50:45+00:00",
+   "medio": "El Deber"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/trump-presenta-oficialmente-a-mike-waltz-como-el-nuevo-secretario-de-prensa-de-la-casa-blanca-GI25877230",
    "titulo": "Trump presenta oficialmente a Mike Waltz como el nuevo secretario de Prensa de la Casa Blanca",
@@ -41,6 +90,13 @@
    "resumen": "Según indicó el Comando Central, encargado de las operaciones militares en Oriente Medio, la bomba fue lanzada contra un complejo de la Guardia Revolucionaria en la isla que “amenazada a los vecinos y la rutas marítimas en el estrecho de Ormuz”",
    "fecha": "2027-01-02T16:38:24+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/santa-cruz/covid-19-chikunguna-suma-brote-leishmaniasis-santa-cruz_1798907661",
+   "titulo": "Al covid-19 y el chikunguña se suma el brote de leishmaniasis en Santa Cruz",
+   "resumen": "A inicios del mes de diciembre pasado, el Sedes Santa Cruz declaró alerta naranja epidemiológica ante el incremento de enfermedades respiratorias en el departamento",
+   "fecha": "2027-01-02T16:34:21+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://erbol.com.bo/mundo/trump-asegura-que-el-ataque-ir%C3%A1n-supera-el-de-febrero-y-continuar%C3%A1-hasta-destruir-su",
@@ -1067,7 +1123,7 @@
   {
    "url": "https://oxigeno.bo/el-gobierno-descarta-dialogar-con-evo-porque-es-un-profugo-de-la-justicia/?utm_source=rss&utm_medium=rss&utm_campaign=el-gobierno-descarta-dialogar-con-evo-porque-es-un-profugo-de-la-justicia",
    "titulo": "El Gobierno descarta dialogar con Evo porque es un “prófugo de la justicia”",
-   "resumen": "El ministro de la Presidencia, Fernando Aramayo, que se vaya a dialogar con Evo Morales y pidió a las organizaciones sociales, entre ellas a la Coordinadora de las Seis Federaciones… The post El Gobierno descarta dialogar con Evo porque es un “prófugo de la justicia” first appeared on Oxígeno Digital .",
+   "resumen": "El ministro de la Presidencia, Fernando Aramayo, descartó que se vaya a dialogar con Evo Morales y pidió a las organizaciones sociales, entre ellas a la Coordinadora de las Seis… The post El Gobierno descarta dialogar con Evo porque es un “prófugo de la justicia” first appeared on Oxígeno Digital .",
    "fecha": "2027-01-01T21:48:03+00:00",
    "medio": "Oxígeno"
   },
@@ -3457,62 +3513,6 @@
    "resumen": "Luego del rastrillaje terrestre en inmediaciones del río Parapetí, en Camiri, se halló este jueves el cuerpo sin vida de un niño de 12 años, del Hogar de Niños Huérfanos \"Niño Jesús\", cuyo paradero era desconocido desde el mediodía del 30 de diciembre. De acuerdo con el reporte del Viceministerio de Defensa Civil, el hallazgo se produjo la mañana de esta jornada, tras las labores de rastrillaje terrestre realizadas por personal de la Unidad de…",
    "fecha": "2026-12-31T15:11:07+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://www.opinion.com.bo/mundo/rusia-ucrania-iniciaron-nueva-tregua-48-horas-ano-nuevo/202612311108501001284.html",
-   "titulo": "Rusia y Ucrania iniciaron una nueva tregua de 48 horas por Año Nuevo",
-   "resumen": "Rusia y Ucrania pusieron en marcha una nueva tregua de 48 horas con motivo de las celebraciones de Año Nuevo. El cese de hostilidades comenzó a las 00.01 de este jueves, hora de Moscú, y constituye la segunda de las tres pausas acordadas por...",
-   "fecha": "2026-12-31T15:08:50+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://otrokanal.com/videos/hablemos-del-pais-repris-4/",
-   "titulo": "HABLEMOS DEL PAÍS (REPRÍS)",
-   "resumen": "¿QUIÉN PAGA LOS COSTOS OCULTOS QUE NO VEMOS DE LA AGRICULTURA?",
-   "fecha": "2026-12-31T15:06:27+00:00",
-   "medio": "Otro Kanal"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/corea-del-sur-cerrara-el-2026-sin-adopciones-internacionales-por-primera-vez-en-mas-de-siete-decadas/",
-   "titulo": "Corea del Sur cerrará el 2026 sin adopciones internacionales por primera vez en más de siete décadas",
-   "resumen": "El gobierno tomó en julio de 2025 la gestión que durante décadas estuvo en manos de agencias privadas; desde entonces no aprobó adopciones extranjeras por personas ajenas a la familia y prevén eliminarlo por completo para 2029",
-   "fecha": "2026-12-31T14:59:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/tragedia-camiri-hallan-vida-nino-rio-parapeti_1798729090",
-   "titulo": "Tragedia en Camiri: hallan sin vida a un niño en el río Parapetí",
-   "resumen": "El menor de 12 años, que pertenecía al Hogar de Niños Huérfanos ‘Niño Jesús’, era buscado desde el miércoles. Su cuerpo fue encontrado la mañana de este jueves, 31 de diciembre, durante un operativo interinstitucional.",
-   "fecha": "2026-12-31T14:58:10+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/suspenden-declaracion-de-la-exdiputada-laura-rojas-en-el-caso-mariaca-FL25845734",
-   "titulo": "Suspenden declaración de la exdiputada Laura Rojas en el caso Mariaca",
-   "resumen": "La exlegisladora acudió este jueves a la Fiscalía de Sustancias Controladas tras ser citada por el Ministerio Público",
-   "fecha": "2026-12-31T14:57:45.004072+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/policia-asesinado-por-extranjero-es-velado-en-el-comando-donde-recibira-un-homenaje-y-ascenso-postumo-AL25846273",
-   "titulo": "Policía asesinado por extranjero es velado en el Comando donde recibirá un homenaje y ascenso póstumo",
-   "resumen": "Mayberg Gustavo Mora Navarro falleció producto de un disparo en el abdomen luego de enfrentarse a un extranjero acusado de un doble asesinato",
-   "fecha": "2026-12-31T14:57:45.004072+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/sidney-recibe-2027-con-fuegos-artificiales-sobre-su-emblematica-bahia-DL25845341",
-   "titulo": "Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía",
-   "resumen": "Sídney recibió el 2027 con fuegos artificiales que iluminó la bahía, el Harbour Bridge y la Ópera, convirtiéndose en uno de los primeros escenarios del Año N...",
-   "fecha": "2026-12-31T14:57:45.004072+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/analista-cuestiona-que-para-el-2027-la-politica-del-gobierno-sea-contractiva-y-proyecte-mayor-inflacion-JL25844159",
-   "titulo": "Analista cuestiona que para el 2027 la política del Gobierno sea contractiva y proyecte mayor inflación",
-   "resumen": "“Yo hubiera preferido que el Gobierno haga un esfuerzo y que si ya bajamos la inflación del 20% a menos del 10% este año, el próximo ya deberíamos estar casi...",
-   "fecha": "2026-12-31T14:57:45.004072+00:00",
-   "medio": "Unitel"
   }
  ]
 }
