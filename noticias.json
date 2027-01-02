@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T09:45:14.398537+00:00",
+ "actualizado": "2027-01-02T10:42:18.279678+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/la-agencia-de-ciberseguridad-de-eeuu-ordeno-corregir-de-urgencia-una-falla-que-permite-control-total-en-software-ti/",
+   "titulo": "La agencia de ciberseguridad de EEUU ordenó corregir de urgencia una falla que permite control total en software TI",
+   "resumen": "Una vulnerabilidad crítica en HaloPSA expone servidores de empresas informáticas a ataques remotos sin credenciales. Huntress detectó intentos de explotación activa y el vector ya circula de forma pública",
+   "fecha": "2027-01-02T09:56:03+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/02/trump-ofrecera-una-conferencia-de-prensa-en-mar-a-lago-junto-a-los-jefes-militares-de-eeuu-para-informar-sobre-los-ataques-a-iran/",
    "titulo": "Trump ofrecerá una conferencia de prensa en Mar-a-Lago junto a los jefes militares de EEUU para informar sobre los ataques a Irán",
@@ -636,6 +643,13 @@
    "resumen": "Bomberos tratan de controlar el fuego que afecta al negocio de venta de comida que funciona en el lugar ubicado en la ciudad de Santa Cruz de la Sierra",
    "fecha": "2027-01-01T20:46:00.458627+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/opinion/cara-cara_1798836351",
+   "titulo": "Cara a cara",
+   "resumen": "Los motivos para sentirse orgulloso de Bolivia abundan. Por eso, este 2027 alimentemos más estas historias de orgullo y dejemos atrás los conflictos que nos dañan como país y sociedad",
+   "fecha": "2027-01-01T20:45:51+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.opinion.com.bo/mundo/raul-castro-pronuncia-primera-vez-ataque-eeuu-cuba-venceremos-todos-obstaculos/202701011645371001349.html",
@@ -3499,20 +3513,6 @@
    "resumen": "Una peligrosa tormenta en Pasadena obligó a frenar el evento del 1 de enero; qué fecha analizan los organizadores y qué pasará con el Rose Bowl",
    "fecha": "2026-12-31T12:06:37+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/ano-nuevo-2027-cuales-son-los-primeros-paises-en-recibirlo-y-cuales-los-ultimos/",
-   "titulo": "Año Nuevo 2027: cuáles son los primeros países en recibirlo y cuáles los últimos",
-   "resumen": "El recorrido estará marcado por la Línea Internacional de Cambio de Fecha, que determina cuándo comienza un nuevo día en cada región del mundo",
-   "fecha": "2026-12-31T12:02:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://otrokanal.com/videos/sin-maquillaje-con-mery-vaca-repris-del-viernes-de-podcast-del-14-08-2026/",
-   "titulo": "SIN MAQUILLAJE CON MERY VACA – REPRÍS DEL VIERNES DE PODCAST DEL 14/08/2026",
-   "resumen": "🟣 REPRÍS DEL VIERNES DE PODCAST DEL 14/08/2026 ✅ H.C.F. MANSILLA: \"ME FALTÓ ASTUCIA, UN GRAN CAPITAL Y VIVEZA CRIOLLA PARA SER POLÍTICO\" ✅ En la entrevista, el filósofo y politólogo también lanzó una dura crítica al Gobierno: \"después de 20 años de un gobierno izquierdista, populista, extremandamente corrupto, e ineficiente, nos toca lo mismo que habíamos visto antes, o sea, un gobierno dirigido por una élite de blancos extremadamente…",
-   "fecha": "2026-12-31T12:02:40+00:00",
-   "medio": "Otro Kanal"
   }
  ]
 }
