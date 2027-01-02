@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T10:42:18.279678+00:00",
+ "actualizado": "2027-01-02T11:39:30.218389+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,11 +15,60 @@
  },
  "noticias": [
   {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/gavin-newsom-conmuto-167-penas-de-muerte-y-volvio-a-pedir-a-la-corte-suprema-que-avale-otras-380/",
+   "titulo": "Gavin Newsom conmutó 167 penas de muerte y volvió a pedir a la Corte Suprema que avale otras 380",
+   "resumen": "El gobernador de California firmó las conmutaciones el 1 de enero antes de dejar el cargo y dejó abierta la solicitud para que el tribunal actúe bajo la gestión de Xavier Becerra",
+   "fecha": "2027-01-02T11:29:21+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/israel-ataca-gran-escala-natanz-mayor-centro-enriquecimiento-uranio-iran_1798889117",
+   "titulo": "Israel ataca a gran escala Natanz, el mayor centro de enriquecimiento de uranio de Irán",
+   "resumen": "El Ejército de Israel anunció este sábado que ha lanzado un ataque a gran escala contra el centro de enriquecimiento de uranio de Natanz, la mayor instalación de este tipo en la República Islámica de Irán",
+   "fecha": "2027-01-02T11:25:17+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/asi-aterrizo-de-emergencia-el-avion-de-jetblue-sin-tren-delantero-en-el-aeropuerto-de-fort-lauderdale/",
+   "titulo": "Así aterrizó de emergencia el avión de JetBlue sin tren delantero en el aeropuerto de Fort Lauderdale",
+   "resumen": "El vuelo 1784, procedente de Cartagena, protagonizó uno de los incidentes aéreos más impactantes del año nuevo en Florida. El video",
+   "fecha": "2027-01-02T11:24:41+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/estados-unidos-mercosur-ue-tres-frentes-externos-nuevo-mandato-lula_1798888847",
+   "titulo": "Estados Unidos, Mercosur y la UE: los tres frentes externos del nuevo mandato de Lula",
+   "resumen": "El mandatario dejará la política exterior en manos de Audo Faleiro, un diplomático de marcado acento progresista y más incisivo que su predecesor en el cargo de ministro de Relaciones Exteriores, Mauro Vieira",
+   "fecha": "2027-01-02T11:20:47+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/ohio-exigira-rendir-en-ingles-los-examenes-de-manejo-y-prohibira-interpretes/",
+   "titulo": "Ohio exigirá rendir en inglés los exámenes de manejo y prohibirá intérpretes",
+   "resumen": "La ley firmada por el gobernador Mike DeWine obliga a realizar en inglés la evaluación teórica y limita las licencias comerciales a ciudadanos y residentes permanentes",
+   "fecha": "2027-01-02T11:11:00+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/eje-intestino-cerebro-comemos-influye-nuestro-humor-ciencia_1798885432",
+   "titulo": "Eje intestino-cerebro: cómo lo que comemos influye en nuestro humor según la ciencia",
+   "resumen": "¿Existen alimentos que puedan mejorar nuestro estado de ánimo, ayudarnos a afrontar el estrés e incluso complementar los efectos de los medicamentos utilizados para tratar los trastornos de salud mental?",
+   "fecha": "2027-01-02T10:23:52+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2027/01/02/la-agencia-de-ciberseguridad-de-eeuu-ordeno-corregir-de-urgencia-una-falla-que-permite-control-total-en-software-ti/",
    "titulo": "La agencia de ciberseguridad de EEUU ordenó corregir de urgencia una falla que permite control total en software TI",
    "resumen": "Una vulnerabilidad crítica en HaloPSA expone servidores de empresas informáticas a ataques remotos sin credenciales. Huntress detectó intentos de explotación activa y el vector ya circula de forma pública",
    "fecha": "2027-01-02T09:56:03+00:00",
    "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/bbc/trump-vuelve-ordenar-ataque-iran-ahora-dias-despues-ataque-cuba_1798881293",
+   "titulo": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba",
+   "resumen": "La ofensiva conjunta entre Estados Unidos e Israel contra Irán producida el primer día de 2027, cuatro días después de un ataque contra Cuba sin precedentes desde la Guerra Fría, deja abierta la pregunta de qué busca el presidente Donald Trump con esta nueva serie de operaciones militares en el extranjero.",
+   "fecha": "2027-01-02T09:14:53+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/02/trump-ofrecera-una-conferencia-de-prensa-en-mar-a-lago-junto-a-los-jefes-militares-de-eeuu-para-informar-sobre-los-ataques-a-iran/",
@@ -3464,55 +3513,6 @@
    "resumen": "La nueva normativa contempla prohibiciones de inscripción de jugadores por hasta dos periodos consecutivos para los clubes que induzcan a futbolistas a incumplir sus contratos.",
    "fecha": "2026-12-31T12:39:31+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/deporte/la-fbf-fija-el-calendario-2027-y-abre-el-libro-de-pases",
-   "titulo": "La FBF fija el calendario 2027 y abre el libro de pases",
-   "resumen": "La Federación Boliviana de Fútbol (FBF) notificó formalmente a los presidentes de los clubes de la División Profesional los nuevos periodos de habilitación y transferencia de jugadores que regirán durante la temporada 2027. Mediante la Circular DP. No. 88 /2025, fechada el 30 de diciembre en Cochabamba, la entidad matriz estableció además el marco temporal oficial para el desarrollo de las competiciones.",
-   "fecha": "2026-12-31T12:28:28+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://eldeber.com.bo/cultura-y-entretenimiento/novedades-regresos-renacimientos-20-series-no-perdernos-2027_1798719434",
-   "titulo": "Novedades, regresos y renacimientos: 20 series para no perdernos en 2027",
-   "resumen": "Para el 2027 se anuncia la segunda temporada de 'Shogun', la quinta de los Bridgerton o la vuelta de 'Girls' diez años después de su sonado final.",
-   "fecha": "2026-12-31T12:17:14+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/al-menos-once-turistas-quedaron-atrapados-en-una-caverna-de-siberia-tras-un-derrumbe/",
-   "titulo": "Al menos once turistas quedaron atrapados en una caverna de Siberia tras un derrumbe",
-   "resumen": "Los servicios de emergencias indicaron que se trata de parte de un grupo integrado inicialmente por 15 personas, de las cuales cuatro lograron salir e informaron sobre lo que le pasa al resto",
-   "fecha": "2026-12-31T12:14:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/deportes/torneo-todos-todos-2026-tuvo-menos-cantidad-goles_1798719041",
-   "titulo": "Torneo todos contra todos 2026 registró menos goles que en 2025",
-   "resumen": "Hay campeonatos con más conquistas en los últimos seis años, por ejemplo la campaña de 2025 pasó la barrera de los 800 tantos",
-   "fecha": "2026-12-31T12:10:52+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/liberan-a-un-hombre-de-indiana-tras-casi-30-anos-preso-por-un-asesinato-en-el-que-se-ocultaron-pruebas/",
-   "titulo": "Liberan a un hombre de Indiana tras casi 30 años preso por un asesinato en el que se ocultaron pruebas",
-   "resumen": "Los abogados de la Universidad de Notre Dame sostienen que las pruebas apuntan a otro hombre, condenado a muerte por un crimen parecido, y la fiscalía puede reabrir el caso",
-   "fecha": "2026-12-31T12:09:23+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/derrumbe-cristal-mayu-corta-circulacion-carretera-cochabamba-santa-cruz_1798718886",
-   "titulo": "Derrumbe en Cristal Mayu corta la circulación en la carretera Cochabamba-Santa Cruz",
-   "resumen": "La caída de rocas, lodo y troncos interrumpió la circulación en la vía Cochabamba-Santa Cruz. Los pasajeros deben caminar entre el material acumulado para atravesar el sector.",
-   "fecha": "2026-12-31T12:08:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/el-desfile-de-las-rosas-en-california-se-postergo-por-primera-vez-en-su-historia-por-mal-tiempo/",
-   "titulo": "El Desfile de las Rosas en California se postergó por primera vez en su historia por mal tiempo",
-   "resumen": "Una peligrosa tormenta en Pasadena obligó a frenar el evento del 1 de enero; qué fecha analizan los organizadores y qué pasará con el Rose Bowl",
-   "fecha": "2026-12-31T12:06:37+00:00",
-   "medio": "Infobae"
   }
  ]
 }
