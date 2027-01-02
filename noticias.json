@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T01:03:26.885153+00:00",
+ "actualizado": "2027-01-02T01:59:27.420414+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,59 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 3,
+  "Otro Kanal": 4,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/politica/que-pasara-en-bolivia-doria-medina-advierte-que-el-ataque-a-iran-puede-impactar-en-el-precio-del-diesel-MJ25868037",
+   "titulo": "“¿Qué pasará en Bolivia?”, Doria Medina advierte que el ataque a Irán puede impactar en el precio del diésel",
+   "resumen": "Samuel Doria Medina señaló que es necesario un sistema que amortigüe el cambio de precios y se aplique cada cierto tiempo",
+   "fecha": "2027-01-02T01:59:27.420414+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/esta-es-la-lista-de-los-fallecidos-en-el-accidente-de-la-agrupacion-sabor-cumbiero-PJ25865947",
+   "titulo": "Esta es la lista de los fallecidos en el accidente de la agrupación Sabor Cumbiero",
+   "resumen": "El vehículo en el que viajaban los integrantes de Sabor Cumbiero se embarrancó en el camino a Consata, en la provincia Larecaja. El accidente dejó al menos 1...",
+   "fecha": "2027-01-02T01:59:27.420414+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/presidencia-anuncia-viaje-de-rodrigo-paz-a-la-posesion-de-lula-y-a-foros-en-panama-y-suiza-PJ25867686",
+   "titulo": "Presidencia anuncia viaje de Rodrigo Paz a la posesión de Lula y a foros en Panamá y Suiza",
+   "resumen": "El primer viaje de Rodrigo Paz en 2027 será a Brasil para participar en la posesión de Luis Inácio Lula da Silva, tras su reelección como presidente",
+   "fecha": "2027-01-02T01:59:27.420414+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/politica/evistas-ratifican-movilizaciones-desde-este-3-de-enero-en-contra-de-las-medidas-economicas-del-gobierno-FJ25867772",
+   "titulo": "Evistas ratifican movilizaciones desde este 3 de enero en contra de las medidas económicas del Gobierno",
+   "resumen": "El dirigente evista Franco García confirmó que las medidas de presión comenzarán este domingo en rechazo a las políticas económicas del Gobierno",
+   "fecha": "2027-01-02T01:59:27.420414+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+   "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
+   "resumen": "La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas",
+   "fecha": "2027-01-02T01:54:22+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/02/estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran-que-sacudio-teheran-y-otras-ciudades-del-pais/",
+   "titulo": "Estados Unidos e Israel lanzaron una ofensiva aérea masiva contra Irán que sacudió Teherán y otras ciudades del país",
+   "resumen": "La ofensiva se produce después de que Donald Trump se reuniera el viernes con su equipo de seguridad nacional y menos de 48 horas antes de que tome posesión el nuevo Congreso, controlado por los demócratas",
+   "fecha": "2027-01-02T01:46:04+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/02/por-el-momento-estados-unidos-e-israel-no-buscan-un-cambio-de-regimen-en-iran/",
+   "titulo": "Por el momento, el bombardeo de Estados Unidos e Israel no busca un cambio de régimen en Irán",
+   "resumen": "El propósito declarado es reducir la capacidad de respuesta de la Guardia Revolucionaria, con ataques dirigidos a sus instalaciones, mandos y recursos, incluidos los vinculados con armas químicas y programas nucleares",
+   "fecha": "2027-01-02T01:40:40+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://unitel.bo/noticias/mundo/trump-confirma-hemos-atacado-iran-con-misiles-aviones-y-drones-HJ25867099",
    "titulo": "Trump confirma: “Hemos atacado Irán con misiles, aviones y drones”",
@@ -34,6 +83,27 @@
    "resumen": "Tras la caída de un talud sobre una vivienda, los habitantes del sector denunciaron que otros inmuebles presentan rajaduras y temen nuevos deslizamientos",
    "fecha": "2027-01-02T01:03:26.885153+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/02/eisenkot-hablo-del-ataque-a-iran-y-aseguro-que-la-via-diplomatica-ha-sido-agotada/",
+   "titulo": "Eisenkot habló del ataque a Irán y aseguró que la vía diplomática \"ha sido agotada\"",
+   "resumen": "El primer ministro israelí atribuyó esa conclusión a Washington y señaló que mantuvo varias conversaciones durante las últimas semanas con el presidente Donald Trump antes del lanzamiento de la ofensiva conjunta",
+   "fecha": "2027-01-02T00:50:16+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/02/el-regimen-irani-amenazo-con-una-respuesta-inmediata-y-devastadora-contra-eeuu-e-israel-tras-los-nuevos-ataques-conjuntos/",
+   "titulo": "El régimen iraní amenazó con una respuesta “inmediata y devastadora” contra EEUU e Israel tras los nuevos ataques conjuntos",
+   "resumen": "",
+   "fecha": "2027-01-02T00:43:44+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/02/los-democratas-toman-el-control-del-congreso-e-impulsaran-una-ley-para-frenar-la-ofensiva-de-estados-unidos-contra-iran/",
+   "titulo": "Los demócratas toman el control del Congreso e impulsarán una ley para frenar la ofensiva de Estados Unidos contra Irán",
+   "resumen": "El líder de la bancada, Hakeem Jeffries, anunció el calendario en redes sociales, horas después del lanzamiento de la operación conjunta de Estados Unidos e Israel sobre territorio iraní este sábado",
+   "fecha": "2027-01-02T00:30:49+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/02/bateria-de-litio-incendio-la-cabina-de-un-vuelo-de-southwest-y-dejo-seis-pasajeros-con-lesiones-antes-de-aterrizar-en-san-diego/",
@@ -85,6 +155,20 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/israel-informo-que-los-ataques-buscan-frenar-el-programa-nuclear-y-de-armas-no-convencionales-de-iran/",
+   "titulo": "Israel informó que los ataques buscan frenar el programa nuclear y de armas no convencionales de Irán",
+   "resumen": "La unidad del portavoz israelí informó que también fueron blanco comandantes y emplazamientos de lanzamiento de misiles durante la acción conjunta con Estados Unidos, iniciada por instrucciones del liderazgo político",
+   "fecha": "2027-01-02T00:02:52+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/el-regimen-de-iran-lanza-misiles-contra-israel-las-fdi-activaron-los-sistemas-de-interceptacion/",
+   "titulo": "El régimen de Irán lanza misiles contra Israel: las FDI activaron los sistemas de interceptación",
+   "resumen": "Las Fuerzas de Defensa informaron que sus dispositivos operaron ante la amenaza, mientras el Comando de Defensa Civil envió instrucciones preventivas a los teléfonos de la población en las zonas afectadas",
+   "fecha": "2027-01-02T00:02:35+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/deportes/cristian-diaz-blooming-tiene-volver-ser-competitivo-pelear-nuevamente_1798847908",
    "titulo": "Cristian Díaz: “Blooming tiene que volver a ser competitivo, a pelear nuevamente”",
    "resumen": "El nuevo entrenador celeste dio sus primeras declaraciones tras su llegada a Santa Cruz y dejó claras sus aspiraciones para la temporada.",
@@ -106,10 +190,24 @@
    "medio": "Erbol"
   },
   {
+   "url": "https://erbol.com.bo/mundo/eeuu-e-israel-lanzan-ataques-con-drones-cazas-y-misiles-contra-ir%C3%A1n",
+   "titulo": "EEUU e Israel lanzan ataques con drones, cazas y misiles contra Irán",
+   "resumen": "EUROPA PRESS Estados Unidos e Israel han lanzado este sábado una oleada de bombardeos contra objetivos \"terroristas\" en Irán, reanudando así los ataques iniciados el 28 de febrero con el objetivo declarado de destruir la capacidad militar iraní y en particular su programa nuclear. \"Esta noche, Estados Unidos ha lanzado un ataque contra la República Islámica de Irán con misiles, aviones y drones, algo que rara vez se ha visto en la era militar…",
+   "fecha": "2027-01-01T23:57:19+00:00",
+   "medio": "Erbol"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2027/01/01/en-su-mensaje-de-ano-nuevo-donald-trump-aseguro-que-la-falta-de-acuerdos-con-los-democratas-puede-frenar-el-impulso-economico/",
    "titulo": "En su mensaje de Año Nuevo, Donald Trump aseguró que la falta de acuerdos con los demócratas puede frenar el impulso económico",
    "resumen": "Las declaraciones de Año Nuevo, difundidas en redes sociales, incluyeron un llamado a republicanos y demócratas para unirse, junto con un balance de 2026 centrado en el crecimiento, el empleo y los ingresos",
    "fecha": "2027-01-01T23:44:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/al-menos-18-muertos-en-gaza-tras-una-nueva-serie-de-ataques-israelies/",
+   "titulo": "Al menos 18 muertos en Gaza tras una nueva serie de ataques israelíes",
+   "resumen": "El balance del primer día de 2027 incluye a siete integrantes de una familia, entre ellos dos menores, tras el bombardeo de una vivienda en el barrio de Al Tufá",
+   "fecha": "2027-01-01T23:43:32+00:00",
    "medio": "Infobae"
   },
   {
@@ -141,6 +239,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/el-mensaje-de-donald-trump-tras-lanzar-nuevos-ataques-contra-iran/",
+   "titulo": "El mensaje de Donald Trump tras lanzar nuevos ataques contra Irán",
+   "resumen": "El presidente estadounidense calificó la operación como la mayor de la era militar moderna y la justificó con acusaciones de agresión sostenida durante 47 años contra su país y el mundo",
+   "fecha": "2027-01-01T23:32:00+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/mundo/panama-decomisa-1-600-kilos-marihuana-operacion-litoral-pacifico_1798846137",
    "titulo": "Panamá decomisa más 1.600 kilos de marihuana en una operación en su litoral del Pacífico",
    "resumen": "Agentes del Servicio Nacional de Fronteras (Senafront), apoyados por el Servicio Nacional Aeronaval (Senan), interceptaron una embarcación en el sector Playa Muerta de la provincia de Darién, fronteriza con Colombia, en la que hallaron 42 bultos con un total de 1.670 paquetes de marihuana",
@@ -166,6 +271,13 @@
    "titulo": "Estados Unidos extiende hasta el 3 de enero las restricciones aéreas sobre el oriente de Cuba",
    "resumen": "La disposición de la Administración Federal de Aviación, motivada por riesgos vinculados a la actividad militar, abarca el aeropuerto Antonio Maceo de Santiago y excluye el José Martí de La Habana",
    "fecha": "2027-01-01T22:57:25+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/termino-la-tregua-de-ano-nuevo-entre-rusia-y-ucrania-entre-denuncias-cruzadas-de-miles-de-violaciones/",
+   "titulo": "Terminó la tregua de Año Nuevo entre Rusia y Ucrania entre denuncias cruzadas de miles de violaciones",
+   "resumen": "El cese al fuego de 48 horas venció a la medianoche de Moscú, mientras las sirenas de alerta de misiles sonaban en Kiev y otras regiones, según la agencia Reuters",
+   "fecha": "2027-01-01T22:47:38+00:00",
    "medio": "Infobae"
   },
   {
@@ -237,6 +349,13 @@
    "resumen": "La tragedia se registró en la ruta Sorata–Mapiri. Las víctimas fatales fueron trasladadas a Sorata y luego, derivadas a la ciudad de La Paz",
    "fecha": "2027-01-01T22:09:21+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/el-presidente-de-taiwan-pide-preservar-la-paz-y-reforzar-la-defensa-de-la-isla-frente-a-china/",
+   "titulo": "El presidente de Taiwán pide preservar la paz y reforzar la defensa de la isla frente a China",
+   "resumen": "La intervención de Año Nuevo de Lai Ching-te en Taipéi llegó horas después de que Xi Jinping instara a la reunificación pacífica y defendió el derecho de los isleños a decidir su futuro",
+   "fecha": "2027-01-01T22:03:10+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://oxigeno.bo/dockweiler-dice-que-presento-65-denuncias-a-la-fiscalia-y-arias-fue-aprehendido-por-dano-de-bs-65-mm-en-edmme/?utm_source=rss&utm_medium=rss&utm_campaign=dockweiler-dice-que-presento-65-denuncias-a-la-fiscalia-y-arias-fue-aprehendido-por-dano-de-bs-65-mm-en-edmme",
@@ -393,6 +512,13 @@
    "medio": "Los Tiempos"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/la-localidad-etiope-de-metema-queda-desierta-tras-una-semana-de-combates-y-bombardeos-fronterizos/",
+   "titulo": "La localidad etíope de Metema queda desierta tras una semana de combates y bombardeos fronterizos",
+   "resumen": "Los cuatro residentes consultados por AFP relataron que huyeron de sus hogares y que varias personas murieron durante los ataques, mientras gran parte de la población se dirigió a Kokit, a 16 kilómetros",
+   "fecha": "2027-01-01T20:36:30+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://oxigeno.bo/la-paz-alcaldia-identifica-tres-factores-por-deslizamiento-en-bajo-llojeta-y-reitera-albergue-peluchin-no-corre-riesgo/?utm_source=rss&utm_medium=rss&utm_campaign=la-paz-alcaldia-identifica-tres-factores-por-deslizamiento-en-bajo-llojeta-y-reitera-albergue-peluchin-no-corre-riesgo",
    "titulo": "La Paz: Alcaldía identifica tres factores por deslizamiento en Bajo Llojeta y reitera Albergue Peluchín no corre riesgo",
    "resumen": "Los antecedentes de deslizamiento activo del terreno, la utilización de material inapropiado para la habilitación de la plataforma vial y las intensas precipitaciones pluviales registradas durante las primeras horas de… The post La Paz: Alcaldía identifica tres factores por deslizamiento en Bajo Llojeta y reitera Albergue Peluchín no corre riesgo first appeared on Oxígeno Digital .",
@@ -405,6 +531,13 @@
    "resumen": "Desde el entorno del delantero confirmaron el acercamiento de la Academia cruceña. Sin embargo, su prioridad es renovar su vínculo con el club refinero para la temporada 2027.",
    "fecha": "2027-01-01T20:09:55+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/el-ejercito-libanes-detuvo-a-dos-personas-por-los-disturbios-de-nochevieja-en-beirut/",
+   "titulo": "El Ejército libanés detuvo a dos personas por los disturbios de Nochevieja en Beirut",
+   "resumen": "Las autoridades continúan buscando a otros implicados en los ataques contra las fuerzas de seguridad, mientras desmienten las versiones difundidas sobre la supuesta muerte de un militar durante los enfrentamientos",
+   "fecha": "2027-01-01T20:03:26+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://eldeber.com.bo/pais/paz-derrumbes-lodo-hundimientos-ponen-riesgo-viajes-yungas_1798833344",
@@ -449,6 +582,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/el-servicio-de-inteligencia-de-irak-capturo-a-tres-dirigentes-del-estado-islamico/",
+   "titulo": "El servicio de inteligencia de Irak capturó a tres terroristas del Estado Islámico",
+   "resumen": "La operación contó con supervisión judicial y apoyo de agencias aliadas, tras años de seguimiento a los sospechosos en varios países de la región, aunque las autoridades no precisaron dónde fueron detenidos",
+   "fecha": "2027-01-01T19:35:37+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.opinion.com.bo/policial/reportan-que-accidente-sabor-cumbiero-deja-10-muertos-varios-heridos/202701011529561001347.html",
    "titulo": "Reportan que accidente de Sabor Cumbiero deja 10 muertos y varios heridos",
    "resumen": "El reporte señala que nueve varones y una mujer perdieron la vida. Sus cuerpos fueron encontrados en el lugar del siniestro y aún permanecen sin identificar.",
@@ -482,6 +622,13 @@
    "resumen": "El futbolista se despidió de la Academia cruceña con un mensaje de agradecimiento hacia sus compañeros, dirigentes e hinchas.",
    "fecha": "2027-01-01T19:01:09+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/la-finul-anuncio-el-inicio-de-su-retirada-gradual-de-libano/",
+   "titulo": "La FINUL anunció el inicio de su retirada gradual de Líbano",
+   "resumen": "El proceso, que comenzó un día después de vencer su mandato, deberá completarse a finales de 2027 con el traspaso de personal, equipos e instalaciones",
+   "fecha": "2027-01-01T18:55:22+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://unitel.bo/noticias/economia/decreto-5804-amplia-beneficio-para-la-importacion-jet-fuel-para-la-aviacion-BJ25860706",
@@ -678,6 +825,13 @@
    "resumen": "Una masa de aire cargada de humedad procedente del Pacífico, conocida como río atmosférico, descargará con su máxima intensidad hoy viernes en el sur del territorio",
    "fecha": "2027-01-01T16:17:50+00:00",
    "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/la-tormenta-eric-cubre-de-blanco-la-campina-britanica-y-azota-a-francia-con-vientos-de-140-kmh-hay-cortes-de-energia/",
+   "titulo": "La tormenta Éric cubre de blanco la campiña británica y azota a Francia con vientos de 140 km/h: hay cortes de energía",
+   "resumen": "Nevadas, vendavales y decenas de miles de viviendas sin electricidad marcaron el primer día del año en el Reino Unido y la fachada atlántica gala, donde el tráfico ferroviario quedó paralizado en tres regiones",
+   "fecha": "2027-01-01T16:12:17+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://erbol.com.bo/seguridad/bolivia-acumula-1315-feminicidios-y-solo-el-3118-tiene-sentencia",
@@ -925,6 +1079,13 @@
    "medio": "El Deber"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/la-onu-inicia-2027-con-una-secretaria-general-interina-por-primera-vez-en-65-anos-y-una-crisis-de-liderazgo/",
+   "titulo": "La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una crisis de liderazgo",
+   "resumen": "",
+   "fecha": "2027-01-01T14:21:49+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://eldeber.com.bo/bbc/cientificos-estan-cambiando-nuestra-forma-medir-tiempo-implicaciones-tiene-vida-cotidiana_1798812998",
    "titulo": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
    "resumen": "La forma en que los humanos medimos el tiempo y entendemos lo que significa un segundo está a punto de cambiar",
@@ -988,6 +1149,13 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/ucrania-denuncio-cerca-de-4000-violaciones-rusas-de-la-tregua-con-tres-muertos-y-11-heridos/",
+   "titulo": "Ucrania denunció cerca de 4.000 violaciones rusas de la tregua con tres muertos y 11 heridos",
+   "resumen": "Kiev informó que los ataques registrados durante el alto el fuego incluyeron más de 3.000 bombardeos con drones, mientras los combates siguieron activos en distintos sectores del frente y ambos bandos se acusaron mutuamente de romper la pausa",
+   "fecha": "2027-01-01T12:23:45+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/cuba/2027/01/01/trump-ordeno-identificar-a-personas-u-organizaciones-que-apoyen-a-la-dictadura-de-cuba-en-eeuu-podrian-ir-a-prision/",
    "titulo": "Trump ordenó identificar a personas u organizaciones que apoyen a la dictadura de Cuba en EEUU: podrían ir a prisión",
    "resumen": "El mandatario invocó la Ley de Control Comunista de 1954, que prevé hasta cinco años de cárcel para quienes sean considerados colaboradores del régimen de La Habana",
@@ -1002,10 +1170,24 @@
    "medio": "Infobae"
   },
   {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/en-su-mensaje-de-ano-nuevo-el-papa-leon-xiv-alerto-el-culto-al-poder-y-la-tecnologia-no-garantizan-la-salvacion/",
+   "titulo": "En su mensaje de Año Nuevo, el papa León XIV alertó: “El culto al poder y la tecnología no garantizan la salvación”",
+   "resumen": "En la misa de la Solemnidad de Santa María, el pontífice instó a reconstruir los vínculos rotos y a cuidar al planeta, convencido de que “de las ruinas puede surgir una civilización del amor”",
+   "fecha": "2027-01-01T11:45:07+00:00",
+   "medio": "Infobae"
+  },
+  {
    "url": "https://www.infobae.com/estados-unidos/2027/01/01/dos-usuarios-demandaron-a-anthropic-por-un-programa-oculto-en-claude-desktop-que-revisaba-sus-computadoras/",
    "titulo": "Dos usuarios demandaron a Anthropic por un programa oculto en Claude Desktop que revisaba sus computadoras",
    "resumen": "La empresa reconoció que su código recopiló números de serie y datos de seguridad en menos del 10% de las cuentas entre el 15 y el 27 de diciembre",
    "fecha": "2027-01-01T11:43:20+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/israel-abatio-en-gaza-a-un-jefe-de-celula-nukhba-del-grupo-terrorista-hamas/",
+   "titulo": "Israel abatió en Gaza a un jefe de célula Nukhba del grupo terrorista Hamas",
+   "resumen": "La ofensiva aérea en el centro del enclave causó la muerte de Baraa Hassan Muhammad Taha, señalado por las autoridades israelíes como participante del ataque del 7 de octubre de 2023",
+   "fecha": "2027-01-01T11:41:35+00:00",
    "medio": "Infobae"
   },
   {
@@ -1021,6 +1203,13 @@
    "resumen": "",
    "fecha": "2027-01-01T11:24:39+00:00",
    "medio": "eju.tv"
+  },
+  {
+   "url": "https://www.infobae.com/america/mundo/2027/01/01/primera-generacion-sin-tabaco-en-el-reino-unido-prohibio-la-venta-de-cigarrillos-a-los-nacidos-desde-2009/",
+   "titulo": "Primera generación sin tabaco en el Reino Unido: prohibió la venta de cigarrillos a los nacidos desde 2009",
+   "resumen": "Una norma histórica entró en vigor este 1 de enero en el territorio británico, con respaldo parlamentario transversal: veda de por vida la compra de tabaco a quienes nacieron a partir de esa fecha",
+   "fecha": "2027-01-01T11:12:44+00:00",
+   "medio": "Infobae"
   },
   {
    "url": "https://www.infobae.com/estados-unidos/2027/01/01/un-informe-preliminar-reconstruyo-los-ultimos-minutos-del-vuelo-de-carga-de-ryan-air-que-cayo-en-alaska/",
@@ -3324,195 +3513,6 @@
    "resumen": "El Banco Central de Bolivia destacó el incremento de las reservas internacionales en divisas y señaló que estos recursos permitirán respaldar los pagos al exterior y contribuir a la estabilidad cambiaria del país",
    "fecha": "2026-12-31T10:53:22+00:00",
    "medio": "El Deber"
-  },
-  {
-   "url": "https://erbol.com.bo/econom%C3%ADa/el-precio-del-di%C3%A9sel-cae-por-debajo-de-bs-17-para-terminar-el-a%C3%B1o",
-   "titulo": "El precio del diésel cae por debajo de Bs 17 para terminar el año",
-   "resumen": "El precio del litro de diésel disminuyó a Bs 16,89 desde las cero horas de este jueves 31 fe diciembre, con lo que el combustible termina el año 2026 por debajo de los Bs 17, según la actualización difundida por la Agencia Nacional de Hidrocarburos (ANH). La nueva tarifa representa una reducción de Bs 0,29 respecto al precio de Bs 17,18 que estaba vigente desde el 24 de diciembre. Se trata de una nueva disminución consecutiva en el precio del…",
-   "fecha": "2026-12-31T10:48:31+00:00",
-   "medio": "Erbol"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/rusia-y-ucrania-realizaron-un-segundo-canje-de-350-prisioneros-de-guerra-de-cada-bando/",
-   "titulo": "Rusia y Ucrania realizaron un segundo canje de 350 prisioneros de guerra de cada bando",
-   "resumen": "La operación se realizó este jueves en el paso de Novaya Guta, en la región bielorrusa de Gómel, durante una tregua de Año Nuevo negociada con mediación de Estados Unidos",
-   "fecha": "2026-12-31T10:47:12+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/pais/pescado-pollo-verduras-recomendado-festejos-ano-nuevo_1798713905",
-   "titulo": "Pescado, pollo y verduras es lo recomendado tras los festejos de Año Nuevo",
-   "resumen": "Si bien el fricasé y la patasca son algunos de los platos más solicitados para aliviar la resaca tras la despedida del Año Viejo, nutricionistas recomiendan optar por alimentos de fácil digestión para favorecer la recuperación del organismo",
-   "fecha": "2026-12-31T10:45:05+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/tecno/2026/12/31/los-nih-enviaran-a-investigacion-las-sospechas-de-fraude-que-la-ia-hallo-en-estudios-cientificos/",
-   "titulo": "Los NIH enviarán a investigación las sospechas de fraude que la IA halló en estudios científicos",
-   "resumen": "Las listas salieron de auditorías externas y los propios autores de los análisis advierten que coincidir con un generador de números no prueba mala conducta",
-   "fecha": "2026-12-31T10:41:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/uagrm-habilita-10-000-cupos-bachilleres-destacados_1798713622",
-   "titulo": "La Uagrm habilita 10.000 cupos para bachilleres destacados",
-   "resumen": "El rector Reinerio Vargas confirmó que se ampliaron a 15 los espacios por cada unidad educativa",
-   "fecha": "2026-12-31T10:40:55+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.opinion.com.bo/pais/diesel-registra-nueva-rebaja-fija-1689-bolivianos/202612310637261001272.html",
-   "titulo": "El diésel registra una nueva rebaja y se fija en 16,89 bolivianos",
-   "resumen": "La nueva tarifa representa una reducción de 29 centavos respecto al precio fijado hace una semana, cuando el litro se comercializaba en 17,18 bolivianos.",
-   "fecha": "2026-12-31T10:37:26+00:00",
-   "medio": "Opinión"
-  },
-  {
-   "url": "https://eldeber.com.bo/santa-cruz/hay-tres-alternativas-desvincularse-deudas-vehiculos-vendidos_1798713410",
-   "titulo": "Hay tres alternativas para desvincularse de deudas por vehículos vendidos",
-   "resumen": "El Gobierno Municipal de Santa Cruz de la Sierra habilitó distintas vías de regularización, según el caso. La medida ha generado bastante interés de la población capitalina, que acude a la Quinta Municipal a realizar sus trámites",
-   "fecha": "2026-12-31T10:36:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/murio-a-los-99-anos-peter-walker-el-hombre-marlboro-que-tambien-brillo-en-broadway-y-en-la-television-estadounidense/",
-   "titulo": "Murió a los 99 años Peter Walker, el Hombre Marlboro que también brilló en Broadway y en la televisión estadounidense",
-   "resumen": "El actor falleció en Connecticut tras cinco décadas en cine y teatro, con recordados papeles en Somerset, The Twilight Zone y la mítica campaña de los 50",
-   "fecha": "2026-12-31T10:30:03+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/antes-despedir-2026-diesel-baja-llega-bs-16-89-litro_1798712878",
-   "titulo": "Antes de despedir el 2026, el diésel baja y llega a Bs 16,89 el litro",
-   "resumen": "El precio de este combustible alcanzó su cotización más baja desde la implementación del mecanismo dinámico.",
-   "fecha": "2026-12-31T10:27:58+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/aprendi-emocion-incomprendida-analizar-26-000-cosas-arrepienten-personas_1798712793",
-   "titulo": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
-   "resumen": "El arrepentimiento se percibe como \"una toxina en el torrente sanguíneo de la felicidad\", cuando en realidad, indica, es valioso: \"Esclarece. Enseña. Bien hecho, no tiene por qué hundirnos, sino que nos eleva\".",
-   "fecha": "2026-12-31T10:26:33+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/a-horas-del-ano-nuevo-iran-eleva-la-tension-con-estados-unidos-e-israel-tenemos-las-armas-cargadas/",
-   "titulo": "A horas del Año Nuevo, Irán eleva la tensión con Estados Unidos e Israel: “Tenemos las armas cargadas”",
-   "resumen": "El canciller iraní Abbas Araghchi respondió así a los reportes de que Donald Trump analiza una nueva ronda de bombardeos. Mientras, el gobierno del primer ministro israelí Gadi Eisenkot elevó la alerta de sus fuerzas de seguridad",
-   "fecha": "2026-12-31T10:16:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/del-desierto-al-entretenimiento-como-las-vegas-se-convirtio-en-uno-de-los-principales-destinos-turisticos/",
-   "titulo": "Del desierto al entretenimiento: cómo Las Vegas se convirtió en uno de los principales destinos turísticos",
-   "resumen": "La localidad de Nevada pasó de ser una ciudad de paso a un centro de diversión y luces gracias a dos cambios históricos en la zona",
-   "fecha": "2026-12-31T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/casi-6-kilometros-y-una-autopista-como-barrera-la-historia-del-leon-marino-que-sorprendio-a-una-familia-de-california/",
-   "titulo": "Casi 6 kilómetros y una autopista como barrera: la historia del león marino que sorprendió a una familia de California",
-   "resumen": "El animal fue hallado circulando sobre la vía antes de quedar confinado en una vivienda, y los exámenes posteriores revelaron una condición médica que explicaría por qué se alejó tanto de su hábitat natural",
-   "fecha": "2026-12-31T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/tras-siglos-ocultos-en-grecia-hallan-un-templo-con-dos-puertas-y-116-tumbas-romanas-que-desconcierta-a-los-arqueologos/",
-   "titulo": "Tras siglos ocultos en Grecia, hallan un templo con dos puertas y 116 tumbas romanas que desconcierta a los arqueólogos",
-   "resumen": "En el yacimiento de Tenea, cerca de Corinto, un equipo liderado por Elena Korka halló una construcción única que podría cambiar lo que se sabe sobre los cultos al inframundo en el mundo heleno",
-   "fecha": "2026-12-31T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/buenos-aires-dentro-de-las-10-ciudades-mas-amigables-del-mundo-para-visitar-en-2027/",
-   "titulo": "Buenos Aires dentro de las 10 ciudades más amigables del mundo para visitar en 2027",
-   "resumen": "El listado de Condé Nast Traveller, basado en votos de miles de lectores, destacó la hospitalidad porteña y la vida social alrededor de la mesa; Melbourne encabezó la clasificación",
-   "fecha": "2026-12-31T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/entre-mascaras-funerarias-y-ladrillos-de-barro-asi-una-muestra-reconstruye-la-desconocida-vida-de-los-trabajadores-de-luxor/",
-   "titulo": "Entre máscaras funerarias y ladrillos de barro: así una muestra reconstruye la desconocida vida de los trabajadores de Luxor",
-   "resumen": "Una selección de 130 piezas incorpora hallazgos de la Ciudad Dorada, en el Antiguo Egipto. El recorrido documenta rutinas domésticas y oficios de quienes estuvieron vinculados al poder real hace unos tres mil años",
-   "fecha": "2026-12-31T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/del-calendario-gregoriano-al-ciclo-hebreo-5-celebraciones-para-recibir-un-ano-nuevo/",
-   "titulo": "Del calendario gregoriano al ciclo hebreo: 5 celebraciones para recibir un año nuevo",
-   "resumen": "Multitudes en todo el mundo siguen fases lunares, astronómicas y esquemas cronológicos para dar comienzo a una etapa diferente. Esos festejos suman desde vestimentas rojas y mesas decoradas con pureza primaveral a ofrendas familiares para atraer buenos augurios",
-   "fecha": "2026-12-31T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/de-suecia-a-alemania-los-aeropuertos-europeos-que-habilitaron-espacios-para-mascotas-durante-la-noche-de-ano-nuevo/",
-   "titulo": "De Suecia a Alemania: los aeropuertos europeos que habilitaron espacios para mascotas durante la noche de Año Nuevo",
-   "resumen": "Las iniciativas incluyen estacionamientos gratuitos, acceso a terminales y alojamientos especiales para quienes buscan evitar los estruendos de las celebraciones",
-   "fecha": "2026-12-31T09:00:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/la-embajada-de-estados-unidos-en-cuba-renovo-la-alerta-de-seguridad-y-pidio-a-sus-ciudadanos-que-consideren-abandonar-la-isla/",
-   "titulo": "La Embajada de Estados Unidos en Cuba renovó la alerta de seguridad y pidió a sus ciudadanos que consideren abandonar la isla",
-   "resumen": "La representación diplomática advirtió que el escenario es “complejo y puede cambiar rápidamente” e instó a los estadounidenses a reducir su exposición en espacios públicos y evaluar la posibilidad de permanecer en sus hogares",
-   "fecha": "2026-12-31T07:01:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/entre-los-poderes-de-guerra-y-la-negociacion-presupuestaria-que-pasara-despues-de-que-los-democratas-tomen-el-control-del-capitolio/",
-   "titulo": "Entre los poderes de guerra y la negociación presupuestaria: qué pasará después de que los demócratas tomen el control del Capitolio",
-   "resumen": "El cambio de mayoría permitirá a los demócratas impulsar, entre otros proyectos, iniciativas sobre atención médica, aranceles, salarios y ética pública, además de investigar al Gobierno y limitar fondos para operaciones militares",
-   "fecha": "2026-12-31T06:45:20+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/trump-firmo-la-orden-ejecutiva-que-prohibe-las-transferencias-de-dinero-de-estados-unidos-a-somalia/",
-   "titulo": "Trump firmó la orden ejecutiva que prohíbe las transferencias de dinero de Estados Unidos a Somalia",
-   "resumen": "La Casa Blanca justificó la medida ante el riesgo de que los fondos lleguen a Al-Shabaab, un grupo terrorista vinculado con Al-Qaeda que combate al Gobierno somalí desde hace dos décadas",
-   "fecha": "2026-12-31T05:38:46+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/las-fuerzas-armadas-de-ucrania-pidieron-a-rusia-cumplir-con-la-tregua-tras-denunciar-violaciones-anteriores/",
-   "titulo": "Ucrania instó a Rusia a respetar la tregua de Año Nuevo tras denunciar violaciones de altos el fuego anteriores",
-   "resumen": "Las autoridades ucranianas confían en que Moscú respete sus obligaciones esta vez, pese a los incumplimientos atribuidos al Kremlin durante el alto el fuego por Navidad",
-   "fecha": "2026-12-31T05:37:54+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/a-un-ano-del-tragico-incendio-en-suiza-que-dejo-41-muertos-sobrevivientes-y-familiares-de-victimas-haran-un-homenaje-frente-al-bar/",
-   "titulo": "A un año del trágico incendio en Suiza que dejó 41 muertos: sobrevivientes y familiares de víctimas harán un homenaje frente al bar",
-   "resumen": "El encuentro tendrá lugar a la 01:26 de la madrugada, horario del inicio de las llamas en el local, este próximo 1 de enero. Las iglesias de Crans-Montana harán sonar sus campanas un minuto más tarde",
-   "fecha": "2026-12-31T05:34:18+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/estados-unidos-pidio-acelerar-el-reemplazo-de-algoritmos-vulnerables-en-entidades-publicas-ante-los-avances-de-la-ia/",
-   "titulo": "Estados Unidos pidió acelerar el reemplazo de algoritmos vulnerables en entidades públicas ante los avances de la IA",
-   "resumen": "La futura capacidad de los ordenadores cuánticos para vulnerar sistemas de cifrado criptográficos surge como una de las principales preocupaciones para Washington en materia de seguridad estatal y privada",
-   "fecha": "2026-12-31T05:32:13+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/el-ejercito-de-israel-destruyo-un-cargamento-de-armas-en-libano-que-estaba-destinado-a-hezbollah/",
-   "titulo": "El Ejército de Israel destruyó un cargamento de armas en Líbano que estaba destinado a Hezbollah",
-   "resumen": "Las fuerzas libanesas detuvieron a dos ciudadanos sirios que abandonaron el autobús poco antes del impacto y ambos quedaron bajo interrogatorio por orden de las autoridades judiciales",
-   "fecha": "2026-12-31T05:30:53+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/canada-y-la-oea-discutieron-sobre-las-iniciativas-para-reducir-las-tensiones-entre-estados-unidos-y-cuba/",
-   "titulo": "Canadá y la OEA discutieron sobre las iniciativas para reducir las tensiones entre Estados Unidos y Cuba",
-   "resumen": "La canciller Anita Anand y el secretario general del organismo continental, Albert Ramdin, abordaron el miércoles vías de distensión al conflicto, con prioridad en la protección de la población civil",
-   "fecha": "2026-12-31T05:29:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-ratifico-su-defensa-de-la-operacion-militar-contra-cuba-y-advirtio-que-no-permitira-que-un-regimen-hostil-amenace-su-seguridad/",
-   "titulo": "EEUU ratificó su defensa de la operación militar contra Cuba y advirtió que no permitirá que un “régimen hostil” amenace su seguridad",
-   "resumen": "“Esta es nuestra patria, colonizada por nuestros antepasados, y no nos disculpamos por defenderla”, afirmó el asesor de la Casa Blanca Stephen Miller en un comunicado publicado en su cuenta de X",
-   "fecha": "2026-12-31T05:01:24+00:00",
-   "medio": "Infobae"
   }
  ]
 }
