@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T05:49:01.889903+00:00",
+ "actualizado": "2027-01-02T07:00:04.058113+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.opinion.com.bo/policial/marset-pablo-escobar-goias-otros-cabecillas-criminales-capturados-bolivia/202701020206491001302.html",
+   "titulo": "Marset, el “Pablo Escobar de Goiás” y otros cabecillas criminales capturados en Bolivia",
+   "resumen": "El Ministerio de Gobierno reportó la captura de más de 40 cabecillas vinculados a organizaciones delictivas transnacionales. Entre los casos destacados figuran integrantes del PCC y el Comando Vermelho de Brasil, Los Espartanos de Colombia y Los Pulpos de Perú.",
+   "fecha": "2027-01-02T06:06:49+00:00",
+   "medio": "Opinión"
+  },
   {
    "url": "https://www.opinion.com.bo/pais/gobierno-preve-que-enero-llegue-asamblea-proyecto-ley-hidrocarburos/202701020041161001359.html",
    "titulo": "Gobierno prevé que en enero llegue a la Asamblea el proyecto de ley de hidrocarburos",
@@ -3504,13 +3511,6 @@
    "url": "https://unitel.bo/noticias/sociedad/cae-mazamorra-sobre-la-ruta-nueva-cochabamba-santa-cruz-y-afecta-la-circulacion-de-vehiculos-ML25843294",
    "titulo": "Cae mazamorra sobre la ruta nueva Cochabamba - Santa Cruz y afecta la circulación de vehículos",
    "resumen": "Según los datos, la zona afectada en Cristal Mayu, sector de El Sillar, donde conductores se vieron obligados a detenerse",
-   "fecha": "2026-12-31T11:49:47.971653+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/senamhi-activa-alerta-por-lluvias-y-tormentas-electricas-en-cinco-departamentos-para-despedir-el-2026-KL25843081",
-   "titulo": "Senamhi activa alerta por lluvias y tormentas eléctricas en cinco departamentos para despedir el 2026",
-   "resumen": "El último día del año estará marcado por precipitaciones moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas",
    "fecha": "2026-12-31T11:49:47.971653+00:00",
    "medio": "Unitel"
   }
