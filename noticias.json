@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:40:29.599383+00:00",
+ "actualizado": "2027-01-02T01:03:26.885153+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -15,6 +15,111 @@
  },
  "noticias": [
   {
+   "url": "https://unitel.bo/noticias/mundo/trump-confirma-hemos-atacado-iran-con-misiles-aviones-y-drones-HJ25867099",
+   "titulo": "Trump confirma: “Hemos atacado Irán con misiles, aviones y drones”",
+   "resumen": "Tras reportarse explosiones en ciudades de Irán, el presidente de EEUU, Donald Trump, confirmó a través de las redes sociales que su país lanzó el ataque",
+   "fecha": "2027-01-02T01:03:26.885153+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/seguridad/ningun-contrato-vale-mas-que-una-vida-humana-dice-el-cantante-fabio-zambrana-ante-el-accidente-que-dejo-10-muertos-BJ25867116",
+   "titulo": "“Ningún contrato vale más que una vida humana”, dice el cantante Fabio Zambrana ante el accidente que dejó 10 muertos",
+   "resumen": "El cantante Fabio Zambrana expresó sus condolencias a las familias de las víctimas y señaló que se debe reflexionar sobre la seguridad en los viajes de los a...",
+   "fecha": "2027-01-02T01:03:26.885153+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/sociedad/tenemos-miedo-de-que-se-caiga-el-talud-con-nuestras-casas-dicen-vecinos-de-bajo-llojeta-LJ25866872",
+   "titulo": "“Tenemos miedo de que se caiga el talud con nuestras casas”, dicen vecinos de Bajo Llojeta",
+   "resumen": "Tras la caída de un talud sobre una vivienda, los habitantes del sector denunciaron que otros inmuebles presentan rajaduras y temen nuevos deslizamientos",
+   "fecha": "2027-01-02T01:03:26.885153+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/bateria-de-litio-incendio-la-cabina-de-un-vuelo-de-southwest-y-dejo-seis-pasajeros-con-lesiones-antes-de-aterrizar-en-san-diego/",
+   "titulo": "Batería de litio incendió la cabina de un vuelo de Southwest y dejó seis pasajeros con lesiones antes de aterrizar en San Diego",
+   "resumen": "El piloto del vuelo 4653, que partió de Nueva Orleans, declaró una emergencia y pidió camiones de bomberos en la pista; la FAA contabilizó cien eventos similares en aerolíneas estadounidenses durante 2026",
+   "fecha": "2027-01-02T00:30:01+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/medios-iranies-reportan-varias-explosiones-teheran-otras-ciudades_1798849636",
+   "titulo": "Medios iraníes reportan varias explosiones en Teherán y en otras ciudades",
+   "resumen": "“Hace unos minutos se escucharon varias fuertes explosiones en el este y el sureste de Teherán”, informó la agencia Tasnim, vinculada a la Guardia Revolucionaria iraní",
+   "fecha": "2027-01-02T00:27:20+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/defensa-civil-evalua-deslizamiento-registrado-zona-llojeta_1798849423",
+   "titulo": "Defensa Civil evalúa el deslizamiento registrado en la zona Bajo Llojeta",
+   "resumen": "La madrugada de este viernes, 1 de enero y después de una intensa lluvia que cayó sobre La Paz, la canalización de la zona Bajo Llojeta no soportó el incremento del caudal, se desbordó y provocó nuevos daños en el sector",
+   "fecha": "2027-01-02T00:23:43+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/gobierno-prev%C3%A9-que-en-enero-llegue-la-asamblea-el-proyecto-de-ley-de-hidrocarburos",
+   "titulo": "Gobierno prevé que en enero llegue a la Asamblea el proyecto de ley de hidrocarburos",
+   "resumen": "Este mes de enero, el Gobierno prevé que hará llegar a la Asamblea Legislativa el proyecto de ley de hidrocarburos para su análisis y aprobación, según informó el ministro del área, Marcelo Blanco. “El primer mes de este año llega y Dios mediante será aprobada. Nosotros agradecemos el apoyo que se ha recibido del Congreso a nuestras leyes”, sostuvo la autoridad en entrevista con el programa La Mañana en Directo de Erbol.",
+   "fecha": "2027-01-02T00:15:49+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/blooming-oficializa-contratacion-argentino-diego-becker_1798848757",
+   "titulo": "Blooming oficializa la contratación del argentino Diego Becker",
+   "resumen": "El volante ofensivo de 29 años llega procedente de Tristán Suárez, de la segunda división del fútbol argentino, donde disputó 27 partidos, anotó seis goles y brindó tres asistencias durante la pasada temporada.",
+   "fecha": "2027-01-02T00:12:37+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/un-vuelo-de-jetblue-aterriza-en-fort-lauderdale-con-el-morro-sobre-la-pista-y-deja-el-aeropuerto-cerrado-hasta-el-domingo/",
+   "titulo": "Un vuelo de JetBlue aterriza en Fort Lauderdale con el morro sobre la pista y deja el aeropuerto cerrado hasta el domingo",
+   "resumen": "El Airbus A320 del vuelo 1784, que llegaba de Cartagena con 141 personas, falló en desplegar el tren delantero pese a que los pilotos intentaron accionarlo de forma manual; cinco pasajeros fueron hospitalizados",
+   "fecha": "2027-01-02T00:09:53+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/pais/preve-audiencia-cautelar-exalcalde-arias-sea-este-sabado_1798848530",
+   "titulo": "Se prevé que la audiencia cautelar del exalcalde Arias sea este sábado",
+   "resumen": "El asesor del exalcalde paceño informó que la tutela de la acción de libertad presentada por la defensa fue denegada",
+   "fecha": "2027-01-02T00:08:50+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/deportes/cristian-diaz-blooming-tiene-volver-ser-competitivo-pelear-nuevamente_1798847908",
+   "titulo": "Cristian Díaz: “Blooming tiene que volver a ser competitivo, a pelear nuevamente”",
+   "resumen": "El nuevo entrenador celeste dio sus primeras declaraciones tras su llegada a Santa Cruz y dejó claras sus aspiraciones para la temporada.",
+   "fecha": "2027-01-01T23:58:28+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/israel-informa-operacion-conjunta-iran-frenar-programa-nuclear_1798847859",
+   "titulo": "Israel informa de una operación conjunta contra Irán para frenar su programa nuclear",
+   "resumen": "Los ataques iniciales han tenido como objetivo \"instalaciones y activos militares iraníes en distintos puntos del país, entre ellos comandantes militares, plataformas de lanzamiento de misiles y sistemas de defensa aérea situados en el centro y el oeste de Irán\", según un comunicado de las Fuerzas de Defensa de Israel (FDI)",
+   "fecha": "2027-01-01T23:57:39+00:00",
+   "medio": "El Deber"
+  },
+  {
+   "url": "https://erbol.com.bo/mundo/trump-confirma-ataques-con-drones-cazas-y-misiles-contra-ir%C3%A1n",
+   "titulo": "Trump confirma ataques con drones, cazas y misiles contra Irán",
+   "resumen": "EUROPA PRESS El presidente de Estados Unidos, Donald Trump, ha confirmado este sábado los ataques del Ejército estadounidense e Israel contra varios puntos de Irán, en lo que ha descrito como una operación combinada con drones, aviones de combate y misiles, algo \"rara vez visto en la era militar moderna\". Asimismo, ha urgido al nuevo Congreso --de mayoría demócrata y que tomará posesión este domingo-- a que revise los informes de inteligencia…",
+   "fecha": "2027-01-01T23:57:19+00:00",
+   "medio": "Erbol"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/01/en-su-mensaje-de-ano-nuevo-donald-trump-aseguro-que-la-falta-de-acuerdos-con-los-democratas-puede-frenar-el-impulso-economico/",
+   "titulo": "En su mensaje de Año Nuevo, Donald Trump aseguró que la falta de acuerdos con los demócratas puede frenar el impulso económico",
+   "resumen": "Las declaraciones de Año Nuevo, difundidas en redes sociales, incluyeron un llamado a republicanos y demócratas para unirse, junto con un balance de 2026 centrado en el crecimiento, el empleo y los ingresos",
+   "fecha": "2027-01-01T23:44:06+00:00",
+   "medio": "Infobae"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/trump-confirma-ataques-misiles-aereos-drones-iran_1798846878",
+   "titulo": "Trump confirma ataques \"con misiles, aéreos y con drones\" contra Irán",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, confirmó este viernes que su país lanzó una ofensiva \"con misiles, aérea y con drones\" contra Irán",
+   "fecha": "2027-01-01T23:41:18+00:00",
+   "medio": "El Deber"
+  },
+  {
    "url": "https://unitel.bo/noticias/mundo/eeuu-e-israel-lanzan-nueva-ronda-de-ataques-contra-iran-segun-medios-norteamericanos-KJ25866480",
    "titulo": "EEUU e Israel lanzan nueva ronda de ataques contra Irán, según medios norteamericanos",
    "resumen": "Tras reportarse explosiones en ciudades de Irán, medios norteamericanos reportaron que se trata de ataques coordinados entre EEUU e Israel",
@@ -27,6 +132,13 @@
    "resumen": "Las tres víctimas pertenecen a una misma familia. Testigos señalaron que la explosión fue tan fuerte que hizo temblar la zona",
    "fecha": "2027-01-01T23:40:29.599383+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eldeber.com.bo/mundo/ee-uu-israel-lanzan-nuevos-ataques-gran-escala-iran-axios_1798846571",
+   "titulo": "EE.UU. e Israel lanzan nuevos ataques a gran escala contra Irán, según Axios",
+   "resumen": "Los ataques tuvieron lugar después de que el presidente de Estados Unidos, Donald Trump, se reuniera este viernes con su equipo de seguridad nacional y a menos de 48 horas de que tome posesión el nuevo Congreso de mayoría demócrata, cuyos líderes han afirmado que impulsarán iniciativas para poner fin al conflicto con Irán",
+   "fecha": "2027-01-01T23:36:11+00:00",
+   "medio": "El Deber"
   },
   {
    "url": "https://eldeber.com.bo/mundo/panama-decomisa-1-600-kilos-marihuana-operacion-litoral-pacifico_1798846137",
@@ -44,7 +156,7 @@
   },
   {
    "url": "https://eldeber.com.bo/mundo/suenan-alarmas-todo-israel-prevencion-ataque-israeli_1798845776",
-   "titulo": "Suenan las alarmas en todo Israel en prevención de un ataque israelí",
+   "titulo": "Suenan las alarmas en todo Israel en prevención de un ataque en su contra",
    "resumen": "Las alarmas antiaéreas sonaron en todo Israel rozando la una de la madrugada hora local \"para preparar a la población ante la posibilidad de que se lancen misiles hacia el Estado de Israel\", informó el Ejército israelí en un comunicado",
    "fecha": "2027-01-01T23:22:56+00:00",
    "medio": "El Deber"
@@ -3401,118 +3513,6 @@
    "resumen": "“Esta es nuestra patria, colonizada por nuestros antepasados, y no nos disculpamos por defenderla”, afirmó el asesor de la Casa Blanca Stephen Miller en un comunicado publicado en su cuenta de X",
    "fecha": "2026-12-31T05:01:24+00:00",
    "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/el-diesel-baja-nuevamente-y-cierra-el-ano-en-bs-1689-por-litro-NL25840379",
-   "titulo": "El diésel baja nuevamente y cierra el año en Bs 16,89 por litro",
-   "resumen": "La Agencia Nacional de Hidrocarburos difundió este miércoles por la noche el nuevo precio del diésel que rige desde este 31 de diciembre de 2026",
-   "fecha": "2026-12-31T05:01:04.044767+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/bbc/corea-sur-paso-ser-pais-exportador-bebes-cerrar-ano-autorizar-ninguna-adopcion-internacional_1798693086",
-   "titulo": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
-   "resumen": "Corea del Sur, que en su día fue conocida como el mayor \"exportador de bebés\" del mundo, está a punto de terminar el año sin haber autorizado una sola adopción internacional, según informó a la BBC el Ministerio de Salud del país asiático",
-   "fecha": "2026-12-31T04:58:06+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/resultados-loteria-powerball-numeros-ganadores-del-miercoles-30-de-diciembre-de-2026/",
-   "titulo": "Resultados Lotería Powerball: números ganadores del miércoles 30 de diciembre de 2026",
-   "resumen": "Esta lotería estadounidense lleva a cabo tres sorteos a la semana, los lunes, miércoles y sábados, en los que puedes ganar varios millones de dólares",
-   "fecha": "2026-12-31T04:31:34+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/mundo/20261230/comienza-tregua-rusia-ucrania-marcada-ataques-previos",
-   "titulo": "Comienza tregua entre Rusia y Ucrania marcada por ataques previos",
-   "resumen": "La tregua de fin de año entre Rusia y Ucrania entró en vigor el miércoles poco después de acusaciones mutuas de ataques mortales en la antesala del segundo de los tres altos al fuego pactados entre ambas partes con la mediación de Estados Unidos para las fiestas navideñas. El alto al fuego entró en vigor a las 21:01 GMT y durará hasta la misma hora del 1 de enero, indicaron las fuerzas armadas de ambos países. El acuerdo se aplica al uso de…",
-   "fecha": "2026-12-31T03:56:38+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://eju.tv/2026/12/la-dictadura-de-cuba-desafio-a-trump-y-descarto-negociaciones-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
-   "titulo": "La dictadura de Cuba desafió a Trump y descartó negociaciones con Estados Unidos tras la operación militar en La Habana",
-   "resumen": "",
-   "fecha": "2026-12-31T03:42:34+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/gobernacion-habilita-una-ruta-alterna-entre-tipuani-y-san-juanito-tras-el-cierre-del-tramo-a-chima/",
-   "titulo": "Gobernación habilita una ruta alterna entre Tipuani y San Juanito tras el cierre del tramo a Chima",
-   "resumen": "",
-   "fecha": "2026-12-31T03:40:19+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/atencion-viajeros-en-la-paz-y-santa-cruz-estas-son-las-horas-en-las-que-parten-las-ultimas-flotas/",
-   "titulo": "¡Atención viajeros en La Paz y Santa Cruz! Estas son las horas en las que parten las últimas flotas",
-   "resumen": "",
-   "fecha": "2026-12-31T03:36:58+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://eju.tv/2026/12/netanyahu-revela-en-que-unico-asunto-apoyara-al-nuevo-gobierno/",
-   "titulo": "Netanyahu revela en qué único asunto apoyará al nuevo Gobierno",
-   "resumen": "",
-   "fecha": "2026-12-31T03:33:38+00:00",
-   "medio": "eju.tv"
-  },
-  {
-   "url": "https://www.infobae.com/generacion-silver/2026/12/31/por-primera-vez-en-la-historia-hay-mas-ancianos-que-ninos-en-el-mundo-el-envejecimiento-global-que-lo-cambiara-todo/",
-   "titulo": "Por primera vez en la historia, hay más ancianos que niños en el mundo: el envejecimiento global que lo cambiará todo",
-   "resumen": "Un informe del organismo estadístico de Estados Unidos revela el momento exacto en que ocurrió este cruce demográfico y anticipa qué países sentirán primero las consecuencias sobre sus sistemas de salud y jubilaciones",
-   "fecha": "2026-12-31T03:03:00+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-mantendra-las-deportaciones-de-cubanos-a-terceros-paises-pese-a-la-suspension-de-los-vuelos-de-repatriacion-a-la-isla/",
-   "titulo": "EEUU mantendrá las deportaciones de cubanos a terceros países pese a la suspensión de los vuelos de repatriación a la isla",
-   "resumen": "“Si eres un extranjero ilegal de Cuba y se ordena tu deportación de este país, no vamos a esperar a que Cuba cambie su postura diplomática hacia nosotros. Simplemente los pondremos en un avión rumbo a África o Sudamérica”, afirmó Tom Homan, coordinador de la frontera de la Casa Blanca",
-   "fecha": "2026-12-31T03:01:35+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/presidente-cubano-promete-no-arrodillarse-ante-el-imperio-de-eeuu-PM25838601",
-   "titulo": "Presidente cubano promete no arrodillarse “ante el imperio” de EEUU",
-   "resumen": "Dos días después del ataque de cazas estadounidenses contra instalaciones militares, los habaneros han vuelto a su rutina en medio de las penurias económicas",
-   "fecha": "2026-12-31T02:57:15.506023+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/la-mision-de-paz-de-naciones-unidas-en-el-libano-concluyo-su-mandato-y-prepara-su-retirada/",
-   "titulo": "La misión de paz de Naciones Unidas en el Líbano concluyó su mandato y prepara su retirada",
-   "resumen": "El Consejo de Seguridad fijó un plazo de doce meses para completar la salida, durante el cual los efectivos mantendrán las funciones prioritarias previstas en las resoluciones 2790 de 2025 y 2844 de 2026",
-   "fecha": "2026-12-31T02:56:27+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.lostiempos.com/actualidad/seguridad/20261230/4-meses-detencion-preventiva-presunto-testaferro-romer-saucedo",
-   "titulo": "4 meses de detención preventiva para presunto testaferro de Romer Saucedo",
-   "resumen": "La Justicia determinó este miércoles la detención preventiva por 120 días en la cárcel de Palmasola para Jorge C., presunto testaferro del expresidente del Tribunal Supremo de Justicia (TSJ), Romer Saucedo, dentro del proceso que se sigue por el caso Maletas. La fiscal Rocío Medrano informó que, durante la audiencia de medidas cautelares, la autoridad jurisdiccional valoró los indicios presentados que vinculan al hombre con el magistrado y con…",
-   "fecha": "2026-12-31T02:17:11+00:00",
-   "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/a-horas-del-ano-nuevo-persisten-filas-y-reclamos-por-abastecimiento-de-gasolina-BM25837457",
-   "titulo": "A horas del Año Nuevo, persisten filas y reclamos por abastecimiento de gasolina",
-   "resumen": "YPFB, la ANH y la Policía Boliviana están verificando saldos de gasolina y diésel en tanques, cisternas y movimientos de carguío; sin embargo, las filas no c...",
-   "fecha": "2026-12-31T02:03:45.913831+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/economia/economista-sobre-depreciacion-del-boliviano-el-problema-no-es-el-dolar-a-bs-1180-sino-la-falta-de-predictibilidad-KM25835807",
-   "titulo": "Economista sobre depreciación del boliviano: El problema no es el dólar a Bs 11,80, sino la falta de predictibilidad",
-   "resumen": "Según datos de Bloomberg citados por BBC Mundo, Bolivia cierra 2026 con el boliviano como la moneda que más se depreció frente al dólar en el mundo, al perde...",
-   "fecha": "2026-12-31T02:03:45.913831+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/seguridad/asfi-instruira-el-congelamiento-de-cuentas-de-implicados-en-estafas-digitales-ante-el-incremento-de-casos-HM25836634",
-   "titulo": "ASFI instruirá el congelamiento de cuentas de implicados en estafas digitales ante el incremento de casos",
-   "resumen": "La Fiscalía reportó 7.300 casos de estafas digitales durante el 2026, con mayor incidencia en Santa Cruz, La Paz y Cochabamba. La ASFI anuncia acciones ante ...",
-   "fecha": "2026-12-31T02:03:45.913831+00:00",
-   "medio": "Unitel"
   }
  ]
 }
