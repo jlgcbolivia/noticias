@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T03:53:16.526315+00:00",
+ "actualizado": "2027-01-02T04:53:02.658267+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,20 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.opinion.com.bo/pais/gobierno-preve-que-enero-llegue-asamblea-proyecto-ley-hidrocarburos/202701020041161001359.html",
+   "titulo": "Gobierno prevé que en enero llegue a la Asamblea el proyecto de ley de hidrocarburos",
+   "resumen": "El Ministro señaló que el diseño de las normativas estructurales para el país toma tiempo porque se trata del cambio del marco institucional bajo el cual tiene que funcionar el país.",
+   "fecha": "2027-01-02T04:41:16+00:00",
+   "medio": "Opinión"
+  },
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/mega-millions-ganadores-del-1-de-enero-de-2027/",
+   "titulo": "Mega Millions: ganadores del 1 de enero de 2027",
+   "resumen": "Como cada viernes, esta lotería estadounidense llevó a cabo su sorteo millonario",
+   "fecha": "2027-01-02T04:31:17+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.lostiempos.com/actualidad/seguridad/20270101/luto-musica-boliviana-muerte-nueve-integrantes-sabor-cumbiero-ruta",
    "titulo": "Luto en la música boliviana por la muerte de nueve integrantes de Sabor Cumbiero en la ruta hacia Sorata",
@@ -3499,20 +3513,6 @@
    "resumen": "El último día del año estará marcado por precipitaciones moderadas a temporalmente fuertes, acompañadas de tormentas eléctricas aisladas",
    "fecha": "2026-12-31T11:49:47.971653+00:00",
    "medio": "Unitel"
-  },
-  {
-   "url": "https://unitel.bo/noticias/mundo/el-petroleo-sube-mas-del-5-ante-temor-de-nuevos-ataques-de-eeuu-a-iran-GL25843104",
-   "titulo": "El petróleo sube más del 5% ante temor de nuevos ataques de EEUU a Irán",
-   "resumen": "El barril West Texas Intermediate, para entrega en febrero, se encarecía más del 5,7% hasta superar los 80 dólares.",
-   "fecha": "2026-12-31T11:49:47.971653+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://www.infobae.com/america/mundo/2026/12/31/ascendio-a-21-el-numero-de-muertos-al-estallar-una-fabrica-de-explosivos-en-serbia-investigan-si-rusia-estuvo-detras/",
-   "titulo": "Ascendió a 21 el número de muertos al estallar una fábrica de explosivos en Serbia: investigan si Rusia estuvo detrás",
-   "resumen": "El ministro del Interior en funciones, Ivica Dačić, confirmó el nuevo balance tras una autopsia; las detonaciones del 12 de diciembre dejaron además más de 1.700 personas lesionadas en Barič, al suroeste de Belgrado",
-   "fecha": "2026-12-31T11:47:18+00:00",
-   "medio": "Infobae"
   }
  ]
 }
