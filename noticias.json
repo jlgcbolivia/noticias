@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T01:59:27.420414+00:00",
+ "actualizado": "2027-01-02T02:52:56.254643+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -10,10 +10,52 @@
   "eju.tv": 4,
   "Erbol": 20,
   "Oxígeno": 10,
-  "Otro Kanal": 4,
+  "Otro Kanal": 3,
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://unitel.bo/noticias/mundo/eeuu-e-israel-lanzan-nueva-ronda-de-ataques-contra-iran-KJ25866480",
+   "titulo": "EEUU e Israel lanzan nueva ronda de ataques contra Irán",
+   "resumen": "Tras reportarse explosiones en ciudades de Irán, medios norteamericanos reportaron que se trata de ataques coordinados entre EEUU e Israel",
+   "fecha": "2027-01-02T02:52:56.254643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://unitel.bo/noticias/mundo/trump-acusa-a-iran-de-planear-una-campana-de-asesinatos-contra-funcionarios-de-eeuu-KJ25868244",
+   "titulo": "Trump acusa a Irán de planear una “campaña de asesinatos” contra funcionarios de EEUU",
+   "resumen": "El presidente norteamericano señaló que Irán mantiene un renovado esfuerzo por obtener un arma nuclear y desarrollar ataques terroristas planeados mediante c...",
+   "fecha": "2027-01-02T02:52:56.254643+00:00",
+   "medio": "Unitel"
+  },
+  {
+   "url": "https://oxigeno.bo/controles-del-soat-2027-ya-comenzaron-pero-la-venta-continuara-durante-enero/?utm_source=rss&utm_medium=rss&utm_campaign=controles-del-soat-2027-ya-comenzaron-pero-la-venta-continuara-durante-enero",
+   "titulo": "Controles del SOAT 2027 ya comenzaron, pero la venta continuará durante enero",
+   "resumen": "Los conductores que todavía no cuentan con el Seguro Obligatorio de Accidentes de Tránsito (SOAT) 2027 aún pueden adquirirlo durante enero, aunque los controles para verificar la vigencia de la… The post Controles del SOAT 2027 ya comenzaron, pero la venta continuará durante enero first appeared on Oxígeno Digital .",
+   "fecha": "2027-01-02T02:19:39+00:00",
+   "medio": "Oxígeno"
+  },
+  {
+   "url": "https://eju.tv/2027/01/presidencia-anuncia-viaje-de-rodrigo-paz-a-la-posesion-de-lula-y-a-foros-en-panama-y-suiza/",
+   "titulo": "Presidencia anuncia viaje de Rodrigo Paz a la posesión de Lula y a foros en Panamá y Suiza",
+   "resumen": "",
+   "fecha": "2027-01-02T02:13:13+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2027/01/una-mazamorra-obliga-a-cerrar-la-carretera-unduavi-chulumani-hasta-el-2-de-enero/",
+   "titulo": "Una mazamorra obliga a cerrar la carretera Unduavi–Chulumani hasta el 2 de enero",
+   "resumen": "",
+   "fecha": "2027-01-02T02:06:42+00:00",
+   "medio": "eju.tv"
+  },
+  {
+   "url": "https://eju.tv/2027/01/economia-preve-mantener-estable-el-tipo-de-cambio-durante-2027/",
+   "titulo": "Economía prevé mantener estable el tipo de cambio durante 2027",
+   "resumen": "",
+   "fecha": "2027-01-02T02:05:20+00:00",
+   "medio": "eju.tv"
+  },
   {
    "url": "https://unitel.bo/noticias/politica/que-pasara-en-bolivia-doria-medina-advierte-que-el-ataque-a-iran-puede-impactar-en-el-precio-del-diesel-MJ25868037",
    "titulo": "“¿Qué pasará en Bolivia?”, Doria Medina advierte que el ataque a Irán puede impactar en el precio del diésel",
@@ -41,6 +83,13 @@
    "resumen": "El dirigente evista Franco García confirmó que las medidas de presión comenzarán este domingo en rechazo a las políticas económicas del Gobierno",
    "fecha": "2027-01-02T01:59:27.420414+00:00",
    "medio": "Unitel"
+  },
+  {
+   "url": "https://eju.tv/2027/01/el-regimen-de-iran-lanza-misiles-contra-israel-las-fdi-activaron-los-sistemas-de-interceptacion/",
+   "titulo": "El régimen de Irán lanza misiles contra Israel: las FDI activaron los sistemas de interceptación",
+   "resumen": "",
+   "fecha": "2027-01-02T01:54:44+00:00",
+   "medio": "eju.tv"
   },
   {
    "url": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
@@ -3463,55 +3512,6 @@
    "titulo": "Vuelven las lluvias y 302 municipios llegan al Año Nuevo en alerta por riadas",
    "resumen": "El Senamhi prevé lluvias fuertes en Santa Cruz, Cochabamba, Chuquisaca y Tarija. La alerta rige hasta el 4 de enero. Tipuani y Sorata, en el norte de La Paz, concentran 750 de las 790 familias damnificadas entre el 21 y el 27 de diciembre",
    "fecha": "2026-12-31T11:08:23+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/la-faa-ordena-inspecciones-urgentes-en-40-boeing-757-200-por-grietas-en-las-alas/",
-   "titulo": "La FAA ordena inspecciones urgentes en 40 Boeing 757-200 por grietas en las alas",
-   "resumen": "La medida del organismo estadounidense entra en vigor el 12 de enero de 2027 tras detectar 13 fisuras en aviones equipados con winglets scimitar; United Airlines concentraría toda la flota afectada",
-   "fecha": "2026-12-31T11:05:01+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/capturaron-en-rhode-island-a-un-hombre-acusado-de-matar-a-un-padre-y-herir-a-su-hijo-durante-un-tiroteo-en-illinois/",
-   "titulo": "Capturaron en Rhode Island a un hombre acusado de matar a un padre y herir a su hijo durante un tiroteo en Illinois",
-   "resumen": "Los alguaciles federales encontraron a Ivan Mendez en Providence cuatro meses después del tiroteo en Wheeling, y ahora espera su traslado para presentarse ante un juez",
-   "fecha": "2026-12-31T11:02:26+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://www.infobae.com/estados-unidos/2026/12/31/exdirectivo-acuso-bajo-juramento-al-dueno-de-oakes-farms-de-montar-una-empresa-pantalla-para-desviar-usd-5-millones-en-fondos-federales/",
-   "titulo": "Exdirectivo acusó bajo juramento al dueño de Oakes Farms de montar una empresa pantalla para desviar USD 5 millones en fondos federales",
-   "resumen": "La investigación suma un cuarto exempleado declarado culpable, acusado de falsificar solicitudes ante el USDA para cobrar ayudas agrícolas de emergencia que nunca llegaron a pagarse",
-   "fecha": "2026-12-31T10:59:09+00:00",
-   "medio": "Infobae"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/malestar-demoras-despachos-combustible_1798714730",
-   "titulo": "Malestar por demoras en los despachos de combustible",
-   "resumen": "Más de 300 cisternas provenientes de Argentina y Paraguay llevan al menos dos semanas esperando para descargar gasolina y diésel en Santa Cruz.",
-   "fecha": "2026-12-31T10:58:50+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/rutas-estan-habilitadas-puntos-criticos-viajar-bolivia-ano-nuevo_1798714571",
-   "titulo": "Rutas están habilitadas, con puntos críticos para viajar por Bolivia en Año Nuevo",
-   "resumen": "Derrumbes y precipitaciones obligan a extremar precauciones en las conexiones entre Santa Cruz, Cochabamba y La Paz. No hay restricciones horarias",
-   "fecha": "2026-12-31T10:56:11+00:00",
-   "medio": "El Deber"
-  },
-  {
-   "url": "https://unitel.bo/noticias/tendencias/la-remota-isla-navidad-en-kiribati-el-primer-lugar-en-dar-la-bienvenida-a-2027-NL25842719",
-   "titulo": "La remota Isla Navidad, en Kiribati, el primer lugar en dar la bienvenida a 2027",
-   "resumen": "Kiritimati, en Kiribati, se convirtió en el primer territorio del mundo en recibir el 2027, dando inicio a las celebraciones de Año Nuevo en el Pacífico",
-   "fecha": "2026-12-31T10:54:08.874611+00:00",
-   "medio": "Unitel"
-  },
-  {
-   "url": "https://eldeber.com.bo/economia/reservas-internacionales-divisas-crecen-48-veces-respecto-2025_1798714328",
-   "titulo": "Reservas internacionales en divisas crecen 48 veces respecto al 2025",
-   "resumen": "El Banco Central de Bolivia destacó el incremento de las reservas internacionales en divisas y señaló que estos recursos permitirán respaldar los pagos al exterior y contribuir a la estabilidad cambiaria del país",
-   "fecha": "2026-12-31T10:53:22+00:00",
    "medio": "El Deber"
   }
  ]
