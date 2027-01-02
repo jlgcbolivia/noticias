@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T07:00:04.058113+00:00",
+ "actualizado": "2027-01-02T07:57:43.377025+00:00",
  "estado": {
   "Los Tiempos": 20,
   "Opinión": 20,
@@ -14,6 +14,13 @@
   "Infobae": 25
  },
  "noticias": [
+  {
+   "url": "https://www.infobae.com/estados-unidos/2027/01/02/trump-ofrecera-una-conferencia-de-prensa-en-mar-a-lago-junto-a-los-jefes-militares-de-eeuu-para-informar-sobre-los-ataques-a-iran/",
+   "titulo": "Trump ofrecerá una conferencia de prensa en Mar-a-Lago junto a los jefes militares de EEUU para informar sobre los ataques a Irán",
+   "resumen": "“Hablarán y documentarán el ataque hasta ahora muy exitoso contra el principal Estado patrocinador del terrorismo en el mundo, la República Islámica iraní”, escribió el presidente estadounidense en su red social Truth Social",
+   "fecha": "2027-01-02T07:02:32+00:00",
+   "medio": "Infobae"
+  },
   {
    "url": "https://www.opinion.com.bo/policial/marset-pablo-escobar-goias-otros-cabecillas-criminales-capturados-bolivia/202701020206491001302.html",
    "titulo": "Marset, el “Pablo Escobar de Goiás” y otros cabecillas criminales capturados en Bolivia",
@@ -3506,13 +3513,6 @@
    "resumen": "El litro de diésel volvió a bajar y desde este viernes el litro se encuentra en Bs 16,86, de acuerdo con la última actualización difundida por la Agencia Nacional de Hidrocarburos (ANH). El nuevo precio representa una disminución de 0,32 centavos, tras que el 24 de diciembre de 2026 el carburante se encontraba en Bs 17,18 por litro. La actualización estará vigente desde las 00.00 de este 31 de diciembre en las estaciones de servicio y puestos de…",
    "fecha": "2026-12-31T11:52:46+00:00",
    "medio": "Los Tiempos"
-  },
-  {
-   "url": "https://unitel.bo/noticias/sociedad/cae-mazamorra-sobre-la-ruta-nueva-cochabamba-santa-cruz-y-afecta-la-circulacion-de-vehiculos-ML25843294",
-   "titulo": "Cae mazamorra sobre la ruta nueva Cochabamba - Santa Cruz y afecta la circulación de vehículos",
-   "resumen": "Según los datos, la zona afectada en Cristal Mayu, sector de El Sillar, donde conductores se vieron obligados a detenerse",
-   "fecha": "2026-12-31T11:49:47.971653+00:00",
-   "medio": "Unitel"
   }
  ]
 }
